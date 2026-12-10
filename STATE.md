@@ -12,9 +12,9 @@
 - Pubblicazione sul server: GitHub Actions → ramo `sito` → `~/sito` con cron ogni 10 minuti → Caddy; GoatCounter sito 3 (`deploy/LEGGIMI.md`).
 
 ## Da fare (prossimi passi)
-0. Bot @ValutazioneComparativaBot: token in `~valutazionecomparativa/.config/valutazionecomparativa/telegram.env` (600). Quando Fabio lo aggiunge come amministratore del canale: `python3 strumenti/telegram_fissa.py comunicazione/telegram-messaggio-fissato.html` pubblica e fissa il messaggio di benvenuto.
+0. Bot @ValutazioneComparativaBot, amministratore del gruppo Telegram (id -5540970411); token in `~valutazionecomparativa/.config/valutazionecomparativa/telegram.env` (600). Messaggio di benvenuto pubblicato e fissato il 10/12/2026 (id 2) con i link di GitHub Pages: quando il dominio funziona, `python3 strumenti/telegram_fissa.py comunicazione/telegram-messaggio-fissato.html --modifica 2`.
 1. Completare il cambio dei nameserver (`/Domain/Update` con `Ns_list` TopDNS) e verificare HTTPS su valutazionecomparativa.it.
-2. Modello di richiesta FOIA (#4, D-12): bozza in `docs/campagna/`, poi revisione legale (A-08) e categoria di richiesta in Accesso Civico Online.
+2. Modello di richiesta FOIA (#4, D-12): bozza 0.1 in `docs/campagna/modello-richiesta.md`; serve la revisione legale (A-08, domande nella sezione «Perché questa forma»), poi categoria di richiesta in Accesso Civico Online.
 3. Bot Telegram (#6): Fabio lo crea; token in un file sul server; registro attività.
 4. Schema della base dati (#2) e prototipo di raccolta sul crawler di Transparency Monitor (#3).
 

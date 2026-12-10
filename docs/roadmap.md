@@ -51,7 +51,7 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 ## Fase 3 · Campagna di accesso civico e cruscotto
 <span class="vc-quando">febbraio – aprile 2027</span> · obiettivi 3, 4
 
-- Campagna FOIA con Accesso Civico Online, **solo dopo la revisione legale** del testo e il via libera di Hermes Center. La richiesta resta una richiesta di accesso: l'informazione sulla comunità va eventualmente in una comunicazione separata.
+- Campagna FOIA con Accesso Civico Online, **solo dopo la revisione legale** del testo e il via libera di Hermes Center. La richiesta spiega anche le novità del CAD, la giurisprudenza e gli scopi del progetto ([bozza del modello](campagna/modello-richiesta.html)).
 - Cruscotto di conformità: quanti enti pubblicano, con quale qualità, come cambia dopo la riforma.
 </div>
 

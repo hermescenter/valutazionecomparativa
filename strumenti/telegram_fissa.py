@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pubblica nel canale Telegram un messaggio HTML e lo fissa in alto.
+"""Pubblica nel canale o gruppo Telegram un messaggio HTML e lo fissa in alto; con --modifica ID aggiorna un messaggio già pubblicato.
 
 Token in ~/.config/valutazionecomparativa/telegram.env (TELEGRAM_BOT_TOKEN, TELEGRAM_CANALE).
 Se TELEGRAM_CANALE è vuoto lo cerca tra gli aggiornamenti del bot (il bot deve essere amministratore
@@ -29,9 +29,15 @@ def trova_canale(token):
     for u in api(token, "getUpdates", allowed_updates=["my_chat_member", "channel_post"])["result"]:
         for k in ("my_chat_member", "channel_post"):
             c = u.get(k, {}).get("chat", {})
-            if c.get("type") == "channel":
+            if c.get("type") in ("channel", "group", "supergroup"):
                 return str(c["id"]), c.get("title")
     return None, None
+
+
+def anteprima(testo):
+    """Anteprima del link: il sito citato nel messaggio (dominio o GitHub Pages)."""
+    return "https://valutazionecomparativa.it" if "https://valutazionecomparativa.it" in testo \
+        else "https://hermescenter.github.io/valutazionecomparativa/"
 
 
 def main():
@@ -46,8 +52,13 @@ def main():
     print(f"canale: {titolo} ({canale}), {len(testo)} caratteri")
     if "--prova" in sys.argv:
         return
+    if "--modifica" in sys.argv:
+        mid = sys.argv[sys.argv.index("--modifica") + 1]
+        print(api(token, "editMessageText", chat_id=canale, message_id=mid, text=testo, parse_mode="HTML",
+                  link_preview_options={"url": anteprima(testo), "prefer_large_media": True}))
+        return
     m = api(token, "sendMessage", chat_id=canale, text=testo, parse_mode="HTML",
-            link_preview_options={"url": "https://valutazionecomparativa.it", "prefer_large_media": True})
+            link_preview_options={"url": anteprima(testo), "prefer_large_media": True})
     if not m.get("ok"):
         sys.exit(m)
     mid = m["result"]["message_id"]
