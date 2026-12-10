@@ -60,6 +60,9 @@ def main():
         h, nome = riga.split(maxsplit=1)
         if hashlib.sha256((vendor / nome).read_bytes()).hexdigest() != h:
             errori.append(f"vendor: {nome} non corrisponde a SHA256SUMS")
+    import subprocess
+    if subprocess.run([sys.executable, str(DOCS.parent / "strumenti/aggiorna_skill.py"), "--controlla"]).returncode:
+        errori.append("skill/*/requisiti.md non allineati a docs/requisiti.md")
     for e in errori:
         print("ERRORE", e)
     print("tutto allineato" if not errori else f"{len(errori)} problemi")

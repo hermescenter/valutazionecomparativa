@@ -29,6 +29,7 @@ Ogni voce: data, chi decide, cosa, perché. Una **proposta** resta tale finché 
 | D-21 | 10/12/2026 | Fabio | Il sito spiega che anche in Europa esiste la valutazione preliminare del software (*pre-market evaluation*) e rimanda all'analisi giuridica comparata di Open Source First (https://hermescenter.github.io/opensource1st). | Richiesta di Fabio: nuova pagina `europa.html`, link in menu, home e piè di pagina. |
 | D-22 | 10/12/2026 | Fabio | La roadmap del sito segna le attività fatte, in corso e da fare. | Richiesta di Fabio; si aggiorna con ogni avanzamento (AGENTS.md § 2). |
 | D-23 | 10/12/2026 | Fabio | La giurisprudenza citata nella richiesta FOIA e nell'allegato riguarda solo CAD, accesso civico e contratti pubblici; nessun altro riferimento. | Modello di richiesta 0.4. |
+| D-24 | 10/12/2026 | Fabio | Crawler come artefatto del progetto (`raccolta/`), base dati che si popola con i documenti trovati; requisiti stringenti per i documenti di valutazione comparativa (riuso, software libero, catalogo europeo; sovranità digitale facoltativa) trasformati in due skill per LLM (analisi e produzione). | Richiesta di Fabio. Il catalogo europeo **non** è nello schema AG 476 per le PA (solo art. 16-bis, compito del Dipartimento): nei requisiti la sua consultazione è un requisito STRINGENTE del progetto, basato su LG Fase 2.4, guida Developers Italia, Reg. UE 2024/903 e proposta COM(2026) 502. |
 
 ## Aperte (proposte in attesa di Fabio)
 

@@ -49,8 +49,8 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 <span class="vc-quando">gennaio – febbraio 2027</span> · obiettivi 2, 3
 
 - {:.da} Analisi su un campione: dove le PA pubblicano oggi le valutazioni ([#14](https://github.com/hermescenter/valutazionecomparativa/issues/14)).
-- {:.da} Schema della base dati e archivio dei documenti ([#15](https://github.com/hermescenter/valutazionecomparativa/issues/15)).
-- {:.da} Primo programma di raccolta dai siti degli enti, sul crawler di Transparency Monitor ([#16](https://github.com/hermescenter/valutazionecomparativa/issues/16)).
+- {:.corso} Schema della base dati e archivio dei documenti: prima versione con il crawler, [base dati](base-dati.html) online ([#15](https://github.com/hermescenter/valutazionecomparativa/issues/15)).
+- {:.corso} Programma di raccolta ([crawler](crawler.html), `raccolta/`): v0.1 sui documenti trovati con ricerche web; poi sui siti degli enti con il crawler di Transparency Monitor ([#16](https://github.com/hermescenter/valutazionecomparativa/issues/16)).
 - {:.da} Fotografia **prima** della riforma: quante valutazioni sono pubbliche oggi e dove ([#17](https://github.com/hermescenter/valutazionecomparativa/issues/17)).
 - {:.corso} Iter del riordino del CAD (Atto del Governo n. 476, parere atteso entro l'11/1/2027) e modello standard AgID ([#18](https://github.com/hermescenter/valutazionecomparativa/issues/18)).
 - {:.da} Coinvolgimento dei Responsabili per la transizione digitale e di enti pilota ([#13](https://github.com/hermescenter/valutazionecomparativa/issues/13)).
@@ -70,9 +70,10 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 ## Fase 4 · Strumenti per chi scrive la valutazione
 <span class="vc-quando">marzo – giugno 2027</span> · obiettivi 7, 8
 
-- {:.da} Analisi: dalla spesa ICT dell'Osservatorio alle categorie di soluzioni e alle alternative open source ([#23](https://github.com/hermescenter/valutazionecomparativa/issues/23)); riuso del tool AgID/Nexa ([#27](https://github.com/hermescenter/valutazionecomparativa/issues/27)).
+- {:.da} Analisi: dalla spesa ICT dell'Osservatorio alle categorie di soluzioni e alle alternative open source ([#23](https://github.com/hermescenter/valutazionecomparativa/issues/23)); riuso del tool AgID/Nexa, già descritto in [Linee guida e modelli](ricerca/linee-guida-e-modelli.html) ([#27](https://github.com/hermescenter/valutazionecomparativa/issues/27)).
 - {:.da} Indice locale del catalogo Developers Italia e del catalogo UE ([#24](https://github.com/hermescenter/valutazionecomparativa/issues/24)).
-- {:.da} Istruzioni per LLM (skill) per **valutare** un documento ([#25](https://github.com/hermescenter/valutazionecomparativa/issues/25)) e per **scriverne** uno nuovo ([#26](https://github.com/hermescenter/valutazionecomparativa/issues/26)).
+- {:.fatto} [Requisiti per un documento di valutazione comparativa](requisiti.html), versione 0.1.
+- {:.corso} Istruzioni per LLM (skill, versione 0.1 nel repository) per **valutare** un documento ([#25](https://github.com/hermescenter/valutazionecomparativa/issues/25)) e per **scriverne** uno nuovo ([#26](https://github.com/hermescenter/valutazionecomparativa/issues/26)).
 - {:.da} Applicazione con procedura guidata che propone le alternative open source ([#28](https://github.com/hermescenter/valutazionecomparativa/issues/28)).
 - {:.da} Prove con gli enti pilota.
 </div>

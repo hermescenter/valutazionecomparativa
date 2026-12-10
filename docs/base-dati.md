@@ -1,0 +1,25 @@
+---
+title: Base dati delle valutazioni comparative
+description: "Base dati aperta dei documenti di valutazione comparativa del software (art. 68 CAD) pubblicati dalle pubbliche amministrazioni italiane: raccolta automatica, classificazione e dati scaricabili."
+---
+
+# Base dati delle valutazioni comparative
+
+{% assign d = site.data.documenti %}
+Documenti di valutazione comparativa del software (art. 68 CAD) **pubblicati dalle pubbliche amministrazioni**, raccolti dal nostro [crawler](crawler.html) a partire da ricerche sul web e segnalazioni. I dati sono aperti (CC BY-SA 4.0): [CSV]({{ site.repo }}/blob/main/dati/export/documenti.csv) · [JSON]({{ site.repo }}/blob/main/dati/export/documenti.json).
+
+{% if d %}**Aggiornato:** {{ d.aggiornato | slice: 0, 10 }} · semi esaminati: {{ d.semi }} · valutazioni riconosciute: {{ d.conteggi.valutazione_comparativa | default: 0 }} · candidati da rivedere: {{ d.conteggi.candidato | default: 0 }}
+
+> La classificazione è **automatica e preliminare**: ogni scheda va ancora rivista. Una valutazione che non compare qui non è per forza assente: la raccolta è appena iniziata. Segnalateci i documenti che conoscete con un [ticket]({{ site.repo }}/issues).
+
+| ente | documento | data | esito probabile | fornitori citati | classe |
+|---|---|---|---|---|---|
+{% for x in d.documenti %}| {{ x.ente | default: "—" }} | [{{ x.titolo | default: "documento" | truncate: 70 }}]({{ x.url }}) | {{ x.data_documento }} | {{ x.esito | replace: "_", " " }} | {{ x.fornitori_citati }} | {% if x.classe == "valutazione_comparativa" %}valutazione{% else %}da rivedere{% endif %} |
+{% endfor %}
+{% else %}La raccolta è in corso: i primi documenti compariranno qui a breve.{% endif %}
+
+## Che cosa raccogliamo
+
+Per ogni documento: ente, titolo, data, tipo (valutazione autonoma, determina che la contiene, allegato), oggetto del software, soluzione scelta ed esito (riuso, open source, proprietario, cloud), CIG, fornitori citati, impronta sha256 del file e indirizzo di origine. I file originali restano nell'archivio del progetto; pubblichiamo metadati e link.
+
+Il metodo e i [requisiti](requisiti.html) con cui valutiamo i documenti sono pubblici.

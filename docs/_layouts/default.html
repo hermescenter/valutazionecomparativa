@@ -43,7 +43,7 @@
   <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="56" height="56"><span><span class="vc-nome">Valutazione Comparativa</span><span class="vc-motto">Strumenti per le PA: art. 68 CAD, riuso e software libero</span></span></a>
   {% include telegram.html testo="Unisciti su Telegram" %}</div>
  <nav class="vc-nav" aria-label="Navigazione principale"><div class="container"><ul>
-  {% assign voci = "Home|/,Chi siamo|/chi-siamo.html,Roadmap|/roadmap.html,Comunità|/comunita.html,Aderisci|/aderisci.html,Fonti e norme|/ricerca/fonti.html,In Europa|/europa.html,Identità|/brand/" | split: "," %}
+  {% assign voci = "Home|/,Chi siamo|/chi-siamo.html,Roadmap|/roadmap.html,Base dati|/base-dati.html,Requisiti|/requisiti.html,Comunità|/comunita.html,Aderisci|/aderisci.html,Fonti e norme|/ricerca/fonti.html,In Europa|/europa.html,Identità|/brand/" | split: "," %}
   {% for v in voci %}{% assign p = v | split: "|" %}<li><a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a></li>{% endfor %}
   <li><a href="{{ site.repo }}" rel="noopener">GitHub</a></li>
  </ul></div></nav>
@@ -58,9 +58,9 @@
    <div class="mb-3">{% include telegram.html testo="Unisciti al gruppo Telegram" grande=true %}</div>
    <p class="small mb-0">Un'iniziativa aperta promossa da <a href="https://hermescenter.org/">Hermes Center</a>. Codice AGPL-3.0, contenuti e dati CC BY-SA 4.0 (<a href="{{ '/chi-siamo.html#licenze' | relative_url }}">licenze</a>).</p></div>
   <div class="col-6 col-md-3"><h2 class="vc-foot-h">Il progetto</h2><ul class="list-unstyled small">
-   <li><a href="{{ '/chi-siamo.html' | relative_url }}">Chi siamo</a></li><li><a href="{{ '/roadmap.html' | relative_url }}">Roadmap</a></li><li><a href="{{ '/ricerca/fonti.html' | relative_url }}">Fonti e norme</a></li><li><a href="{{ '/europa.html' | relative_url }}">In Europa</a></li><li><a href="{{ '/campagna/modello-richiesta.html' | relative_url }}">Richiesta FOIA (bozza)</a></li><li><a href="{{ '/brand/' | relative_url }}">Kit di identità</a></li></ul></div>
+   <li><a href="{{ '/chi-siamo.html' | relative_url }}">Chi siamo</a></li><li><a href="{{ '/roadmap.html' | relative_url }}">Roadmap</a></li><li><a href="{{ '/base-dati.html' | relative_url }}">Base dati</a></li><li><a href="{{ '/requisiti.html' | relative_url }}">Requisiti</a></li><li><a href="{{ '/ricerca/linee-guida-e-modelli.html' | relative_url }}">Linee guida e modelli</a></li><li><a href="{{ '/ricerca/fonti.html' | relative_url }}">Fonti e norme</a></li><li><a href="{{ '/europa.html' | relative_url }}">In Europa</a></li><li><a href="{{ '/campagna/modello-richiesta.html' | relative_url }}">Richiesta FOIA (bozza)</a></li><li><a href="{{ '/brand/' | relative_url }}">Kit di identità</a></li></ul></div>
   <div class="col-6 col-md-3"><h2 class="vc-foot-h">Partecipa</h2><ul class="list-unstyled small">
-   <li><a href="{{ '/comunita.html' | relative_url }}">Comunità</a></li><li><a href="{{ '/aderisci.html' | relative_url }}">Aderisci e sostieni</a></li><li><a href="{{ site.telegram }}">Gruppo Telegram</a></li><li><a href="{{ site.repo }}">GitHub</a></li><li><a href="{{ site.repo }}/issues">Segnala o proponi</a></li><li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></li></ul></div>
+   <li><a href="{{ '/comunita.html' | relative_url }}">Comunità</a></li><li><a href="{{ '/aderisci.html' | relative_url }}">Aderisci e sostieni</a></li><li><a href="{{ site.telegram }}">Gruppo Telegram</a></li><li><a href="{{ site.repo }}">GitHub</a></li><li><a href="{{ site.repo }}/issues">Segnala o proponi</a></li><li><a href="{{ '/crawler.html' | relative_url }}">Il nostro crawler</a></li><li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></li></ul></div>
  </div>
  <p class="small mt-4 mb-0 vc-nota">Sito in avvio (dicembre 2026). Grafica basata su <a href="https://italia.github.io/bootstrap-italia/">Bootstrap Italia</a> di Designers Italia, in copia locale. Nessun cookie, nessun tracciamento di terzi.</p>
 </div></footer>
