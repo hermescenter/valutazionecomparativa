@@ -11,7 +11,7 @@ description: "Strumenti, dati e comunità per aiutare le pubbliche amministrazio
    <p class="mt-3">Prima di comprare un software una pubblica amministrazione deve confrontare le soluzioni possibili: riuso, software libero, software proprietario (art. 68 del Codice dell'amministrazione digitale). Costruiamo strumenti, dati e una comunità per aiutarla a farlo.</p>
    <div class="d-flex flex-wrap gap-2 mt-4">
     <a class="btn btn-light" href="{{ '/roadmap.html' | relative_url }}">Guarda la roadmap</a>
-    <a class="btn btn-outline-light" href="{{ site.telegram }}" rel="noopener">Entra nel canale Telegram</a> <a class="btn btn-outline-light" href="{{ '/aderisci.html' | relative_url }}">Aderisci</a>
+    {% include telegram.html testo="Unisciti su Telegram" grande=true %} <a class="btn btn-outline-light" href="{{ '/aderisci.html' | relative_url }}">Aderisci</a>
    </div>
   </div>
   <div class="col-lg-4 text-center d-none d-lg-block"><img class="vc-hero-img" src="{{ '/brand/logo-negativo.svg' | relative_url }}" alt="" width="300" height="300"></div>
@@ -61,7 +61,7 @@ description: "Strumenti, dati e comunità per aiutare le pubbliche amministrazio
   <div class="col-lg-5"><div class="vc-cta">
    <h2 class="h4">Lavori in una PA, per un fornitore o ti interessa il tema?</h2>
    <p>Raccontaci come fate oggi la valutazione comparativa, segnalaci documenti e casi, proponi strumenti.</p>
-   <div class="d-flex flex-wrap gap-2"><a class="btn btn-light" href="{{ '/comunita.html' | relative_url }}">Partecipa</a><a class="btn btn-outline-light" href="{{ site.repo }}/issues">Apri un ticket</a></div>
+   <div class="d-flex flex-wrap gap-2">{% include telegram.html testo="Unisciti su Telegram" grande=true %}<a class="btn btn-light" href="{{ '/comunita.html' | relative_url }}">Partecipa</a><a class="btn btn-outline-light" href="{{ site.repo }}/issues">Apri un ticket</a></div>
   </div></div>
  </div></div>
 </section>

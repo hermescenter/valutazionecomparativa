@@ -39,8 +39,9 @@
 <a class="visually-hidden-focusable vc-salta" href="#contenuto">Vai al contenuto</a>
 <header class="vc-head">
  <div class="vc-slim"><div class="container d-flex justify-content-between gap-3"><a href="https://hermescenter.org/" rel="noopener">Hermes Center</a><a class="d-none d-sm-inline" href="{{ '/aderisci.html' | relative_url }}">Aderisci all'iniziativa</a>{% if site.telegram != "" %}<a href="{{ site.telegram }}" rel="noopener">Canale Telegram</a>{% else %}<a href="{{ '/comunita.html' | relative_url }}">Telegram: in arrivo</a>{% endif %}</div></div>
- <div class="container vc-brand"><a href="{{ '/' | relative_url }}" class="d-flex align-items-center gap-3 text-decoration-none">
-  <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="56" height="56"><span><span class="vc-nome">Valutazione Comparativa</span><span class="vc-motto">Strumenti per le PA: art. 68 CAD, riuso e software libero</span></span></a></div>
+ <div class="container vc-brand d-flex align-items-center justify-content-between gap-3"><a href="{{ '/' | relative_url }}" class="d-flex align-items-center gap-3 text-decoration-none">
+  <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="56" height="56"><span><span class="vc-nome">Valutazione Comparativa</span><span class="vc-motto">Strumenti per le PA: art. 68 CAD, riuso e software libero</span></span></a>
+  {% include telegram.html testo="Unisciti su Telegram" %}</div>
  <nav class="vc-nav" aria-label="Navigazione principale"><div class="container"><ul>
   {% assign voci = "Home|/,Chi siamo|/chi-siamo.html,Roadmap|/roadmap.html,Comunità|/comunita.html,Aderisci|/aderisci.html,Fonti e norme|/ricerca/fonti.html,Identità|/brand/" | split: "," %}
   {% for v in voci %}{% assign p = v | split: "|" %}<li><a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a></li>{% endfor %}
@@ -54,6 +55,7 @@
 <footer class="vc-foot"><div class="container py-4 py-lg-5">
  <div class="row g-4">
   <div class="col-md-6"><img src="{{ '/assets/logotipo-negativo.svg' | relative_url }}" alt="Valutazione Comparativa" width="300" height="55" class="mb-3 vc-logofoot">
+   <div class="mb-3">{% include telegram.html testo="Unisciti al gruppo Telegram" grande=true %}</div>
    <p class="small mb-0">Un'iniziativa aperta promossa da <a href="https://hermescenter.org/">Hermes Center</a>. Codice AGPL-3.0, contenuti e dati CC BY-SA 4.0 (<a href="{{ '/chi-siamo.html#licenze' | relative_url }}">licenze</a>).</p></div>
   <div class="col-6 col-md-3"><h2 class="vc-foot-h">Il progetto</h2><ul class="list-unstyled small">
    <li><a href="{{ '/chi-siamo.html' | relative_url }}">Chi siamo</a></li><li><a href="{{ '/roadmap.html' | relative_url }}">Roadmap</a></li><li><a href="{{ '/ricerca/fonti.html' | relative_url }}">Fonti e norme</a></li><li><a href="{{ '/campagna/modello-richiesta.html' | relative_url }}">Richiesta FOIA (bozza)</a></li><li><a href="{{ '/brand/' | relative_url }}">Kit di identità</a></li></ul></div>

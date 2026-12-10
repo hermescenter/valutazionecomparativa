@@ -7,11 +7,11 @@ description: "Come partecipare alla comunità di Valutazione Comparativa: canale
 
 Valutazione Comparativa è aperta a tutte e tutti: persone che lavorano nelle pubbliche amministrazioni (responsabili della transizione digitale, uffici acquisti, sistemi informativi), fornitori di software, comunità del software libero, ricercatori, giornalisti e cittadini.
 
-## Canale Telegram
+## Gruppo Telegram
 
-{% if site.telegram != "" %}Entra nel canale: [{{ site.telegram }}]({{ site.telegram }}){% else %}**Il canale Telegram è in preparazione.** Il link arriverà qui appena sarà aperto.{% endif %}
+{% include telegram.html testo="Unisciti al gruppo Telegram" grande=true %}
 
-Nel canale pubblichiamo le novità del progetto, la riforma del CAD, i nuovi strumenti e i dati. Un bot pubblicherà in automatico il registro delle attività.
+Nel gruppo pubblichiamo le novità del progetto, la riforma del CAD, i nuovi strumenti e i dati. Un bot pubblicherà in automatico il registro delle attività.
 
 ## Su GitHub
 

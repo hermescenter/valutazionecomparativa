@@ -9,7 +9,7 @@ description: "Organizzazioni e comunità possono aderire a Valutazione Comparati
 
 Aderire è gratuito e non vincola a nulla. Vuol dire riconoscersi nella [missione]({{ '/' | relative_url }}#missione): aiutare le PA a fare valutazioni comparative serie, nella linea del riuso e del software libero, dell'efficienza e della sovranità digitale.
 
-<p class="my-4"><a class="btn btn-primary me-2 mb-2" href="{{ site.repo }}/issues/new?template=adesione.yml">Aderisci con un modulo su GitHub</a> <a class="btn btn-outline-primary mb-2" href="{{ site.telegram }}" rel="noopener">Scrivici sul canale Telegram</a></p>
+<p class="my-4"><a class="btn btn-primary me-2 mb-2" href="{{ site.repo }}/issues/new?template=adesione.yml">Aderisci con un modulo su GitHub</a> {% include telegram.html testo="Scrivici su Telegram" grande=true %}</p>
 
 ## Cosa può fare chi aderisce
 
