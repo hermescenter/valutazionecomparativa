@@ -8,12 +8,11 @@
 - Kit di identità in `docs/brand/` (documento con `</>` e matrice comparativa). Avatar del bot inviati a Fabio.
 - Ricerca sulle fonti: `docs/ricerca/fonti.md`.
 - Ticket #1-#9 per i nove obiettivi, #10-#29 per analisi e attuazione; milestone Fase 1-5.
-- Dominio `valutazionecomparativa.it` registrato il 10/12/2026 (Associazione Hermes, scadenza 10/12/2027); record A su TopDNS; cambio dei nameserver da ParkingCrew a TopDNS da completare (il registro .it lo rifiutava subito dopo la creazione).
+- Dominio `valutazionecomparativa.it` registrato il 10/12/2026 (Associazione Hermes, scadenza 10/12/2027); nameserver TopDNS dalle 13:26, sito raggiungibile in HTTPS dalle 14:06 (certificati ZeroSSL via Caddy per il dominio, www e stats).
 - Pubblicazione sul server: GitHub Actions → ramo `sito` → `~/sito` con cron ogni 10 minuti → Caddy; GoatCounter sito 3 (`deploy/LEGGIMI.md`).
 
 ## Da fare (prossimi passi)
-0. Bot @ValutazioneComparativaBot, amministratore del gruppo Telegram (id -5540970411); token in `~valutazionecomparativa/.config/valutazionecomparativa/telegram.env` (600). Messaggio di benvenuto pubblicato e fissato il 10/12/2026 (id 2) con i link di GitHub Pages: quando il dominio funziona, `python3 strumenti/telegram_fissa.py comunicazione/telegram-messaggio-fissato.html --modifica 2`.
-1. Completare il cambio dei nameserver (`/Domain/Update` con `Ns_list` TopDNS) e verificare HTTPS su valutazionecomparativa.it.
+0. Bot @ValutazioneComparativaBot, amministratore del gruppo Telegram (id -5540970411); token in `~valutazionecomparativa/.config/valutazionecomparativa/telegram.env` (600). Messaggio di benvenuto fissato (id 2), aggiornato il 10/12/2026 alle 14:08 con i soli link del dominio e il link al gruppo; per cambiarlo: modificare `comunicazione/telegram-messaggio-fissato.html` e `python3 strumenti/telegram_fissa.py comunicazione/telegram-messaggio-fissato.html --modifica 2`.
 2. Modello di richiesta FOIA (#4, D-12…D-17): bozza 0.2 in `docs/campagna/modello-richiesta.md` (2 CIG, allegato informativo, tono collaborativo); revisione legale #20, selezione dei CIG #19, campagna in ACO #21. **Invii solo dopo il decreto definitivo.** Chiarire «CADA» (A-10).
 2-bis. Stakeholder engagement (#9-#13): mappa, invito ad AgID (bozza in `comunicazione/`), campagna di adesione.
 3. Bot Telegram (#6): Fabio lo crea; token in un file sul server; registro attività.
