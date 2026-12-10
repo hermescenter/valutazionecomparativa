@@ -28,10 +28,10 @@ Ogni voce: data, chi decide, cosa, perché. Una **proposta** resta tale finché 
 | D-20 | 10/12/2026 | Fabio | La revisione legale del modello di richiesta FOIA la fa **Fabio**. | Risposta all'A-08 (ticket #20). |
 | D-21 | 10/12/2026 | Fabio | Il sito spiega che anche in Europa esiste la valutazione preliminare del software (*pre-market evaluation*) e rimanda all'analisi giuridica comparata di Open Source First (https://hermescenter.github.io/opensource1st). | Richiesta di Fabio: nuova pagina `europa.html`, link in menu, home e piè di pagina. |
 | D-22 | 10/12/2026 | Fabio | La roadmap del sito segna le attività fatte, in corso e da fare. | Richiesta di Fabio; si aggiorna con ogni avanzamento (AGENTS.md § 2). |
+| D-23 | 10/12/2026 | ricerca | CADA: nessuna pronuncia sulla preferenza per il software libero (relazioni 2009-2022, plenum 2010-2023); nell'allegato della richiesta si citano i suoi pareri sull'accesso ad algoritmi e codici sorgente. | Domanda di Fabio; modello di richiesta 0.3. |
 
 ## Aperte (proposte in attesa di Fabio)
 
 | id | domanda | proposta |
 |---|---|---|
 | A-09 | Ambito della campagna (#4). | Pilota di 50 enti, poi tutti; CIG degli ultimi 3 anni. |
-| A-10 | «CADA» come riferimento sulla preferenza per il software libero: quale organo o quali pronunce? La Commissione per l'accesso ai documenti non si occupa di software libero. | Chiarimento di Fabio; nel frattempo la bozza 0.2 non la cita. |
