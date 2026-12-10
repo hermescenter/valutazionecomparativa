@@ -24,11 +24,12 @@ Ogni voce: data, chi decide, cosa, perché. Una **proposta** resta tale finché 
 | D-16 | 10/12/2026 | Fabio | Si può chiedere all'ente se la valutazione non è stata fatta, **mai con tono inquisitorio**, sempre collaborativo e rivolto alla conformità futura. | Risposta alla domanda 3 della bozza 0.1. |
 | D-17 | 10/12/2026 | Fabio | **Gli invii FOIA partono solo dopo che il decreto di riordino del CAD è definitivo e approvato.** | Si citano norme in vigore, non uno schema. |
 | D-18 | 10/12/2026 | Fabio | Nuovo obiettivo 9: **coinvolgimento degli stakeholder** per massimizzare le organizzazioni partecipanti, compreso l'**invito ad AgID** a contribuire e collaborare; ticket di analisi e attuazione per tutta la roadmap (#9-#29, milestone per fase). | Richiesta di Fabio. |
+| D-19 | 10/12/2026 | Fabio | L'invito ad AgID lo firma **Fabio Pietrosanti per Hermes Center, a nome del progetto**. | Risposta alle domande del ticket #11. Bozza in `comunicazione/invito-agid.md`; invio solo con l'ok di Fabio. |
+| D-20 | 10/12/2026 | Fabio | La revisione legale del modello di richiesta FOIA la fa **Fabio**. | Risposta all'A-08 (ticket #20). |
 
 ## Aperte (proposte in attesa di Fabio)
 
 | id | domanda | proposta |
 |---|---|---|
-| A-08 | Revisione legale del modello di richiesta FOIA (bozza 0.1). | Chi la fa? Stessa revisione legale di Accesso Civico Online? |
 | A-09 | Ambito della campagna (#4). | Pilota di 50 enti, poi tutti; CIG degli ultimi 3 anni. |
 | A-10 | «CADA» come riferimento sulla preferenza per il software libero: quale organo o quali pronunce? La Commissione per l'accesso ai documenti non si occupa di software libero. | Chiarimento di Fabio; nel frattempo la bozza 0.2 non la cita. |
