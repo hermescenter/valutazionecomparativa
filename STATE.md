@@ -13,7 +13,7 @@
 
 ## Da fare (prossimi passi)
 0. Bot @ValutazioneComparativaBot, amministratore del gruppo Telegram (id -5540970411); token in `~valutazionecomparativa/.config/valutazionecomparativa/telegram.env` (600). Messaggio di benvenuto fissato (id 2), aggiornato il 10/12/2026 alle 14:08 con i soli link del dominio e il link al gruppo; per cambiarlo: modificare `comunicazione/telegram-messaggio-fissato.html` e `python3 strumenti/telegram_fissa.py comunicazione/telegram-messaggio-fissato.html --modifica 2`.
-2. Modello di richiesta FOIA (#4, D-12…D-17): bozza 0.2 in `docs/campagna/modello-richiesta.md` (2 CIG, allegato informativo, tono collaborativo); revisione legale #20, selezione dei CIG #19, campagna in ACO #21. **Invii solo dopo il decreto definitivo.** Chiarire «CADA» (A-10).
+2. Modello di richiesta FOIA (#4, D-12…D-17): bozza 0.4 in `docs/campagna/modello-richiesta.md` (2 CIG, allegato informativo, tono collaborativo); revisione legale #20, selezione dei CIG #19, campagna in ACO #21. **Invii solo dopo il decreto definitivo.**
 2-bis. Stakeholder engagement (#9-#13): mappa, invito ad AgID (bozza in `comunicazione/`), campagna di adesione.
 3. Bot Telegram (#6): Fabio lo crea; token in un file sul server; registro attività.
 4. Schema della base dati (#2) e prototipo di raccolta sul crawler di Transparency Monitor (#3).

@@ -17,7 +17,7 @@ Ogni voce: data, chi decide, cosa, perché. Una **proposta** resta tale finché 
 | D-09 | 10/12/2026 | Fabio | Invito **esplicito** a organizzazioni e comunità ad aderire ed essere indicate come sostenitrici: pagina `aderisci.html`, modulo GitHub `adesione.yml`, richiamo in home e nel menu. | Risposta all'A-03. |
 | D-10 | 10/12/2026 | Fabio | Canale Telegram: https://t.me/+4slA7abPfck2ZDE0. Il bot lo crea Fabio con gli avatar del kit. | Risposta all'A-04. |
 | D-11 | 10/12/2026 | Fabio | Ok a blocco Caddy, aggiornamento automatico del sito e sito GoatCounter dedicato. | Risposta ad A-05 e A-06. |
-| D-12 | 10/12/2026 | Fabio | La richiesta FOIA **porta con sé** la spiegazione delle novità del CAD, dell'orientamento giurisprudenziale (CAD e CADA) e degli scopi del progetto. Non è più una richiesta «pulita» con un solo link. | Risposta all'A-07, che sostituisce la proposta. Bozza in `docs/campagna/modello-richiesta.md`, da sottoporre a revisione legale. |
+| D-12 | 10/12/2026 | Fabio | La richiesta FOIA **porta con sé** la spiegazione delle novità del CAD, dell'orientamento giurisprudenziale e degli scopi del progetto. Non è più una richiesta «pulita» con un solo link. | Risposta all'A-07, che sostituisce la proposta. Bozza in `docs/campagna/modello-richiesta.md`, da sottoporre a revisione legale. |
 | D-13 | 10/12/2026 | Fabio | `BRIEF.md` esce dal repository pubblico (resta solo in locale, in `.gitignore`). | Contiene percorsi e nomi utente del server. |
 | D-14 | 10/12/2026 | Fabio | Richiesta FOIA solo per CIG, **2 CIG per richiesta** (uno con fornitore Microsoft, Google o Amazon, uno per un software gestionale). | Risposta alle domande della bozza 0.1; oggetto chiuso, niente richieste esplorative. |
 | D-15 | 10/12/2026 | Fabio | Contenuti informativi (novità del CAD, giurisprudenza sulla preferenza per il software libero, scopi) **sia nel corpo sia in allegato**. | Risposta alla domanda 1 della bozza 0.1. |
@@ -28,7 +28,7 @@ Ogni voce: data, chi decide, cosa, perché. Una **proposta** resta tale finché 
 | D-20 | 10/12/2026 | Fabio | La revisione legale del modello di richiesta FOIA la fa **Fabio**. | Risposta all'A-08 (ticket #20). |
 | D-21 | 10/12/2026 | Fabio | Il sito spiega che anche in Europa esiste la valutazione preliminare del software (*pre-market evaluation*) e rimanda all'analisi giuridica comparata di Open Source First (https://hermescenter.github.io/opensource1st). | Richiesta di Fabio: nuova pagina `europa.html`, link in menu, home e piè di pagina. |
 | D-22 | 10/12/2026 | Fabio | La roadmap del sito segna le attività fatte, in corso e da fare. | Richiesta di Fabio; si aggiorna con ogni avanzamento (AGENTS.md § 2). |
-| D-23 | 10/12/2026 | ricerca | CADA: nessuna pronuncia sulla preferenza per il software libero (relazioni 2009-2022, plenum 2010-2023); nell'allegato della richiesta si citano i suoi pareri sull'accesso ad algoritmi e codici sorgente. | Domanda di Fabio; modello di richiesta 0.3. |
+| D-23 | 10/12/2026 | Fabio | La giurisprudenza citata nella richiesta FOIA e nell'allegato riguarda solo CAD, accesso civico e contratti pubblici; nessun altro riferimento. | Modello di richiesta 0.4. |
 
 ## Aperte (proposte in attesa di Fabio)
 
