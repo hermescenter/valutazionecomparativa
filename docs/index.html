@@ -1,0 +1,74 @@
+---
+title: Valutazione Comparativa
+description: "Strumenti, dati e comunità per aiutare le pubbliche amministrazioni a fare la valutazione comparativa del software prevista dall'art. 68 del CAD: riuso e software libero, efficienza e sovranità digitale."
+---
+{% assign icone = '/assets/vendor/bootstrap-italia/svg/sprites.svg' | relative_url %}
+<section class="vc-hero">
+ <div class="container"><div class="row align-items-center g-4">
+  <div class="col-lg-8">
+   <span class="vc-kicker">Iniziativa aperta · in avvio, dicembre 2026</span>
+   <h1>La valutazione tecnica del software negli acquisti pubblici, fatta bene e alla luce del sole</h1>
+   <p class="mt-3">Prima di comprare un software una pubblica amministrazione deve confrontare le soluzioni possibili: riuso, software libero, software proprietario (art. 68 del Codice dell'amministrazione digitale). Costruiamo strumenti, dati e una comunità per aiutarla a farlo.</p>
+   <div class="d-flex flex-wrap gap-2 mt-4">
+    <a class="btn btn-light" href="{{ '/roadmap.html' | relative_url }}">Guarda la roadmap</a>
+    <a class="btn btn-outline-light" href="{{ '/comunita.html' | relative_url }}">Entra nella comunità</a>
+   </div>
+  </div>
+  <div class="col-lg-4 text-center d-none d-lg-block"><img class="vc-hero-img" src="{{ '/brand/logo-negativo.svg' | relative_url }}" alt="" width="300" height="300"></div>
+ </div></div>
+</section>
+
+<section class="vc-sezione" aria-labelledby="missione">
+ <div class="container"><div class="row justify-content-center"><div class="col-lg-10">
+  <h2 id="missione" class="mb-4">La nostra missione</h2>
+  <p class="vc-missione">Fornire alle pubbliche amministrazioni gli strumenti utili a fare le valutazioni comparative, nella linea strategica di <strong>uso e riuso del software libero</strong>, dell'<strong>efficienza operativa ed economica</strong> e del <strong>miglioramento della sovranità digitale</strong>: fornendo strumenti, monitorando e misurando, creando e condividendo conoscenza.</p>
+ </div></div></div>
+</section>
+
+<section class="vc-sezione vc-grigio" aria-labelledby="come">
+ <div class="container">
+  <h2 id="come" class="mb-2">Come lo facciamo</h2>
+  <p class="vc-lead mb-4">Quattro linee di lavoro, tutte aperte: codice, dati e metodo sono pubblici.</p>
+  <div class="row g-4">
+   <div class="col-sm-6 col-lg-3"><div class="vc-card vc-pilastro"><div class="vc-icona"><svg aria-hidden="true"><use href="{{ icone }}#it-tool"></use></svg></div><h3>Fornire strumenti</h3><p>Una procedura guidata per scrivere la valutazione comparativa, con le alternative open source per ogni tipo di soluzione, e istruzioni per assistenti AI (LLM).</p></div></div>
+   <div class="col-sm-6 col-lg-3"><div class="vc-card vc-pilastro"><div class="vc-icona"><svg aria-hidden="true"><use href="{{ icone }}#it-chart-line"></use></svg></div><h3>Monitorare e misurare</h3><p>Raccogliamo le valutazioni comparative pubblicate dagli enti e misuriamo quante ce ne sono e come sono fatte, prima e dopo la riforma del CAD.</p></div></div>
+   <div class="col-sm-6 col-lg-3"><div class="vc-card vc-pilastro"><div class="vc-icona"><svg aria-hidden="true"><use href="{{ icone }}#it-files"></use></svg></div><h3>Creare conoscenza</h3><p>Una base dati aperta dei documenti, con norme, linee guida AgID e giurisprudenza sempre citate con la fonte.</p></div></div>
+   <div class="col-sm-6 col-lg-3"><div class="vc-card vc-pilastro"><div class="vc-icona"><svg aria-hidden="true"><use href="{{ icone }}#it-open-source"></use></svg></div><h3>Condividere</h3><p>Una comunità aperta di persone delle PA, dei fornitori e della società civile, con un canale Telegram e il registro pubblico di tutte le attività.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="vc-sezione" aria-labelledby="obiettivi">
+ <div class="container">
+  <h2 id="obiettivi" class="mb-2">Gli otto obiettivi</h2>
+  <p class="vc-lead mb-4">Ogni obiettivo ha un ticket pubblico su GitHub. Fasi e date sono nella <a href="{{ '/roadmap.html' | relative_url }}">roadmap</a>.</p>
+  <div class="row g-4">
+   {% for o in site.data.obiettivi %}
+   <div class="col-md-6 col-lg-3"><div class="vc-card"><span class="vc-num" aria-hidden="true">{{ o.n }}</span><h3>{{ o.titolo }}</h3><p class="small">{{ o.breve }}</p><span class="vc-stato {{ o.classe }}">{{ o.stato }}</span></div></div>
+   {% endfor %}
+  </div>
+ </div>
+</section>
+
+<section class="vc-sezione vc-azzurro" aria-labelledby="perche">
+ <div class="container"><div class="row g-4 align-items-center">
+  <div class="col-lg-7">
+   <h2 id="perche">Perché adesso</h2>
+   <p>L'art. 68 del CAD chiede da anni alle PA di confrontare le soluzioni prima di acquistare software. Le <a href="https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/">Linee guida AgID</a> (determinazione 115/2019) dicono come. Oggi però nessuna norma obbliga a pubblicare la valutazione, e così è difficile sapere se viene fatta.</p>
+   <p>Lo schema di riordino del CAD (<a href="https://www.camera.it/leg19/682?atto=476&amp;tipoAtto=atto&amp;idLegislatura=19&amp;tab=">Atto del Governo n. 476</a>, trasmesso alla Camera il 27/11/2026) prevede che la valutazione comparativa sia <strong>redatta secondo un modello standard AgID e pubblicata in Amministrazione trasparente</strong>. Il parere delle Commissioni è atteso entro l'11/1/2027. Ci prepariamo per misurare il prima e il dopo.</p>
+   <p class="small mb-0">Fonti e dettagli: <a href="{{ '/ricerca/fonti.html' | relative_url }}">Fonti e quadro normativo</a>. Il testo definitivo del decreto è ancora da verificare.</p>
+  </div>
+  <div class="col-lg-5"><div class="vc-cta">
+   <h2 class="h4">Lavori in una PA, per un fornitore o ti interessa il tema?</h2>
+   <p>Raccontaci come fate oggi la valutazione comparativa, segnalaci documenti e casi, proponi strumenti.</p>
+   <div class="d-flex flex-wrap gap-2"><a class="btn btn-light" href="{{ '/comunita.html' | relative_url }}">Partecipa</a><a class="btn btn-outline-light" href="{{ site.repo }}/issues">Apri un ticket</a></div>
+  </div></div>
+ </div></div>
+</section>
+
+<section class="vc-sezione" aria-labelledby="chi">
+ <div class="container">
+  <h2 id="chi" class="mb-3">Chi lo sostiene</h2>
+  <p>L'iniziativa è promossa da <a href="https://hermescenter.org/">Hermes Center</a>. Riusa strumenti già costruiti in altri progetti aperti: <a href="https://github.com/hermescenter/accessociviconline">Accesso Civico Online</a> per le richieste FOIA e l'Osservatorio sulla spesa ICT delle PA per i dati di spesa. <a href="{{ '/chi-siamo.html' | relative_url }}">Chi siamo e come aderire</a>.</p>
+ </div>
+</section>

@@ -1,0 +1,61 @@
+/* Valutazione Comparativa: stile del sito sopra Bootstrap Italia 2.8.8 (copia locale) */
+@font-face{font-family:"Titillium Web";font-style:normal;font-weight:300;font-display:swap;src:url(vendor/bootstrap-italia/fonts/titillium-web-v10-latin-ext_latin-300.woff2) format("woff2")}
+@font-face{font-family:"Titillium Web";font-style:normal;font-weight:400;font-display:swap;src:url(vendor/bootstrap-italia/fonts/titillium-web-v10-latin-ext_latin-regular.woff2) format("woff2")}
+@font-face{font-family:"Titillium Web";font-style:normal;font-weight:600;font-display:swap;src:url(vendor/bootstrap-italia/fonts/titillium-web-v10-latin-ext_latin-600.woff2) format("woff2")}
+@font-face{font-family:"Titillium Web";font-style:normal;font-weight:700;font-display:swap;src:url(vendor/bootstrap-italia/fonts/titillium-web-v10-latin-ext_latin-700.woff2) format("woff2")}
+:root{--vc:#0066CC;--vc-scuro:#004d99;--vc-notte:#17324d;--vc-chiaro:#e6f0fa;--vc-verde:#008055;--vc-grigio:#5c6f82}
+body{font-family:"Titillium Web",system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff;color:#1a1a1a}
+.vc-salta{position:absolute;left:.5rem;top:.5rem;z-index:10;background:#fff;padding:.5rem 1rem}
+.vc-slim{background:var(--vc-notte);color:#fff;font-size:.85rem;padding:.4rem 0}.vc-slim a{color:#fff}
+.vc-brand{padding:1rem .75rem}.vc-brand img{flex:none}
+.vc-nome{display:block;font-weight:700;font-size:1.4rem;color:var(--vc-notte);line-height:1.1}
+.vc-motto{display:block;font-size:.95rem;color:var(--vc-grigio)}
+.vc-nav{background:var(--vc)}.vc-nav ul{display:flex;gap:.25rem;margin:0;padding:.4rem 0;list-style:none;overflow-x:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.5) transparent}
+@media (min-width:992px){.vc-nav ul{flex-wrap:wrap;overflow:visible}}
+@media (max-width:991.98px){.vc-nav{position:relative}.vc-nav::after{content:"";position:absolute;top:0;right:0;bottom:0;width:2rem;background:linear-gradient(90deg,transparent,var(--vc));pointer-events:none}}
+.vc-nav a{display:block;white-space:nowrap;color:#fff;text-decoration:none;padding:.45rem .75rem;border-radius:4px;font-weight:600;font-size:1rem}
+.vc-nav a:hover,.vc-nav a[aria-current]{background:rgba(255,255,255,.18)}
+.vc-nav a:focus-visible,.vc-slim a:focus-visible,.vc-foot a:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+/* hero */
+.vc-hero{background:linear-gradient(135deg,var(--vc) 0%,var(--vc-scuro) 100%);color:#fff;padding:2.5rem 0 3rem;position:relative;overflow:hidden}
+.vc-hero h1{color:#fff;font-size:2.1rem;font-weight:700;line-height:1.15}.vc-hero p{font-size:1.2rem;color:var(--vc-chiaro)}
+.vc-hero .vc-kicker{display:inline-block;background:rgba(255,255,255,.15);border-radius:99px;padding:.2rem .8rem;font-size:.9rem;font-weight:600;margin-bottom:1rem;color:#fff}
+.vc-hero .btn{padding:.65rem 1.2rem;font-weight:700}
+.vc-hero .btn-light{color:var(--vc)}
+.vc-hero .btn-outline-light{border:2px solid #fff;color:#fff;box-shadow:none}.vc-hero .btn-outline-light:hover{background:#fff;color:var(--vc)}
+.vc-hero-img{width:100%;max-width:300px;filter:drop-shadow(0 12px 30px rgba(0,0,0,.25))}
+@media(min-width:992px){.vc-hero{padding:4.5rem 0 5rem}.vc-hero h1{font-size:3rem}}
+/* sezioni e schede */
+.vc-sezione{padding:3rem 0}.vc-grigio{background:#f5f7fa}.vc-azzurro{background:var(--vc-chiaro)}
+.vc-sezione h2{color:var(--vc-notte);font-size:1.75rem;font-weight:700}
+.vc-lead{font-size:1.2rem;color:#33475b}
+.vc-missione{border-left:6px solid var(--vc-verde);background:#fff;padding:1.5rem 1.5rem 1.5rem 1.75rem;font-size:1.3rem;line-height:1.5;color:var(--vc-notte);border-radius:0 8px 8px 0;box-shadow:0 2px 12px rgba(23,50,77,.08)}
+.vc-card{border:1px solid #dfe5eb;border-radius:10px;padding:1.4rem;height:100%;background:#fff;transition:box-shadow .2s}
+.vc-card:hover{box-shadow:0 6px 20px rgba(23,50,77,.10)}
+.vc-card h3{font-size:1.15rem;color:var(--vc-notte);font-weight:700}
+.vc-card p{margin-bottom:.4rem}
+.vc-num{display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--vc);color:#fff;font-weight:700;margin-bottom:.7rem}
+.vc-icona{width:48px;height:48px;border-radius:10px;background:var(--vc-chiaro);display:flex;align-items:center;justify-content:center;margin-bottom:.8rem}
+.vc-icona svg{width:28px;height:28px;fill:var(--vc)}
+.vc-pilastro h3{font-size:1.2rem}
+.vc-stato{display:inline-block;border-radius:4px;padding:.15rem .55rem;font-size:.8rem;font-weight:700;letter-spacing:.02em}
+.vc-stato.avvio{background:#fff3cd;color:#664d03}.vc-stato.fatto{background:#d1f0e2;color:#00513a}.vc-stato.dopo{background:#e9ecef;color:#33475b}
+.vc-cta{background:var(--vc-notte);color:#fff;border-radius:12px;padding:2rem}.vc-cta h2{color:#fff}.vc-cta p{color:#dbe4ee}
+.vc-cta .btn-light{color:var(--vc-notte);font-weight:700}
+/* testi */
+.vc-testo h1{color:var(--vc-notte);font-size:2rem;font-weight:700}.vc-testo h2{font-size:1.45rem;margin-top:2.2rem;color:var(--vc-notte)}.vc-testo h3{font-size:1.2rem;margin-top:1.5rem}
+.vc-testo table{display:block;overflow-x:auto;width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+.vc-testo th,.vc-testo td{border-bottom:1px solid #dfe5eb;padding:.5rem .65rem;vertical-align:top}.vc-testo th{background:#f5f7fa;text-align:left}
+.vc-testo blockquote{border-left:4px solid var(--vc);background:var(--vc-chiaro);padding:.75rem 1rem;margin:1rem 0}
+.vc-testo pre{background:var(--vc-notte);color:#fff;padding:1rem;border-radius:6px;overflow-x:auto}
+.vc-testo code{color:#a3004c}.vc-testo pre code{color:inherit}
+.vc-testo img{max-width:100%;height:auto}
+/* roadmap */
+.vc-fase{border-left:4px solid var(--vc);padding:.2rem 0 .2rem 1.2rem;margin:1.6rem 0}
+.vc-fase h2{margin-top:0}.vc-fase .vc-quando{color:var(--vc-grigio);font-weight:600}
+/* piè di pagina */
+.vc-foot{background:var(--vc-notte);color:#fff}.vc-foot a{color:#fff}
+.vc-foot-h{font-size:1rem;color:#fff;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.8rem}
+.vc-foot li{margin-bottom:.35rem}.vc-logofoot{max-width:100%;height:auto}
+.vc-nota{color:#c5d3e0;border-top:1px solid rgba(255,255,255,.15);padding-top:1rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

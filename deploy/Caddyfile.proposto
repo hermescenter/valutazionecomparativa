@@ -1,0 +1,28 @@
+# PROPOSTA, NON APPLICATA (10/12/2026): da aggiungere a /etc/caddy/Caddyfile solo dopo l'ok di Fabio
+# e dopo la registrazione del dominio e i record DNS A/AAAA verso questo server.
+# Il sito è generato da GitHub Pages/Jekyll; sul server si serve la cartella costruita da deploy/aggiorna.sh.
+
+valutazionecomparativa.it {
+    encode zstd gzip
+    root * /home/valutazionecomparativa/sito
+    file_server
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options nosniff
+        Referrer-Policy strict-origin-when-cross-origin
+    }
+    handle_errors {
+        rewrite * /404.html
+        file_server
+    }
+}
+
+www.valutazionecomparativa.it {
+    redir https://valutazionecomparativa.it{uri} permanent
+}
+
+# Statistiche: stessa istanza GoatCounter di stats.mxmap.it (127.0.0.1:8099), nuovo sito collegato
+stats.valutazionecomparativa.it {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:8099
+}

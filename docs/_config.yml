@@ -1,0 +1,16 @@
+title: Valutazione Comparativa
+description: "Strumenti, dati e comunità per aiutare le pubbliche amministrazioni a fare la valutazione comparativa del software (art. 68 del CAD): riuso e software libero, efficienza e sovranità digitale."
+url: https://hermescenter.github.io
+baseurl: /valutazionecomparativa
+lang: it_IT
+# Link del canale Telegram: vuoto finché Fabio non crea il canale (il sito mostra «in arrivo»)
+telegram: ""
+repo: https://github.com/hermescenter/valutazionecomparativa
+# Statistiche self-hosted GoatCounter: vuoto finché non c'è il sito su stats.mxmap.it (decisione di Fabio)
+goatcounter: ""
+plugins:
+  - jekyll-sitemap
+exclude: [brand/genera.py, README.md]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}

@@ -1,0 +1,47 @@
+# AGENTS.md — regole per chi lavora su questo repository (persone e agenti AI)
+
+Vale per qualunque agente (Claude Code, Codex, Cursor, Copilot, Gemini…) e per le persone. `CLAUDE.md` rimanda qui: se una regola cambia, si cambia **qui** e si annota il perché in `DECISIONI.md`.
+
+## 1. Prima di iniziare
+
+1. Leggi `STATE.md` (punto di ripresa) e `DECISIONI.md` (decisioni prese e aperte).
+2. Guarda le [issue aperte](https://github.com/hermescenter/valutazionecomparativa/issues): ogni lavoro è legato a un'issue (`#n` nei commit).
+3. Un altro agente può lavorare in parallelo: `git pull --rebase` prima di ogni push e committa **solo i file che hai toccato** (niente `git add -A`).
+
+## 2. Repository e sito sempre allineati
+
+Ogni modifica di comportamento, di stato o di decisione aggiorna, **nello stesso commit**:
+
+1. `STATE.md` (cosa è fatto, cosa manca, prossimo passo);
+2. `DECISIONI.md` se è una decisione (data, chi, perché); una proposta resta **proposta** finché Fabio non decide;
+3. le pagine del sito toccate: `docs/index.html`, `docs/roadmap.md`, `docs/_data/obiettivi.yml` (stato degli obiettivi), `docs/chi-siamo.md`, `docs/comunita.md`, navigazione in `docs/_layouts/default.html`;
+4. `docs/llms.txt`: ogni pagina nuova del sito va in llms.txt.
+
+**Niente push con il sito disallineato:** prima di ogni push `python3 strumenti/controlla_sito.py` deve dire «tutto allineato».
+
+## 3. Fonti e lingua
+
+- Italiano semplice, frasi brevi. Numeri e stati sempre **con la data**.
+- Ogni affermazione su norme, giurisprudenza, dati o enti ha un link a una **fonte primaria** (Normattiva, Gazzetta Ufficiale, AgID, Docs Italia, Developers Italia, giustizia-amministrativa.it, Camera/Senato, EUR-Lex). Se non è verificata si scrive **[da verificare]**.
+- La ricerca normativa sta in `docs/ricerca/fonti.md`: aggiornala quando cambia l'iter della riforma del CAD (Atto del Governo n. 476).
+
+## 4. Sito
+
+- Jekyll su GitHub Pages dalla cartella `docs/` del ramo `main`.
+- **Bootstrap Italia in copia locale** (`docs/assets/vendor/bootstrap-italia/`, con `SHA256SUMS`), **mai da CDN**: il 10/12/2026 dal CDN il layout saltava. Niente risorse di terze parti (font, script, immagini) caricate da altri domini.
+- Accessibilità: contrasto AA, link «Vai al contenuto», intestazioni in ordine, testo alternativo, funziona da mobile.
+- SEO: titolo e `description` in ogni pagina, Open Graph, JSON-LD nel layout, `sitemap.xml` (plugin), `robots.txt`, `llms.txt`.
+- Il kit di identità si modifica solo in `docs/brand/genera.py` e si rigenera con `python3 docs/brand/genera.py`.
+
+## 5. Server, enti e comunicazioni
+
+- Il server è condiviso: regole in `/home/ubuntu/.claude/CLAUDE.md`. Processi, cron e servizi del progetto girano come utente `valutazionecomparativa` (`sudo -u valutazionecomparativa -H bash -lc '…'`).
+- **Non toccare il Caddy di produzione né creare cron** senza l'ok esplicito di Fabio: si prepara la configurazione in `deploy/` e si chiede.
+- **Nessuna comunicazione verso enti o terzi** (PEC, email, post, campagne FOIA, PR su repository altrui) senza approvazione di Fabio. Le campagne FOIA passano da Accesso Civico Online e dalle sue regole (revisione legale del testo, prova a secco, approvazione umana).
+- Dati di altri progetti (spesa ICT dell'Osservatorio, IndicePA arricchito di Transparency Monitor, Accesso Civico Online): si leggono e si riusano, non si correggono qui; un errore si segnala al progetto che lo produce.
+
+## 6. Commit
+
+- Messaggi **in italiano**, piccoli e frequenti, con il riferimento all'issue (`#n`) quando c'è.
+- Un commit contiene il codice **e** la documentazione allineata (§ 2).
+- I file temporanei vanno in `lavoro/` (ignorata da git), mai in `/tmp`.
