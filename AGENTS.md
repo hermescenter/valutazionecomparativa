@@ -14,7 +14,7 @@ Ogni modifica di comportamento, di stato o di decisione aggiorna, **nello stesso
 
 1. `STATE.md` (cosa è fatto, cosa manca, prossimo passo);
 2. `DECISIONI.md` se è una decisione (data, chi, perché); una proposta resta **proposta** finché Fabio non decide;
-3. le pagine del sito toccate: `docs/index.html`, `docs/roadmap.md`, `docs/_data/obiettivi.yml` (stato degli obiettivi), `docs/chi-siamo.md`, `docs/comunita.md`, navigazione in `docs/_layouts/default.html`;
+3. le pagine del sito toccate: `docs/index.html`, `docs/roadmap.md` (**segna le voci fatte `{:.fatto}`, in corso `{:.corso}`, da fare `{:.da}`**), `docs/_data/obiettivi.yml` (stato degli obiettivi), `docs/europa.md`, `docs/chi-siamo.md`, `docs/comunita.md`, navigazione in `docs/_layouts/default.html`;
 4. `docs/llms.txt`: ogni pagina nuova del sito va in llms.txt.
 
 **Niente push con il sito disallineato:** prima di ogni push `python3 strumenti/controlla_sito.py` deve dire «tutto allineato».

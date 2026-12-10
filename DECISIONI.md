@@ -26,6 +26,8 @@ Ogni voce: data, chi decide, cosa, perché. Una **proposta** resta tale finché 
 | D-18 | 10/12/2026 | Fabio | Nuovo obiettivo 9: **coinvolgimento degli stakeholder** per massimizzare le organizzazioni partecipanti, compreso l'**invito ad AgID** a contribuire e collaborare; ticket di analisi e attuazione per tutta la roadmap (#9-#29, milestone per fase). | Richiesta di Fabio. |
 | D-19 | 10/12/2026 | Fabio | L'invito ad AgID lo firma **Fabio Pietrosanti per Hermes Center, a nome del progetto**. | Risposta alle domande del ticket #11. Bozza in `comunicazione/invito-agid.md`; invio solo con l'ok di Fabio. |
 | D-20 | 10/12/2026 | Fabio | La revisione legale del modello di richiesta FOIA la fa **Fabio**. | Risposta all'A-08 (ticket #20). |
+| D-21 | 10/12/2026 | Fabio | Il sito spiega che anche in Europa esiste la valutazione preliminare del software (*pre-market evaluation*) e rimanda all'analisi giuridica comparata di Open Source First (https://hermescenter.github.io/opensource1st). | Richiesta di Fabio: nuova pagina `europa.html`, link in menu, home e piè di pagina. |
+| D-22 | 10/12/2026 | Fabio | La roadmap del sito segna le attività fatte, in corso e da fare. | Richiesta di Fabio; si aggiorna con ogni avanzamento (AGENTS.md § 2). |
 
 ## Aperte (proposte in attesa di Fabio)
 

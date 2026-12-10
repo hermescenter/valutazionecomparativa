@@ -65,3 +65,12 @@ body{font-family:"Titillium Web",system-ui,-apple-system,"Segoe UI",sans-serif;b
 .vc-tg:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
 .vc-tg-grande{font-size:1.05rem;padding:.65rem 1.2rem;margin-bottom:.5rem}
 @media (max-width:575.98px){.vc-brand .vc-tg span{display:none}.vc-brand .vc-tg{padding:.55rem}.vc-brand .vc-tg svg{width:22px;height:22px}}
+/* roadmap: voci fatte, in corso, da fare */
+.vc-fase ul{list-style:none;padding-left:0}.vc-fase ul ul{padding-left:1.6rem;margin-top:.3rem}
+.vc-fase li{position:relative;padding-left:1.9rem;margin-bottom:.45rem}
+.vc-fase li::before,.vc-voce::before{content:"";position:absolute;left:0;top:.2rem;width:1.15rem;height:1.15rem;border:2px solid #b4c0cc;border-radius:4px;background:#fff}
+.vc-fase li.fatto::before,.vc-voce.fatto::before{content:"✓";border-color:var(--vc-verde);background:var(--vc-verde);color:#fff;font-weight:700;font-size:.8rem;line-height:.95rem;text-align:center}
+.vc-fase li.corso::before,.vc-voce.corso::before{border-color:#c98a00;background:linear-gradient(90deg,#ffd166 50%,#fff 50%)}
+.vc-fase li.fatto{color:#33475b}
+.vc-legenda{font-size:.9rem;color:var(--vc-grigio)}.vc-voce{position:relative;padding-left:1.6rem;margin-right:1rem;display:inline-block}
+.vc-voce::before{top:.05rem}
