@@ -8,10 +8,10 @@
 - Kit di identità in `docs/brand/` (generato da `genera.py`): logo con documento, `</>` e matrice comparativa (seconda versione dopo il commento di Fabio sulla bilancia).
 - Ricerca sulle fonti: `docs/ricerca/fonti.md` (art. 68-70 CAD, Linee guida AgID 2019, Developers Italia e API, pubblicazione, giurisprudenza, riforma CAD AG 476).
 - Ticket #1-#8 per gli otto obiettivi, con le domande aperte.
-- Dominio `valutazionecomparativa.it`: libero al 10/12/2026, prezzo controllato via Internet.bs; **non registrato** (attende A-01).
+- Dominio `valutazionecomparativa.it`: libero al 10/12/2026, 5,99 € per 1 anno via Internet.bs; da intestare all'Associazione Hermes (D-06); **non registrato**: servono la conferma del codice fiscale e l'ok sull'importo (A-01).
 
 ## Da fare (prossimi passi)
-1. Ok di Fabio su A-01 → registrare il dominio (`python3 ~/domains.py register valutazionecomparativa.it 1 --yes`, con i contatti scelti) e configurare il DNS.
+1. Ok di Fabio su A-01 → registrare il dominio con i contatti dell'Associazione Hermes (`~/domains.py` clona solo i contatti da un altro dominio: per Hermes serve una chiamata `/Domain/Create` con i contatti espliciti, come `~/domains-work/reg_eu.py`), poi `python3 ~/domains.py ghpages valutazionecomparativa.it hermescenter` e `docs/CNAME`.
 2. Ok su A-05/A-06 → blocco Caddy da `deploy/Caddyfile.proposto` e aggiornamento automatico; GoatCounter.
 3. Link Telegram (A-04) → `telegram:` in `docs/_config.yml`.
 4. Organizzazioni aderenti (A-03) → `docs/chi-siamo.md`.
