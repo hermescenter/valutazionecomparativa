@@ -40,11 +40,11 @@ description: "Strumenti, dati e comunità per aiutare le pubbliche amministrazio
 
 <section class="vc-sezione" aria-labelledby="obiettivi">
  <div class="container">
-  <h2 id="obiettivi" class="mb-2">Gli otto obiettivi</h2>
+  <h2 id="obiettivi" class="mb-2">Gli obiettivi</h2>
   <p class="vc-lead mb-4">Ogni obiettivo ha un ticket pubblico su GitHub. Fasi e date sono nella <a href="{{ '/roadmap.html' | relative_url }}">roadmap</a>.</p>
   <div class="row g-4">
    {% for o in site.data.obiettivi %}
-   <div class="col-md-6 col-lg-3"><div class="vc-card"><span class="vc-num" aria-hidden="true">{{ o.n }}</span><h3>{{ o.titolo }}</h3><p class="small">{{ o.breve }}</p><span class="vc-stato {{ o.classe }}">{{ o.stato }}</span></div></div>
+   <div class="col-md-6 col-lg-4 col-xl-3"><div class="vc-card"><span class="vc-num" aria-hidden="true">{{ o.n }}</span><h3>{{ o.titolo }}</h3><p class="small">{{ o.breve }}</p><span class="vc-stato {{ o.classe }}">{{ o.stato }}</span></div></div>
    {% endfor %}
   </div>
  </div>

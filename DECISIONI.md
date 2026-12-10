@@ -19,10 +19,16 @@ Ogni voce: data, chi decide, cosa, perché. Una **proposta** resta tale finché 
 | D-11 | 10/12/2026 | Fabio | Ok a blocco Caddy, aggiornamento automatico del sito e sito GoatCounter dedicato. | Risposta ad A-05 e A-06. |
 | D-12 | 10/12/2026 | Fabio | La richiesta FOIA **porta con sé** la spiegazione delle novità del CAD, dell'orientamento giurisprudenziale (CAD e CADA) e degli scopi del progetto. Non è più una richiesta «pulita» con un solo link. | Risposta all'A-07, che sostituisce la proposta. Bozza in `docs/campagna/modello-richiesta.md`, da sottoporre a revisione legale. |
 | D-13 | 10/12/2026 | Fabio | `BRIEF.md` esce dal repository pubblico (resta solo in locale, in `.gitignore`). | Contiene percorsi e nomi utente del server. |
+| D-14 | 10/12/2026 | Fabio | Richiesta FOIA solo per CIG, **2 CIG per richiesta** (uno con fornitore Microsoft, Google o Amazon, uno per un software gestionale). | Risposta alle domande della bozza 0.1; oggetto chiuso, niente richieste esplorative. |
+| D-15 | 10/12/2026 | Fabio | Contenuti informativi (novità del CAD, giurisprudenza sulla preferenza per il software libero, scopi) **sia nel corpo sia in allegato**. | Risposta alla domanda 1 della bozza 0.1. |
+| D-16 | 10/12/2026 | Fabio | Si può chiedere all'ente se la valutazione non è stata fatta, **mai con tono inquisitorio**, sempre collaborativo e rivolto alla conformità futura. | Risposta alla domanda 3 della bozza 0.1. |
+| D-17 | 10/12/2026 | Fabio | **Gli invii FOIA partono solo dopo che il decreto di riordino del CAD è definitivo e approvato.** | Si citano norme in vigore, non uno schema. |
+| D-18 | 10/12/2026 | Fabio | Nuovo obiettivo 9: **coinvolgimento degli stakeholder** per massimizzare le organizzazioni partecipanti, compreso l'**invito ad AgID** a contribuire e collaborare; ticket di analisi e attuazione per tutta la roadmap (#9-#29, milestone per fase). | Richiesta di Fabio. |
 
 ## Aperte (proposte in attesa di Fabio)
 
 | id | domanda | proposta |
 |---|---|---|
 | A-08 | Revisione legale del modello di richiesta FOIA (bozza 0.1). | Chi la fa? Stessa revisione legale di Accesso Civico Online? |
-| A-09 | Ambito e tempi della campagna (#4). | Pilota di 50 enti, poi tutti; periodo: ultimi 3 anni. |
+| A-09 | Ambito della campagna (#4). | Pilota di 50 enti, poi tutti; CIG degli ultimi 3 anni. |
+| A-10 | «CADA» come riferimento sulla preferenza per il software libero: quale organo o quali pronunce? La Commissione per l'accesso ai documenti non si occupa di software libero. | Chiarimento di Fabio; nel frattempo la bozza 0.2 non la cita. |

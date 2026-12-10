@@ -24,6 +24,9 @@ Fornire alle PA gli strumenti utili a fare le valutazioni comparative, nella lin
 | 6 | Bot Telegram e registro pubblico delle attività | #6 |
 | 7 | Istruzioni per LLM: valutare e scrivere una valutazione comparativa | #7 |
 | 8 | Applicazione con procedura guidata e alternative open source | #8 |
+| 9 | Coinvolgimento degli stakeholder: organizzazioni partecipanti, invito ad AgID, istituzioni | #9 |
+
+Analisi e attuazione: ticket #10-#29, raggruppati per fase nelle [milestone](https://github.com/hermescenter/valutazionecomparativa/milestones).
 
 Fasi e date: [roadmap](https://hermescenter.github.io/valutazionecomparativa/roadmap.html). Norme e fonti: [fonti e quadro normativo](https://hermescenter.github.io/valutazionecomparativa/ricerca/fonti.html).
 

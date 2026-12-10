@@ -1,15 +1,36 @@
 ---
 title: Modello di richiesta di accesso civico
-description: "Bozza del testo parametrico della richiesta di accesso civico generalizzato per ottenere da ogni ente i documenti di valutazione comparativa del software (art. 68 CAD), con le novità del CAD, la giurisprudenza su CAD e accesso e gli scopi del progetto."
+description: "Bozza del testo della richiesta di accesso civico generalizzato per ottenere da ogni ente due documenti di valutazione comparativa del software (art. 68 CAD), in tono collaborativo, con le novità del CAD, la giurisprudenza sulla preferenza per il software libero e gli scopi del progetto, nel corpo e in allegato."
 ---
 
 # Modello di richiesta di accesso civico
 
-**Stato: bozza 0.1 del 10/12/2026, in attesa di revisione legale. Nessuna richiesta è stata inviata.**
+**Stato: bozza 0.2 del 10/12/2026, in attesa di revisione legale. Nessuna richiesta è stata inviata.**
+
+**Quando si invia.** Solo **dopo che il decreto di riordino del CAD sarà definitivo e pubblicato** (oggi è lo schema Atto del Governo n. 476; decisione di Fabio del 10/12/2026). Prima dell'invio il paragrafo sulle novità del CAD va riscritto con gli estremi della Gazzetta Ufficiale e con il testo definitivo dell'art. 68.
 
 L'invio passerà da [Accesso Civico Online](https://github.com/hermescenter/accessociviconline), la piattaforma di Hermes Center per le campagne di accesso civico, con le sue regole (una richiesta per ente, limiti di frequenza, distribuzione nel tempo, dialogo con l'ente). Prima del primo invio servono: la revisione legale di questo testo, una **prova a secco** (richieste generate ma non spedite, controllate a mano) e il **via libera di Fabio**.
 
-Il testo riusa la struttura e i segnaposti `{...}` del [modello generico di Accesso Civico Online](https://github.com/hermescenter/accessociviconline/blob/main/docs/legale/modello-richiesta.md) (versione 0.4 del 2/12/2026). Decisione di Fabio del 10/12/2026: la richiesta porta con sé, in breve, le novità del CAD, l'orientamento della giurisprudenza e gli scopi del progetto. Le fonti di ogni affermazione sono nella [tabella in fondo](#fonti) e in [Fonti e quadro normativo](../ricerca/fonti.html).
+Il testo riusa la struttura e i segnaposti `{...}` del [modello generico di Accesso Civico Online](https://github.com/hermescenter/accessociviconline/blob/main/docs/legale/modello-richiesta.md) (versione 0.4 del 2/12/2026). Le fonti di ogni affermazione sono nella [tabella in fondo](#fonti) e in [Fonti e quadro normativo](../ricerca/fonti.html).
+
+## Le scelte di Fabio (10/12/2026)
+
+| tema | scelta |
+|---|---|
+| oggetto | **solo per CIG**, **2 CIG per richiesta**, una richiesta per ente |
+| scelta dei CIG | **uno** con fornitore Microsoft, Google o Amazon; **uno** per un software gestionale (vedi [Selezione dei CIG](#selezione-dei-cig)) |
+| contenuti informativi | novità del CAD, orientamento giurisprudenziale sulla preferenza per il software libero, scopi del progetto: **sia nel corpo della richiesta** (in breve) **sia in un allegato** (per esteso) |
+| valutazione non redatta | si può chiedere all'ente di dirlo, **mai con tono inquisitorio**: sempre collaborativo e rivolto alla conformità futura |
+| tempi | invii **solo dopo** il decreto definitivo e approvato |
+
+## Selezione dei CIG
+
+Per ogni ente si scelgono **al massimo 2 CIG**, dalla Banca dati nazionale dei contratti pubblici di ANAC (BDNCP) incrociata con i dati di spesa ICT dell'Osservatorio:
+
+1. **CIG «grandi piattaforme»**: un acquisto di software o servizi cloud il cui fornitore (o produttore, se l'acquisto passa da un rivenditore) è **Microsoft, Google o Amazon** (es. licenze Microsoft 365, Google Workspace, servizi AWS o Azure).
+2. **CIG «gestionale»**: un acquisto di software gestionale (es. contabilità, protocollo e gestione documentale, tributi, anagrafe, personale, gestione delle pratiche).
+
+Criteri comuni: contratti degli ultimi 3 anni, con l'importo più alto per l'ente in quella categoria; se l'ente non ha CIG in una categoria, la richiesta contiene un solo CIG; se non ne ha in nessuna, l'ente non riceve la richiesta. La regola di classificazione (fornitore, produttore, categoria) e l'elenco dei CIG scelti si pubblicano insieme alla campagna. **[da fare: regola di classificazione, #3 e #4]**
 
 ## Parametri
 
@@ -18,12 +39,11 @@ Il testo riusa la struttura e i segnaposti `{...}` del [modello generico di Acce
 | `{ente}`, `{ufficio}`, `{pec_destinatario}` | destinatario da IndicePA o ufficio indicato in Amministrazione trasparente | Comune di Esempio, URP |
 | `{richiedente}`, `{qualita}` | persona fisica che firma e suo ruolo | Mario Rossi, legale rappresentante dell'Associazione Hermes |
 | `{pec_ricezione}` | domicilio digitale per le risposte (come nel modello 0.4 di Accesso Civico Online) | risposte@pec.esempio.it |
-| `{data_inizio}`, `{data_fine}` | periodo delle acquisizioni, sempre limitato (proposta: 12 mesi) | 1/1/2025 – 31/12/2025 |
-| `{elenco_cig}` | facoltativo: fino a 10 CIG di acquisti di software dello stesso ente, presi dalla BDNCP di ANAC | B1234567AB, B7654321CD |
+| `{cig_1}`, `{oggetto_1}` | CIG «grandi piattaforme» e oggetto del contratto come risulta nella BDNCP | B1234567AB, «Licenze Microsoft 365 per 3 anni» |
+| `{cig_2}`, `{oggetto_2}` | CIG «gestionale» e oggetto del contratto | B7654321CD, «Software di gestione del protocollo» |
 | `{codice_pratica}`, `{impronta}` | identificativo univoco e sha256 del testo | VC-2027-000123 |
+| `{gu_decreto}` | estremi del decreto di riordino del CAD in Gazzetta Ufficiale | d.lgs. … n. …, GU n. … del … |
 | `{luogo_data}`, `{firma}` | luogo, data e firma | Milano, … |
-
-Se `{elenco_cig}` è presente, il software usa la **variante A** dell'oggetto (contratti individuati); altrimenti la **variante B** (periodo). La variante A è preferibile: vedi [Perché questa forma](#perché-questa-forma).
 
 ## Testo della richiesta
 
@@ -31,34 +51,38 @@ Se `{elenco_cig}` è presente, il software usa la **variante A** dell'oggetto (c
 
 **A:** {ente} — {ufficio}
 **PEC:** {pec_destinatario}
-**Oggetto:** Istanza di accesso civico generalizzato (art. 5 c. 2 d.lgs. 33/2013) — documenti di valutazione comparativa del software (art. 68 d.lgs. 82/2005, CAD) — rif. {codice_pratica}
+**Oggetto:** Istanza di accesso civico generalizzato (art. 5 c. 2 d.lgs. 33/2013) — valutazione comparativa del software (art. 68 d.lgs. 82/2005, CAD) per i CIG {cig_1} e {cig_2} — rif. {codice_pratica}
 
 Il sottoscritto {richiedente}, {qualita}, **domicilio digitale per ogni comunicazione relativa alla presente istanza: {pec_ricezione}**, chiede ai sensi dell'art. 5 c. 2 del d.lgs. 33/2013 l'accesso ai seguenti documenti, già detenuti da codesta amministrazione.
 
-**1. Documenti richiesti.**
+**1. Documenti richiesti.** Per ciascuna delle due acquisizioni:
 
-*[Variante A]* Per ciascuna delle acquisizioni di software identificate dai CIG {elenco_cig}:
-*[Variante B]* Per le acquisizioni di programmi informatici o parti di essi disposte da codesta amministrazione dal {data_inizio} al {data_fine}:
+- CIG **{cig_1}** — {oggetto_1}
+- CIG **{cig_2}** — {oggetto_2}
 
 1. la **valutazione comparativa tecnica ed economica** prevista dall'art. 68 c. 1 e 1-bis CAD;
 2. il **documento descrittivo delle esigenze** e gli eventuali documenti sulla ricerca di soluzioni a riuso od open source (Linee guida AgID su acquisizione e riuso di software, determinazione n. 115/2019, cap. 2);
 3. l'atto che motiva la scelta ai sensi dell'art. 68 c. 1-ter CAD, se diverso dalla decisione di contrarre.
 
-Se un documento è già pubblicato, basta indicarne il link. Se l'acquisizione è avvenuta per adesione a una convenzione o a un accordo quadro, basta indicarlo. **Se per un'acquisizione la valutazione comparativa non è stata redatta, si chiede di indicarlo nel provvedimento di risposta**: la richiesta non comporta la formazione di documenti nuovi né elaborazioni di dati.
+Se un documento è già pubblicato, basta indicarne il link. Se l'acquisizione è avvenuta per adesione a una convenzione o a un accordo quadro, basta indicarlo.
+
+Sappiamo che la valutazione comparativa è un adempimento spesso nuovo per gli uffici e che le prassi sono molto diverse da ente a ente. **Se per una delle due acquisizioni il documento non è stato redatto in forma autonoma, saremo grati se vorrete semplicemente indicarlo nella risposta**: è un'informazione preziosa per capire quali strumenti servono alle amministrazioni in vista dei nuovi obblighi. La richiesta non comporta la formazione di documenti nuovi né elaborazioni di dati.
 
 **Non si chiedono** offerte tecniche o economiche degli operatori, codice sorgente, configurazioni o dati personali. Dove presenti, si accetta l'oscuramento.
 
-**2. Modalità.** Copia in formato elettronico, nel formato in cui i documenti sono detenuti, via PEC al domicilio digitale sopra indicato. Se la richiesta appare onerosa, il sottoscritto è disponibile a ridefinirne l'oggetto o a ricevere i documenti in più invii (Circolare FOIA n. 2/2017, § 7 lett. d). Se ricorrono limiti dell'art. 5-bis, si chiede l'accesso parziale (art. 5-bis c. 4) con indicazione, per ciascun documento, del limite applicato.
+**2. Modalità.** Copia in formato elettronico, nel formato in cui i documenti sono detenuti, via PEC al domicilio digitale sopra indicato. Il sottoscritto resta a disposizione per chiarimenti o per ridefinire l'oggetto, se utile all'ufficio (Circolare FOIA n. 2/2017, § 3.1 e § 7 lett. d). Se ricorrono limiti dell'art. 5-bis, si chiede l'accesso parziale (art. 5-bis c. 4) con indicazione, per ciascun documento, del limite applicato.
 
-**3. Informazioni per l'ufficio** (non modificano l'oggetto della richiesta).
+**3. Informazioni per l'ufficio** (non modificano l'oggetto della richiesta; il dettaglio è nell'allegato).
 
-*a) Le novità del CAD.* Lo schema di decreto legislativo di riordino del CAD, oggi all'esame del Parlamento (Atto del Governo n. 476), prevede che la valutazione comparativa sia redatta secondo un modello standard definito da AgID e pubblicata sul sito istituzionale ai sensi dell'art. 9 del d.lgs. 33/2013, cioè in «Amministrazione trasparente». I documenti già prodotti oggi saranno un utile punto di partenza.
+*a) Le novità del CAD.* Il {gu_decreto}, che riordina il CAD, prevede che la valutazione comparativa sia redatta secondo un modello standard definito da AgID e pubblicata sul sito istituzionale ai sensi dell'art. 9 del d.lgs. 33/2013, cioè in «Amministrazione trasparente». [testo da allineare al decreto definitivo]
 
-*b) L'orientamento della giurisprudenza.* La Corte costituzionale (sent. n. 122/2010) ha chiarito che la preferenza per il software libero non riguarda un marchio o un prodotto e presuppone la valutazione comparativa dell'art. 68 CAD. Il Consiglio di Stato (sez. IV, sent. n. 4857/2025) ha ricordato che la scelta del software spetta all'amministrazione «secondo i criteri di valutazione indicati negli artt. 68 e 69 CAD». Sull'accesso, l'Adunanza plenaria del Consiglio di Stato (sent. n. 10/2020) ha stabilito che l'accesso civico generalizzato si applica anche agli atti delle procedure di gara e dell'esecuzione dei contratti pubblici, materia in cui l'esigenza di «un controllo diffuso» della collettività è «particolarmente avvertita»; l'art. 35 c. 1 del d.lgs. 36/2023 richiama a sua volta gli artt. 5 e 5-bis del d.lgs. 33/2013. La Commissione per l'accesso ai documenti amministrativi ricorda che il divieto di istanze «preordinate ad un controllo generalizzato» (art. 24 c. 3 l. 241/1990) riguarda l'accesso documentale, mentre l'accesso civico generalizzato ha proprio lo scopo di favorire «forme diffuse di controllo» (art. 5 c. 2 d.lgs. 33/2013).
+*b) L'orientamento della giurisprudenza.* La Corte costituzionale (sent. n. 122/2010) ha chiarito che la preferenza per il software libero è legittima e presuppone la valutazione comparativa dell'art. 68 CAD; il Consiglio di Stato (sez. IV, sent. n. 4857/2025) ha ricordato che la scelta del software spetta all'amministrazione «secondo i criteri di valutazione indicati negli artt. 68 e 69 CAD». Sull'accesso, l'Adunanza plenaria del Consiglio di Stato (sent. n. 10/2020) ha stabilito che l'accesso civico generalizzato si applica anche agli atti dei contratti pubblici.
 
-*c) Lo scopo.* La richiesta fa parte del progetto senza scopo di lucro «Valutazione Comparativa» di Hermes Center (https://valutazionecomparativa.it), che raccoglie in un archivio aperto le valutazioni comparative delle amministrazioni per misurare come è applicato l'art. 68 CAD e per mettere a disposizione degli uffici esempi, istruzioni e strumenti gratuiti, oltre agli strumenti ufficiali di AgID e Developers Italia (https://developers.italia.it/it/guide/confrontare-le-soluzioni-software). I documenti ricevuti potranno essere pubblicati, previo oscuramento dei dati personali.
+*c) Lo scopo.* La richiesta fa parte del progetto senza scopo di lucro «Valutazione Comparativa» di Hermes Center (https://valutazionecomparativa.it): raccogliamo esempi di valutazioni comparative per mettere a disposizione degli uffici modelli, istruzioni e strumenti gratuiti, accanto a quelli ufficiali di AgID e Developers Italia, e per accompagnare le amministrazioni verso i nuovi obblighi. I documenti ricevuti potranno essere pubblicati, previo oscuramento dei dati personali. Gli uffici interessati sono benvenuti nella comunità del progetto.
 
-Si ricordano il termine di 30 giorni (art. 5 c. 6) e, in caso di diniego o mancata risposta, la facoltà di riesame presso il RPCT (art. 5 c. 7). Si allega copia del documento d'identità del richiedente (art. 65 c. 1 lett. c CAD), salvo invio dal suo domicilio digitale.
+Si ricordano il termine di 30 giorni (art. 5 c. 6) e, in caso di diniego o mancata risposta, la facoltà di riesame presso il RPCT (art. 5 c. 7). Si allegano la nota informativa e copia del documento d'identità del richiedente (art. 65 c. 1 lett. c CAD), salvo invio dal suo domicilio digitale.
+
+Allegati: 1. Nota informativa «Valutazione comparativa del software: novità, giurisprudenza e strumenti per gli uffici»; 2. documento d'identità.
 
 {luogo_data} — {firma}
 
@@ -66,44 +90,68 @@ Identificativo della richiesta: {codice_pratica} · impronta {impronta}
 
 ---
 
-Lunghezza indicativa: circa 700 parole, una pagina e mezza in PDF.
+Lunghezza indicativa: circa 750 parole, una pagina e mezza in PDF, più l'allegato di due pagine.
+
+## Allegato 1: nota informativa per l'ufficio
+
+Testo per esteso, in PDF allegato a ogni richiesta. Non contiene richieste: spiega e offre aiuto.
+
+---
+
+**Valutazione comparativa del software: novità, giurisprudenza e strumenti per gli uffici**
+*Nota informativa allegata alla richiesta {codice_pratica} — Associazione Hermes, progetto «Valutazione Comparativa»*
+
+**1. Che cos'è la valutazione comparativa.** Prima di acquisire un programma informatico, l'amministrazione confronta, sotto il profilo tecnico ed economico, le soluzioni disponibili: software sviluppato per conto della PA, riuso di software di altre amministrazioni, software libero o a codice aperto, servizi cloud, software proprietario o combinazioni di questi (art. 68 c. 1 CAD). Il confronto considera costo complessivo, interoperabilità, sicurezza, protezione dei dati e livelli di servizio (c. 1-bis). Se dal confronto risulta impossibile ricorrere a soluzioni a riuso o open source, si può acquistare software proprietario motivando la scelta (c. 1-ter). Le Linee guida AgID su acquisizione e riuso di software (determinazione n. 115/2019, cap. 2) descrivono le fasi: analisi delle esigenze, ricerca di soluzioni a riuso e open source (catalogo di Developers Italia), confronto e decisione.
+
+**2. Che cosa cambia con il riordino del CAD.** Il {gu_decreto} prevede che la valutazione comparativa sia redatta secondo un **modello standard definito da AgID** e **pubblicata** sul sito istituzionale ai sensi dell'art. 9 del d.lgs. 33/2013, in «Amministrazione trasparente». Introduce inoltre la gestione condivisa dell'evoluzione e della manutenzione delle soluzioni usate da almeno tre amministrazioni (riuso collaborativo, art. 69). [paragrafo da allineare al testo definitivo]
+
+**3. L'orientamento della giurisprudenza sulla preferenza per il software libero.**
+- *Corte costituzionale, sent. n. 122/2010*: la preferenza per il software libero non viola la concorrenza, perché «software libero» indica una caratteristica giuridica (la licenza) e non un prodotto o un marchio; la preferenza è legittima in quanto passa per la valutazione comparativa.
+- *Consiglio di Stato, sez. IV, sent. n. 4857/2025*: la scelta del software da parte dell'amministrazione segue «i criteri di valutazione indicati negli artt. 68 e 69 CAD».
+- [altri orientamenti sulla preferenza per il software libero indicati da Fabio («CADA»): **da definire**]
+
+**4. Perché l'accesso civico.** L'accesso civico generalizzato serve a «favorire forme diffuse di controllo sul perseguimento delle funzioni istituzionali e sull'utilizzo delle risorse pubbliche e di promuovere la partecipazione al dibattito pubblico» (art. 5 c. 2 d.lgs. 33/2013) e si applica anche agli atti dei contratti pubblici (Cons. Stato, Ad. plen., sent. n. 10/2020; art. 35 c. 1 d.lgs. 36/2023).
+
+**5. Gli scopi del progetto e gli strumenti gratuiti.** «Valutazione Comparativa» è un'iniziativa aperta e senza scopo di lucro promossa da Hermes Center. Vuole aiutare le amministrazioni a fare valutazioni comparative serie, nella linea del riuso e del software libero, dell'efficienza e della sovranità digitale:
+- una base dati aperta di esempi di valutazioni comparative;
+- istruzioni e una procedura guidata, con le alternative open source per le soluzioni più diffuse;
+- la misura dell'applicazione dell'art. 68, prima e dopo la riforma;
+- una comunità aperta a uffici, fornitori e società civile.
+
+Strumenti ufficiali: [Linee guida AgID](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html), [catalogo del software di Developers Italia](https://developers.italia.it/it/software), [guida «Confrontare le soluzioni software»](https://developers.italia.it/it/guide/confrontare-le-soluzioni-software), [tool di valutazione comparativa AgID-Nexa](https://github.com/AgID/ccros-valcomp).
+
+Contatti: https://valutazionecomparativa.it · canale della comunità indicato sul sito.
+
+---
 
 ## Perché questa forma
 
-**Il rischio.** Una richiesta di accesso civico «identifica i dati, le informazioni o i documenti richiesti e non richiede motivazione» (art. 5 c. 3 d.lgs. 33/2013). Aggiungere paragrafi informativi può far sembrare la richiesta:
-
-- **non pertinente o confusa**: l'ufficio potrebbe non capire che cosa deve consegnare, o leggerla come una segnalazione o una diffida;
-- **generica o esplorativa**: le Linee guida ANAC (delibera 1309/2016, § 4.2) escludono le richieste «meramente esplorative» e quelle che non consentono di individuare i documenti almeno per natura e oggetto;
-- **massiva**: l'Adunanza plenaria (sent. 10/2020, § 36.6) e la Circolare FOIA 2/2017 (§ 7 lett. d) consentono di respingere richieste che comportano un carico irragionevole e le «richieste massive plurime» che arrivano in un periodo limitato da richiedenti riconducibili «ad uno stesso centro di interessi»;
-- **pretestuosa o di pressione**: un tono promozionale o accusatorio può far pensare a un intento diverso dalla conoscenza.
+**Il rischio.** Una richiesta di accesso civico «identifica i dati, le informazioni o i documenti richiesti e non richiede motivazione» (art. 5 c. 3 d.lgs. 33/2013). Aggiungere contenuti informativi può far sembrare la richiesta non pertinente, di pressione o promozionale; una richiesta generica può sembrare esplorativa (Linee guida ANAC 1309/2016, § 4.2); molte richieste uguali possono sembrare massive (Ad. plen. 10/2020, § 36.6; Circolare FOIA 2/2017, § 7 lett. d).
 
 **Come il testo lo mitiga.**
 
-1. **Oggetto separato e in testa.** I documenti richiesti sono nel § 1, numerati, con nomi presi dalla norma e dalle Linee guida AgID. Il § 3 è dichiarato «informazioni per l'ufficio» che «non modificano l'oggetto»: se l'ufficio lo salta, la richiesta resta completa.
-2. **Nessuna elaborazione.** Si chiedono solo documenti esistenti; per quelli non redatti basta dirlo nel provvedimento di risposta, che l'ente deve comunque adottare (art. 5 c. 6). Le Linee guida ANAC (§ 4.2) escludono l'obbligo di «formare o raccogliere» informazioni nuove.
-3. **Perimetro chiuso.** Tre tipi di documento, un periodo limitato o fino a 10 CIG, esclusioni esplicite (offerte, codice sorgente, dati personali). Questo tiene la richiesta lontana dai limiti dell'art. 35 c. 4 d.lgs. 36/2023 (segreti tecnici o commerciali nelle offerte, piattaforme coperte da privativa) e dall'art. 5-bis c. 2 lett. c d.lgs. 33/2013.
-4. **Dialogo e ripiego.** Disponibilità a ridefinire l'oggetto e a ricevere i documenti in più invii, come chiede la Circolare FOIA 2/2017 (§ 3.1 e § 7 lett. d); richiesta di accesso parziale.
-5. **Motivazione utile, non necessaria.** Il § 3 non è richiesto dalla legge, ma aiuta l'ufficio a valutare la «rilevanza dell'interesse conoscitivo», uno dei criteri per le richieste onerose (Circolare FOIA 2/2017, § 7 lett. d), e anticipa un diniego basato sul «controllo generalizzato», che vale per l'accesso documentale e non per quello civico (Ad. plen. 10/2020, § 22.2; Relazione CADA 2022). La Circolare 2/2017 (§ 8.1) chiede particolare attenzione per le richieste delle organizzazioni della società civile.
-6. **Aiuto all'ente.** Il § 3 a) e c) spiega che cosa cambierà con la riforma e dove trovare strumenti gratuiti: l'ufficio ha un motivo concreto per rispondere e per pubblicare.
-7. **Tono sobrio.** Nessun giudizio sull'ente, nessuna minaccia di segnalazione, niente aggettivi sul progetto. Le citazioni sono poche e verificate sul testo integrale.
-8. **Carico per ente.** Ogni ente riceve una sola richiesta; i limiti di frequenza e la distribuzione nel tempo sono quelli di Accesso Civico Online ([analisi legale](https://github.com/hermescenter/accessociviconline/blob/main/docs/legale/analisi.md), § 3).
+1. **Oggetto chiuso: 2 CIG.** Ogni richiesta individua due contratti precisi, con il loro oggetto: nessuna ricerca o elaborazione per l'ufficio, nessun rischio di richiesta esplorativa.
+2. **Oggetto separato e in testa.** I documenti richiesti sono nel § 1, numerati, con nomi presi dalla norma e dalle Linee guida AgID. Il § 3 è dichiarato «informazioni per l'ufficio» che «non modificano l'oggetto»; il dettaglio sta nell'allegato, che non contiene richieste.
+3. **Tono collaborativo.** La mancata redazione si chiede come informazione utile, riconoscendo che l'adempimento è spesso nuovo e guardando alla conformità futura; nessun giudizio, nessuna minaccia di segnalazione.
+4. **Dialogo e ripiego.** Disponibilità a chiarire o ridefinire l'oggetto (Circolare FOIA 2/2017, § 3.1 e § 7 lett. d); richiesta di accesso parziale.
+5. **Motivazione utile, non necessaria.** Il § 3 e l'allegato aiutano l'ufficio a valutare la rilevanza dell'interesse conoscitivo (Circolare FOIA 2/2017, § 7 lett. d) e a capire che cosa cambierà con la riforma.
+6. **Tempi.** Si invia solo con il decreto definitivo: si citano norme in vigore, non uno schema.
+7. **Carico per ente.** Ogni ente riceve una sola richiesta con 2 CIG; i limiti di frequenza e la distribuzione nel tempo sono quelli di Accesso Civico Online ([analisi legale](https://github.com/hermescenter/accessociviconline/blob/main/docs/legale/analisi.md), § 3).
 
 ### Domande aperte per la revisione legale
 
-1. **Paragrafi informativi nel corpo o in allegato?** Il § 3 nel corpo della richiesta è una decisione di Fabio. Va bene così, o è più prudente spostarlo in una nota informativa allegata, lasciando nel corpo solo una riga con il link?
-2. **Variante B (periodo senza CIG).** Chiedere i documenti per «le acquisizioni di software» di un periodo obbliga l'ente a individuare quali acquisti sono software. È ancora una richiesta che identifica i documenti (art. 5 c. 3; Linee guida ANAC § 4.2), o rischia di essere vista come esplorativa o come elaborazione? Conviene usare solo la variante A, con i CIG presi dalla BDNCP?
-3. **«Indicare che non è stata redatta».** È corretto chiedere all'ente di indicare nel provvedimento che la valutazione non esiste, senza che sembri la richiesta di una dichiarazione nuova? Che valore ha una risposta di questo tipo se poi la pubblichiamo nel cruscotto di conformità?
-4. **Citare uno schema di decreto.** È opportuno citare l'Atto del Governo n. 476 prima dell'approvazione definitiva? Se il decreto viene adottato prima dell'invio, il § 3 a) va riscritto con gli estremi della Gazzetta Ufficiale.
-5. **Citazione di Cons. Stato 4857/2025.** La sentenza riguarda un accesso difensivo al codice sorgente di una piattaforma di gara; il passaggio sugli artt. 68-69 CAD è un passaggio della motivazione, non il principio della decisione. Va bene citarla così, o è meglio toglierla? La stessa sentenza legge nell'art. 30 d.lgs. 36/2023 una «chiara preferenza per gli algoritmi open source», mentre il testo dell'art. 30 c. 2 parla di «disponibilità del codice sorgente»: per questo nella richiesta non usiamo quella frase.
-6. **CADA.** La Commissione per l'accesso non è competente sull'accesso civico (Relazione 2022). È corretto citarla solo per la distinzione fra accesso documentale e civico, o la citazione rischia di confondere l'ufficio sul rimedio (riesame al RPCT, non ricorso alla CADA)?
-7. **Campagna su molti enti.** L'Ad. plen. 10/2020 (§ 36.6) parla di richieste massive plurime da richiedenti riconducibili allo stesso centro di interessi. Si applica a richieste uguali inviate a enti **diversi**, una per ente? (Stessa domanda dell'analisi di Accesso Civico Online, § 3.)
-8. **Pubblicazione.** La frase sulla pubblicazione dei documenti ricevuti, con oscuramento dei dati personali, è sufficiente come informativa all'ente?
-9. **Firmatario.** Associazione Hermes nella persona del legale rappresentante: servono altri dati (codice fiscale dell'associazione, sede) o un atto che provi la rappresentanza?
+1. **Contenuti informativi nel corpo e in allegato** (scelta di Fabio): la forma breve nel § 3 e la nota allegata sono adeguate? Il tono dell'allegato può sembrare promozionale?
+2. **Valutazione non redatta.** La formula collaborativa («saremo grati se vorrete indicarlo») è corretta, senza che sembri la richiesta di una dichiarazione nuova? Che valore ha una risposta di questo tipo se la usiamo nel cruscotto di conformità?
+3. **Selezione dei CIG per fornitore.** Scegliere un CIG con fornitore Microsoft, Google o Amazon può essere letto come un giudizio sui fornitori? Conviene non nominarli nella richiesta (oggi non sono nominati: compare solo l'oggetto del contratto)?
+4. **Citazione di Cons. Stato 4857/2025.** La sentenza riguarda un accesso difensivo al codice sorgente di una piattaforma di gara; il passaggio sugli artt. 68-69 CAD è nella motivazione. Va bene citarla così? La stessa sentenza legge nell'art. 30 d.lgs. 36/2023 una «chiara preferenza per gli algoritmi open source», mentre il testo dell'art. 30 c. 2 parla di «disponibilità del codice sorgente»: per questo non usiamo quella frase.
+5. **Campagna su molti enti.** L'Ad. plen. 10/2020 (§ 36.6) parla di richieste massive plurime da richiedenti riconducibili allo stesso centro di interessi. Si applica a richieste uguali inviate a enti **diversi**, una per ente con 2 CIG? (Stessa domanda dell'analisi di Accesso Civico Online, § 3.)
+6. **Pubblicazione.** La frase sulla pubblicazione dei documenti ricevuti, con oscuramento dei dati personali, è sufficiente come informativa all'ente?
+7. **Firmatario.** Associazione Hermes nella persona del legale rappresentante: servono altri dati (codice fiscale dell'associazione, sede) o un atto che provi la rappresentanza?
 
 ## Cosa abbiamo verificato
 
 - **Verificati sul testo integrale** (fonte ufficiale aperta il 10/12/2026): Ad. plen. 10/2020 (principio di diritto lett. c, § 22.2, § 30.3, § 36.6); Cons. Stato, sez. IV, 4857/2025 (passaggi su artt. 68-69 CAD e art. 30 d.lgs. 36/2023); art. 5 d.lgs. 33/2013; artt. 30, 35 e 36 d.lgs. 36/2023; Linee guida ANAC 1309/2016 § 4.2 e § 8.3; Circolare FOIA 2/2017 § 3.1, § 7 lett. d, § 8; Relazione CADA per il 2022. Corte cost. 122/2010 e AG 476 sono verificati in [Fonti e quadro normativo](../ricerca/fonti.html).
-- **CADA, che cosa dice.** Nella Relazione per il 2022 la Commissione dichiara inammissibili per incompetenza i ricorsi contro i dinieghi di accesso civico, «che esulano dalla competenza della Commissione per l'accesso, per espressa previsione di legge», e in un parere del 22/9/2022 premette «di non essere competente per le istanze di accesso civico – semplice e generalizzato». Ricorda anche che il divieto di «controllo generalizzato» è dell'art. 24 c. 3 l. 241/1990.
+- **CADA (Commissione per l'accesso), che cosa dice.** Nella bozza 0.1 era citata per la distinzione fra accesso documentale e civico; nella 0.2 è tolta dal testo, in attesa di capire quale orientamento intende Fabio (vedi sotto). Nella Relazione per il 2022 la Commissione dichiara inammissibili per incompetenza i ricorsi contro i dinieghi di accesso civico, «che esulano dalla competenza della Commissione per l'accesso, per espressa previsione di legge», e in un parere del 22/9/2022 premette «di non essere competente per le istanze di accesso civico – semplice e generalizzato». Ricorda anche che il divieto di «controllo generalizzato» è dell'art. 24 c. 3 l. 241/1990.
 - **Circolare FOIA 1/2019** (Ministro Bongiorno): letta in una copia pubblicata dalla Regione Abruzzo, non sul sito della Funzione pubblica. Utile il § 3 (l'accesso generalizzato è un diritto fondamentale; i regolamenti interni non possono escludere categorie di atti) e il § 4 (gratuità). Data esatta della firma **[da verificare]**.
 - **Pareri CADA specifici su atti di gara o documenti tecnici di acquisto**: **non trovati**. Le relazioni pubblicate sul sito della Commissione si fermano al 2022; quelle che abbiamo visto citate su gare riguardano l'accesso dei consiglieri comunali alle offerte tecniche (art. 43 TUEL), che non è il nostro caso. **[da verificare]**
 - **Sentenze TAR che annullano un acquisto per mancata valutazione comparativa**: non trovate (vedi [Fonti](../ricerca/fonti.html), sez. 5). **[da verificare]**
@@ -138,3 +186,4 @@ Data di consultazione di tutte le fonti: **10/12/2026**.
 | versione | data | cambiamento |
 |---|---|---|
 | 0.1 | 10/12/2026 | prima bozza: testo con varianti A (CIG) e B (periodo), tre paragrafi informativi (decisione di Fabio del 10/12/2026), «Perché questa forma», domande per la revisione legale, fonti |
+| 0.2 | 10/12/2026 | scelte di Fabio: solo CIG, 2 per richiesta (uno Microsoft/Google/Amazon, uno gestionale); informazioni nel corpo e in allegato (nuovo Allegato 1); tono collaborativo sulla valutazione non redatta; invio solo dopo il decreto definitivo; CADA tolta dal testo in attesa di chiarimento |
