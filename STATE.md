@@ -1,6 +1,6 @@
 # STATE — punto di ripresa
 
-**Aggiornato:** 10/12/2026 (sessione di avvio)
+**Aggiornato:** 10/12/2026 sera (primo ciclo del cruscotto)
 
 ## Fatto
 - Repository `hermescenter/valutazionecomparativa`: README, LICENSE (AGPL-3.0), AGENTS.md, CLAUDE.md, DECISIONI.md, STATE.md. `BRIEF.md` solo in locale (D-13).
@@ -11,11 +11,20 @@
 - Dominio `valutazionecomparativa.it` registrato il 10/12/2026 (Associazione Hermes, scadenza 10/12/2027); nameserver TopDNS dalle 13:26, sito raggiungibile in HTTPS dalle 14:06 (certificati ZeroSSL via Caddy per il dominio, www e stats).
 - Pubblicazione sul server: GitHub Actions → ramo `sito` → `~/sito` con cron ogni 10 minuti → Caddy; GoatCounter sito 3 (`deploy/LEGGIMI.md`).
 
-- Requisiti 0.1 (`docs/requisiti.md`) e skill LLM 0.1 (`skill/`); ricerca su Linee guida e modelli (`docs/ricerca/linee-guida-e-modelli.md`).
+- Requisiti e skill LLM **0.3** (`docs/requisiti.md`, `skill/`): 0.2 dalla revisione avversariale su documenti reali (`lavoro/revisione-avversariale.md`, locale), 0.3 dalla revisione di ChatGPT, Grok, DeepSeek e Qwen (`revisioni/llm/2026-12-10-sintesi-revisioni-skill.md`); skill di 55 e 66 righe, schema JSON a parte; ricerca su Linee guida e modelli (`docs/ricerca/linee-guida-e-modelli.md`).
 - Crawler v0.1 (`raccolta/`), base dati in `~valutazionecomparativa/dati` (SQLite + archivio sha256); primo giro 10/12/2026 su 107 semi: 19 valutazioni, 23 candidati, 63 non scaricati (52 robots.txt di CSI Piemonte, 10 Insubria 403, 1 errore). Esportazione in `dati/export/` e pagina Base dati.
 
+- **Primo ciclo del cruscotto (10/12/2026):**
+  - nuovi semi verificati dal pannello LLM (`dati/semi/pannello-llm-2026-12-10.csv`);
+  - analisi LLM di 52 documenti con `strumenti/analisi_llm.py` (Claude Opus 5.5 senza strumenti, schema JSON), circa 14 $: 0 conformi, 9 parzialmente conformi, 29 non conformi, 14 non valutabili;
+  - tutte le citazioni verificate dal programma; 4 schede con incoerenze segnalate;
+  - pagina `docs/cruscotto.html` con segnalazione degli errori (`.github/ISSUE_TEMPLATE/segnalazione.yml`) e revisioni umane (`dati/revisioni-umane.csv`).
+- Pannello LLM in `strumenti/pannello_llm/` (Chrome condiviso). Il 10/12/2026 Gemini, Mistral e GLM non erano raggiungibili.
+
 ## Da fare (prossimi passi)
-- Rivedere a mano i 23 candidati e applicare lo skill di analisi alle 19 valutazioni (set di prova #25).
+- **Revisione umana** delle 52 schede del cruscotto, a partire da quelle «da rivedere»: le correzioni vanno in `dati/revisioni-umane.csv`, poi `python3 strumenti/analisi_llm.py --esporta`. Dopo un cambio di requisiti o skill: `python3 strumenti/analisi_llm.py` rifà solo le schede superate.
+- Decisioni aperte per Fabio: A-10 (percorso semplificato), A-11 (PROGETTO e D3 non bloccante), A-12 (pubblicare subito le schede LLM).
+- Prova in cieco con un secondo modello sul set #25; ripetere il pannello con Gemini e Mistral quando tornano raggiungibili.
 - Nuovi semi: enti che dichiarano riuso nel catalogo Developers Italia, siti degli enti (Transparency Monitor), aree scoperte (Nord-Est, Lombardia, Lazio, Sud, sanità).
 0. Bot @ValutazioneComparativaBot, amministratore del gruppo Telegram (id -5540970411); token in `~valutazionecomparativa/.config/valutazionecomparativa/telegram.env` (600). Messaggio di benvenuto fissato (id 2), aggiornato il 10/12/2026 alle 14:08 con i soli link del dominio e il link al gruppo; per cambiarlo: modificare `comunicazione/telegram-messaggio-fissato.html` e `python3 strumenti/telegram_fissa.py comunicazione/telegram-messaggio-fissato.html --modifica 2`.
 2. Modello di richiesta FOIA (#4, D-12…D-17): bozza 0.4 in `docs/campagna/modello-richiesta.md` (2 CIG, allegato informativo, tono collaborativo); revisione legale #20, selezione dei CIG #19, campagna in ACO #21. **Invii solo dopo il decreto definitivo.**

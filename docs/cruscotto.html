@@ -1,0 +1,66 @@
+---
+title: Cruscotto delle valutazioni comparative
+description: "Cruscotto pubblico: per ogni documento di valutazione comparativa (art. 68 CAD) pubblicato da una PA, presenza e qualità di ciascun requisito secondo un'analisi LLM con citazioni dal testo, controlli automatici e revisione umana. Si può segnalare un errore."
+---
+<div class="vc-testo">
+<h1>Cruscotto delle valutazioni comparative</h1>
+
+<p class="vc-lead">Per ogni documento raccolto nella <a href="{{ '/base-dati.html' | relative_url }}">base dati</a>, un modello linguistico (LLM) controlla i <a href="{{ '/requisiti.html' | relative_url }}">requisiti</a> uno per uno. Per ciascuno dice se c'è e con che qualità, da 0 a 3, e cita la frase del documento su cui si basa.</p>
+
+<div class="vc-avviso" role="note">
+<p><strong>È una prima lettura automatica, non un giudizio sull'ente.</strong> Il modello può sbagliare. Per questo:</p>
+<ul>
+<li>un programma controlla che ogni citazione sia davvero nel documento;</li>
+<li>una persona può rivedere ogni scheda;</li>
+<li>chiunque, anche l'ente, può <strong>segnalare un errore</strong> con il pulsante nella scheda.</li>
+</ul>
+<p>Gli obblighi di legge e i requisiti chiesti dal progetto sono indicati separatamente.</p>
+</div>
+
+{% assign a = site.data.analisi %}
+{% if a and a.schede.size > 0 %}
+<p class="small text-muted">Aggiornato: {{ a.aggiornato | slice: 0, 10 }} · requisiti e skill {{ a.skill_versione }} · dati CC BY-SA 4.0: <a href="{{ site.repo }}/blob/main/dati/export/analisi.json">analisi.json</a> · metodo: <a href="{{ site.repo }}/tree/main/skill/analisi-valutazione-comparativa">skill di analisi</a> e <a href="{{ site.repo }}/blob/main/strumenti/analisi_llm.py">script</a></p>
+
+<div id="vc-riepilogo" class="vc-riepilogo" aria-live="polite"></div>
+
+<form id="vc-filtri" class="vc-filtri" role="search" aria-label="Filtra i documenti">
+  <label>Cerca <input type="search" id="f-testo" placeholder="ente, documento…"></label>
+  <label>Esito <select id="f-esito"><option value="">tutti</option><option value="conforme">conforme</option><option value="parzialmente_conforme">parzialmente conforme</option><option value="non_conforme">non conforme</option><option value="non_valutabile">non valutabile</option></select></label>
+  <label>Scelta <select id="f-scelta"><option value="">tutte</option><option value="riuso">riuso</option><option value="open_source">open source</option><option value="proprietario">proprietario</option><option value="misto">misto</option><option value="sviluppo_ex_novo">sviluppo ex novo</option><option value="non_indicata">non indicata</option></select></label>
+  <label class="vc-check"><input type="checkbox" id="f-rivedere"> solo da rivedere</label>
+</form>
+
+<div class="vc-legenda-q" aria-hidden="true"><span class="q q3">3</span> completo e verificabile <span class="q q2">2</span> specifico ma incompleto <span class="q q1">1</span> solo dichiarato <span class="q q0">0</span> assente o di rito <span class="q qna">–</span> non si applica <span class="vc-bl">⛔</span> bloccante</div>
+
+<div class="vc-matrice-box" tabindex="0" role="region" aria-label="Tabella dei documenti e dei requisiti, scorrevole">
+<table class="vc-matrice" id="vc-matrice">
+<caption class="visually-hidden">Qualità di ogni requisito per documento (0-3; trattino: non si applica)</caption>
+<thead></thead><tbody></tbody></table>
+</div>
+
+<section id="vc-scheda" class="vc-scheda" hidden tabindex="-1" aria-live="polite"></section>
+
+<script id="vc-dati" type="application/json">{{ a | jsonify }}</script>
+<script id="vc-req" type="application/json">{{ site.data.requisiti | jsonify }}</script>
+<script>window.VC = {repo: "{{ site.repo }}", telegram: "{{ site.telegram }}"};</script>
+<script src="{{ '/assets/cruscotto.js' | relative_url }}"></script>
+{% else %}
+<p>Le prime analisi compariranno qui a breve.</p>
+{% endif %}
+
+<h2>Come funziona</h2>
+<ol>
+<li>Il <a href="{{ '/crawler.html' | relative_url }}">crawler</a> scarica il documento dal sito dell'ente ed estrae il testo.</li>
+<li>Lo <a href="{{ site.repo }}/blob/main/skill/analisi-valutazione-comparativa/SKILL.md">skill di analisi</a> guida il modello. Il modello lavora senza accesso a internet né ad altri strumenti, e la sua risposta deve seguire uno <a href="{{ site.repo }}/blob/main/skill/analisi-valutazione-comparativa/schema.json">schema fisso</a>.</li>
+<li>Un programma rifà i controlli che non vanno lasciati al modello:
+  <ul>
+  <li>verifica che ogni citazione sia alla lettera nel testo;</li>
+  <li>verifica che presenza e qualità siano coerenti;</li>
+  <li>ricalcola l'esito con le regole pubbliche dei requisiti.</li>
+  </ul>
+  Le discrepanze compaiono nella scheda come «controlli automatici».</li>
+<li>Una persona rivede le schede, a partire da quelle segnalate come «da rivedere». Le correzioni stanno in <a href="{{ site.repo }}/blob/main/dati/revisioni-umane.csv">revisioni-umane.csv</a> e prevalgono sul giudizio del modello.</li>
+<li>Le segnalazioni arrivano come <a href="{{ site.repo }}/issues?q=label%3Asegnalazione">ticket pubblici</a> oppure nel <a href="{{ site.telegram }}">gruppo Telegram</a>.</li>
+</ol>
+<p><strong>Esiti:</strong> «non conforme» se manca un requisito bloccante; «conforme» se tutti i bloccanti hanno almeno qualità 2 e l'indice di qualità è almeno 0,70; «non valutabile» se il documento rinvia a una valutazione che non è nel testo o è un modulo d'ordine. La sovranità digitale ha un punteggio a parte (0-6) e non incide sull'esito.</p>
+</div>

@@ -1,0 +1,300 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_senza_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "Il CIG acquisito tramite la piattaforma di approvvigionamento digitale è B8E7567263.",
+   "nota": "Il documento identifica l'amministrazione, l'oggetto, il CIG, il CUP, la data e la firma del Direttore Generale, e nomina il RUP. Il requisito è soddisfatto."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "dalla valutazione comparativa di tipo tecnico ed economico tra le soluzioni disponibili sul mercato, effettuata secondo le modalità e i criteri definiti dall’AgID e confermata in occasione dell’aggiornamento del fabbisogno 2025",
+   "nota": "La valutazione viene solo dichiarata, con una parafrasi dell'art. 68. L'unico motivo legato al caso è la continuità con la piattaforma in uso, e manca qualsiasi confronto fra soluzioni. Per migliorare: riportare il confronto o allegare la valutazione identificandola."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "La presente determina sarà pubblicata nella sezione “Amministrazione Trasparente”",
+   "nota": "La pubblicazione in Amministrazione Trasparente è prevista in modo esplicito (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la gestione e distribuzione delle risorse visive di comunicazione e marketing, le funzioni di firma elettronica per la gestione delle partnership e i sistemi integrati di analisi dei dati",
+   "nota": "Il documento accenna ad alcune funzioni, ma le descrive come servizi Adobe. Non distingue i requisiti indispensabili da quelli non indispensabili e non indica norme tecniche. Per migliorare: descrivere il fabbisogno in termini funzionali, con requisiti indispensabili e vincoli (LG Fasi 1.1-1.2)."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "si rende necessario procedere al rinnovo delle licenze Adobe",
+   "nota": "L'esigenza è formulata come un marchio (licenze Adobe). Per migliorare: esprimere le esigenze come funzioni e spiegare perché un requisito indispensabile, se c'è, lo soddisfa solo Adobe (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La continuità operativa è il motivo principale della scelta, ma il costo di una migrazione e della formazione non è stimato per nessuna alternativa (requisito del progetto)."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non c'è traccia di una ricerca di soluzioni a riuso nel catalogo Developers Italia. Per migliorare: documentare la ricerca con data, parole chiave e risultati con link (LG Fase 2.1)."
+  },
+  {
+   "id": "C3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non nomina alcun candidato a riuso od open source."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il riuso e l'open source sono esclusi come categorie con una parafrasi della norma, senza nominare soluzioni né indicare requisiti non coperti. Per migliorare: per ogni soluzione scartata indicare il requisito indispensabile non coperto e il costo o i tempi dell'adattamento (requisito del progetto)."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non c'è traccia di una ricerca di soluzioni open source su Developers Italia (LG Fase 2.4)."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il catalogo europeo EU OSS non viene consultato (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non nomina candidati open source."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La mancanza di competenze interne non viene invocata."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la piattaforma Adobe costituisce la soluzione tecnologica centrale per la gestione dei contenuti e dei servizi digitali del portale Italia.it, garantendo continuità operativa e coerenza con l’architettura informatica ministeriale",
+   "nota": "L'impossibilità di usare altre soluzioni si basa su un motivo generico (continuità con l'architettura esistente) e su una parafrasi del c. 1-ter. Per migliorare: legare l'impossibilità a requisiti indispensabili e a candidati nominati, con costi e tempi di adattamento."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca il confronto con lo sviluppo ex novo («make or buy») (LG § 2.6)."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuno dei 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita dei dati in formato aperto) è dichiarato. La verifica DNSH riguarda un altro tema (LG Fase 3.1)."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Le soluzioni non sono confrontate con i criteri del c. 1-bis (costo complessivo, formati aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio)."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "per un importo totale di spesa complessiva pari a € 674.568,57",
+   "nota": "I costi coprono 12 mesi e solo la soluzione scelta, a prezzi di listino Consip. Mancano il ciclo di vita e il confronto con un perimetro uguale per tutte le soluzioni."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il costo di uscita (migrazione verso un'altra soluzione) non è stimato. Per una scelta proprietaria è un requisito bloccante (LG § 2.3.2)."
+  },
+  {
+   "id": "F6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento dice che si acquistano servizi cloud applicativi Adobe, ma non indica la classe dei dati né la qualifica ACN del servizio (requisito del progetto)."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La decisione non discende da un confronto documentato (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Si acquistano licenze: non si sviluppa né si modifica software."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Le licenze durano 12 mesi, ma il documento non dice quando rifare la valutazione (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è indicato dove sono trattati i dati."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "L'esposizione del fornitore a leggi extra-UE non è considerata."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Le chiavi crittografiche non sono citate."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Codice aperto, diritto di audit e standard aperti non sono citati."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La dipendenza da un fornitore extra-UE non viene analizzata."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non si dice come garantire la continuità se il fornitore ritira il prodotto o il supporto."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "B4",
+  "C2",
+  "C4",
+  "D1",
+  "E3",
+  "F3"
+ ],
+ "indice_qualita": 0.18,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I1",
+  "I2",
+  "I3",
+  "I4",
+  "I5",
+  "I6",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto",
+  "allegato_mancante",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Determina del Ministero del Turismo che rinnova le licenze e i servizi cloud Adobe per il Tourism Digital Hub (circa 674.000 € IVA esclusa) tramite la convenzione Consip Multibrand 7. L'identificazione dell'atto e la pubblicazione sono curate bene. La valutazione comparativa però è solo dichiarata con una parafrasi dell'art. 68 e non è identificata con numero, data o ufficio, quindi non vale come rinvio. Mancano la ricerca su Developers Italia (riuso e open source), le motivazioni degli scarti, i 5 requisiti di ammissione e il costo di uscita. Le esigenze sono scritte attorno al marchio. L'unico motivo è la continuità. Esito non conforme (B4 e C4 sono requisiti del progetto, ma C2, D1, E3 e F3 sono obblighi delle LG). La convenzione Consip non esonera dalla valutazione.",
+ "miglioramenti": [
+  "C2/D1: documentare la ricerca su Developers Italia (riuso e open source) con data, parole chiave e risultati con link, oppure allegare la valutazione indicandone numero, data e ufficio.",
+  "E1/C4: per ogni alternativa nominata indicare quale requisito indispensabile non copre e il costo o i tempi per adattarla, invece di richiamare la sola continuità.",
+  "E3: dichiarare, con un riscontro contrattuale, interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto per i servizi Adobe.",
+  "F3/F2: stimare il costo di uscita (migrazione dei contenuti AEM e dei dati di analisi) e un TCO pluriennale con lo stesso perimetro per tutte le soluzioni.",
+  "B4/B1: riscrivere il fabbisogno come funzioni misurabili (CMS, gestione degli asset digitali, analisi dei dati, firma elettronica), senza citare il marchio."
+ ],
+ "_meta": {
+  "sha256": "ed5e9650dc5174b8820682c6f55fb782162d5163763725d835cd0aa415d10707",
+  "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2025/11/Determina-Adobe-2025-_04_11_2025_DG_v.3.0_signed_Marcato.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-10T18:39:38+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.2977462
+ },
+ "_calcolato": {
+  "esito": "non_conforme",
+  "indice_qualita": 0.18,
+  "bloccanti_mancanti": [
+   "B4",
+   "C2",
+   "C4",
+   "D1",
+   "E3",
+   "F3"
+  ],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

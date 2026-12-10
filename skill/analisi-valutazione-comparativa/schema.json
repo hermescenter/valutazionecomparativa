@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://valutazionecomparativa.it/skill/analisi/schema-0.3.json",
+  "title": "Analisi di una valutazione comparativa (art. 68 CAD) - requisiti 0.3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["versione_requisiti", "tipo_documento", "categoria_scelta", "percorso", "requisiti", "bloccanti_mancanti", "indice_qualita", "esito", "motivo_non_valutabile", "sovranita_digitale", "segnali", "confidenza", "revisione_umana_consigliata", "motivi_revisione", "sintesi", "miglioramenti"],
+  "properties": {
+    "versione_requisiti": {"type": "string", "enum": ["0.3", "0.2"]},
+    "tipo_documento": {"type": "string", "enum": ["valutazione_autonoma", "determina_con_valutazione", "determina_senza_valutazione", "determina_con_rinvio", "ordinativo_convenzione", "affidamento_in_house", "atto_successivo", "relazione_parziale", "altro"]},
+    "categoria_scelta": {"type": "string", "enum": ["riuso", "open_source", "proprietario", "sviluppo_ex_novo", "misto", "non_indicata"]},
+    "percorso": {"type": "string", "enum": ["completo", "semplificato"]},
+    "requisiti": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "applicabile", "presenza", "qualita", "citazione", "nota"],
+        "properties": {
+          "id": {"type": "string", "enum": ["A1", "A3", "A5", "B1", "B4", "B5", "C2", "C3", "C4", "D1", "D3", "D4", "D6", "E1", "E2", "E3", "F1", "F2", "F3", "F6", "G1", "G3", "G5", "H1", "H2", "H4", "H6", "H7", "H8"]},
+          "applicabile": {"type": "boolean"},
+          "presenza": {"type": "string", "enum": ["presente", "parziale", "assente", "non_applicabile"]},
+          "qualita": {"enum": [0, 1, 2, 3, null]},
+          "citazione": {"type": "string"},
+          "nota": {"type": "string"}
+        }
+      }
+    },
+    "bloccanti_mancanti": {"type": "array", "items": {"type": "string", "enum": ["A3", "B4", "C2", "C4", "D1", "E1", "E3", "F3"]}},
+    "indice_qualita": {"type": ["number", "null"]},
+    "esito": {"type": "string", "enum": ["conforme", "parzialmente_conforme", "non_conforme", "non_valutabile"]},
+    "motivo_non_valutabile": {"enum": ["rinvio_a_documento_non_fornito", "modulo_d_ordine", "documento_parziale", "non_pertinente_o_illeggibile", null]},
+    "sovranita_digitale": {"enum": [0, 1, 2, 3, 4, 5, 6]},
+    "segnali": {"type": "array", "items": {"type": "string", "enum": ["I1", "I2", "I3", "I4", "I5", "I6", "I7", "I8", "I9", "I10"]}},
+    "confidenza": {"type": "string", "enum": ["alta", "media", "bassa"]},
+    "revisione_umana_consigliata": {"type": "boolean"},
+    "motivi_revisione": {"type": "array", "items": {"type": "string", "enum": ["testo_incompleto_o_ocr", "allegato_mancante", "tipo_documento_incerto", "esito_vicino_alla_soglia", "data_incerta", "possibili_istruzioni_nel_documento", "affermazioni_da_verificare"]}},
+    "sintesi": {"type": "string"},
+    "miglioramenti": {"type": "array", "items": {"type": "string"}}
+  }
+}

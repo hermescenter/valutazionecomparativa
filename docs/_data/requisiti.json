@@ -1,0 +1,207 @@
+{
+ "requisiti": [
+  {
+   "id": "A1",
+   "bloccante": false,
+   "livello": "PROGETTO",
+   "breve": "Identifica amministrazione, procedimento (oggetto, CIG se c'è), data, e chi ha redatto e approvato il documento (ruolo).",
+   "testo": "Identifica amministrazione, procedimento (oggetto, CIG se c'è), data, e chi ha redatto e approvato il documento (ruolo)."
+  },
+  {
+   "id": "A3",
+   "bloccante": true,
+   "livello": "OBBLIGO",
+   "breve": "Contiene una valutazione vera: confronta soluzioni o spiega con fatti del caso perché non ci sono alternative.",
+   "testo": "Contiene una valutazione vera: confronta soluzioni o spiega con fatti del caso perché non ci sono alternative. La formula di rito o la copia della norma non bastano. La forma è libera."
+  },
+  {
+   "id": "A5",
+   "bloccante": false,
+   "livello": "PROGETTO (diventerà OBBLIGO se l'AG 476 sarà approvato)",
+   "breve": "Dice dove è pubblicato (Amministrazione trasparente) o lo prevede.",
+   "testo": "Dice dove è pubblicato (Amministrazione trasparente) o lo prevede."
+  },
+  {
+   "id": "B1",
+   "bloccante": false,
+   "livello": "OBBLIGO",
+   "breve": "Descrive le esigenze: fabbisogno, requisiti indispensabili e non, vincoli di budget e di tempo, norme tecniche da rispettare.",
+   "testo": "Descrive le esigenze: fabbisogno, requisiti indispensabili e non, vincoli di budget e di tempo, norme tecniche da rispettare."
+  },
+  {
+   "id": "B4",
+   "bloccante": true,
+   "livello": "PROGETTO",
+   "breve": "Neutralità: le esigenze descrivono funzioni, non un prodotto o un marchio.",
+   "testo": "Neutralità: le esigenze descrivono funzioni, non un prodotto o un marchio. Se un requisito indispensabile lo soddisfa un solo prodotto, il documento spiega perché."
+  },
+  {
+   "id": "B5",
+   "bloccante": false,
+   "livello": "PROGETTO",
+   "breve": "Continuità con l'esistente e abitudini degli utenti non bastano da sole: se pesano, il loro costo (migrazione, formazione) è stimato per tutte le soluzioni.",
+   "testo": "Continuità con l'esistente e abitudini degli utenti non bastano da sole: se pesano, il loro costo (migrazione, formazione) è stimato per tutte le soluzioni."
+  },
+  {
+   "id": "C2",
+   "bloccante": true,
+   "livello": "OBBLIGO (ricerca) · PROGETTO (documentazione)",
+   "breve": "Si cercano prima soluzioni a riuso di altre PA sul catalogo Developers Italia, prima della scelta.",
+   "testo": "Si cercano prima soluzioni a riuso di altre PA sul catalogo Developers Italia, prima della scelta. La qualità dipende da quanto la ricerca è documentata (data, parole chiave, risultati con link)."
+  },
+  {
+   "id": "C3",
+   "bloccante": false,
+   "livello": "OBBLIGO",
+   "breve": "Ogni candidato a riuso o open source è valutato come chiedono le LG: conformità almeno dichiarata (interoperabilità, protezione dei dati, sicurezza, accessibilità) e parametri di qualità (copertura dei requisiti, manutentore, dipendenze, competenze, PA che lo usano, vitalità).",
+   "testo": "Ogni candidato a riuso o open source è valutato come chiedono le LG: conformità almeno dichiarata (interoperabilità, protezione dei dati, sicurezza, accessibilità) e parametri di qualità (copertura dei requisiti, manutentore, dipendenze, competenze, PA che lo usano, vitalità). Un candidato che copre la maggior parte dei requisiti ed è adattabile resta in gara: l'adattamento entra nei costi e nei tempi."
+  },
+  {
+   "id": "C4",
+   "bloccante": true,
+   "livello": "PROGETTO",
+   "breve": "Ogni soluzione a riuso od open source scartata ha una motivazione specifica: quale requisito indispensabile non copre e perché adattarla costa troppo o richiede troppo tempo.",
+   "testo": "Ogni soluzione a riuso od open source scartata ha una motivazione specifica: quale requisito indispensabile non copre e perché adattarla costa troppo o richiede troppo tempo."
+  },
+  {
+   "id": "D1",
+   "bloccante": true,
+   "livello": "OBBLIGO",
+   "breve": "Se il riuso non basta, si cercano soluzioni open source almeno su Developers Italia, con la stessa documentazione di C2.",
+   "testo": "Se il riuso non basta, si cercano soluzioni open source almeno su Developers Italia, con la stessa documentazione di C2."
+  },
+  {
+   "id": "D3",
+   "bloccante": false,
+   "livello": "PROGETTO",
+   "breve": "La ricerca open source comprende anche il catalogo europeo (EU OSS Catalogue).",
+   "testo": "La ricerca open source comprende anche il catalogo europeo (EU OSS Catalogue)."
+  },
+  {
+   "id": "D4",
+   "bloccante": false,
+   "livello": "OBBLIGO",
+   "breve": "Per ogni candidato open source si verifica la licenza (approvata OSI) e la compatibilità con l'uso previsto.",
+   "testo": "Per ogni candidato open source si verifica la licenza (approvata OSI) e la compatibilità con l'uso previsto."
+  },
+  {
+   "id": "D6",
+   "bloccante": false,
+   "livello": "PROGETTO",
+   "breve": "La mancanza di competenze interne non basta a scartare l'open source: si considera anche l'erogazione come servizio o da un fornitore.",
+   "testo": "La mancanza di competenze interne non basta a scartare l'open source: si considera anche l'erogazione come servizio o da un fornitore."
+  },
+  {
+   "id": "E1",
+   "bloccante": true,
+   "livello": "OBBLIGO",
+   "breve": "Il proprietario è scelto solo con una motivazione dell'impossibilità: perché nessuna soluzione a riuso od open source soddisfa le esigenze almeno in larga misura.",
+   "testo": "Il proprietario è scelto solo con una motivazione dell'impossibilità: perché nessuna soluzione a riuso od open source soddisfa le esigenze almeno in larga misura. La decisione la richiama."
+  },
+  {
+   "id": "E2",
+   "bloccante": false,
+   "livello": "OBBLIGO",
+   "breve": "Si confrontano proprietario e sviluppo ex novo («make or buy»).",
+   "testo": "Si confrontano proprietario e sviluppo ex novo («make or buy»). Per acquisti piccoli basta spiegare perché lo sviluppo non è proporzionato."
+  },
+  {
+   "id": "E3",
+   "bloccante": true,
+   "livello": "OBBLIGO",
+   "breve": "La soluzione proprietaria rispetta i 5 requisiti di ammissione: interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita e completa dei dati in formato aperto.",
+   "testo": "La soluzione proprietaria rispetta i 5 requisiti di ammissione: interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita e completa dei dati in formato aperto."
+  },
+  {
+   "id": "F1",
+   "bloccante": false,
+   "livello": "OBBLIGO",
+   "breve": "Le soluzioni sono confrontate con i criteri del c. 1-bis: costo complessivo, formati e interfacce aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio.",
+   "testo": "Le soluzioni sono confrontate con i criteri del c. 1-bis: costo complessivo, formati e interfacce aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio."
+  },
+  {
+   "id": "F2",
+   "bloccante": false,
+   "livello": "OBBLIGO (ciclo di vita, cloud) · PROGETTO (perimetro, voci, fonti)",
+   "breve": "Il costo complessivo (TCO) copre il ciclo di vita, con lo stesso perimetro per tutte le soluzioni, voci separate e fonte dei prezzi.",
+   "testo": "Il costo complessivo (TCO) copre il ciclo di vita, con lo stesso perimetro per tutte le soluzioni, voci separate e fonte dei prezzi. Se c'è la scelta fra installazione propria e servizio cloud, la decide il TCO. Precisione proporzionata all'importo."
+  },
+  {
+   "id": "F3",
+   "bloccante": true,
+   "livello": "OBBLIGO",
+   "breve": "Il TCO comprende il costo di uscita (migrazione verso un'altra soluzione). ⛔ solo se si sceglie il proprietario.",
+   "testo": "Il TCO comprende il costo di uscita (migrazione verso un'altra soluzione). ⛔ solo se si sceglie il proprietario."
+  },
+  {
+   "id": "F6",
+   "bloccante": false,
+   "livello": "PROGETTO (l'obbligo di qualifica esiste nel Regolamento ACN; riportarlo qui lo chiede il progetto)",
+   "breve": "Per un servizio cloud indica la classe dei dati (ordinari, critici, strategici) e la qualifica ACN del servizio.",
+   "testo": "Per un servizio cloud indica la classe dei dati (ordinari, critici, strategici) e la qualifica ACN del servizio."
+  },
+  {
+   "id": "G1",
+   "bloccante": false,
+   "livello": "PROGETTO",
+   "breve": "La decisione discende dal confronto; i pesi, se usati, sono dichiarati prima.",
+   "testo": "La decisione discende dal confronto; i pesi, se usati, sono dichiarati prima."
+  },
+  {
+   "id": "G3",
+   "bloccante": false,
+   "livello": "PROGETTO (gli obblighi sono di legge; indicarli qui lo chiede il progetto)",
+   "breve": "Se si sviluppa o si modifica software: titolarità del codice per la PA, rilascio con licenza aperta e publiccode.yml, allegati A, B o D delle LG nei documenti di gara.",
+   "testo": "Se si sviluppa o si modifica software: titolarità del codice per la PA, rilascio con licenza aperta e publiccode.yml, allegati A, B o D delle LG nei documenti di gara. Il rilascio non è dovuto per motivate ragioni di ordine e sicurezza pubblica, difesa nazionale e consultazioni elettorali."
+  },
+  {
+   "id": "G5",
+   "bloccante": false,
+   "livello": "PROGETTO",
+   "breve": "Indica quando rifare la valutazione (scadenza, rinnovo, cambio di esigenze).",
+   "testo": "Indica quando rifare la valutazione (scadenza, rinnovo, cambio di esigenze)."
+  },
+  {
+   "id": "H1",
+   "bloccante": false,
+   "livello": "OPZIONALE",
+   "breve": "Dati e metadati trattati in UE.",
+   "testo": "Dati e metadati trattati in UE."
+  },
+  {
+   "id": "H2",
+   "bloccante": false,
+   "livello": "OPZIONALE",
+   "breve": "Esposizione del fornitore a leggi extra-UE (es. CLOUD Act) e obbligo di segnalare gli accessi di autorità extra-UE.",
+   "testo": "Esposizione del fornitore a leggi extra-UE (es. CLOUD Act) e obbligo di segnalare gli accessi di autorità extra-UE."
+  },
+  {
+   "id": "H4",
+   "bloccante": false,
+   "livello": "OPZIONALE",
+   "breve": "Chiavi crittografiche gestite dall'amministrazione.",
+   "testo": "Chiavi crittografiche gestite dall'amministrazione."
+  },
+  {
+   "id": "H6",
+   "bloccante": false,
+   "livello": "OPZIONALE",
+   "breve": "Codice aperto, diritto di audit, API e standard non proprietari.",
+   "testo": "Codice aperto, diritto di audit, API e standard non proprietari."
+  },
+  {
+   "id": "H7",
+   "bloccante": false,
+   "livello": "OPZIONALE",
+   "breve": "Dipendenze critiche da fornitori extra-UE.",
+   "testo": "Dipendenze critiche da fornitori extra-UE."
+  },
+  {
+   "id": "H8",
+   "bloccante": false,
+   "livello": "OPZIONALE",
+   "breve": "Continuità se il fornitore ritira prodotto o supporto.",
+   "testo": "Continuità se il fornitore ritira prodotto o supporto."
+  }
+ ]
+}

@@ -6,15 +6,17 @@ description: "Base dati aperta dei documenti di valutazione comparativa del soft
 # Base dati delle valutazioni comparative
 
 {% assign d = site.data.documenti %}
-Documenti di valutazione comparativa del software (art. 68 CAD) **pubblicati dalle pubbliche amministrazioni**, raccolti dal nostro [crawler](crawler.html) a partire da ricerche sul web e segnalazioni. I dati sono aperti (CC BY-SA 4.0): [CSV]({{ site.repo }}/blob/main/dati/export/documenti.csv) · [JSON]({{ site.repo }}/blob/main/dati/export/documenti.json).
+Documenti di valutazione comparativa del software (art. 68 CAD) **pubblicati dalle pubbliche amministrazioni**, raccolti dal nostro [crawler](crawler.html) a partire da ricerche sul web, da piste proposte da un [pannello di modelli linguistici]({{ site.repo }}/tree/main/strumenti/pannello_llm) (ognuna verificata aprendo il documento) e da segnalazioni. I dati sono aperti (CC BY-SA 4.0): [CSV]({{ site.repo }}/blob/main/dati/export/documenti.csv) · [JSON]({{ site.repo }}/blob/main/dati/export/documenti.json).
 
 {% if d %}**Aggiornato:** {{ d.aggiornato | slice: 0, 10 }} · semi esaminati: {{ d.semi }} · valutazioni riconosciute: {{ d.conteggi.valutazione_comparativa | default: 0 }} · candidati da rivedere: {{ d.conteggi.candidato | default: 0 }} · segnalati ma non scaricati: {% assign ns = d.documenti | where: 'classe', 'segnalato_non_scaricato' %}{{ ns | size }}
 
 > La classificazione è **automatica e preliminare**: ogni scheda va ancora rivista. Una valutazione che non compare qui non è per forza assente: la raccolta è appena iniziata. Segnalateci i documenti che conoscete con un [ticket]({{ site.repo }}/issues).
 
-| ente | documento | data | esito probabile | fornitori citati | classe |
+Per i documenti già analizzati, la colonna «analisi LLM» porta alla scheda nel [cruscotto](cruscotto.html), con presenza e qualità di ogni requisito.
+
+| ente | documento | data | scelta probabile | classe | analisi LLM |
 |---|---|---|---|---|---|
-{% for x in d.documenti %}| {{ x.ente | default: "—" }} | [{{ x.titolo | default: "documento" | truncate: 70 }}]({{ x.url }}) | {{ x.data_documento }} | {{ x.esito | replace: "_", " " }} | {{ x.fornitori_citati }} | {% if x.classe == "valutazione_comparativa" %}valutazione{% elsif x.classe == "segnalato_non_scaricato" %}segnalato, non scaricato{% else %}da rivedere{% endif %} |
+{% assign docs = d.documenti | sort: "ente" %}{% for x in docs %}{% assign e = site.data.esiti[x.sha256] %}| {{ x.ente | default: "—" }} | [{{ x.titolo | default: "documento" | truncate: 70 }}]({{ x.url }}) | {{ x.data_documento }} | {{ x.esito | replace: "_", " " }} | {% if x.classe == "valutazione_comparativa" %}valutazione{% elsif x.classe == "segnalato_non_scaricato" %}segnalato, non scaricato{% else %}da rivedere{% endif %} | {% if e %}[{{ e.esito | replace: "_", " " }}](cruscotto.html#d={{ x.sha256 | slice: 0, 12 }}){% else %}—{% endif %} |
 {% endfor %}
 {% else %}La raccolta è in corso: i primi documenti compariranno qui a breve.{% endif %}
 

@@ -1,0 +1,288 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_rinvio",
+ "categoria_scelta": "riuso",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "su proposta del Dirigente dell'Area Flussi documentali e archivio del personale;",
+   "nota": "Il documento indica l'amministrazione, l'oggetto, il CIG, la data e i ruoli di chi propone, redige e adotta l'atto."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "tecnico-economica tra la soluzione SEP già in uso presso la Città Metropolitana di Roma Capitale e la soluzione applicativa proposta dall’attuale fornitore del sistema Prosa",
+   "nota": "L'atto riassume un confronto fra tre scenari, ma solo SEP è nominato; la terza soluzione non è identificata. L'analisi completa sta nello SFAT e nella relazione, che non sono allegati."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "istituzionale della Regione Lazio www.regione.lazio.it, Sezione Amministrazione trasparente.",
+   "nota": "Il documento indica dove è pubblicato. Sarebbe utile pubblicare anche lo SFAT e la relazione di valutazione (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "altre, le macrofunzioni di: protocollazione, gestione delle caselle PEC e-mail, assegnazione e",
+   "nota": "Sono indicati le macrofunzioni, il vincolo di tempo (scadenza del contratto in essere) e il budget. Manca la distinzione fra requisiti indispensabili e non indispensabili."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Sistema Pro.SA con una piattaforma di nuova generazione che soddisfi le necessità degli Enti",
+   "nota": "Le esigenze sono descritte in termini funzionali e il prodotto compare solo nella scelta."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La continuità con il sistema attuale non è usata come motivo della scelta: l'atto prevede di sostituirlo."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il testo non contiene alcuna traccia di ricerca sul catalogo Developers Italia: SEP è indicato solo perché è in uso presso la Città Metropolitana. La ricerca potrebbe essere nello SFAT, che non è stato fornito."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "il riuso della piattaforma SEP copre integralmente, senza riserve, i macro-requisiti tecnico-",
+   "nota": "Per SEP sono indicati la copertura dei requisiti, l'interoperabilità (ModI, ParER), la PA che lo usa e la maturità. Mancano l'accessibilità, la sicurezza e la protezione dei dati dichiarate per il prodotto, il manutentore e la vitalità del progetto."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Dal testo non risulta lo scarto di alcun candidato a riuso od open source: le alternative sono la soluzione dell'attuale fornitore e una terza soluzione non identificata."
+  },
+  {
+   "id": "D1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È scelto il riuso."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È scelto il riuso."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È scelto il riuso (vedi i casi frequenti)."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È scelto il riuso e le competenze non sono invocate."
+  },
+  {
+   "id": "E1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario."
+  },
+  {
+   "id": "E2",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario."
+  },
+  {
+   "id": "E3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "(database PostgreSQL e Modello di Interoperabilità AgID, dispone di un’integrazione nativa",
+   "nota": "Sono richiamati il costo, l'interoperabilità e i formati aperti. Sicurezza e protezione dei dati compaiono solo come quadro normativo; i livelli di servizio mancano."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "motore di workflow open-source, presenta il minore costo complessivo tra gli scenari",
+   "nota": "Il minor costo è affermato senza cifre per le alternative; sono indicati solo gli importi della soluzione scelta. La scelta fra CED regionale e cloud resta aperta e non è decisa dal TCO."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è stimato il costo di uscita dalla nuova soluzione. Non è bloccante, perché la scelta è il riuso."
+  },
+  {
+   "id": "F6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "L'installazione in cloud è un'opzione, ma non sono indicate la classe dei dati né la qualifica ACN (requisito del progetto)."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "dal confronto degli scenari di sostituzione del sistema attualmente in esercizio (Pro.SA per il",
+   "nota": "La decisione discende dal confronto fra scenari; non sono dichiarati pesi né criteri di punteggio."
+  },
+  {
+   "id": "G3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "disciplinare l’attività di Co-sviluppo e Manutenzione Evolutiva del software Open Source relativo al",
+   "nota": "È previsto un adeguamento funzionale con co-sviluppo, ma il documento non dice nulla su titolarità del codice, licenza aperta, publiccode.yml e allegati LG (requisito del progetto)."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice quando rifare la valutazione."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è indicata la localizzazione dei dati in caso di cloud."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "interoperabilità per la conservazione digitale, garantisce autonomia di governance grazie al",
+   "nota": "Il documento richiama codice FLOSS, motore di workflow open source, PostgreSQL e Modello di Interoperabilità AgID."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "motore di workflow open-source, presenta il minore costo complessivo tra gli scenari",
+   "nota": "L'autonomia data dall'open source è citata, ma non c'è un piano di continuità se il manutentore si ritira."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "C2"
+ ],
+ "indice_qualita": 0.48,
+ "esito": "non_valutabile",
+ "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "sovranita_digitale": 1,
+ "segnali": [
+  "I2",
+  "I4",
+  "I7",
+  "I9"
+ ],
+ "confidenza": "bassa",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "La determina sceglie il riuso di SEP, il sistema della Città Metropolitana di Roma Capitale, ed è un caso positivo: le esigenze sono funzionali e il documento riassume un confronto fra tre scenari, con argomenti sull'interoperabilità e sull'open source. La valutazione vera e propria, però, sta in documenti identificati ma non forniti: lo Studio di Fattibilità di LAZIOcrea (prot. 0416005 e 0620016/2026) e la relazione della Direzione Trasformazione digitale (prot. 0648763 del 24/06/2026). Per questo l'esito è non valutabile. Nel testo disponibile mancano la ricerca documentata sul catalogo Developers Italia (C2), un TCO con le cifre di tutte le alternative e il costo di uscita. Lo SFAT è scritto dall'in house che riceve l'affidamento (I7).",
+ "miglioramenti": [
+  "C2: allegare o pubblicare lo SFAT e la relazione di valutazione, documentando la ricerca su Developers Italia (data, parole chiave, risultati con link).",
+  "F2: riportare il TCO di tutti e tre gli scenari, con voci separate e fonti, e decidere fra CED regionale e cloud in base al TCO.",
+  "G3: prevedere nell'accordo con la Città Metropolitana la titolarità del codice sviluppato, il rilascio con licenza aperta e l'aggiornamento di publiccode.yml (requisito del progetto).",
+  "C3: dichiarare per SEP la conformità a sicurezza, protezione dei dati e accessibilità, e indicare il manutentore e la vitalità del progetto.",
+  "F6: se si sceglie il cloud, indicare la classe dei dati e la qualifica ACN del servizio (requisito del progetto)."
+ ],
+ "_meta": {
+  "sha256": "bd193466996a9faf29e5f3b882554282f2a871815845e8715190b85db486b8cb",
+  "url": "https://www.regione.lazio.it/sites/default/files/amministrazione-trasparente/atti-procedure-affidamento/G09602-10072026.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-10T18:43:31+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.32825820000000006
+ },
+ "_calcolato": {
+  "esito": "non_valutabile",
+  "indice_qualita": 0.48,
+  "bloccanti_mancanti": [
+   "C2"
+  ],
+  "sovranita_digitale": 1
+ },
+ "_controlli": [
+  "C3: citazione non trovata alla lettera nel testo"
+ ]
+}

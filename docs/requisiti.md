@@ -1,142 +1,174 @@
 ---
 title: Requisiti per un documento di valutazione comparativa
-description: "Requisiti stringenti per i documenti di valutazione comparativa del software (art. 68 CAD): riuso, preferenza per il software libero, consultazione dei cataloghi italiano ed europeo, motivazione dell'acquisto proprietario, TCO con costo di uscita e, come opzione, sovranità digitale. Base degli skill per LLM."
+description: "Requisiti per i documenti di valutazione comparativa del software (art. 68 CAD): riuso, preferenza per il software libero, ricerca documentata nei cataloghi, motivazione dell'acquisto proprietario, costo complessivo con costo di uscita, scala di qualità 0-3 e, a parte, sovranità digitale. Base degli skill per LLM."
 ---
 
 # Requisiti per un documento di valutazione comparativa
 
-**Versione 0.1 del 10/12/2026 · bozza da rivedere.** Questi requisiti servono a due cose: **valutare** i documenti che le PA pubblicano (skill di analisi) e **scriverne** di nuovi (skill di produzione e procedura guidata). Sono volutamente **stringenti** su riuso, software libero e consultazione dei cataloghi.
+**Versione 0.3 del 10/12/2026 · bozza da rivedere.** Questi requisiti servono a due cose: **valutare** i documenti che le PA pubblicano (skill di analisi) e **scriverne** di nuovi (skill di produzione). Sono volutamente **severi** su riuso, software libero e ricerche documentate. Dove il progetto chiede più della legge, lo dice.
 
-Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html) (det. 115/2019, «LG»), schema di riordino del CAD (AG 476), Regolamento cloud ACN 21007/2024 e fonti europee. L'analisi completa è in [Linee guida AgID e modelli](ricerca/linee-guida-e-modelli.html) e [Fonti e quadro normativo](ricerca/fonti.html).
+Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html) (det. 115/2019, «LG»), schema di riordino del CAD (AG 476, non ancora in vigore), Regolamento cloud ACN 21007/2024 e fonti europee. L'analisi completa è in [Linee guida AgID e modelli](ricerca/linee-guida-e-modelli.html) e [Fonti e quadro normativo](ricerca/fonti.html).
 
 ## Come leggere i requisiti
 
-| livello | significato | da dove viene |
-|---|---|---|
-| **OBBLIGO** | richiesto da legge o dalle LG («deve», «MUST», «si richiede») | CAD, LG |
-| **STRINGENTE** | richiesto da questo progetto, più severo delle LG, per rendere la valutazione verificabile e dare vera precedenza a riuso e software libero | interpretazione rigorosa di CAD e LG, guida Developers Italia, fonti UE |
-| **OPZIONALE** | benvenuto, non richiesto: in particolare la sovranità digitale | ACN, fonti UE |
-
-Un requisito **bloccante** (⛔) rende la valutazione **non conforme** se manca, qualunque sia il resto.
-
----
-
-## A. Identificazione e forma
-
-| id | requisito | livello | fonte |
-|---|---|---|---|
-| A1 | Il documento indica l'**amministrazione**, l'ufficio, il **procedimento** di acquisto e, quando esistono, **CIG** e atto che lo approva (determina, decreto). | STRINGENTE | tracciabilità; d.lgs. 36/2023 |
-| A2 | Indica **data**, **versione** e **chi lo ha redatto e approvato** (ruolo). Le LG non dicono chi firma: il progetto chiede che sia indicato, con il coinvolgimento del Responsabile per la transizione al digitale (art. 17 c. 1 lett. j-bis CAD). | STRINGENTE | LG silenti; art. 17 CAD |
-| A3 | È un **documento autonomo** o una sezione riconoscibile della determina, non una frase di stile («effettuata la valutazione comparativa…») senza contenuto. | STRINGENTE ⛔ | art. 68 c. 1-ter («motivatamente») |
-| A4 | È **conservato agli atti** del procedimento. | OBBLIGO | LG Fase 2.7 |
-| A5 | È **pubblicato** sul sito istituzionale, in Amministrazione trasparente. Oggi è raccomandato; diventerà obbligatorio, **secondo il modello standard AgID**, se lo schema AG 476 sarà approvato così. | STRINGENTE (oggi) · OBBLIGO (dopo la riforma) | AG 476 art. 6 |
-| A6 | Usa il **modello standard AgID** quando sarà adottato. Fino ad allora segue la struttura delle 3 macro-fasi delle LG. | OBBLIGO futuro | AG 476 art. 6 |
-
-## B. Esigenze (Macro fase 1)
-
-| id | requisito | livello | fonte |
-|---|---|---|---|
-| B1 | Descrive il **fabbisogno**: contesto, processi, obiettivi. | OBBLIGO | LG Fase 1.1 |
-| B2 | Elenca i **requisiti** distinguendo **indispensabili** e **non indispensabili**. | OBBLIGO | LG Fase 1.1 |
-| B3 | Indica i **vincoli**: budget (Tbilancio), tempi (Ttempi), norme tecniche (accessibilità, interoperabilità, sicurezza). | OBBLIGO | LG Fase 1.2 |
-| B4 | **Neutralità tecnologica:** i requisiti descrivono funzioni e risultati, **non un prodotto o un marchio**; nessun requisito indispensabile è soddisfatto da una sola soluzione commerciale senza una motivazione esplicita. | STRINGENTE ⛔ | art. 68 c. 1 (neutralità tecnologica); COM(2026) 503 § 4.3 |
-| B5 | La «**continuità con il sistema esistente**» o la familiarità degli utenti non è da sola un requisito indispensabile: se pesa, va quantificata nel TCO (costi di migrazione e formazione) per **tutte** le soluzioni. | STRINGENTE | LG § 2.3.2, § 2.7 |
-
-## C. Riuso di soluzioni di altre PA (Macro fase 2, prima parte)
-
-| id | requisito | livello | fonte |
-|---|---|---|---|
-| C1 | L'esame del **riuso viene prima** di ogni altra soluzione. | OBBLIGO ⛔ | LG § 2.5 («deve prima») |
-| C2 | La ricerca è fatta sul **catalogo di Developers Italia** ed è **documentata**: data, parole chiave e categorie usate, elenco dei risultati (nome e link). «Non ci sono soluzioni» senza traccia della ricerca non è accettabile. | OBBLIGO (ricerca) · STRINGENTE (documentazione) ⛔ | LG Fase 2.1 |
-| C3 | Ogni soluzione a riuso trovata è valutata con i **7 parametri** delle LG: copertura dei requisiti, manutentore, accordi esistenti, dipendenze, competenze interne, PA che la usano, **vitalità**; con verifica della conformità dichiarata (interoperabilità, privacy, sicurezza, accessibilità). | OBBLIGO | LG Fase 2.2 |
-| C4 | Per ogni soluzione scartata c'è una **motivazione specifica** (quale requisito indispensabile non copre e perché un adattamento non è sostenibile per costo o tempi). | STRINGENTE ⛔ | LG § 2.5.2 («maggior parte dei requisiti») |
-| C5 | Una soluzione che copre **la maggior parte dei requisiti** ed è adattabile resta **eleggibile**: il costo dell'adattamento entra nel TCO (STCO) e nei tempi (Stempi). | OBBLIGO | LG Fase 2.2 |
-| C6 | Se la soluzione è usata da **almeno tre PA**, il documento considera il **riuso collaborativo** (manutenzione ed evoluzione condivise). | OBBLIGO futuro | AG 476, nuovo art. 69 c. 2-ter |
-
-## D. Software libero e open source (Macro fase 2, seconda parte)
-
-| id | requisito | livello | fonte |
-|---|---|---|---|
-| D1 | Se il riuso non basta, la ricerca **deve** estendersi alle soluzioni open source di terzi, **almeno** su Developers Italia. | OBBLIGO ⛔ | LG Fase 2.4 («DEVE») |
-| D2 | La ricerca open source è **documentata** come in C2 (data, chiavi di ricerca, risultati, link). | STRINGENTE ⛔ | LG Fase 2.4 |
-| D3 | La ricerca comprende il **catalogo europeo** del software open source per le PA ([EU OSS Catalogue](https://interoperable-europe.ec.europa.eu/eu-oss-catalogue), portale Interoperable Europe) e almeno un'altra fonte pertinente (repository pubblici, comunità del settore). | STRINGENTE ⛔ | facoltà delle LG Fase 2.4 resa obbligatoria dal progetto; [guida Developers Italia](https://developers.italia.it/it/guide/confrontare-le-soluzioni-software) («consultare… quello europeo»); Reg. UE 2024/903 art. 4 e 8; proposta COM(2026) 502 artt. 41-43 |
-| D4 | Per ogni soluzione open source si verifica la **licenza** (certificata OSI) e la compatibilità con l'uso previsto. | OBBLIGO | LG § 2.3.1, Fase 2.4 |
-| D5 | Le soluzioni open source sono valutate con gli **stessi criteri** del riuso (C3) e con la stessa regola di eleggibilità (C5). | OBBLIGO | LG Fase 2.5 |
-| D6 | Si valuta **anche l'erogazione** dell'open source come servizio (SaaS o gestione da parte di un fornitore qualificato), non solo l'installazione interna: la mancanza di competenze interne non basta a scartarlo. | STRINGENTE | LG § 2.3.1 (cloud come modalità), § 2.8 |
-| D7 | Per ogni soluzione open source scartata c'è una **motivazione specifica** come in C4. | STRINGENTE ⛔ | art. 68 c. 1-ter |
-
-## E. Accertamento dell'impossibilità e soluzioni proprietarie (Macro fase 3)
-
-| id | requisito | livello | fonte |
-|---|---|---|---|
-| E1 | Si passa al proprietario **solo** dopo un **documento di accertata impossibilità** che spiega perché nessuna soluzione a riuso od open source soddisfa le esigenze almeno in larga misura. | OBBLIGO ⛔ | art. 68 c. 1-ter; LG Fase 2.7 |
-| E2 | Si esaminano **insieme** soluzioni proprietarie e **sviluppo ex novo** (con studio di fattibilità e confronto «make or buy»). | OBBLIGO | LG § 2.6, Fasi 3.2-3.3 |
-| E3 | Ogni soluzione proprietaria rispetta i **5 requisiti di ammissione**: interoperabilità (art. 73 CAD), protezione dei dati, misure minime di sicurezza, accessibilità, **esportazione gratuita e in ogni momento dell'intera base dati in formato aperto e documentato**. Ne manca uno: la soluzione è esclusa. | OBBLIGO ⛔ | LG Fase 3.1 |
-| E4 | Il documento esamina il **rischio di lock-in** e la stabilità del fornitore. | OBBLIGO | LG Fase 3.3 |
-| E5 | Per il software sviluppato o personalizzato per la PA si prevede la **titolarità** del codice; una titolarità ceduta per un prezzo più basso non è ammessa. | OBBLIGO | art. 69; LG § 1.5, Fase 3.4 |
-
-## F. Criteri e costo complessivo (TCO)
-
-| id | requisito | livello | fonte |
-|---|---|---|---|
-| F1 | Tutte le soluzioni sono confrontate con i **criteri** dell'art. 68 c. 1-bis come declinati dalle LG: costo complessivo, formati aperti, interfacce aperte, standard di interoperabilità, sicurezza, protezione dei dati, livelli di servizio. | OBBLIGO | art. 68 c. 1-bis; LG § 2.3.2 |
-| F2 | Il **TCO** copre **tutto il ciclo di vita** su una finestra temporale dichiarata (almeno 5 anni per sistemi stabili) ed è calcolato con lo **stesso perimetro** per tutte le soluzioni. | OBBLIGO (ciclo di vita) · STRINGENTE (finestra e perimetro) | LG § 2.7 |
-| F3 | Il TCO comprende il **costo di migrazione verso un'altra soluzione** (costo di uscita) e quello di ingresso (migrazione dei dati, formazione). | OBBLIGO ⛔ | LG § 2.3.2 |
-| F4 | Il TCO separa licenze o canoni, servizi (personalizzazione, installazione, assistenza), infrastruttura, formazione, uscita; indica le **fonti dei prezzi** (listini, convenzioni, preventivi). | STRINGENTE | LG § 2.7 |
-| F5 | La scelta fra installazione propria e SaaS è motivata **con il TCO**. | OBBLIGO | LG § 2.8 |
-| F6 | Per i servizi cloud si indica la **classificazione** dei dati (ordinari, critici, strategici) e il **livello di qualifica ACN** richiesto e posseduto (QC1-QC4). | OBBLIGO | Regolamento ACN 21007/2024 artt. 3 e 17 |
-
-## G. Decisione e obblighi successivi
-
-| id | requisito | livello | fonte |
-|---|---|---|---|
-| G1 | La **decisione** discende dal confronto ed è coerente con i punteggi e il TCO; i pesi dei criteri, se usati, sono dichiarati **prima** del confronto. | STRINGENTE | trasparenza del metodo (tool AgID/Nexa) |
-| G2 | Se si sceglie software proprietario, la motivazione ai sensi del **c. 1-ter** è esplicita e rimanda al documento E1. | OBBLIGO ⛔ | art. 68 c. 1-ter |
-| G3 | Se si sviluppa o modifica software, si prevedono il **rilascio con licenza aperta**, il repository pubblico e il **`publiccode.yml`** su Developers Italia (entro 15 giorni dal rilascio). | OBBLIGO | art. 69; LG § 3.4, All. A |
-| G4 | La gara richiama gli **allegati delle LG** pertinenti (A sviluppo, B manutenzione, D riuso). | OBBLIGO | LG § 3.7-3.9 |
-| G5 | Il documento indica **quando** la valutazione va rifatta (scadenza del contratto, rinnovo, cambio di esigenze). | STRINGENTE | buona pratica; rischio di rinnovi automatici |
-
-## H. Sovranità digitale (facoltativa, benvenuta)
-
-Nessuna norma italiana fa della sovranità digitale un criterio autonomo della valutazione comparativa. Questi requisiti si inseriscono nei criteri del c. 1-bis (sicurezza, garanzie del fornitore, formati aperti) e premiano le valutazioni che li considerano.
-
-| id | requisito | livello | fonte |
-|---|---|---|---|
-| H1 | **Localizzazione dei dati e dei metadati** in UE. | OPZIONALE (obbligo ACN per i servizi cloud qualificati) | ACN All. 3 PR.DS-01 |
-| H2 | **Giurisdizione:** esposizione del fornitore a leggi extra-UE con effetti extraterritoriali (es. CLOUD Act statunitense) e relative garanzie contrattuali. | OPZIONALE | EU Cloud Sovereignty Framework SOV-2 |
-| H3 | **Accessi da autorità extra-UE:** obbligo del fornitore di segnalarli e di chiedere autorizzazione. | OPZIONALE (obbligo ACN per dati strategici) | ACN All. 3 15_S |
-| H4 | **Chiavi crittografiche** gestite dall'amministrazione. | OPZIONALE | ACN All. 3 6_O; EU CSF SOV-3 |
-| H5 | **Portabilità ed exit:** procedure, tempi e costi di uscita documentati e provati. | OPZIONALE | ACN IP.PO-01; LG Fase 3.1 |
-| H6 | **Apertura del codice e degli standard:** licenza aperta, diritto di audit e modifica, API non proprietarie. | OPZIONALE | EU CSF SOV-6; Reg. UE 2024/903 art. 4 par. 6 |
-| H7 | **Filiera e dipendenze** critiche da fornitori extra-UE. | OPZIONALE | EU CSF SOV-5 |
-| H8 | **Continuità operativa** se il fornitore ritira il prodotto o il supporto; competenze interne o in UE. | OPZIONALE | EU CSF SOV-1, SOV-4 |
-| H9 | Livello di sovranità dichiarato secondo i **livelli SEAL** del framework UE (SEAL-0 … SEAL-4). | OPZIONALE | EU Cloud Sovereignty Framework v1.2.1 |
-
-## I. Segnali d'allarme
-
-Non sono requisiti, ma nell'analisi abbassano la valutazione e vanno segnalati:
-
-- requisiti scritti attorno a un prodotto o che citano un marchio;
-- ricerca nei cataloghi non documentata o fatta dopo la scelta;
-- soluzioni open source scartate con formule generiche («non adeguate», «non mature») senza dati;
-- TCO solo per la soluzione scelta, o senza costo di uscita;
-- «continuità», «formazione già fatta» o «integrazione con l'esistente» come unico motivo;
-- rinnovo o estensione di un contratto senza nuova valutazione;
-- adesione a convenzioni o accordi quadro usata per saltare la valutazione quando non è obbligatoria;
-- valutazione datata dopo l'aggiudicazione.
-
-## Esito dell'analisi
-
-Per ogni requisito: **soddisfatto**, **parziale**, **assente** o **non applicabile**, con la citazione del passo del documento. Esito complessivo:
-
-| esito | regola |
+| livello | significato |
 |---|---|
-| **Conforme** | nessun requisito bloccante assente e almeno l'80% dei requisiti OBBLIGO e STRINGENTE applicabili soddisfatto |
-| **Parzialmente conforme** | nessun requisito bloccante assente, ma meno dell'80% soddisfatto |
-| **Non conforme** | almeno un requisito bloccante (⛔) assente |
-| **Non valutabile** | il documento non contiene una valutazione comparativa (solo la frase di rito) |
+| **OBBLIGO** | lo chiede il CAD o lo chiedono le LG («deve», «si richiede»). La colonna «fonte» dice quale. |
+| **PROGETTO** | lo chiede **questo progetto**, non la legge: serve a rendere la valutazione verificabile. Mancare un requisito PROGETTO **non** vuol dire violare la legge. |
+| **OPZIONALE** | benvenuto, non richiesto: la sovranità digitale (sezione H). Ha un punteggio a parte. |
 
-La sovranità digitale (H) dà un punteggio separato, da 0 a 9, che non cambia l'esito.
+- ⛔ **bloccante**: se il requisito si applica e ha qualità 0, la valutazione è **non conforme**.
+- **Si applica se**: molti requisiti valgono solo per un certo percorso. Un documento che sceglie il **riuso** non deve dimostrare l'impossibilità del proprietario.
+- Le norme si leggono **alla data del documento**: un requisito che si fonda solo su una fonte successiva (per esempio il Regolamento ACN 2024 per un atto del 2022) non si applica.
+
+## Requisiti
+
+| id | requisito | livello | si applica se | fonte |
+|---|---|---|---|---|
+| **A1** | Identifica amministrazione, procedimento (oggetto, CIG se c'è), data, e chi ha redatto e approvato il documento (ruolo). | PROGETTO | sempre | tracciabilità; art. 17 c. 1 lett. j-bis CAD (RTD) |
+| **A3** ⛔ | Contiene una **valutazione vera**: confronta soluzioni o spiega con fatti del caso perché non ci sono alternative. La formula di rito o la copia della norma non bastano. La forma è libera. | OBBLIGO | sempre | art. 68 c. 1-bis e 1-ter («motivatamente»); LG § 2.4 («senza vincoli di forma») |
+| **A5** | Dice dove è pubblicato (Amministrazione trasparente) o lo prevede. | PROGETTO (diventerà OBBLIGO se l'AG 476 sarà approvato) | sempre | AG 476 art. 6 |
+| **B1** | Descrive le **esigenze**: fabbisogno, requisiti **indispensabili** e non, vincoli di budget e di tempo, norme tecniche da rispettare. | OBBLIGO | sempre | LG Fasi 1.1-1.2 |
+| **B4** ⛔ | **Neutralità:** le esigenze descrivono funzioni, non un prodotto o un marchio. Se un requisito indispensabile lo soddisfa un solo prodotto, il documento spiega perché. | PROGETTO | sempre | art. 68 c. 1 (neutralità tecnologica) |
+| **B5** | Continuità con l'esistente e abitudini degli utenti non bastano da sole: se pesano, il loro costo (migrazione, formazione) è stimato per tutte le soluzioni. | PROGETTO | si invoca la continuità | LG § 2.3.2, § 2.7 |
+| **C2** ⛔ | Si cercano **prima** soluzioni a riuso di altre PA sul catalogo **Developers Italia**, prima della scelta. La qualità dipende da quanto la ricerca è documentata (data, parole chiave, risultati con link). | OBBLIGO (ricerca) · PROGETTO (documentazione) | sempre | LG § 2.5, Fase 2.1 |
+| **C3** | Ogni candidato a riuso o open source è valutato come chiedono le LG: conformità almeno dichiarata (interoperabilità, protezione dei dati, sicurezza, accessibilità) e parametri di qualità (copertura dei requisiti, manutentore, dipendenze, competenze, PA che lo usano, vitalità). Un candidato che copre la maggior parte dei requisiti ed è adattabile resta in gara: l'adattamento entra nei costi e nei tempi. | OBBLIGO | c'è almeno un candidato | LG Fasi 2.2, 2.5 |
+| **C4** ⛔ | Ogni soluzione a riuso od open source scartata ha una **motivazione specifica**: quale requisito indispensabile non copre e perché adattarla costa troppo o richiede troppo tempo. | PROGETTO | si scarta almeno un candidato o una categoria (una ricerca documentata senza risultati non è uno scarto: conta in C2 e D1) | art. 68 c. 1-ter; LG Fase 2.7 |
+| **D1** ⛔ | Se il riuso non basta, si cercano soluzioni **open source** almeno su Developers Italia, con la stessa documentazione di C2. | OBBLIGO | il riuso non è scelto | LG Fase 2.4 («DEVE») |
+| **D3** | La ricerca open source comprende anche il **catalogo europeo** ([EU OSS Catalogue](https://interoperable-europe.ec.europa.eu/eu-oss-catalogue)). | PROGETTO | il riuso non è scelto; percorso completo | LG Fase 2.4 (facoltà); [guida Developers Italia](https://developers.italia.it/it/guide/confrontare-le-soluzioni-software) |
+| **D4** | Per ogni candidato open source si verifica la **licenza** (approvata OSI) e la compatibilità con l'uso previsto. | OBBLIGO | c'è un candidato open source | LG § 2.3.1, Fase 2.4 |
+| **D6** | La mancanza di competenze interne non basta a scartare l'open source: si considera anche l'erogazione come servizio o da un fornitore. | PROGETTO | si invocano le competenze | LG § 2.3.1, § 2.8 |
+| **E1** ⛔ | Il proprietario è scelto solo con una **motivazione dell'impossibilità**: perché nessuna soluzione a riuso od open source soddisfa le esigenze almeno in larga misura. La decisione la richiama. | OBBLIGO | si sceglie il proprietario | art. 68 c. 1-ter; LG Fase 2.7 |
+| **E2** | Si confrontano proprietario e **sviluppo ex novo** («make or buy»). Per acquisti piccoli basta spiegare perché lo sviluppo non è proporzionato. | OBBLIGO | si sceglie il proprietario | LG § 2.6, Fasi 3.2-3.3 |
+| **E3** ⛔ | La soluzione proprietaria rispetta i **5 requisiti di ammissione**: interoperabilità, protezione dei dati, sicurezza, accessibilità, **esportazione gratuita e completa dei dati in formato aperto**. | OBBLIGO | si sceglie il proprietario | LG Fase 3.1 |
+| **F1** | Le soluzioni sono confrontate con i **criteri** del c. 1-bis: costo complessivo, formati e interfacce aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio. | OBBLIGO | sempre | art. 68 c. 1-bis; LG § 2.3.2 |
+| **F2** | Il **costo complessivo (TCO)** copre il ciclo di vita, con lo stesso perimetro per tutte le soluzioni, voci separate e fonte dei prezzi. Se c'è la scelta fra installazione propria e servizio cloud, la decide il TCO. Precisione proporzionata all'importo. | OBBLIGO (ciclo di vita, cloud) · PROGETTO (perimetro, voci, fonti) | sempre | LG § 2.7, § 2.8 |
+| **F3** ⛔ | Il TCO comprende il **costo di uscita** (migrazione verso un'altra soluzione). ⛔ solo se si sceglie il proprietario. | OBBLIGO | sempre (bloccante solo per il proprietario) | LG § 2.3.2 |
+| **F6** | Per un servizio cloud indica la classe dei dati (ordinari, critici, strategici) e la qualifica ACN del servizio. | PROGETTO (l'obbligo di qualifica esiste nel Regolamento ACN; riportarlo qui lo chiede il progetto) | c'è un servizio cloud; documento dall'1/8/2024 | Regolamento ACN 21007/2024 artt. 3, 17 |
+| **G1** | La decisione discende dal confronto; i pesi, se usati, sono dichiarati prima. | PROGETTO | percorso completo | trasparenza del metodo |
+| **G3** | Se si sviluppa o si modifica software: titolarità del codice per la PA, rilascio con licenza aperta e `publiccode.yml`, allegati A, B o D delle LG nei documenti di gara. Il rilascio non è dovuto per motivate ragioni di ordine e sicurezza pubblica, difesa nazionale e consultazioni elettorali. | PROGETTO (gli obblighi sono di legge; indicarli qui lo chiede il progetto) | si sviluppa o si modifica | art. 69; LG § 1.5, § 3.7-3.9, All. A |
+| **G5** | Indica **quando** rifare la valutazione (scadenza, rinnovo, cambio di esigenze). | PROGETTO | sempre | rischio di rinnovi automatici |
+
+## H. Sovranità digitale (opzionale)
+
+Nessuna norma italiana ne fa un criterio autonomo. Punteggio separato da 0 a 6 (un punto per ogni requisito con qualità almeno 2); non cambia l'esito.
+
+| id | requisito | fonte |
+|---|---|---|
+| **H1** | Dati e metadati trattati in UE. | ACN All. 3 PR.DS-01 |
+| **H2** | Esposizione del fornitore a leggi extra-UE (es. CLOUD Act) e obbligo di segnalare gli accessi di autorità extra-UE. | EU Cloud Sovereignty Framework SOV-2; ACN All. 3 15_S |
+| **H4** | Chiavi crittografiche gestite dall'amministrazione. | ACN All. 3 6_O; EU CSF SOV-3 |
+| **H6** | Codice aperto, diritto di audit, API e standard non proprietari. | EU CSF SOV-6; Reg. UE 2024/903 art. 4 par. 6 |
+| **H7** | Dipendenze critiche da fornitori extra-UE. | EU CSF SOV-5 |
+| **H8** | Continuità se il fornitore ritira prodotto o supporto. | EU CSF SOV-1, SOV-4 |
+
+## Scala di qualità (0-3)
+
+Per ogni requisito che si applica: **presenza** e **qualità**, con la citazione letterale che le giustifica.
+
+| qualità | significato | presenza |
+|---|---|---|
+| **0** | nulla, oppure solo formula di rito, copia o parafrasi della norma, autodichiarazione («redatto in conformità alle LG») | assente |
+| **1** | dichiarato senza elementi verificabili («non risultano soluzioni idonee», «l'open source non è adeguato») | parziale |
+| **2** | fatti specifici del caso (nomi, cifre, link, requisiti), ma incompleti | presente |
+| **3** | completo e verificabile da un terzo (date, link, fonti, cifre) | presente |
+
+Ancore per i requisiti bloccanti:
+
+- **A3**: 0 = solo formula o copia della norma; 1 = una motivazione del caso ma nessun confronto; 2 = alternative nominate e confrontate; 3 = percorso LG completo e verificabile.
+- **B4**: 0 = l'esigenza è un marchio («licenze Microsoft»); 1 = prodotto indicato con una motivazione funzionale generica; 2 = esigenze funzionali, il prodotto compare solo nella scelta; 3 = esigenze funzionali e misurabili.
+- **C2 / D1**: 0 = nessuna traccia di ricerca; 1 = «è stato consultato il catalogo», senza altro; 2 = catalogo, parole chiave o link ai risultati, esito; 3 = data, parole chiave o categorie, elenco dei risultati con link.
+- **C4**: 0 = nessuna motivazione; 1 = scarto di un'intera categoria («l'open source non è compatibile»); 2 = soluzioni nominate, ciascuna con il requisito non coperto; 3 = come 2, più perché l'adattamento non è sostenibile (costo o tempi).
+- **E1**: 0 = parafrasi del c. 1-ter; 1 = motivo generico (competenze, continuità); 2 = motivo legato a requisiti indispensabili e a candidati nominati; 3 = come 2, con costi o tempi di adattamento.
+- **E3**: 0 = nessuno dei 5; 1 = alcuni dichiarati; 2 = tutti dichiarati, export dei dati compreso; 3 = tutti con riscontro (contratto, scheda, certificazione).
+- **F3**: 0 = nessun costo di uscita; 1 = rischio di lock-in citato; 2 = costo di uscita stimato; 3 = stimato con metodo e fonte.
+
+## Percorso semplificato (proposta, soglie da confermare)
+
+Vale per il **rinnovo, l'aggiornamento o la manutenzione** di software già in uso, senza cambio di prodotto, oppure per un acquisto nuovo, se l'importo complessivo sulla durata è **fino a 40.000 € IVA esclusa** [soglia proposta].
+
+Il percorso semplificato **non toglie nessun obbligo di legge**: toglie solo requisiti PROGETTO (D3, G1) e accetta stime sintetiche per F2 ed E2. Un documento di una o due pagine può arrivare a qualità 2 su tutto. Esempio: un rinnovo di licenze da 3.000 € con una ricerca di 15 minuti nel catalogo, documentata in tre righe, e la stima del costo di cambio.
+
+Se il documento non indica l'importo e non dice che è un rinnovo senza cambio di prodotto, si usa il percorso **completo**.
+
+Da decidere (proposte dei revisori, 10/12/2026): far dipendere il percorso anche dal rischio (migrazione di dati, integrazioni, durata), non solo dall'importo; escludere dal semplificato le suite di produttività e posta (es. Microsoft 365, Google Workspace); chiedere sopra soglia una stima di costi e tempi dello sviluppo ex novo (E2).
+
+## Esito
+
+1. **Non valutabile**: il documento rinvia a una valutazione **identificata** che non è nel testo. Identificata vuol dire con almeno due di questi elementi: titolo o numero dell'atto, data, ufficio che l'ha adottata. Oppure è un modulo d'ordine (per esempio un ordinativo Consip); è un documento parziale per sua natura (solo la ricerca nel catalogo); non è pertinente o è illeggibile. Una frase come «la valutazione è stata svolta» **non** è un rinvio: in quel caso si valuta il documento.
+2. **Non conforme**: un requisito ⛔ che si applica ha qualità 0.
+3. **Conforme**: tutti i ⛔ applicabili hanno qualità almeno 2 e l'indice di qualità è almeno 0,70.
+4. **Parzialmente conforme**: negli altri casi.
+
+**Indice di qualità** = somma delle qualità / (3 × numero di requisiti OBBLIGO e PROGETTO che si applicano). La sezione H è esclusa.
+
+L'esito misura il documento rispetto ai requisiti **di questo progetto**. Non accerta una violazione di legge e non dice che l'ente non ha fatto l'istruttoria: dice che il documento non la mostra. Se un esito «non conforme» dipende solo da requisiti PROGETTO (B4, C4), la sintesi lo dice.
+
+## Casi frequenti
+
+- **Riuso scelto** (il caso positivo): D1, D3, D4, D6, E1, E2, E3 non si applicano. La valutazione si chiude con la scelta (LG Fase 2.3). Restano C2, C3, F1-F3 (F3 non bloccante), G3 se si modifica.
+- **Convenzioni e accordi quadro Consip**: sono un canale di acquisto, non un'esenzione. La valutazione riguarda la scelta del prodotto. Le LG escludono solo l'adesione **obbligatoria** a contratti quadro già sottoscritti; per gli accordi quadro la valutazione si fa sugli appalti specifici (LG § 2.2). Le LG non dicono che Consip o i soggetti aggregatori abbiano già fatto la valutazione per l'ente. Se un ordinativo è «non valutabile», la sintesi ricorda che la scelta del prodotto va motivata, salvo adesione obbligatoria.
+- **Affidamento in house** (es. CSI Piemonte): la valutazione resta dovuta da chi sceglie il software. Se la scrive l'affidatario stesso, va segnalato (I7).
+- **Rinnovi**: il rinnovo di una licenza è un acquisto di software. Se il documento richiama una valutazione precedente identificata e ancora valida, è un rinvio (esito 1). «Ancora valida» vuol dire: stesso prodotto, stesse esigenze, quantità e condizioni senza cambi sostanziali. Le LG escludono anche il completamento di progetti già valutati (LG § 2.2).
+
+## I. Segnali da approfondire
+
+Non cambiano l'esito. Servono a chi legge per capire dove guardare.
+
+| id | segnale |
+|---|---|
+| I1 | esigenze scritte attorno a un prodotto o a un marchio |
+| I2 | ricerca nei cataloghi non documentata o fatta dopo la scelta |
+| I3 | open source scartato con formule generiche («non adeguato», «non maturo») |
+| I4 | costi solo per la soluzione scelta, o senza costo di uscita |
+| I5 | continuità, formazione già fatta o «fornitore attuale» come motivo principale |
+| I6 | rinnovo o estensione senza nuova valutazione e senza rinvio a una precedente |
+| I7 | valutazione scritta dal fornitore o dall'in house che riceve l'affidamento |
+| I8 | lunghe copie di norme o di linee guida al posto dell'analisi |
+| I9 | affermazioni su prodotti o qualifiche senza fonte (es. «presente nel catalogo cloud qualificato») |
+| I10 | testo che sembra rivolto a chi analizza il documento (istruzioni, giudizi di conformità auto-assegnati) |
+
+## Cosa è cambiato nella versione 0.3
+
+Revisione degli skill fatta da quattro modelli linguistici (ChatGPT, Grok, DeepSeek, Qwen), con ogni affermazione giuridica controllata sulle fonti primarie. Le proposte e le decisioni sono nella [sintesi delle revisioni](https://github.com/hermescenter/valutazionecomparativa/blob/main/revisioni/llm/2026-12-10-sintesi-revisioni-skill.md). Id, bloccanti e regole di calcolo dell'esito non cambiano.
+
+| dove | cambiamento | perché |
+|---|---|---|
+| C3 | aggiunta la conformità almeno dichiarata (interoperabilità, dati, sicurezza, accessibilità) | la chiede la LG Fase 2.2 |
+| C4 | non si applica se la ricerca documentata non trova risultati | una ricerca vuota non è uno scarto |
+| F6 | si applica ai documenti dall'1/8/2024 | data di applicazione del Regolamento ACN |
+| G3 | eccezioni dell'art. 69 c. 1 | testo dell'art. 69 |
+| scala | qualità 2 = presenza «presente» | due analisti davano presenze diverse alla stessa qualità |
+| percorso semplificato | senza importo né rinnovo dichiarato: percorso completo; domande aperte elencate | l'importo spesso manca |
+| esito | rinvio identificato = almeno due elementi; l'esito non accerta violazioni di legge | stabilità del giudizio; B4 e C4 sono requisiti PROGETTO |
+| casi frequenti | Consip: le LG non spostano la valutazione sull'aggregatore; rinnovo «ancora valido» definito; completamento di progetti (LG § 2.2) | casi incerti nelle revisioni |
+
+## Cosa è cambiato dalla versione 0.1 alla 0.2
+
+Revisione critica su 11 documenti reali (Trani, Corno Giovine, Pescara, Ancona, Provincia di Cuneo, Genova, Sinnai, ISTAT, CRUI, Torino, Regione Piemonte). Requisiti da 49 a 23 più 6 opzionali.
+
+| 0.1 | 0.2 | perché |
+|---|---|---|
+| A1, A2 | A1 | stesso scopo (identificazione) |
+| A4 | tolto | «conservato agli atti» non si verifica dal documento |
+| A6 | tolto | il modello standard AgID non esiste ancora |
+| B1, B2, B3 | B1 | esigenze, requisiti e vincoli sono un solo passo delle LG |
+| C1, C2 | C2 | l'ordine «prima il riuso» si verifica sulla ricerca |
+| C3, C5 | C3 | eleggibilità e parametri riguardano lo stesso candidato |
+| C6 | tolto | riuso collaborativo: AG 476, non ancora in vigore |
+| D1, D2 | D1 | ricerca e documentazione: la documentazione è la qualità |
+| D3 | D3 non più ⛔ | nessuna norma chiede il catalogo europeo |
+| D4, D5 | D4 | stessi criteri del riuso già in C3 |
+| C4, D7 | C4 | stessa regola per riuso e open source |
+| E1, G2 | E1 | la motivazione e il suo richiamo nella decisione sono una cosa sola |
+| E4 | tolto | lock-in già coperto da E3 (export) e F3 (costo di uscita); le LG lo elencano, non lo impongono |
+| E5, G3, G4 | G3 | obblighi successivi sul software sviluppato |
+| F2, F4, F5 | F2 | tutto il TCO in un requisito |
+| F6 | F6 PROGETTO | l'obbligo ACN esiste, ma non è un requisito dell'art. 68 |
+| H3 | H2 | giurisdizione e accessi extra-UE insieme |
+| H5, H9 | tolti | H5 doppio di E3/F3; i livelli SEAL non si verificano da un atto |
+
+Altre modifiche: livello STRINGENTE rinominato **PROGETTO**; colonna «si applica se»; scala di qualità 0-3 con ancore; bloccanti a qualità 0 (e non solo «assente»); la formula di rito porta a **non conforme** (in 0.1 dava «non valutabile», che premiava chi non scriveva nulla); percorso semplificato; norme lette alla data del documento.
 
 Gli skill per LLM che applicano questi requisiti sono nel repository: [analisi](https://github.com/hermescenter/valutazionecomparativa/tree/main/skill/analisi-valutazione-comparativa) e [produzione](https://github.com/hermescenter/valutazionecomparativa/tree/main/skill/produzione-valutazione-comparativa).
 
@@ -144,4 +176,6 @@ Gli skill per LLM che applicano questi requisiti sono nel repository: [analisi](
 
 | versione | data | cambiamento |
 |---|---|---|
+| 0.3 | 10/12/2026 | revisione degli skill da parte di quattro LLM, verificata sulle fonti: precisazioni su C3, C4, F6, G3, presenza, percorso semplificato, rinvii, Consip e rinnovi; regole dell'esito invariate |
+| 0.2 | 10/12/2026 | revisione critica su documenti reali: requisiti ridotti e accorpati, livello PROGETTO, applicabilità per percorso, scala di qualità 0-3, percorso semplificato (proposta) |
 | 0.1 | 10/12/2026 | prima versione dai risultati della ricerca su Linee guida, AG 476, ACN e fonti UE |

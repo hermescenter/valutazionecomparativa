@@ -1,0 +1,295 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_senza_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Sottoscrizioni Software e servizio TAM Vmware 36 mesi mediante adesione a convenzione",
+   "nota": "L'atto indica l'amministrazione, l'oggetto, la data della firma, il CIG (nell'ordinativo allegato), il ruolo del firmatario (Direttore Generale) e quello del RUP. Manca però un documento di valutazione con un redattore indicato (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non ci sono alternative confrontate. C'è solo la dichiarazione standard dell'ordinativo Consip («valutazione comparativa ... svolta in conformità a quanto disposto dall'art. 68»): è un'autodichiarazione e vale qualità 0. La relazione tecnica prot. 1761.ID è richiamata solo per la necessità di acquisto, non come valutazione comparativa."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non si dice dove è pubblicata la valutazione (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "CONSIDERATA la necessità di dotare codesta Amministrazione di un Private Cloud su cui introdurre",
+   "nota": "Il fabbisogno (cloud privato, orchestrazione, DevOps) e le quantità di core per sede sono descritti in modo generico. Mancano i requisiti indispensabili distinti da quelli facoltativi e i vincoli di tempo."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Sottoscrizioni Software e servizio TAM Vmware 36 mesi",
+   "nota": "Il marchio è già nell'oggetto dell'acquisto, giustificato solo dalla generica esigenza di un cloud privato. Per migliorare: descrivere funzioni misurabili e, se solo VMware le soddisfa, spiegare perché (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La continuità con l'infrastruttura esistente non è invocata espressamente come motivo della scelta."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna traccia di ricerca di soluzioni a riuso su Developers Italia. Va documentata con data, parole chiave e risultati."
+  },
+  {
+   "id": "C3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Nessun candidato a riuso od open source è stato individuato."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non viene scartato nessun candidato e nessuna categoria in modo esplicito."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna ricerca di soluzioni open source documentata (per esempio piattaforme di virtualizzazione e cloud privato open source)."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna ricerca sul catalogo europeo EU OSS (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non ci sono candidati open source."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Le competenze interne non sono invocate."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca la motivazione del perché nessuna soluzione a riuso od open source soddisfi le esigenze. Il richiamo all'obbligo di acquistare tramite Consip riguarda il canale di acquisto, non la scelta del prodotto."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca il confronto tra acquisto e sviluppo ex novo («make or buy»)."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non si verificano interoperabilità, protezione dei dati, sicurezza, accessibilità né l'esportazione dei dati in formato aperto."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non c'è un confronto secondo i criteri del c. 1-bis: sono riportati solo i prezzi della soluzione scelta."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Importo>5000000 e <= 50000000, sconto 15%",
+   "nota": "Sono indicati i costi di licenze e servizio TAM per 36 mesi, con il prezzo di convenzione, ma solo per la soluzione scelta: mancano il ciclo di vita complessivo e il confronto con le alternative."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca il costo di uscita. Per una piattaforma di cloud privato di questa dimensione la migrazione è una voce rilevante."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è di aprile 2024, prima dell'1/8/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La decisione non discende da un confronto (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sviluppa né si modifica software."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "È indicata la durata di 36 mesi, ma non quando rifare la valutazione (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Milano, Napoli e Palermo e nei Locali Tecnici Distrettuali ancora in via di consolidamento;",
+   "nota": "Il cloud privato è nei CED nazionali e distrettuali dell'amministrazione, quindi in Italia."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta l'esposizione del fornitore a leggi extra-UE."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la gestione delle chiavi crittografiche."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta codice aperto, audit o standard aperti."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la dipendenza critica da un fornitore extra-UE."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la continuità se cambiano le condizioni di prodotto o supporto."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "A3",
+  "C2",
+  "D1",
+  "E1",
+  "E3",
+  "F3"
+ ],
+ "indice_qualita": 0.1,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 1,
+ "segnali": [
+  "I1",
+  "I2",
+  "I4"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "tipo_documento_incerto"
+ ],
+ "sintesi": "Determina a contrarre con ordinativo Consip (Multibrand 6, lotto 5) per licenze VMware Cloud Foundation e servizio TAM per 36 mesi, per circa 17,5 milioni di euro IVA esclusa. La parte amministrativa e contabile è curata, con importi, capitoli di spesa e quantità per sede. Il documento però non mostra una valutazione comparativa: nessuna ricerca di riuso od open source, nessuna motivazione dell'impossibilità, nessuna verifica dei requisiti di ammissione né del costo di uscita. L'unico riferimento è la dichiarazione standard dell'ordinativo. L'adesione a Consip è il canale d'acquisto, non sostituisce la motivazione della scelta del prodotto. La relazione tecnica prot. 1761.ID del 07/03/2024 non è allegata: se contiene la valutazione, l'esito va rivisto.",
+ "miglioramenti": [
+  "A3/E1: allegare o redigere una valutazione comparativa che spieghi, con riferimento ai requisiti indispensabili, perché nessuna soluzione a riuso od open source di virtualizzazione e cloud privato è adeguata, e richiamarla nella determina.",
+  "C2/D1: documentare la ricerca su Developers Italia (riuso e open source) e sul catalogo EU OSS (D3), con data, parole chiave e risultati con link.",
+  "F2/F3: stimare il costo complessivo sul ciclo di vita per tutte le alternative, compreso il costo di migrazione verso un'altra piattaforma.",
+  "E3: verificare e riportare i 5 requisiti di ammissione della soluzione proprietaria, in particolare l'esportazione completa dei dati e delle configurazioni in formato aperto.",
+  "B4: descrivere le esigenze in termini funzionali e misurabili, senza partire dal marchio; se solo un prodotto le soddisfa, spiegarlo (requisito del progetto)."
+ ],
+ "_meta": {
+  "sha256": "c8b90bb9c8cb6a7a4a0a43d80849cde70bdd919815160880f931bce8fc07dd26",
+  "url": "https://www.giustizia.it/cmsresources/cms/documents/dgsia_det_coconsip6_24apr24.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-10T18:37:58+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.2144262
+ },
+ "_calcolato": {
+  "esito": "non_conforme",
+  "indice_qualita": 0.1,
+  "bloccanti_mancanti": [
+   "A3",
+   "C2",
+   "D1",
+   "E1",
+   "E3",
+   "F3"
+  ],
+  "sovranita_digitale": 1
+ },
+ "_controlli": []
+}

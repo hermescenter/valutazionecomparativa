@@ -1,0 +1,283 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "valutazione_autonoma",
+ "categoria_scelta": "riuso",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Il Comune di Trani presenta un contesto applicativo integrato",
+   "nota": "L'amministrazione e l'oggetto si capiscono dal testo. Mancano la data, il CIG e il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Dall’analisi delle caratteristiche della soluzione è possibile evincere che sono previsti i moduli di cui necessita il Comune di Trani per la migrazione del proprio ERP",
+   "nota": "La scelta è motivata con fatti del caso (moduli, migrazione, connettività, hardware), ma con un solo candidato e senza confronto. Si consiglia di mostrare il raffronto dei requisiti con le funzioni del candidato."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice dove è pubblicato (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "I principali vincoli che condizionano l'approvvigionamento della soluzione software sono di ordine economico e temporale.",
+   "nota": "Fabbisogno, funzioni per area, budget, tempi e norme tecniche sono descritti in modo ampio. Manca la distinzione fra requisiti indispensabili e non indispensabili."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "La procedura software deve consentire l'espletamento delle seguenti funzioni di base:",
+   "nota": "Le esigenze sono espresse come funzioni; il prodotto compare solo nella fase di ricerca. Non sono misurabili."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Alla luce di quanto esposto, e in continuità con la scelta già operata da questa Amministrazione, si è valutato,",
+   "nota": "La continuità con SIMEL2 pesa sulla scelta (migrazione «pari a zero»), ma i costi di migrazione e formazione non sono stimati per soluzioni alternative (requisito del progetto)."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "piattaforma è stata reperita la seguente soluzione denominata S.I.M.E.L. 2 EVO […] https://developers.italia.it/it/software/9c07d69d-f66e-44b7-93ff-f19509e47dcf.html e pubblicato dal Comune",
+   "nota": "Ricerca su Developers Italia con link al risultato: bene. Mancano la data, le parole chiave e l'elenco degli altri risultati trovati."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "requisiti funzionali e non funzionali è soddisfatto. Inoltre un aspetto critico di SIMEL 2, rappresentato da un",
+   "nota": "Il candidato è descritto (titolare, moduli, architettura, competenze interne, integrazione con le piattaforme nazionali). La copertura dei requisiti è affermata senza una tabella di raffronto; le PA che lo usano sono «molteplici», senza elenco; manca la vitalità del progetto."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non viene scartato nessun candidato a riuso od open source."
+  },
+  {
+   "id": "D1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È scelto il riuso."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È scelto il riuso."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È scelto il riuso."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È scelto il riuso."
+  },
+  {
+   "id": "E1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non è scelto il proprietario."
+  },
+  {
+   "id": "E2",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non è scelto il proprietario."
+  },
+  {
+   "id": "E3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non è scelto il proprietario."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "l’implementazione del principio once only attraverso la progettazione e realizzazione di un sistema",
+   "nota": "Interoperabilità, API e protezione dei dati sono citate come caratteristiche del prodotto. Non c'è un confronto sui criteri del c. 1-bis; mancano il costo complessivo e i livelli di servizio."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Capitolo 1139 bilancio 2026: euro 200.000,00",
+   "nota": "C'è lo stanziamento triennale, ma manca un TCO sul ciclo di vita (fino a 5 anni) con voci separate (migrazione, manutenzione, hosting/cloud) e fonte dei prezzi."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la forte riduzione del rischio di lock-in nei propri servizi, attraverso l’utilizzo di software a codice",
+   "nota": "Il rischio di lock-in è citato, ma il costo di uscita non è stimato. Non è bloccante, perché è scelto il riuso."
+  },
+  {
+   "id": "F6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "nonché l’individuazione di una piattaforma Cloud adeguata (modello IaaS o SaaS) qualificata sul",
+   "nota": "È prevista una piattaforma cloud qualificata, ma non sono indicate la classe dei dati né la qualifica ACN del servizio (requisito del progetto)."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Pertanto l'Ente ha avviato la FASE 1 e successivamente la FASE 2, individuando una soluzione idonea sulla",
+   "nota": "La scelta è annunciata in premessa «in continuità» prima dell'analisi e non discende da un confronto (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Una siffatta soluzione, di proprietà",
+   "nota": "È prevista manutenzione adattativa ed evolutiva del software a riuso. Non sono indicati il rilascio delle modifiche con licenza aperta e publiccode.yml né gli allegati delle LG nei documenti di gara (requisito del progetto)."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è indicato quando rifare la valutazione, nonostante un appalto fino a 5 anni (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è indicata la localizzazione dei dati."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "aperto e rendendo disponibile il codice sorgente applicativo, promuovendo così i principi",
+   "nota": "Codice aperto e API sono dichiarati, senza licenza né link al repository."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "dell'Ente, potrà essere oggetto di manutenzione ed adeguamento indipendentemente da chi svolge il servizio,",
+   "nota": "Indipendenza dal manutentore affermata in modo generico."
+  }
+ ],
+ "bloccanti_mancanti": [],
+ "indice_qualita": 0.38,
+ "esito": "parzialmente_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I2",
+  "I4",
+  "I5",
+  "I8",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "data_incerta",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Il documento sceglie il riuso: SIMEL2 EVO del Comune di Salerno, trovato su Developers Italia con link alla scheda. È un caso positivo. Le esigenze sono descritte in modo ampio e funzionale, con budget e tempi. La valutazione però resta debole. La scelta è annunciata in premessa «in continuità» con il sistema in uso. La copertura dei requisiti è affermata senza raffronto. Manca un TCO sul ciclo di vita con il costo di uscita. Mancano anche la data, chi ha redatto il documento, la pubblicazione, gli obblighi di rilascio del codice modificato e la scadenza della valutazione. Nessun requisito bloccante è a zero, ma l'indice di qualità è basso (0,38).",
+ "miglioramenti": [
+  "A3/C3: aggiungere una tabella che confronti i requisiti indispensabili con le funzioni di SIMEL2 EVO, distinguendo quelli coperti da quelli da adattare.",
+  "C2: documentare la ricerca su Developers Italia con data, parole chiave ed elenco di tutti i risultati con link, non solo quello scelto.",
+  "F2/F3: stimare il TCO sui 5 anni con voci separate (migrazione, manutenzione, hosting/cloud, formazione) e il costo di uscita, indicando la fonte dei prezzi.",
+  "G3: prevedere nei documenti di gara la titolarità delle modifiche, il rilascio con licenza aperta e publiccode.yml e gli allegati delle LG.",
+  "A1/A5/G5: indicare la data, il ruolo di chi redige e approva, la pubblicazione in Amministrazione trasparente e quando rifare la valutazione."
+ ],
+ "_meta": {
+  "sha256": "10813c6f436362e4398225f3112f26ed8f33741f2022838c44aae81171cb58d8",
+  "url": "https://trani.trasparenza-valutazione-merito.it/web/trasparenza/papca-p?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5203433&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-10T18:28:08+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.464544
+ },
+ "_calcolato": {
+  "esito": "parzialmente_conforme",
+  "indice_qualita": 0.38,
+  "bloccanti_mancanti": [],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

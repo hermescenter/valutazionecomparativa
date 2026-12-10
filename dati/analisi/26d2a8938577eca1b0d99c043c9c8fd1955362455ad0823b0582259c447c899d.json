@@ -1,0 +1,284 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "affidamento_in_house",
+ "categoria_scelta": "sviluppo_ex_novo",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "DEL COMMERCIO COMBO” CIG BBD1C35605- AFFIDAMENTO IN HOUSE",
+   "nota": "Sono indicati amministrazione, oggetto, CIG, CUP, numero e data dell'atto e i ruoli di chi ha redatto la nota di congruità e di chi ha adottato la determina."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "il servizio offerto prevede un intervento su soluzione software esistente, già sviluppata dalla società in-house,",
+   "nota": "C'è una motivazione legata al caso: si fa evolvere un sistema custom già esistente. Però non si confronta con nessuna alternativa nominata. Per migliorare: confrontare l'evoluzione di COMBO con almeno una soluzione a riuso od open source individuata."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "il presente provvedimento è rilevante ai fini della pubblicazione nella sezione",
+   "nota": "È prevista la pubblicazione in Amministrazione trasparente (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "attività di porting e migrazione dei dati dal sistema SIAP, comprensive di tutte le operazioni",
+   "nota": "Sono descritti le attività richieste, le integrazioni (ANPR, PCAD, Merc@to), il budget e il vincolo dei fondi PN Metro. Non si distinguono i requisiti indispensabili da quelli desiderabili; il dettaglio è rinviato al punto 4 della PTE, che non è nel testo."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "completamento delle funzionalità necessarie alla corretta gestione delle pratiche e delle",
+   "nota": "Le esigenze sono in parte funzionali, ma tutto il fabbisogno è formulato come completamento di COMBO. Per migliorare: descrivere le funzioni richieste indipendentemente dal sistema esistente (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "il ricorso all’in-house favorisce la convergenza con il percorso di evoluzione dell’architettura del sistema",
+   "nota": "La continuità con le piattaforme esistenti pesa sulla scelta, ma il costo del cambio (migrazione, formazione) non è stimato per le alternative (requisito del progetto)."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "è stata verificata l’eventuale presenza di servizi a riuso nel catalogo nazionale www.developers.italia.it",
+   "nota": "La consultazione di Developers Italia è dichiarata, sia dalla nota di congruità sia dal CSI, ma senza data, parole chiave né elenco dei risultati con link. Per migliorare: riportare data, termini di ricerca e risultati."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il CSI parla di «soluzioni presenti», ma non ne nomina e non ne valuta nessuna con i parametri delle LG (Fasi 2.2 e 2.5)."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "soluzioni presenti richiederebbero significative attività per il reimpianto di",
+   "nota": "Si scartano in blocco tutte le soluzioni senza nominarle e senza stimare il costo dell'adattamento. Per migliorare: per ogni soluzione indicare il requisito indispensabile non coperto e il costo o i tempi di adattamento (requisito del progetto)."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "digitale “Developers Italia” soluzioni a riuso o in open source caratterizzate",
+   "nota": "La ricerca open source è solo dichiarata, dal fornitore in house e senza documentazione. Per migliorare: documentarla come in C2 (LG Fase 2.4)."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna ricerca sul catalogo europeo EU OSS Catalogue (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non è nominato alcun candidato open source."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Le competenze sono invocate per preferire l'in house a una gara, non per scartare l'open source."
+  },
+  {
+   "id": "E1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario: si fa evolvere un sistema custom tramite l'in house."
+  },
+  {
+   "id": "E2",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario."
+  },
+  {
+   "id": "E3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "relativi a sicurezza, accessibilità, usabilità, interoperabilità e riuso;",
+   "nota": "I criteri del c. 1-bis sono richiamati in modo generico; manca un confronto fra soluzioni su costo complessivo, formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "verificata la proposta economica, formulata utilizzando le tariffe unitarie presenti nel Listino dei Servizi CSI",
+   "nota": "C'è solo il confronto fra tariffe giornaliere CSI e tariffe di mercato per la stessa attività. Manca un TCO sul ciclo di vita (gestione, manutenzione, hosting) messo a confronto con le alternative, benché la richiesta d'offerta lo chiedesse."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessun costo di uscita. Non è bloccante perché la scelta non è proprietaria."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il testo non indica un servizio cloud acquisito."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Come si può rilevare dal processo di analisi e dalla check-list allegata, l’indicatore di congruità ha valore di",
+   "nota": "La decisione discende da una checklist di congruità dell'offerta in house, non da un confronto fra soluzioni (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Il sistema viene realizzato nell'ottica di un suo potenziale riuso",
+   "nota": "Il potenziale riuso è citato nella checklist, ma non sono indicati titolarità del codice, licenza aperta, publiccode.yml e pubblicazione su Developers Italia (art. 69; requisito del progetto)."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è indicato quando rifare la valutazione, per esempio alla scadenza della convenzione o per le fasi successive di COMBO (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non indicato."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non indicato."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non indicato."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "servizi, inclusività territoriale, interoperabilità by design anche attraverso l’esposizione delle",
+   "nota": "C'è solo un principio generale sulle API, non riferito alla soluzione."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non indicato."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non indicato."
+  }
+ ],
+ "bloccanti_mancanti": [],
+ "indice_qualita": 0.33,
+ "esito": "parzialmente_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I2",
+  "I3",
+  "I4",
+  "I5",
+  "I7",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Determina di affidamento in house al CSI Piemonte (503.236,98 €) per l'evoluzione del sistema custom COMBO. È positivo che l'ente abbia chiesto all'in house una verifica preventiva su mercato e TCO e che il documento citi Developers Italia. Però la verifica su riuso e open source la scrive l'affidatario stesso (I7): non riporta data, parole chiave né risultati e scarta in blocco tutte le soluzioni senza nominarle. Il TCO si limita alle tariffe giornaliere, senza ciclo di vita né costo di uscita. Mancano gli obblighi dell'art. 69 (licenza aperta, publiccode.yml) e il catalogo europeo. Nessun bloccante ha qualità 0: l'esito è parzialmente conforme. La PTE (All. 2) non è nel testo analizzato.",
+ "miglioramenti": [
+  "C2/D1: documentare la ricerca su Developers Italia, fatta o verificata dall'ente e non solo dall'in house: data, parole chiave, elenco dei risultati con link.",
+  "C4/C3: nominare le soluzioni a riuso od open source trovate e per ciascuna indicare il requisito indispensabile non coperto e il costo o i tempi di adattamento.",
+  "F2/F3: stimare il TCO sul ciclo di vita (sviluppo, gestione, manutenzione, uscita) per COMBO e per almeno un'alternativa, con le fonti dei prezzi.",
+  "G3: prevedere nella PTE la titolarità del codice in capo alla Città, il rilascio con licenza aperta e publiccode.yml (art. 69 CAD).",
+  "B4/B1: descrivere le esigenze come funzioni indipendenti da COMBO, distinguendo i requisiti indispensabili da quelli desiderabili."
+ ],
+ "_meta": {
+  "sha256": "26d2a8938577eca1b0d99c043c9c8fd1955362455ad0823b0582259c447c899d",
+  "url": "https://bandi.comune.torino.it/sites/default/files/allegati/bandi/2026/4566/DD-4358-2026__2_.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-10T18:29:31+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.44157820000000003
+ },
+ "_calcolato": {
+  "esito": "parzialmente_conforme",
+  "indice_qualita": 0.33,
+  "bloccanti_mancanti": [],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

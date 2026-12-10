@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Copia docs/requisiti.md (senza front matter e sintassi Jekyll) negli skill per LLM.
+"""Copia docs/requisiti.md (senza front matter e sintassi Jekyll) negli skill per LLM
+e ne ricava docs/_data/requisiti.json (id, testo breve, livello, bloccante) per il cruscotto.
 
 Uso: python3 strumenti/aggiorna_skill.py [--controlla]   (con --controlla esce con errore se le copie sono vecchie)
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -19,8 +21,30 @@ def testo():
     return "<!-- copia generata da docs/requisiti.md con strumenti/aggiorna_skill.py: non modificare qui -->\n" + t.lstrip()
 
 
+def elenco():
+    """Righe delle tabelle dei requisiti: | **ID** ⛔ | testo | livello | ... |"""
+    out = []
+    for riga in SRC.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\|\s*\*\*([A-H]\d+)\*\*\s*(⛔)?\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|", riga)
+        if not m:
+            continue
+        idr, bl, txt, terza = m.groups()
+        txt = re.sub(r"\*\*|`", "", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", txt))
+        livello = "OPZIONALE" if idr.startswith("H") else re.sub(r"\*\*", "", terza)
+        breve = re.split(r"(?<=\.)(?<!es\.)\s(?=[A-ZÈ«])", txt, maxsplit=1)[0]
+        out.append({"id": idr, "bloccante": bool(bl), "livello": livello, "breve": breve, "testo": txt})
+    return out
+
+
 def main():
+    dati = json.dumps({"requisiti": elenco()}, ensure_ascii=False, indent=1) + "\n"
+    dj = R / "docs/_data/requisiti.json"
     t, vecchie = testo(), []
+    if "--controlla" in sys.argv:
+        if not dj.exists() or dj.read_text(encoding="utf-8") != dati:
+            vecchie.append(str(dj.relative_to(R)))
+    else:
+        dj.write_text(dati, encoding="utf-8")
     for d in DEST:
         if "--controlla" in sys.argv:
             if not d.exists() or d.read_text(encoding="utf-8") != t:

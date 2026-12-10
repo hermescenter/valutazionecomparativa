@@ -63,7 +63,7 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 - {:.da} Regola di selezione: **2 CIG per ente**, uno Microsoft/Google/Amazon e uno gestionale ([#19](https://github.com/hermescenter/valutazionecomparativa/issues/19)).
 - {:.corso} [Modello di richiesta](campagna/modello-richiesta.html) che spiega in modo collaborativo le novità del CAD, la giurisprudenza e gli scopi del progetto, nel testo e in allegato: bozza 0.2 pronta, revisione legale in corso ([#20](https://github.com/hermescenter/valutazionecomparativa/issues/20)).
 - {:.da} Campagna in Accesso Civico Online con prova a secco ([#21](https://github.com/hermescenter/valutazionecomparativa/issues/21)). **Gli invii partono solo dopo che il decreto di riordino del CAD è definitivo e pubblicato.**
-- {:.da} Cruscotto di conformità: quanti enti pubblicano, con quale qualità, come cambia dopo la riforma ([#22](https://github.com/hermescenter/valutazionecomparativa/issues/22)).
+- {:.corso} [Cruscotto](cruscotto.html) di conformità: primo ciclo dal 10/12/2026 con analisi LLM requisito per requisito, revisione umana e segnalazione degli errori; poi: quanti enti pubblicano, con quale qualità, come cambia dopo la riforma ([#22](https://github.com/hermescenter/valutazionecomparativa/issues/22)).
 </div>
 
 <div class="vc-fase" markdown="1">
@@ -72,8 +72,8 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 
 - {:.da} Analisi: dalla spesa ICT dell'Osservatorio alle categorie di soluzioni e alle alternative open source ([#23](https://github.com/hermescenter/valutazionecomparativa/issues/23)); riuso del tool AgID/Nexa, già descritto in [Linee guida e modelli](ricerca/linee-guida-e-modelli.html) ([#27](https://github.com/hermescenter/valutazionecomparativa/issues/27)).
 - {:.da} Indice locale del catalogo Developers Italia e del catalogo UE ([#24](https://github.com/hermescenter/valutazionecomparativa/issues/24)).
-- {:.fatto} [Requisiti per un documento di valutazione comparativa](requisiti.html), versione 0.1.
-- {:.corso} Istruzioni per LLM (skill, versione 0.1 nel repository) per **valutare** un documento ([#25](https://github.com/hermescenter/valutazionecomparativa/issues/25)) e per **scriverne** uno nuovo ([#26](https://github.com/hermescenter/valutazionecomparativa/issues/26)).
+- {:.fatto} [Requisiti per un documento di valutazione comparativa](requisiti.html): versione 0.1, poi 0.2 dopo una revisione critica su documenti reali e 0.3 dopo la revisione di quattro LLM di terze parti (10/12/2026).
+- {:.corso} Istruzioni per LLM (skill 0.3 nel repository, riviste da un agente critico e da un pannello di LLM di terze parti) per **valutare** un documento ([#25](https://github.com/hermescenter/valutazionecomparativa/issues/25)) e per **scriverne** uno nuovo ([#26](https://github.com/hermescenter/valutazionecomparativa/issues/26)).
 - {:.da} Applicazione con procedura guidata che propone le alternative open source ([#28](https://github.com/hermescenter/valutazionecomparativa/issues/28)).
 - {:.da} Prove con gli enti pilota.
 </div>

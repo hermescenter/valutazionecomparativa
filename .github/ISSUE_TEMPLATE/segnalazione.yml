@@ -1,0 +1,41 @@
+name: Segnala un errore o rivedi una valutazione
+description: Un dato o un giudizio del cruscotto è sbagliato, oppure confermi o correggi la valutazione automatica di un documento
+title: "Segnalazione: <ente> — <requisito>"
+labels: ["segnalazione", "revisione-umana"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Ogni segnalazione viene letta da una persona del progetto. Se ha ragione, correggiamo la scheda nel [cruscotto](https://valutazionecomparativa.it/cruscotto.html) e lo indichiamo come **rivisto da persona**, con il link a questo ticket.
+        Se scrivi per conto dell'ente che ha pubblicato il documento, dillo pure: ci aiuta. Non scrivere dati personali che non vuoi rendere pubblici.
+  - type: input
+    id: documento
+    attributes: {label: Documento (codice sha256 o link), description: Compilato in automatico se arrivi dal cruscotto}
+    validations: {required: true}
+  - type: input
+    id: requisito
+    attributes: {label: Requisito, description: "Codice del requisito (es. C2) oppure «generale» se riguarda tutta la scheda"}
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Che cosa segnali?
+      options:
+        - Giudizio sbagliato su un requisito (presenza o qualità)
+        - Confermo la valutazione (revisione umana)
+        - Dati del documento sbagliati (ente, data, titolo, link)
+        - Non è una valutazione comparativa
+        - Esito complessivo sbagliato
+        - Altro
+    validations: {required: true}
+  - type: textarea
+    id: correzione
+    attributes: {label: Che cosa è sbagliato e quale sarebbe il giudizio giusto?}
+    validations: {required: true}
+  - type: textarea
+    id: prova
+    attributes: {label: Dove si vede nel documento?, description: "Pagina e frase del documento, o altro link. Una citazione esatta ci fa decidere in fretta."}
+  - type: dropdown
+    id: chi
+    attributes:
+      label: Scrivi come…
+      options: [Cittadino/a, Persona dell'ente che ha pubblicato il documento, Altro ente pubblico, Fornitore, Ricerca / università, Associazione, Preferisco non dirlo]
