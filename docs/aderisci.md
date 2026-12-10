@@ -28,7 +28,7 @@ Aderire è gratuito e non vincola a nulla. Vuol dire riconoscersi nella [mission
 
 ## Persone
 
-Anche le singole persone sono benvenute: entrate nel [canale Telegram]({{ site.telegram }}) o aprite un [ticket]({{ site.repo }}/issues). Il lavoro della comunità è pubblico nel registro delle attività (in arrivo).
+Anche le singole persone sono benvenute: entrate nel [gruppo Telegram]({{ site.telegram }}) o aprite un [ticket]({{ site.repo }}/issues). Il lavoro della comunità è pubblico nel registro delle attività (in arrivo).
 
 ## Come funziona l'adesione
 

@@ -1,6 +1,6 @@
 ---
 title: Comunità
-description: "Come partecipare alla comunità di Valutazione Comparativa: canale Telegram, ticket su GitHub, registro pubblico delle attività e regole di partecipazione."
+description: "Come partecipare alla comunità di Valutazione Comparativa: gruppo Telegram, ticket su GitHub, registro pubblico delle attività e regole di partecipazione."
 ---
 
 # Comunità
