@@ -357,6 +357,14 @@ def cmd_esporta(db, a):
     righe = [dict(r) for r in db.execute(
         f"SELECT {','.join(CAMPI)} FROM documenti WHERE classe IN ('valutazione_comparativa','candidato') "
         "ORDER BY classe DESC, ente, data_documento")]
+    # documenti segnalati (ricerca web, segnalazioni) ma non scaricati: robots.txt, accesso negato, errore
+    for r in db.execute("""SELECT url, ente, tipo_ente, titolo, data_documento, tipo_documento, oggetto_software,
+            fornitore_scelto, esito, stato FROM semi WHERE stato IN ('robots_nega','errore') ORDER BY ente"""):
+        x = {k: None for k in CAMPI}
+        x.update({k: r[k] for k in r.keys() if k in CAMPI})
+        x["classe"] = "segnalato_non_scaricato"
+        x["segnali"] = "robots.txt vieta il crawler" if r["stato"] == "robots_nega" else "accesso negato o errore"
+        righe.append(x)
     out = REPO / "dati/export"
     out.mkdir(parents=True, exist_ok=True)
     with open(out / "documenti.csv", "w", newline="", encoding="utf-8") as f:

@@ -8,15 +8,17 @@ description: "Base dati aperta dei documenti di valutazione comparativa del soft
 {% assign d = site.data.documenti %}
 Documenti di valutazione comparativa del software (art. 68 CAD) **pubblicati dalle pubbliche amministrazioni**, raccolti dal nostro [crawler](crawler.html) a partire da ricerche sul web e segnalazioni. I dati sono aperti (CC BY-SA 4.0): [CSV]({{ site.repo }}/blob/main/dati/export/documenti.csv) · [JSON]({{ site.repo }}/blob/main/dati/export/documenti.json).
 
-{% if d %}**Aggiornato:** {{ d.aggiornato | slice: 0, 10 }} · semi esaminati: {{ d.semi }} · valutazioni riconosciute: {{ d.conteggi.valutazione_comparativa | default: 0 }} · candidati da rivedere: {{ d.conteggi.candidato | default: 0 }}
+{% if d %}**Aggiornato:** {{ d.aggiornato | slice: 0, 10 }} · semi esaminati: {{ d.semi }} · valutazioni riconosciute: {{ d.conteggi.valutazione_comparativa | default: 0 }} · candidati da rivedere: {{ d.conteggi.candidato | default: 0 }} · segnalati ma non scaricati: {% assign ns = d.documenti | where: 'classe', 'segnalato_non_scaricato' %}{{ ns | size }}
 
 > La classificazione è **automatica e preliminare**: ogni scheda va ancora rivista. Una valutazione che non compare qui non è per forza assente: la raccolta è appena iniziata. Segnalateci i documenti che conoscete con un [ticket]({{ site.repo }}/issues).
 
 | ente | documento | data | esito probabile | fornitori citati | classe |
 |---|---|---|---|---|---|
-{% for x in d.documenti %}| {{ x.ente | default: "—" }} | [{{ x.titolo | default: "documento" | truncate: 70 }}]({{ x.url }}) | {{ x.data_documento }} | {{ x.esito | replace: "_", " " }} | {{ x.fornitori_citati }} | {% if x.classe == "valutazione_comparativa" %}valutazione{% else %}da rivedere{% endif %} |
+{% for x in d.documenti %}| {{ x.ente | default: "—" }} | [{{ x.titolo | default: "documento" | truncate: 70 }}]({{ x.url }}) | {{ x.data_documento }} | {{ x.esito | replace: "_", " " }} | {{ x.fornitori_citati }} | {% if x.classe == "valutazione_comparativa" %}valutazione{% elsif x.classe == "segnalato_non_scaricato" %}segnalato, non scaricato{% else %}da rivedere{% endif %} |
 {% endfor %}
 {% else %}La raccolta è in corso: i primi documenti compariranno qui a breve.{% endif %}
+
+**Segnalato, non scaricato:** documento trovato con ricerche sul web o segnalato, ma che il crawler non ha scaricato perché il `robots.txt` del sito lo vieta o il sito rifiuta i programmi automatici; i metadati vengono dalla ricerca e non sono verificati dal crawler.
 
 ## Che cosa raccogliamo
 
