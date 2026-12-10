@@ -1,0 +1,31 @@
+# Costruisce il sito per valutazionecomparativa.it (url senza sottopercorso) e lo pubblica nel ramo `sito`.
+# Il server lo scarica con deploy/aggiorna.sh (utente valutazionecomparativa). GitHub Pages resta su main:/docs.
+name: sito
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: sito, cancel-in-progress: true}
+jobs:
+  controlla-e-costruisci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Controllo di allineamento
+        run: python3 strumenti/controlla_sito.py
+      - name: Configurazione per il dominio
+        run: cat deploy/_config.server.yml >> docs/_config.yml
+      - uses: actions/jekyll-build-pages@v1
+        with: {source: ./docs, destination: ./_site}
+      - name: Pubblica nel ramo sito
+        run: |
+          cd _site
+          sudo chown -R "$(id -u)" .
+          git init -q -b sito
+          git config user.name "valutazionecomparativa[bot]"
+          git config user.email "noreply@valutazionecomparativa.it"
+          git add -A
+          git commit -q -m "Sito costruito da ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sito

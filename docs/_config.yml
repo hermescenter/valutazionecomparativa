@@ -3,11 +3,13 @@ description: "Strumenti, dati e comunità per aiutare le pubbliche amministrazio
 url: https://hermescenter.github.io
 baseurl: /valutazionecomparativa
 lang: it_IT
-# Link del canale Telegram: vuoto finché Fabio non crea il canale (il sito mostra «in arrivo»)
-telegram: ""
+# Canale Telegram della comunità (creato da Fabio il 10/12/2026)
+telegram: "https://t.me/+4slA7abPfck2ZDE0"
 repo: https://github.com/hermescenter/valutazionecomparativa
-# Statistiche self-hosted GoatCounter: vuoto finché non c'è il sito su stats.mxmap.it (decisione di Fabio)
-goatcounter: ""
+# Statistiche self-hosted GoatCounter (sito 3 dell'istanza di stats.mxmap.it, creato il 10/12/2026)
+goatcounter: "https://stats.valutazionecomparativa.it/count"
+# Indirizzo canonico: anche la copia su GitHub Pages rimanda al dominio
+canonical: https://valutazionecomparativa.it
 plugins:
   - jekyll-sitemap
 exclude: [brand/genera.py, README.md]

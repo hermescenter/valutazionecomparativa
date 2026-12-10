@@ -1,0 +1,36 @@
+name: Aderisci all'iniziativa
+description: La tua organizzazione o comunità sostiene Valutazione Comparativa e vuole comparire tra i sostenitori
+title: "Adesione: <nome dell'organizzazione>"
+labels: ["adesione"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Compiliamo insieme la scheda: dopo una breve verifica aggiungiamo nome, logo e link nella pagina [Sostenitori](https://valutazionecomparativa.it/aderisci.html). Non scrivere qui dati personali che non vuoi rendere pubblici.
+  - type: input
+    id: nome
+    attributes: {label: Nome dell'organizzazione o comunità, placeholder: "es. Associazione …"}
+    validations: {required: true}
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [Associazione / ETS, Comunità del software libero, Università / centro di ricerca, Pubblica amministrazione, Impresa / fornitore, Ordine o associazione professionale, Altro]
+    validations: {required: true}
+  - type: input
+    id: sito
+    attributes: {label: Sito web}
+    validations: {required: true}
+  - type: textarea
+    id: come
+    attributes: {label: Come volete partecipare?, description: "es. diffusione, revisione legale o tecnica, dati, casi d'uso, sviluppo, prove nel vostro ente"}
+  - type: input
+    id: logo
+    attributes: {label: Link al logo (SVG o PNG), description: Lo pubblichiamo con il vostro permesso}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Autorizzazione
+      options:
+        - label: Chi apre il ticket è autorizzato a parlare per l'organizzazione e acconsente a mostrarne nome, logo e link sul sito
+          required: true

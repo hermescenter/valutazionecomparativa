@@ -1,11 +1,20 @@
-# Pubblicazione sul server (proposta, non applicata)
+# Pubblicazione sul server
 
-Stato al 10/12/2026: il sito è pubblicato solo su GitHub Pages. Questa cartella prepara il passaggio al server di Hermes Center.
+Stato al 10/12/2026 (ok di Fabio: DECISIONI D-11).
 
-1. Registrare `valutazionecomparativa.it` (DECISIONI A-01) e puntare i record A/AAAA al server.
-2. Aggiungere `Caddyfile.proposto` a `/etc/caddy/Caddyfile` (con backup) e ricaricare Caddy: **solo con l'ok di Fabio**.
-3. Eseguire `deploy/aggiorna.sh` come utente `valutazionecomparativa` (`sudo -u valutazionecomparativa -H bash -lc '…'`). Aggiornamento automatico (cron o webhook GitHub): solo con l'ok di Fabio.
-4. GoatCounter: creare il sito collegato sull'istanza di stats.mxmap.it e mettere l'indirizzo in `goatcounter:` di `docs/_config.yml` (es. `https://stats.valutazionecomparativa.it/count`).
-5. GitHub Pages resta come copia: con il dominio proprio si può aggiungere `docs/CNAME` oppure lasciare Pages sul sottopercorso e indicare il canonical verso il dominio.
+| pezzo | dove |
+|---|---|
+| costruzione | GitHub Actions `.github/workflows/sito.yml`: a ogni push su `main` controlla l'allineamento, costruisce Jekyll con `deploy/_config.server.yml` (dominio, statistiche) e pubblica nel ramo `sito` |
+| copia sul server | `/home/valutazionecomparativa/sito`, clone del ramo `sito`, aggiornato da `deploy/aggiorna.sh` |
+| aggiornamento | crontab dell'utente `valutazionecomparativa`: `*/10 * * * * …/deploy/aggiorna.sh >> ~/log/aggiorna.log 2>&1` |
+| web server | blocco di `deploy/Caddyfile` copiato in `/etc/caddy/Caddyfile` (backup `Caddyfile.bak-20261210-valutazionecomparativa`) |
+| statistiche | GoatCounter, sito 3 dell'istanza di stats.mxmap.it (`stats.valutazionecomparativa.it`, collegato al sito 1) |
+| DNS | Internet.bs / TopDNS: A di `valutazionecomparativa.it`, `www` e `stats` → 51.158.36.151 |
+| GitHub Pages | copia su https://hermescenter.github.io/valutazionecomparativa/ dal ramo `main:/docs`; il canonical punta al dominio |
 
-Anteprima locale: `docker run --rm -p 4000:4000 -v "$PWD/docs:/srv/jekyll" jekyll/jekyll:4 jekyll serve`.
+Comandi utili:
+
+```bash
+sudo -u valutazionecomparativa -H bash -lc '~/valutazione-comparativa/deploy/aggiorna.sh'   # aggiornamento a mano
+sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
+```

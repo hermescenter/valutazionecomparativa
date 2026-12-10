@@ -11,12 +11,9 @@ Non vendiamo software e non sostituiamo le scelte delle amministrazioni: offriam
 
 ## Le organizzazioni che sostengono l'iniziativa
 
-| organizzazione | ruolo |
-|---|---|
-| [Hermes Center](https://hermescenter.org/) (Centro Hermes per la trasparenza e i diritti umani digitali) | promotore: coordinamento, sviluppo, campagne di accesso civico |
-| *in attesa di conferma* | *altre organizzazioni aderenti: elenco in preparazione* |
+Valutazione Comparativa è promossa da [Hermes Center](https://hermescenter.org/) (Associazione Hermes), che coordina sviluppo, dati e campagne di accesso civico.
 
-Vuoi che la tua organizzazione sostenga l'iniziativa? Scrivici aprendo un [ticket su GitHub](https://github.com/hermescenter/valutazionecomparativa/issues) o dal [canale della comunità](comunita.html). Aderire non costa nulla: chiediamo solo di poter mostrare il nome e il logo.
+**Chiediamo a organizzazioni e comunità di aderire e di essere indicate qui come sostenitrici del progetto.** L'elenco aggiornato e il modulo di adesione sono nella pagina [Aderisci e sostieni](aderisci.html).
 
 ## Cosa riusiamo
 
@@ -30,7 +27,7 @@ Non ripartiamo da zero. Il progetto riusa strumenti aperti già costruiti:
 
 ## Licenze {#licenze}
 
-Proposta in attesa della decisione di Hermes Center (vedi [DECISIONI.md](https://github.com/hermescenter/valutazionecomparativa/blob/main/DECISIONI.md)):
+Decise da Hermes Center il 10/12/2026 (vedi [DECISIONI.md](https://github.com/hermescenter/valutazionecomparativa/blob/main/DECISIONI.md)):
 
 - **codice**: [GNU AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html), come Accesso Civico Online;
 - **dati, testi e documentazione**: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it);

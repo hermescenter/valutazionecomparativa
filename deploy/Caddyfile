@@ -1,10 +1,12 @@
-# PROPOSTA, NON APPLICATA (10/12/2026): da aggiungere a /etc/caddy/Caddyfile solo dopo l'ok di Fabio
-# e dopo la registrazione del dominio e i record DNS A/AAAA verso questo server.
-# Il sito è generato da GitHub Pages/Jekyll; sul server si serve la cartella costruita da deploy/aggiorna.sh.
+# Valutazione Comparativa (utente valutazionecomparativa): applicato a /etc/caddy/Caddyfile il 10/12/2026 con l'ok di Fabio.
+# Il sito è costruito da GitHub Actions nel ramo `sito` e scaricato in ~/sito da deploy/aggiorna.sh.
 
 valutazionecomparativa.it {
     encode zstd gzip
     root * /home/valutazionecomparativa/sito
+    # la cartella è un clone git: .git non si serve
+    @nascosti path /.git /.git/* /.github/*
+    respond @nascosti 404
     file_server
     header {
         Strict-Transport-Security "max-age=31536000"

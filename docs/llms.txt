@@ -3,7 +3,7 @@ layout: null
 ---
 # Valutazione Comparativa
 
-> Iniziativa aperta promossa da Hermes Center per aiutare le pubbliche amministrazioni italiane a fare la valutazione comparativa delle soluzioni software prevista dall'art. 68 del CAD (d.lgs. 82/2005), nella linea del riuso e del software libero, dell'efficienza operativa ed economica e della sovranità digitale: fornendo strumenti, monitorando e misurando, creando e condividendo conoscenza. Stato (10/12/2026): avvio; sito, kit di identità, ricerca sulle fonti e ticket dei primi otto obiettivi. Lo schema di riordino del CAD (Atto del Governo n. 476, trasmesso alla Camera il 27/11/2026) prevede che la valutazione comparativa sia redatta secondo un modello standard AgID e pubblicata in Amministrazione trasparente.
+> Iniziativa aperta promossa da Hermes Center per aiutare le pubbliche amministrazioni italiane a fare la valutazione comparativa delle soluzioni software prevista dall'art. 68 del CAD (d.lgs. 82/2005), nella linea del riuso e del software libero, dell'efficienza operativa ed economica e della sovranità digitale: fornendo strumenti, monitorando e misurando, creando e condividendo conoscenza. Stato (10/12/2026): avvio; sito, kit di identità, ricerca sulle fonti, ticket degli otto obiettivi, canale Telegram aperto, dominio valutazionecomparativa.it registrato. Lo schema di riordino del CAD (Atto del Governo n. 476, trasmesso alla Camera il 27/11/2026) prevede che la valutazione comparativa sia redatta secondo un modello standard AgID e pubblicata in Amministrazione trasparente.
 
 Sito: {{ '/' | absolute_url }}
 Repository: {{ site.repo }}
@@ -12,6 +12,7 @@ Repository: {{ site.repo }}
 - [Home e missione]({{ '/' | absolute_url }}): missione, linee di lavoro, otto obiettivi, perché adesso
 - [Chi siamo]({{ '/chi-siamo.html' | absolute_url }}): organizzazioni che sostengono l'iniziativa, progetti riusati, licenze proposte
 - [Roadmap]({{ '/roadmap.html' | absolute_url }}): obiettivi con ticket, fasi e date proposte (dicembre 2026 – luglio 2027)
-- [Comunità]({{ '/comunita.html' | absolute_url }}): canale Telegram, GitHub, come aiutare, regole
+- [Comunità]({{ '/comunita.html' | absolute_url }}): canale Telegram ({{ site.telegram }}), GitHub, come aiutare, regole
+- [Aderisci e sostieni]({{ '/aderisci.html' | absolute_url }}): invito a organizzazioni e comunità ad aderire e comparire tra i sostenitori, modulo di adesione su GitHub, elenco dei sostenitori
 - [Fonti e quadro normativo]({{ '/ricerca/fonti.html' | absolute_url }}): art. 68-69-70 CAD, Linee guida AgID 2019, Developers Italia e publiccode.yml, obblighi di pubblicazione, giurisprudenza, riforma del CAD (AG 476), conseguenze per il progetto
 - [Kit di identità]({{ '/brand/' | absolute_url }}): logo, avatar Telegram, copertine, colori, testi del canale e del bot

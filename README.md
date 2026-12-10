@@ -4,8 +4,8 @@
 
 Strumenti, dati e comunità per aiutare le pubbliche amministrazioni italiane a fare la **valutazione comparativa delle soluzioni software** prevista dall'[art. 68 del CAD](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art68), nella linea del riuso e del software libero, dell'efficienza operativa ed economica e della sovranità digitale.
 
-- **Sito:** https://hermescenter.github.io/valutazionecomparativa/ (poi `valutazionecomparativa.it`)
-- **Promotore:** [Hermes Center](https://hermescenter.org/)
+- **Sito:** https://valutazionecomparativa.it (copia su https://hermescenter.github.io/valutazionecomparativa/)
+- **Promotore:** [Hermes Center](https://hermescenter.org/) · **Comunità:** [canale Telegram](https://t.me/+4slA7abPfck2ZDE0) · **Aderisci:** [modulo per organizzazioni](https://github.com/hermescenter/valutazionecomparativa/issues/new?template=adesione.yml)
 - **Stato (10/12/2026):** avvio. Sito, kit di identità, ricerca sulle fonti e ticket degli obiettivi.
 
 ## Missione
@@ -35,12 +35,12 @@ Fasi e date: [roadmap](https://hermescenter.github.io/valutazionecomparativa/roa
 | `docs/_data/obiettivi.yml` | gli otto obiettivi, usati da home e roadmap |
 | `docs/brand/` | kit di identità (sorgenti SVG, PNG, `genera.py`) |
 | `docs/ricerca/` | ricerca sulle fonti |
-| `deploy/` | configurazione proposta per il server (Caddy), **non applicata** |
+| `deploy/` | pubblicazione sul server: Caddy, aggiornamento dal ramo `sito`, configurazione del dominio |
 | `strumenti/` | controlli e script del progetto |
 | `AGENTS.md` | regole per persone e agenti AI · `DECISIONI.md` decisioni · `STATE.md` punto di ripresa |
 
-Anteprima locale del sito: `cd docs && bundle exec jekyll serve` (oppure con Docker, vedi `deploy/LEGGIMI.md`). Controllo prima del push: `python3 strumenti/controlla_sito.py`.
+Anteprima locale del sito: `cd docs && bundle exec jekyll serve`. Pubblicazione: `deploy/LEGGIMI.md`. Controllo prima del push: `python3 strumenti/controlla_sito.py`.
 
-## Licenze (proposta, decide Hermes Center)
+## Licenze (decise il 10/12/2026)
 
 Codice: [AGPL-3.0](LICENSE). Dati, testi e documentazione: CC BY-SA 4.0. Kit di identità: CC BY 4.0. Bootstrap Italia: BSD-3-Clause; Titillium Web: SIL OFL 1.1.

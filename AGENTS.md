@@ -36,7 +36,7 @@ Ogni modifica di comportamento, di stato o di decisione aggiorna, **nello stesso
 ## 5. Server, enti e comunicazioni
 
 - Il server è condiviso: regole in `/home/ubuntu/.claude/CLAUDE.md`. Processi, cron e servizi del progetto girano come utente `valutazionecomparativa` (`sudo -u valutazionecomparativa -H bash -lc '…'`).
-- **Non toccare il Caddy di produzione né creare cron** senza l'ok esplicito di Fabio: si prepara la configurazione in `deploy/` e si chiede.
+- Pubblicazione sul server: `deploy/LEGGIMI.md` (Caddy, cron di aggiornamento ogni 10 minuti, GoatCounter: ok di Fabio del 10/12/2026). **Ogni altra modifica al Caddy di produzione o nuovo cron** richiede l'ok esplicito di Fabio: si prepara la configurazione in `deploy/` e si chiede.
 - **Nessuna comunicazione verso enti o terzi** (PEC, email, post, campagne FOIA, PR su repository altrui) senza approvazione di Fabio. Le campagne FOIA passano da Accesso Civico Online e dalle sue regole (revisione legale del testo, prova a secco, approvazione umana).
 - Dati di altri progetti (spesa ICT dell'Osservatorio, IndicePA arricchito di Transparency Monitor, Accesso Civico Online): si leggono e si riusano, non si correggono qui; un errore si segnala al progetto che lo produce.
 

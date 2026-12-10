@@ -6,14 +6,14 @@
 {% assign t = page.title | default: site.title %}{% assign d = page.description | default: site.description %}{% assign casa = '/' | absolute_url %}
 <title>{% if page.url == "/" %}{{ site.title }} · art. 68 CAD, riuso e software libero{% else %}{{ t }} · {{ site.title }}{% endif %}</title>
 <meta name="description" content="{{ d | strip_html | strip_newlines | truncate: 300 }}">
-<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if site.canonical %}{% assign canonico = site.canonical | append: page.url %}{% else %}{% assign canonico = page.url | absolute_url %}{% endif %}<link rel="canonical" href="{{ canonico }}">
 <meta name="robots" content="{% if page.sitemap == false %}noindex{% else %}index,follow,max-image-preview:large{% endif %}">
 <meta name="theme-color" content="#0066CC">
 <meta name="author" content="Hermes Center">
 <meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="{{ site.title }}"><meta property="og:title" content="{{ t }}">
 <meta property="og:description" content="{{ d | strip_html | strip_newlines | truncate: 300 }}">
-<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:url" content="{{ canonico }}">
 <meta property="og:image" content="{{ '/assets/og.png' | absolute_url }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Valutazione Comparativa: strumenti per le PA, art. 68 CAD, riuso e software libero">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ t }}">
@@ -38,11 +38,11 @@
 <body>
 <a class="visually-hidden-focusable vc-salta" href="#contenuto">Vai al contenuto</a>
 <header class="vc-head">
- <div class="vc-slim"><div class="container d-flex justify-content-between gap-3"><a href="https://hermescenter.org/" rel="noopener">Hermes Center</a><span class="d-none d-sm-inline">Progetto aperto · in avvio</span>{% if site.telegram != "" %}<a href="{{ site.telegram }}" rel="noopener">Canale Telegram</a>{% else %}<a href="{{ '/comunita.html' | relative_url }}">Telegram: in arrivo</a>{% endif %}</div></div>
+ <div class="vc-slim"><div class="container d-flex justify-content-between gap-3"><a href="https://hermescenter.org/" rel="noopener">Hermes Center</a><a class="d-none d-sm-inline" href="{{ '/aderisci.html' | relative_url }}">Aderisci all'iniziativa</a>{% if site.telegram != "" %}<a href="{{ site.telegram }}" rel="noopener">Canale Telegram</a>{% else %}<a href="{{ '/comunita.html' | relative_url }}">Telegram: in arrivo</a>{% endif %}</div></div>
  <div class="container vc-brand"><a href="{{ '/' | relative_url }}" class="d-flex align-items-center gap-3 text-decoration-none">
   <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="56" height="56"><span><span class="vc-nome">Valutazione Comparativa</span><span class="vc-motto">Strumenti per le PA: art. 68 CAD, riuso e software libero</span></span></a></div>
  <nav class="vc-nav" aria-label="Navigazione principale"><div class="container"><ul>
-  {% assign voci = "Home|/,Chi siamo|/chi-siamo.html,Roadmap|/roadmap.html,Comunità|/comunita.html,Fonti e norme|/ricerca/fonti.html,Identità|/brand/" | split: "," %}
+  {% assign voci = "Home|/,Chi siamo|/chi-siamo.html,Roadmap|/roadmap.html,Comunità|/comunita.html,Aderisci|/aderisci.html,Fonti e norme|/ricerca/fonti.html,Identità|/brand/" | split: "," %}
   {% for v in voci %}{% assign p = v | split: "|" %}<li><a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a></li>{% endfor %}
   <li><a href="{{ site.repo }}" rel="noopener">GitHub</a></li>
  </ul></div></nav>
@@ -54,11 +54,11 @@
 <footer class="vc-foot"><div class="container py-4 py-lg-5">
  <div class="row g-4">
   <div class="col-md-6"><img src="{{ '/assets/logotipo-negativo.svg' | relative_url }}" alt="Valutazione Comparativa" width="300" height="55" class="mb-3 vc-logofoot">
-   <p class="small mb-0">Un'iniziativa aperta promossa da <a href="https://hermescenter.org/">Hermes Center</a>. Codice AGPL-3.0, contenuti e dati CC BY-SA 4.0 (<a href="{{ '/chi-siamo.html#licenze' | relative_url }}">proposta</a>).</p></div>
+   <p class="small mb-0">Un'iniziativa aperta promossa da <a href="https://hermescenter.org/">Hermes Center</a>. Codice AGPL-3.0, contenuti e dati CC BY-SA 4.0 (<a href="{{ '/chi-siamo.html#licenze' | relative_url }}">licenze</a>).</p></div>
   <div class="col-6 col-md-3"><h2 class="vc-foot-h">Il progetto</h2><ul class="list-unstyled small">
    <li><a href="{{ '/chi-siamo.html' | relative_url }}">Chi siamo</a></li><li><a href="{{ '/roadmap.html' | relative_url }}">Roadmap</a></li><li><a href="{{ '/ricerca/fonti.html' | relative_url }}">Fonti e norme</a></li><li><a href="{{ '/brand/' | relative_url }}">Kit di identità</a></li></ul></div>
   <div class="col-6 col-md-3"><h2 class="vc-foot-h">Partecipa</h2><ul class="list-unstyled small">
-   <li><a href="{{ '/comunita.html' | relative_url }}">Comunità</a></li><li><a href="{{ site.repo }}">GitHub</a></li><li><a href="{{ site.repo }}/issues">Segnala o proponi</a></li><li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></li></ul></div>
+   <li><a href="{{ '/comunita.html' | relative_url }}">Comunità</a></li><li><a href="{{ '/aderisci.html' | relative_url }}">Aderisci e sostieni</a></li><li><a href="{{ site.telegram }}">Canale Telegram</a></li><li><a href="{{ site.repo }}">GitHub</a></li><li><a href="{{ site.repo }}/issues">Segnala o proponi</a></li><li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></li></ul></div>
  </div>
  <p class="small mt-4 mb-0 vc-nota">Sito in avvio (dicembre 2026). Grafica basata su <a href="https://italia.github.io/bootstrap-italia/">Bootstrap Italia</a> di Designers Italia, in copia locale. Nessun cookie, nessun tracciamento di terzi.</p>
 </div></footer>

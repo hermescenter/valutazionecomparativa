@@ -1,16 +1,18 @@
 #!/bin/bash
-# Aggiorna il sito sul server dal ramo main (PROPOSTA: da eseguire come utente valutazionecomparativa,
-# a mano o da cron/webhook solo dopo l'ok di Fabio; i cron sono sospesi per la migrazione).
-# Costruisce con l'immagine Docker ufficiale di Jekyll e pubblica in ~/sito in modo atomico.
+# Aggiorna il sito sul server dal ramo `sito` (costruito da .github/workflows/sito.yml).
+# Gira come utente valutazionecomparativa (cron ogni 10 minuti, ok di Fabio del 10/12/2026).
+# Nessuna chiave: il repository è pubblico e si legge via HTTPS.
 set -euo pipefail
-REPO=/home/valutazionecomparativa/valutazione-comparativa
 DEST=/home/valutazionecomparativa/sito
-cd "$REPO"
-git pull --ff-only --quiet
-TMP=$(mktemp -d "$HOME/sito.nuovo.XXXX")
-docker run --rm -v "$REPO/docs:/srv/jekyll:ro" -v "$REPO/deploy:/srv/deploy:ro" -v "$TMP:/srv/out" \
-  -e JEKYLL_ENV=production jekyll/jekyll:4 jekyll build --source /srv/jekyll --destination /srv/out \
-  --config /srv/jekyll/_config.yml,/srv/deploy/_config.server.yml
-chmod -R a+rX "$TMP"
-rm -rf "$DEST.vecchio"; [ -d "$DEST" ] && mv "$DEST" "$DEST.vecchio"; mv "$TMP" "$DEST"
-echo "sito aggiornato: $(git rev-parse --short HEAD)"
+URL=https://github.com/hermescenter/valutazionecomparativa.git
+if [ ! -d "$DEST/.git" ]; then
+  git clone -q --depth 1 --branch sito "$URL" "$DEST"
+  echo "$(date '+%F %T') sito clonato: $(git -C "$DEST" log -1 --format=%s)"
+  exit 0
+fi
+cd "$DEST"
+git fetch -q --depth 1 origin sito
+if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+  git reset -q --hard FETCH_HEAD
+  echo "$(date '+%F %T') sito aggiornato: $(git log -1 --format=%s)"
+fi
