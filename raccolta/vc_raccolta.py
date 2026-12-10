@@ -312,6 +312,8 @@ def cmd_analizza(db, a):
         except (subprocess.SubprocessError, OSError) as e:
             print("testo non estratto:", p.name, e)
             testo, pagine, ocr = "", 0, 0
+        if testo:  # testo completo accanto al file: lo legge l'analisi LLM (analisi_llm.py) senza rifare l'OCR
+            p.with_suffix(".txt").write_text(testo, encoding="utf-8")
         punti, segnali = valuta(testo)
         prove = concretezza(testo)
         normativo = bool(re.search(NORMATIVO, testo, re.I | re.M))
