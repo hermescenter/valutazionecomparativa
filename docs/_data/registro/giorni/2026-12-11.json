@@ -2,21 +2,21 @@
  "data": "2026-12-11",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "36e438a801a0ca47"
+  "vc": "9bccda366a5fae1c"
  },
  "voci": [
   {
    "id": "2026-12-11-vc-1",
    "contesto": "vc",
-   "tipo": "metodo",
+   "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Crawler 0.2: raccolti gli atti obbligatori anche se esclusi da robots.txt, tutti i 120 semi scaricati",
-    "en": "Crawler 0.2: mandatory documents collected even when excluded by robots.txt, all 120 seeds downloaded"
+    "it": "Crawler 0.2: raccolti anche gli atti obbligatori esclusi da robots.txt, scaricati tutti i 120 semi",
+    "en": "Crawler 0.2: mandatory documents excluded by robots.txt are now collected, all 120 seeds downloaded"
    },
    "sintesi": {
-    "it": "Il crawler ora scarica anche gli atti di pubblicazione obbligatoria esclusi da robots.txt e registra l'esclusione, in base all'art. 9 del d.lgs. 33/2013, che prevede che la sezione Amministrazione trasparente non sia sottratta all'indicizzazione (decisione D-26); così sono stati raccolti 51 documenti di CSI Piemonte e prodotte 13 nuove schede LLM. Una seconda prova con il browser Chrome e una connessione residenziale (D-27) ha permesso di scaricare tutti i 120 semi; è stata pubblicata anche una pagina dedicata agli skill per LLM.",
-    "en": "The crawler now also downloads mandatory-publication documents excluded by robots.txt and records the exclusion, based on Article 9 of Legislative Decree 33/2013, which provides that the Transparent Administration section must not be withheld from indexing (decision D-26); this collected 51 documents from CSI Piemonte and produced 13 new LLM records. A second test using the Chrome browser and a residential connection (D-27) downloaded all 120 seeds; a page dedicated to the LLM skills was also published."
+    "it": "Il crawler ora scarica anche gli atti di pubblicazione obbligatoria esclusi da robots.txt e registra il divieto, con riferimento all'art. 9 del d.lgs. 33/2013 (decisione D-26). Ha così raccolto 51 documenti di CSI Piemonte, da cui sono nate 13 nuove schede di analisi LLM. Una seconda prova con Chrome e connessione residenziale (D-27) ha scaricato tutti i 120 semi; è stata pubblicata anche una pagina sugli skill per LLM.",
+    "en": "The crawler now also downloads mandatory-publication documents excluded by robots.txt and records the restriction, with reference to art. 9 of Legislative Decree 33/2013 (decision D-26). This collected 51 documents from CSI Piemonte, which produced 13 new LLM analysis records. A second test with Chrome and a residential connection (D-27) downloaded all 120 seeds; a page on the LLM skills was also published."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@12464655ba",
@@ -39,12 +39,12 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Analizzati altri 49 documenti: il cruscotto sale a 114 schede",
-    "en": "Another 49 documents analysed: the dashboard reaches 114 records"
+    "it": "Analisi LLM di altri 49 documenti: il cruscotto sale a 114 schede",
+    "en": "LLM analysis of 49 more documents: the dashboard reaches 114 records"
    },
    "sintesi": {
-    "it": "L'analisi con LLM è stata estesa a 49 nuovi documenti di CSI Piemonte, Università dell'Insubria e Regione Marche. Il cruscotto, dove le analisi sono sottoposte a revisione umana, conta ora 114 schede.",
-    "en": "The LLM analysis was extended to 49 new documents from CSI Piemonte, the University of Insubria and the Marche Region. The dashboard, where analyses undergo human review, now contains 114 records."
+    "it": "Sono stati analizzati con il modello altri 49 documenti di CSI Piemonte, Università dell'Insubria e Regione Marche. Il cruscotto, dove le analisi automatiche passano poi alla revisione umana, conta ora 114 schede.",
+    "en": "A further 49 documents from CSI Piemonte, the University of Insubria and the Marche Region were analysed with the model. The dashboard, where automated analyses then go through human review, now contains 114 records."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@1f168cf3c7"
@@ -61,6 +61,31 @@
   {
    "id": "2026-12-11-vc-3",
    "contesto": "vc",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Campagna FOIA estesa a tutti gli enti che acquistano software dal 2024, fino a 10 CIG ciascuno",
+    "en": "FOIA campaign extended to all bodies buying software since 2024, up to 10 CIGs each"
+   },
+   "sintesi": {
+    "it": "Con una decisione di Fabio (D-29), che supera il limite precedente di 2 CIG per ente, la campagna di accesso civico coinvolgerà tutti gli enti che dal 2024 hanno acquistato software, con fino a 10 CIG per ente selezionati dai dati dell'Osservatorio ICT e della BDNCP. La prima estrazione conta 11.742 enti e 44.830 CIG; una prova a secco completa su Accesso Civico Online è stata accettata per intero, senza alcun invio. La partenza è prevista a gennaio 2027 e alcuni dettagli della selezione e delle richieste restano in discussione (A-13, A-14).",
+    "en": "Following a decision by Fabio (D-29), which supersedes the previous limit of 2 CIGs per body, the civic access campaign will cover all bodies that have bought software since 2024, with up to 10 CIGs per body selected from ICT Observatory and BDNCP data. The first extraction counts 11,742 bodies and 44,830 CIGs; a full dry run on Accesso Civico Online was accepted in its entirety, with nothing sent. Launch is planned for January 2027, and some details of the selection and of the requests are still under discussion (A-13, A-14)."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@71fdc3b435"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#19",
+    "hermescenter/valutazionecomparativa#21"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/roadmap.html"
+   ]
+  },
+  {
+   "id": "2026-12-11-vc-4",
+   "contesto": "vc",
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
@@ -68,13 +93,14 @@
     "en": "Activity Log launched, with updates also posted in the Telegram group"
    },
    "sintesi": {
-    "it": "È online il Registro attività del progetto, che racconta giorno per giorno l'avanzamento dei lavori; gli stessi aggiornamenti vengono inviati da un bot nel gruppo Telegram, nello stesso formato usato dall'Osservatorio (decisione D-28).",
-    "en": "The project's Activity Log is now online, reporting progress day by day; the same updates are posted by a bot in the Telegram group, in the same format used by the Observatory (decision D-28)."
+    "it": "Il sito pubblica ora un Registro attività del progetto, e un bot ne riporta gli aggiornamenti nel gruppo Telegram, nello stesso formato usato dall'Osservatorio (D-28). È stato inoltre corretto un errore che, in assenza del primo riepilogo settimanale (atteso lunedì), bloccava l'aggiornamento del sito.",
+    "en": "The website now publishes a project Activity Log, and a bot posts its updates in the Telegram group, in the same format used by the Observatory (D-28). A bug was also fixed that, in the absence of the first weekly summary (due on Monday), was preventing the website from updating."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@02605c6bf2"
+    "hermescenter/valutazionecomparativa@02605c6bf2",
+    "hermescenter/valutazionecomparativa@0220fcc266"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": [
     "https://valutazionecomparativa.it/registro.html",
