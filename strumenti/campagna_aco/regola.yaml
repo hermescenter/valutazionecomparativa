@@ -1,34 +1,77 @@
 # Regola di selezione dei CIG per la campagna di accesso civico «valutazione comparativa» (#19, #21).
-# Decisione di Fabio dell'11/12/2026 (DECISIONI.md D-29): si scrive a TUTTI gli enti che dal 2024 a oggi hanno
-# acquistato software, anche in modalità cloud / SaaS, e si chiede la valutazione comparativa (art. 68 CAD) per al
-# massimo 10 CIG per ente. Supera la D-14 (2 CIG: uno Microsoft/Google/Amazon e uno gestionale).
-# Le voci segnate «proposta» sono scelte di attuazione da confermare da Fabio.
+# Decisioni di Fabio dell'11/12/2026 (DECISIONI.md D-29, D-30): si scrive a TUTTI gli enti che dal 2024 a oggi hanno
+# acquistato software, anche in cloud / SaaS, e si chiede la valutazione comparativa (art. 68 CAD) per al massimo
+# 10 CIG per ente. Un servizio software erogato in cloud (SaaS, es. Microsoft 365, Google Workspace) È software;
+# un server o un'infrastruttura cloud senza software (IaaS: macchine virtuali, storage, hosting) NON è software.
+# Nei 10 CIG: uno Microsoft e uno Google se l'ente li ha, uno per ciascuno dei principali gestionali della PA
+# presenti, il resto SOLO per importo (i più costosi). Le voci «proposta» sono da confermare da Fabio.
 formato: valutazionecomparativa.regola-cig/1
-versione: "0.1"
+versione: "0.2"
 data: 2026-12-11
 
 # Fonte: dati dell'Osservatorio sulla spesa ICT (mxmap-it/analisi-spesa-ict), letti e mai corretti qui (AGENTS.md § 5).
 osservatorio: /home/mxmap.it/analisi-spesa-ict
-ict: lavoro/imbuto/ict.csv            # CIG ICT dell'imbuto (classe, via, servizio, CPV, importo)
+ict: lavoro/imbuto/ict.csv            # CIG ICT dell'imbuto (classe, via, servizio, provider, CPV, importo, aggiudicatari)
 anno_da: 2024                         # «dal 2024 a oggi»: anno di pubblicazione del CIG
 
-# Classi di acquisto di software, in ordine di priorità (la prima che corrisponde vince).
-# art. 68 c. 1 CAD: software sviluppato per la PA, riuso, software libero, software «fruibile in modalità cloud
-# computing», software proprietario con licenza d'uso, combinazioni.
+# Classi di acquisto di software (la prima che corrisponde vince). Servono a descrivere il campione, non a ordinarlo.
 # servizio = colonna dell'imbuto per i CIG riconosciuti dal marchio o dal fornitore (via 3 e 5).
 classi:
-  - {codice: cloud, nome: "Software in cloud (SaaS e servizi cloud riconosciuti dal marchio)", servizio: [cloud], cpv: ["72416"], priorita: 1}
-  - {codice: licenza, nome: "Licenze e pacchetti software", servizio: [licenza, software-infrastruttura], cpv: ["48"], cpv_esclusi: ["4882"], priorita: 1}
-  - {codice: sviluppo, nome: "Sviluppo e realizzazione di software", cpv: ["7221", "7223", "72262", "72263", "72265"], priorita: 1}
-  - {codice: fornitura, nome: "Fornitura di software", cpv: ["72268"], priorita: 1}
-  - {codice: supporto, nome: "Servizi connessi al software (supporto, consulenza)", cpv: ["72260", "72261", "72264", "72266"], priorita: 2}
-  - {codice: manutenzione, nome: "Manutenzione e rinnovo del software", cpv: ["72267"], priorita: 2}
+  - {codice: cloud, nome: "Software in cloud (SaaS)", servizio: [cloud], cpv: ["72416"]}
+  - {codice: licenza, nome: "Licenze e pacchetti software", servizio: [licenza, software-infrastruttura], cpv: ["48"], cpv_esclusi: ["4882"]}
+  - {codice: sviluppo, nome: "Sviluppo e realizzazione di software", cpv: ["7221", "7223", "72262", "72263", "72265"]}
+  - {codice: fornitura, nome: "Fornitura di software", cpv: ["72268"]}
+  - {codice: supporto, nome: "Servizi connessi al software (supporto, consulenza)", cpv: ["72260", "72261", "72264", "72266"]}
+  - {codice: manutenzione, nome: "Manutenzione e rinnovo del software", cpv: ["72267"]}
+
+# SaaS o IaaS (D-30). Si applica solo ai CIG «cloud»: riconosciuti come cloud dal marchio (servizio = cloud), CPV
+# 72416, o con l'oggetto che corrisponde a `quando` (una licenza «Windows Server» resta software). Ordine: 1) parole da SaaS nell'oggetto -> software; 2) parole da infrastruttura
+# nell'oggetto -> NON software («cloud senza software»); 3) fornitore solo-infrastruttura -> NON software;
+# 4) altrimenti software (fornitori SaaS o misti senza indizi contrari). Proposta: espressioni da rivedere sul campione.
+cloud:
+  quando: 'CLOUD|AZURE|\bAWS\b|AMAZON WEB'
+  saas_testo: '365|OFFICE|WORKSPACE|G ?SUITE|GMAIL|TEAMS|EXCHANGE|SHAREPOINT|ONEDRIVE|DYNAMICS|POWER ?BI|COPILOT|ADOBE|ACROBAT|CREATIVE CLOUD|SALESFORCE|SERVICENOW|WEBEX|ZOOM|NEXTCLOUD|SAAS|SOFTWARE AS A SERVICE|LICENZ|GESTIONAL'
+  iaas_testo: '\bIAAS\b|\bPAAS\b|MACCHIN[AE] VIRTUAL|\bVM\b|VIRTUAL MACHINE|ISTANZE RISERVATE|\bSERVER\b|STORAGE|HOSTING|HOUSING|COLOCATION|DATA ?CENTER|BACKUP|DISASTER RECOVERY|\bEC2\b|\bS3\b|COMPUTE|GOOGLE CLOUD PLATFORM|\bGCP\b|SPC CLOUD|TENANT AZURE|AZURE (?!AD|ACTIVE)'
+  fornitori_solo_infrastruttura: ["Amazon Web Services", "Aruba", "TIM", "Retelit", "Seeweb", "OVHcloud", "Fastweb", "WIIT", "IBM", "SPC Cloud lotto 1"]
 
 # Esclusi: CIG «padre» di accordi quadro e convenzioni (strato S0): il contratto lo stipula l'ente aderente con un CIG
-# derivato, che è già nei dati con la sua classe. CIG cancellati in BDNCP.
+# derivato, che è già nei dati. CIG cancellati in BDNCP.
 strati_esclusi: ["S0-padre-aq"]
 
-# Scelta dei CIG per ente (proposta): prima le classi di priorità 1 (acquisizioni), poi le altre; a parità
-# l'importo più alto. Una sola richiesta per ente, fino a max_cig CIG; gli altri CIG dell'ente si contano.
+# Scelta dei 10 CIG per ente (D-30). Ogni «quota» prende al massimo 1 CIG, il più costoso della sua famiglia:
+# 1) Microsoft, 2) Google, 3) un CIG per ciascun gestionale principale presente (le famiglie in ordine di importo);
+# i posti che restano vanno ai CIG più costosi, qualunque sia il fornitore. Riconoscimento: `provider` dell'imbuto
+# (marchio) o espressione sull'oggetto (testo) o sull'aggiudicatario.
 max_cig_per_ente: 10
 importo_min: 0                        # proposta: nessuna soglia, «tutti gli enti che hanno comprato software»
+quote:
+  - {codice: microsoft, provider: [Microsoft], testo: 'MICROSOFT|OFFICE ?365|\bM365\b|\bO365\b|WINDOWS|TEAMS|SHAREPOINT|EXCHANGE ONLINE|DYNAMICS 365', aggiudicatario: 'MICROSOFT'}
+  - {codice: google, provider: [Google], testo: 'GOOGLE|GMAIL|G ?SUITE|WORKSPACE', aggiudicatario: 'GOOGLE'}
+# Principali gestionali della PA (proposta, 11/12/2026): i fornitori di software gestionale con più CIG dal 2024
+# nei dati dell'Osservatorio (CPV 48, 7221, 7223, 7226; aggiudicatario), uniti per gruppo. Esclusi i fornitori
+# generalisti o di infrastruttura (TIM, Converge, Italware, Var Group, R1, Almaviva, Engineering, in-house regionali):
+# il loro CIG entra comunque se è fra i più costosi.
+gestionali:
+  - {codice: maggioli, aggiudicatario: 'MAGGIOLI'}
+  - {codice: halley, aggiudicatario: 'HALLEY'}
+  - {codice: spaggiari, aggiudicatario: 'SPAGGIARI'}
+  - {codice: argo, aggiudicatario: 'ARGO SOFTWARE'}
+  - {codice: deda, aggiudicatario: 'DEDA NEXT|DEDAGROUP|DEDA GROUP'}
+  - {codice: gpi, aggiudicatario: '^GPI\b'}
+  - {codice: dedalus, aggiudicatario: 'DEDALUS'}
+  - {codice: apkappa, aggiudicatario: 'APKAPPA'}
+  - {codice: siscom, aggiudicatario: 'SISCOM'}
+  - {codice: teamsystem, aggiudicatario: 'TEAMSYSTEM'}
+  - {codice: zucchetti, aggiudicatario: 'ZUCCHETTI'}
+  - {codice: digitalpa, aggiudicatario: '^DIGITALPA'}
+  - {codice: pa-digitale, aggiudicatario: '^PA DIGITALE'}
+  - {codice: kibernetes, aggiudicatario: 'KIBERNETES'}
+  - {codice: municipia, aggiudicatario: 'MUNICIPIA'}
+  - {codice: datagraph, aggiudicatario: 'DATAGRAPH'}
+  - {codice: starch, aggiudicatario: 'STARCH'}
+  - {codice: palitalsoft, aggiudicatario: 'PALITALSOFT'}
+  - {codice: ads, aggiudicatario: 'AUTOMATED\*?DATA\*?SYSTEMS|^ADS\b'}
+  - {codice: gies, aggiudicatario: 'GIES'}
+  - {codice: inaz, aggiudicatario: '^INAZ'}
+  - {codice: acca, aggiudicatario: 'ACCA SOFTWARE'}
+  - {codice: insiel, aggiudicatario: 'INSIEL'}

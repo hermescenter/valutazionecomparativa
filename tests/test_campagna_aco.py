@@ -35,10 +35,44 @@ def test_marchio_vince_sul_cpv():
     assert sel.classe(REGOLA, riga("72000000-5", "licenza")) == "licenza"
 
 
-def test_tetto_e_priorita():
-    assert REGOLA["max_cig_per_ente"] == 10
-    pr = {c["codice"]: c["priorita"] for c in REGOLA["classi"]}
-    assert pr["licenza"] < pr["manutenzione"] and pr["cloud"] < pr["supporto"]
+def r_cloud(testo, provider="", servizio="cloud"):
+    return {"cod_cpv": "72000000", "servizio": servizio, "provider": provider, "testo": testo}
+
+
+def test_saas_e_software_iaas_no():
+    """D-30: il SaaS è software, il cloud senza software no."""
+    assert sel.e_software_cloud(REGOLA, r_cloud("ACQUISTO LICENZE OFFICE 365", "Microsoft"), "cloud")
+    assert sel.e_software_cloud(REGOLA, r_cloud("RINNOVO GOOGLE WORKSPACE 3 ANNI", "Google"), "cloud")
+    assert not sel.e_software_cloud(REGOLA, r_cloud("RINNOVO N.8 ISTANZE RISERVATE AZURE", "Microsoft"), "cloud")
+    assert not sel.e_software_cloud(REGOLA, r_cloud("SERVIZI CLOUD PROGETTO X", "TIM"), "cloud")
+    assert not sel.e_software_cloud(REGOLA, r_cloud("MACCHINE VIRTUALI IN CLOUD", "", ""), "licenza")
+    # una licenza «server» senza cloud resta software
+    assert sel.e_software_cloud(REGOLA, {"cod_cpv": "48", "servizio": "", "testo": "LICENZE WINDOWS SERVER"}, "licenza")
+
+
+def u(cig, imp, testo="", agg="", provider=""):
+    x = {"cig": cig, "importo": imp, "testo_intero": testo, "aggiudicatari": agg, "provider": provider}
+    x["famiglia"] = sel.famiglia(REGOLA, x)
+    return x
+
+
+def test_quote_poi_importo():
+    """D-30: uno Microsoft, uno Google, uno per gestionale; il resto per importo."""
+    uu = [u(f"X{i:02d}", 100000 - i) for i in range(12)]
+    uu += [u("MS1", 500, "LICENZE OFFICE 365"), u("MS2", 900, "MICROSOFT TEAMS"),
+           u("GO1", 300, "GOOGLE WORKSPACE"), u("HA1", 200, agg="HALLEY INFORMATICA S.R.L."),
+           u("MA1", 250, agg="MAGGIOLI S.P.A.")]
+    scelti, resto = sel.scegli(REGOLA, uu)
+    cig = [x["cig"] for x in scelti]
+    assert len(scelti) == REGOLA["max_cig_per_ente"]
+    assert cig[:4] == ["MS2", "GO1", "MA1", "HA1"]        # il Microsoft più costoso, poi gestionali per importo
+    assert cig[4:] == [f"X{i:02d}" for i in range(6)]     # poi solo importo
+    assert "MS1" in {x["cig"] for x in resto}
+
+
+def test_poche_voci_tutte_scelte():
+    scelti, resto = sel.scegli(REGOLA, [u("A", 10), u("B", 20)])
+    assert [x["cig"] for x in scelti] == ["B", "A"] and not resto
 
 
 def test_categoria_e_schema_per_aco():

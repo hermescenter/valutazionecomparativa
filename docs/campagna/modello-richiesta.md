@@ -5,7 +5,7 @@ description: "Bozza del testo della richiesta di accesso civico generalizzato pe
 
 # Modello di richiesta di accesso civico
 
-**Stato: bozza 0.5 dell'11/12/2026, in attesa di revisione legale. Nessuna richiesta è stata inviata.**
+**Stato: bozza 0.6 dell'11/12/2026, in attesa di revisione legale. Nessuna richiesta è stata inviata.**
 
 **Quando si invia.** Solo **dopo che il decreto di riordino del CAD sarà definitivo e pubblicato** (oggi è lo schema Atto del Governo n. 476; decisione di Fabio del 10/12/2026). Prima dell'invio il paragrafo sulle novità del CAD va riscritto con gli estremi della Gazzetta Ufficiale e con il testo definitivo dell'art. 68.
 
@@ -19,21 +19,21 @@ Il testo riusa la struttura e i segnaposti `{...}` del [modello generico di Acce
 |---|---|
 | destinatari | **tutti gli enti che dal 2024 a oggi hanno acquistato software**, anche in modalità cloud / SaaS (11/12/2026, D-29) |
 | oggetto | **solo per CIG**, **al massimo 10 CIG per ente**, una richiesta per ente (11/12/2026, D-29; supera i 2 CIG della D-14) |
-| scelta dei CIG | dai dati dell'Osservatorio sulla spesa ICT (vedi [Selezione dei CIG](#selezione-dei-cig)) |
+| scelta dei CIG | dai dati dell'Osservatorio sulla spesa ICT: uno Microsoft, uno Google, uno per gestionale principale, il resto per importo; il SaaS è software, il cloud senza software no (11/12/2026, D-30; vedi [Selezione dei CIG](#selezione-dei-cig)) |
 | contenuti informativi | novità del CAD, orientamento giurisprudenziale sulla preferenza per il software libero, scopi del progetto: **sia nel corpo della richiesta** (in breve) **sia in un allegato** (per esteso) |
 | valutazione non redatta | si può chiedere all'ente di dirlo, **mai con tono inquisitorio**: sempre collaborativo e rivolto alla conformità futura |
 | tempi | invii **solo dopo** il decreto definitivo e approvato |
 
 ## Selezione dei CIG
 
-Decisione di Fabio dell'11/12/2026 (D-29): si scrive a **tutti gli enti che dal 2024 a oggi hanno acquistato software**, anche in modalità cloud o SaaS, e per ciascuno si chiede la valutazione comparativa di **al massimo 10 CIG**. La regola è in [`strumenti/campagna_aco/regola.yaml`](https://github.com/hermescenter/valutazionecomparativa/blob/main/strumenti/campagna_aco/regola.yaml) e il programma che la applica è `strumenti/campagna_aco/seleziona_cig.py`.
+Decisioni di Fabio dell'11/12/2026 (D-29, D-30): si scrive a **tutti gli enti che dal 2024 a oggi hanno acquistato software**, anche in modalità cloud o SaaS, e per ciascuno si chiede la valutazione comparativa di **al massimo 10 CIG**. La regola è in [`strumenti/campagna_aco/regola.yaml`](https://github.com/hermescenter/valutazionecomparativa/blob/main/strumenti/campagna_aco/regola.yaml) (versione 0.2) e il programma che la applica è `strumenti/campagna_aco/seleziona_cig.py`.
 
-1. **Acquisti di software** dai CIG ICT dell'[Osservatorio sulla spesa ICT](https://analisi-spesa-ict.mxmap.it/) pubblicati dal 2024: licenze e pacchetti software (CPV 48, esclusi i server), sviluppo di software (CPV 7221, 7223, 72262, 72263, 72265), fornitura di software (72268), servizi cloud e SaaS (72416 e i contratti che l'Osservatorio riconosce dal marchio: Microsoft, Google, Amazon e altri), servizi connessi e manutenzione del software (72260, 72261, 72264, 72266, 72267). L'art. 68 c. 1 CAD comprende anche il «software fruibile in modalità cloud computing».
+1. **Che cos'è software.** Licenze e pacchetti software (CPV 48, esclusi i server), sviluppo (CPV 7221, 7223, 72262, 72263, 72265), fornitura (72268), servizi connessi e manutenzione del software (72260, 72261, 72264, 72266, 72267), servizi cloud riconosciuti dal marchio dall'[Osservatorio sulla spesa ICT](https://analisi-spesa-ict.mxmap.it/) e CPV 72416. **Un servizio software erogato in cloud (SaaS, per esempio Microsoft 365 o Google Workspace) è software; un server o un'infrastruttura cloud senza software (IaaS: macchine virtuali, storage, hosting, housing) non lo è.** L'art. 68 c. 1 CAD comprende il «software fruibile in modalità cloud computing».
 2. **Esclusi** i CIG «padre» di accordi quadro e convenzioni (l'acquisto lo fa l'ente aderente con un CIG derivato) e i CIG cancellati nella Banca dati nazionale dei contratti pubblici (BDNCP) di ANAC.
 3. **Ente destinatario** con le stesse regole delle campagne dell'Osservatorio: IndicePA, enti fuori IndicePA, società in controllo pubblico, ambito soggettivo dell'accesso civico (art. 2-bis d.lgs. 33/2013); chi non rientra resta fuori con il motivo.
-4. **Fino a 10 CIG per ente** (proposta): prima le acquisizioni (licenze, sviluppo, fornitura, cloud), poi supporto e manutenzione; a parità l'importo più alto. Gli altri CIG dell'ente si contano ma non si chiedono.
+4. **I 10 CIG dell'ente.** Se l'ente ha acquisti **Microsoft** se ne prende uno, se ha acquisti **Google** se ne prende uno, e se ha acquisti dai **principali fornitori di gestionali della PA** se ne prende uno per ciascuno (sempre il più costoso). Tutti gli altri posti vanno **solo per importo**, ai contratti più costosi. L'elenco dei gestionali è una proposta: sono i fornitori di software con più CIG dal 2024 nei dati dell'Osservatorio (Halley, Maggioli, Spaggiari, Argo, Deda Next, APKappa, Siscom, Zucchetti, GPI, Dedalus e altri: elenco completo nella regola).
 
-L'elenco degli enti e dei CIG scelti si pubblica insieme alla campagna. **[da decidere: manutenzione e rinnovi dentro o fuori; soglia minima di importo]**
+L'elenco degli enti e dei CIG scelti si pubblica insieme alla campagna. **[da decidere: PaaS (database o piattaforme gestite) dentro o fuori; soglia minima di importo]**
 
 ## Parametri
 
@@ -182,6 +182,7 @@ Data di consultazione di tutte le fonti: **10/12/2026**.
 
 | versione | data | cambiamento |
 |---|---|---|
+| 0.6 | 11/12/2026 | decisione di Fabio D-30: il SaaS è software, il cloud senza software no; nei 10 CIG uno Microsoft, uno Google e uno per ciascun gestionale principale, il resto per importo |
 | 0.5 | 11/12/2026 | decisione di Fabio D-29: tutti gli enti che dal 2024 hanno acquistato software (anche cloud / SaaS), fino a 10 CIG per ente; nuova [selezione dei CIG](#selezione-dei-cig) dai dati dell'Osservatorio; categoria e schema di estrazione per Accesso Civico Online in `strumenti/campagna_aco/` |
 | 0.1 | 10/12/2026 | prima bozza: testo con varianti A (CIG) e B (periodo), tre paragrafi informativi (decisione di Fabio del 10/12/2026), «Perché questa forma», domande per la revisione legale, fonti |
 | 0.4 | 10/12/2026 | allegato semplificato: giurisprudenza solo su CAD, accesso civico e contratti pubblici (decisione di Fabio) |
