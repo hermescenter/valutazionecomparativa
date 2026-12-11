@@ -103,10 +103,9 @@ def controlla(ris, testo):
     if mancano:
         problemi.append("requisiti mancanti: " + ", ".join(mancano))
     appl = [r for r in ris["requisiti"] if r["applicabile"] and r["qualita"] is not None]
-    ag = [r for r in appl if r["id"][0] in "ABCDEFG"]
     bloc = sorted(r["id"] for r in appl if r["id"] in BLOCCANTI and r["qualita"] == 0
                   and (r["id"] != "F3" or ris["categoria_scelta"] == "proprietario"))
-    indice = round(sum(r["qualita"] for r in ag) / (3 * len(ag)), 2) if ag else None
+    indice = round(sum(r["qualita"] for r in appl) / (3 * len(appl)), 2) if appl else None
     bloc_ok = all(r["qualita"] >= 2 for r in appl if r["id"] in BLOCCANTI
                   and (r["id"] != "F3" or ris["categoria_scelta"] == "proprietario"))
     if ris.get("motivo_non_valutabile"):
@@ -117,11 +116,10 @@ def controlla(ris, testo):
         esito = "conforme"
     else:
         esito = "parzialmente_conforme"
-    sov = sum(1 for r in ris["requisiti"] if r["id"][0] == "H" and (r["qualita"] or 0) >= 2)
-    for campo, val in (("esito", esito), ("indice_qualita", indice), ("bloccanti_mancanti", bloc), ("sovranita_digitale", sov)):
+    for campo, val in (("esito", esito), ("indice_qualita", indice), ("bloccanti_mancanti", bloc)):
         if ris.get(campo) != val:
             problemi.append(f"{campo}: il modello dice {ris.get(campo)!r}, le regole danno {val!r}")
-    return {"esito": esito, "indice_qualita": indice, "bloccanti_mancanti": bloc, "sovranita_digitale": sov}, problemi
+    return {"esito": esito, "indice_qualita": indice, "bloccanti_mancanti": bloc}, problemi
 
 
 def schema_ids():

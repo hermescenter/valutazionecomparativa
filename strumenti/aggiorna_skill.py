@@ -25,12 +25,12 @@ def elenco():
     """Righe delle tabelle dei requisiti: | **ID** ⛔ | testo | livello | ... |"""
     out = []
     for riga in SRC.read_text(encoding="utf-8").splitlines():
-        m = re.match(r"\|\s*\*\*([A-H]\d+)\*\*\s*(⛔)?\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|", riga)
+        m = re.match(r"\|\s*\*\*([A-G]\d+)\*\*\s*(⛔)?\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|", riga)
         if not m:
             continue
         idr, bl, txt, terza = m.groups()
         txt = re.sub(r"\*\*|`", "", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", txt))
-        livello = "OPZIONALE" if idr.startswith("H") else re.sub(r"\*\*", "", terza)
+        livello = re.sub(r"\*\*", "", terza)
         breve = re.split(r"(?<=\.)(?<!es\.)\s(?=[A-ZÈ«])", txt, maxsplit=1)[0]
         out.append({"id": idr, "bloccante": bool(bl), "livello": livello, "breve": breve, "testo": txt})
     return out

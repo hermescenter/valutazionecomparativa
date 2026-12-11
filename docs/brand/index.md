@@ -57,7 +57,7 @@ Carattere: **Titillium Web** (quello di Designers Italia, licenza SIL OFL), in c
 **Nome del canale:** Valutazione Comparativa
 
 **Descrizione del canale (max 255 caratteri):**
-> Comunità aperta per la valutazione comparativa del software nelle PA (art. 68 CAD): riuso, software libero, efficienza e sovranità digitale. Strumenti, dati, norme. Promossa da Hermes Center.
+> Comunità aperta per la valutazione comparativa del software nelle PA (art. 68 CAD): riuso, software libero ed efficienza. Strumenti, dati, norme. Promossa da Hermes Center.
 
 **Nome del bot:** Valutazione Comparativa Bot · username proposto `@ValutazioneComparativaBot` (da verificare se libero)
 

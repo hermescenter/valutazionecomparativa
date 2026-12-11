@@ -49,7 +49,7 @@
   function testa() {
     var th = '<tr><th scope="col" class="vc-sticky">Documento</th><th scope="col">Scelta</th><th scope="col">Esito</th><th scope="col" title="indice di qualità 0-1">Indice</th>';
     colonne.forEach(function (id) {
-      th += '<th scope="col" class="qh' + (id[0] === "H" ? " sov" : "") + '" title="' + h(id + (R[id].bloccante ? " (bloccante)" : "") + ": " + R[id].breve) + '">' + id + (R[id].bloccante ? "<span class=vc-bl>⛔</span>" : "") + "</th>";
+      th += '<th scope="col" class="qh" title="' + h(id + (R[id].bloccante ? " (bloccante)" : "") + ": " + R[id].breve) + '">' + id + (R[id].bloccante ? "<span class=vc-bl>⛔</span>" : "") + "</th>";
     });
     document.querySelector("#vc-matrice thead").innerHTML = th + '<th scope="col">Revisione</th></tr>';
   }
@@ -101,8 +101,7 @@
     x += '<p><span class="vc-esito ' + s.esitoFinale + '">' + ESITO[s.esitoFinale] + "</span> " +
       (s.esitoFinale === "non_valutabile" && s.motivo_non_valutabile ? "(" + h(MOTIVO[s.motivo_non_valutabile]) + ") " : "") +
       "· indice di qualità " + (c.indice_qualita == null ? "–" : c.indice_qualita.toFixed(2).replace(".", ",")) +
-      " · bloccanti mancanti: " + (c.bloccanti_mancanti.length ? h(c.bloccanti_mancanti.join(", ")) : "nessuno") +
-      " · sovranità digitale " + c.sovranita_digitale + "/6</p>";
+      " · bloccanti mancanti: " + (c.bloccanti_mancanti.length ? h(c.bloccanti_mancanti.join(", ")) : "nessuno") + "</p>";
     x += "<p class=small>Tipo: " + h(TIPO[s.tipo_documento] || s.tipo_documento) + " · scelta: " + h(SCELTA[s.categoria_scelta]) + " · percorso " + h(s.percorso) +
       " · data " + h(d.data_documento || "–") + ' · <a href="' + h(d.url) + '">documento originale</a> · sha256 <code>' + corto(m.sha256) + "</code><br>" +
       "Analisi: " + h(m.modello) + ", skill " + h(m.skill_versione) + ", " + h((m.analizzato_il || "").slice(0, 10)) + " · confidenza " + h(s.confidenza) +

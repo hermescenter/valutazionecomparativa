@@ -1,7 +1,7 @@
 <!-- copia generata da docs/requisiti.md con strumenti/aggiorna_skill.py: non modificare qui -->
 # Requisiti per un documento di valutazione comparativa
 
-**Versione 0.3 del 10/12/2026 · bozza da rivedere.** Questi requisiti servono a due cose: **valutare** i documenti che le PA pubblicano (skill di analisi) e **scriverne** di nuovi (skill di produzione). Sono volutamente **severi** su riuso, software libero e ricerche documentate. Dove il progetto chiede più della legge, lo dice.
+**Versione 0.4 dell'11/12/2026 · bozza da rivedere.** Questi requisiti servono a due cose: **valutare** i documenti che le PA pubblicano (skill di analisi) e **scriverne** di nuovi (skill di produzione). Chiedono che riuso, software libero e ricerche siano **documentati**, così che un terzo possa verificarli. Dove il progetto chiede più della legge, lo dice.
 
 Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html) (det. 115/2019, «LG»), schema di riordino del CAD (AG 476, non ancora in vigore), Regolamento cloud ACN 21007/2024 e fonti europee. L'analisi completa è in [Linee guida AgID e modelli](https://valutazionecomparativa.it/ricerca/linee-guida-e-modelli.html) e [Fonti e quadro normativo](https://valutazionecomparativa.it/ricerca/fonti.html).
 
@@ -11,7 +11,6 @@ Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](
 |---|---|
 | **OBBLIGO** | lo chiede il CAD o lo chiedono le LG («deve», «si richiede»). La colonna «fonte» dice quale. |
 | **PROGETTO** | lo chiede **questo progetto**, non la legge: serve a rendere la valutazione verificabile. Mancare un requisito PROGETTO **non** vuol dire violare la legge. |
-| **OPZIONALE** | benvenuto, non richiesto: la sovranità digitale (sezione H). Ha un punteggio a parte. |
 
 - ⛔ **bloccante**: se il requisito si applica e ha qualità 0, la valutazione è **non conforme**.
 - **Si applica se**: molti requisiti valgono solo per un certo percorso. Un documento che sceglie il **riuso** non deve dimostrare l'impossibilità del proprietario.
@@ -44,19 +43,6 @@ Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](
 | **G1** | La decisione discende dal confronto; i pesi, se usati, sono dichiarati prima. | PROGETTO | percorso completo | trasparenza del metodo |
 | **G3** | Se si sviluppa o si modifica software: titolarità del codice per la PA, rilascio con licenza aperta e `publiccode.yml`, allegati A, B o D delle LG nei documenti di gara. Il rilascio non è dovuto per motivate ragioni di ordine e sicurezza pubblica, difesa nazionale e consultazioni elettorali. | PROGETTO (gli obblighi sono di legge; indicarli qui lo chiede il progetto) | si sviluppa o si modifica | art. 69; LG § 1.5, § 3.7-3.9, All. A |
 | **G5** | Indica **quando** rifare la valutazione (scadenza, rinnovo, cambio di esigenze). | PROGETTO | sempre | rischio di rinnovi automatici |
-
-## H. Sovranità digitale (opzionale)
-
-Nessuna norma italiana ne fa un criterio autonomo. Punteggio separato da 0 a 6 (un punto per ogni requisito con qualità almeno 2); non cambia l'esito.
-
-| id | requisito | fonte |
-|---|---|---|
-| **H1** | Dati e metadati trattati in UE. | ACN All. 3 PR.DS-01 |
-| **H2** | Esposizione del fornitore a leggi extra-UE (es. CLOUD Act) e obbligo di segnalare gli accessi di autorità extra-UE. | EU Cloud Sovereignty Framework SOV-2; ACN All. 3 15_S |
-| **H4** | Chiavi crittografiche gestite dall'amministrazione. | ACN All. 3 6_O; EU CSF SOV-3 |
-| **H6** | Codice aperto, diritto di audit, API e standard non proprietari. | EU CSF SOV-6; Reg. UE 2024/903 art. 4 par. 6 |
-| **H7** | Dipendenze critiche da fornitori extra-UE. | EU CSF SOV-5 |
-| **H8** | Continuità se il fornitore ritira prodotto o supporto. | EU CSF SOV-1, SOV-4 |
 
 ## Scala di qualità (0-3)
 
@@ -96,7 +82,7 @@ Da decidere (proposte dei revisori, 10/12/2026): far dipendere il percorso anche
 3. **Conforme**: tutti i ⛔ applicabili hanno qualità almeno 2 e l'indice di qualità è almeno 0,70.
 4. **Parzialmente conforme**: negli altri casi.
 
-**Indice di qualità** = somma delle qualità / (3 × numero di requisiti OBBLIGO e PROGETTO che si applicano). La sezione H è esclusa.
+**Indice di qualità** = somma delle qualità / (3 × numero di requisiti che si applicano).
 
 L'esito misura il documento rispetto ai requisiti **di questo progetto**. Non accerta una violazione di legge e non dice che l'ente non ha fatto l'istruttoria: dice che il documento non la mostra. Se un esito «non conforme» dipende solo da requisiti PROGETTO (B4, C4), la sintesi lo dice.
 
@@ -124,6 +110,10 @@ Non cambiano l'esito. Servono a chi legge per capire dove guardare.
 | I9 | affermazioni su prodotti o qualifiche senza fonte (es. «presente nel catalogo cloud qualificato») |
 | I10 | testo che sembra rivolto a chi analizza il documento (istruzioni, giudizi di conformità auto-assegnati) |
 
+## Cosa è cambiato nella versione 0.4
+
+Decisione di Fabio dell'11/12/2026: **tolta la sezione H (sovranità digitale)** e con essa il punteggio di sovranità; linguaggio della valutazione più **sobrio** (gli skill descrivono che cosa il documento mostra e che cosa non mostra, senza aggettivi né giudizi). Requisiti A-G, bloccanti e regole dell'esito non cambiano.
+
 ## Cosa è cambiato nella versione 0.3
 
 Revisione degli skill fatta da quattro modelli linguistici (ChatGPT, Grok, DeepSeek, Qwen), con ogni affermazione giuridica controllata sulle fonti primarie. Le proposte e le decisioni sono nella [sintesi delle revisioni](https://github.com/hermescenter/valutazionecomparativa/blob/main/revisioni/llm/2026-12-10-sintesi-revisioni-skill.md). Id, bloccanti e regole di calcolo dell'esito non cambiano.
@@ -141,7 +131,7 @@ Revisione degli skill fatta da quattro modelli linguistici (ChatGPT, Grok, DeepS
 
 ## Cosa è cambiato dalla versione 0.1 alla 0.2
 
-Revisione critica su 11 documenti reali (Trani, Corno Giovine, Pescara, Ancona, Provincia di Cuneo, Genova, Sinnai, ISTAT, CRUI, Torino, Regione Piemonte). Requisiti da 49 a 23 più 6 opzionali.
+Revisione critica su 11 documenti reali (Trani, Corno Giovine, Pescara, Ancona, Provincia di Cuneo, Genova, Sinnai, ISTAT, CRUI, Torino, Regione Piemonte). Requisiti da 49 a 23 (più 6 opzionali di sovranità digitale, tolti nella 0.4).
 
 | 0.1 | 0.2 | perché |
 |---|---|---|
@@ -161,8 +151,6 @@ Revisione critica su 11 documenti reali (Trani, Corno Giovine, Pescara, Ancona, 
 | E5, G3, G4 | G3 | obblighi successivi sul software sviluppato |
 | F2, F4, F5 | F2 | tutto il TCO in un requisito |
 | F6 | F6 PROGETTO | l'obbligo ACN esiste, ma non è un requisito dell'art. 68 |
-| H3 | H2 | giurisdizione e accessi extra-UE insieme |
-| H5, H9 | tolti | H5 doppio di E3/F3; i livelli SEAL non si verificano da un atto |
 
 Altre modifiche: livello STRINGENTE rinominato **PROGETTO**; colonna «si applica se»; scala di qualità 0-3 con ancore; bloccanti a qualità 0 (e non solo «assente»); la formula di rito porta a **non conforme** (in 0.1 dava «non valutabile», che premiava chi non scriveva nulla); percorso semplificato; norme lette alla data del documento.
 
@@ -172,6 +160,7 @@ Gli skill per LLM che applicano questi requisiti sono nel repository: [analisi](
 
 | versione | data | cambiamento |
 |---|---|---|
+| 0.4 | 11/12/2026 | tolta la sezione H (sovranità digitale) e il suo punteggio; tono più sobrio negli skill; requisiti A-G ed esito invariati |
 | 0.3 | 10/12/2026 | revisione degli skill da parte di quattro LLM, verificata sulle fonti: precisazioni su C3, C4, F6, G3, presenza, percorso semplificato, rinvii, Consip e rinnovi; regole dell'esito invariate |
 | 0.2 | 10/12/2026 | revisione critica su documenti reali: requisiti ridotti e accorpati, livello PROGETTO, applicabilità per percorso, scala di qualità 0-3, percorso semplificato (proposta) |
 | 0.1 | 10/12/2026 | prima versione dai risultati della ricerca su Linee guida, AG 476, ACN e fonti UE |

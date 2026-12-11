@@ -113,7 +113,7 @@ Testo per esteso, in PDF allegato a ogni richiesta. Non contiene richieste: spie
 **4. Perché l'accesso civico.** L'accesso civico generalizzato serve a «favorire forme diffuse di controllo sul perseguimento delle funzioni istituzionali e sull'utilizzo delle risorse pubbliche e di promuovere la partecipazione al dibattito pubblico» (art. 5 c. 2 d.lgs. 33/2013) e si applica anche agli atti dei contratti pubblici (Cons. Stato, Ad. plen., sent. n. 10/2020; art. 35 c. 1 d.lgs. 36/2023).
 
 
-**5. Gli scopi del progetto e gli strumenti gratuiti.** «Valutazione Comparativa» è un'iniziativa aperta e senza scopo di lucro promossa da Hermes Center. Vuole aiutare le amministrazioni a fare valutazioni comparative serie, nella linea del riuso e del software libero, dell'efficienza e della sovranità digitale:
+**5. Gli scopi del progetto e gli strumenti gratuiti.** «Valutazione Comparativa» è un'iniziativa aperta e senza scopo di lucro promossa da Hermes Center. Vuole aiutare le amministrazioni a fare valutazioni comparative serie, nella linea del riuso, del software libero e dell'efficienza:
 - una base dati aperta di esempi di valutazioni comparative;
 - istruzioni e una procedura guidata, con le alternative open source per le soluzioni più diffuse;
 - la misura dell'applicazione dell'art. 68, prima e dopo la riforma;

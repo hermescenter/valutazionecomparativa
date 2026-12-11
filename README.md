@@ -2,7 +2,7 @@
 
 <img src="docs/brand/png/logotipo.png" alt="Valutazione Comparativa" width="420">
 
-Strumenti, dati e comunità per aiutare le pubbliche amministrazioni italiane a fare la **valutazione comparativa delle soluzioni software** prevista dall'[art. 68 del CAD](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art68), nella linea del riuso e del software libero, dell'efficienza operativa ed economica e della sovranità digitale.
+Strumenti, dati e comunità per aiutare le pubbliche amministrazioni italiane a fare la **valutazione comparativa delle soluzioni software** prevista dall'[art. 68 del CAD](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art68), nella linea del riuso e del software libero e dell'efficienza operativa ed economica.
 
 - **Sito:** https://valutazionecomparativa.it (copia su https://hermescenter.github.io/valutazionecomparativa/)
 - **Promotore:** [Hermes Center](https://hermescenter.org/) · **Comunità:** [canale Telegram](https://t.me/+4slA7abPfck2ZDE0) · **Aderisci:** [modulo per organizzazioni](https://github.com/hermescenter/valutazionecomparativa/issues/new?template=adesione.yml)
@@ -10,7 +10,7 @@ Strumenti, dati e comunità per aiutare le pubbliche amministrazioni italiane a 
 
 ## Missione
 
-Fornire alle PA gli strumenti utili a fare le valutazioni comparative, nella linea strategica di uso e riuso del software libero, dell'efficienza operativa ed economica e del miglioramento della sovranità digitale: fornendo strumenti, monitorando e misurando, creando e condividendo conoscenza.
+Fornire alle PA gli strumenti utili a fare le valutazioni comparative, nella linea strategica di uso e riuso del software libero e dell'efficienza operativa ed economica: fornendo strumenti, monitorando e misurando, creando e condividendo conoscenza.
 
 ## Obiettivi
 

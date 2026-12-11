@@ -7,7 +7,7 @@ description: "Organizzazioni e comunità possono aderire a Valutazione Comparati
 
 **Valutazione Comparativa cresce se la sostengono in tante e tanti.** Chiediamo ad associazioni, comunità del software libero, università e centri di ricerca, pubbliche amministrazioni, imprese e ordini professionali di **aderire** al progetto e di comparire su questo sito tra le organizzazioni che lo sostengono.
 
-Aderire è gratuito e non vincola a nulla. Vuol dire riconoscersi nella [missione]({{ '/' | relative_url }}#missione): aiutare le PA a fare valutazioni comparative serie, nella linea del riuso e del software libero, dell'efficienza e della sovranità digitale.
+Aderire è gratuito e non vincola a nulla. Vuol dire riconoscersi nella [missione]({{ '/' | relative_url }}#missione): aiutare le PA a fare valutazioni comparative serie, nella linea del riuso, del software libero e dell'efficienza.
 
 <p class="my-4"><a class="btn btn-primary me-2 mb-2" href="{{ site.repo }}/issues/new?template=adesione.yml">Aderisci con un modulo su GitHub</a> {% include telegram.html testo="Scrivici su Telegram" grande=true %}</p>
 

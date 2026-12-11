@@ -15,7 +15,7 @@ e del Centro di competenza riuso e open source
 
 Gentile Direttore,
 
-Le scrivo per Hermes Center, associazione senza scopo di lucro che si occupa di trasparenza e diritti digitali, per presentarLe **Valutazione Comparativa** (https://valutazionecomparativa.it), un progetto aperto nato per aiutare le pubbliche amministrazioni a fare la valutazione comparativa delle soluzioni software prevista dall'art. 68 del Codice dell'amministrazione digitale, nella linea del riuso e del software libero, dell'efficienza operativa ed economica e della sovranità digitale.
+Le scrivo per Hermes Center, associazione senza scopo di lucro che si occupa di trasparenza e diritti digitali, per presentarLe **Valutazione Comparativa** (https://valutazionecomparativa.it), un progetto aperto nato per aiutare le pubbliche amministrazioni a fare la valutazione comparativa delle soluzioni software prevista dall'art. 68 del Codice dell'amministrazione digitale, nella linea del riuso e del software libero e dell'efficienza operativa ed economica.
 
 Il progetto parte dal lavoro che AgID ha già reso disponibile: le Linee guida su acquisizione e riuso di software per le pubbliche amministrazioni (determinazione n. 115/2019), il catalogo e lo standard publiccode.yml di Developers Italia e il tool per la valutazione comparativa realizzato con il Nexa Center. Lo schema di decreto di riordino del CAD (Atto del Governo n. 476) prevede inoltre che la valutazione comparativa sia redatta secondo un modello standard definito da AgID e pubblicata in Amministrazione trasparente: un passo che consideriamo molto importante e che vorremmo aiutare a rendere efficace.
 

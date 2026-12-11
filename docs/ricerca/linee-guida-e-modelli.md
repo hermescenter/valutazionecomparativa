@@ -1,6 +1,6 @@
 ---
 title: Linee guida AgID e modelli per la valutazione comparativa
-description: "Cosa chiedono davvero le Linee guida AgID sulla valutazione comparativa (art. 68 CAD), quali modelli e strumenti esistono, cosa dice lo schema di riforma AG 476 su un catalogo europeo e quali criteri ufficiali esistono per la sovranità digitale."
+description: "Cosa chiedono davvero le Linee guida AgID sulla valutazione comparativa (art. 68 CAD), quali modelli e strumenti esistono, cosa dice lo schema di riforma AG 476 su un catalogo europeo e quali criteri ufficiali esistono su cloud, dati e portabilità."
 ---
 
 # Linee guida AgID e modelli per la valutazione comparativa
@@ -378,9 +378,9 @@ Le LG **non dicono**:
 
 ---
 
-## 4. Sovranità digitale: criteri ufficiali utilizzabili
+## 4. Cloud, dati e portabilità: criteri ufficiali utilizzabili
 
-Nessuna norma italiana definisce la «sovranità digitale» come criterio della valutazione comparativa. Le fonti qui sotto danno però **criteri concreti e verificabili** che si possono usare dentro i criteri del c. 1-bis (sicurezza, garanzie del fornitore, formati aperti).
+Le fonti qui sotto danno **criteri concreti e verificabili** su cloud, dati e dipendenza dal fornitore. Rientrano nei criteri del c. 1-bis (sicurezza, garanzie del fornitore, formati aperti).
 
 ### 4.1 ACN – Regolamento cloud e classificazione di dati e servizi (Italia, vincolante per la PA)
 
@@ -424,12 +424,7 @@ La pagina ACN sulla classificazione aggiunge: la classificazione si fa con il qu
 | SOV-7 Sicurezza e conformità | 10% | certificazioni UE (ENISA), GDPR e NIS2; SOC sotto giurisdizione UE; patch indipendenti da vendor extra-UE |
 | SOV-8 Sostenibilità ambientale | 5% | efficienza energetica (PUE), economia circolare, trasparenza sulle emissioni |
 
-- **Livelli SEAL** (Sovereignty Effectiveness Assurance Level):
-  - **SEAL-0:** nessuna sovranità;
-  - **SEAL-1:** sovranità giurisdizionale (diritto UE solo formale);
-  - **SEAL-2:** sovranità dei dati (diritto UE applicabile, ma con dipendenze extra-UE rilevanti);
-  - **SEAL-3:** resilienza digitale (controllo extra-UE solo marginale);
-  - **SEAL-4:** piena sovranità digitale, «no critical non-EU dependencies».
+- **Livelli SEAL** (Sovereignty Effectiveness Assurance Level): cinque livelli, da SEAL-0 a SEAL-4 («no critical non-EU dependencies»).
 
 ### 4.4 EUCS (schema europeo di certificazione cloud)
 
@@ -452,29 +447,14 @@ La pagina ACN sulla classificazione aggiunge: la classificazione si fa con il qu
   - richiama il Cloud Sovereignty Framework come riferimento.
 - La notizia della Commissione è già in [fonti.md](fonti.html) ([notizia 3/6/2026](https://commission.europa.eu/news-and-media/news/commission-boosts-open-and-interoperable-digital-ecosystems-public-administrations-2026-06-03_en)).
 
-### 4.7 Criteri già presenti nelle LG AgID e collegati alla sovranità
+### 4.7 Criteri già presenti nelle LG AgID su portabilità e dipendenza dal fornitore
 
-Alcuni criteri delle LG funzionano già come indicatori di autonomia tecnologica:
+Alcuni criteri delle LG riguardano già la dipendenza dal fornitore:
 - TCO **con il costo di migrazione verso altra soluzione** ([§2.3.2](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/valutazione-comparativa.html#descrizione-dei-criteri-per-la-valutazione));
 - requisito di esclusione: **export gratuito, in ogni momento, dell'intera base dati** in formato aperto ([Fase 3.1](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-3-analisi-delle-altre-soluzioni.html#fase-3-1-ricerca-soluzioni-proprietarie));
 - **dipendenze proprietarie** e **vitalità** del progetto (Fase 2.2);
 - tra gli svantaggi del proprietario: lock-in e «stabilità economica del fornitore» (Fase 3.3);
 - **titolarità** del codice sviluppato ([§1.5](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/premessa/titolarita.html)).
-
-### 4.8 Proposta di griglia per il progetto (nostra sintesi, non una fonte)
-
-| Criterio di sovranità | Domanda verificabile | Fonte |
-|---|---|---|
-| Localizzazione dei dati | Dati e metadati trattati in UE? | ACN All. 3, PR.DS-01 |
-| Giurisdizione | Il fornitore è esposto a leggi extra-UE con effetti extraterritoriali? | EU CSF, SOV-2 |
-| Accesso da autorità estere | Il contratto obbliga a segnalare e autorizzare gli accessi extra-UE? | ACN All. 3, 15_S; EU CSF SOV-2 |
-| Controllo delle chiavi | La PA può gestire da sola le chiavi? | ACN All. 3, 6_O; EU CSF SOV-3 |
-| Portabilità ed exit | Export completo, gratuito, in formati aperti? Costo di uscita nel TCO? | LG Fase 3.1 e §2.3.2; ACN IP.PO-01 |
-| Apertura del codice | Licenza OSI? Diritto di audit e modifica? | LG §2.3.1; EU CSF SOV-6; IEA art. 4(6) |
-| Standard e API aperte | API documentate e non proprietarie? | LG §2.3.2; EU CSF SOV-6 |
-| Qualifica | Servizio nel catalogo ACN al livello QC richiesto dalla classe dei dati? | ACN art. 17 |
-| Filiera e dipendenze | Dipendenze proprietarie o extra-UE critiche? | LG Fase 2.2; EU CSF SOV-5 |
-| Continuità operativa | Il servizio continua se il vendor ritira il supporto? Ci sono competenze interne o in UE? | EU CSF SOV-1, SOV-4; LG Fase 2.2 (competenze) |
 
 ---
 

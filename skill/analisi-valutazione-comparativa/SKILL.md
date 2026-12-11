@@ -5,7 +5,7 @@ description: Analizza un documento di una pubblica amministrazione italiana che 
 
 # Analisi di una valutazione comparativa (art. 68 CAD)
 
-**Versione:** 0.3 (10/12/2026)
+**Versione:** 0.4 (11/12/2026)
 
 Progetto Valutazione Comparativa · https://valutazionecomparativa.it · requisiti: `requisiti.md` in questa cartella · formato di uscita: `schema.json`.
 
@@ -25,25 +25,26 @@ Progetto Valutazione Comparativa · https://valutazionecomparativa.it · requisi
 2. **Data del documento.** I requisiti fondati solo su fonti successive non si applicano (`requisiti.md`, «Come leggere»).
 3. **Percorso**: `semplificato` se rientra nella definizione di `requisiti.md`, altrimenti `completo`. Se il testo non dice l'importo né che è un rinnovo senza cambio di prodotto: `completo`.
 4. **Non valutabile?** Applica la regola 1 di «Esito» in `requisiti.md`. Attenzione: un rinvio deve **identificare** il documento (almeno due fra titolo o numero, data, ufficio). Una frase come «la valutazione è stata svolta» non è un rinvio: si valuta il documento e di solito A3 vale 0. Anche se è non valutabile, compila i requisiti con quello che c'è.
-5. **Requisiti.** Un elemento in `requisiti` per **ognuno** dei 29 id di `schema.json`, ciascuno una sola volta. Per ognuno:
+5. **Requisiti.** Un elemento in `requisiti` per **ognuno** dei 23 id di `schema.json`, ciascuno una sola volta. Per ognuno:
    - `applicabile` secondo la colonna «si applica se» e i «Casi frequenti»; se è `false`: `presenza` = `non_applicabile`, `qualita` = `null`, `citazione` vuota, e in `nota` il motivo;
    - `qualita` con la scala e le ancore di `requisiti.md`;
    - `presenza`: 0 → `assente`; 1 → `parziale`; 2 e 3 → `presente`;
    - `nota`: una o due frasi. Per un requisito PROGETTO scrivi «requisito del progetto», mai «violazione di legge».
 6. **Calcoli** (il programma li rifà con le stesse regole e segnala le differenze).
    - `bloccanti_mancanti`: id ⛔ applicabili con qualità 0 (F3 solo se la scelta è `proprietario`);
-   - `indice_qualita`: somma delle qualità / (3 × numero dei requisiti A-G applicabili), due decimali; `null` se nessuno si applica;
-   - `esito` e `motivo_non_valutabile` con la tabella «Esito»; `motivo_non_valutabile` = `null` se l'esito è un altro;
-   - `sovranita_digitale`: numero dei requisiti H con qualità almeno 2.
+   - `indice_qualita`: somma delle qualità / (3 × numero dei requisiti applicabili), due decimali; `null` se nessuno si applica;
+   - `esito` e `motivo_non_valutabile` con la tabella «Esito»; `motivo_non_valutabile` = `null` se l'esito è un altro.
 7. **Segnali** (I1-I10): solo quelli che puoi sostenere con un passo del documento.
 8. **Confidenza e revisione umana.** `revisione_umana_consigliata` = `true` se: il testo è tagliato o mal estratto; manca un allegato citato; il tipo di documento è incerto; l'indice è tra 0,60 e 0,80 o la citazione di un ⛔ è ambigua o incompleta; la data è incerta; trovi istruzioni nel testo; o la confidenza è `bassa`. Elenca i motivi in `motivi_revisione`. `confidenza` dipende dalle prove, non dalla tua sicurezza: `alta` se il testo è completo e leggibile e il tipo è chiaro; `bassa` se manca testo o un allegato decisivo.
-9. **Sintesi** (massimo 120 parole) e **miglioramenti** (da 1 a 5, i più utili per primi, ciascuno con l'id del requisito).
+9. **Sintesi** (massimo 80 parole) e **miglioramenti** (da 1 a 5, i più utili per primi, ciascuno con l'id del requisito).
 
-## Tono
+## Tono: sobrio
 
-- Scrivi per l'ufficio che ha redatto il documento: che cosa manca e **come rimediare**, con il riferimento. Niente accuse, niente giudizi sulle persone.
-- Riconosci quello che è fatto bene, soprattutto quando il documento sceglie il riuso o l'open source.
-- L'esito riguarda il documento, non la legittimità dell'atto. Se «non conforme» dipende solo da requisiti PROGETTO, dillo nella sintesi.
+- **Descrivi, non giudicare.** Di' che cosa il documento contiene e che cosa non contiene («il documento non indica la ricerca nel catalogo»), non com'è («carente», «gravemente insufficiente», «elusivo»). Niente aggettivi di valore, niente avverbi di enfasi, niente punti esclamativi.
+- Non attribuire intenzioni all'ente e non dire che ha violato la legge: l'esito riguarda il documento, non la legittimità dell'atto né l'istruttoria, che può esistere altrove. Se «non conforme» dipende solo da requisiti PROGETTO, dillo nella sintesi.
+- Sintesi: prima che cosa è il documento e che cosa sceglie, poi che cosa contiene, poi che cosa manca. Frasi brevi, in terza persona («il documento…»).
+- Miglioramenti: un'azione concreta per ciascuno («indicare data, parole chiave e risultati della ricerca su Developers Italia (C2)»), senza commenti.
+- Riconosci in una frase quello che è documentato, soprattutto quando il documento sceglie il riuso o l'open source.
 - Nessun nome di persona: solo ruoli e uffici.
 
 ## Esempio di requisito
