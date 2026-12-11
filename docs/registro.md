@@ -7,7 +7,7 @@ description: "Registro attività di Valutazione Comparativa: che cosa è cambiat
 
 Che cosa è cambiato nel progetto, giorno per giorno. Le voci sono sintesi dei [commit del repository]({{ site.repo }}/commits/main) scritte da un modello linguistico; i link li aggiunge il programma, non il modello. Gli stessi aggiornamenti arrivano nel [gruppo Telegram]({{ site.telegram }}): le novità importanti appena succedono, il riepilogo del giorno prima alle 8:30, quello della settimana il lunedì. Codice: [strumenti/registro]({{ site.repo }}/tree/main/strumenti/registro), lo stesso formato del registro dell'[Osservatorio Nazionale Sovranità Digitale](https://osservatorio.mxmap.it/registro/).
 
-{% assign settimane = site.data.registro.settimane | sort | reverse %}{% assign giorni = site.data.registro.giorni | sort | reverse %}
+{% assign settimane = "" | split: "," %}{% if site.data.registro.settimane %}{% assign settimane = site.data.registro.settimane | sort | reverse %}{% endif %}{% assign giorni = "" | split: "," %}{% if site.data.registro.giorni %}{% assign giorni = site.data.registro.giorni | sort | reverse %}{% endif %}
 {% for coppia in giorni %}{% assign d = coppia[1] %}
 <h2 id="g-{{ d.data }}">{{ d.data | date: "%d/%m/%Y" }}</h2>
 {% for s in settimane %}{% if s[1].al == d.data %}<p id="s-{{ s[1].settimana }}"><strong>Settimana {{ s[1].dal | date: "%d/%m" }}–{{ s[1].al | date: "%d/%m" }}: {{ s[1].titolo.it }}.</strong> {{ s[1].sintesi.it }}</p>{% endif %}{% endfor %}
