@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "valutazione_autonoma",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,7 +10,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "ANIC82900R - ACDC6E9 - REGISTRO PROTOCOLLO - 0000916 - 03/02/2026 - VI.3 - U",
-   "nota": "Il documento indica l'istituzione, il protocollo, la data e l'oggetto, ed è firmato dal Dirigente scolastico. Mancano il CIG e il ruolo di chi ha redatto il documento (requisito del progetto)."
+   "nota": "Il documento indica il codice dell'istituto, il numero di protocollo, la data, l'oggetto e la firma del Dirigente scolastico. Non riporta il CIG né il nome esteso dell'istituzione."
   },
   {
    "id": "A3",
@@ -18,7 +18,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "La valutazione comparativa ha preso in esame tre opzioni:",
-   "nota": "Il confronto riguarda due profili dello stesso prodotto e la categoria «open source» in generale, senza nominare alternative reali. È una motivazione del caso, ma non è un vero confronto fra soluzioni."
+   "nota": "Il confronto riguarda due profili dello stesso prodotto e l'open source come categoria, senza soluzioni alternative nominate. Ci sono motivazioni legate al caso, ma manca un confronto fra prodotti diversi."
   },
   {
    "id": "A5",
@@ -26,7 +26,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove è pubblicato e non prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
+   "nota": "Il documento non indica la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,7 +34,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "strumenti di produttività installabili localmente (Desktop Apps), necessari per la gestione di flussi",
-   "nota": "Il fabbisogno è indicato in modo generico. Mancano l'elenco dei requisiti indispensabili e non indispensabili e i vincoli di budget e di tempo."
+   "nota": "Il fabbisogno è indicato in modo sintetico. Mancano la distinzione fra requisiti indispensabili e non, i vincoli di budget e di tempo e le norme tecniche da rispettare."
   },
   {
    "id": "B4",
@@ -42,15 +42,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Acquisizione di n. 10 abbonamenti annuali alla piattaforma Microsoft 365 Education A3 per Faculty.",
-   "nota": "L'oggetto è il nome di un prodotto e di un profilo commerciale; la motivazione funzionale è generica (app desktop, compatibilità con i gestionali). Requisito del progetto."
+   "nota": "L'oggetto coincide con un prodotto, accompagnato da una motivazione funzionale generica (app desktop, interoperabilità con i gestionali). Requisito del progetto."
   },
   {
    "id": "B5",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il documento si fonda sulla compatibilità con l'esistente (macro Excel dei gestionali), ma non stima i costi di migrazione o adattamento per nessuna soluzione (requisito del progetto)."
+   "nota": "Il documento non invoca in modo esplicito la continuità con l'esistente o le abitudini degli utenti."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non mostra alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia, che le LG richiedono come primo passo (LG § 2.5, Fase 2.1)."
+   "nota": "Il documento non riporta alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina nessun candidato a riuso od open source."
+   "nota": "Non è nominato alcun candidato a riuso o open source."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Software Open Source: Scartato per mancanza di piena compatibilità con i tracciati record e le",
-   "nota": "Viene scartata l'intera categoria open source senza nominare soluzioni. Per migliorare: indicare le soluzioni esaminate e, per ciascuna, quale tracciato o macro non è supportato e quanto costerebbe adattarla (requisito del progetto)."
+   "nota": "Si scarta l'intera categoria open source senza nominare soluzioni né quantificare il costo dell'adattamento (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non mostra alcuna ricerca di soluzioni open source su Developers Italia (LG Fase 2.4, «DEVE»)."
+   "nota": "Il documento non riporta alcuna ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca sul catalogo europeo EU OSS Catalogue (requisito del progetto)."
+   "nota": "Il documento non menziona il catalogo europeo EU OSS Catalogue (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina nessun candidato open source."
+   "nota": "Non è nominato alcun candidato open source di cui verificare la licenza."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "macro Excel specifiche dei gestionali ministeriali, con conseguente rischio di perdita di integrità del",
-   "nota": "L'impossibilità di usare soluzioni open source o a riuso è motivata in modo generico (compatibilità), senza candidati nominati né prove sui tracciati record."
+   "nota": "La motivazione dell'impossibilità è generica: non indica quali tracciati o macro, né quali soluzioni open source sono state provate."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto con lo sviluppo ex novo, o almeno una frase che spieghi perché non è proporzionato."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo e non spiega perché questo non sia proporzionato."
   },
   {
    "id": "E3",
@@ -130,15 +130,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Il software scelto garantisce l'uso di formati aperti e standard (OOXML, PDF/A) assicurando la piena",
-   "nota": "Interoperabilità, protezione dei dati (GDPR) e sicurezza sono dichiarate senza riscontri. Mancano l'accessibilità e l'esportazione gratuita e completa dei dati in formato aperto."
+   "nota": "Sono dichiarate interoperabilità, protezione dei dati e sicurezza. Non sono trattate l'accessibilità e l'esportazione gratuita e completa dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Business Continuity: Standard elevati di disponibilità del servizio e disaster recovery.",
-   "nota": "Alcuni criteri (sicurezza, dati, livelli di servizio) sono citati solo per la soluzione scelta. Mancano il costo complessivo e un confronto fra le soluzioni su ciascun criterio."
+   "citazione": "Data Residency: I dati sono trattati all'interno dello Spazio Economico Europeo (SEE).",
+   "nota": "Compaiono dichiarazioni su localizzazione dei dati, sicurezza e formati, solo per la soluzione scelta. Mancano il costo complessivo e i livelli di servizio con valori."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcun costo: né l'importo dell'abbonamento né un TCO sul ciclo di vita per le alternative."
+   "nota": "Il documento non riporta costi né prezzi per nessuna delle opzioni."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il costo di uscita (migrazione verso un'altra soluzione), che è bloccante quando si sceglie una soluzione proprietaria (LG § 2.3.2)."
+   "nota": "Il documento non stima il costo di uscita né cita il rischio di lock-in."
   },
   {
    "id": "F6",
@@ -162,15 +162,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Microsoft 365 è una soluzione presente nel catalogo dei servizi cloud qualificati per la PA,",
-   "nota": "La qualifica è dichiarata senza fonte né estremi, e manca la classe dei dati trattati (requisito del progetto; Regolamento ACN 21007/2024)."
+   "nota": "La qualifica è affermata senza estremi né fonte; la classe dei dati trattati non è indicata (requisito del progetto)."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "3. Soluzione Microsoft 365 A3 (Scelta): Risulta la più efficiente poiché include la suite Office Desktop,",
-   "nota": "La scelta è motivata con le caratteristiche del prodotto, non con un confronto strutturato; nessun criterio o peso è dichiarato prima (requisito del progetto)."
+   "citazione": "Soluzione Microsoft 365 A3 (Scelta): Risulta la più efficiente poiché include la suite Office Desktop,",
+   "nota": "La scelta è motivata con le funzioni del profilo scelto, senza criteri o pesi applicati a tutte le opzioni (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -186,55 +186,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'abbonamento dura 12 mesi, ma il documento non dice quando rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Data Residency: I dati sono trattati all'interno dello Spazio Economico Europeo (SEE).",
-   "nota": "Il trattamento dei dati nel SEE è dichiarato senza fonte contrattuale."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non si parla dell'esposizione del fornitore a leggi extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non si parla della gestione delle chiavi crittografiche."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Il software scelto garantisce l'uso di formati aperti e standard (OOXML, PDF/A) assicurando la piena",
-   "nota": "Sono citati i formati standard, ma non il diritto di audit, le API aperte o il codice."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le dipendenze da fornitori extra-UE non sono analizzate."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La «business continuity» riguarda la disponibilità del servizio, non la continuità se il fornitore ritira il prodotto."
+   "nota": "Il documento non indica quando rifare la valutazione, per esempio alla scadenza dell'abbonamento annuale (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -242,10 +194,9 @@
   "D1",
   "F3"
  ],
- "indice_qualita": 0.19,
+ "indice_qualita": 0.2,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
@@ -254,35 +205,36 @@
   "I9"
  ],
  "confidenza": "alta",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "La relazione ha il merito di esistere come documento a sé, di descrivere un fabbisogno concreto e di dichiarare alcune caratteristiche di sicurezza e di residenza dei dati. Tuttavia non mostra le ricerche di soluzioni a riuso e open source su Developers Italia (C2, D1), che le LG richiedono, e non stima né i costi né il costo di uscita (F2, F3). L'open source viene scartato come categoria, senza nominare soluzioni (C4). Il confronto riguarda soprattutto due profili dello stesso prodotto. L'esito «non conforme» dipende da requisiti di legge (C2, D1, F3) e riguarda il documento, non la legittimità dell'acquisto. Le affermazioni sulla qualifica cloud non hanno fonte.",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Il documento è la relazione di una scuola per l'acquisto di 10 abbonamenti annuali a Microsoft 365 A3 (soluzione proprietaria in cloud). Confronta il profilo A3 con quello A1 e con l'open source come categoria, e riporta dichiarazioni su dati, sicurezza e interoperabilità. Non documenta ricerche su Developers Italia per il riuso e l'open source, né costi o costo di uscita: per questo l'esito è non conforme.",
  "miglioramenti": [
-  "C2/D1: cercare su Developers Italia (e sull'EU OSS Catalogue, D3) soluzioni a riuso e open source per la produttività d'ufficio, e documentare la data, le parole chiave e i risultati con i link.",
-  "C4/E1: nominare le soluzioni open source esaminate (per esempio suite d'ufficio libere) e indicare, per ciascuna, quale tracciato o macro dei gestionali non è supportato e quanto costerebbe adattarla.",
-  "F2/F3: riportare l'importo dell'abbonamento e un TCO pluriennale con lo stesso perimetro per tutte le alternative, compreso il costo di uscita (migrazione dei dati e dei documenti).",
-  "E3: dichiarare, con riscontro contrattuale, l'accessibilità e l'esportazione gratuita e completa dei dati in formato aperto.",
-  "F6/B4: indicare gli estremi della qualifica ACN del servizio e la classe dei dati, e descrivere le esigenze in termini funzionali prima di nominare il prodotto."
+  "Documentare la ricerca di soluzioni a riuso e open source su Developers Italia con data, parole chiave e risultati con link (C2, D1)",
+  "Stimare il costo di uscita verso un'altra soluzione, compresa la migrazione dei documenti e delle caselle (F3)",
+  "Nominare le soluzioni open source esaminate e indicare per ciascuna il requisito indispensabile non coperto, specificando quali tracciati e macro (C4, E1)",
+  "Riportare il TCO su più anni per tutte le opzioni, con voci separate e fonte dei prezzi (F2)",
+  "Indicare gli estremi della qualifica ACN, la classe dei dati, l'accessibilità e l'esportazione dei dati in formato aperto (F6, E3)"
  ],
  "_meta": {
   "sha256": "6addebc5e669c29aafaf3b2344c67b8486bbbcc0f189ec83d1b98db8eaec6b5d",
   "url": "https://nuvola.madisoft.it/file/api/public-file-preview/ANIC82900R/76a33f9e-ea49-441c-8a32-31212f301284",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:32:09+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-11T16:30:59+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1738942
+  "costo_usd": 0.1424528
  },
  "_calcolato": {
   "esito": "non_conforme",
-  "indice_qualita": 0.19,
+  "indice_qualita": 0.2,
   "bloccanti_mancanti": [
    "C2",
    "D1",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

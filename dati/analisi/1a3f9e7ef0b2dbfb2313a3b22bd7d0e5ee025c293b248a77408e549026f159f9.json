@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.3",
- "tipo_documento": "determina_senza_valutazione",
+ "versione_requisiti": "0.4",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
  "requisiti": [
@@ -8,9 +8,9 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
+   "qualita": 2,
    "citazione": "REGISTRO GENERALE N. 932 DEL 28-04-2025",
-   "nota": "Il documento identifica l'ente, l'oggetto, il CIG B68DF128E2, la data, il Responsabile del procedimento (che è anche RTD) e il Responsabile della I Direzione che adotta l'atto."
+   "nota": "Il documento identifica ente, oggetto, CIG, data, ufficio proponente e ruoli di chi propone e adotta. Non indica un ruolo specifico di redazione della valutazione comparativa."
   },
   {
    "id": "A3",
@@ -18,7 +18,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La valutazione comparativa compare solo come formula di rito («ha riscontrato, a seguito di una valutazione comparativa...»), senza alternative nominate e senza fatti del caso. Non rinvia a un documento identificato."
+   "nota": "Il documento afferma che una valutazione comparativa tecnica ed economica è stata svolta, senza indicare soluzioni confrontate né identificare un atto separato. È una formula di rito e non un rinvio."
   },
   {
    "id": "A5",
@@ -26,23 +26,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non dice dove sarà pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica dove sia pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "CONSIDERATO che si rende necessario mantenere attivo il servizio anzidetto",
-   "nota": "Il fabbisogno è indicato in modo generico (continuità del servizio, accesso con SPID). Mancano i requisiti indispensabili e non, i vincoli e le norme tecniche."
+   "citazione": "garantire ai cittadini, attraverso il sistema pubblico di identità digitale (SPID), l’accesso alle funzionalità sul portale istituzionale dei servizi in oggetto",
+   "nota": "Il fabbisogno è indicato in termini generali e il budget è riportato. Non distingue requisiti indispensabili e non indispensabili né indica norme tecniche da rispettare."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "garantire ai cittadini, attraverso il sistema pubblico di identità digitale (SPID), l’accesso alle funzionalità sul portale istituzionale dei servizi in oggetto",
-   "nota": "L'esigenza ruota attorno alla piattaforma MyCity già in uso. La motivazione funzionale (accesso con SPID, moduli online) è generica (requisito del progetto)."
+   "citazione": "CONSIDERATO che si rende necessario mantenere attivo il servizio anzidetto;",
+   "nota": "L'esigenza è formulata come mantenimento del servizio MyCity già in uso, con una finalità funzionale generica (accesso con SPID). Requisito del progetto."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La continuità con il fornitore attuale è il motivo principale («senza risoluzione di continuità»), ma il costo di un cambio non è stimato per le alternative (requisito del progetto)."
+   "nota": "Il documento invoca la continuità del servizio con l'attuale fornitore, senza stimare i costi di migrazione o di formazione per soluzioni alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non contiene traccia di una ricerca sul catalogo Developers Italia di soluzioni a riuso."
   },
   {
    "id": "C3",
@@ -66,15 +66,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina nessun candidato a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso o open source."
   },
   {
    "id": "C4",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le categorie riuso e open source sono scartate solo con la formula di rito («più economica e più idonea»): è un'autodichiarazione, senza un requisito non coperto (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sia più economica e più idonea rispetto alle soluzioni a software liberi o a codici sorgente",
+   "nota": "Scarta in blocco le categorie open source e riuso senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca documentata di soluzioni open source su Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo dello stesso prodotto, 2.400 € IVA esclusa)."
+   "nota": "Percorso semplificato (rinnovo dello stesso servizio, 2.400 € imponibile)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati open source."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -114,7 +114,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La scelta del proprietario non motiva perché riuso e open source siano impossibili: c'è solo la parafrasi del c. 1-ter."
+   "nota": "La scelta del proprietario è motivata con una parafrasi del c. 1-ter, senza indicare perché nessuna soluzione a riuso od open source soddisfi le esigenze."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto con lo sviluppo ex novo. Per un importo così ridotto basta una riga che spieghi perché non è proporzionato."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo né spiega perché lo sviluppo non sia proporzionato."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuno dei 5 requisiti di ammissione è dichiarato (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione dei dati in formato aperto)."
+   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -138,15 +138,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le soluzioni non sono confrontate con i criteri del c. 1-bis. Il documento afferma soltanto che il servizio è economicamente competitivo."
+   "nota": "Il documento non confronta soluzioni sui criteri del c. 1-bis; l'affermazione che i servizi risultano competitivi non indica termini di confronto."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "al costo totale di € 2.928,00 IVA inclusa",
-   "nota": "Le voci di costo e la fonte (preventivo) ci sono solo per la soluzione scelta e solo per un anno. Mancano il ciclo di vita e il confronto con le alternative."
+   "citazione": "al costo totale di € 2.928,00 IVA inclusa (di cui € 2.400,00 quale base imponibile ed € 528,00 per IVA 22%)",
+   "nota": "Riporta il costo annuale con voci separate e la fonte (preventivo), solo per la soluzione scelta e senza ciclo di vita."
   },
   {
    "id": "F3",
@@ -154,15 +154,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il costo di uscita. Il requisito è bloccante perché si sceglie il proprietario."
+   "nota": "Il documento non indica il costo di uscita né il rischio di lock-in."
   },
   {
    "id": "F6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il servizio online è erogato dal fornitore, ma il documento non indica la classe dei dati né la qualifica ACN (requisito del progetto)."
+   "nota": "Il documento non qualifica il servizio come cloud; non si presume la modalità di erogazione."
   },
   {
    "id": "G1",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non prevede sviluppo o modifica di software per l'ente."
+   "nota": "Il documento non prevede sviluppo o modifica di software per la PA."
   },
   {
    "id": "G5",
@@ -186,70 +186,20 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il contratto dura un anno, ma il documento non prevede di rifare la valutazione alla scadenza (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
+   "nota": "Il contratto scade il 29/04/2026, ma il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
   "A3",
   "C2",
-  "C4",
   "D1",
   "E1",
   "E3",
   "F3"
  ],
- "indice_qualita": 0.12,
+ "indice_qualita": 0.13,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
@@ -261,23 +211,23 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "La determina rinnova per un anno (2.400 € IVA esclusa) il servizio proprietario MyCity con lo stesso fornitore. Per questo segue il percorso semplificato. Identifica bene l'atto, il CIG e i ruoli, e riporta i costi del preventivo. Però la valutazione comparativa compare solo come formula di rito: nessuna ricerca su Developers Italia per riuso e open source, nessuna motivazione dell'impossibilità e nessun requisito di ammissione per il proprietario. Mancano anche il costo di uscita e il confronto fra alternative. Il motivo principale della scelta è la continuità con il fornitore attuale. L'esito «non conforme» dipende anche da obblighi delle LG (C2, D1, E1, E3, F3), non solo da requisiti del progetto. Riguarda il documento, non la legittimità dell'atto.",
+ "sintesi": "Il documento è una determina di rinnovo annuale (2.400 € imponibile) del servizio proprietario MyCity con integrazione App IO. Documenta oggetto, CIG, preventivo e costi per voce. Per la valutazione comparativa riporta solo la formula secondo cui il proprietario è più economico e idoneo. Non contiene ricerche su Developers Italia, soluzioni confrontate, motivazione dell'impossibilità, requisiti di ammissione né costo di uscita. L'esito dipende anche da requisiti di legge (A3, C2, D1, E1, E3, F3).",
  "miglioramenti": [
-  "C2/D1: documentare in poche righe la ricerca su Developers Italia (data, parole chiave come «segnalazioni», «istanze online», «app IO», risultati con link) prima della scelta.",
-  "E1/C4: per ogni soluzione a riuso od open source trovata, indicare quale requisito indispensabile non copre e perché adattarla non è sostenibile, poi richiamare questa motivazione nel dispositivo.",
-  "E3: dichiarare che il servizio rispetta interoperabilità, protezione dei dati, sicurezza e accessibilità, e che i dati si possono esportare gratis e completi in formato aperto, con il riferimento alla clausola contrattuale o alla scheda del prodotto.",
-  "F3/B5: stimare il costo di uscita (migrazione di moduli, istanze e utenti verso un'altra piattaforma) e confrontarlo con il costo della continuità.",
-  "G5: prevedere di rifare la valutazione prima della scadenza del 29/04/2026, invece di rinnovare automaticamente."
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Nominare le soluzioni alternative esaminate e, per ciascuna, il requisito indispensabile non coperto (A3, C4, E1)",
+  "Dichiarare per MyCity interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e di migrazione verso un'altra soluzione (F3, B5)",
+  "Indicare che la valutazione va rifatta prima della scadenza del 29/04/2026 (G5)"
  ],
  "_meta": {
   "sha256": "1a3f9e7ef0b2dbfb2313a3b22bd7d0e5ee025c293b248a77408e549026f159f9",
   "url": "https://www.amministrazione-trasparente-comune-castelvetrano.it/wp-content/uploads/2025/01/Affidamento-Gestione-piattaforma-MYCITY-ditta-Grafiche-e-Gaspari-det.-I-dir._932-2025.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:28:59+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-11T16:21:32+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.20978620000000003
+  "costo_usd": 0.1889848
  },
  "_calcolato": {
   "esito": "non_conforme",
@@ -285,13 +235,13 @@
   "bloccanti_mancanti": [
    "A3",
    "C2",
-   "C4",
    "D1",
    "E1",
    "E3",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
- "_controlli": []
+ "_controlli": [
+  "indice_qualita: il modello dice 0.13, le regole danno 0.12"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,31 +10,31 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0001762/22 del 02/02/2022",
-   "nota": "Ci sono amministrazione, ufficio, oggetto, data, protocollo e ruolo del firmatario (Direttore Generale). Non c'è il CIG, e non si dice chi ha redatto un'eventuale valutazione comparativa."
+   "nota": "Il documento indica amministrazione, ufficio, oggetto, protocollo, data e firma del Direttore Generale. Non riporta CIG né l'ufficio che ha redatto l'analisi tecnica."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "",
-   "nota": "Il considerando «VERIFICATO ai sensi dell'articolo 68» ripete la formula del c. 1-ter senza confrontare soluzioni e senza indicare un documento di valutazione identificato. Per rimediare: allegare o richiamare la valutazione con numero e data, oppure riportarne il confronto."
+   "citazione": "risulta l’impossibilità di accedere a soluzioni già disponibili all'interno della",
+   "nota": "Il documento riporta solo la formula dell'art. 68 c. 1-ter, senza nominare soluzioni né confrontarle. La frase non identifica un documento di valutazione, quindi non è un rinvio."
   },
   {
    "id": "A5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
+   "presenza": "presente",
+   "qualita": 2,
    "citazione": "Di adempiere agli obblighi di pubblicazione sul sito web istituzionale del Ministero del",
-   "nota": "È prevista la pubblicazione della determina, non quella di una valutazione comparativa (requisito del progetto)."
+   "nota": "Il documento prevede la pubblicazione sul sito istituzionale ai sensi del D.Lgs. 33/2013 (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Soluzione di Enterprise Search as a Service, che dovrà essere in grado di indicizzare,",
-   "nota": "Le esigenze sono descritte per funzione, lotto per lotto, e ci sono le basi d'asta. Non si distinguono i requisiti indispensabili da quelli desiderabili e non ci sono vincoli di tempo."
+   "citazione": "2. Soluzione di Enterprise Search as a Service, che dovrà essere in grado di indicizzare,",
+   "nota": "Le esigenze sono descritte per ciascuno dei cinque ambiti, con basi d'asta per lotto. Non distingue requisiti indispensabili e non indispensabili né indica vincoli di tempo."
   },
   {
    "id": "B4",
@@ -42,7 +42,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Integration Platform – Full Life Cycle API Management che ha l’obiettivo di supportare",
-   "nota": "Le esigenze sono funzionali e non nominano marchi. I lotti però presuppongono già «licenze d'uso», cioè un modello proprietario (requisito del progetto)."
+   "nota": "Le esigenze sono espresse in termini funzionali, senza marchi o prodotti (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia. Per rimediare: documentare la ricerca per ciascun lotto (data, parole chiave, risultati con link)."
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso o open source."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Riuso e software libero sono esclusi con la sola parafrasi della norma, senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
+   "nota": "Riuso e open source sono esclusi come categorie con la sola formula della norma, senza soluzioni nominate né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di una ricerca open source su Developers Italia. Eppure per GIS, API management e ricerca esistono categorie di software libero da esaminare."
+   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo EU OSS non è consultato (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati open source."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'impossibilità di usare riuso od open source è solo affermata, con la parafrasi del c. 1-ter. Mancano un motivo legato a requisiti indispensabili e i candidati esaminati."
+   "nota": "La scelta di licenze d'uso è sostenuta solo dalla parafrasi del c. 1-ter, senza motivi legati a requisiti o candidati."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è confronto fra acquisto di licenze e sviluppo ex novo (make or buy). Per un importo di 12,4 milioni il confronto è necessario."
+   "nota": "Il documento non confronta l'acquisto di licenze con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica i 5 requisiti di ammissione delle soluzioni proprietarie, in particolare l'esportazione gratuita dei dati in formato aperto. Si possono inserire come requisiti minimi nei capitolati."
+   "nota": "Il documento non richiama i cinque requisiti di ammissione per le soluzioni proprietarie, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -138,15 +138,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non ci sono confronti fra soluzioni sui criteri del c. 1-bis."
+   "nota": "Il documento non confronta soluzioni sui criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "a. corrispettivo massimo di competenza dei fornitori = € 12.400.000,00",
-   "nota": "Ci sono solo le basi d'asta della soluzione da acquistare. Manca un costo sul ciclo di vita confrontato fra soluzioni (rinnovi, integrazione, gestione)."
+   "citazione": "Per un totale di € 12.400.000,00 (euro dodicimilioniquattrocentomila) IVA esclusa;",
+   "nota": "Sono indicate solo le basi d'asta per lotto della soluzione da acquistare, senza ciclo di vita, voci separate o confronto con alternative."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il costo di uscita non è stimato. Per una scelta proprietaria il requisito è bloccante."
+   "nota": "Il documento non stima il costo di uscita."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2022, prima dell'1/8/2024."
+   "nota": "Documento del 2022, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'atto acquista licenze e servizi, non lo sviluppo di software per la PA."
+   "nota": "Il documento prevede l'acquisto di licenze e servizi, non lo sviluppo o la modifica di software."
   },
   {
    "id": "G5",
@@ -186,55 +186,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non si indica quando rifare la valutazione, per esempio alla scadenza delle licenze (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la localizzazione dei dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta l'esposizione a leggi extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la gestione delle chiavi."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "utilizzando lo standard OCG con gli utenti istituzionali operanti nell’ambito TDH.",
-   "nota": "Lo standard OGC è citato per il GIS, ma non come criterio di scelta: mancano codice aperto e audit."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta le dipendenze extra-UE."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la continuità se il fornitore ritira prodotto o supporto."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -246,10 +198,9 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.16,
+ "indice_qualita": 0.18,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I2",
   "I3",
@@ -258,27 +209,27 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "La determina avvia una gara SDAPA da 12,4 milioni di euro in 5 lotti, per licenze e servizi dell'Hub del Turismo Digitale. Le esigenze sono descritte bene per funzione e senza marchi. La valutazione comparativa però è richiamata solo con la formula dell'art. 68 c. 1-ter, senza un documento identificato. Non si vedono ricerche di riuso od open source, confronti fra soluzioni, motivazione dell'impossibilità, requisiti di ammissione del proprietario, TCO né costo di uscita. Per i requisiti di questo progetto il documento è non conforme anche per bloccanti di legge (A3, C2, D1, E1, E3, F3), non solo per requisiti del progetto. L'esito riguarda il documento: non dice se l'istruttoria è stata fatta altrove.",
+ "sintesi": "Il documento è una determina del Ministero del Turismo che avvia una gara SDAPA in cinque lotti (12,4 milioni di euro IVA esclusa), quasi tutti per licenze d'uso, per l'Hub del Turismo Digitale. Descrive le esigenze in termini funzionali e senza marchi, e indica le basi d'asta. Per l'art. 68 riporta solo la formula della norma. Non documenta ricerche nei cataloghi, candidati scartati, motivazione dell'impossibilità, requisiti di ammissione o costo di uscita.",
  "miglioramenti": [
-  "A3/E1: allegare o richiamare con numero e data la valutazione comparativa di ciascun lotto, con la motivazione dell'impossibilità legata a requisiti indispensabili e a candidati nominati.",
-  "C2/D1: documentare la ricerca su Developers Italia (riuso e open source) per ogni lotto: data, parole chiave, risultati con link. Per GIS, API management ed enterprise search esistono categorie open source da esaminare.",
-  "E3: inserire nei capitolati i 5 requisiti di ammissione, compresa l'esportazione gratuita e completa dei dati in formato aperto.",
-  "F2/F3: stimare il TCO sul ciclo di vita per tutte le alternative, compreso il costo di uscita.",
-  "E2: confrontare l'acquisto di licenze con lo sviluppo ex novo o la personalizzazione di soluzioni aperte, proporzionato all'importo."
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source, lotto per lotto (C2, D1)",
+  "Nominare le soluzioni a riuso od open source esaminate e, per ciascuna, il requisito indispensabile non coperto e il costo o il tempo di adattamento (C4, E1)",
+  "Verificare e riportare per ogni lotto i cinque requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il TCO sul ciclo di vita con lo stesso perimetro per tutte le alternative, compreso il costo di uscita (F2, F3)",
+  "Confrontare l'acquisto di licenze con lo sviluppo ex novo (E2)"
  ],
  "_meta": {
   "sha256": "2d160ff1edd30f8b3d41b65d0b502b95d1f38958a8be04cddd359047410c999d",
   "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2022/02/Determina_Gara_SDAPA_5_lotti_def_signed_1762_22.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:29:46+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-11T16:24:15+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2380262
+  "costo_usd": 0.2222448
  },
  "_calcolato": {
   "esito": "non_conforme",
-  "indice_qualita": 0.16,
+  "indice_qualita": 0.18,
   "bloccanti_mancanti": [
    "A3",
    "C2",
@@ -287,8 +238,7 @@
    "E1",
    "E3",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

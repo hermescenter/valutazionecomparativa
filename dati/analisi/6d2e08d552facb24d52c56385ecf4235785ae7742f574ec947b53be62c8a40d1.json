@@ -1,7 +1,7 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "atto_successivo",
- "categoria_scelta": "misto",
+ "categoria_scelta": "proprietario",
  "percorso": "completo",
  "requisiti": [
   {
@@ -10,7 +10,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0009676/22 del 29/07/2022",
-   "nota": "Sono indicati l'amministrazione, il protocollo, la data, i CIG dei contratti e il ruolo del firmatario (Direttore Generale). Non è indicato chi ha redatto e approvato l'analisi tecnica (requisito del progetto)."
+   "nota": "Il documento indica amministrazione, protocollo, data, CIG dei contratti e firma del Direttore Generale. Il procedimento identificato è la nomina del DEC, non la scelta del software."
   },
   {
    "id": "A3",
@@ -18,7 +18,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il decreto dice soltanto che l'analisi tecnica ha previsto, «ove possibile», una valutazione comparativa secondo i criteri AgID. È un'autodichiarazione: nessuna alternativa viene nominata o confrontata."
+   "nota": "Il documento afferma che una valutazione comparativa è stata svolta secondo i criteri AgID, senza riportarne contenuti; la frase richiama la norma e vale come autodichiarazione."
   },
   {
    "id": "A5",
@@ -26,7 +26,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicato dove sia pubblicata la valutazione comparativa (requisito del progetto)."
+   "nota": "Non indica la pubblicazione della valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,15 +34,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "l’Investimento 4.1 – “Tourism Digital Hub” è finalizzato a realizzare una piattaforma web dedicata, che consenta il collegamento dell'intero ecosistema turistico",
-   "nota": "Il fabbisogno è descritto solo in termini generali. Mancano i requisiti indispensabili e i vincoli di ciascuna fornitura."
+   "nota": "Il fabbisogno è descritto in termini generali; mancano requisiti indispensabili, vincoli e norme tecniche."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le forniture sono individuate per marchio (Adobe, Microsoft, Oracle, SAP, AWS, Semrush ecc.) e non ci sono esigenze funzionali che ne motivino la scelta (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "contratto di fornitura per l’affidamento di “Licenze Adobe per Hub del Turismo digitale”",
+   "nota": "I prodotti compaiono per marchio (Adobe, Microsoft, Oracle, SAP, AWS e altri) con il solo riferimento generico all'Hub (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Nessuna traccia di ricerca su Developers Italia: c'è solo il richiamo alla verifica prevista dall'art. 68."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Nessun candidato a riuso od open source è nominato."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La scelta di prodotti proprietari esclude di fatto riuso e open source, ma non c'è alcuna motivazione specifica dello scarto (requisito del progetto)."
+   "nota": "Con la scelta di prodotti proprietari, riuso e open source risultano scartati senza motivazione specifica (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di una ricerca open source su Developers Italia."
+   "nota": "Nessuna ricerca open source documentata."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo EU OSS non viene consultato (requisito del progetto)."
+   "nota": "Nessuna ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati open source."
+   "nota": "Nessun candidato open source."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo richiama la finalità di verificare l'impossibilità prevista dall'art. 68, ma non motiva questa impossibilità per nessuna fornitura."
+   "nota": "Il documento riporta solo la parafrasi del c. 1-ter («verificare l'impossibilità di accedere a soluzioni già disponibili»), senza motivi del caso."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto fra acquisto e sviluppo ex novo."
+   "nota": "Nessun confronto tra acquisto e sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non viene verificato nessuno dei 5 requisiti di ammissione delle soluzioni proprietarie, compreso l'export dei dati."
+   "nota": "Nessuno dei 5 requisiti di ammissione è indicato per i prodotti proprietari."
   },
   {
    "id": "F1",
@@ -138,7 +138,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto con i criteri del c. 1-bis."
+   "nota": "Il documento non contiene un confronto secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicato solo lo stanziamento complessivo dell'intervento PNRR. Manca il TCO delle soluzioni."
+   "nota": "È indicato solo l'importo complessivo dell'intervento PNRR, non un TCO per soluzione."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il costo di uscita non è stimato."
+   "nota": "Nessun costo di uscita."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2022, prima dell'applicazione del Regolamento ACN 21007/2024."
+   "nota": "Documento del 2022, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
@@ -170,7 +170,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto da cui la decisione possa discendere (requisito del progetto)."
+   "nota": "Nessun confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono acquistati servizi applicativi per la piattaforma, ma il documento non dice nulla di titolarità del codice, licenza aperta e publiccode.yml (requisito del progetto)."
+   "nota": "Fra i contratti ci sono servizi applicativi per la piattaforma; il documento non dice nulla su titolarità e rilascio del codice (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,112 +186,62 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicato quando rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato, benché siano presenti fornitori extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato."
+   "nota": "Non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
   "A3",
-  "B4",
   "C2",
   "C4",
   "D1",
   "E1",
-  "E3"
+  "E3",
+  "F3"
  ],
- "indice_qualita": 0.06,
+ "indice_qualita": 0.07,
  "esito": "non_valutabile",
  "motivo_non_valutabile": "non_pertinente_o_illeggibile",
- "sovranita_digitale": 0,
  "segnali": [
-  "I1",
   "I2",
+  "I4",
   "I9"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "affermazioni_da_verificare",
-  "tipo_documento_incerto"
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il decreto sostituisce il direttore dell'esecuzione (DEC) per 17 contratti del Tourism Digital Hub. Non ha lo scopo di contenere la valutazione comparativa, quindi è classificato come non valutabile (non pertinente). Afferma però che l'analisi tecnica della Direzione Generale ha previsto, «ove possibile», una valutazione comparativa secondo i criteri AgID. Questa analisi non è identificata (manca un numero o una data) e non è allegata. Le forniture sono indicate per marchio (Adobe, Microsoft, Oracle, SAP, AWS ecc.). Se il decreto fosse letto come valutazione, l'esito sarebbe non conforme: mancano tutti i requisiti bloccanti. Gli acquisti tramite Consip non esonerano dal motivare la scelta del prodotto, salvo i casi di adesione obbligatoria.",
+ "sintesi": "Il documento è un decreto che sostituisce il direttore dell'esecuzione per diciassette contratti del Tourism Digital Hub, quasi tutti licenze o servizi proprietari. Non è un atto di scelta del software. Afferma che l'analisi della struttura tecnica ha previsto una valutazione comparativa secondo i criteri AgID, ma non indica titolo né data di quell'analisi e non ne riporta i contenuti. Valutato sui requisiti, mancherebbero i bloccanti A3, C2, C4, D1, E1, E3 e F3.",
  "miglioramenti": [
-  "A3: pubblicare l'analisi tecnica con la valutazione comparativa di ciascuna fornitura e citarla con numero e data negli atti collegati.",
-  "C2/D1: documentare le ricerche su Developers Italia (data, parole chiave, risultati con link) prima di scegliere i prodotti.",
-  "E1/C4: per ogni licenza proprietaria spiegare quale requisito indispensabile non è coperto dai candidati a riuso o open source nominati.",
-  "B4: descrivere le esigenze in termini funzionali e non per marchio (requisito del progetto).",
-  "E3/F3: verificare i requisiti di ammissione, compreso l'export gratuito dei dati in formato aperto, e stimare il costo di uscita."
+  "Pubblicare o identificare (numero, data, ufficio) l'analisi tecnica con la valutazione comparativa dei prodotti acquistati (A3)",
+  "Documentare per ciascun prodotto la ricerca su Developers Italia con data, parole chiave e risultati (C2, D1)",
+  "Motivare per ciascun prodotto proprietario perché nessuna soluzione a riuso od open source copre i requisiti indispensabili (E1, C4)",
+  "Indicare per ciascun prodotto proprietario i 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita all'interno del TCO di ciascuna soluzione (F3)"
  ],
  "_meta": {
   "sha256": "6d2e08d552facb24d52c56385ecf4235785ae7742f574ec947b53be62c8a40d1",
   "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2023/07/MiTur_Sostituzione-DEC_v1.0_signed.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:32:23+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-11T16:31:37+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.17158619999999997
+  "costo_usd": 0.1514048
  },
  "_calcolato": {
   "esito": "non_valutabile",
-  "indice_qualita": 0.06,
+  "indice_qualita": 0.07,
   "bloccanti_mancanti": [
    "A3",
-   "B4",
    "C2",
    "C4",
    "D1",
    "E1",
-   "E3"
-  ],
-  "sovranita_digitale": 0
+   "E3",
+   "F3"
+  ]
  },
  "_controlli": []
 }

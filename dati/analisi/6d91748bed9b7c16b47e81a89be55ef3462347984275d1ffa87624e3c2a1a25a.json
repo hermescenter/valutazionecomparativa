@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "ordinativo_convenzione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -9,8 +9,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "ISTAT - ISTITUTO NAZIONALE DI STATISTICA",
-   "nota": "L'ordinativo indica ente, ufficio (Direzione Amministrazione e Patrimonio), CIG, numero di procedura, data e Punto Ordinante. Non identifica chi ha redatto un documento di valutazione, che non c'è (requisito del progetto)."
+   "citazione": "CNT/60/2025 28/04/2025",
+   "nota": "L'ordinativo indica l'ente, l'ufficio ordinante, il CIG, la data e il ruolo di Punto Ordinante. Non indica chi ha redatto la valutazione comparativa (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -18,7 +18,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "C'è solo la dichiarazione prestampata del modulo Consip («all'esito della valutazione comparativa [...] svolta in conformità a quanto disposto dall'art. 68»): è un'autodichiarazione, senza confronto e senza rinvio a un atto identificato."
+   "nota": "Il documento contiene solo la dichiarazione prestampata di aver svolto la valutazione comparativa in conformità all'art. 68, che vale come autodichiarazione. Non nomina né confronta alternative."
   },
   {
    "id": "A5",
@@ -26,7 +26,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non indica dove sia pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica dove sia pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,7 +34,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non descrive il fabbisogno né i requisiti indispensabili: elenca solo i codici articolo e le quantità."
+   "nota": "Il documento elenca articoli e quantità ma non descrive fabbisogno, requisiti indispensabili o vincoli."
   },
   {
    "id": "B4",
@@ -42,7 +42,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'oggetto è definito dal marchio (Lotto 5 VMware by Broadcom). Il modulo cita una «verifica in merito all'infungibilità», ma nel testo non c'è alcuna motivazione (requisito del progetto)."
+   "nota": "L'oggetto dell'acquisto è definito dal marchio (prodotti VMware by Broadcom) senza esigenze funzionali; la dichiarazione richiama una verifica di infungibilità che il documento non riporta (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca esplicitamente la continuità con l'esistente come motivo della scelta."
+   "nota": "Il documento non invoca esplicitamente la continuità con l'esistente."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna traccia di una ricerca sul catalogo Developers Italia; c'è solo la parola «riuso» fra i principi prestampati."
+   "nota": "Il documento non contiene traccia di una ricerca di soluzioni a riuso su Developers Italia."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non indica candidati a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta né candidati né categorie in modo esplicito."
+   "nota": "Il documento non scarta candidati o categorie in modo esplicito."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca di soluzioni open source (per esempio piattaforme di virtualizzazione libere) documentata."
+   "nota": "Il documento non contiene traccia di una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca sul catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non indica candidati open source."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non spiega perché nessuna soluzione a riuso od open source soddisfi le esigenze; la dichiarazione di rito non basta."
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze; c'è solo la dichiarazione prestampata."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto fra l'acquisto e lo sviluppo ex novo."
+   "nota": "Il documento non contiene un confronto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non verifica nessuno dei 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
+   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -138,15 +138,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non confronta soluzioni con i criteri del c. 1-bis."
+   "nota": "Il documento non confronta soluzioni secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Totale ordine(IVA esclusa)",
-   "nota": "Ci sono solo i prezzi annuali della soluzione scelta. Mancano il ciclo di vita (il prodotto prevede un minimo di 3 anni) e il confronto con altre soluzioni."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento riporta i prezzi annuali della sola soluzione ordinata, senza costo sul ciclo di vita né confronto; la tabella dei costi per anno è un allegato non fornito."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il costo di uscita; è bloccante perché la scelta è proprietaria."
+   "nota": "Il documento non indica il costo di uscita o di migrazione verso un'altra soluzione."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si acquistano licenze in sottoscrizione per un'infrastruttura propria, non un servizio cloud."
+   "nota": "Il documento ordina licenze software di virtualizzazione, non un servizio cloud erogato da terzi."
   },
   {
    "id": "G1",
@@ -170,7 +170,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto da cui la decisione possa discendere (requisito del progetto)."
+   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -186,55 +186,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Riporta la durata massima del contratto, ma non dice quando rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indicato."
+   "nota": "Il documento indica la durata massima del contratto ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -246,43 +198,40 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.06,
+ "indice_qualita": 0.04,
  "esito": "non_valutabile",
  "motivo_non_valutabile": "modulo_d_ordine",
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
-  "I4",
-  "I9"
+  "I4"
  ],
- "confidenza": "media",
+ "confidenza": "alta",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante",
-  "affermazioni_da_verificare"
+  "allegato_mancante"
  ],
- "sintesi": "Il documento è un ordinativo di adesione alla Convenzione Consip «Licenze software multibrand 7», Lotto 5 (VMware by Broadcom), per circa 2,46 milioni di euro IVA esclusa. Per questo l'esito è «non valutabile». La sola traccia della valutazione è la dichiarazione prestampata del modulo, che non identifica nessun atto. La convenzione è un canale di acquisto, non un'esenzione: salvo adesione obbligatoria, la scelta del prodotto va motivata in un documento a parte. Quel documento dovrebbe contenere: le esigenze, le ricerche documentate di riuso e open source, la motivazione dell'impossibilità, i 5 requisiti di ammissione e il TCO con il costo di uscita. Se il documento esiste, conviene citarlo con numero e data.",
+ "sintesi": "Il documento è un ordinativo di adesione alla convenzione Consip Licenze software multibrand 7, Lotto 5, per licenze VMware by Broadcom (circa 2,46 milioni di euro IVA esclusa). Identifica ente, ufficio, CIG e importi. Della valutazione comparativa contiene solo la dichiarazione prestampata di averla svolta. Il documento non mostra ricerche nei cataloghi, alternative o motivazione della scelta proprietaria. Come modulo d'ordine non è valutabile; la scelta del prodotto va comunque motivata, salvo adesione obbligatoria.",
  "miglioramenti": [
-  "A3: richiamare nell'ordinativo o nella determina la valutazione comparativa con numero, data e ufficio, oppure redigerla: la dichiarazione prestampata del modulo Consip non basta.",
-  "C2/D1: documentare la ricerca di soluzioni a riuso e open source su Developers Italia (data, parole chiave, risultati con link), anche per piattaforme di virtualizzazione e load balancing.",
-  "E1/B4: descrivere le esigenze in termini funzionali e spiegare, con i requisiti indispensabili e i candidati nominati, perché nessuna alternativa a riuso od open source è adeguata e perché il prodotto è infungibile.",
-  "F3/F2: stimare il TCO su almeno 3 anni (minimo di acquisto indicato) per tutte le soluzioni, compreso il costo di migrazione verso un'altra piattaforma.",
-  "E3: verificare e riportare i 5 requisiti di ammissione, in particolare l'esportazione gratuita e completa dei dati in formato aperto."
+  "Pubblicare o richiamare con numero, data e ufficio la valutazione comparativa che ha portato alla scelta dei prodotti VMware (A3)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Descrivere le esigenze in termini funzionali e riportare la verifica di infungibilità citata nella dichiarazione (B4)",
+  "Motivare perché nessuna soluzione a riuso od open source soddisfa i requisiti indispensabili e verificare i 5 requisiti di ammissione (E1, E3)",
+  "Stimare il TCO sulla durata del contratto per tutte le alternative, compreso il costo di uscita (F2, F3)"
  ],
  "_meta": {
   "sha256": "6d91748bed9b7c16b47e81a89be55ef3462347984275d1ffa87624e3c2a1a25a",
   "url": "https://www.istat.it/wp-content/uploads/2025/05/Contratto-60-del-28-04-2025.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:32:27+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-11T16:32:19+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.16254219999999997
+  "costo_usd": 0.1576408
  },
  "_calcolato": {
   "esito": "non_valutabile",
-  "indice_qualita": 0.06,
+  "indice_qualita": 0.04,
   "bloccanti_mancanti": [
    "A3",
    "B4",
@@ -291,8 +240,7 @@
    "E1",
    "E3",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

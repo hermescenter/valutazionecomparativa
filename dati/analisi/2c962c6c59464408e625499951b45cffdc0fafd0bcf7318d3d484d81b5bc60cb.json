@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.3",
- "tipo_documento": "determina_senza_valutazione",
+ "versione_requisiti": "0.4",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
  "requisiti": [
@@ -10,47 +10,47 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "DETERMINA N. 2731 DEL 17/11/2025",
-   "nota": "L'atto indica numero, data, settore proponente, oggetto, CIG B90A5D7F36 e i ruoli: Dirigente responsabile, RUP e incaricato alla redazione."
+   "nota": "Il documento indica ente, settore proponente, oggetto, CIG, data, incaricato della redazione e dirigente che firma."
   },
   {
    "id": "A3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "comparativa di tipo tecnico ed economico tra le soluzioni disponibili sul mercato, riscontrando che,",
-   "nota": "C'è solo la formula di rito: dice che la valutazione è stata fatta, ma non nomina né confronta alcuna soluzione. Non è un rinvio a un documento identificato. Per rimediare: riportare il confronto, anche in forma sintetica."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "alla struttura del mercato ed alla effettiva assenza di alternative – la società detiene la proprietà intellettuale",
+   "nota": "Oltre alla formula sulla valutazione comparativa, l'unica motivazione del caso è che il fornitore è titolare del software già in uso, data a proposito della deroga alla rotazione. Non vengono nominate né confrontate alternative."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "di disporre che il presente provvedimento venga pubblicato ai sensi degli articoli 27-28 del del D.Lgs.",
-   "nota": "La pubblicazione è prevista, anche ai sensi dell'art. 37 del D.Lgs. 33/2013. Non c'è però una valutazione separata da pubblicare (requisito del progetto)."
+   "citazione": "16. di disporre che il presente provvedimento venga pubblicato ai sensi degli articoli 27-28 del del D.Lgs.",
+   "nota": "Il documento dispone la pubblicazione, anche ai sensi dell'art. 37 del D.Lgs. 33/2013 (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "piattaforma “Lexroom.ai”, software basato sull’intelligenza artificiale che offre strumenti avanzati per la",
-   "nota": "Il fabbisogno coincide con le funzioni del prodotto richiesto. Non sono distinti i requisiti indispensabili da quelli facoltativi. Ci sono la scadenza al 26/11/2025 e l'importo."
+   "citazione": "ricerca giuridica, l’analisi documentale e la redazione di atti o bozza di pareri, in uso all’Avvocatura Comunale",
+   "nota": "Le funzioni sono quelle del prodotto. Il documento non distingue i requisiti indispensabili dagli altri e non indica vincoli tecnici; budget e scadenza si ricavano dal testo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "piattaforma “Lexroom.ai”, software basato sull’intelligenza artificiale che offre strumenti avanzati per la",
-   "nota": "La richiesta riguarda il prodotto per nome, con una descrizione funzionale generica (ricerca giuridica, analisi documentale, redazione di atti). Per rimediare: scrivere le esigenze come funzioni misurabili (requisito del progetto)."
+   "citazione": "Vista la richiesta pervenuta dall’Avvocatura comunale per l’acquisto in abbonamento triennale della",
+   "nota": "La richiesta riguarda direttamente la piattaforma Lexroom.ai, accompagnata da una descrizione funzionale generica (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "alla struttura del mercato ed alla effettiva assenza di alternative – la società detiene la proprietà intellettuale",
-   "nota": "La scelta poggia sul fatto che il software è già in uso e sulla buona esecuzione del contratto precedente. Non c'è una stima dei costi di cambio per le alternative (requisito del progetto)."
+   "citazione": "",
+   "nota": "Il documento si richiama al software già in uso e al contratto precedente, ma non stima i costi di migrazione o di formazione per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di una ricerca di soluzioni a riuso su Developers Italia. Per rimediare: documentare la ricerca nel catalogo, con data, parole chiave ed esito; bastano poche righe."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso nel catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non indica candidati a riuso od open source."
+   "nota": "Non vengono individuati candidati a riuso o open source."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non viene scartato esplicitamente alcun candidato o categoria a riuso od open source. L'«assenza di alternative» riguarda la scelta dell'operatore (art. 49 del D.Lgs. 36/2023)."
+   "nota": "Il documento non scarta esplicitamente candidati o categorie a riuso o open source."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è una ricerca di soluzioni open source. Per rimediare: cercare almeno su Developers Italia e documentare la ricerca come per il riuso."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato: rinnovo dello stesso prodotto sotto i 40.000 euro."
+   "nota": "Percorso semplificato (importo di 3.442,50 euro IVA esclusa)."
   },
   {
    "id": "D4",
@@ -106,15 +106,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne."
+   "nota": "Il documento non si richiama alle competenze interne."
   },
   {
    "id": "E1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non spiega perché nessuna soluzione a riuso od open source soddisfi le esigenze. L'«assenza di alternative» è usata solo per derogare alla rotazione degli operatori."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "allo stato attuale, la soluzione software fruibile in modalità cloud computing sia la più rispondente alle",
+   "nota": "La scelta si basa sull'esito dichiarato di una valutazione non riportata e sulla continuità con il software in uso. Il documento non spiega perché soluzioni a riuso od open source non soddisfino le esigenze."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto con lo sviluppo ex novo. Per un importo così basso basta una frase che spieghi perché lo sviluppo non è proporzionato."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo e non spiega perché lo sviluppo non sarebbe proporzionato."
   },
   {
    "id": "E3",
@@ -130,15 +130,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non verifica nessuno dei 5 requisiti di ammissione: interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita dei dati in formato aperto."
+   "nota": "Il documento non tratta nessuno dei 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "i prezzi medi praticati nel mercato per analoghe tipologie di servizio;",
-   "nota": "Valuta solo la congruità del prezzo della soluzione scelta, senza fonte. Non confronta gli altri criteri del c. 1-bis: formati aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio."
+   "citazione": "Accertata la regolarità dell’offerta presentata dalla Società Lexroom S.r.l. che risulta congrua ed in linea con",
+   "nota": "Il documento considera solo la congruità del prezzo, senza fonti. Non tratta gli altri criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "un spesa totale di euro 4.199,85 per l’affidamento diretto ai sensi dell’art. 50, comma 1, lett. b) del",
-   "nota": "Riporta il costo triennale ripartito per anno, ma solo per la soluzione scelta. Per il percorso semplificato basta una stima sintetica anche per un'alternativa."
+   "nota": "Il costo triennale è indicato e ripartito per anno solo per la soluzione scelta, senza confronto né fonte dei prezzi."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il costo di uscita. Per rimediare: stimare il costo di migrazione verso un'altra soluzione (export dei dati, formazione)."
+   "nota": "Il documento non indica il costo di uscita né il rischio di lock-in."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il servizio è fruito in cloud, ma il documento non indica la classe dei dati né la qualifica ACN del servizio (requisito del progetto)."
+   "nota": "La soluzione è cloud, ma il documento non indica la classe dei dati né la qualifica ACN del servizio (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software."
+   "nota": "Il software non viene sviluppato né modificato."
   },
   {
    "id": "G5",
@@ -186,110 +186,54 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La durata è triennale, ma il documento non dice quando rifare la valutazione, per esempio alla prossima scadenza (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non dice dove sono trattati i dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non considera l'esposizione del fornitore a leggi extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la gestione delle chiavi crittografiche."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indica API né standard aperti."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non considera le dipendenze critiche, per esempio dai modelli di IA usati dalla piattaforma."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non dice come garantire la continuità se il fornitore ritira il prodotto o il supporto."
+   "nota": "Il documento non dice quando rifare la valutazione, per esempio alla scadenza del triennio (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
-  "A3",
   "C2",
   "D1",
-  "E1",
   "E3",
   "F3"
  ],
- "indice_qualita": 0.19,
+ "indice_qualita": 0.23,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
   "I4",
-  "I5",
-  "I6",
-  "I9"
+  "I5"
  ],
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "La determina rinnova per tre anni una piattaforma proprietaria con IA, già in uso all'Avvocatura, per 3.442,50 euro più IVA (percorso semplificato). L'identificazione dell'atto è completa e la pubblicazione è prevista. Per l'art. 68 c'è però solo una formula di rito: non c'è ricerca documentata di riuso od open source su Developers Italia, né la motivazione dell'impossibilità. Mancano anche i 5 requisiti di ammissione del proprietario e il costo di uscita. Questi requisiti sono obblighi delle Linee guida AgID, non solo del progetto. L'esito riguarda ciò che il documento mostra, non l'istruttoria eventualmente svolta. Visto l'importo, basterebbero poche righe per mettere il documento in regola.",
+ "sintesi": "Il documento è una determina di affidamento diretto per l'abbonamento triennale alla piattaforma proprietaria cloud Lexroom.ai, già in uso all'Avvocatura (3.442,50 euro IVA esclusa). Riporta in modo completo identificazione, importo e pubblicazione, e dichiara di aver svolto una valutazione comparativa senza riportarla. Non documenta ricerche di riuso o open source, requisiti di ammissione della soluzione proprietaria, costo di uscita, confronto con lo sviluppo ex novo e qualifica ACN.",
  "miglioramenti": [
-  "C2/D1: documentare in poche righe la ricerca su Developers Italia di soluzioni a riuso e open source (data, parole chiave, risultati con link).",
-  "E1: motivare, rispetto a requisiti indispensabili e a candidati nominati, perché nessuna soluzione a riuso od open source soddisfa le esigenze.",
-  "E3: indicare, con riscontro contrattuale, interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto.",
-  "F3: stimare il costo di uscita, cioè migrazione dei dati e formazione verso un'altra soluzione.",
-  "F6: per il servizio cloud indicare la classe dei dati trattati dall'Avvocatura e la qualifica ACN del servizio (requisito del progetto)."
+  "Documentare la ricerca su Developers Italia di soluzioni a riuso e open source per la ricerca giuridica e l'analisi documentale, con data, parole chiave e risultati con link (C2, D1)",
+  "Verificare e riportare per Lexroom.ai interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita, cioè la migrazione verso un'altra soluzione al termine del triennio (F3)",
+  "Motivare con requisiti indispensabili e candidati nominati perché riuso e open source non soddisfano le esigenze, e spiegare perché lo sviluppo ex novo non è proporzionato (E1, E2)",
+  "Indicare la classe dei dati trattati e la qualifica ACN del servizio cloud (F6)"
  ],
  "_meta": {
   "sha256": "2c962c6c59464408e625499951b45cffdc0fafd0bcf7318d3d484d81b5bc60cb",
   "url": "https://servizi2.comune.vicenza.it/doccig/documento-403194.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:29:44+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-11T16:23:32+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.25535420000000003
+  "costo_usd": 0.2446928
  },
  "_calcolato": {
   "esito": "non_conforme",
-  "indice_qualita": 0.19,
+  "indice_qualita": 0.23,
   "bloccanti_mancanti": [
-   "A3",
    "C2",
    "D1",
-   "E1",
    "E3",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }
