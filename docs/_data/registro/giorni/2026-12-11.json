@@ -2,7 +2,7 @@
  "data": "2026-12-11",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "4a19a52ff64145c0"
+  "vc": "0eff28d85076bdc5"
  },
  "voci": [
   {
@@ -12,11 +12,11 @@
    "rilevante": true,
    "titolo": {
     "it": "Crawler 0.2: raccolti anche gli atti obbligatori esclusi da robots.txt",
-    "en": "Crawler 0.2: mandatory records excluded by robots.txt are now collected too"
+    "en": "Crawler 0.2: mandatory documents excluded by robots.txt are now collected"
    },
    "sintesi": {
-    "it": "La versione 0.2 del crawler scarica anche gli atti a pubblicazione obbligatoria che i siti escludono tramite robots.txt e registra l'esclusione. La scelta si basa sull'art. 9 del d.lgs. 33/2013 ed è documentata come decisione D-26. Con questa modifica sono stati raccolti 51 documenti di CSI Piemonte e prodotte 13 nuove schede di analisi LLM.",
-    "en": "Version 0.2 of the crawler also downloads mandatory-publication records that websites exclude via robots.txt, and records the exclusion. The choice is based on art. 9 of Legislative Decree 33/2013 and is documented as decision D-26. With this change, 51 documents from CSI Piemonte were collected and 13 new LLM analysis sheets were produced."
+    "it": "La nuova versione del crawler scarica gli atti a pubblicazione obbligatoria anche quando il file robots.txt del sito ne escluderebbe la raccolta, e registra il divieto riscontrato. La scelta si basa sull'art. 9 del d.lgs. 33/2013, che riguarda l'accessibilità della sezione Amministrazione trasparente. Con questa modifica sono stati raccolti 51 documenti di CSI Piemonte e prodotte 13 nuove schede di analisi con LLM.",
+    "en": "The new version of the crawler downloads mandatory-publication documents even when the site's robots.txt file would exclude them, and records the restriction it found. The choice is based on art. 9 of Legislative Decree 33/2013, which concerns the accessibility of the Transparent Administration section. With this change, 51 documents from CSI Piemonte were collected and 13 new LLM analysis sheets were produced."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@12464655ba"
@@ -37,12 +37,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Seconda prova del crawler: scaricati tutti i 120 semi; nuova pagina sugli skill per LLM",
-    "en": "Second crawler test: all 120 seeds downloaded; new page on LLM skills"
+    "it": "Crawler: tutti i 120 siti di partenza scaricati; nuova pagina sugli skill per LLM",
+    "en": "Crawler: all 120 seed sites downloaded; new page on LLM skills"
    },
    "sintesi": {
-    "it": "Una seconda prova di raccolta, con il browser Chrome e una connessione residenziale, ha permesso di scaricare tutti i 120 semi di partenza; l'impostazione di rete è documentata come decisione D-27. Nella stessa giornata è stata pubblicata la pagina che descrive gli skill per LLM del progetto.",
-    "en": "A second collection test, using the Chrome browser and a residential connection, made it possible to download all 120 starting seeds; the network setup is documented as decision D-27. On the same day, the page describing the project's LLM skills was published."
+    "it": "Una seconda prova di raccolta, con il browser Chrome e una connessione residenziale, ha permesso di scaricare tutti i 120 siti di partenza (semi) del crawler. È stata inoltre pubblicata una pagina che presenta gli skill per LLM usati per analizzare e scrivere le valutazioni comparative.",
+    "en": "A second collection test, using the Chrome browser and a residential connection, made it possible to download all 120 of the crawler's starting sites (seeds). A page presenting the LLM skills used to analyse and write comparative assessments was also published."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@4dbb59a254"
@@ -55,6 +55,29 @@
    "link": [
     "https://valutazionecomparativa.it/crawler.html",
     "https://valutazionecomparativa.it/skill.html"
+   ]
+  },
+  {
+   "id": "2026-12-11-vc-3",
+   "contesto": "vc",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Registro attività e aggiornamenti automatici nel gruppo Telegram",
+    "en": "Activity log and automatic updates in the Telegram group"
+   },
+   "sintesi": {
+    "it": "Il progetto ha ora un registro attività pubblico, e un bot invia gli aggiornamenti nel gruppo Telegram della comunità. Il formato è lo stesso già usato dall'Osservatorio.",
+    "en": "The project now has a public activity log, and a bot posts updates to the community's Telegram group. The format is the same one already used by the Osservatorio."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@02605c6bf2"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/registro.html",
+    "https://valutazionecomparativa.it/comunita.html"
    ]
   }
  ],
