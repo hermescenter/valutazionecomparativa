@@ -1,6 +1,6 @@
 # STATE — punto di ripresa
 
-**Aggiornato:** 11/12/2026 (crawler 0.2, robots.txt e art. 9 d.lgs. 33/2013)
+**Aggiornato:** 11/12/2026 (campagna FOIA a tutti gli enti che hanno acquistato software, D-29)
 
 ## Fatto
 - Repository `hermescenter/valutazionecomparativa`: README, LICENSE (AGPL-3.0), AGENTS.md, CLAUDE.md, DECISIONI.md, STATE.md. `BRIEF.md` solo in locale (D-13).
@@ -25,13 +25,19 @@
 - **Registro attività e bot (11/12/2026, D-28):** `strumenti/registro/` (stesso formato dell'Osservatorio), pagina `registro.html`, cron dell'utente ubuntu `15 * * * *` e `30 8 * * *` su `~ubuntu/.local/share/valutazionecomparativa-registro/repo`; log in `…/log/ciclo.log`.
 - Pannello LLM in `strumenti/pannello_llm/` (Chrome condiviso). Il 10/12/2026 Gemini, Mistral e GLM non erano raggiungibili.
 
+- **Campagna FOIA in Accesso Civico Online (11/12/2026, D-29, #19, #21):** tutti gli enti che dal 2024 hanno acquistato software (anche cloud / SaaS), fino a 10 CIG per ente, partenza intorno a gennaio 2027 e solo dopo il decreto definitivo (D-17).
+  - `strumenti/campagna_aco/`: `regola.yaml` (classi di software per CPV e marchio), `seleziona_cig.py` (dati dell'Osservatorio + BDNCP, enti con le regole dell'Osservatorio), `categoria.yaml` e `estrazione.yaml` per ACO (validati con un'istanza ACO locale).
+  - Prima estrazione (11/12/2026, BDNCP fino al 1/11/2026): 92.178 CIG di software, **11.742 enti, 44.830 CIG** richiesti; 1.531 enti hanno più di 10 CIG; 9.245 CIG scartati con motivo (di cui 4.519 di 638 enti fuori IndicePA). Uscite in `lavoro/campagna-aco/2026-12-11/` (non in git).
+  - Prova a secco in un'istanza ACO locale con richiedente e caselle finte (11/12/2026): PDF di prova con 10 CIG controllato; campagna completa **accettata per intero** (11.742 enti, 44.830 righe, nessuno scarto), calendario previsto di circa 12 settimane con una casella e la rampa 50/200/500.
+  - Manca: scelte A-13 e A-14, revisione legale (#20), testo allineato al decreto in GU, caselle PEC reali e via libera di Fabio.
+
 ## Da fare (prossimi passi)
 - **Revisione umana** delle 52 schede del cruscotto, a partire da quelle «da rivedere»: le correzioni vanno in `dati/revisioni-umane.csv`, poi `python3 strumenti/analisi_llm.py --esporta`. Dopo un cambio di requisiti o skill: `python3 strumenti/analisi_llm.py` rifà solo le schede superate.
-- Decisioni aperte per Fabio: A-10 (percorso semplificato), A-11 (PROGETTO e D3 non bloccante), A-12 (pubblicare subito le schede LLM).
+- Decisioni aperte per Fabio: A-10 (percorso semplificato), A-11 (PROGETTO e D3 non bloccante), A-12 (pubblicare subito le schede LLM), A-13 (dettagli della selezione dei CIG), A-14 (informazioni e allegato nelle richieste di ACO).
 - Prova in cieco con un secondo modello sul set #25; ripetere il pannello con Gemini e Mistral quando tornano raggiungibili.
 - Nuovi semi: enti che dichiarano riuso nel catalogo Developers Italia, siti degli enti (Transparency Monitor), aree scoperte (Nord-Est, Lombardia, Lazio, Sud, sanità).
 0. Bot @ValutazioneComparativaBot, amministratore del gruppo Telegram (id -5540970411); token in `~valutazionecomparativa/.config/valutazionecomparativa/telegram.env` (600). Messaggio di benvenuto fissato (id 2), aggiornato il 10/12/2026 alle 14:08 con i soli link del dominio e il link al gruppo; per cambiarlo: modificare `comunicazione/telegram-messaggio-fissato.html` e `python3 strumenti/telegram_fissa.py comunicazione/telegram-messaggio-fissato.html --modifica 2`.
-2. Modello di richiesta FOIA (#4, D-12…D-17): bozza 0.4 in `docs/campagna/modello-richiesta.md` (2 CIG, allegato informativo, tono collaborativo); revisione legale #20, selezione dei CIG #19, campagna in ACO #21. **Invii solo dopo il decreto definitivo.**
+2. Modello di richiesta FOIA (#4, D-12…D-17, D-29): bozza 0.5 in `docs/campagna/modello-richiesta.md` (fino a 10 CIG, allegato informativo, tono collaborativo); revisione legale #20, selezione dei CIG #19, campagna in ACO #21. **Invii solo dopo il decreto definitivo.**
 2-bis. Stakeholder engagement (#9-#13): mappa, invito ad AgID (bozza in `comunicazione/`), campagna di adesione.
 3. Bot Telegram (#6): Fabio lo crea; token in un file sul server; registro attività.
 4. Schema della base dati (#2) e prototipo di raccolta sul crawler di Transparency Monitor (#3).

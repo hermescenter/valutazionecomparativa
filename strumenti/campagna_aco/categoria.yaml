@@ -1,0 +1,51 @@
+# Categoria di richiesta per Accesso Civico Online (formato aco.categoria-richiesta/1, spec 17 di ACO), importabile
+# con «aco categoria importa strumenti/campagna_aco/categoria.yaml» (#21).
+# Testo dal modello di richiesta 0.4 (docs/campagna/modello-richiesta.md) con la decisione di Fabio dell'11/12/2026
+# (D-29): fino a 10 CIG per ente, tutti gli acquisti di software dal 2024 (anche cloud / SaaS).
+# PROPOSTA: testo in revisione legale (#20, la fa Fabio: D-20); invio solo dopo il decreto definitivo di riordino
+# del CAD (D-17) e con il via libera di Fabio. Nessun invio.
+# Non ancora qui, perché il formato 1 delle categorie di ACO non li prevede: il § 3 «Informazioni per l'ufficio» nel
+# corpo e l'Allegato 1 «nota informativa» (D-12, D-15). Proposta per ACO: campi «informazioni» e «allegati» della
+# categoria (vedi STATE.md).
+formato: aco.categoria-richiesta/1
+codice: valutazione-comparativa-art68
+nome: "Valutazione comparativa del software (art. 68 CAD)"
+descrizione: >-
+  Per ogni acquisizione di software (licenze, sviluppo, servizi cloud e SaaS, manutenzione) dal 2024, la valutazione
+  comparativa tecnica ed economica dell'art. 68 CAD, il documento delle esigenze e la motivazione della scelta.
+  Progetto «Valutazione Comparativa» di Hermes Center (https://valutazionecomparativa.it).
+tipo_accesso: generalizzato
+base_giuridica: "art. 5, comma 2, d.lgs. 33/2013"
+destinatari: "enti che dal 2024 hanno acquistato software, anche in cloud (dati dell'Osservatorio sulla spesa ICT e BDNCP di ANAC)"
+riferimento: "valutazione comparativa del software (art. 68 d.lgs. 82/2005, CAD)"
+periodo: "acquisizioni dal 2024"
+variabili_obbligatorie: [cig]
+documenti_richiesti:
+  - "la valutazione comparativa tecnica ed economica prevista dall'art. 68, commi 1 e 1-bis, del d.lgs. 82/2005 (CAD)"
+  - "il documento descrittivo delle esigenze e gli eventuali documenti sulla ricerca di soluzioni a riuso od open source (Linee guida AgID su acquisizione e riuso di software, determinazione n. 115/2019, cap. 2)"
+  - "l'atto che motiva la scelta ai sensi dell'art. 68, comma 1-ter, CAD, se diverso dalla decisione di contrarre"
+documenti_esclusi:
+  - "offerte tecniche o economiche degli operatori"
+  - "codice sorgente"
+  - "configurazioni"
+ripiego:
+  - motivo: non_detenuto
+    serve:
+      - "l'indicazione, per ciascun contratto, che il documento non è stato redatto in forma autonoma"
+      - "se l'acquisizione è avvenuta per adesione a una convenzione o a un accordo quadro, l'indicazione della convenzione o dell'accordo"
+  - motivo: interessi_economici
+    serve: ["la valutazione comparativa con le sole parti coperte da segreto tecnico o commerciale oscurate"]
+    rinuncia: ["offerte degli operatori", "listini"]
+  - motivo: sicurezza
+    serve: ["la valutazione comparativa con le parti tecniche sensibili oscurate"]
+    rinuncia: ["architetture", "configurazioni", "indirizzi"]
+  - motivo: dati_personali
+    serve: ["i documenti con i dati personali oscurati"]
+    rinuncia: ["nominativi e firme dei funzionari"]
+finalita: >-
+  la richiesta fa parte del progetto senza scopo di lucro «Valutazione Comparativa» di Hermes Center
+  (https://valutazionecomparativa.it), che raccoglie esempi di valutazioni comparative per offrire agli uffici modelli,
+  istruzioni e strumenti gratuiti in vista della pubblicazione obbligatoria prevista dal riordino del CAD
+fonte:
+  url: "https://valutazionecomparativa.it/campagna/modello-richiesta.html"
+  nota: "modello di richiesta 0.4 del 10/12/2026 con la decisione D-29 dell'11/12/2026 (fino a 10 CIG); proposta, in revisione legale"

@@ -1,0 +1,34 @@
+# Regola di selezione dei CIG per la campagna di accesso civico «valutazione comparativa» (#19, #21).
+# Decisione di Fabio dell'11/12/2026 (DECISIONI.md D-29): si scrive a TUTTI gli enti che dal 2024 a oggi hanno
+# acquistato software, anche in modalità cloud / SaaS, e si chiede la valutazione comparativa (art. 68 CAD) per al
+# massimo 10 CIG per ente. Supera la D-14 (2 CIG: uno Microsoft/Google/Amazon e uno gestionale).
+# Le voci segnate «proposta» sono scelte di attuazione da confermare da Fabio.
+formato: valutazionecomparativa.regola-cig/1
+versione: "0.1"
+data: 2026-12-11
+
+# Fonte: dati dell'Osservatorio sulla spesa ICT (mxmap-it/analisi-spesa-ict), letti e mai corretti qui (AGENTS.md § 5).
+osservatorio: /home/mxmap.it/analisi-spesa-ict
+ict: lavoro/imbuto/ict.csv            # CIG ICT dell'imbuto (classe, via, servizio, CPV, importo)
+anno_da: 2024                         # «dal 2024 a oggi»: anno di pubblicazione del CIG
+
+# Classi di acquisto di software, in ordine di priorità (la prima che corrisponde vince).
+# art. 68 c. 1 CAD: software sviluppato per la PA, riuso, software libero, software «fruibile in modalità cloud
+# computing», software proprietario con licenza d'uso, combinazioni.
+# servizio = colonna dell'imbuto per i CIG riconosciuti dal marchio o dal fornitore (via 3 e 5).
+classi:
+  - {codice: cloud, nome: "Software in cloud (SaaS e servizi cloud riconosciuti dal marchio)", servizio: [cloud], cpv: ["72416"], priorita: 1}
+  - {codice: licenza, nome: "Licenze e pacchetti software", servizio: [licenza, software-infrastruttura], cpv: ["48"], cpv_esclusi: ["4882"], priorita: 1}
+  - {codice: sviluppo, nome: "Sviluppo e realizzazione di software", cpv: ["7221", "7223", "72262", "72263", "72265"], priorita: 1}
+  - {codice: fornitura, nome: "Fornitura di software", cpv: ["72268"], priorita: 1}
+  - {codice: supporto, nome: "Servizi connessi al software (supporto, consulenza)", cpv: ["72260", "72261", "72264", "72266"], priorita: 2}
+  - {codice: manutenzione, nome: "Manutenzione e rinnovo del software", cpv: ["72267"], priorita: 2}
+
+# Esclusi: CIG «padre» di accordi quadro e convenzioni (strato S0): il contratto lo stipula l'ente aderente con un CIG
+# derivato, che è già nei dati con la sua classe. CIG cancellati in BDNCP.
+strati_esclusi: ["S0-padre-aq"]
+
+# Scelta dei CIG per ente (proposta): prima le classi di priorità 1 (acquisizioni), poi le altre; a parità
+# l'importo più alto. Una sola richiesta per ente, fino a max_cig CIG; gli altri CIG dell'ente si contano.
+max_cig_per_ente: 10
+importo_min: 0                        # proposta: nessuna soglia, «tutti gli enti che hanno comprato software»

@@ -58,11 +58,11 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 
 <div class="vc-fase" markdown="1">
 ## Fase 3 · Campagna di accesso civico e cruscotto
-<span class="vc-quando">febbraio – aprile 2027</span> · obiettivi 3, 4
+<span class="vc-quando">gennaio – aprile 2027</span> · obiettivi 3, 4
 
-- {:.da} Regola di selezione: **2 CIG per ente**, uno Microsoft/Google/Amazon e uno gestionale ([#19](https://github.com/hermescenter/valutazionecomparativa/issues/19)).
-- {:.corso} [Modello di richiesta](campagna/modello-richiesta.html) che spiega in modo collaborativo le novità del CAD, la giurisprudenza e gli scopi del progetto, nel testo e in allegato: bozza 0.2 pronta, revisione legale in corso ([#20](https://github.com/hermescenter/valutazionecomparativa/issues/20)).
-- {:.da} Campagna in Accesso Civico Online con prova a secco ([#21](https://github.com/hermescenter/valutazionecomparativa/issues/21)). **Gli invii partono solo dopo che il decreto di riordino del CAD è definitivo e pubblicato.**
+- {:.corso} Regola di selezione (decisione dell'11/12/2026): **tutti gli enti che dal 2024 hanno acquistato software**, anche in cloud o SaaS, con **al massimo 10 CIG per ente**, dai dati dell'Osservatorio sulla spesa ICT; prima estrazione fatta l'11/12/2026, scelte di dettaglio da confermare ([#19](https://github.com/hermescenter/valutazionecomparativa/issues/19)).
+- {:.corso} [Modello di richiesta](campagna/modello-richiesta.html) che spiega in modo collaborativo le novità del CAD, la giurisprudenza e gli scopi del progetto, nel testo e in allegato: bozza 0.5 dell'11/12/2026 (fino a 10 CIG), revisione legale in corso ([#20](https://github.com/hermescenter/valutazionecomparativa/issues/20)).
+- {:.corso} Campagna in Accesso Civico Online con prova a secco: categoria di richiesta e schema di estrazione pronti l'11/12/2026; partenza prevista a gennaio 2027 ([#21](https://github.com/hermescenter/valutazionecomparativa/issues/21)). **Gli invii partono solo dopo che il decreto di riordino del CAD è definitivo e pubblicato.**
 - {:.corso} [Cruscotto](cruscotto.html) di conformità: primo ciclo dal 10/12/2026 con analisi LLM requisito per requisito, revisione umana e segnalazione degli errori; poi: quanti enti pubblicano, con quale qualità, come cambia dopo la riforma ([#22](https://github.com/hermescenter/valutazionecomparativa/issues/22)).
 </div>
 

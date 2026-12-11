@@ -1,11 +1,11 @@
 ---
 title: Modello di richiesta di accesso civico
-description: "Bozza del testo della richiesta di accesso civico generalizzato per ottenere da ogni ente due documenti di valutazione comparativa del software (art. 68 CAD), in tono collaborativo, con le novità del CAD, la giurisprudenza sulla preferenza per il software libero e gli scopi del progetto, nel corpo e in allegato."
+description: "Bozza del testo della richiesta di accesso civico generalizzato per ottenere da ogni ente che dal 2024 ha acquistato software (anche in cloud) la valutazione comparativa (art. 68 CAD) per al massimo 10 contratti, in tono collaborativo, con le novità del CAD, la giurisprudenza sulla preferenza per il software libero e gli scopi del progetto, nel corpo e in allegato."
 ---
 
 # Modello di richiesta di accesso civico
 
-**Stato: bozza 0.4 del 10/12/2026, in attesa di revisione legale. Nessuna richiesta è stata inviata.**
+**Stato: bozza 0.5 dell'11/12/2026, in attesa di revisione legale. Nessuna richiesta è stata inviata.**
 
 **Quando si invia.** Solo **dopo che il decreto di riordino del CAD sarà definitivo e pubblicato** (oggi è lo schema Atto del Governo n. 476; decisione di Fabio del 10/12/2026). Prima dell'invio il paragrafo sulle novità del CAD va riscritto con gli estremi della Gazzetta Ufficiale e con il testo definitivo dell'art. 68.
 
@@ -13,24 +13,27 @@ L'invio passerà da [Accesso Civico Online](https://github.com/hermescenter/acce
 
 Il testo riusa la struttura e i segnaposti `{...}` del [modello generico di Accesso Civico Online](https://github.com/hermescenter/accessociviconline/blob/main/docs/legale/modello-richiesta.md) (versione 0.4 del 2/12/2026). Le fonti di ogni affermazione sono nella [tabella in fondo](#fonti) e in [Fonti e quadro normativo](../ricerca/fonti.html).
 
-## Le scelte di Fabio (10/12/2026)
+## Le scelte di Fabio (10 e 11/12/2026)
 
 | tema | scelta |
 |---|---|
-| oggetto | **solo per CIG**, **2 CIG per richiesta**, una richiesta per ente |
-| scelta dei CIG | **uno** con fornitore Microsoft, Google o Amazon; **uno** per un software gestionale (vedi [Selezione dei CIG](#selezione-dei-cig)) |
+| destinatari | **tutti gli enti che dal 2024 a oggi hanno acquistato software**, anche in modalità cloud / SaaS (11/12/2026, D-29) |
+| oggetto | **solo per CIG**, **al massimo 10 CIG per ente**, una richiesta per ente (11/12/2026, D-29; supera i 2 CIG della D-14) |
+| scelta dei CIG | dai dati dell'Osservatorio sulla spesa ICT (vedi [Selezione dei CIG](#selezione-dei-cig)) |
 | contenuti informativi | novità del CAD, orientamento giurisprudenziale sulla preferenza per il software libero, scopi del progetto: **sia nel corpo della richiesta** (in breve) **sia in un allegato** (per esteso) |
 | valutazione non redatta | si può chiedere all'ente di dirlo, **mai con tono inquisitorio**: sempre collaborativo e rivolto alla conformità futura |
 | tempi | invii **solo dopo** il decreto definitivo e approvato |
 
 ## Selezione dei CIG
 
-Per ogni ente si scelgono **al massimo 2 CIG**, dalla Banca dati nazionale dei contratti pubblici di ANAC (BDNCP) incrociata con i dati di spesa ICT dell'Osservatorio:
+Decisione di Fabio dell'11/12/2026 (D-29): si scrive a **tutti gli enti che dal 2024 a oggi hanno acquistato software**, anche in modalità cloud o SaaS, e per ciascuno si chiede la valutazione comparativa di **al massimo 10 CIG**. La regola è in [`strumenti/campagna_aco/regola.yaml`](https://github.com/hermescenter/valutazionecomparativa/blob/main/strumenti/campagna_aco/regola.yaml) e il programma che la applica è `strumenti/campagna_aco/seleziona_cig.py`.
 
-1. **CIG «grandi piattaforme»**: un acquisto di software o servizi cloud il cui fornitore (o produttore, se l'acquisto passa da un rivenditore) è **Microsoft, Google o Amazon** (es. licenze Microsoft 365, Google Workspace, servizi AWS o Azure).
-2. **CIG «gestionale»**: un acquisto di software gestionale (es. contabilità, protocollo e gestione documentale, tributi, anagrafe, personale, gestione delle pratiche).
+1. **Acquisti di software** dai CIG ICT dell'[Osservatorio sulla spesa ICT](https://analisi-spesa-ict.mxmap.it/) pubblicati dal 2024: licenze e pacchetti software (CPV 48, esclusi i server), sviluppo di software (CPV 7221, 7223, 72262, 72263, 72265), fornitura di software (72268), servizi cloud e SaaS (72416 e i contratti che l'Osservatorio riconosce dal marchio: Microsoft, Google, Amazon e altri), servizi connessi e manutenzione del software (72260, 72261, 72264, 72266, 72267). L'art. 68 c. 1 CAD comprende anche il «software fruibile in modalità cloud computing».
+2. **Esclusi** i CIG «padre» di accordi quadro e convenzioni (l'acquisto lo fa l'ente aderente con un CIG derivato) e i CIG cancellati nella Banca dati nazionale dei contratti pubblici (BDNCP) di ANAC.
+3. **Ente destinatario** con le stesse regole delle campagne dell'Osservatorio: IndicePA, enti fuori IndicePA, società in controllo pubblico, ambito soggettivo dell'accesso civico (art. 2-bis d.lgs. 33/2013); chi non rientra resta fuori con il motivo.
+4. **Fino a 10 CIG per ente** (proposta): prima le acquisizioni (licenze, sviluppo, fornitura, cloud), poi supporto e manutenzione; a parità l'importo più alto. Gli altri CIG dell'ente si contano ma non si chiedono.
 
-Criteri comuni: contratti degli ultimi 3 anni, con l'importo più alto per l'ente in quella categoria; se l'ente non ha CIG in una categoria, la richiesta contiene un solo CIG; se non ne ha in nessuna, l'ente non riceve la richiesta. La regola di classificazione (fornitore, produttore, categoria) e l'elenco dei CIG scelti si pubblicano insieme alla campagna. **[da fare: regola di classificazione, #3 e #4]**
+L'elenco degli enti e dei CIG scelti si pubblica insieme alla campagna. **[da decidere: manutenzione e rinnovi dentro o fuori; soglia minima di importo]**
 
 ## Parametri
 
@@ -39,8 +42,7 @@ Criteri comuni: contratti degli ultimi 3 anni, con l'importo più alto per l'ent
 | `{ente}`, `{ufficio}`, `{pec_destinatario}` | destinatario da IndicePA o ufficio indicato in Amministrazione trasparente | Comune di Esempio, URP |
 | `{richiedente}`, `{qualita}` | persona fisica che firma e suo ruolo | Mario Rossi, legale rappresentante dell'Associazione Hermes |
 | `{pec_ricezione}` | domicilio digitale per le risposte (come nel modello 0.4 di Accesso Civico Online) | risposte@pec.esempio.it |
-| `{cig_1}`, `{oggetto_1}` | CIG «grandi piattaforme» e oggetto del contratto come risulta nella BDNCP | B1234567AB, «Licenze Microsoft 365 per 3 anni» |
-| `{cig_2}`, `{oggetto_2}` | CIG «gestionale» e oggetto del contratto | B7654321CD, «Software di gestione del protocollo» |
+| `{contratti}` | da 1 a 10 CIG dell'ente, ciascuno con anno e oggetto come risulta nella BDNCP | B1234567AB (2025), «Licenze Microsoft 365 per 3 anni»; B7654321CD (2024), «Software di gestione del protocollo» |
 | `{codice_pratica}`, `{impronta}` | identificativo univoco e sha256 del testo | VC-2027-000123 |
 | `{gu_decreto}` | estremi del decreto di riordino del CAD in Gazzetta Ufficiale | d.lgs. … n. …, GU n. … del … |
 | `{luogo_data}`, `{firma}` | luogo, data e firma | Milano, … |
@@ -51,14 +53,13 @@ Criteri comuni: contratti degli ultimi 3 anni, con l'importo più alto per l'ent
 
 **A:** {ente} — {ufficio}
 **PEC:** {pec_destinatario}
-**Oggetto:** Istanza di accesso civico generalizzato (art. 5 c. 2 d.lgs. 33/2013) — valutazione comparativa del software (art. 68 d.lgs. 82/2005, CAD) per i CIG {cig_1} e {cig_2} — rif. {codice_pratica}
+**Oggetto:** Istanza di accesso civico generalizzato (art. 5 c. 2 d.lgs. 33/2013) — valutazione comparativa del software (art. 68 d.lgs. 82/2005, CAD) per i CIG indicati — rif. {codice_pratica}
 
 Il sottoscritto {richiedente}, {qualita}, **domicilio digitale per ogni comunicazione relativa alla presente istanza: {pec_ricezione}**, chiede ai sensi dell'art. 5 c. 2 del d.lgs. 33/2013 l'accesso ai seguenti documenti, già detenuti da codesta amministrazione.
 
-**1. Documenti richiesti.** Per ciascuna delle due acquisizioni:
+**1. Documenti richiesti.** Per ciascuna delle acquisizioni indicate (da 1 a 10):
 
-- CIG **{cig_1}** — {oggetto_1}
-- CIG **{cig_2}** — {oggetto_2}
+- CIG **{cig}** ({anno}) — {oggetto}  *(una riga per contratto)*
 
 1. la **valutazione comparativa tecnica ed economica** prevista dall'art. 68 c. 1 e 1-bis CAD;
 2. il **documento descrittivo delle esigenze** e gli eventuali documenti sulla ricerca di soluzioni a riuso od open source (Linee guida AgID su acquisizione e riuso di software, determinazione n. 115/2019, cap. 2);
@@ -66,7 +67,7 @@ Il sottoscritto {richiedente}, {qualita}, **domicilio digitale per ogni comunica
 
 Se un documento è già pubblicato, basta indicarne il link. Se l'acquisizione è avvenuta per adesione a una convenzione o a un accordo quadro, basta indicarlo.
 
-Sappiamo che la valutazione comparativa è un adempimento spesso nuovo per gli uffici e che le prassi sono molto diverse da ente a ente. **Se per una delle due acquisizioni il documento non è stato redatto in forma autonoma, saremo grati se vorrete semplicemente indicarlo nella risposta**: è un'informazione preziosa per capire quali strumenti servono alle amministrazioni in vista dei nuovi obblighi. La richiesta non comporta la formazione di documenti nuovi né elaborazioni di dati.
+Sappiamo che la valutazione comparativa è un adempimento spesso nuovo per gli uffici e che le prassi sono molto diverse da ente a ente. **Se per una delle acquisizioni il documento non è stato redatto in forma autonoma, saremo grati se vorrete semplicemente indicarlo nella risposta**: è un'informazione preziosa per capire quali strumenti servono alle amministrazioni in vista dei nuovi obblighi. La richiesta non comporta la formazione di documenti nuovi né elaborazioni di dati.
 
 **Non si chiedono** offerte tecniche o economiche degli operatori, codice sorgente, configurazioni o dati personali. Dove presenti, si accetta l'oscuramento.
 
@@ -130,21 +131,21 @@ Contatti: https://valutazionecomparativa.it · canale della comunità indicato s
 
 **Come il testo lo mitiga.**
 
-1. **Oggetto chiuso: 2 CIG.** Ogni richiesta individua due contratti precisi, con il loro oggetto: nessuna ricerca o elaborazione per l'ufficio, nessun rischio di richiesta esplorativa.
+1. **Oggetto chiuso: fino a 10 CIG.** Ogni richiesta individua contratti precisi, con anno e oggetto: nessuna ricerca o elaborazione per l'ufficio, nessun rischio di richiesta esplorativa.
 2. **Oggetto separato e in testa.** I documenti richiesti sono nel § 1, numerati, con nomi presi dalla norma e dalle Linee guida AgID. Il § 3 è dichiarato «informazioni per l'ufficio» che «non modificano l'oggetto»; il dettaglio sta nell'allegato, che non contiene richieste.
 3. **Tono collaborativo.** La mancata redazione si chiede come informazione utile, riconoscendo che l'adempimento è spesso nuovo e guardando alla conformità futura; nessun giudizio, nessuna minaccia di segnalazione.
 4. **Dialogo e ripiego.** Disponibilità a chiarire o ridefinire l'oggetto (Circolare FOIA 2/2017, § 3.1 e § 7 lett. d); richiesta di accesso parziale.
 5. **Motivazione utile, non necessaria.** Il § 3 e l'allegato aiutano l'ufficio a valutare la rilevanza dell'interesse conoscitivo (Circolare FOIA 2/2017, § 7 lett. d) e a capire che cosa cambierà con la riforma.
 6. **Tempi.** Si invia solo con il decreto definitivo: si citano norme in vigore, non uno schema.
-7. **Carico per ente.** Ogni ente riceve una sola richiesta con 2 CIG; i limiti di frequenza e la distribuzione nel tempo sono quelli di Accesso Civico Online ([analisi legale](https://github.com/hermescenter/accessociviconline/blob/main/docs/legale/analisi.md), § 3).
+7. **Carico per ente.** Ogni ente riceve una sola richiesta con al massimo 10 CIG; i limiti di frequenza e la distribuzione nel tempo sono quelli di Accesso Civico Online ([analisi legale](https://github.com/hermescenter/accessociviconline/blob/main/docs/legale/analisi.md), § 3).
 
 ### Domande aperte per la revisione legale
 
 1. **Contenuti informativi nel corpo e in allegato** (scelta di Fabio): la forma breve nel § 3 e la nota allegata sono adeguate? Il tono dell'allegato può sembrare promozionale?
 2. **Valutazione non redatta.** La formula collaborativa («saremo grati se vorrete indicarlo») è corretta, senza che sembri la richiesta di una dichiarazione nuova? Che valore ha una risposta di questo tipo se la usiamo nel cruscotto di conformità?
-3. **Selezione dei CIG per fornitore.** Scegliere un CIG con fornitore Microsoft, Google o Amazon può essere letto come un giudizio sui fornitori? Conviene non nominarli nella richiesta (oggi non sono nominati: compare solo l'oggetto del contratto)?
+3. **Selezione dei CIG.** Con la D-29 i CIG non si scelgono più per fornitore (Microsoft, Google, Amazon) ma fra tutti gli acquisti di software dell'ente: resta corretto chiedere la valutazione comparativa anche per manutenzioni e rinnovi, o per acquisti piccoli, per cui le Linee guida AgID prevedono un percorso semplificato (A-10)?
 4. **Citazione di Cons. Stato 4857/2025.** La sentenza riguarda un accesso difensivo al codice sorgente di una piattaforma di gara; il passaggio sugli artt. 68-69 CAD è nella motivazione. Va bene citarla così? La stessa sentenza legge nell'art. 30 d.lgs. 36/2023 una «chiara preferenza per gli algoritmi open source», mentre il testo dell'art. 30 c. 2 parla di «disponibilità del codice sorgente»: per questo non usiamo quella frase.
-5. **Campagna su molti enti.** L'Ad. plen. 10/2020 (§ 36.6) parla di richieste massive plurime da richiedenti riconducibili allo stesso centro di interessi. Si applica a richieste uguali inviate a enti **diversi**, una per ente con 2 CIG? (Stessa domanda dell'analisi di Accesso Civico Online, § 3.)
+5. **Campagna su molti enti.** L'Ad. plen. 10/2020 (§ 36.6) parla di richieste massive plurime da richiedenti riconducibili allo stesso centro di interessi. Si applica a richieste uguali inviate a enti **diversi**, una per ente con fino a 10 CIG? Con 10 CIG e 3 documenti per CIG la richiesta resta proporzionata (Circolare FOIA 2/2017, § 7 lett. d)? (Stessa domanda dell'analisi di Accesso Civico Online, § 3.)
 6. **Pubblicazione.** La frase sulla pubblicazione dei documenti ricevuti, con oscuramento dei dati personali, è sufficiente come informativa all'ente?
 7. **Firmatario.** Associazione Hermes nella persona del legale rappresentante: servono altri dati (codice fiscale dell'associazione, sede) o un atto che provi la rappresentanza?
 
@@ -181,6 +182,7 @@ Data di consultazione di tutte le fonti: **10/12/2026**.
 
 | versione | data | cambiamento |
 |---|---|---|
+| 0.5 | 11/12/2026 | decisione di Fabio D-29: tutti gli enti che dal 2024 hanno acquistato software (anche cloud / SaaS), fino a 10 CIG per ente; nuova [selezione dei CIG](#selezione-dei-cig) dai dati dell'Osservatorio; categoria e schema di estrazione per Accesso Civico Online in `strumenti/campagna_aco/` |
 | 0.1 | 10/12/2026 | prima bozza: testo con varianti A (CIG) e B (periodo), tre paragrafi informativi (decisione di Fabio del 10/12/2026), «Perché questa forma», domande per la revisione legale, fonti |
 | 0.4 | 10/12/2026 | allegato semplificato: giurisprudenza solo su CAD, accesso civico e contratti pubblici (decisione di Fabio) |
 | 0.3 | 10/12/2026 | allegato: paragrafo sulla trasparenza del software (tolto nella 0.4) |

@@ -1,0 +1,129 @@
+# Schema di estrazione delle risposte (aco.schema-estrazione/1, spec 20 di Accesso Civico Online) per la campagna
+# «valutazione comparativa» (#21, #2). Domande della richiesta -> campi -> base dati del progetto (dati/, #2).
+# PROPOSTA dell'11/12/2026: nessuna risposta reale. L'analisi di qualità di ogni valutazione ricevuta la fa poi lo
+# skill di analisi del progetto (skill/, requisiti 0.3), come per i documenti trovati dal crawler.
+formato: aco.schema-estrazione/1
+codice: valutazione-comparativa
+nome: Valutazione comparativa del software (art. 68 CAD)
+descrizione: Per ogni CIG, se la valutazione comparativa esiste, è pubblicata, non è stata redatta o è negata, e che cosa confronta.
+applica_a:
+  campagne: [vc-*]
+  categorie: [valutazione-comparativa-art68]
+soglia_confidenza: 0.8
+consumatore:
+  nome: valutazionecomparativa
+  url: https://valutazionecomparativa.it/base-dati.html
+  versione_mappa: '0.1'
+  webhook: [estrazione.completata]
+domande:
+- codice: V1
+  testo: Per ciascun CIG la valutazione comparativa è stata redatta, è già pubblicata, non è stata redatta o è negata?
+  voci_richieste: [1]
+  campi: [cig, esito_valutazione, link_pubblicazione, convenzione]
+- codice: V2
+  testo: Quali soluzioni ha confrontato e con quali criteri?
+  voci_richieste: [1, 2]
+  campi: [soluzioni_confrontate, criteri, catalogo_developers_italia, data_documento]
+- codice: V3
+  testo: Quale soluzione è stata scelta e con quale motivazione?
+  voci_richieste: [1, 3]
+  campi: [soluzione_scelta, motivazione_1ter]
+campi:
+- nome: cig
+  descrizione: CIG del contratto a cui si riferisce il documento o la dichiarazione dell'ente.
+  tipo: cig
+  ripetibile: true
+  obbligatorio: true
+  consumatore: {campo: procedura.cig, asse: contratto}
+- nome: esito_valutazione
+  descrizione: 'Per il CIG: inviata (l''ente manda la valutazione), pubblicata (indica il link), non_redatta (l''ente dice
+    che non è stata redatta in forma autonoma), adesione_convenzione (acquisto per adesione a convenzione o accordo quadro),
+    negata (diniego o differimento), non_risponde_sul_cig (la risposta non dice nulla su quel CIG).'
+  tipo: enum
+  valori: [inviata, pubblicata, non_redatta, adesione_convenzione, negata, non_risponde_sul_cig]
+  sinonimi: {non disponibile: non_redatta, non presente agli atti: non_redatta, convenzione consip: adesione_convenzione}
+  ripetibile: true
+  obbligatorio: true
+  consumatore: {campo: valutazione.esito_foia, asse: conformita}
+- nome: link_pubblicazione
+  descrizione: Indirizzo web dove l'ente dice di aver pubblicato la valutazione comparativa.
+  tipo: testo
+  ripetibile: true
+  validazione: {regex: '^https?://', lunghezza_max: 500}
+  consumatore: {campo: fonte.url, asse: canale}
+- nome: convenzione
+  descrizione: Convenzione o accordo quadro a cui l'ente dice di aver aderito (es. «Consip SPC Cloud lotto 1»).
+  tipo: testo
+  ripetibile: true
+  validazione: {lunghezza_max: 200}
+- nome: soluzioni_confrontate
+  descrizione: 'Tipi di soluzione confrontati nel documento (art. 68 c. 1 CAD): sviluppo_pa, riuso, open_source, cloud,
+    proprietario, combinazione.'
+  tipo: enum
+  valori: [sviluppo_pa, riuso, open_source, cloud, proprietario, combinazione]
+  sinonimi: {software libero: open_source, codice aperto: open_source, saas: cloud, licenza d'uso: proprietario}
+  ripetibile: true
+  consumatore: {campo: valutazione.soluzioni_confrontate, asse: metodo}
+- nome: criteri
+  descrizione: Criteri usati nel confronto (costo complessivo, interoperabilità, sicurezza, protezione dei dati, livelli
+    di servizio, altro), uno per riga, come scritti nel documento.
+  tipo: testo
+  ripetibile: true
+  validazione: {lunghezza_max: 200}
+  consumatore: {campo: valutazione.criteri, asse: metodo}
+- nome: catalogo_developers_italia
+  descrizione: Il documento dice di aver cercato soluzioni nel catalogo del software a riuso di Developers Italia?
+  tipo: booleano
+  consumatore: {campo: valutazione.catalogo_consultato, asse: metodo}
+- {nome: data_documento, descrizione: Data del documento di valutazione comparativa., tipo: data, citazione: facoltativa}
+- nome: soluzione_scelta
+  descrizione: Soluzione scelta, come scritta nel documento (prodotto o servizio).
+  tipo: testo
+  validazione: {lunghezza_max: 200}
+  consumatore: {campo: valutazione.soluzione_scelta, asse: esito}
+- nome: motivazione_1ter
+  descrizione: Se si acquista software proprietario, il documento motiva l'impossibilità di riuso o open source (art. 68 c. 1-ter)?
+  tipo: booleano
+  consumatore: {campo: valutazione.motivazione_1ter, asse: conformita}
+kpi:
+- codice: tasso_risposta_30g
+  nome: Risposte entro 30 giorni
+  misura: quota
+  su: pratiche
+  filtro: {inviata: true}
+  numeratore:
+    giorni_prima_risposta: {<=: 30}
+  per: [campagna, categoria_ente]
+  unita: '%'
+- codice: quota_dinieghi_per_motivo
+  nome: Dinieghi per motivo
+  misura: quota
+  su: pratiche
+  filtro: {risposto: true}
+  numeratore: {diniego: true}
+  per: [campagna, motivi_diniego]
+  unita: '%'
+- codice: documenti_ottenuti_su_richiesti
+  nome: Documenti ottenuti / richiesti
+  misura: rapporto
+  su: pratiche
+  valore: documenti_ottenuti
+  divisore: documenti_richiesti
+  filtro: {inviata: true}
+  per: [campagna, categoria_ente]
+  unita: rapporto
+- codice: campi_sopra_soglia
+  nome: Campi estratti con confidenza sopra soglia
+  misura: quota
+  su: valori
+  numeratore: {sopra_soglia: true}
+  per: [campagna, campo]
+  unita: '%'
+- codice: quota_cig_per_esito
+  nome: CIG per esito (valutazione inviata, pubblicata, non redatta, negata)
+  misura: conteggio
+  per: [campagna, esito_valutazione]
+  unita: CIG
+  calcolato_da: consumatore
+  descrizione: calcolato dal progetto valutazionecomparativa sui valori di esito_valutazione
+fonte: {url: 'https://github.com/hermescenter/valutazionecomparativa/blob/main/strumenti/campagna_aco/estrazione.yaml', nota: 'proposta dell''11/12/2026 (#21); nessuna risposta reale'}
