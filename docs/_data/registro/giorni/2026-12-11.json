@@ -2,7 +2,7 @@
  "data": "2026-12-11",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "9bccda366a5fae1c"
+  "vc": "8c25a42498c8eb8f"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Crawler 0.2: raccolti anche gli atti obbligatori esclusi da robots.txt, scaricati tutti i 120 semi",
-    "en": "Crawler 0.2: mandatory documents excluded by robots.txt are now collected, all 120 seeds downloaded"
+    "it": "Crawler 0.2: scaricati tutti i 120 semi, anche gli atti esclusi da robots.txt",
+    "en": "Crawler 0.2: all 120 seeds downloaded, including documents excluded by robots.txt"
    },
    "sintesi": {
-    "it": "Il crawler ora scarica anche gli atti di pubblicazione obbligatoria esclusi da robots.txt e registra il divieto, con riferimento all'art. 9 del d.lgs. 33/2013 (decisione D-26). Ha così raccolto 51 documenti di CSI Piemonte, da cui sono nate 13 nuove schede di analisi LLM. Una seconda prova con Chrome e connessione residenziale (D-27) ha scaricato tutti i 120 semi; è stata pubblicata anche una pagina sugli skill per LLM.",
-    "en": "The crawler now also downloads mandatory-publication documents excluded by robots.txt and records the restriction, with reference to art. 9 of Legislative Decree 33/2013 (decision D-26). This collected 51 documents from CSI Piemonte, which produced 13 new LLM analysis records. A second test with Chrome and a residential connection (D-27) downloaded all 120 seeds; a page on the LLM skills was also published."
+    "it": "Il crawler ora scarica anche gli atti a pubblicazione obbligatoria che i siti escludono tramite robots.txt e registra l'esclusione, in linea con l'art. 9 del d.lgs. 33/2013; così sono stati raccolti 51 documenti di CSI Piemonte. Una seconda prova, con il browser Chrome e una connessione residenziale, ha scaricato tutti i 120 siti di partenza (semi).",
+    "en": "The crawler now also downloads mandatory-publication documents that websites exclude via robots.txt, and records the exclusion, in line with art. 9 of Legislative Decree 33/2013; 51 CSI Piemonte documents were collected this way. A second test, using the Chrome browser and a residential connection, downloaded all 120 starting sites (seeds)."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@12464655ba",
@@ -30,7 +30,7 @@
    ],
    "link": [
     "https://valutazionecomparativa.it/crawler.html",
-    "https://valutazionecomparativa.it/skill.html"
+    "https://valutazionecomparativa.it/base-dati.html"
    ]
   },
   {
@@ -43,8 +43,8 @@
     "en": "LLM analysis of 49 more documents: the dashboard reaches 114 records"
    },
    "sintesi": {
-    "it": "Sono stati analizzati con il modello altri 49 documenti di CSI Piemonte, Università dell'Insubria e Regione Marche. Il cruscotto, dove le analisi automatiche passano poi alla revisione umana, conta ora 114 schede.",
-    "en": "A further 49 documents from CSI Piemonte, the University of Insubria and the Marche Region were analysed with the model. The dashboard, where automated analyses then go through human review, now contains 114 records."
+    "it": "Sono stati analizzati con il modello altri 49 documenti di CSI Piemonte, Università dell'Insubria e Regione Marche, che si aggiungono alle 13 nuove schede prodotte in mattinata. Il cruscotto, dove le analisi automatiche passano poi alla revisione umana, conta ora 114 schede.",
+    "en": "Another 49 documents from CSI Piemonte, the University of Insubria and the Marche Region were analysed with the model, adding to the 13 new records produced in the morning. The dashboard, where automated analyses then go to human review, now holds 114 records."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@1f168cf3c7"
@@ -54,8 +54,7 @@
     "hermescenter/valutazionecomparativa#26"
    ],
    "link": [
-    "https://valutazionecomparativa.it/cruscotto.html",
-    "https://valutazionecomparativa.it/base-dati.html"
+    "https://valutazionecomparativa.it/cruscotto.html"
    ]
   },
   {
@@ -64,17 +63,49 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Campagna FOIA estesa a tutti gli enti che acquistano software dal 2024, fino a 10 CIG ciascuno",
-    "en": "FOIA campaign extended to all bodies buying software since 2024, up to 10 CIGs each"
+    "it": "Requisiti e skill 0.4: valutazione più sobria, rianalisi delle schede avviata",
+    "en": "Requirements and skills 0.4: a more restrained assessment, re-analysis of records started"
    },
    "sintesi": {
-    "it": "Con una decisione di Fabio (D-29), che supera il limite precedente di 2 CIG per ente, la campagna di accesso civico coinvolgerà tutti gli enti che dal 2024 hanno acquistato software, con fino a 10 CIG per ente selezionati dai dati dell'Osservatorio ICT e della BDNCP. La prima estrazione conta 11.742 enti e 44.830 CIG; una prova a secco completa su Accesso Civico Online è stata accettata per intero, senza alcun invio. La partenza è prevista a gennaio 2027 e alcuni dettagli della selezione e delle richieste restano in discussione (A-13, A-14).",
-    "en": "Following a decision by Fabio (D-29), which supersedes the previous limit of 2 CIGs per body, the civic access campaign will cover all bodies that have bought software since 2024, with up to 10 CIGs per body selected from ICT Observatory and BDNCP data. The first extraction counts 11,742 bodies and 44,830 CIGs; a full dry run on Accesso Civico Online was accepted in its entirety, with nothing sent. Launch is planned for January 2027, and some details of the selection and of the requests are still under discussion (A-13, A-14)."
+    "it": "Con la versione 0.4 dei requisiti e degli skill per LLM il criterio della sovranità digitale è stato tolto da tutto il progetto e la valutazione è stata resa più sobria; è stata pubblicata anche una pagina dedicata agli skill. La rianalisi delle schede con i nuovi criteri è partita ma è parziale: 18 schede su 114, interrotta per limiti di memoria del server.",
+    "en": "With version 0.4 of the requirements and LLM skills, the digital sovereignty criterion was removed from the whole project and the assessment was made more restrained; a page dedicated to the skills was also published. Re-analysis of the records under the new criteria has started but is partial: 18 records out of 114, stopped due to server memory limits."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@71fdc3b435"
+    "hermescenter/valutazionecomparativa@7b95899142",
+    "hermescenter/valutazionecomparativa@2998b19b19",
+    "hermescenter/valutazionecomparativa@4dbb59a254"
    ],
-   "n_commit": 1,
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/valutazionecomparativa#15",
+    "hermescenter/valutazionecomparativa#22",
+    "hermescenter/valutazionecomparativa#25",
+    "hermescenter/valutazionecomparativa#26"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/requisiti.html",
+    "https://valutazionecomparativa.it/skill.html",
+    "https://valutazionecomparativa.it/cruscotto.html"
+   ]
+  },
+  {
+   "id": "2026-12-11-vc-4",
+   "contesto": "vc",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Campagna FOIA: fino a 10 CIG per ogni ente che dal 2024 ha acquistato software",
+    "en": "FOIA campaign: up to 10 CIGs for every body that has bought software since 2024"
+   },
+   "sintesi": {
+    "it": "Per decisione di Fabio, la campagna di accesso civico riguarderà tutti gli enti che dal 2024 hanno acquistato software, con fino a 10 CIG per ente (prima erano 2): uno Microsoft, uno Google, uno per ciascun gestionale principale della PA e gli altri per importo. Il software in cloud (SaaS) conta come software, mentre server, storage e hosting no (1.401 CIG esclusi); l'estrazione attuale conta 11.713 enti e 44.594 CIG. Una prova a secco su Accesso Civico Online è stata accettata per intero, senza alcun invio: la partenza è prevista a gennaio 2027.",
+    "en": "By Fabio's decision, the civic access campaign will cover every body that has bought software since 2024, with up to 10 CIGs per body (previously 2): one Microsoft, one Google, one for each main PA management software and the rest by amount. Cloud software (SaaS) counts as software, while servers, storage and hosting do not (1,401 CIGs excluded); the current extraction covers 11,713 bodies and 44,594 CIGs. A dry run on Accesso Civico Online was fully accepted, with nothing sent: launch is planned for January 2027."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@71fdc3b435",
+    "hermescenter/valutazionecomparativa@534ec7047e"
+   ],
+   "n_commit": 2,
    "issue": [
     "hermescenter/valutazionecomparativa#19",
     "hermescenter/valutazionecomparativa#21"
@@ -84,17 +115,17 @@
    ]
   },
   {
-   "id": "2026-12-11-vc-4",
+   "id": "2026-12-11-vc-5",
    "contesto": "vc",
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
     "it": "Nasce il Registro attività, con aggiornamenti anche nel gruppo Telegram",
-    "en": "Activity Log launched, with updates also posted in the Telegram group"
+    "en": "The Activity log is launched, with updates also in the Telegram group"
    },
    "sintesi": {
-    "it": "Il sito pubblica ora un Registro attività del progetto, e un bot ne riporta gli aggiornamenti nel gruppo Telegram, nello stesso formato usato dall'Osservatorio (D-28). È stato inoltre corretto un errore che, in assenza del primo riepilogo settimanale (atteso lunedì), bloccava l'aggiornamento del sito.",
-    "en": "The website now publishes a project Activity Log, and a bot posts its updates in the Telegram group, in the same format used by the Observatory (D-28). A bug was also fixed that, in the absence of the first weekly summary (due on Monday), was preventing the website from updating."
+    "it": "Il sito ha ora un Registro attività che racconta giorno per giorno l'avanzamento del progetto, con aggiornamenti inviati anche da un bot nel gruppo Telegram, nello stesso formato dell'Osservatorio. Un problema che per alcune ore ha bloccato l'aggiornamento del sito, in assenza del primo riepilogo settimanale atteso lunedì, è stato corretto.",
+    "en": "The site now has an Activity log that reports the project's progress day by day, with updates also posted by a bot in the Telegram group, in the same format as the Observatory. An issue that blocked site updates for a few hours, because the first weekly summary, due on Monday, did not yet exist, has been fixed."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@02605c6bf2",
