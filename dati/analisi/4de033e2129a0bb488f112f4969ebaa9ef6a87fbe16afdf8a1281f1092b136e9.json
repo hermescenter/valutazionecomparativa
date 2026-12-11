@@ -1,0 +1,285 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "PROVVEDIMENTO DI ADESIONE ALLA CONVENZIONE CONSIP “MICROSOFT",
+   "nota": "Ente, organo deliberante, data, oggetto, codici RdA e CUI e i ruoli dei firmatari sono indicati. Il CIG manca. Requisito del progetto."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Desktop) e per i prodotti relativi all’Enterprise dashboarding è stata effettuata una",
+   "nota": "Le motivazioni sono del caso: dipendenze applicative, tempi di migrazione, funzioni BI. Però nel testo nessuna alternativa è nominata né confrontata. Il confronto è rinviato al Business Case dell'Allegato A, che è omesso."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice dove sarà pubblicato. Requisito del progetto."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "sottoscrizioni in continuità per complessivi 1100 utenti afferenti in parte",
+   "nota": "Fabbisogno, contesti d'uso, quantità, scadenza del contratto precedente e budget sono descritti in modo dettagliato. Manca però la distinzione fra requisiti indispensabili e requisiti desiderabili."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "che sono progettati esclusivamente per tecnologia Microsoft",
+   "nota": "Le esigenze sono formulate come licenze Microsoft. Per il Datacenter il vincolo è spiegato con le dipendenze di applicativi di terzi. Per la suite di produttività e per la BI il prodotto viene prima delle funzioni. Requisito del progetto."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "stimato in 18-20 per consentire sia di svolgere l’eventuale percorso di",
+   "nota": "Continuità, competenze acquisite e abitudini degli utenti pesano molto nella scelta. Il costo del cambio è indicato solo in mesi, senza importi e senza un confronto fra le soluzioni. Requisito del progetto."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "si rileva la mancanza di software disponibile a riuso",
+   "nota": "La ricerca a riuso è solo affermata: mancano Developers Italia, data, parole chiave e risultati."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "a cui si affiancano 13 soluzione basate su una soluzione open source.",
+   "nota": "La soluzione open source di dashboarding non è nominata e non è valutata con i parametri delle LG Fase 2.2: conformità, manutentore, vitalità, PA che la usano."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "immaturità se paragonate alle principali piattaforme commerciali che hanno invece",
+   "nota": "L'open source viene scartato per intere categorie (office, sistemi operativi e DBMS, BI) senza nominare le soluzioni. Requisito del progetto."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "panorama di software open source (incompatibile con la necessità da parte degli",
+   "nota": "La ricerca open source è affermata, ma non è documentata: mancano catalogo, data, parole chiave e risultati."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il catalogo europeo EU OSS non è citato. Requisito del progetto."
+  },
+  {
+   "id": "D4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La soluzione open source di dashboarding non è nominata e la sua licenza non è verificata."
+  },
+  {
+   "id": "D6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Le competenze necessarie sono indicate come ostacolo, ma il documento non considera l'erogazione come servizio o da un fornitore, nonostante il ruolo di Cloud Service Provider dell'ente. Requisito del progetto."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la scelta di prodotti Microsoft per il Datacenter del CSI-Piemonte non trova",
+   "nota": "Per il Datacenter il motivo è concreto: gli applicativi di terzi richiedono Windows e SQL Server. Per office e BI i motivi sono generici (immaturità, continuità, competenze) e nessun candidato è nominato."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sviluppate dal CSI (trattandosi di software di sistema operativo o di DBMS –",
+   "nota": "Lo sviluppo ex novo è escluso con una ragione solo per il Datacenter; per la BI c'è una frase generica e per la suite office nulla."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Il presente approvvigionamento risulta conforme alle disposizioni ISO 27001:2013.",
+   "nota": "Sulla sicurezza c'è solo una dichiarazione e sulla protezione dei dati solo la descrizione del trattamento. Non sono trattate interoperabilità, accessibilità ed esportazione gratuita dei dati in formato aperto. Il giudizio fra 0 e 1 è al limite."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "anche dall’analisi riportata nel Business Case allegato, sia antieconomico sia al",
+   "nota": "Antieconomicità e integrazione sono affermate. Formati aperti, interoperabilità, protezione dei dati e livelli di servizio non sono confrontati fra le soluzioni."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Tale importo è stato determinato tenendo conto dei prezzi di listino della",
+   "nota": "I costi, con voci e storico, ci sono solo per la soluzione Microsoft. Mancano il TCO delle alternative con lo stesso perimetro e il confronto fra installazione propria e cloud."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "approvvigionamento sia per gestire un complesso change in termini di migrazione",
+   "nota": "La migrazione è citata con un tempo di 18-20 mesi, ma il costo di uscita non è stimato."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2022, prima dell'applicazione del Regolamento ACN (1/8/2024)."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "In virtù di quanto sopra esposto e delle ragioni tecnico economiche enunciate, si",
+   "nota": "La decisione richiama ragioni tecnico-economiche, ma nel testo non c'è un confronto da cui discenda. Requisito del progetto."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sviluppa né si modifica software."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "comporta di proseguire nella continua analisi e verifica di condizioni abilitanti per",
+   "nota": "Il documento prevede un'analisi continua, ma senza una scadenza né un evento preciso per rifare la valutazione. Requisito del progetto."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è indicato dove sono trattati i dati dei servizi cloud."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "L'esposizione del fornitore a leggi extra-UE non è trattata."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La gestione delle chiavi non è indicata."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Codice aperto, audit e standard aperti non sono trattati."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La dipendenza critica da un fornitore extra-UE non è analizzata."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La continuità in caso di ritiro del prodotto non è trattata."
+  }
+ ],
+ "bloccanti_mancanti": [],
+ "indice_qualita": 0.3,
+ "esito": "parzialmente_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I1",
+  "I2",
+  "I3",
+  "I4",
+  "I5",
+  "I9"
+ ],
+ "confidenza": "bassa",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "testo_incompleto_o_ocr",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "La nota allegata alla delibera (Allegato 1) descrive con cura il fabbisogno e i costi e spiega con fatti concreti il vincolo Microsoft nel Datacenter: gli applicativi di terzi richiedono Windows e SQL Server. Per la suite di produttività e per la BI, invece, riuso e open source sono scartati per categoria: nessuna soluzione è nominata e la ricerca nei cataloghi non è documentata. Il TCO c'è solo per Microsoft e il costo di uscita non è stimato. Dei requisiti di ammissione del proprietario c'è poco più della dichiarazione ISO 27001. Il confronto è rinviato al Business Case «Suite Office 365» (Allegato A), che è omesso; nel testo mancano anche l'Allegato B e le tabelle 1-2. Esito parzialmente conforme, indice 0,30, confidenza bassa.",
+ "miglioramenti": [
+  "C2/D1: documentare la ricerca su Developers Italia (e su EU OSS Catalogue, D3) con data, parole chiave e risultati con link, per la suite di produttività e per la BI.",
+  "C4/E1: nominare le soluzioni open source esaminate (per office, collaborazione e BI) e indicare per ciascuna il requisito indispensabile non coperto e il costo dell'adattamento.",
+  "E3: verificare e documentare per Microsoft 365 e Power BI i 5 requisiti di ammissione (LG Fase 3.1), in particolare l'esportazione gratuita e completa dei dati in formato aperto.",
+  "F2/F3: confrontare il TCO triennale delle alternative con lo stesso perimetro e stimare in euro il costo di uscita da Microsoft, invece della sola durata di 18-20 mesi.",
+  "A3: pubblicare il Business Case dell'Allegato A, eventualmente con omissis mirati, perché è il luogo in cui si dichiara svolto il confronto."
+ ],
+ "_meta": {
+  "sha256": "4de033e2129a0bb488f112f4969ebaa9ef6a87fbe16afdf8a1281f1092b136e9",
+  "url": "https://trasparenza.csi.it/media/4821/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T12:38:51+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.3681902
+ },
+ "_calcolato": {
+  "esito": "parzialmente_conforme",
+  "indice_qualita": 0.3,
+  "bloccanti_mancanti": [],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

@@ -1,0 +1,283 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "affidamento_in_house",
+ "categoria_scelta": "proprietario",
+ "percorso": "semplificato",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "OGGETTO: Affidamento in house providing al Consorzio CINECA",
+   "nota": "Indica organo, numero e data della delibera, oggetto, importo, UOR e il RUP con il suo ruolo. Manca il CIG; anche il nome dell'Ateneo nel testo andrebbe esplicitato (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "è stata individuata una soluzione Open Source accreditata AgID",
+   "nota": "C'è una motivazione legata al caso: un candidato open source e uno a riuso, scartati per oneri di integrazione e competenze. Le alternative però non sono nominate e il confronto non è verificabile; si rinvia alla relazione istruttoria per i dettagli."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "sul profilo del committente nella sezione",
+   "nota": "Prevede la pubblicazione in Amministrazione trasparente. Non è chiaro se sarà pubblicata anche la relazione istruttoria del RUP che contiene la valutazione."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "definire gli indicatori, determinarne la baseline e associar",
+   "nota": "Il fabbisogno funzionale (pianificazione strategica e ciclo della performance) è descritto bene, con budget e durata. I requisiti indispensabili non sono distinti da quelli desiderabili."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "individuare le azioni strategiche e riportarle nel",
+   "nota": "Le esigenze della premessa sono funzionali. Il prodotto compare come continuazione del modulo già attivato (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "ma che comporterebbe oneri di integrazione con le altre",
+   "nota": "La continuità (integrazione già fatta, modulo attivo dal 1/11/2022) è il motivo principale. I costi di sostituzione sono elencati per voci ma non stimati. Per migliorare: dare una cifra a migrazione e formazione per ogni soluzione (requisito del progetto)."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "nel catalogo dei software a Riuso, sono stati rilevati 13 risultati e",
+   "nota": "La ricerca su Developers Italia è dichiarata, con il numero di risultati. Mancano data, parole chiave e link ai risultati. Il dettaglio è rinviato alla relazione istruttoria, che non è nel testo."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "solo uno risulta parzialmente pertinente all’ambito",
+   "nota": "I candidati non sono nominati e non sono valutati con i parametri delle LG (Fasi 2.2 e 2.5): conformità, manutentore, PA che lo usano, vitalità."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "ma non è considerato adeguato al contesto tec",
+   "nota": "I motivi degli scarti sono specifici (integrazione, competenze), ma le soluzioni non sono nominate e i costi di adattamento non sono quantificati (requisito del progetto)."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "tore di ricerca di Developers Italia per accertare l’eventuale possibilità",
+   "nota": "La ricerca open source su Developers Italia è dichiarata, ma non documentata: mancano data, parole chiave, nome e link della soluzione trovata."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Percorso semplificato: rinnovo del modulo già in uso senza cambio di prodotto."
+  },
+  {
+   "id": "D4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Per il candidato open source individuato non si verifica la licenza (approvata OSI) né la sua compatibilità con l'uso previsto."
+  },
+  {
+   "id": "D6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La mancanza di competenze serve a scartare il candidato a riuso, ma non si considera l'erogazione come servizio da parte di un fornitore (requisito del progetto)."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "che al momento non si ritiene di poter soste-",
+   "nota": "Il documento stesso riconosce che l'open source ha funzionalità adeguate. Lo scarto si basa su oneri di integrazione e competenze non quantificati, cioè su motivi di continuità, non su requisiti indispensabili non coperti."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "per potere affrontare singolarmente lo sviluppo e il mantenimento di",
+   "nota": "Spiega in modo sintetico perché lo sviluppo in proprio non è proporzionato. Per il percorso semplificato è sufficiente."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sibile un’integrazione con procedure esterne nonché una più efficace",
+   "nota": "Sono dichiarati alcuni requisiti: qualifica CSP per la sicurezza, nomina a responsabile del trattamento per i dati, interfacce future. Manca l'accessibilità. L'esportazione gratuita e completa dei dati in formato aperto non è garantita: è indicata solo come evoluzione futura."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la soluzione proposta è da considerarsi congrua dal punto di vista eco-",
+   "nota": "Alcuni criteri del c. 1-bis (costo, sicurezza, continuità) compaiono solo per la soluzione scelta, non in un confronto fra le soluzioni."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "allineata al valore riscontrato nel catalogo MePA per",
+   "nota": "C'è il prezzo della soluzione scelta. Per l'alternativa open source c'è solo un rimando al MePA, senza cifra. I costi di sostituzione sono elencati per voci ma non quantificati."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "estrazione dei dati in caso di sostituzione di un sistema",
+   "nota": "Il rischio di lock-in è citato, ma il costo di uscita da CINECA non è stimato."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2023, prima dell'1/8/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Percorso semplificato."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Fornitura in SaaS: non si sviluppa né si modifica software per l'Ateneo."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La durata è biennale, ma il documento non dice quando rifare la valutazione (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non dice dove sono trattati i dati."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta l'esposizione a leggi extra-UE."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la gestione delle chiavi crittografiche."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "fornendo interfacce a micro servizi",
+   "nota": "Le API aperte sono annunciate solo come evoluzione futura."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta le dipendenze critiche da fornitori extra-UE."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La business continuity citata riguarda il servizio, non il ritiro del prodotto o del supporto."
+  }
+ ],
+ "bloccanti_mancanti": [],
+ "indice_qualita": 0.37,
+ "esito": "parzialmente_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I2",
+  "I4",
+  "I5",
+  "I8",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Delibera di affidamento in house a CINECA per due anni (40.287 € IVA esclusa) del modulo CPM SPRINT, già in uso. Si applica il percorso semplificato. Il fabbisogno funzionale è descritto bene. È dichiarata una ricerca su Developers Italia, che ha trovato un candidato open source con funzionalità adeguate e un candidato a riuso parzialmente pertinente. Entrambi sono scartati per oneri di integrazione e mancanza di competenze. Però i candidati non sono nominati, la ricerca non è documentata, i costi di cambio e di uscita non sono stimati e l'esportazione dei dati in formato aperto non è garantita. I dettagli sono rinviati alla relazione istruttoria del RUP (prot. 103359/2023), che non è nel testo. Nessun bloccante è a qualità 0, ma diversi sono a 1.",
+ "miglioramenti": [
+  "C2/D1: documentare la ricerca su Developers Italia con data, parole chiave ed elenco dei risultati con link, e allegare o pubblicare la relazione istruttoria del RUP.",
+  "E1/C4: nominare la soluzione open source e quella a riuso esaminate e quantificare costi e tempi di integrazione e di adattamento che ne giustificano lo scarto.",
+  "F2/F3/B5: stimare il TCO sul ciclo di vita con lo stesso perimetro per tutte le soluzioni, compresi il costo di migrazione e il costo di uscita da CINECA.",
+  "E3: verificare e indicare l'accessibilità e l'esportazione gratuita e completa dei dati in formato aperto, citando contratto o scheda del servizio.",
+  "D4/G5: verificare la licenza OSI del candidato open source e indicare quando rifare la valutazione (prima del rinnovo dopo il 2024)."
+ ],
+ "_meta": {
+  "sha256": "423fde8bf35b75efefe618987536a1720075bc10843d2ded16ba044f53e4e7fb",
+  "url": "https://www.uninsubria.it/sites/default/files/2023-09/Delibera%20del%20Consiglio%20di%20Amministrazione%20del%2022%20settembre%202023,%20n.%20236%20-%20Decisione%20di%20contrarre.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T13:19:33+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.2960222
+ },
+ "_calcolato": {
+  "esito": "parzialmente_conforme",
+  "indice_qualita": 0.37,
+  "bloccanti_mancanti": [],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

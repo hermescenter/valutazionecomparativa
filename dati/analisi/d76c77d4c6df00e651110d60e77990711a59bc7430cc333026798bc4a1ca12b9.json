@@ -1,0 +1,289 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "semplificato",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "SEDUTA DEL 22 LUGLIO 2022",
+   "nota": "Il documento indica l'ente (CSI-Piemonte), l'oggetto, la data, il CUI, il RUP con il suo ruolo (Funzione DPO), i visti e l'approvazione del CdA. Il CIG non c'è, ma la gara non era ancora stata avviata."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Più nel dettaglio, le valutazioni a tal fine esperite analizzando 11 diverse soluzioni",
+   "nota": "Il documento nomina le alternative del 2018 e riassume un confronto su 11 soluzioni, basato su requisiti obbligatori e premianti. Il dettaglio è nel Business Case (Allegato A.1), che è omesso: le 11 soluzioni non si possono verificare."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice dove viene pubblicato. Requisito del progetto: basta aggiungere il riferimento alla sezione Amministrazione trasparente."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "accountability richiesti dalla normativa (Registro di Trattamenti, DPIA, Registro",
+   "nota": "Sono descritti il fabbisogno (accountability GDPR per 10 enti), le funzioni principali, la durata e il budget. Mancano però i requisiti obbligatori e premianti, che sono citati ma non elencati."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "al CSI-Piemonte di predisporre una piattaforma informatica adeguata agli scopi di",
+   "nota": "L'esigenza è espressa in termini funzionali. Il prodotto compare nell'oggetto perché si tratta della manutenzione del software in uso. Attenzione però: l'avviso del 2021 riguardava la manutenzione della piattaforma DPM, cioè un prodotto (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "in termini di formazione all’utilizzo e di attività di integrazione.",
+   "nota": "Il documento invoca la tutela degli investimenti in formazione e integrazioni e l'«effort» del cambio, ma non ne stima il costo per le diverse soluzioni (requisito del progetto)."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non c'è traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia. Le ricerche descritte riguardano il mercato e i cataloghi Consip e dei soggetti aggregatori. Per rimediare: documentare la ricerca nel catalogo con data, parole chiave e risultati (LG Fase 2.1)."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "essere infatti l’unica basata su un core opensource distribuito in licenza AGPL e",
+   "nota": "I candidati del 2018 (fra cui soluzioni di Liguria Digitale e Lepida) non sono valutati con i parametri delle LG Fase 2.2, cioè conformità, manutentore, PA che li usano e vitalità."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "che, escludendo le soluzioni che ad oggi non coprono i requisiti obbligatori,",
+   "nota": "Le soluzioni sono scartate per categorie (requisiti obbligatori non coperti, costi troppo alti), senza nominare i candidati né i requisiti mancanti. Per migliorare: per ogni soluzione a riuso od open source scartata, indicare il requisito non coperto e il costo dell'adattamento (requisito del progetto)."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non mostra nessuna ricerca di soluzioni open source su Developers Italia (LG Fase 2.4). Per rimediare: documentarla con data, parole chiave e risultati."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Con il percorso semplificato (manutenzione del software in uso, senza cambio di prodotto) questo requisito non si applica."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non indica candidati open source attuali: la licenza AGPL riguardava il prodotto scelto, che dal 2019 è passato a una licenza proprietaria."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la mancanza di competenze interne."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "alternative percorribili e/o tali da offrire vantaggi in un medio-lungo periodo in",
+   "nota": "La motivazione è generica (nessuna alternativa conveniente, effort del cambio) e non spiega perché nessuna soluzione a riuso od open source soddisfi le esigenze. Per migliorare: legarla a candidati nominati e a requisiti indispensabili."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca il confronto con lo sviluppo ex novo (make or buy, LG Fasi 3.2-3.3)."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "tutti i dati gestiti nella piattaforma per ogni singolo Ente utilizzatore in un formato",
+   "nota": "Il documento dichiara l'export dei dati in formato aperto e accenna a interoperabilità e protezione dei dati. Mancano sicurezza e accessibilità, e nessun requisito ha un riscontro documentale."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "obbligatori, ed in possesso dei requisiti premianti, in termini di fattori economico-",
+   "nota": "Il documento richiama criteri economici e di aderenza ai requisiti, ma non confronta le soluzioni con i criteri del c. 1-bis (formati aperti, interoperabilità, sicurezza, livelli di servizio)."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "L’importo è stato determinato in base alle indicazioni economiche di listino indicate",
+   "nota": "I costi sono dettagliati e hanno una fonte (il listino), ma riguardano solo la soluzione scelta: manca un TCO sul ciclo di vita con lo stesso perimetro per le alternative."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "del lock in già formalizzato, la possibilità di avere al termine del servizio l’export di",
+   "nota": "Il documento riconosce il lock-in e indica l'export dei dati come mitigazione, ma non stima il costo di uscita, che è bloccante quando si sceglie il proprietario. Per rimediare: aggiungere una stima del costo di migrazione."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2022, quindi precedente all'1/8/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Con il percorso semplificato questo requisito non si applica."
+  },
+  {
+   "id": "G3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sorgente, acquisibile a richiesta, con il solo vincolo alla non redistribuibilità.",
+   "nota": "La manutenzione evolutiva modifica il software. Il CSI ha diritto di accesso e modifica del codice, ma senza redistribuzione: il documento non parla della titolarità delle evoluzioni né del rilascio con licenza aperta (requisito del progetto, art. 69)."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "piattaforma DPM, ferma restando la necessità di monitorare periodicamente",
+   "nota": "È previsto un monitoraggio periodico del mercato, senza scadenza. Per migliorare: fissare la nuova valutazione prima della fine del contratto (3/6/2025)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "applicativo in Saas - è installato on premise sia in ambiente Enterprise che in cloud",
+   "nota": "La soluzione è installata sull'infrastruttura del CSI, non in SaaS presso il fornitore."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "nella versione in uso – comprensiva del diritto di accesso e modifica al codice",
+   "nota": "Il CSI ha diritto di accesso e modifica del codice sorgente e l'export dei dati è in formato aperto."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "licenza, che garantiscono al CSI l’uso a tempo indeterminato della soluzione –",
+   "nota": "L'uso perpetuo della versione in uso e l'accesso al codice garantiscono la continuità anche se il fornitore si ritira."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "C2",
+  "D1"
+ ],
+ "indice_qualita": 0.35,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 3,
+ "segnali": [
+  "I1",
+  "I2",
+  "I4",
+  "I5",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Delibera del CdA del CSI-Piemonte con la relazione «Motivazioni e Modalità dell'Approvvigionamento». Riguarda la prosecuzione del servizio DPM (proprietario dal 2019) per 33 mesi, per 219.397 €. È fatto bene: la storia delle alternative, il confronto riassunto su 11 soluzioni, le tutele contrattuali (codice sorgente, uso perpetuo, export in formato aperto). Il documento però non mostra le ricerche obbligatorie di soluzioni a riuso e open source su Developers Italia (C2, D1). Inoltre mancano il costo di uscita, il TCO delle alternative e il make or buy. Il Business Case (Allegato A.1), che contiene il confronto, è omesso: va verificato. L'esito riguarda il documento, non la legittimità dell'atto.",
+ "miglioramenti": [
+  "C2: documentare la ricerca di soluzioni a riuso nel catalogo Developers Italia (data, parole chiave, risultati con link), compresi i candidati di altre PA già noti, come quelli di Liguria Digitale e Lepida.",
+  "D1: documentare allo stesso modo la ricerca di soluzioni open source su Developers Italia.",
+  "F3: stimare il costo di uscita (migrazione dei dati e formazione) e includerlo nel TCO di tutte le soluzioni (F2).",
+  "C4/E1: per ognuna delle 11 soluzioni esaminate nel Business Case, indicare il nome, il requisito indispensabile non coperto e il costo dell'adattamento, e pubblicare l'Allegato A.1.",
+  "G3: per la manutenzione evolutiva, prevedere la titolarità delle modifiche in capo alla PA e il loro rilascio con licenza aperta (art. 69)."
+ ],
+ "_meta": {
+  "sha256": "d76c77d4c6df00e651110d60e77990711a59bc7430cc333026798bc4a1ca12b9",
+  "url": "https://trasparenza.csi.it/media/5099/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T13:07:43+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.3646822
+ },
+ "_calcolato": {
+  "esito": "non_conforme",
+  "indice_qualita": 0.35,
+  "bloccanti_mancanti": [
+   "C2",
+   "D1"
+  ],
+  "sovranita_digitale": 3
+ },
+ "_controlli": []
+}

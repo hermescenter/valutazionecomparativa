@@ -1,0 +1,284 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "open_source",
+ "percorso": "semplificato",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "SEDUTA DEL 20 OTTOBRE 2023",
+   "nota": "Il documento indica l'ente, l'oggetto, la data della seduta, RdA, CUI, l'importo e i ruoli di chi lo firma (RUP della Funzione Organizzativa Data Center e Cloud, visti di Acquisti e AFC). Il CIG non è indicato, ma per un'adesione potrebbe non esserci ancora."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Lo scenario di mantenimento delle subscription Red Hat è stato dunque confrontato rispetto ad uno scenario alternativo di migrazione verso analoghi prodotti software open source, senza il supporto di un vendor.",
+   "nota": "C'è un confronto vero: per ciascuno dei tre livelli (sistema operativo, application server, directory) si nominano le alternative e se ne stimano i costi. Il percorso delle LG non è completo, perché manca una ricerca documentata nei cataloghi."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Pubblicato il 3 novembre 2023",
+   "nota": "Il documento riporta la data di pubblicazione ma non dove è pubblicato (sezione di Amministrazione trasparente). Requisito del progetto."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "è necessario che i prodotti open source utilizzati siano corredati di un supporto in grado di garantire, secondo livelli di servizio ben precisi, un elevato standard di affidabilità, sicurezza e mantenimento evolutivo.",
+   "nota": "Il documento descrive il fabbisogno (supporto enterprise, certificazioni ISO e requisiti ACN), i volumi, la scadenza del 31/12/2023 e il budget. I requisiti indispensabili non sono separati da quelli desiderabili e i livelli di servizio non sono quantificati."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "fronte dell’attivazione delle sottoscrizioni “Red Hat”, in quanto non risultano",
+   "nota": "L'esigenza ha una base funzionale (supporto enterprise con SLA), ma l'oggetto è definito sul marchio Red Hat. Che solo Red Hat offra quel supporto è affermato e rinviato al Business Case, che non è allegato; non si esaminano altri fornitori di supporto per distribuzioni open source. Requisito del progetto."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Stimando prudenzialmente che la migrazione completa, comprensiva di test, corrisponda a 2",
+   "nota": "La continuità pesa molto sulla scelta, ma il costo del cambio è stimato con giornate, tariffe e quantità per ciascuna alternativa. Manca la formazione e manca un confronto con i costi operativi interni dello scenario Red Hat."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "condotta un’indagine speditiva accedendo alle principali fonti disponibili in rete",
+   "nota": "La ricerca di soluzioni a riuso è solo dichiarata, riprendendo le categorie dell'art. 68: non sono indicati il catalogo Developers Italia, la data, le parole chiave né i risultati. La qualità 1 è al limite con la formula di rito."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "il cui supporto tecnico e aggiornamento è pertanto dipendente dall’attività non garantita della community open source.",
+   "nota": "Per CentOS, WildFly e 389 Directory Server si valutano il manutentore (la community), la diffusione interna, la maturità e le competenze richieste. Mancano la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e la copertura dei singoli requisiti."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "con costi diretti stimati in almeno Euro 550.740,002 per la sola",
+   "nota": "Ogni alternativa open source è nominata, con il requisito non coperto (supporto garantito) e il costo di adattamento stimato con un metodo dichiarato (giornate × 335 €/gg). Le somme sono coerenti (1.355.075 €). Il confronto finale rinvia però al Business Case non allegato."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "software libero o a codice sorgente aperto, software fruibile in modalità “cloud computing” e",
+   "nota": "Le alternative open source vengono dall'esperienza interna, non da una ricerca documentata su Developers Italia (manca il catalogo, mancano parole chiave e risultati)."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: percorso semplificato (rinnovo senza cambio di prodotto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Per i candidati open source e per i prodotti scelti non si verificano la licenza (approvata OSI) né la sua compatibilità con l'uso previsto."
+  },
+  {
+   "id": "D6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "di due figure con un profilo professionale sul mercato, denominato",
+   "nota": "Il documento invoca le competenze e ne stima il costo, ma non valuta il supporto alle distribuzioni community acquistato come servizio da un fornitore terzo. Requisito del progetto."
+  },
+  {
+   "id": "E1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: la scelta riguarda sottoscrizioni di supporto per software open source, non software proprietario."
+  },
+  {
+   "id": "E2",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: non si sceglie il proprietario."
+  },
+  {
+   "id": "E3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: non si sceglie il proprietario."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "si ravvisa, altresì, un risparmio dal punto di vista economico nel confronto con la",
+   "nota": "Sono trattati il costo, la sicurezza (patch), i livelli di servizio e lo standard LDAP. La protezione dei dati è esclusa senza motivazione e mancano interoperabilità e formati come criteri espliciti del confronto."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Nel confronto complessivo, oltre al costo delle attività professionali correlato alla",
+   "nota": "Il TCO è triennale per entrambi gli scenari, con voci separate (migrazione, hardware e storage, personale) e fonti (listino Consip, tariffe). Il totale dello scenario alternativo non è esplicitato e i costi operativi interni dello scenario Red Hat non sono considerati."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "In Consorzio, al fine di contrastare i vendor lock-in (di fatto presenti anche se riferiti",
+   "nota": "Il lock-in è riconosciuto e il costo di migrazione verso altre distribuzioni è stimato in dettaglio. Però è usato per penalizzare l'alternativa, non come costo di uscita futuro della soluzione scelta. Non è bloccante, perché la scelta non è proprietaria."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: il documento è del 2023, prima dell'1/8/2024, e l'acquisto non è un servizio cloud."
+  },
+  {
+   "id": "G1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: percorso semplificato."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: non si sviluppa né si modifica software."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "CONNESSI PER IL PERIODO 2024-2026",
+   "nota": "Indica la durata triennale, ma non dice esplicitamente che la valutazione va rifatta alla scadenza o se cambiano le esigenze. Requisito del progetto."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Hat installate presso la Server Farm del CSI Piemonte.",
+   "nota": "Il software è installato nella server farm dell'ente, ma il documento non dice in modo esplicito dove sono trattati i dati."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta l'esposizione del fornitore a leggi extra-UE."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la gestione delle chiavi crittografiche."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Il prodotto Directory Server, basato su protocollo standard LDAP (Lightweight",
+   "nota": "I prodotti sono open source e basati su standard aperti (LDAP, Java EE)."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "è l’unica società che di fatto può fornirlo nella sua interezza.",
+   "nota": "Riconosce la dipendenza da un solo fornitore, ma non ne valuta la giurisdizione extra-UE."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sono stati introdotti anche altri sistemi operativi Linux open",
+   "nota": "Mantiene distribuzioni alternative contro il lock-in, ma non c'è un piano esplicito per il caso in cui il fornitore ritiri prodotto o supporto."
+  }
+ ],
+ "bloccanti_mancanti": [],
+ "indice_qualita": 0.54,
+ "esito": "parzialmente_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 1,
+ "segnali": [
+  "I1",
+  "I2",
+  "I5",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "esito_vicino_alla_soglia",
+  "affermazioni_da_verificare",
+  "tipo_documento_incerto"
+ ],
+ "sintesi": "Il documento sceglie software open source (sottoscrizioni Red Hat in rinnovo) e contiene un confronto reale, con cifre, contro alternative open source community (CentOS, WildFly, 389 Directory Server). Le stime dei costi di migrazione hanno un metodo dichiarato e sono un punto di forza. Mancano però una ricerca documentata su Developers Italia, sia per il riuso sia per l'open source (C2, D1 a qualità 1), e la verifica delle licenze. Che solo Red Hat offra un supporto enterprise è affermato senza fonte nel testo: il Business Case A.1 è omesso. Esito parzialmente conforme per i bloccanti C2, D1 e B4 sotto 2 (B4 è un requisito del progetto); indice 0,54. L'esito riguarda il documento, non la legittimità dell'atto.",
+ "miglioramenti": [
+  "C2/D1: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link) per il riuso e per l'open source, anche se l'esito è vuoto.",
+  "B4: descrivere il supporto richiesto in termini funzionali e misurabili (SLA, tempi di patch, durata del ciclo di vita) e verificare se altri fornitori di supporto per distribuzioni open source lo coprono, citando le fonti invece di rinviare al Business Case.",
+  "F2/F3: esplicitare il totale triennale di entrambi gli scenari e inserire nel TCO della soluzione scelta il costo di uscita futuro da Red Hat.",
+  "D4: indicare per ciascun prodotto e candidato la licenza open source (approvata OSI) e la sua compatibilità con l'uso previsto.",
+  "A5/G5: indicare la sezione di Amministrazione trasparente in cui il documento è pubblicato e prevedere di rifare la valutazione alla scadenza del 2026."
+ ],
+ "_meta": {
+  "sha256": "b9f2f5ac880f1b886bc43c3e03206c10c44997621a3deeced021de322a044962",
+  "url": "https://trasparenza.csi.it/media/6323/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T13:02:17+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.40373420000000004
+ },
+ "_calcolato": {
+  "esito": "parzialmente_conforme",
+  "indice_qualita": 0.54,
+  "bloccanti_mancanti": [],
+  "sovranita_digitale": 1
+ },
+ "_controlli": []
+}

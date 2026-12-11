@@ -1,0 +1,291 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_rinvio",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "PROVVEDIMENTO PER L’AFFIDAMENTO DIRETTO PER",
+   "nota": "Sono indicati ente, oggetto, data (21 giugno 2016), organo che approva e direzioni firmatarie della nota. Manca il CIG; la data dei metadati (21/3/2016) non coincide con quella del documento (21/6/2016)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "possibili soluzioni, rispettivamente proposte dalle società Beta80 S.p.A. e Regola",
+   "nota": "Il documento nomina i tre scenari (riuso, mercato, sviluppo ad hoc) e le due offerte confrontate, e motiva la scelta con fatti del caso (integrazione con il 118, scadenza di ottobre 2016). Il confronto vero e proprio però sta nel documento richiamato, che non è allegato."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice dove è pubblicato e non ne prevede la pubblicazione (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "la funzione di localizzazione e l’identificazione del chiamante, la risposta in",
+   "nota": "Sono descritte le funzioni essenziali del NUE 112, il vincolo di tempo (avvio entro ottobre 2016) e il budget. Mancano la distinzione fra requisiti indispensabili e non indispensabili e le norme tecniche."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "un numero unico di chiamata (112) per una risposta coordinata e integrata",
+   "nota": "Le esigenze sono funzionali; il prodotto (SaveOnLine/Regola) compare solo nella scelta. Requisito del progetto."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "applicative del sistema SaveOnLine e l’architettura infrastrutturale esistente, è",
+   "nota": "La continuità con il sistema del 118 è un motivo centrale della scelta, ma non c'è una stima dei costi di migrazione o integrazione per le altre soluzioni (requisito del progetto)."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "integralmente a riuso o – limitatamente a quanto emerso - liberamente disponibili",
+   "nota": "Il riuso è citato come scenario e se ne afferma l'assenza, ma non c'è traccia di una ricerca in un catalogo (nel 2016, la banca dati AgID del riuso). La ricerca sembra limitata a ciò che è emerso dalla consultazione di mercato."
+  },
+  {
+   "id": "C3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non è nominato nessun candidato a riuso od open source: Beta80 propone software proprietario con alcune componenti a riuso."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "integralmente a riuso o – limitatamente a quanto emerso - liberamente disponibili",
+   "nota": "Riuso e open source sono scartati come categorie, senza nominare soluzioni né il requisito che non coprono (requisito del progetto)."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "in termini di open source), anche perché utilizza le infrastrutture tecnologiche già",
+   "nota": "L'open source è nominato solo per dire che è assente «limitatamente a quanto emerso»: non c'è una ricerca documentata. La LG Fase 2.4 è successiva all'atto, ma l'open source era già un'opzione dell'art. 68 c. 1 vigente."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Requisito del progetto fondato su fonti successive all'atto (2016)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Nessun candidato open source."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Le competenze interne non sono invocate."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Questa soluzione, infine, risulta l’unica compatibile, nei tempi di istallazione, con",
+   "nota": "L'impossibilità di usare riuso od open source è motivata con l'assenza di soluzioni complete, la continuità con il 118 e i tempi, ma senza candidati nominati né requisiti indispensabili non coperti."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "    3. realizzazione di una nuova soluzione (soluzione di sviluppo ad hoc).",
+   "nota": "Lo sviluppo ad hoc è indicato come scenario, ma qui non ci sono i suoi costi né i suoi tempi: il confronto è rinviato al documento conclusivo."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non si dichiarano interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati in formato aperto per la soluzione scelta. I diritti di ispezione dei sorgenti non sostituiscono questi requisiti."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "attribuito a ciascuno di essi quali: costi di impianto, costi di gestione, requisiti",
+   "nota": "I criteri dichiarati coprono i costi e i requisiti; mancano in modo esplicito formati e interfacce aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio previsti dal c. 1-bis."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Costi di StartUp della soluzione: tra 40.000 e 60.000 euro",
+   "nota": "I costi (avvio e manutenzione fino al 2019, fonte: forchette del fornitore) ci sono solo per la soluzione scelta; mancano lo stesso perimetro per le alternative e il ciclo di vita completo."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessun costo di uscita né rischio di lock-in stimato, sebbene sia prevista una nuova gara alla scadenza del 2019."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Documento anteriore all'1/8/2024 e nessun servizio cloud indicato."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "economico”, si è basata sui macro-criteri, pesati rispetto al grado di importanza",
+   "nota": "Si dice che i criteri sono pesati, ma pesi e punteggi non sono riportati (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Si acquisisce in licenza un prodotto proprietario del fornitore, non si sviluppa software per la PA."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Tale scadenza è allineata a quella del contratto di manutenzione software della",
+   "nota": "Fissa la scadenza al 31/12/2019 e prevede una nuova procedura per una soluzione unitaria dell'emergenza; non nomina espressamente una nuova valutazione comparativa."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "ispezionabilità e modificabilità dei relativi sorgenti, a tutela della Pubblica",
+   "nota": "Sono previsti diritti di ispezione e modifica dei sorgenti, «a determinate condizioni e limiti» non specificati."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "E3",
+  "F3"
+ ],
+ "indice_qualita": 0.37,
+ "esito": "non_valutabile",
+ "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I2",
+  "I3",
+  "I4",
+  "I5",
+  "I7",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Delibera del CdA di CSI-Piemonte (21/6/2016) per l'affidamento diretto a un fornitore di software proprietario per il NUE 112. La valutazione comparativa vera e propria è in un documento identificato per titolo e autore («NUE 112 … Valutazione comparativa di tipo tecnico-economico»), che non è allegato: per questo l'esito è non valutabile. Va riconosciuto che il testo dichiara tre scenari (riuso, mercato, sviluppo), nomina le offerte e motiva la scelta con fatti concreti (integrazione con il 118, scadenza di ottobre 2016). Sulla base di questo solo testo, però, mancano i requisiti di ammissione del proprietario (E3) e il costo di uscita (F3). Riuso e open source sono scartati senza una ricerca documentata. La valutazione l'ha scritta l'in house (I7).",
+ "miglioramenti": [
+  "A3: pubblicare o allegare il documento «NUE 112 … Valutazione comparativa di tipo tecnico-economico», con data e ufficio, così che il confronto sia verificabile.",
+  "E3: dichiarare per la soluzione scelta, con riscontro contrattuale, interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto.",
+  "F3: stimare il costo di uscita (migrazione dei dati e delle integrazioni) in vista della gara prevista alla scadenza del 2019.",
+  "C2/D1: documentare la ricerca di soluzioni a riuso e open source (catalogo consultato, data, parole chiave, risultati), invece di rinviare a «quanto emerso» dalla consultazione di mercato.",
+  "F2: riportare i costi sullo stesso perimetro per tutti gli scenari, sviluppo ad hoc compreso, con i pesi dei criteri dichiarati (G1)."
+ ],
+ "_meta": {
+  "sha256": "cd20a1358fcb29e3f911fa9bf1cb0f3d3a678ccb07918ff4f33abf3a194f95ef",
+  "url": "https://trasparenza.csi.it/media/1768/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T13:03:48+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.32934220000000003
+ },
+ "_calcolato": {
+  "esito": "non_valutabile",
+  "indice_qualita": 0.37,
+  "bloccanti_mancanti": [
+   "E3",
+   "F3"
+  ],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

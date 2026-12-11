@@ -1,0 +1,288 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "semplificato",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Oggetto del presente affidamento è il servizio di manutenzione delle licenze FME, attualmente in uso al CSI Piemonte ed elencate nel seguito, per i periodi indicati",
+   "nota": "Ci sono l'ente, l'oggetto, il CUI, le date e i ruoli (RUP, Funzione Acquisti). Manca il CIG. Requisito del progetto."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Per quanto riguarda i software con licenza proprietaria, l’unica alternativa di interesse rispetto alla soluzione attualmente in esercizio è rappresentata dal software Talend che si è dimostrata non conveniente da un punto di vista economico, né da un punto di vista delle funzionalità offerte.",
+   "nota": "Il documento nomina alternative (GeoKettle, Talend) e cerca nei cataloghi: è una valutazione vera, anche se sintetica. Il dettaglio è rinviato al Business Case (Allegato A), che è omesso."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice dove è pubblicato. Requisito del progetto: indicare la pubblicazione in Amministrazione trasparente."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "far fronte ad esigenze normative in ambito europeo; la norma comunitaria in Agricoltura prevede infatti la presentazione delle domande relative alla Politica agricola comune in forma geografica",
+   "nota": "Il fabbisogno (ETL sui dati geografici, INSPIRE, L.R. 21/2017), il budget e la durata sono descritti. Mancano la distinzione tra requisiti indispensabili e non indispensabili e le norme tecniche da rispettare."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Queste attività, spesso ripetitive, sono automatizzate e controllate attraverso processi che rientrano sotto l’acronimo di ETL-GIS (Extract, Transform and Load - GIS).",
+   "nota": "L'esigenza è descritta come funzione (ETL geospaziale). Il marchio compare nell'oggetto perché si tratta di un rinnovo. Requisito del progetto."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La continuità del servizio è invocata, ma il costo di una migrazione e della formazione non è stimato per nessuna soluzione. Requisito del progetto."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "L’analisi esplorativa del mercato condotta ad aprile 2021 ha evidenziato che, rispetto al 2017 - anno della precedente indagine -, non sono emerse soluzioni software dedicate a ETL geospaziali all’interno del catalogo nazionale Developers Italia",
+   "nota": "La ricerca ha una data (aprile 2021), una categoria e un esito. Per arrivare a qualità 3 mancano le parole chiave esatte e i link ai risultati."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "non solo non sono nate nuove soluzioni, ma che il prodotto GeoKattle,",
+   "nota": "Del candidato open source GeoKettle si valuta solo la vitalità. Mancano gli altri parametri delle LG Fase 2.2: copertura dei requisiti, conformità, manutentore, competenze."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "soluzione individuata nella precedente analisi, non è più supportato dalla Community dal 2017.",
+   "nota": "Lo scarto riguarda una soluzione nominata e ha un motivo specifico (manca il supporto). Non si valuta il costo di un'adozione o di un adattamento. Requisito del progetto."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "non sono emerse soluzioni software dedicate a ETL geospaziali all’interno del catalogo nazionale Developers Italia e del Cloud Marketplace, né tra i software a riuso, né tra quelli open-source di terze parti o su piattaforme.",
+   "nota": "La ricerca open source su Developers Italia e sul web è dichiarata, con data ed esito. Mancano le parole chiave e i link ai risultati."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: rinnovo senza cambio di prodotto, percorso semplificato."
+  },
+  {
+   "id": "D4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Per il candidato open source GeoKettle la licenza non è verificata."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: il documento non invoca le competenze interne."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Per questi motivi la scelta del prodotto FME si rivela ancora oggi valida.",
+   "nota": "La scelta si fonda sulla ricerca nei cataloghi senza risultati e sullo scarto di GeoKettle, ed è richiamata nella decisione. Mancano i costi e i tempi di adattamento delle alternative."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca il confronto con lo sviluppo ex novo («make or buy»), anche solo sintetico."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuno dei 5 requisiti di ammissione (interoperabilità, dati, sicurezza, accessibilità, esportazione dei dati in formato aperto) è dichiarato per FME. Potrebbero trovarsi nel Business Case, che è omesso."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "non conveniente da un punto di vista economico, né da un punto di vista delle funzionalità offerte",
+   "nota": "Si citano solo il costo e le funzionalità, senza dati. Mancano gli altri criteri del c. 1-bis: formati aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "L’importo è stato calcolato in base a preventivo informale richiesto al fornitore, basato sul perimetro del presente affidamento.",
+   "nota": "I costi riguardano solo la soluzione scelta e le cifre degli anni precedenti nella tabella sono illeggibili. Manca un TCO comparativo."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca qualunque costo di uscita o di migrazione. Il requisito è bloccante perché la scelta è proprietaria."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: il documento è del 2022, prima dell'1/8/2024, e non riguarda un servizio cloud."
+  },
+  {
+   "id": "G1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: percorso semplificato."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si applica: non si sviluppa né si modifica software."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "Rimane valida la necessità di riattualizzare la valutazione comparativa ed il rispettivo “Business Case” nel corso del 2025.",
+   "nota": "Il documento indica quando rifare la valutazione, in coerenza con la scadenza del contratto. È fatto bene."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna indicazione."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna indicazione."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna indicazione."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna indicazione."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La dipendenza da un unico produttore extra-UE, con un distributore esclusivo, non è analizzata."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna indicazione."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "E3",
+  "F3"
+ ],
+ "indice_qualita": 0.41,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I4",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "data_incerta",
+  "affermazioni_da_verificare",
+  "testo_incompleto_o_ocr"
+ ],
+ "sintesi": "Il rinnovo della manutenzione delle licenze FME (110.000 €, 2022-2025) è motivato con una valutazione sintetica ma reale. C'è una ricerca datata su Developers Italia, sia per il riuso sia per l'open source. GeoKettle è scartato perché non è più supportato e Talend perché non conveniente. È indicata la scadenza per rifare la valutazione (2025): questo è fatto bene. L'esito è non conforme perché il documento non mostra due requisiti bloccanti di legge: i requisiti di ammissione della soluzione proprietaria (E3, compresa l'esportazione dei dati) e il costo di uscita (F3). Mancano anche il confronto con lo sviluppo ex novo e un TCO comparativo. Il dettaglio potrebbe trovarsi nel Business Case (Allegato A), che è omesso.",
+ "miglioramenti": [
+  "E3: dichiarare, con un riscontro (scheda o contratto), interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto per FME.",
+  "F3: stimare il costo di uscita, cioè la migrazione dei processi ETL-GIS verso un'altra soluzione, e inserirlo nel TCO.",
+  "F2/F1: confrontare il TCO sul ciclo di vita, con lo stesso perimetro, per FME e per le alternative (Talend, open source), indicando le fonti dei prezzi.",
+  "C3/D4: per ogni candidato open source riportare la licenza, la copertura dei requisiti, il manutentore e le PA che lo usano, con i link alla ricerca.",
+  "E2: spiegare in breve perché lo sviluppo ex novo non è proporzionato."
+ ],
+ "_meta": {
+  "sha256": "4024b9415f2270a7e8430ec5eebf071b76bfeec59c8cdd02720b3f43dd25d79f",
+  "url": "https://trasparenza.csi.it/media/4498/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T12:36:02+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.26267820000000003
+ },
+ "_calcolato": {
+  "esito": "non_conforme",
+  "indice_qualita": 0.41,
+  "bloccanti_mancanti": [
+   "E3",
+   "F3"
+  ],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

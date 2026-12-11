@@ -1,0 +1,290 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "SEDUTA DEL 22 MAGGIO 2020",
+   "nota": "Sono indicati l'ente, l'oggetto, il CUI, la data, il RUP con il suo ruolo, le funzioni che hanno apposto il visto e l'organo che approva (CdA). Il CIG manca, ma la gara non è ancora stata indetta."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "I prodotti presenti in comunità open source (es. pinpoint, inpectIT, elasticAPM) si",
+   "nota": "Il documento nomina alternative open source e proprietarie (Dynatrace) e le confronta. Il confronto completo però è rinviato al Business Case (Allegato A.1), che non è nel testo."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice dove sarà pubblicato (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "La mancanza di monitoraggio “end-to-end”, dal browser utente al dbms.",
+   "nota": "Sono indicati il fabbisogno (monitoraggio delle applicazioni business critical), le quantità, il budget e la data di avvio. Le funzioni richieste si ricavano dall'elenco delle carenze dell'open source, ma non sono distinte in indispensabili e non."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "servizio di Application Performance Management AppDynamics, mediante",
+   "nota": "L'oggetto della gara è un prodotto con il suo marchio. Il documento stesso riconosce a Dynatrace funzioni «sostanzialmente equivalenti» e non spiega perché solo AppDynamics soddisfi un requisito indispensabile (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Essendo utilizzato in azienda da almeno 50 risorse, l’onere del re-training",
+   "nota": "Tra i motivi pesano la continuità e la formazione. Il costo di migrazione è stimato (300 gg/uomo), quello della formazione no (requisito del progetto)."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non c'è traccia di una ricerca di soluzioni a riuso di altre PA sul catalogo Developers Italia. Le verifiche su Consip, SCR e Città Metropolitana riguardano gli strumenti di acquisto, non il riuso."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Una limitata copertura degli stack e dei linguaggi di programmazione per le",
+   "nota": "I candidati open source sono valutati solo sulla copertura funzionale, e in modo cumulativo. Mancano la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e i parametri delle LG (manutentore, PA che li usano, vitalità)."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "anche superiori a decine di anni uomo di sviluppo.",
+   "nota": "Le soluzioni sono nominate, con carenze funzionali e una stima dei costi di adattamento. Le carenze però sono riferite alla categoria nel suo insieme e non a ciascun prodotto (requisito del progetto)."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "In particolare, a seguito dell’indagine svolta nel 2018, nell’ambito delle iniziative di",
+   "nota": "Il documento cita un'indagine del 2018 sull'open source, ma non dice quali cataloghi ha usato (Developers Italia non è citato), con quali parole chiave e con quali risultati."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il catalogo europeo EU OSS non è citato (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Per PinPoint, inspectIT ed Elastic APM non è verificata la licenza."
+  },
+  {
+   "id": "D6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Le competenze specializzate sono indicate come ostacolo all'adattamento, ma non si considera l'open source erogato come servizio o da un fornitore (requisito del progetto)."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "1. Impossibilità di utilizzo di alternative open source",
+   "nota": "L'impossibilità è motivata con carenze funzionali specifiche, candidati nominati e costi di adattamento. Il riuso però non è considerato e le affermazioni rinviano a un'indagine del 2018 senza fonte."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "software on-top a quello disponibili dalle comunità non sarebbero percorribili in",
+   "nota": "Il documento stima solo lo sviluppo sopra l'open source. Manca un confronto esplicito tra l'acquisto del proprietario e lo sviluppo ex novo."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuno dei 5 requisiti di ammissione è dichiarato. Il paragrafo sulla protezione dei dati dice soltanto che la normativa si applica, e manca l'esportazione dei dati in formato aperto."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Rispetto ad alternative il costo annuo di licenza è significativamente",
+   "nota": "Il confronto riguarda il costo e le funzioni. Mancano formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Si riporta di seguito il riepilogo dei costi sostenuti nell’ultimo triennio per la",
+   "nota": "Ci sono cifre solo per la soluzione scelta (spesa storica). Per Dynatrace non ci sono cifre e manca un TCO sul ciclo di vita con lo stesso perimetro."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "(almeno 300 gg/uomo complessivi);",
+   "nota": "Il costo di uscita è stimato (300 gg/uomo), ma senza metodo né fonte. Viene usato come argomento per restare, non come costo da mettere nel TCO della soluzione scelta."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2020, quindi precede l'1/8/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Tali considerazioni, portano ad evidenziare un significativo vantaggio economico",
+   "nota": "La decisione discende da considerazioni sintetiche senza criteri dichiarati. Il confronto è rinviato all'Allegato A.1, che non è fornito (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il software non viene sviluppato né modificato."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice quando rifare la valutazione, anche se l'approvvigionamento è indicato come continuativo (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Per il servizio SaaS non è indicato dove sono trattati i dati."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è valutata l'esposizione a leggi extra-UE."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La gestione delle chiavi crittografiche non è trattata."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "API e standard aperti non sono trattati."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il produttore è indicato, ma la dipendenza da un fornitore extra-UE non è valutata."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La continuità in caso di ritiro del prodotto non è trattata."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "C2",
+  "E3"
+ ],
+ "indice_qualita": 0.33,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I1",
+  "I2",
+  "I4",
+  "I5",
+  "I9"
+ ],
+ "confidenza": "bassa",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "affermazioni_da_verificare",
+  "testo_incompleto_o_ocr"
+ ],
+ "sintesi": "L'Allegato A contiene una valutazione vera. Nomina le alternative open source (PinPoint, inspectIT, Elastic APM) e le scarta con carenze funzionali e costi di adattamento. Confronta AppDynamics con Dynatrace e stima il costo di uscita in 300 gg/uomo. È un buon punto di partenza, e l'uso di PinPoint in pre-produzione è un elemento positivo. Mancano però due elementi bloccanti, entrambi obblighi delle LG: la ricerca di soluzioni a riuso su Developers Italia (C2) e la verifica dei 5 requisiti di ammissione per il proprietario (E3). L'oggetto della gara è inoltre un prodotto di marchio, e il TCO riporta cifre solo per la soluzione scelta. Il Business Case (Allegato A.1) non è nel testo e potrebbe colmare alcune lacune.",
+ "miglioramenti": [
+  "C2: documentare la ricerca di soluzioni a riuso sul catalogo Developers Italia (data, parole chiave come «APM» o «monitoraggio applicazioni», risultati con link), prima della scelta.",
+  "E3: dichiarare, con un riscontro da contratto o scheda tecnica, interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto dal servizio SaaS.",
+  "B4: descrivere la gara in termini di funzioni (monitoraggio end-to-end, monitoraggio dei DBMS, alerting, autodiscovery) e non con il marchio AppDynamics, oppure spiegare quale requisito indispensabile soddisfa solo quel prodotto (requisito del progetto).",
+  "F2: allegare il TCO su 36 mesi con lo stesso perimetro per AppDynamics, Dynatrace e l'open source adattato, a voci separate e con la fonte dei prezzi.",
+  "D1/D4: indicare per ogni candidato open source il catalogo consultato e la licenza, e associare a ciascun prodotto il requisito indispensabile che non copre."
+ ],
+ "_meta": {
+  "sha256": "b7c953ec3f29d968d4d3aa9356a5c4ae64dd14e1c4a310f1a2b74934ecb2b5d0",
+  "url": "https://trasparenza.csi.it/media/3932/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T13:00:20+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.3395302
+ },
+ "_calcolato": {
+  "esito": "non_conforme",
+  "indice_qualita": 0.33,
+  "bloccanti_mancanti": [
+   "C2",
+   "E3"
+  ],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

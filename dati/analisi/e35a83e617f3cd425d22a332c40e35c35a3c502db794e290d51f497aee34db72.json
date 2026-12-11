@@ -1,0 +1,283 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_rinvio",
+ "categoria_scelta": "riuso",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Il presente approvvigionamento ha ad oggetto l’acquisizione di servizi applicativi",
+   "nota": "Sono indicati ente, oggetto, data della seduta, CUI, RUP con il suo ruolo e le funzioni che hanno redatto e vistato il documento. Manca il CIG (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Va inoltre considerato che gli scenari alternativi analizzati nel Business Case",
+   "nota": "Il documento riassume un confronto make/buy con fatti del caso (riuso della piattaforma bandi regionale, lock-in, personalizzazioni da circa 600.000 €). Le soluzioni buy non sono nominate e l'analisi completa sta nell'Allegato A.1, che è omesso."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non dice dove è pubblicata la valutazione. Per migliorare: indicare la pubblicazione in Amministrazione trasparente, Business Case compreso (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "S.p.A. ovvero gestione bandi, contabilità e bilancio, tesoreria,",
+   "nota": "Sono descritti i processi core, gli obiettivi (obsolescenza dell'AS400, lock-in), la durata e l'importo. Non c'è la distinzione fra requisiti indispensabili e non."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "reportistica e controllo di gestione, anagrafe generale soggetti",
+   "nota": "Le esigenze sono funzionali (processi da informatizzare) e non citano marchi. Non sono misurabili."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Le abitudini degli utenti sono citate come un aspetto da considerare, non come motivo della scelta, che anzi abbandona la soluzione esistente."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il testo disponibile non documenta nessuna ricerca su Developers Italia: il candidato a riuso è il software regionale già noto al Consorzio. Per rimediare: riportare data, parole chiave e risultati della ricerca nel catalogo (LG Fase 2.1)."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "soluzione regionale di cui CSI dispone in termini di competenze, codici sorgenti e",
+   "nota": "Del candidato a riuso si citano competenze, sorgenti, documentazione e integrazione con il sistema regionale. Mancano la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e la copertura dei requisiti."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Nessuna soluzione a riuso od open source viene scartata: gli scenari scartati sono soluzioni buy."
+  },
+  {
+   "id": "D1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È stato scelto il riuso."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È stato scelto il riuso."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È stato scelto il riuso: non c'è un candidato open source distinto da valutare."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "È stato scelto il riuso; le competenze non sono usate per scartare l'open source."
+  },
+  {
+   "id": "E1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario."
+  },
+  {
+   "id": "E2",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario."
+  },
+  {
+   "id": "E3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie software proprietario."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "stante l’assenza di standard a cui i fornitori devono attenersi per",
+   "nota": "Si confrontano lock-in, standard e integrazione. Mancano sicurezza, protezione dei dati e livelli di servizio fra i criteri del c. 1-bis."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Tale importo è stato determinato considerando la tariffa giornaliera più elevata tra",
+   "nota": "Il costo è dettagliato solo per i servizi da acquisire per la soluzione scelta. Il TCO comparativo è rinviato al Business Case omesso."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "costo di circa 600.000,00 €).",
+   "nota": "Il lock-in delle soluzioni buy è discusso e c'è una cifra sulle personalizzazioni. Manca una stima del costo di uscita per tutte le soluzioni (non bloccante: la scelta non è proprietaria)."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2021, prima dell'1/8/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "In definitiva lo scenario “make” è quello che complessivamente assicura la",
+   "nota": "La decisione discende dal confronto riassunto. Non sono dichiarati pesi o criteri prima del confronto."
+  },
+  {
+   "id": "G3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "a disposizione del software realizzato in riuso e in open source sul catalogo",
+   "nota": "È dichiarata l'intenzione di rilasciare il software su Developers Italia (art. 69). Non sono indicati titolarità del codice, licenza, publiccode.yml né gli allegati delle LG nei documenti di gara (requisito del progetto)."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non indica quando rifare la valutazione (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sulla piattaforma cloud della pubblica amministrazione piemontese (Nivola);",
+   "nota": "Il cloud regionale lascia intendere un trattamento in UE, ma il documento non lo dice."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "sistema informativo regionale, resa disponibile in riuso e in open source per altre",
+   "nota": "La soluzione è a codice aperto e sarà rilasciata in riuso."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non trattato."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la disponibilità di una soluzione che non presenta alcun lock-in consente di",
+   "nota": "Si dichiara l'assenza di lock-in senza un piano di continuità."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "C2"
+ ],
+ "indice_qualita": 0.38,
+ "esito": "non_valutabile",
+ "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "sovranita_digitale": 1,
+ "segnali": [
+  "I2",
+  "I7"
+ ],
+ "confidenza": "bassa",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante"
+ ],
+ "sintesi": "La valutazione comparativa ex art. 68 è nel Business Case «Componenti core S.I. Finpiemonte» (Allegato A.1, 2019). Il documento lo cita in modo identificabile ma lo pubblica come OMISSIS: per questo l'esito è non valutabile. L'Allegato A ne riassume un confronto make/buy credibile, che sceglie il riuso della piattaforma bandi regionale e il rilascio open source. È una scelta positiva, motivata con il lock-in e il costo delle personalizzazioni. Nel testo disponibile non c'è traccia della ricerca su Developers Italia (C2): mancano criteri come sicurezza e livelli di servizio, e manca un TCO comparativo. La valutazione è scritta dall'in house che riceve l'affidamento (I7).",
+ "miglioramenti": [
+  "C2: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link) prima della scelta del riuso.",
+  "A5: pubblicare il Business Case (Allegato A.1) in Amministrazione trasparente, oscurando solo le parti riservate, perché la valutazione si possa verificare.",
+  "F2: riportare il TCO comparativo make/buy sui 60 mesi, con lo stesso perimetro, voci separate e fonte dei prezzi.",
+  "C3: dichiarare per la piattaforma regionale la conformità (interoperabilità, dati, sicurezza, accessibilità) e la copertura dei requisiti.",
+  "G3: indicare titolarità del codice, licenza aperta, publiccode.yml e allegati LG nei documenti di gara."
+ ],
+ "_meta": {
+  "sha256": "e35a83e617f3cd425d22a332c40e35c35a3c502db794e290d51f497aee34db72",
+  "url": "https://trasparenza.csi.it/media/4446/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T13:08:50+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.3392982
+ },
+ "_calcolato": {
+  "esito": "non_valutabile",
+  "indice_qualita": 0.38,
+  "bloccanti_mancanti": [
+   "C2"
+  ],
+  "sovranita_digitale": 1
+ },
+ "_controlli": []
+}

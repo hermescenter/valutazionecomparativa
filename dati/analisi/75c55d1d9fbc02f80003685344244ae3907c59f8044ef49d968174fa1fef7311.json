@@ -1,0 +1,280 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "dai competenti uffici del CSI-Piemonte, dai quali si evince che - alla data odierna, 24 luglio 2020 - per l’approvvigionamento in oggetto",
+   "nota": "Sono indicati l'ente, l'oggetto, la data, il CUI, la RdA e i ruoli di chi firma (RUP, funzioni organizzative, CdA). Manca il CIG; requisito del progetto."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "il CSI ha avviato una sperimentazione sul campo della soluzione denominata openrpa (https://github.com/open-rpa/openrpa)",
+   "nota": "La valutazione è vera: considera il riuso, l'open source (openrpa sperimentato), lo sviluppo in proprio e il mercato. Il confronto però resta in parte generico e rimanda al Business Case, che non è allegato al testo."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non dice dove sarà pubblicato. Per rimediare: indicare la sezione di Amministrazione trasparente (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Per poter estendere su larga scala questa tecnologia, è indispensabile disporre di una piattaforma con sufficienti risorse tali da poter scalare sia in termini di robot eseguibili in contemporanea sia in termini di utenti utilizzatori.",
+   "nota": "Fabbisogno, caratteristiche enterprise indispensabili, volumi (survey su 200 processi), budget e durata sono descritti. Non distingue in modo esplicito i requisiti indispensabili da quelli desiderabili."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "capacità di far operare il “robot” su sistemi/applicazioni eterogenei (web application, desktop application, office automation, utilità di sistema operativo, ecc.)",
+   "nota": "Le esigenze sono funzionali e la gara è aperta. UiPath compare solo come prodotto usato nei progetti pilota, non come requisito."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La continuità con il prodotto dei progetti pilota non è usata come motivo: si va a gara aperta."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Non risulta, a seguito di consultazione dei principali cataloghi del riuso (sia i precedenti Cataloghi di riuso nazionale e locali sia il nuovo Catalogo Developers Italia), che le Pubbliche Amministrazioni abbiano sviluppato e reso disponibili in riuso prodotti di questa categoria.",
+   "nota": "Dice che il catalogo Developers Italia è stato consultato, ma non indica la data, le parole chiave né i risultati con link."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "le soluzioni open source disponibili si presentano chiaramente come progetti non sorretti da una comunità consolidata, con finalità di automazione locale.",
+   "nota": "Per openrpa ci sono la sperimentazione, la copertura dei requisiti e la comunità. Mancano la conformità dichiarata (interoperabilità, dati, accessibilità) e gli altri parametri LG Fase 2.2."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Ad oggi, risultano evidenti grandi limiti di prodotto, specialmente relativamente alla sicurezza, alla semplicità di utilizzo e, in generale, alla realizzazione di scenari, anche semplici, che risulta molto complessa ed articolata.",
+   "nota": "Openrpa è scartato con i requisiti non coperti e con una stima del costo di adattamento. Le altre soluzioni open source sono scartate come categoria, senza nomi (requisito del progetto)."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Dall’analisi effettuata tra le iniziative rilasciate in logiche aperte, il CSI ha individuato una soluzione di carattere locale, che non ha le caratteristiche richieste",
+   "nota": "La ricerca open source c'è e porta a un candidato con link, ma non dice su quali cataloghi è stata fatta (Developers Italia), né quando e con quali parole chiave."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il catalogo europeo EU OSS non è citato; requisito del progetto."
+  },
+  {
+   "id": "D4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La licenza di openrpa non è verificata. Per rimediare: indicare la licenza e la sua compatibilità con l'uso previsto."
+  },
+  {
+   "id": "D6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sia in termini di competenze specialistiche non disponibili in consorzio e, in generale, sul mercato",
+   "nota": "Le competenze non sono l'unico motivo (ci sono anche costi e tempi), ma non si valuta il supporto dell'open source da parte di un fornitore; requisito del progetto."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "Un investimento da parte del Consorzio per riprogettare ed estendere le iniziative open disponibili non può essere considerato praticabile sia sul piano economico, che richiederebbe uno sforzo considerevole e stimabile in decine di anni/uomo di sviluppo, sia in termini di tempistiche realizzative (3-4 anni)",
+   "nota": "La motivazione è legata a requisiti indispensabili (orchestrazione, sicurezza, non presidiato) e a un candidato nominato, con stima di costi e tempi di adattamento. La decisione la richiama."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "È stata esclusa, se pur valutata sulla base di esperienze di “web scraping” […] la possibilità di implementare con tecnologie di base (e.s selenium) una piattaforma di robotic automation.",
+   "nota": "Lo sviluppo ex novo è valutato ed escluso per tempi e costi, ma senza cifre specifiche per questa opzione."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la possibilità di cifratura delle informazioni, di definizione di utenti sulla piattaforma e loro accesso profilato RBAC",
+   "nota": "Sicurezza e protezione dei dati sono toccate. Mancano interoperabilità, accessibilità e soprattutto l'esportazione gratuita e completa dei dati in formato aperto, che va prevista come requisito di ammissione e non solo come premialità."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "non esistono standard ufficiali o di riferimento per consentire un porting agevole dei “robot” su piattaforme diverse",
+   "nota": "Alcuni criteri del c. 1-bis compaiono (sicurezza, interoperabilità), ma non c'è un confronto delle alternative criterio per criterio, né sui livelli di servizio."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Al fine di quantificare la spesa prevista sono stati utilizzati gli esiti dell’indagine esplorativa di mercato che aveva messo in competizione i principali player di mercato",
+   "nota": "Il costo della soluzione scelta è dettagliato e ha una fonte. Le alternative hanno solo una stima in anni/uomo: manca un TCO con lo stesso perimetro per tutte le soluzioni e il confronto on premise/cloud."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "richiedere all’aggiudicatario di un’eventuale successiva procedura di approvvigionamento per tecnologia di mercato RPA, alla scadenza del contratto discendente dalla gara in oggetto, di assorbire l’onere di migrazione dei “robot” (script robotizzazione)",
+   "nota": "Il lock-in è riconosciuto e sono previste azioni per contenerlo, ma il costo di uscita non è stimato."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2020, prima dell'1/8/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Pertanto, alla luce di quanto sopra esposto, nonché dell’esito della suddetta analisi tecnico-comparativa e del contesto in cui si inserisce l’approvvigionamento, si intende procedere con l’espletamento di una procedura ad evidenza pubblica",
+   "nota": "La decisione discende dall'analisi. Non ci sono pesi di confronto fra le alternative: i pesi 80/20 riguardano la gara."
+  },
+  {
+   "id": "G3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la possibilità di acquisire con licenza aperta le componenti e gli script, in modo da poter replicare la soluzione on premise.",
+   "nota": "Gli script dei robot sviluppati con i servizi accessori sono software. Il rilascio con licenza aperta è solo una premialità: mancano la titolarità per la PA e publiccode.yml (requisito del progetto)."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "In caso di esito positivo della sperimentazione, condotta nell’ambito del cantiere sopra citato, saranno conseguentemente valutati i possibili scenari evolutivi",
+   "nota": "Accenna a una rivalutazione dopo la sperimentazione, senza una scadenza precisa; requisito del progetto."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il luogo di trattamento dei dati, anche per la modalità cloud, non è indicato."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la giurisdizione extra-UE del fornitore."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non dice chi gestisce le chiavi crittografiche."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la possibilità di acquisire con licenza aperta le componenti e gli script, in modo da poter replicare la soluzione on premise.",
+   "nota": "Il codice aperto è solo una premialità di gara."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non analizza le dipendenze da fornitori extra-UE."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la possibilità di continuare a fruire dell’esecuzione dei robot già sviluppati anche per un periodo successivo (on premise) alla scadenza del conseguente rapporto contrattuale",
+   "nota": "Tratta la continuità a fine contratto (come premialità), non il ritiro del prodotto."
+  }
+ ],
+ "bloccanti_mancanti": [],
+ "indice_qualita": 0.44,
+ "esito": "parzialmente_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I2",
+  "I3",
+  "I4"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante"
+ ],
+ "sintesi": "Il provvedimento del CdA, con l'Allegato A, contiene una valutazione comparativa vera, cosa che va riconosciuta: richiama il riuso su Developers Italia, sperimenta una soluzione open source nominata (openrpa), esclude lo sviluppo in proprio e motiva la scelta del proprietario con requisiti precisi e una stima del costo di adattamento. Prevede anche azioni contro il lock-in. Nessun requisito bloccante ha qualità 0, ma l'indice è basso (0,44) per questi motivi: le ricerche sui cataloghi non sono documentate; non si verificano la licenza né il catalogo UE; il TCO non confronta le alternative; il costo di uscita non è stimato; manca l'esportazione dei dati in formato aperto tra i requisiti di ammissione. Il Business Case (Allegato A.1), citato come base dell'analisi, non è nel testo.",
+ "miglioramenti": [
+  "E3: inserire nel capitolato come requisiti di ammissione l'interoperabilità, l'accessibilità e l'esportazione gratuita e completa di dati e script dei robot in formato aperto, non solo come premialità.",
+  "C2/D1: documentare le ricerche su Developers Italia (e, per l'open source, anche su altri cataloghi) con data, parole chiave ed elenco dei risultati con link.",
+  "F3/F2: stimare il costo di uscita (migrazione dei robot) e confrontare il TCO quinquennale della soluzione di mercato con quello delle alternative, con lo stesso perimetro.",
+  "D4/C3: per openrpa e per gli altri progetti open source esaminati, indicare la licenza (approvata OSI) e i parametri LG di qualità e conformità.",
+  "D3: estendere la ricerca open source all'EU OSS Catalogue (requisito del progetto)."
+ ],
+ "_meta": {
+  "sha256": "75c55d1d9fbc02f80003685344244ae3907c59f8044ef49d968174fa1fef7311",
+  "url": "https://trasparenza.csi.it/media/3942/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T12:46:15+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.4325182
+ },
+ "_calcolato": {
+  "esito": "parzialmente_conforme",
+  "indice_qualita": 0.44,
+  "bloccanti_mancanti": [],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}
