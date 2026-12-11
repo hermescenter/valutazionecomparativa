@@ -19,7 +19,7 @@ description: "Cruscotto pubblico: per ogni documento di valutazione comparativa 
 
 {% assign a = site.data.analisi %}
 {% if a and a.schede.size > 0 %}
-<p class="small text-muted">Aggiornato: {{ a.aggiornato | slice: 0, 10 }} · requisiti e skill {{ a.skill_versione }} · dati CC BY-SA 4.0: <a href="{{ site.repo }}/blob/main/dati/export/analisi.json">analisi.json</a> · metodo: <a href="{{ site.repo }}/tree/main/skill/analisi-valutazione-comparativa">skill di analisi</a> e <a href="{{ site.repo }}/blob/main/strumenti/analisi_llm.py">script</a></p>
+<p class="small text-muted">Aggiornato: {{ a.aggiornato | slice: 0, 10 }} · requisiti e skill {{ a.skill_versione }} · dati CC BY-SA 4.0: <a href="{{ site.repo }}/blob/main/dati/export/analisi.json">analisi.json</a> · metodo: <a href="{{ site.repo }}/tree/main/skill/analisi-valutazione-comparativa">skill di analisi</a> (<a href="{{ '/skill.html' | relative_url }}">come usare gli skill</a>) e <a href="{{ site.repo }}/blob/main/strumenti/analisi_llm.py">script</a></p>
 
 <div id="vc-riepilogo" class="vc-riepilogo" aria-live="polite"></div>
 

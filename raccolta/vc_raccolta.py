@@ -8,7 +8,9 @@ Flusso:
   scarica                 scarica i semi (una richiesta ogni N secondi per sito). I semi sono atti pubblicati
                           per obbligo di legge: se robots.txt li esclude si scaricano lo stesso e il divieto
                           si registra (art. 9, c. 1, d.lgs. 33/2013 vieta filtri ai motori di ricerca
-                          in «Amministrazione trasparente»); niente CAPTCHA, login o blocchi 403 aggirati;
+                          in «Amministrazione trasparente»). Se il server rifiuta (403, TLS, rete) riprova con
+                          raccolta/rete/scarica.mjs: Chrome dal server, poi Chrome dalla connessione residenziale
+                          (via registrata in `accesso`); niente CAPTCHA, login o moduli;
                           da una pagina HTML segue i link a documenti (PDF, DOC, ODT…) che
                           sembrano valutazioni comparative, un solo livello
   analizza                estrae il testo (pdftotext, OCR con tesseract se serve), riconosce i documenti
@@ -59,6 +61,8 @@ CREATE TABLE IF NOT EXISTS file(
   sha256 TEXT PRIMARY KEY, percorso TEXT, mime TEXT, byte INTEGER, primo_url TEXT, scaricato_il TEXT);
 CREATE TABLE IF NOT EXISTS url_file(
   url TEXT, sha256 TEXT, seme TEXT, scaricato_il TEXT, PRIMARY KEY(url, sha256));
+CREATE TABLE IF NOT EXISTS accesso(
+  url TEXT PRIMARY KEY, via TEXT, visto_il TEXT);
 CREATE TABLE IF NOT EXISTS robots_vieta(
   url TEXT PRIMARY KEY, sito TEXT, visto_il TEXT);
 CREATE TABLE IF NOT EXISTS documenti(
@@ -234,6 +238,41 @@ def cmd_scarica(db, a):
             db.execute("UPDATE semi SET stato='errore', ultimo_tentativo=?, errore=? WHERE url=?", (ora(), str(e)[:300], url))
             print(f"[{i}/{len(righe)}] errore {e}: {url}")
         db.commit()
+    if not a.senza_rete:
+        scarica_con_rete(db, a, [u for (u,) in righe])
+
+
+class Risposta:  # quel che serve ad archivia() di una risposta di requests
+    def __init__(self, url, mime):
+        self.url, self.headers = url, {"content-type": mime}
+
+
+def scarica_con_rete(db, a, urls):
+    """Riprova i semi falliti con Chrome dal server e poi da casa (raccolta/rete/scarica.mjs)."""
+    falliti = [u for u in urls if db.execute("SELECT 1 FROM semi WHERE url=? AND stato='errore'", (u,)).fetchone()]
+    if not falliti:
+        return
+    cartella = REPO / "raccolta/rete"
+    if not (cartella / "node_modules").exists():
+        print("rete: manca node_modules → cd raccolta/rete && npm install")
+        return
+    tmp = a.dati / "tmp-rete"
+    print(f"rete: riprovo {len(falliti)} semi con Chrome (server, poi casa)")
+    out = subprocess.run(["node", "scarica.mjs", "--out", str(tmp), *falliti], cwd=cartella,
+                         capture_output=True, text=True, timeout=600 + 120 * len(falliti)).stdout
+    for riga in out.splitlines():
+        x = json.loads(riga)
+        if not x.get("ok"):
+            print("   rete: non scaricato", x["url"], x.get("tentativi"))
+            continue
+        f = Path(x["file"]) if Path(x["file"]).is_absolute() else cartella / x["file"]
+        corpo = f.read_bytes()
+        f.unlink()
+        archivia(db, a.dati, x["url"], x["url"], Risposta(x["url_finale"], x["mime"]), corpo)
+        db.execute("INSERT OR REPLACE INTO accesso VALUES(?,?,?)", (x["url"], x["via"], ora()))
+        db.execute("UPDATE semi SET stato='scaricato', ultimo_tentativo=?, errore=NULL WHERE url=?", (ora(), x["url"]))
+        print(f"   rete: ok via {x['via']} {len(corpo)//1024} kB: {x['url']}")
+    db.commit()
 
 
 # ---------------------------------------------------------------- analizza
@@ -366,13 +405,15 @@ def cmd_analizza(db, a):
 # ---------------------------------------------------------------- esporta / stato
 CAMPI = ["sha256", "url", "ente", "tipo_ente", "titolo", "data_documento", "tipo_documento", "oggetto_software",
          "fornitore_scelto", "esito", "pagine", "ocr", "punteggio", "classe", "segnali", "cig", "fornitori_citati",
-         "robots_vieta"]  # robots.txt del sito esclude il documento: segnale sull'art. 9 d.lgs. 33/2013
+         "robots_vieta",  # robots.txt del sito esclude il documento: segnale sull'art. 9 d.lgs. 33/2013
+         "accesso"]       # via di scarico se non diretta: browser (WAF, TLS) o casa (IP dei datacenter bloccati)
 
 
 def cmd_esporta(db, a):
     righe = [dict(r) for r in db.execute(
-        f"SELECT {','.join(CAMPI[:-1])}, EXISTS(SELECT 1 FROM robots_vieta v WHERE v.url IN "
-        "(documenti.url, documenti.seme)) AS robots_vieta FROM documenti WHERE classe IN ('valutazione_comparativa','candidato') "
+        f"SELECT {','.join(CAMPI[:-2])}, EXISTS(SELECT 1 FROM robots_vieta v WHERE v.url IN "
+        "(documenti.url, documenti.seme)) AS robots_vieta, (SELECT via FROM accesso x WHERE x.url IN "
+        "(documenti.url, documenti.seme)) AS accesso FROM documenti WHERE classe IN ('valutazione_comparativa','candidato') "
         "ORDER BY classe DESC, ente, data_documento")]
     # documenti segnalati (ricerca web, segnalazioni) ma non scaricati: robots.txt, accesso negato, errore
     for r in db.execute("""SELECT url, ente, tipo_ente, titolo, data_documento, tipo_documento, oggetto_software,
@@ -414,6 +455,7 @@ def main():
     s.add_argument("--limite", type=int, default=1000)
     s.add_argument("--pausa", type=float, default=PAUSA)
     s.add_argument("--max-figli", type=int, default=10)
+    s.add_argument("--senza-rete", action="store_true", help="niente seconda prova con Chrome e connessione di casa")
     s = sub.add_parser("analizza")
     s.add_argument("--tutti", action="store_true", help="rianalizza anche i file già analizzati")
     s.add_argument("--senza-ocr", action="store_true")

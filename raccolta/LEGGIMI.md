@@ -1,6 +1,6 @@
 # Raccolta dei documenti di valutazione comparativa
 
-Crawler del progetto (ticket #15, #16). Codice: `raccolta/vc_raccolta.py` (Python 3, `requests`, `beautifulsoup4`; `pdftotext`/`pdfinfo` di poppler, `tesseract` con lingua `ita` per l'OCR).
+Crawler del progetto (ticket #15, #16). Codice: `raccolta/vc_raccolta.py` (Python 3, `requests`, `beautifulsoup4`; `pdftotext`/`pdfinfo` di poppler, `tesseract` con lingua `ita` per l'OCR). Seconda prova per i siti che rifiutano il server: `raccolta/rete/scarica.mjs` (Node 18+, `playwright-core` con il Chrome di sistema; `cd raccolta/rete && npm install`): Chrome dal server, poi Chrome dalla connessione residenziale comune del server (SOCKS 127.0.0.1:1080, `/opt/residenziale/LEGGIMI.md`); se il tunnel è spento si ferma. `scarica --senza-rete` la salta.
 
 ```bash
 # come utente del progetto, dati in ~/dati (fuori da git)

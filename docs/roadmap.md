@@ -74,6 +74,7 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 - {:.da} Indice locale del catalogo Developers Italia e del catalogo UE ([#24](https://github.com/hermescenter/valutazionecomparativa/issues/24)).
 - {:.fatto} [Requisiti per un documento di valutazione comparativa](requisiti.html): versione 0.1, poi 0.2 dopo una revisione critica su documenti reali e 0.3 dopo la revisione di quattro LLM di terze parti (10/12/2026).
 - {:.corso} Istruzioni per LLM (skill 0.3 nel repository, riviste da un agente critico e da un pannello di LLM di terze parti) per **valutare** un documento ([#25](https://github.com/hermescenter/valutazionecomparativa/issues/25)) e per **scriverne** uno nuovo ([#26](https://github.com/hermescenter/valutazionecomparativa/issues/26)).
+- {:.fatto} Pagina [Gli skill per LLM](skill.html): che cos'è uno skill e come usare i due skill del progetto con Claude, ChatGPT, Gemini, Mistral, Copilot e modelli locali, con esempi (11/12/2026).
 - {:.da} Applicazione con procedura guidata che propone le alternative open source ([#28](https://github.com/hermescenter/valutazionecomparativa/issues/28)).
 - {:.da} Prove con gli enti pilota.
 </div>
