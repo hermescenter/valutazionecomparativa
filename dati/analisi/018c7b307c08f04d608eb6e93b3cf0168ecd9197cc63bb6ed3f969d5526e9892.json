@@ -1,0 +1,287 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "Torino, 13 dicembre 2022",
+   "nota": "Sono indicati l'ente, l'oggetto, il CUI, le date del provvedimento e dell'Allegato 1 e i ruoli: RUP della Funzione Infrastrutture e Funzione Acquisti. Il CIG non compare."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "L’esito dell’analisi comparativa ha portato ad individuare come unica soluzione",
+   "nota": "C'è una vera analisi per scenari (make, riuso, open source, buy), sostenuta da un avviso pubblico identificato (APIM22_012, con le date di pubblicazione). Non sono nominate alternative concrete e gli esiti dell'avviso non sono riportati."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice dove è pubblicato (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "ha la necessità di acquisire sottoscrizioni software per la gestione",
+   "nota": "Il fabbisogno funzionale è descritto bene, con budget e durata. Manca la distinzione fra requisiti indispensabili e non indispensabili."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "fornire in modo semplice, intuitivo ed integrato (cioè attraverso un’unica",
+   "nota": "Le esigenze sono scritte in termini funzionali. L'oggetto dell'acquisto, però, è definito con il marchio fin dal titolo e alcune voci riprendono i nomi delle funzioni del prodotto (Self-Service, Replication, Fast Recovery)."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La continuità con l'esistente non viene invocata."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "né si è rinvenuta alcuna soluzione per la virtualizzazione delle basi",
+   "nota": "Viene citato il catalogo Developers Italia con l'esito, ma mancano la data, le parole chiave e i risultati della ricerca."
+  },
+  {
+   "id": "C3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non è individuato nessun candidato a riuso od open source."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento dichiara che non esistono candidati, invece di scartarne qualcuno. L'assenza di candidati si valuta in C2 e D1."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Scenario “open source”: non sono presenti soluzioni per la virtualizzazione",
+   "nota": "L'assenza di soluzioni open source è affermata senza indicare dove e come si è cercato. Conta però l'avviso pubblico e la ricerca generica sul catalogo Developers Italia."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il catalogo europeo EU OSS non è citato (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non c'è nessun candidato open source."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Le competenze sono invocate solo contro lo sviluppo ex novo, non per scartare l'open source."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "hanno indicato in “Delphix” la sola piattaforma",
+   "nota": "L'impossibilità poggia su analisi di mercato senza fonte precisa e sull'esito dell'avviso, che non è riportato. Manca il legame fra i requisiti indispensabili e candidati nominati."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "tramite specifico progetto di sviluppo: tale operazione è risultata non",
+   "nota": "Lo sviluppo ex novo è escluso con un motivo generico (competenze, sostenibilità), senza stime di costi o tempi."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "supportare l’implementazione dei requisiti di compliance e sicurezza (GDPR) e",
+   "nota": "Sicurezza e protezione dei dati compaiono solo come funzioni richieste. Mancano accessibilità, interoperabilità come requisito di ammissione ed esportazione gratuita dei dati in formato aperto. Il § 11 esclude perfino la protezione dei dati personali, anche se il prodotto lavora su copie dei database di produzione."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "di Platinum Support (manutenzione e supporto tecnico 24x7x365);",
+   "nota": "Livelli di servizio e costo sono indicati solo per la soluzione scelta. Non c'è un confronto sui criteri del c. 1-bis."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "L’importo complessivo è stato determinato sulla base delle informazioni acquisite",
+   "nota": "Le voci sono separate e la fonte dei prezzi è indicata, ma coprono solo 12 mesi e una sola soluzione. Manca il costo sul ciclo di vita."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non c'è nessun costo di uscita o di migrazione verso altre soluzioni. Per una scelta proprietaria il requisito è bloccante."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2022, prima dell'1/8/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Pertanto, allo stato attuale, in considerazione di tutto quanto sopra esposto, si è",
+   "nota": "La decisione discende dall'analisi per scenari e dall'avviso. Non si usano pesi."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sviluppa né si modifica software: si acquistano sottoscrizioni e servizi di avvio."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice quando rifare la valutazione: le sottoscrizioni durano 12 mesi e sono rinnovabili (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la localizzazione dei dati."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la giurisdizione del produttore."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la gestione delle chiavi."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta il codice aperto, l'audit o le API."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta le dipendenze extra-UE."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non tratta la continuità in caso di ritiro del prodotto."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "F3"
+ ],
+ "indice_qualita": 0.38,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I1",
+  "I2",
+  "I3",
+  "I4",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "affermazioni_da_verificare",
+  "allegato_mancante"
+ ],
+ "sintesi": "Il CSI-Piemonte sceglie una soluzione proprietaria (Delphix, 137.000 €) e svolge una vera analisi art. 68 per scenari: make, riuso, open source, buy. È un punto di forza l'avviso pubblico APIM22_012, con date e sedi di pubblicazione. Le ricerche su riuso e open source però non sono documentate: mancano date, parole chiave e risultati. L'assenza di soluzioni open source e il primato di Delphix nelle analisi di mercato sono affermati senza fonte. I costi coprono solo la soluzione scelta e 12 mesi. Manca il costo di uscita (F3, bloccante per il proprietario), e sono deboli i requisiti di ammissione (E3). L'esito non conforme dipende da un requisito OBBLIGO (F3). Riguarda il documento, non la legittimità dell'atto.",
+ "miglioramenti": [
+  "F3: stimare il costo di uscita, cioè migrare dati e processi verso un'altra soluzione alla scadenza, indicando metodo e fonte.",
+  "E3: dichiarare e documentare i 5 requisiti di ammissione del prodotto (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita dei dati in formato aperto), con riscontro contrattuale.",
+  "C2/D1: documentare le ricerche su Developers Italia (data, parole chiave, risultati con link) e riportare in sintesi gli esiti dell'avviso APIM22_012, con le soluzioni pervenute.",
+  "F2: estendere il TCO al ciclo di vita pluriennale (rinnovi, manutenzione, personale) e confrontarlo almeno con lo scenario make.",
+  "D3: estendere la ricerca open source all'EU OSS Catalogue e indicare le fonti delle analisi di mercato citate (requisito del progetto)."
+ ],
+ "_meta": {
+  "sha256": "018c7b307c08f04d608eb6e93b3cf0168ecd9197cc63bb6ed3f969d5526e9892",
+  "url": "https://trasparenza.csi.it/media/5320/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T08:50:43+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.395008
+ },
+ "_calcolato": {
+  "esito": "non_conforme",
+  "indice_qualita": 0.38,
+  "bloccanti_mancanti": [
+   "F3"
+  ],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

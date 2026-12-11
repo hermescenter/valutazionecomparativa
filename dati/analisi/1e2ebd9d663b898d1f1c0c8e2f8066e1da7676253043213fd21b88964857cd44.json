@@ -1,0 +1,289 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_rinvio",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Procedimento (RUP) di riferimento per la presente iniziativa (rif. CUI",
+   "nota": "Sono indicati l'ente, l'oggetto, il codice CUI, le date (4 e 6 ottobre 2022) e le funzioni che firmano. Manca il CIG."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Tale analisi ha stabilito la necessità di usufruire di una soluzione di mercato e in",
+   "nota": "Il testo riporta solo l'esito dell'analisi comparativa e rinvia al Business Case (Allegato A, omesso). Nel documento non c'è un confronto fra soluzioni a riuso, open source e proprietarie."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non dice dove è pubblicata la valutazione comparativa (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "integrare con la piattaforma di telefonia VoIP Open Source Sipxcom in uso presso",
+   "nota": "Sono descritti il fabbisogno (posti operatore per normovedenti, ipovedenti e non vedenti; integrazione con Sipxcom), il budget e i tempi. I requisiti minimi però non sono elencati e i requisiti indispensabili non sono distinti dagli altri."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "comparativa ex art. 68 CAD per l’individuazione di una soluzione software “Posto",
+   "nota": "L'esigenza è espressa in termini funzionali (posto operatore VoIP SIP con gestione delle code). I prodotti compaiono solo come esito della ricerca."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La continuità non è usata per motivare la scelta del posto operatore: l'integrazione con Sipxcom è un vincolo tecnico."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nel testo non c'è traccia di una ricerca di soluzioni a riuso su Developers Italia: risultano solo un avviso pubblico di mercato e la verifica delle convenzioni Consip."
+  },
+  {
+   "id": "C3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Nel testo non compare alcun candidato a riuso od open source."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Telenia Software S.r.l. le uniche in grado di soddisfare i requisiti minimi richiesti.",
+   "nota": "Tutte le altre soluzioni sono escluse in blocco, senza nominare candidati a riuso od open source e senza indicare il requisito indispensabile che non coprono (requisito del progetto)."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nel testo non è documentata alcuna ricerca di soluzioni open source su Developers Italia."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il catalogo europeo EU OSS non è consultato (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non c'è alcun candidato open source."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La mancanza di competenze interne non è usata per scartare l'open source."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Tale analisi ha stabilito la necessità di usufruire di una soluzione di mercato e in",
+   "nota": "L'impossibilità di usare riuso od open source è affermata come esito del Business Case, ma nel testo non è motivata con requisiti indispensabili o con candidati nominati."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca il confronto con lo sviluppo ex novo («make or buy»)."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "n. 2 licenze software per posto operatore ipo-vedente con moduli di",
+   "nota": "Fra i 5 requisiti di ammissione è trattata solo l'accessibilità. Non sono considerati l'interoperabilità in forma esplicita, la sicurezza, la protezione dei dati e l'esportazione dei dati in formato aperto."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "diretto alla società Iset Telecom S.r.l. individuata sulla base della comparazione di",
+   "nota": "Il confronto fra le due soluzioni proprietarie riguarda solo il prezzo. Gli altri criteri del c. 1-bis non sono applicati nel testo."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "L’importo di spesa per i servizi di assistenza e manutenzione, pari a Euro",
+   "nota": "I costi (fornitura e manutenzione per 36 mesi) sono indicati solo per la soluzione scelta. Mancano il ciclo di vita e il confronto con lo stesso perimetro."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è stimato alcun costo di uscita dalla soluzione proprietaria."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2022, prima dell'applicazione del Regolamento ACN 21007/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Si applica il criterio di aggiudicazione del minor prezzo ai sensi dell’art. 95,",
+   "nota": "La scelta discende dal minor prezzo fra due prodotti già selezionati. Il confronto che ha portato alla selezione non compare nel testo (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Si acquistano licenze con installazione e configurazione: non si sviluppa e non si modifica software."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è indicato quando rifare la valutazione, per esempio alla scadenza dei 36 mesi di manutenzione (requisito del progetto)."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è trattato."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è trattato."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è trattato."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Operatore VOIP SIP con Gestione Code di Chiamata” (rif. APIM21_008), sono",
+   "nota": "Si richiede il protocollo SIP, che è uno standard aperto. Codice aperto e diritto di audit non sono trattati."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è trattato."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non è trattato."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "C2",
+  "D1",
+  "F3"
+ ],
+ "indice_qualita": 0.25,
+ "esito": "non_valutabile",
+ "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "sovranita_digitale": 0,
+ "segnali": [
+  "I2",
+  "I4",
+  "I7"
+ ],
+ "confidenza": "bassa",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "data_incerta"
+ ],
+ "sintesi": "Provvedimento del CSI Piemonte (6 ottobre 2022) per l'acquisto della console Telenia T-Console per la Città Metropolitana di Torino, per 55.895 €. Per la valutazione comparativa ex art. 68 il documento rinvia al Business Case «Posto operatore VoIP» (Allegato A, rif. APIM21_008), che è omesso: per questo l'esito è non valutabile. Va riconosciuta la coerenza con la piattaforma open source Sipxcom e l'attenzione all'accessibilità. Il testo disponibile però non documenta la ricerca di soluzioni a riuso od open source, il confronto con lo sviluppo ex novo e il costo di uscita. La valutazione è redatta dall'in house che riceve l'affidamento (segnale I7). Valutato da solo, il testo sarebbe non conforme. La data del documento (2022) non coincide con quella dei metadati (2021).",
+ "miglioramenti": [
+  "C2/D1: pubblicare il Business Case (Allegato A) oppure riportare nel provvedimento la ricerca su Developers Italia (data, parole chiave, risultati con link) per riuso e open source.",
+  "E1/C4: per ogni soluzione a riuso od open source esclusa, indicare quale requisito minimo indispensabile non copre e perché adattarla costa troppo o richiede troppo tempo.",
+  "F3/F2: stimare per entrambe le soluzioni il costo complessivo sui 36 mesi e oltre, compreso il costo di uscita (migrazione verso un'altra console).",
+  "E3: dichiarare, con un riscontro, che la soluzione scelta rispetta interoperabilità, sicurezza, protezione dei dati, accessibilità ed esportazione gratuita dei dati in formato aperto.",
+  "G5: indicare quando rifare la valutazione, per esempio alla scadenza della manutenzione triennale (requisito del progetto)."
+ ],
+ "_meta": {
+  "sha256": "1e2ebd9d663b898d1f1c0c8e2f8066e1da7676253043213fd21b88964857cd44",
+  "url": "https://trasparenza.csi.it/media/5226/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T09:04:18+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.2394222
+ },
+ "_calcolato": {
+  "esito": "non_valutabile",
+  "indice_qualita": 0.25,
+  "bloccanti_mancanti": [
+   "C2",
+   "D1",
+   "F3"
+  ],
+  "sovranita_digitale": 0
+ },
+ "_controlli": []
+}

@@ -1,6 +1,6 @@
 # STATE — punto di ripresa
 
-**Aggiornato:** 10/12/2026 sera (primo ciclo del cruscotto)
+**Aggiornato:** 11/12/2026 (crawler 0.2, robots.txt e art. 9 d.lgs. 33/2013)
 
 ## Fatto
 - Repository `hermescenter/valutazionecomparativa`: README, LICENSE (AGPL-3.0), AGENTS.md, CLAUDE.md, DECISIONI.md, STATE.md. `BRIEF.md` solo in locale (D-13).
@@ -13,6 +13,8 @@
 
 - Requisiti e skill LLM **0.3** (`docs/requisiti.md`, `skill/`): 0.2 dalla revisione avversariale su documenti reali (`lavoro/revisione-avversariale.md`, locale), 0.3 dalla revisione di ChatGPT, Grok, DeepSeek e Qwen (`revisioni/llm/2026-12-10-sintesi-revisioni-skill.md`); skill di 55 e 66 righe, schema JSON a parte; ricerca su Linee guida e modelli (`docs/ricerca/linee-guida-e-modelli.md`).
 - Crawler v0.1 (`raccolta/`), base dati in `~valutazionecomparativa/dati` (SQLite + archivio sha256); primo giro 10/12/2026 su 107 semi: 19 valutazioni, 23 candidati, 63 non scaricati (52 robots.txt di CSI Piemonte, 10 Insubria 403, 1 errore). Esportazione in `dati/export/` e pagina Base dati.
+- Crawler v0.2 (11/12/2026, D-26): i documenti obbligatori esclusi da `robots.txt` si scaricano e il divieto si registra (art. 9 d.lgs. 33/2013). Scaricati i 51 documenti di CSI Piemonte e la pagina INDIRE: ora 33 valutazioni e 70 candidati. Restano non scaricati 11 documenti: 10 Università dell'Insubria (403) e 1 Regione Marche (certificato TLS incompleto).
+- Analisi LLM dei nuovi documenti di CSI Piemonte: 13 schede l'11/12/2026 (cruscotto a 65 schede), poi interrotta per memoria del server esaurita. Per riprendere: `python3 strumenti/analisi_llm.py` (rifà solo le schede mancanti).
 
 - **Primo ciclo del cruscotto (10/12/2026):**
   - nuovi semi verificati dal pannello LLM (`dati/semi/pannello-llm-2026-12-10.csv`);

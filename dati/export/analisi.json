@@ -1,9 +1,1500 @@
 {
- "aggiornato": "2026-12-10T18:46:05+01:00",
+ "aggiornato": "2026-12-11T09:06:44+01:00",
  "skill_versione": "0.3 (10/12/2026)",
  "impronta_skill": "be7c13f240e5",
  "licenza": "CC BY-SA 4.0",
  "schede": [
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_valutazione",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 3,
+     "citazione": "Torino, 13 dicembre 2022",
+     "nota": "Sono indicati l'ente, l'oggetto, il CUI, le date del provvedimento e dell'Allegato 1 e i ruoli: RUP della Funzione Infrastrutture e Funzione Acquisti. Il CIG non compare."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "L’esito dell’analisi comparativa ha portato ad individuare come unica soluzione",
+     "nota": "C'è una vera analisi per scenari (make, riuso, open source, buy), sostenuta da un avviso pubblico identificato (APIM22_012, con le date di pubblicazione). Non sono nominate alternative concrete e gli esiti dell'avviso non sono riportati."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non dice dove è pubblicato (requisito del progetto)."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "ha la necessità di acquisire sottoscrizioni software per la gestione",
+     "nota": "Il fabbisogno funzionale è descritto bene, con budget e durata. Manca la distinzione fra requisiti indispensabili e non indispensabili."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "fornire in modo semplice, intuitivo ed integrato (cioè attraverso un’unica",
+     "nota": "Le esigenze sono scritte in termini funzionali. L'oggetto dell'acquisto, però, è definito con il marchio fin dal titolo e alcune voci riprendono i nomi delle funzioni del prodotto (Self-Service, Replication, Fast Recovery)."
+    },
+    {
+     "id": "B5",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La continuità con l'esistente non viene invocata."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "né si è rinvenuta alcuna soluzione per la virtualizzazione delle basi",
+     "nota": "Viene citato il catalogo Developers Italia con l'esito, ma mancano la data, le parole chiave e i risultati della ricerca."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non è individuato nessun candidato a riuso od open source."
+    },
+    {
+     "id": "C4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento dichiara che non esistono candidati, invece di scartarne qualcuno. L'assenza di candidati si valuta in C2 e D1."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Scenario “open source”: non sono presenti soluzioni per la virtualizzazione",
+     "nota": "L'assenza di soluzioni open source è affermata senza indicare dove e come si è cercato. Conta però l'avviso pubblico e la ricerca generica sul catalogo Developers Italia."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il catalogo europeo EU OSS non è citato (requisito del progetto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non c'è nessun candidato open source."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Le competenze sono invocate solo contro lo sviluppo ex novo, non per scartare l'open source."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "hanno indicato in “Delphix” la sola piattaforma",
+     "nota": "L'impossibilità poggia su analisi di mercato senza fonte precisa e sull'esito dell'avviso, che non è riportato. Manca il legame fra i requisiti indispensabili e candidati nominati."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "tramite specifico progetto di sviluppo: tale operazione è risultata non",
+     "nota": "Lo sviluppo ex novo è escluso con un motivo generico (competenze, sostenibilità), senza stime di costi o tempi."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "supportare l’implementazione dei requisiti di compliance e sicurezza (GDPR) e",
+     "nota": "Sicurezza e protezione dei dati compaiono solo come funzioni richieste. Mancano accessibilità, interoperabilità come requisito di ammissione ed esportazione gratuita dei dati in formato aperto. Il § 11 esclude perfino la protezione dei dati personali, anche se il prodotto lavora su copie dei database di produzione."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "di Platinum Support (manutenzione e supporto tecnico 24x7x365);",
+     "nota": "Livelli di servizio e costo sono indicati solo per la soluzione scelta. Non c'è un confronto sui criteri del c. 1-bis."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "L’importo complessivo è stato determinato sulla base delle informazioni acquisite",
+     "nota": "Le voci sono separate e la fonte dei prezzi è indicata, ma coprono solo 12 mesi e una sola soluzione. Manca il costo sul ciclo di vita."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non c'è nessun costo di uscita o di migrazione verso altre soluzioni. Per una scelta proprietaria il requisito è bloccante."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento è del 2022, prima dell'1/8/2024."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Pertanto, allo stato attuale, in considerazione di tutto quanto sopra esposto, si è",
+     "nota": "La decisione discende dall'analisi per scenari e dall'avviso. Non si usano pesi."
+    },
+    {
+     "id": "G3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non si sviluppa né si modifica software: si acquistano sottoscrizioni e servizi di avvio."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non dice quando rifare la valutazione: le sottoscrizioni durano 12 mesi e sono rinnovabili (requisito del progetto)."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta la localizzazione dei dati."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta la giurisdizione del produttore."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta la gestione delle chiavi."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta il codice aperto, l'audit o le API."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta le dipendenze extra-UE."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta la continuità in caso di ritiro del prodotto."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "F3"
+   ],
+   "indice_qualita": 0.38,
+   "esito": "non_conforme",
+   "motivo_non_valutabile": null,
+   "sovranita_digitale": 0,
+   "segnali": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I9"
+   ],
+   "confidenza": "media",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "affermazioni_da_verificare",
+    "allegato_mancante"
+   ],
+   "sintesi": "Il CSI-Piemonte sceglie una soluzione proprietaria (Delphix, 137.000 €) e svolge una vera analisi art. 68 per scenari: make, riuso, open source, buy. È un punto di forza l'avviso pubblico APIM22_012, con date e sedi di pubblicazione. Le ricerche su riuso e open source però non sono documentate: mancano date, parole chiave e risultati. L'assenza di soluzioni open source e il primato di Delphix nelle analisi di mercato sono affermati senza fonte. I costi coprono solo la soluzione scelta e 12 mesi. Manca il costo di uscita (F3, bloccante per il proprietario), e sono deboli i requisiti di ammissione (E3). L'esito non conforme dipende da un requisito OBBLIGO (F3). Riguarda il documento, non la legittimità dell'atto.",
+   "miglioramenti": [
+    "F3: stimare il costo di uscita, cioè migrare dati e processi verso un'altra soluzione alla scadenza, indicando metodo e fonte.",
+    "E3: dichiarare e documentare i 5 requisiti di ammissione del prodotto (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita dei dati in formato aperto), con riscontro contrattuale.",
+    "C2/D1: documentare le ricerche su Developers Italia (data, parole chiave, risultati con link) e riportare in sintesi gli esiti dell'avviso APIM22_012, con le soluzioni pervenute.",
+    "F2: estendere il TCO al ciclo di vita pluriennale (rinnovi, manutenzione, personale) e confrontarlo almeno con lo scenario make.",
+    "D3: estendere la ricerca open source all'EU OSS Catalogue e indicare le fonti delle analisi di mercato citate (requisito del progetto)."
+   ],
+   "_meta": {
+    "sha256": "018c7b307c08f04d608eb6e93b3cf0168ecd9197cc63bb6ed3f969d5526e9892",
+    "url": "https://trasparenza.csi.it/media/5320/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T08:50:43+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.395008,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_conforme",
+    "indice_qualita": 0.38,
+    "bloccanti_mancanti": [
+     "F3"
+    ],
+    "sovranita_digitale": 0
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "Provvedimento affidamento diretto per acquisizione sottoscrizioni software Delphix per virtualizzazione base dati (ES22_052_MEPA)",
+    "data_documento": "2022",
+    "url": "https://trasparenza.csi.it/media/5320/download",
+    "classe": "candidato"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_valutazione",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 3,
+     "citazione": "Procedimento (RUP) di riferimento per la presente iniziativa (rif. CUI",
+     "nota": "Il documento indica l'ente, l'oggetto, il codice ES23_037, il CUI, la data dell'Allegato 1 (27 luglio 2023), il RUP e la Funzione Acquisti che lo approva. Il CIG non c'è."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Al termine della verifica delle proposte pervenute, si è provveduto ad attivare",
+     "nota": "C'è un confronto reale: avviso pubblico, scenari make, open source, riuso e buy, confronto fra Thales ed Entrust su requisiti e costi. Le parti su riuso e open source restano però sommarie."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Pubblicato il 5 settembre 2023",
+     "nota": "Il documento dà la data di pubblicazione ma non dice dove è pubblicato (requisito del progetto). Per migliorare: indicare la sezione Amministrazione trasparente."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "adottare un meccanismo di cifratura di tipo BYOK (Bring Your Own Key) e",
+     "nota": "Il fabbisogno è ben descritto: requisiti ACN, BYOK, HSM, multi-tenant, requisiti obbligatori e informativi, budget e durata. Il documento completo dei requisiti però non è nel testo."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Il sistema di Enterprise Key Management, oggetto di acquisizione, deve pertanto",
+     "nota": "Le esigenze sono scritte in termini di funzioni. Thales compare però già nell'oggetto ed è usata come termine di paragone («inadeguata rispetto a quella di Thales»). Requisito del progetto."
+    },
+    {
+     "id": "B5",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La continuità con l'esistente non è invocata come motivo."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "equivalenti, né si è rinvenuta alcuna soluzione per il Key Management sul",
+     "nota": "Il documento cita il catalogo Developers Italia con l'esito, ma senza data, parole chiave né link ai risultati."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non è indicato nessun candidato a riuso od open source."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "scenario “Open Source”: non sono presenti soluzioni per il Key Management",
+     "nota": "L'intera categoria open source è scartata senza una ricerca documentata e senza nominare soluzioni; c'è anche un argomento generico sull'hardware HSM. Requisito del progetto."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "scenario “Open Source”: non sono presenti soluzioni per il Key Management",
+     "nota": "Il documento dichiara che non esistono soluzioni open source, ma non dice dove ha cercato (Developers Italia o altri cataloghi), né quando né con quali parole chiave."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non cita il catalogo europeo EU OSS (requisito del progetto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non c'è nessun candidato open source."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Le competenze sono invocate solo per lo sviluppo ex novo, non per scartare l'open source."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "dell’impossibilità di indirizzare, con analoghi criteri, la scelta dell’hardware HSM",
+     "nota": "L'impossibilità di usare riuso od open source è motivata in modo generico: non ci sono candidati nominati né un confronto con i requisiti indispensabili."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "applicabile in quanto il livello di specializzazione (sia di merito sia di",
+     "nota": "Lo sviluppo ex novo è escluso per competenze e sostenibilità, ma senza stima di costi o tempi."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "L’analisi delle proposte relative alla soluzione “Thales CDSP” ha evidenziato la",
+     "nota": "Sicurezza, interoperabilità (API, integrazione) e protezione dei dati sono presenti tra i requisiti. Mancano l'accessibilità e l'esportazione gratuita dei dati in formato aperto."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Il confronto dei costi con le altre proposte a disposizione della soluzione “Thales",
+     "nota": "Il confronto copre costo, interoperabilità, sicurezza, protezione dei dati e affidabilità (cluster). Mancano i formati e le interfacce aperti."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "EURO 106.400,00: importo per subscription della soluzione “Entrust",
+     "nota": "Le voci sono separate per due soluzioni, con fonte. Ma il confronto è su 12 mesi e mette a paragone un HSM con licenza perpetua e uno in servizio: il perimetro non è omogeneo e il ciclo di vita non è considerato."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il costo di uscita (migrazione delle chiavi verso un'altra soluzione) non è stimato. È bloccante perché la scelta è proprietaria."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento è del 2023, prima dell'1/8/2024."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "L’esito dell’analisi comparativa ha portato quindi ad individuare nella soluzione",
+     "nota": "La decisione discende dal confronto tecnico ed economico; non sono usati pesi."
+    },
+    {
+     "id": "G3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non si sviluppa né si modifica software."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Si precisa che, entro il termine di scadenza del presente approvvigionamento ci si",
+     "nota": "Il documento prevede una nuova ricognizione prima della scadenza, ma come riserva e non come impegno."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "La localizzazione dei dati non è indicata."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "L'esposizione del fornitore a leggi extra-UE non è considerata."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "gestione delle proprie chiavi crittografiche, e che siano definiti e implementati",
+     "nota": "L'obiettivo stesso è l'autonomia dell'amministrazione sulle chiavi (BYOK, root key su HSM)."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "per gestire il proprio key material per mezzo di API o Web Interface.",
+     "nota": "Il documento cita API e KMIP, ma senza valutare gli standard aperti o il diritto di audit."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Le dipendenze da fornitori extra-UE non sono considerate."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Manca un piano di continuità se il fornitore ritira il prodotto."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "F3"
+   ],
+   "indice_qualita": 0.47,
+   "esito": "non_conforme",
+   "motivo_non_valutabile": null,
+   "sovranita_digitale": 1,
+   "segnali": [
+    "I2",
+    "I3",
+    "I4",
+    "I9"
+   ],
+   "confidenza": "media",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "affermazioni_da_verificare"
+   ],
+   "sintesi": "Il provvedimento e l'Allegato 1 contengono una valutazione reale, sopra la media: avviso pubblico ex art. 68, scenari make, riuso, open source e buy, confronto documentato fra Thales ed Entrust su requisiti e costi, impegno a una nuova ricognizione. Il riuso e l'open source sono però esclusi con affermazioni non documentate: nessuna ricerca datata né nomi di soluzioni esaminate. Mancano il costo di uscita, bloccante per una scelta proprietaria, e i requisiti di accessibilità ed esportazione dei dati. Il confronto dei costi è su 12 mesi con perimetri diversi. L'esito riguarda il documento, non la legittimità dell'atto.",
+   "miglioramenti": [
+    "F3: stimare il costo di uscita (migrazione delle chiavi e dei connettori verso un'altra soluzione) e inserirlo nel TCO di tutte le soluzioni.",
+    "D1/C2: documentare le ricerche su Developers Italia (data, parole chiave, risultati con link) e indicare dove si è cercato open source.",
+    "C4/E1: nominare le soluzioni open source esaminate e indicare per ciascuna il requisito obbligatorio non coperto e il costo di adattamento (requisito del progetto).",
+    "E3: dichiarare il rispetto dell'accessibilità e dell'esportazione gratuita e completa dei dati in formato aperto, con riscontro contrattuale.",
+    "F2: confrontare i costi sull'intero ciclo di vita (pluriennale) con lo stesso perimetro, HSM in servizio e on-premises."
+   ],
+   "_meta": {
+    "sha256": "02f41488c335a3aa308295f68925665e94c946a19ddeb2146311b26e86752345",
+    "url": "https://trasparenza.csi.it/media/6007/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T08:51:58+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.31959020000000005,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_conforme",
+    "indice_qualita": 0.47,
+    "bloccanti_mancanti": [
+     "F3"
+    ],
+    "sovranita_digitale": 1
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "Provvedimento affidamento diretto sottoscrizioni soluzione software di Enterprise Key Management e servizi di supporto",
+    "data_documento": "2023",
+    "url": "https://trasparenza.csi.it/media/6007/download",
+    "classe": "candidato"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_rinvio",
+   "categoria_scelta": "open_source",
+   "percorso": "semplificato",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 3,
+     "citazione": "il Responsabile Unico del Procedimento (RUP) di riferimento per la presente iniziativa (CUI S01995120019202100074)",
+     "nota": "Ente, oggetto, codice di procedura DB22_015_MEPA, CUI, date (11/02/2022 e 24/02/2022) e ruoli del RUP e della funzione che autorizza sono indicati."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "la Piattaforma “CMDbuild” si conferma – rispetto ad altre soluzioni analizzate – una scelta tecnicamente ed economicamente efficace",
+     "nota": "Il testo motiva la scelta con fatti del caso (gli usi, la scelta open source del 2010), ma il confronto con le alternative si trova solo nei Business Case allegati, che non sono stati forniti."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non dice dove è pubblicato. Requisito del progetto."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "la gestione e configurazione degli asset tecnologici del CED primario e di Disaster Recovery",
+     "nota": "Il documento descrive bene gli usi, la durata e il budget, ma non distingue i requisiti indispensabili da quelli non indispensabili."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "ha scelto di gestire la Configurazione seguendo le specifiche indicate da ITIL, utilizzando software Open Source ed un CMDB distribuito in grado di raccogliere in un unico contenitore i dati derivati",
+     "nota": "Le esigenze sono scritte attorno al prodotto CMDBuild; la motivazione funzionale (CMDB conforme a ITIL) resta generica. Requisito del progetto."
+    },
+    {
+     "id": "B5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Si invoca la continuità del servizio, ma non si stimano i costi di migrazione o di formazione per le altre soluzioni. Requisito del progetto."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Nel testo non c'è traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia. Le verifiche descritte riguardano solo convenzioni Consip e soggetti aggregatori."
+    },
+    {
+     "id": "C3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "in qualità di “Maintainer” ufficiale di CMDBuild",
+     "nota": "Per CMDBuild il testo indica il manutentore e gli usi interni; mancano la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e gli altri parametri delle LG (PA che lo usano, vitalità, dipendenze)."
+    },
+    {
+     "id": "C4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel testo non si scarta alcuna soluzione a riuso od open source nominata; le «altre soluzioni analizzate» sono nei Business Case non forniti."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è documentata alcuna ricerca open source su Developers Italia: la scelta di CMDBuild risale al 2010 e oggi viene solo confermata."
+    },
+    {
+     "id": "D3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel percorso semplificato non si applica."
+    },
+    {
+     "id": "D4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "la scelta è stata quella del prodotto CMDBuild rilasciato sotto la licenza Open Source GPL dalla società Tecnoteca S.r.l.",
+     "nota": "La licenza è indicata; manca una verifica esplicita della compatibilità con l'uso previsto, comprese le estensioni sviluppate."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Le competenze interne non sono invocate come motivo; il supporto è già acquisito da un fornitore."
+    },
+    {
+     "id": "E1",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La scelta è open source, non proprietaria."
+    },
+    {
+     "id": "E2",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La scelta è open source, non proprietaria."
+    },
+    {
+     "id": "E3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La scelta è open source, non proprietaria."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "La soluzione, essendo open source, non prevede costi riferiti alle licenze d’uso del prodotto e può essere adottata per la gestione di un numero illimitato di istanze.",
+     "nota": "Nel testo compare solo il criterio del costo; formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio non sono confrontati."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "L’importo a base d’asta è stato definito sulla base di una quotazione informale della società Tecnoteca S.r.l. tenuto conto del perimetro del presente affidamento.",
+     "nota": "Voci separate, fonte dei prezzi e storico dei costi sono presenti, ma solo per la soluzione scelta e solo per 18 mesi; il TCO comparativo è rinviato ai Business Case."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "intendendo perseguire la riduzione dei vincoli connessi alla scelta di tecnologie proprietarie",
+     "nota": "Il rischio di lock-in è richiamato in generale; manca una stima del costo di uscita (non bloccante per una scelta open source)."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Documento del 2022, precedente all'1/8/2024; inoltre non c'è un servizio cloud."
+    },
+    {
+     "id": "G1",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel percorso semplificato non si applica."
+    },
+    {
+     "id": "G3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "I servizi professionali sviluppano nuove funzionalità e moduli (Open Space, Ready2Use), ma il documento non dice nulla su titolarità del codice, rilascio con licenza aperta o publiccode.yml. Requisito del progetto."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "nelle more della definizione del progetto Open Maint",
+     "nota": "Il testo indica la durata di 18 mesi e un progetto in corso, ma non dice quando rifare la valutazione. Requisito del progetto."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non indicato."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non indicato."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non indicato."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "rilasciato sotto la licenza Open Source GPL",
+     "nota": "Il codice è aperto con licenza GPL."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non indicato."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non indicato cosa succede se il manutentore ritira il supporto."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "C2",
+    "D1"
+   ],
+   "indice_qualita": 0.33,
+   "esito": "non_valutabile",
+   "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+   "sovranita_digitale": 1,
+   "segnali": [
+    "I2",
+    "I4",
+    "I5",
+    "I9"
+   ],
+   "confidenza": "bassa",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "affermazioni_da_verificare"
+   ],
+   "sintesi": "Provvedimento del CSI Piemonte (24/02/2022) per l'affidamento diretto a Tecnoteca della manutenzione e del supporto di CMDBuild, piattaforma open source (GPL) in uso dal 2010. La scelta open source è un punto positivo e il documento descrive bene usi, costi e storico. Il confronto con «altre soluzioni analizzate» è rinviato ai Business Case (Allegati A, B e C), che non sono stati forniti: per questo l'esito è non valutabile. Nel testo disponibile mancano le ricerche documentate su Developers Italia per il riuso e per l'open source (C2, D1, bloccanti); il costo è indicato solo per la soluzione scelta. Mancano anche le indicazioni sul rilascio del codice sviluppato (G3). La data dei metadati (17/12/2021) è quella della delibera del programma acquisti, non dell'atto.",
+   "miglioramenti": [
+    "C2: documentare la ricerca sul catalogo Developers Italia di soluzioni a riuso per CMDB e ITSM (data, parole chiave, risultati con link), anche come verifica periodica di una scelta già fatta.",
+    "D1: documentare allo stesso modo la ricerca open source su Developers Italia e citarne l'esito, così che la conferma di CMDBuild risulti verificabile.",
+    "A3: pubblicare insieme all'atto i Business Case (Allegati A, B e C) o riportarne in sintesi il confronto: soluzioni analizzate, criteri, costi.",
+    "G3: per le funzionalità sviluppate con i servizi professionali (Open Space, Ready2Use), indicare la titolarità del codice, il rilascio con licenza aperta e il file publiccode.yml (art. 69 CAD).",
+    "F2/F3: riportare un TCO sul ciclo di vita con lo stesso perimetro per le alternative, compreso il costo di un'eventuale uscita."
+   ],
+   "_meta": {
+    "sha256": "03c05814dacfa6c35033e32e1e5d621f95307b0230f8e083d87efb24160fc429",
+    "url": "https://trasparenza.csi.it/media/4501/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T08:53:08+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.2917622,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_valutabile",
+    "indice_qualita": 0.33,
+    "bloccanti_mancanti": [
+     "C2",
+     "D1"
+    ],
+    "sovranita_digitale": 1
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "Provvedimento affidamento diretto manutenzione e supporto specialistico software CMDBuild",
+    "data_documento": "2021-12-17",
+    "url": "https://trasparenza.csi.it/media/4501/download",
+    "classe": "candidato"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "atto_successivo",
+   "categoria_scelta": "proprietario",
+   "percorso": "semplificato",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Il Responsabile della Funzione Organizzativa “Acquisti e Affari Corporate”:",
+     "nota": "Sono indicati l'ente, l'oggetto, i codici di procedura (DB19_184_MEPA, PR20_008_MEPA), le date (17 e 18/12/2020) e i ruoli (RUP, DEC, funzione acquisti). Il CIG non è indicato."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "nelle more dell’aggiudicazione della gara - indetta alla fine del mese di ottobre 2020 e che si stima verrà aggiudicata nel mese di maggio 2021",
+     "nota": "La proroga è motivata con un fatto concreto (la gara per la nuova soluzione non è ancora aggiudicata), ma il documento non confronta soluzioni. La valutazione comparativa ex art. 68 è citata senza identificarla, quindi non vale come rinvio."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non dice dove è pubblicato. Requisito del progetto."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "il software consente di produrre tutti gli elaborati tecnico amministrativi necessari alla progettazione e realizzazione di opere e lavori pubblici.",
+     "nota": "Il fabbisogno e il vincolo di tempo (sei mesi) sono descritti in termini generali. Mancano i requisiti indispensabili e quelli non indispensabili."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Il software Alice Gestione Integrata Lavori supporta attualmente lo svolgimento di alcune attività della Città di Torino in materia di lavori pubblici.",
+     "nota": "L'oggetto è la manutenzione di un prodotto nominato e la funzione è descritta in modo generico. Questo è comprensibile per una proroga transitoria, ma va motivato. Requisito del progetto."
+    },
+    {
+     "id": "B5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "supporto Specialistico (gg/pp a consumo) necessario a gestire la migrazione e il passaggio alle nuove soluzioni.",
+     "nota": "La continuità di servizio è il motivo principale. Il costo della transizione è indicato solo in parte (supporto a consumo) e non è confrontato con le alternative. Requisito del progetto."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non mostra alcuna ricerca di soluzioni a riuso su Developers Italia. La verifica sulle convenzioni Consip/SCR riguarda i prezzi, non il riuso."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non è indicato alcun candidato a riuso od open source."
+    },
+    {
+     "id": "C4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento non scarta esplicitamente candidati o categorie."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non mostra alcuna ricerca di soluzioni open source."
+    },
+    {
+     "id": "D3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Percorso semplificato (proroga della manutenzione senza cambio di prodotto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non c'è un candidato open source."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Le competenze interne non sono invocate."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "dovendo garantire continuità di servizio nei confronti della Città di Torino",
+     "nota": "Il motivo è la continuità nel periodo di transizione: è generico rispetto all'impossibilità di usare riuso od open source, anche solo per sei mesi."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Manca il confronto con lo sviluppo ex novo. Per una proroga breve basta una frase che spieghi perché non è proporzionato."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non si verificano i 5 requisiti di ammissione (export dei dati compreso). Il § 9 dice solo che si applica la normativa sui dati personali."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "al fine di verificare, in costanza di contratto, eventuali parametri economici migliorativi ed attivare l'iter di adeguamento o di recesso.",
+     "nota": "Si considera solo il costo (con verifica delle convenzioni). Gli altri criteri del c. 1-bis mancano."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "L’importo deriva dal corrispettivo definito nel contratto in essere.",
+     "nota": "I costi storici 2017-2020 e la fonte del prezzo riguardano solo la soluzione in uso. Non c'è un perimetro comune con altre soluzioni."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "“a consumo” (n. 40 giornate) in quanto non verranno fruiti entro il 31 dicembre 2020, per un importo massimo stimato di spesa pari a Euro 16.000,00",
+     "nota": "Il supporto al passaggio verso le nuove soluzioni è stimato (40 giornate a 400 €). Non sono stimati gli altri costi di migrazione dei dati."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Documento del 2020, anteriore all'1/8/2024."
+    },
+    {
+     "id": "G1",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Percorso semplificato."
+    },
+    {
+     "id": "G3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La proroga non prevede sviluppo o modifica di software."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "nelle more dell’aggiudicazione della gara",
+     "nota": "La scadenza (30/6/2021) e il passaggio alla nuova soluzione sono indicati, ma non è indicato quando rifare la valutazione se la gara slitta. Requisito del progetto."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "La riduzione del lock-in è citata solo per il futuro servizio, senza elementi."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "C2",
+    "D1",
+    "E3"
+   ],
+   "indice_qualita": 0.27,
+   "esito": "non_conforme",
+   "motivo_non_valutabile": null,
+   "sovranita_digitale": 0,
+   "segnali": [
+    "I2",
+    "I4",
+    "I5",
+    "I6",
+    "I7",
+    "I9"
+   ],
+   "confidenza": "media",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "tipo_documento_incerto",
+    "affermazioni_da_verificare"
+   ],
+   "sintesi": "Il documento è la proroga tecnica di sei mesi (2021) della manutenzione di un software proprietario, chiesta dall'in house CSI Piemonte nel periodo di transizione verso una nuova soluzione messa a gara. Va riconosciuto che la proroga è motivata con fatti concreti (gara indetta, aggiudicazione prevista) e che il costo del passaggio è stimato. Il documento cita però una valutazione comparativa ex art. 68 senza identificarla: non mostra ricerche di riuso od open source e non verifica i requisiti di ammissione del proprietario (C2, D1, E3 bloccanti, tutti OBBLIGO). L'esito riguarda il documento: non dice che la valutazione non sia stata fatta.",
+   "miglioramenti": [
+    "A3/C2: identificare con numero, data e ufficio la valutazione comparativa ex art. 68 svolta per la nuova gara; se copre anche la fase transitoria, il rinvio basta.",
+    "C2/D1: documentare in poche righe la ricerca su Developers Italia (data, parole chiave, risultati con link), anche per una proroga breve.",
+    "E3: indicare se il prodotto in uso garantisce l'esportazione completa e gratuita dei dati in formato aperto, decisiva per la migrazione, e gli altri 4 requisiti di ammissione.",
+    "E1/E2: spiegare in una frase perché per sei mesi non esiste un'alternativa praticabile e perché lo sviluppo ex novo non è proporzionato.",
+    "F3: stimare, oltre alle 40 giornate di supporto, l'intero costo di migrazione dei dati verso la nuova soluzione."
+   ],
+   "_meta": {
+    "sha256": "054a3c548f191305a6404f444c557bd23b3d12501d500fd21fbd2105b4b8afe0",
+    "url": "https://trasparenza.csi.it/media/3160/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T08:54:10+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.2180342,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_conforme",
+    "indice_qualita": 0.27,
+    "bloccanti_mancanti": [
+     "C2",
+     "D1",
+     "E3"
+    ],
+    "sovranita_digitale": 0
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "Provvedimento contratto di appalto manutenzione licenze software (Gestione Integrata Lavori)",
+    "data_documento": "2020",
+    "url": "https://trasparenza.csi.it/media/3160/download",
+    "classe": "valutazione_comparativa"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_rinvio",
+   "categoria_scelta": "proprietario",
+   "percorso": "semplificato",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Il presente documento viene sottoscritto dal Responsabile della Funzione",
+     "nota": "Il documento indica l'ente, l'oggetto, il codice esigenza, il RUP, la funzione che approva e la data dell'Allegato 1 (3 novembre 2025). Manca il CIG. Requisito del progetto."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "scenario “Open Source”: non sono presenti soluzioni per il Key",
+     "nota": "Riassume gli scenari make, open source, riuso e buy della valutazione APIM23_002, ma non nomina né confronta alternative concrete. Per migliorare: allegare la valutazione o riportare le soluzioni esaminate."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Pubblicato il 16 dicembre 2025",
+     "nota": "Indica la data di pubblicazione ma non dove il documento è pubblicato (per esempio Amministrazione trasparente). Requisito del progetto."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "adottare un meccanismo di cifratura di tipo BYOK (Bring Your Own Key) e",
+     "nota": "Il fabbisogno è descritto bene: requisiti ACN, BYOK, root key generata con HSM, budget e durata. Non distingue però i requisiti indispensabili da quelli desiderabili."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Il sistema di Enterprise Key Management deve pertanto essere progettato in modo",
+     "nota": "Le esigenze sono funzionali (gestione delle chiavi, BYOK, HSM); il prodotto compare solo nella scelta. Requisito del progetto."
+    },
+    {
+     "id": "B5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "impatti rilevanti in termini di formazione del personale, riconfigurazione dei flussi,",
+     "nota": "La continuità è un motivo centrale del rinnovo, ma il costo del cambio (formazione, migrazione) non è stimato né confrontato. Requisito del progetto."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Management sul catalogo “Developers Italia”, inoltre il riuso sarebbe limitato",
+     "nota": "Dice che il catalogo Developers Italia è stato consultato nel 2023, ma senza data, parole chiave né link ai risultati. Per migliorare: documentare la ricerca e rifarla al momento del rinnovo."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento non indica alcun candidato a riuso od open source."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Nel caso in esame gli scenari Make, Open Source e Riuso hanno evidenziato",
+     "nota": "Scarta intere categorie con un motivo generico (l'hardware HSM), senza nominare soluzioni né il requisito che non coprono. Requisito del progetto."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "scenario “Open Source”: non sono presenti soluzioni per il Key",
+     "nota": "Dice che non esistono soluzioni open source, ma non indica né i cataloghi consultati né le parole chiave o i risultati. È un'affermazione da verificare."
+    },
+    {
+     "id": "D3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Percorso semplificato (rinnovo senza cambio di prodotto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento non indica alcun candidato open source."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Le competenze sono invocate solo per lo scenario make, non per scartare l'open source."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "l’impossibilità di indirizzare, con analoghi criteri, la scelta dell’hardware HSM di cui",
+     "nota": "Motiva l'impossibilità in modo generico (scelta dell'hardware HSM), senza legarla a requisiti indispensabili non coperti da candidati nominati."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "scenario “Make”: soluzione equivalente realizzata ex-novo dal Consorzio",
+     "nota": "Spiega perché lo sviluppo ex novo non è proporzionato (specializzazione, competenze, sostenibilità economica). Per il percorso semplificato è sufficiente."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non verifica per Thales CDSP i 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita dei dati in formato aperto). Va aggiunto (LG Fase 3.1)."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "requisiti di sicurezza imposti da ACN",
+     "nota": "Si parla di sicurezza, ma le soluzioni non sono confrontate sui criteri del c. 1-bis (costo complessivo, formati aperti, interoperabilità, livelli di servizio)."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "L’importo è stato determinato sulla base della quotazione informale del produttore",
+     "nota": "I costi sono separati in voci, con la fonte, ma solo per la soluzione scelta e per 12 mesi, senza ciclo di vita né confronto."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Alla luce di questo avanzamento, un eventuale cambio di soluzione in questa fase",
+     "nota": "Il documento riconosce i rischi e gli impatti di un cambio di soluzione, ma non stima il costo di uscita."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "L'acquisto riguarda sottoscrizioni software per l'infrastruttura propria (Nivola), non un servizio cloud di terzi."
+    },
+    {
+     "id": "G1",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Percorso semplificato."
+    },
+    {
+     "id": "G3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non si sviluppa né si modifica software."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 3,
+     "citazione": "Si precisa inoltre che si ritiene opportuno e strategico rivalutare tale scelta a",
+     "nota": "Fatto bene: la scelta sarà rivalutata dopo 12 mesi, aggiornando i confronti tecnici ed economici con un business case."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non dice dove sono trattati dati e metadati."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta l'esposizione del fornitore a leggi extra-UE."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "garantisca autonomia al consumer (Amministrazione) nella",
+     "nota": "La soluzione serve proprio a lasciare all'amministrazione la gestione delle chiavi (BYOK, root key su HSM)."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta codice aperto, diritto di audit o API standard per il prodotto scelto."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta le dipendenze critiche da fornitori extra-UE."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non tratta la continuità del servizio se il fornitore ritira il prodotto o il supporto."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "E3"
+   ],
+   "indice_qualita": 0.44,
+   "esito": "non_valutabile",
+   "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+   "sovranita_digitale": 1,
+   "segnali": [
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I9"
+   ],
+   "confidenza": "media",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "tipo_documento_incerto",
+    "affermazioni_da_verificare"
+   ],
+   "sintesi": "Il documento rinnova per 12 mesi le sottoscrizioni Thales CDSP, senza cambio di prodotto. Rinvia a un'analisi comparativa del 2023 (Rif. APIM23_002), ritenuta ancora valida, ma non la allega: per questo l'esito è «non valutabile». È fatto bene che il fabbisogno sia funzionale e motivato dai requisiti ACN, che lo scenario make sia escluso con ragioni proporzionate e che sia prevista una nuova valutazione con un business case fra 12 mesi. Il riassunto nel testo ha però delle lacune: la ricerca su Developers Italia e sull'open source non è documentata, le categorie sono scartate in modo generico e i costi riguardano solo la soluzione scelta. Manca anche la verifica dei 5 requisiti di ammissione del proprietario (E3), che da sola porterebbe a «non conforme».",
+   "miglioramenti": [
+    "A3: allegare o pubblicare l'analisi comparativa APIM23_002 insieme al provvedimento, perché il rinvio sia verificabile.",
+    "E3: verificare per Thales CDSP i 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita e completa dei dati e delle chiavi in formato aperto), con un riscontro su scheda o contratto.",
+    "C2/D1: documentare la ricerca su Developers Italia e sui cataloghi open source, con data, parole chiave e risultati con link, e aggiornarla nel business case previsto.",
+    "C4/E1: per ogni soluzione open source o a riuso esaminata, indicare quale requisito indispensabile (per esempio l'integrazione con HSM o il BYOK) non copre e perché adattarla non è sostenibile.",
+    "F2/F3: stimare il costo complessivo sul ciclo di vita per tutte le alternative, compreso il costo di uscita da Thales CDSP."
+   ],
+   "_meta": {
+    "sha256": "05f003bfdfaee447962a09560775eae9a79eed2a183bbc4d6bbaeb23e1965694",
+    "url": "https://trasparenza.csi.it/media/9707/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T08:55:28+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.2839262,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_valutabile",
+    "indice_qualita": 0.44,
+    "bloccanti_mancanti": [
+     "E3"
+    ],
+    "sovranita_digitale": 1
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "Provvedimento ES25_017_MEPA - Sottoscrizioni soluzione software Enterprise Key Management (rinnovo)",
+    "data_documento": "2025",
+    "url": "https://trasparenza.csi.it/media/9707/download",
+    "classe": "candidato"
+   },
+   "_revisioni": []
+  },
   {
    "versione_requisiti": "0.3",
    "tipo_documento": "determina_con_valutazione",
@@ -299,6 +1790,300 @@
     "titolo": "D.D. GU/485/2020 - Affidamento MEPA servizi di formazione su piattaforma TuPassi (prenotazione appuntamenti / eliminacode)",
     "data_documento": "2020-11-04",
     "url": "https://www.comune.roma.it/web-resources/cms/documents/D.D._485_20.pdf",
+    "classe": "candidato"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_rinvio",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "autorizzare l’indizione di una gara europea per l’acquisizione di servizi",
+     "nota": "Sono indicati l'ente (CdA CSI-Piemonte), l'oggetto, la data della seduta, il CUI e i ruoli di chi firma (RUP, Funzioni Organizzative). Manca il CIG e non si dice quale ufficio ha redatto la valutazione comparativa."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "l’assenza di alternative a riuso e/o open source in grado di rispondere alle",
+     "nota": "L'Allegato A riassume l'esito di due indagini (riuso/open source e avviso pubblico di mercato), ma nel testo non c'è un confronto tra soluzioni nominate. Il confronto è rinviato al Business Case A.1 (rif. APIM19_009), che non è fornito."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non dice dove è pubblicata la valutazione (requisito del progetto)."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "difficoltà di interazione/interoperabilità con altri sistemi con i quali è",
+     "nota": "Il documento descrive i limiti dei sistemi in uso, il vincolo di installazione nel Data Center CSI, il listino delle funzioni e il budget. Non distingue però i requisiti indispensabili da quelli desiderabili."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "di migliorare il governo ed il monitoraggio dei processi di realizzazione e gestione",
+     "nota": "Le esigenze sono funzionali. Il prodotto attuale (Alice Gestione Lavori) è citato solo come situazione da superare, non come requisito."
+    },
+    {
+     "id": "B5",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La continuità con il prodotto in uso non è invocata come motivo della scelta: anzi, l'obiettivo dichiarato è ridurre il lock-in."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "indagini: una indirizzata a prodotti open source eventualmente resi disponibili da",
+     "nota": "Si dichiara un'indagine sul riuso, ma non si citano il catalogo Developers Italia, la data, le parole chiave né i risultati. Questi dati potrebbero essere nel Business Case A.1, che non è fornito."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel testo disponibile non compare nessun candidato a riuso od open source da valutare."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "esigenze complessive in tempi ridotti e a perimetro economico compatibile",
+     "nota": "Le categorie riuso e open source sono scartate in blocco, per tempi e costi, senza nominare soluzioni né i requisiti che non coprono (requisito del progetto)."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "altre amministrazioni ai sensi dell’attuale normativa sul riuso e/o di terzi e l’altra",
+     "nota": "La ricerca open source è solo dichiarata: non si indicano il catalogo, la data, le parole chiave né i risultati."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il catalogo europeo EU OSS Catalogue non è citato (requisito del progetto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel testo non è nominato nessun candidato open source."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La mancanza di competenze interne non è invocata."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "esigenze complessive in tempi ridotti e a perimetro economico compatibile",
+     "nota": "L'impossibilità di usare riuso od open source è motivata in modo generico (tempi e costi), senza collegarla a candidati nominati e a requisiti indispensabili."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Manca il confronto con lo sviluppo ex novo (make or buy). Il documento confronta solo servizio e licenza."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "facilitare l’interoperabilità con altri sistemi interni agli Enti,",
+     "nota": "L'interoperabilità è un obiettivo e la protezione dei dati è citata. Mancano sicurezza, accessibilità e soprattutto l'esportazione gratuita e completa dei dati in formato aperto."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Il metodo di approvvigionamento che emerge come più vantaggioso sotto il profilo",
+     "nota": "Il documento richiama vantaggi tecnico-economici, interoperabilità e lock-in, ma non confronta le soluzioni sui criteri del c. 1-bis."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "delle stime di elementi di costo rilevate dal mercato in sede di valutazione",
+     "nota": "Il prospetto economico dettagliato riguarda solo la soluzione scelta (4 anni più 2 di rinnovo), con le fonti dei prezzi. Manca il TCO delle alternative con lo stesso perimetro. Alcune tabelle sono mal estratte."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "massimizzare la fungibilità del servizio e minimizzare il cd. lock-in,",
+     "nota": "Il rischio di lock-in è riconosciuto, ma il costo di uscita e di migrazione non è stimato."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento è del 2020 (prima dell'1/8/2024) e il software è installato on premise nel Data Center CSI."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Le risultanze della valutazione comparativa riportate nel Business Case allegato",
+     "nota": "La decisione si richiama al Business Case, ma il confronto e i criteri non si vedono nel testo fornito."
+    },
+    {
+     "id": "G3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Sono previsti servizi professionali per l'evoluzione del software, ma non si parla di titolarità del codice sviluppato, di licenza aperta né di publiccode.yml (requisito del progetto)."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Contestualmente si continuerà a monitorare nel corso del tempo il mercato per",
+     "nota": "Si prevede di monitorare riuso e open source, ma senza una scadenza o un momento preciso, per esempio prima del rinnovo di 24 mesi."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Per l’erogazione di detti servizi, si richiede l’installazione del relativo software",
+     "nota": "L'installazione nel Data Center CSI tiene i dati presso il consorzio."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "facilitare l’interoperabilità con altri sistemi interni agli Enti,",
+     "nota": "L'interoperabilità tramite servizi è un obiettivo, ma non si richiedono standard o API non proprietari."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    }
+   ],
+   "bloccanti_mancanti": [],
+   "indice_qualita": 0.33,
+   "esito": "non_valutabile",
+   "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+   "sovranita_digitale": 1,
+   "segnali": [
+    "I2",
+    "I3",
+    "I4",
+    "I7"
+   ],
+   "confidenza": "bassa",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "testo_incompleto_o_ocr"
+   ],
+   "sintesi": "Il provvedimento del CdA e le Motivazioni (Allegato A) rinviano a una valutazione comparativa identificata: il Business Case «Soluzione per la gestione integrata delle Opere Pubbliche» (Allegato A.1, rif. APIM19_009), che non è nel testo. Per questo l'esito è non valutabile. Il testo disponibile ha punti positivi: esigenze funzionali, obiettivo dichiarato di ridurre il lock-in, indagini su riuso/open source e sul mercato. Però scarta riuso e open source per categoria, senza nominare candidati. Non documenta la ricerca su Developers Italia. Non confronta con lo sviluppo ex novo e non stima il costo di uscita. Non verifica l'export dei dati in formato aperto. Inoltre la valutazione è redatta dall'in house che gestisce il servizio. Va verificato l'Allegato A.1.",
+   "miglioramenti": [
+    "C2/D1: documentare nel Business Case o nelle Motivazioni la ricerca su Developers Italia (data, parole chiave, risultati con link) e, per l'open source, anche sul catalogo europeo (D3).",
+    "C4/E1: per ogni soluzione a riuso od open source esaminata, indicare il requisito indispensabile non coperto e il costo o i tempi dell'adattamento, al posto dello scarto per categoria.",
+    "E3: richiedere negli atti di gara i 5 requisiti di ammissione, compresa l'esportazione gratuita e completa dei dati in formato aperto.",
+    "F3/F2: stimare il costo di uscita e di migrazione e presentare il TCO di tutte le alternative con lo stesso perimetro.",
+    "E2/G3: motivare il confronto con lo sviluppo ex novo e, per i servizi professionali di evoluzione, prevedere la titolarità del codice e il rilascio con licenza aperta."
+   ],
+   "_meta": {
+    "sha256": "065a72d59f4a9972ab7156f38fd3fa9a8f71a26b9309e8a276b0a9ab77768d36",
+    "url": "https://trasparenza.csi.it/media/3957/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T08:56:32+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.33814220000000006,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_valutabile",
+    "indice_qualita": 0.31,
+    "bloccanti_mancanti": [],
+    "sovranita_digitale": 1
+   },
+   "_controlli": [
+    "indice_qualita: il modello dice 0.33, le regole danno 0.31"
+   ],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "CdA 30/09/2020 - Autorizzazione gara europea servizi software gestione Opere Pubbliche (Città e Città Metropolitana di Torino)",
+    "data_documento": "2020-09-30",
+    "url": "https://trasparenza.csi.it/media/3957/download",
     "classe": "candidato"
    },
    "_revisioni": []
@@ -902,6 +2687,298 @@
   },
   {
    "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_rinvio",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "SEDUTA DEL 23 GIUGNO 2023",
+     "nota": "Sono indicati l'ente, l'organo, la data, l'oggetto, i CUI e i ruoli di RUP e visti. Manca il CIG (gara non ancora indetta). Requisito del progetto."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Make: escluso per tempi e costi (diseconomico)",
+     "nota": "Il testo riassume gli scenari valutati (make, NoiPA, riuso, open source, SaaS su Marketplace) con una motivazione sintetica per ciascuno. L'analisi completa sta nel Business Case allegato, che qui è omesso."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Pubblicato il 24 luglio 2023",
+     "nota": "C'è la data di pubblicazione, ma non il luogo (sezione di trasparenza). Indicarlo e pubblicare anche il Business Case (requisito del progetto)."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "circa 54.700 amministrati al mese. L’Assistenza specialistica CSI eroga il servizio",
+     "nota": "Contesto, volumi, servizi, durata e budget sono descritti bene. I requisiti indispensabili sono solo richiamati alla consultazione di mercato e non sono elencati."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "(Soluzione) per erogare i servizi al personale e i seguenti servizi:",
+     "nota": "Le esigenze sono descritte in termini funzionali. I marchi (Oracle, Delphi) compaiono solo per descrivere la piattaforma attuale."
+    },
+    {
+     "id": "B5",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La continuità con l'esistente non è usata come motivo della scelta: si decide di sostituire la piattaforma."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Riutilizzo SW sviluppato per conto della PA: nessuna soluzione comparabile",
+     "nota": "C'è solo l'esito. Mancano il catalogo consultato, la data, le parole chiave e i risultati. Per migliorare: documentare la ricerca su Developers Italia (LG Fase 2.1)."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel testo non compare nessun candidato a riuso o open source."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "SW libero o a codice aperto: nessuna soluzione comparabile",
+     "nota": "Le categorie riuso e open source sono scartate in blocco, senza nominare soluzioni né i requisiti non coperti. Requisito del progetto."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "SW libero o a codice aperto: nessuna soluzione comparabile",
+     "nota": "Il testo non dice su quale catalogo né con quali parole chiave è stata fatta la ricerca open source (LG Fase 2.4)."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non c'è traccia di ricerca sul catalogo europeo EU OSS Catalogue (requisito del progetto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nessun candidato open source è nominato."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Le competenze sono citate per la piattaforma attuale, non per scartare l'open source."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Riutilizzo SW sviluppato per conto della PA: nessuna soluzione comparabile",
+     "nota": "L'impossibilità di riuso e open source è dichiarata, ma senza candidati nominati e senza requisiti indispensabili non coperti."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Make: escluso per tempi e costi (diseconomico)",
+     "nota": "Il make or buy è presente ma senza cifre, che sono sproporzionate all'importo di 24 M€. Le stime potrebbero essere nel Business Case non fornito."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "11. Conformità alle disposizioni in materia di protezione dei dati personali",
+     "nota": "Sono trattati la protezione dei dati, la sicurezza (ISO 27001) e le integrazioni. Mancano l'accessibilità e l'esportazione gratuita e completa dei dati in formato aperto (LG Fase 3.1)."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Quanto alla modalità di erogazione del servizio, escludendo il SaaS su cloud",
+     "nota": "Costo, sicurezza e affidabilità sono considerati solo per la modalità di erogazione, in modo qualitativo. Formati aperti e interoperabilità non sono confrontati fra le soluzioni."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Gli importi a base d’asta dei servizi e delle figure professionali sono stati",
+     "nota": "I costi della soluzione scelta sono dettagliati e hanno una fonte (consultazione, Catalogo CSI 2023). Manca il TCO delle alternative con lo stesso perimetro."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Il Consorzio si riserva, in fase di rinnovo, la facoltà di acquisire rispetto al",
+     "nota": "Il lock-in è riconosciuto ed è prevista una facoltà di acquisire i sorgenti, ma il costo di uscita a fine contratto non è stimato."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento è del 2023, prima dell'1/8/2024."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "in linea con le previsioni dell’art. 68 CAD che ha portato",
+     "nota": "La scelta è collegata al Business Case, ma il metodo e gli eventuali pesi non sono visibili. Requisito del progetto."
+    },
+    {
+     "id": "G3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Sono previsti sviluppi (rifacimento CNU PG, evolutive), ma non si dicono la titolarità del codice, la licenza aperta né publiccode.yml (art. 69; requisito del progetto)."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Ci sono durata e opzione di rinnovo, ma non è previsto quando rifare la valutazione (requisito del progetto)."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Messa a disposizione piattaforma su Nivola e implementazione requisiti",
+     "nota": "La piattaforma sarà sul cloud del Consorzio, ma la localizzazione UE dei dati non è dichiarata."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Il Consorzio si riserva, in fase di rinnovo, la facoltà di acquisire rispetto al",
+     "nota": "È prevista solo la facoltà di acquisire diritti su binari e sorgenti."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    }
+   ],
+   "bloccanti_mancanti": [],
+   "indice_qualita": 0.35,
+   "esito": "non_valutabile",
+   "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+   "sovranita_digitale": 0,
+   "segnali": [
+    "I2",
+    "I3",
+    "I4",
+    "I9"
+   ],
+   "confidenza": "bassa",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "affermazioni_da_verificare"
+   ],
+   "sintesi": "La relazione al CdA del CSI-Piemonte (23/06/2023) rinvia per la valutazione comparativa al «Business Case» (Allegato A/A.1). L'allegato è identificato ma omesso: per questo il documento è non valutabile. Il testo è comunque utile: descrive con cura contesto, volumi e costi, e riassume gli scenari esclusi (make, NoiPA, riuso, open source, SaaS). Riuso e open source sono però scartati con la sola formula «nessuna soluzione comparabile», senza documentare la ricerca nei cataloghi. Mancano accessibilità ed esportazione dei dati fra i requisiti di ammissione, il costo di uscita e le regole sulla titolarità del codice sviluppato. Valutato sul solo testo, l'indice sarebbe 0,35.",
+   "miglioramenti": [
+    "A3: pubblicare il Business Case (Allegato A.1) insieme alla relazione: è lì che si trova la valutazione comparativa e oggi non si può verificare.",
+    "C2/D1: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link) per il riuso e per l'open source, prima della scelta.",
+    "C4/E1: nominare le soluzioni a riuso od open source esaminate e, per ciascuna, il requisito indispensabile non coperto e il costo di un eventuale adattamento.",
+    "E3/F3: aggiungere accessibilità ed esportazione gratuita e completa dei dati in formato aperto tra i requisiti di gara, e stimare il costo di uscita a fine contratto.",
+    "G3: per il rifacimento CNU PG e le evolutive, prevedere la titolarità del codice in capo all'amministrazione, il rilascio con licenza aperta e publiccode.yml (art. 69 CAD)."
+   ],
+   "_meta": {
+    "sha256": "08827e5a841ea904a1e146652a9524667b17a5342eee589a108caa826bdd58c6",
+    "url": "https://trasparenza.csi.it/media/5933/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T08:57:42+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.3243342,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_valutabile",
+    "indice_qualita": 0.35,
+    "bloccanti_mancanti": [],
+    "sovranita_digitale": 0
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "CdA 23/06/2023 - Motivazioni e modalità dell'approvvigionamento: indizione gara europea per soluzione di servizi al personale (HR) per gli enti consorziati",
+    "data_documento": "2023-06-23",
+    "url": "https://trasparenza.csi.it/media/5933/download",
+    "classe": "valutazione_comparativa"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
    "tipo_documento": "determina_con_valutazione",
    "categoria_scelta": "open_source",
    "percorso": "completo",
@@ -1189,6 +3266,309 @@
     "data_documento": "2022-11-10",
     "url": "https://trasparenza.regione.puglia.it/sites/default/files/2022-12/165_DIR_2022_00329_VIN_AI_Determina_signed%20(1)_signed_signed(1)_pdf_0.pdf",
     "classe": "candidato"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_valutazione",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "PROVVEDIMENTO DI INDIZIONE DELL’APPALTO SPECIFICO A LOTTI",
+     "nota": "Sono indicati l'ente, l'organo (CdA, seduta del 30/07/2025), l'oggetto, i CUI e il RUP con il suo ruolo. Manca il CIG; firmatari e visti sono indicati per funzione organizzativa."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "lo scenario AS-IS, come da Business Case allegato alla presente, confrontato con le alternative delineate (ovvero: altra soluzione di mercato o adozione totale di soluzione open source), sia l’unico in grado di soddisfare",
+     "nota": "Il documento riassume l'esito di un confronto, ma non nomina le alternative e non mostra il confronto: il dettaglio è nei Business Case A1 e A2, che non sono nel testo. Per Veeam non risulta alcun confronto."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Pubblicato il 23 settembre 2025",
+     "nota": "C'è la data di pubblicazione, ma non la sezione (Amministrazione trasparente). Requisito del progetto."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "si era già stimato un fabbisogno di nuove acquisizioni di licenze perpetue pari a 30 socket (CPU fisiche) con inclusa la garanzia software per tre anni",
+     "nota": "Fabbisogno, contesto (cambio di licensing Broadcom), quantità, budget e durata sono descritti bene. Mancano i requisiti indispensabili distinti da quelli desiderabili."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "in ambiti infrastrutturali ove non si prevede evoluzione tecnologica e aggiornamenti di release software del virtualizzatore per retro-compatibilità con ambienti virtuali basati su versioni obsolete dei sistemi operativi",
+     "nota": "I lotti sono definiti per marchio (Veeam, VMware), con motivazioni funzionali solo generiche (retro-compatibilità, integrazione con l'esistente). Requisito del progetto: descrivere le funzioni richieste (virtualizzazione, DR, rete virtuale, backup) senza nominare prodotti."
+    },
+    {
+     "id": "B5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "per continuare a garantire continuità operativa e sicurezza delle piattaforme che erogano pubblici servizi",
+     "nota": "La continuità è un motivo centrale, ma nel testo non sono stimati per ogni alternativa i costi di migrazione e di formazione (forse sono nel Business Case non fornito). Requisito del progetto."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non c'è traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia. Va fatta prima della scelta e documentata con data, parole chiave e risultati (LG Fase 2.1)."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel testo nessun candidato a riuso od open source è nominato e valutato come alternativa: KVM/OpenStack e Bacula compaiono solo come tecnologie già in uso."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "confrontato con le alternative delineate (ovvero: altra soluzione di mercato o adozione totale di soluzione open source)",
+     "nota": "Viene scartata tutta la categoria open source senza nominare soluzioni né i requisiti indispensabili non coperti. Requisito del progetto: indicare per ogni soluzione il requisito mancante e il costo o i tempi dell'adattamento."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non c'è una ricerca open source documentata su Developers Italia (LG Fase 2.4, «DEVE»). Eppure l'ente usa già KVM/OpenStack: è un buon punto di partenza da valorizzare."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il catalogo europeo EU OSS non viene consultato. Requisito del progetto."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel testo non c'è un candidato open source specifico di cui verificare la licenza."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Le competenze interne non vengono invocate come motivo."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "sia l’unico in grado di soddisfare pienamente i requisiti funzionali e non funzionali, nonché vincoli temporali ed anche economici sottesi",
+     "nota": "L'impossibilità è affermata in modo generico, senza legarla a requisiti indispensabili e a candidati nominati. Per Veeam manca del tutto."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Manca il confronto con lo sviluppo ex novo («make or buy»). Basterebbe spiegare perché non è proporzionato (LG § 2.6)."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non si verificano i 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione dei dati in formato aperto). Le dichiarazioni di conformità ISO sono autodichiarazioni e non li sostituiscono (LG Fase 3.1)."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "più convenienti sotto il profilo non solo economico, ovvero più sostenibili e aperte anche in una ottica di medio - lungo periodo",
+     "nota": "I criteri del c. 1-bis sono evocati, ma nel testo il confronto è solo economico; mancano formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "L’importo a base di gara relativo a ciascun lotto è stato definito sulla base dell’andamento dei costi storici",
+     "nota": "Ci sono costi dettagliati solo per la soluzione scelta. Il TCO delle alternative, con lo stesso perimetro, è rinviato al Business Case non fornito."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "in ottica di diversificazione e mitigazione del lock-in",
+     "nota": "Il rischio di lock-in è riconosciuto e ci sono azioni di mitigazione, ma il costo di uscita non è stimato."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "L'acquisto riguarda software installato nei datacenter dell'ente, non un servizio cloud di terzi."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "dalle risultanze di cui al Business Case allegato alla presente, si intende proseguire con l’utilizzo delle tecnologie di cui sopra",
+     "nota": "Si dice che la decisione discende dal Business Case, ma nel testo il confronto e i pesi non si vedono. Requisito del progetto."
+    },
+    {
+     "id": "G3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non si sviluppa né si modifica software."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "uniformando di conseguenza le scadenze dei relativi contratti al fine di poter opportunamente definire in maniera organica una strategia coerente per il triennio 2026-2028",
+     "nota": "Un orizzonte triennale c'è, ma non si dice quando rifare la valutazione. Requisito del progetto."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "La localizzazione dei dati non è trattata."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "L'esposizione dei fornitori a leggi extra-UE non è trattata."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "La gestione delle chiavi non è trattata."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Codice aperto e standard non proprietari non sono considerati come criterio."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "La dipendenza da fornitori extra-UE non è valutata come tale."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "senza la possibilità di rinnovare la manutenzione software e di beneficiare di alcun tipo di supporto tecnico e aggiornamento software, comprese le patch di sicurezza",
+     "nota": "Il documento analizza con fatti concreti gli effetti del ritiro della manutenzione sulle licenze perpetue e le misure adottate (congelamento, consolidamento)."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "C2",
+    "D1",
+    "E3"
+   ],
+   "indice_qualita": 0.28,
+   "esito": "non_conforme",
+   "motivo_non_valutabile": null,
+   "sovranita_digitale": 1,
+   "segnali": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I9"
+   ],
+   "confidenza": "bassa",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "tipo_documento_incerto",
+    "affermazioni_da_verificare"
+   ],
+   "sintesi": "La deliberazione e l'Allegato A descrivono bene il contesto: il cambio di licensing VMware/Broadcom, l'inventario delle licenze, i costi e le misure già adottate per ridurre il lock-in (Hyper-V, OLVM, KVM/OpenStack). La valutazione comparativa è però solo riassunta: alternative e TCO sono rinviati ai Business Case A1 e A2, che non sono nel testo. Per Veeam non c'è alcun confronto. Mancano la ricerca su Developers Italia (riuso e open source) e la verifica dei 5 requisiti di ammissione del proprietario: per questo l'esito è non conforme. Il giudizio riguarda il documento disponibile, non la legittimità dell'atto: i Business Case potrebbero colmare in parte le lacune.",
+   "miglioramenti": [
+    "C2/D1: documentare la ricerca su Developers Italia, con data, parole chiave e risultati con link, per virtualizzazione (es. KVM/OpenStack, già in uso) e backup.",
+    "E3: verificare e riportare per VMware e Veeam interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto, con il riscontro (contratto, scheda).",
+    "A3/C4/E1: pubblicare in allegato i Business Case A1 e A2 e nominare le alternative esaminate, con il requisito indispensabile non coperto da ciascuna e il costo o i tempi di migrazione.",
+    "F2/F3: riportare il TCO di tutte le alternative sul triennio con lo stesso perimetro, compreso il costo di uscita da VMware.",
+    "B4: descrivere le esigenze come funzioni (virtualizzazione, DR, rete virtuale, backup) e non come prodotti (requisito del progetto)."
+   ],
+   "_meta": {
+    "sha256": "0a44e3275471c66a679a5858f999b02411afafde445475f7bf51b24094351973",
+    "url": "https://trasparenza.csi.it/media/9343/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T08:58:51+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.36410620000000005,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_conforme",
+    "indice_qualita": 0.28,
+    "bloccanti_mancanti": [
+     "C2",
+     "D1",
+     "E3"
+    ],
+    "sovranita_digitale": 1
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "CdA 30/07/2025 - Indizione appalto specifico SDAPA per sottoscrizioni/licenze software di virtualizzazione e backup (VMware)",
+    "data_documento": "2025-07-30",
+    "url": "https://trasparenza.csi.it/media/9343/download",
+    "classe": "valutazione_comparativa"
    },
    "_revisioni": []
   },
@@ -1482,6 +3862,305 @@
     "data_documento": "2024-12-28",
     "url": "https://trasparenza.regione.puglia.it/sites/default/files/2024-12/193_DIR_2024_00265_DeterminaPUB_pdf.pdf",
     "classe": "valutazione_comparativa"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_rinvio",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Responsabile della Funzione Organizzativa “Servizi Digitali” del Consorzio",
+     "nota": "Il documento indica l'ente, l'oggetto, la data della seduta, i CUI e il ruolo del RUP. Manca il CIG, che si può aggiungere quando sarà disponibile (requisito del progetto)."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "nel quale sono stati in ultimo analizzati gli scenari Make Soluzione As Is, Buy On Premise e Buy SaaS, risultando come più vantaggioso e compatibile con il vincolo temporale indicato da Regione Piemonte lo scenario Buy On Premise",
+     "nota": "Il documento nomina gli scenari e ne riporta l'esito, ma il confronto vero e proprio sta nel Business Case (Allegato A.1), che non è pubblicato (OMISSIS)."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Pubblicato il 14 aprile 2026",
+     "nota": "Il documento riporta la data di pubblicazione ma non il luogo. Per migliorare: indicare la sezione Amministrazione trasparente (requisito del progetto)."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "ha invece richiesto la disponibilità dell’impianto della soluzione entro agosto 2026",
+     "nota": "Il documento descrive il fabbisogno (repository documentale per i soggetti senza un repository conforme), il vincolo di tempo e il budget. Non distingue i requisiti indispensabili da quelli desiderabili e non elenca gli standard tecnici."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Il sistema è concepito per raccogliere e rendere disponibili documenti clinici firmati digitalmente, quali referti o PSS (Profilo Sanitario Sintetico), garantendo tracciabilità, sicurezza e piena integrazione con il FSE",
+     "nota": "Le esigenze sono scritte in termini di funzioni, senza marchi. Bene."
+    },
+    {
+     "id": "B5",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La continuità con l'esistente non è usata come motivo della scelta."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "il CSI Piemonte ha svolto una preliminare analisi di mercato finalizzata – in linea con l’art. 68 CAD - all’individuazione di eventuali soluzioni a riuso o open source disponibili",
+     "nota": "La ricerca è dichiarata attraverso «diversi canali informativi», senza citare Developers Italia, la data, le parole chiave o i risultati. Questi dettagli potrebbero stare nel Business Case non pubblicato."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento non nomina candidati a riuso o open source."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Tale analisi, condotta attraverso diversi canali informativi, non ha evidenziato soluzioni idonee a soddisfare il fabbisogno espresso dalla committenza.",
+     "nota": "Riuso e open source sono scartati come categorie («non idonee»), senza nominare soluzioni né indicare i requisiti non coperti (requisito del progetto)."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "avendo già verificato l’assenza di scenari di riuso open e open source compatibili con vincoli e requisiti",
+     "nota": "La ricerca open source è solo dichiarata: non sono documentati il catalogo Developers Italia né i risultati."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non c'è traccia di una ricerca nel catalogo europeo EU OSS Catalogue (requisito del progetto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nessun candidato open source è nominato."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Le competenze interne sono richiamate per lo scenario make, non per scartare l'open source."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "avendo già verificato l’assenza di scenari di riuso open e open source compatibili con vincoli e requisiti",
+     "nota": "L'impossibilità è affermata in termini generici, senza candidati nominati né requisiti indispensabili non coperti."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "tale opzione richiederebbe un tempo di impianto stimato in circa 12 mesi, non compatibile con i vincoli temporali indicati dalla Regione Piemonte",
+     "nota": "Il confronto make or buy è motivato con i tempi, le competenze e la complessità. Mancano i costi dello scenario make."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Per la soluzione da acquistare non sono indicati i 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita dei dati in formato aperto). Il paragrafo sulla privacy descrive il trattamento, non la soluzione."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "risulta in linea con le risultanze economiche del Business Case",
+     "nota": "Il documento confronta solo i costi e i tempi, in modo sommario. Non considera formati aperti, interoperabilità, sicurezza e livelli di servizio come criteri di confronto."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Tale importo è stato determinato considerando il prezzo maggiore offerto dagli aggiudicatari dell’Accordo Quadro Consip",
+     "nota": "I costi sono dettagliati per voci e con fonte, ma solo per la soluzione scelta. Il TCO degli altri scenari sta nel Business Case non pubblicato."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è stimato il costo di uscita, che è bloccante per la scelta di una soluzione con licenza d'uso proprietaria."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Lo scenario scelto è on premise; lo scenario SaaS è stato scartato."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "comparato – quantomeno in base alle informazioni disponibili, stante il livello di dettaglio inferiore rispetto ai requisiti granularmene individuati per la valutazione tecnico-economica - con i due scenari sopra citati",
+     "nota": "La scelta dello scenario Consip è comparata solo in modo approssimativo, come ammette lo stesso documento. Non sono dichiarati pesi o criteri (requisito del progetto)."
+    },
+    {
+     "id": "G3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Sono previsti sviluppi e manutenzione evolutiva (MEV), ma il documento non parla di titolarità del codice, licenza aperta, publiccode.yml o allegati delle LG (requisito del progetto)."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non indica quando rifare la valutazione, per esempio alla scadenza dei 48 mesi (requisito del progetto)."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Requisito opzionale non trattato."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Requisito opzionale non trattato."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Requisito opzionale non trattato."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Requisito opzionale non trattato."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Requisito opzionale non trattato."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "La continuità operativa (ISO 22301) è citata, ma non il ritiro del prodotto o del supporto da parte del fornitore."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "E3",
+    "F3"
+   ],
+   "indice_qualita": 0.33,
+   "esito": "non_valutabile",
+   "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+   "sovranita_digitale": 0,
+   "segnali": [
+    "I2",
+    "I3",
+    "I4",
+    "I7"
+   ],
+   "confidenza": "media",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "affermazioni_da_verificare",
+    "tipo_documento_incerto"
+   ],
+   "sintesi": "Provvedimento del CdA di CSI-Piemonte, ente in house della Regione Piemonte, per un appalto specifico Consip (1,3 milioni di euro) relativo al repository del FSE. La valutazione ex art. 68 è nel Business Case (Allegato A.1), pubblicato come OMISSIS: per questo il documento è non valutabile. Bene la descrizione funzionale delle esigenze e il confronto make or buy motivato con i tempi. Il testo pubblicato però tratta riuso e open source solo in modo generico, senza Developers Italia né risultati. Mancano anche il costo di uscita e i requisiti di ammissione della soluzione proprietaria. Se si valutasse solo il testo pubblicato, l'esito sarebbe non conforme (E3, F3). La valutazione la scrive l'in house che riceve la richiesta (I7).",
+   "miglioramenti": [
+    "A3/C2: pubblicare il Business Case (Allegato A.1), almeno nelle parti sull'art. 68, oscurando solo i dati riservati.",
+    "C2/D1: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link) e i canali informativi consultati.",
+    "E3: verificare e dichiarare per la soluzione da acquistare interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto, anche come requisiti del capitolato dell'appalto specifico.",
+    "F3: stimare il costo di uscita (migrazione dei documenti clinici verso un'altra soluzione) e includerlo nel TCO.",
+    "G3: prevedere nei documenti di gara la titolarità del codice sviluppato con la MEV e il suo rilascio con licenza aperta e publiccode.yml (requisito del progetto)."
+   ],
+   "_meta": {
+    "sha256": "0bf7d3dc7713f39f58a9e127517ed7f3203cfc0ff61442309e9bc576b0c985ef",
+    "url": "https://trasparenza.csi.it/media/10367/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T09:00:15+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.4183518,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_valutabile",
+    "indice_qualita": 0.33,
+    "bloccanti_mancanti": [
+     "E3",
+     "F3"
+    ],
+    "sovranita_digitale": 0
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "CdA 23/03/2026 - Appalto specifico AQ Consip Sanità Digitale SISSC 2 Lotto 3 per evoluzione FSE piemontese - Repository",
+    "data_documento": "2026-03-23",
+    "url": "https://trasparenza.csi.it/media/10367/download",
+    "classe": "candidato"
    },
    "_revisioni": []
   },
@@ -2680,6 +5359,1190 @@
     "data_documento": "2025-04-28",
     "url": "https://www.amministrazione-trasparente-comune-castelvetrano.it/wp-content/uploads/2025/01/Affidamento-Gestione-piattaforma-MYCITY-ditta-Grafiche-e-Gaspari-det.-I-dir._932-2025.pdf",
     "classe": "valutazione_comparativa"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_valutazione",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "SEDUTA DEL 24 MARZO 2025",
+     "nota": "Il documento indica l'ente, l'oggetto, la data, il CUI e i ruoli di chi redige e approva (RUP, Funzioni Organizzative, CdA). Non indica il CIG né il ruolo del RTD (requisito del progetto)."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "la scelta di prodotti Microsoft per il Datacenter del CSI-Piemonte non trova",
+     "nota": "Ci sono motivazioni legate al caso (applicativi di mercato che richiedono Windows/SQL Server, 9000 postazioni remotizzate), ma non sono nominate alternative né c'è un confronto. Il confronto per la suite d'ufficio è rinviato all'Allegato A1, che è omesso."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Pubblicato il 03 aprile 2025",
+     "nota": "Il documento dà la data di pubblicazione ma non il luogo (sezione Amministrazione trasparente). Requisito del progetto."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "sottoscrizioni in continuità per 1100 utenti complessivi afferenti alla Suite",
+     "nota": "Fabbisogno, quantità, contesti d'uso, durata e budget sono descritti. Manca però la distinzione fra requisiti indispensabili e non indispensabili."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "di licenze Microsoft e servizi correlati;",
+     "nota": "Il fabbisogno è formulato come acquisto di licenze Microsoft. Per il datacenter c'è una motivazione funzionale (vincoli degli applicativi), per la suite d'ufficio no. Requisito del progetto."
+    },
+    {
+     "id": "B5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "completa competenza tecnica dell’utenza fruitrice sviluppatasi negli ultimi anni di",
+     "nota": "La continuità e le competenze degli utenti pesano sulla scelta. Si stima solo un tempo di affiancamento (18-20 mesi), senza i costi di migrazione e formazione per ciascuna soluzione."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "né nei cataloghi di riuso per la P.A.",
+     "nota": "La ricerca a riuso è solo dichiarata: mancano il catalogo Developers Italia, la data, le parole chiave e i risultati."
+    },
+    {
+     "id": "C3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "open-source, tali prodotti hanno per lo più una caratterizzazione “verticale” rispetto",
+     "nota": "Le alternative open source sono giudicate in blocco, senza nominarle. Mancano i parametri delle LG Fase 2.2 (copertura dei requisiti, manutentore, PA che le usano, conformità dichiarata)."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "panorama di software open source (incompatibile con la necessità, da parte degli",
+     "nota": "L'open source viene scartato come intera categoria («immaturità», incompatibilità), senza soluzioni nominate e senza il requisito non coperto da ciascuna. Requisito del progetto."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "fra le soluzioni disponibili prendendo in considerazione e valutando sia soluzioni",
+     "nota": "Il documento dichiara di aver considerato l'open source, ma non documenta nessuna ricerca su Developers Italia (date, parole chiave, risultati)."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il catalogo europeo EU OSS Catalogue non è citato. Requisito del progetto."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel testo non è nominato nessun candidato open source specifico."
+    },
+    {
+     "id": "D6",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Le competenze e le risorse richieste sono usate contro l'open source, ma non si considera l'erogazione come servizio o da un fornitore. Requisito del progetto."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "L’ipotetica sostituzione di tali applicativi con altri che non presentino il vincolo",
+     "nota": "Per il datacenter il motivo è legato ai vincoli degli applicativi, ma senza elenchi verificabili. Per la suite d'ufficio i motivi sono generici (maturità, competenze, continuità) e non ci sono candidati nominati."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "sviluppate dal CSI (trattandosi di software di sistema operativo o di DBMS –",
+     "nota": "Il make or buy è escluso solo per sistemi operativi e DBMS. Per la suite di collaborazione non c'è nessuna considerazione."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Nessuno dei 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita dei dati in formato aperto) è verificato sulla soluzione scelta. La sezione 13 descrive i trattamenti dei dati, non la conformità del prodotto."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "sia per il livello di integrazione.",
+     "nota": "Integrazione e costi sono richiamati in modo generico. Manca il confronto sui criteri del c. 1-bis (TCO, formati aperti, interoperabilità, sicurezza, dati, livelli di servizio)."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Tale importo è stato determinato sulla base dei prezzi di listino “CATALOGO",
+     "nota": "Ci sono costi e fonti dei prezzi solo per la soluzione scelta. Per le alternative si dice «antieconomico» senza cifre: manca un TCO con lo stesso perimetro per tutte le soluzioni."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "di affiancamento all’attuale piattaforma stimato in 18-20 mesi per consentire sia di",
+     "nota": "È stimato il tempo per uscire dalla piattaforma, non il costo di uscita."
+    },
+    {
+     "id": "F6",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Microsoft 365 è un servizio cloud, ma il documento non indica la classe dei dati né la qualifica ACN del servizio. Requisito del progetto."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "conferma pertanto l’opportunità, ad oggi, di mantenere l’uso della Suite Microsoft.",
+     "nota": "La decisione si fonda su considerazioni generiche e non su un confronto esplicito. Requisito del progetto."
+    },
+    {
+     "id": "G3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "L'acquisto non prevede sviluppo o modifica di software."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "e in ogni caso, nel tempo l’analisi e la verifica di condizioni abilitanti per le",
+     "nota": "Il documento prevede di aggiornare l'analisi, ma senza fissare quando (per esempio prima della scadenza dei 36 mesi). Requisito del progetto."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è indicata la localizzazione dei dati."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è trattata l'esposizione del fornitore a leggi extra-UE."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è indicato chi gestisce le chiavi crittografiche."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non sono trattati standard aperti né diritto di audit."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "La dipendenza da un fornitore extra-UE non è analizzata."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non c'è un piano di continuità se il fornitore ritira prodotto o supporto."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "E3"
+   ],
+   "indice_qualita": 0.3,
+   "esito": "non_conforme",
+   "motivo_non_valutabile": null,
+   "sovranita_digitale": 0,
+   "segnali": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "confidenza": "bassa",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "testo_incompleto_o_ocr"
+   ],
+   "sintesi": "Provvedimento del CdA del CSI Piemonte per l'adesione alla Convenzione Consip «Microsoft Enterprise Agreement 9» (2,88 M€, 36 mesi). La scelta è proprietaria. Merito del documento: descrive in dettaglio il contesto e i vincoli tecnici del datacenter, e dichiara un'analisi comparativa per la suite d'ufficio. Però la ricerca a riuso e open source è solo dichiarata, le alternative non sono nominate e l'open source è scartato in blocco. Il TCO riguarda solo la soluzione scelta. Il requisito bloccante E3 (5 requisiti di ammissione, export dei dati compreso), che è un obbligo delle LG, ha qualità 0: da qui l'esito «non conforme». Il Business Case (Allegato A1) è omesso e mancano le tabelle 1 e 2: il giudizio va rivisto con quei documenti.",
+   "miglioramenti": [
+    "E3: verificare e documentare, per Microsoft 365 e i prodotti server, interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto, con riferimenti contrattuali (LG Fase 3.1).",
+    "C2/D1: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link) per riuso e open source, prima della scelta (LG Fasi 2.1 e 2.4).",
+    "C4/C3: nominare le soluzioni open source esaminate per la collaborazione (per esempio suite d'ufficio e videoconferenza) e indicare per ciascuna il requisito indispensabile non coperto e il costo di adattamento.",
+    "F2/F3: stimare il TCO a 36 mesi con lo stesso perimetro per tutte le alternative, compreso il costo di uscita da Microsoft, invece di definirle «antieconomiche».",
+    "A3: pubblicare il Business Case (Allegato A1), o almeno la sua parte comparativa, perché la valutazione sia verificabile."
+   ],
+   "_meta": {
+    "sha256": "1d009aa1d8733a42c33efdf31656d089aadd96e40e475b247a4c782770a50f24",
+    "url": "https://trasparenza.csi.it/media/8772/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T09:01:34+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.3383142,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_conforme",
+    "indice_qualita": 0.3,
+    "bloccanti_mancanti": [
+     "E3"
+    ],
+    "sovranita_digitale": 0
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "CdA 24/03/2025 - Adesione Convenzione Consip Microsoft Enterprise Agreement 9 (licenze Microsoft)",
+    "data_documento": "2025-03-24",
+    "url": "https://trasparenza.csi.it/media/8772/download",
+    "classe": "candidato"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_valutazione",
+   "categoria_scelta": "open_source",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "SEDUTA DEL 30 SETTEMBRE 2020",
+     "nota": "Il documento indica l'ente, la seduta del CdA, l'oggetto, RdA e CUI, il RUP (per ruolo) e le funzioni che firmano e appongono il visto. Manca il CIG (requisito del progetto)."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Lo scenario di mantenimento delle subscription Red Hat è stato dunque",
+     "nota": "Il documento contiene un confronto vero: nomina le alternative (CentOS, WildFly, 389 Directory Server) e le confronta con costi stimati. Non segue tutto il percorso delle LG: manca la ricerca nei cataloghi."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non dice dove è pubblicato. Per migliorare: indicare la pubblicazione in Amministrazione trasparente (requisito del progetto)."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "secondo livelli di servizio ben precisi, un elevato livello di affidabilità, sicurezza e",
+     "nota": "Il documento descrive il fabbisogno (supporto enterprise, patch di sicurezza, certificazioni ISO), le quantità con le variazioni e il budget. Non separa in modo esplicito i requisiti indispensabili da quelli desiderabili."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "fronte dell’attivazione delle sottoscrizioni “Red Hat”, in quanto non risultano",
+     "nota": "L'esigenza (supporto di livello enterprise) è funzionale, ma il documento la fa coincidere con Red Hat. L'assenza di offerte di supporto analoghe sul mercato è affermata senza fonte e senza nominare altri fornitori di supporto (requisito del progetto)."
+    },
+    {
+     "id": "B5",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "con costi diretti stimati in almeno Euro 856.930,001 per la sola",
+     "nota": "La continuità pesa sulla scelta, ma il costo di migrazione è stimato per ogni alternativa, con il metodo indicato in nota (giorni/uomo e tariffa)."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "riuso di software sviluppato per conto della",
+     "nota": "Il riuso compare solo nell'elenco delle categorie dell'art. 68 c. 1. Non risulta alcuna ricerca sul catalogo Developers Italia. Per rimediare: documentare la ricerca con data, parole chiave e risultati con link (LG Fase 2.1)."
+    },
+    {
+     "id": "C3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "della community open source. Tale sistema ha raggiunto tuttavia un certo",
+     "nota": "Sui candidati open source ci sono alcuni elementi (supporto della community, numero di installazioni interne). Mancano la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e gli altri parametri di qualità delle LG Fase 2.2."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "tale change, si può definire antieconomica un’ipotesi di sostituzione dell'attuale",
+     "nota": "Ogni alternativa scartata è nominata e ha costi di migrazione stimati. Per WildFly però non si dice quale requisito indispensabile non è coperto, e il confronto finale si appoggia al Business Case, che è omesso (requisito del progetto)."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "confrontato rispetto ad uno scenario alternativo di migrazione verso analoghi",
+     "nota": "Il documento individua alternative open source, ma non documenta nessuna ricerca su Developers Italia. Per rimediare: riportare la ricerca con data, parole chiave e risultati (LG Fase 2.4)."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il catalogo europeo EU OSS non è consultato (requisito del progetto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "source con licenza free come il suddetto CentOS, Ubuntu, Debian e FreeBSD.",
+     "nota": "Le licenze sono dette genericamente «free». Non sono indicate le licenze OSI dei candidati né la loro compatibilità con l'uso previsto."
+    },
+    {
+     "id": "D6",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "presenti offerte sul mercato di assistenza e manutenzione di livello enterprise",
+     "nota": "Il documento considera il supporto da terzi solo in modo generico: non nomina fornitori di assistenza per CentOS, WildFly o 389 DS (requisito del progetto)."
+    },
+    {
+     "id": "E1",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La scelta è software open source (sottoscrizioni di supporto Red Hat), non proprietario."
+    },
+    {
+     "id": "E2",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non si sceglie software proprietario."
+    },
+    {
+     "id": "E3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non si sceglie software proprietario."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Per valutare la convenienza del mantenimento delle subscription Red Hat, è stata",
+     "nota": "Il confronto riguarda il costo, la sicurezza (frequenza delle patch) e i livelli di servizio. Non tratta formati e interfacce aperti, interoperabilità e protezione dei dati."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Tale importo è stato determinato sulla base dei prezzi di listino esposti nel",
+     "nota": "I costi triennali hanno una fonte (listino Consip) e le alternative hanno voci separate. Il perimetro però non è omogeneo (i costi del personale compaiono solo per le alternative), l'orizzonte copre un solo triennio e non tutto il ciclo di vita, e il Business Case è omesso."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "a Euro 1.661.265,00, vanno considerate ulteriori voci di spesa per il triennio, ed in",
+     "nota": "Il costo di migrazione verso altre soluzioni è stimato con un metodo, ma serve come argomento per restare e non entra come costo di uscita nel TCO della soluzione scelta."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento è del 2020, prima dell'1/8/2024."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "dalle cui risultanze è emersa la convenienza sia tecnica che",
+     "nota": "La decisione discende dal confronto economico. Le conclusioni rinviano però al Business Case, che è omesso."
+    },
+    {
+     "id": "G3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non si sviluppa né si modifica software."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "la durata prevista delle subscriptions (36 mesi, triennio 2021-2023);",
+     "nota": "La durata è indicata, ma il documento non prevede in modo esplicito una nuova valutazione alla scadenza (requisito del progetto)."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "L'esposizione del fornitore statunitense a leggi extra-UE non è trattata."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "dell’indipendenza rispetto alle tecnologie hardware proprietarie e ciò vale",
+     "nota": "Il documento sceglie esplicitamente il codice aperto e l'abbandono di prodotti proprietari (Solaris, WebLogic, SUN Directory)."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "La dipendenza da un fornitore extra-UE non è analizzata."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "In Consorzio, al fine di contrastare i vendor lock-in (di fatto presenti anche se riferiti",
+     "nota": "Il documento indica distribuzioni alternative già in uso (CentOS, Ubuntu, Debian, FreeBSD) per ridurre la dipendenza dal fornitore."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "C2"
+   ],
+   "indice_qualita": 0.44,
+   "esito": "non_conforme",
+   "motivo_non_valutabile": null,
+   "sovranita_digitale": 2,
+   "segnali": [
+    "I1",
+    "I2",
+    "I5",
+    "I9"
+   ],
+   "confidenza": "media",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "affermazioni_da_verificare"
+   ],
+   "sintesi": "L'Allegato A contiene un confronto concreto e quantificato fra il mantenimento delle sottoscrizioni Red Hat (open source con supporto) e la migrazione a CentOS, WildFly e 389 Directory Server: i costi di migrazione sono stimati con un metodo esplicito. È un buon esempio di analisi economica. Il documento però non mostra nessuna ricerca sul catalogo Developers Italia, né per il riuso né per l'open source. Il riuso compare solo come richiamo alle categorie dell'art. 68, e questo porta all'esito «non conforme» (C2, obbligo delle LG). Altre lacune: l'assenza di offerte di supporto alternative è affermata senza fonte, le licenze non sono verificate e il TCO copre un solo triennio. Il Business Case (A.1) è omesso.",
+   "miglioramenti": [
+    "C2/D1: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link) per il riuso e per l'open source, prima della scelta.",
+    "B4/D6: nominare e confrontare i fornitori di supporto enterprise per le distribuzioni alternative (anche terzi), indicando le fonti dell'affermazione che non esistono offerte analoghe.",
+    "F2/F3: calcolare il TCO su tutto il ciclo di vita con lo stesso perimetro per le due ipotesi e inserire il costo di uscita futuro dalla soluzione scelta.",
+    "D4/C3: indicare le licenze OSI dei candidati e la loro conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità).",
+    "G5/A5: prevedere una nuova valutazione alla scadenza del triennio e indicare dove il documento è pubblicato."
+   ],
+   "_meta": {
+    "sha256": "1d6cd3a8d54e8f06c678def9d9a06eebb99172e49c08db94c0e48ffc32745165",
+    "url": "https://trasparenza.csi.it/media/3587/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T09:03:18+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.4124582,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_conforme",
+    "indice_qualita": 0.44,
+    "bloccanti_mancanti": [
+     "C2"
+    ],
+    "sovranita_digitale": 2
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "CdA 30/09/2020 - Adesione Convenzione Consip Licenze Software Multibrand 2 Lotto 4 per sottoscrizioni open source Red Hat",
+    "data_documento": "2020-09-30",
+    "url": "https://trasparenza.csi.it/media/3587/download",
+    "classe": "valutazione_comparativa"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_rinvio",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Procedimento (RUP) di riferimento per la presente iniziativa (rif. CUI",
+     "nota": "Sono indicati l'ente, l'oggetto, il codice CUI, le date (4 e 6 ottobre 2022) e le funzioni che firmano. Manca il CIG."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Tale analisi ha stabilito la necessità di usufruire di una soluzione di mercato e in",
+     "nota": "Il testo riporta solo l'esito dell'analisi comparativa e rinvia al Business Case (Allegato A, omesso). Nel documento non c'è un confronto fra soluzioni a riuso, open source e proprietarie."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non dice dove è pubblicata la valutazione comparativa (requisito del progetto)."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "integrare con la piattaforma di telefonia VoIP Open Source Sipxcom in uso presso",
+     "nota": "Sono descritti il fabbisogno (posti operatore per normovedenti, ipovedenti e non vedenti; integrazione con Sipxcom), il budget e i tempi. I requisiti minimi però non sono elencati e i requisiti indispensabili non sono distinti dagli altri."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "comparativa ex art. 68 CAD per l’individuazione di una soluzione software “Posto",
+     "nota": "L'esigenza è espressa in termini funzionali (posto operatore VoIP SIP con gestione delle code). I prodotti compaiono solo come esito della ricerca."
+    },
+    {
+     "id": "B5",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La continuità non è usata per motivare la scelta del posto operatore: l'integrazione con Sipxcom è un vincolo tecnico."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Nel testo non c'è traccia di una ricerca di soluzioni a riuso su Developers Italia: risultano solo un avviso pubblico di mercato e la verifica delle convenzioni Consip."
+    },
+    {
+     "id": "C3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Nel testo non compare alcun candidato a riuso od open source."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Telenia Software S.r.l. le uniche in grado di soddisfare i requisiti minimi richiesti.",
+     "nota": "Tutte le altre soluzioni sono escluse in blocco, senza nominare candidati a riuso od open source e senza indicare il requisito indispensabile che non coprono (requisito del progetto)."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Nel testo non è documentata alcuna ricerca di soluzioni open source su Developers Italia."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il catalogo europeo EU OSS non è consultato (requisito del progetto)."
+    },
+    {
+     "id": "D4",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Non c'è alcun candidato open source."
+    },
+    {
+     "id": "D6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "La mancanza di competenze interne non è usata per scartare l'open source."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Tale analisi ha stabilito la necessità di usufruire di una soluzione di mercato e in",
+     "nota": "L'impossibilità di usare riuso od open source è affermata come esito del Business Case, ma nel testo non è motivata con requisiti indispensabili o con candidati nominati."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Manca il confronto con lo sviluppo ex novo («make or buy»)."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "n. 2 licenze software per posto operatore ipo-vedente con moduli di",
+     "nota": "Fra i 5 requisiti di ammissione è trattata solo l'accessibilità. Non sono considerati l'interoperabilità in forma esplicita, la sicurezza, la protezione dei dati e l'esportazione dei dati in formato aperto."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "diretto alla società Iset Telecom S.r.l. individuata sulla base della comparazione di",
+     "nota": "Il confronto fra le due soluzioni proprietarie riguarda solo il prezzo. Gli altri criteri del c. 1-bis non sono applicati nel testo."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "L’importo di spesa per i servizi di assistenza e manutenzione, pari a Euro",
+     "nota": "I costi (fornitura e manutenzione per 36 mesi) sono indicati solo per la soluzione scelta. Mancano il ciclo di vita e il confronto con lo stesso perimetro."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è stimato alcun costo di uscita dalla soluzione proprietaria."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Il documento è del 2022, prima dell'applicazione del Regolamento ACN 21007/2024."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Si applica il criterio di aggiudicazione del minor prezzo ai sensi dell’art. 95,",
+     "nota": "La scelta discende dal minor prezzo fra due prodotti già selezionati. Il confronto che ha portato alla selezione non compare nel testo (requisito del progetto)."
+    },
+    {
+     "id": "G3",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Si acquistano licenze con installazione e configurazione: non si sviluppa e non si modifica software."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è indicato quando rifare la valutazione, per esempio alla scadenza dei 36 mesi di manutenzione (requisito del progetto)."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è trattato."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è trattato."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è trattato."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "Operatore VOIP SIP con Gestione Code di Chiamata” (rif. APIM21_008), sono",
+     "nota": "Si richiede il protocollo SIP, che è uno standard aperto. Codice aperto e diritto di audit non sono trattati."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è trattato."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non è trattato."
+    }
+   ],
+   "bloccanti_mancanti": [
+    "C2",
+    "D1",
+    "F3"
+   ],
+   "indice_qualita": 0.25,
+   "esito": "non_valutabile",
+   "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+   "sovranita_digitale": 0,
+   "segnali": [
+    "I2",
+    "I4",
+    "I7"
+   ],
+   "confidenza": "bassa",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "data_incerta"
+   ],
+   "sintesi": "Provvedimento del CSI Piemonte (6 ottobre 2022) per l'acquisto della console Telenia T-Console per la Città Metropolitana di Torino, per 55.895 €. Per la valutazione comparativa ex art. 68 il documento rinvia al Business Case «Posto operatore VoIP» (Allegato A, rif. APIM21_008), che è omesso: per questo l'esito è non valutabile. Va riconosciuta la coerenza con la piattaforma open source Sipxcom e l'attenzione all'accessibilità. Il testo disponibile però non documenta la ricerca di soluzioni a riuso od open source, il confronto con lo sviluppo ex novo e il costo di uscita. La valutazione è redatta dall'in house che riceve l'affidamento (segnale I7). Valutato da solo, il testo sarebbe non conforme. La data del documento (2022) non coincide con quella dei metadati (2021).",
+   "miglioramenti": [
+    "C2/D1: pubblicare il Business Case (Allegato A) oppure riportare nel provvedimento la ricerca su Developers Italia (data, parole chiave, risultati con link) per riuso e open source.",
+    "E1/C4: per ogni soluzione a riuso od open source esclusa, indicare quale requisito minimo indispensabile non copre e perché adattarla costa troppo o richiede troppo tempo.",
+    "F3/F2: stimare per entrambe le soluzioni il costo complessivo sui 36 mesi e oltre, compreso il costo di uscita (migrazione verso un'altra console).",
+    "E3: dichiarare, con un riscontro, che la soluzione scelta rispetta interoperabilità, sicurezza, protezione dei dati, accessibilità ed esportazione gratuita dei dati in formato aperto.",
+    "G5: indicare quando rifare la valutazione, per esempio alla scadenza della manutenzione triennale (requisito del progetto)."
+   ],
+   "_meta": {
+    "sha256": "1e2ebd9d663b898d1f1c0c8e2f8066e1da7676253043213fd21b88964857cd44",
+    "url": "https://trasparenza.csi.it/media/5226/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T09:04:18+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.2394222,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "non_valutabile",
+    "indice_qualita": 0.25,
+    "bloccanti_mancanti": [
+     "C2",
+     "D1",
+     "F3"
+    ],
+    "sovranita_digitale": 0
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "Provvedimento affidamento diretto soluzione software di posto operatore per Città Metropolitana di Torino",
+    "data_documento": "2021-12-17",
+    "url": "https://trasparenza.csi.it/media/5226/download",
+    "classe": "candidato"
+   },
+   "_revisioni": []
+  },
+  {
+   "versione_requisiti": "0.3",
+   "tipo_documento": "determina_con_valutazione",
+   "categoria_scelta": "proprietario",
+   "percorso": "completo",
+   "requisiti": [
+    {
+     "id": "A1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 3,
+     "citazione": "Torino, 18 dicembre 2020",
+     "nota": "Sono indicati l'ente, l'oggetto, il codice DB20_176, il CUI, la RdA, le date e i ruoli di chi ha firmato (RUP, Funzioni Organizzative). Il CIG non è indicato, ma per un affidamento diretto in fase di indizione può non esserci ancora."
+    },
+    {
+     "id": "A3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "La Tabella 1 sintetizza i risultati della software selection finale.",
+     "nota": "Tre soluzioni sono nominate, provate in versione trial e confrontate in una tabella. Manca però il percorso LG completo: ricerca su Developers Italia documentata, criteri del c. 1-bis."
+    },
+    {
+     "id": "A5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il documento non dice dove è pubblicato. Requisito del progetto."
+    },
+    {
+     "id": "B1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "1.200 Utenti che effettuano regolarmente la rendicontazione delle ore lavorate",
+     "nota": "Il fabbisogno è descritto con volumi, funzioni, vincolo on-premise, tempi (36 mesi, disponibilità in 5 giorni) e budget. Non separa i requisiti indispensabili da quelli desiderabili e non indica le norme tecniche da rispettare."
+    },
+    {
+     "id": "B4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "l’assenza di una reportistica di semplice utilizzo e che integri tutte le informazioni",
+     "nota": "Le esigenze sono funzionali (portfolio, resource, project management, time tracking) e il prodotto compare solo nella scelta. Requisito del progetto."
+    },
+    {
+     "id": "B5",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "il software è realizzato con linguaggi e architetture note e diffuse, nonché",
+     "nota": "La conoscenza delle tecnologie già in uso in CSI pesa nella scelta, ma non è stimato il costo di formazione o di adeguamento per le alternative. Requisito del progetto."
+    },
+    {
+     "id": "C2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "la non sussistenza di una piattaforma, un prodotto o una soluzione a riuso nei",
+     "nota": "Si afferma che non ci sono soluzioni a riuso, ma senza dire quale catalogo è stato consultato (Developers Italia), quando, con quali parole chiave e con quali risultati. Il dettaglio potrebbe essere nel Business Case (Allegato A), che è omesso."
+    },
+    {
+     "id": "C3",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "dei progetti e presenta buona documentazione di supporto sul",
+     "nota": "Per i candidati open source sono valutati la copertura funzionale, la tecnologia, l'installazione e il costo. Mancano la conformità dichiarata (interoperabilità, protezione dei dati, sicurezza, accessibilità), il manutentore, le PA che li usano e la vitalità del progetto."
+    },
+    {
+     "id": "C4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "“Corporate” non soddisfa pienamente le funzionalità di Portfolio Management per",
+     "nota": "Per ogni soluzione scartata è indicato il requisito non coperto: OrangeScrum non ha il portfolio management, Project-Open usa tecnologie non note in CSI e ha un costo alto. Non è stimato il costo o il tempo dell'adattamento (gli «sviluppi appositi»). Requisito del progetto."
+    },
+    {
+     "id": "D1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "sopra citati tramite motori di software selection dedicati al Project Management",
+     "nota": "La ricerca è stata fatta su directory commerciali (Capterra, G2 e simili), non su Developers Italia, e senza data, parole chiave o elenco dei risultati."
+    },
+    {
+     "id": "D3",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Il catalogo europeo EU OSS non è citato. Requisito del progetto."
+    },
+    {
+     "id": "D4",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "Orange Scrum è un software open-source con licenza di tipo GNU General Public",
+     "nota": "Per tutti e tre i candidati è indicata la licenza GPLv3. Manca l'analisi di compatibilità con l'uso previsto, anche per le edizioni commerciali non aperte."
+    },
+    {
+     "id": "D6",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "sviluppato utilizzando tecnologie a prima vista poco diffuse e mai utilizzate in CSI.",
+     "nota": "La mancanza di familiarità con le tecnologie concorre allo scarto di Project-Open, senza valutare la gestione affidata al produttore o a un fornitore come servizio. Requisito del progetto."
+    },
+    {
+     "id": "E1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "“Business Case” (Allegato A), non è stato possibile individuare valide alternative",
+     "nota": "La scelta di Talaia OpenPPM (versione in subscription, «non licenza aperta») è motivata con requisiti e candidati nominati. Mancano i costi o i tempi per adattare le alternative open source, compresa la versione community di OpenPPM."
+    },
+    {
+     "id": "E2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "la non percorribilità dello sviluppo in proprio del prodotto per considerazioni di",
+     "nota": "Lo sviluppo ex novo è escluso con un motivo generico (economico e di tempo), senza una stima."
+    },
+    {
+     "id": "E3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "funzionante unitamente alla disponibilità dei dati generati in formati accessibili e",
+     "nota": "Sono richiamati la disponibilità dei dati, il database aperto, le API e il codice sorgente. Non sono dichiarati sicurezza, accessibilità e conformità alla protezione dei dati: il § 10 dice solo che la materia è applicabile."
+    },
+    {
+     "id": "F1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "avere a disposizione un database aperto ed eventuali API per facilitare la",
+     "nota": "Il confronto usa funzioni, compatibilità tecnologica e prezzo. Formati aperti e interoperabilità sono citati come esigenze; sicurezza, protezione dei dati e livelli di servizio non sono confrontati."
+    },
+    {
+     "id": "F2",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "65.000 (1 anno)",
+     "nota": "I prezzi delle alternative sono «indicativi» e hanno perimetri diversi (1 anno contro 3 anni, solo il canone di supporto). Mancano il ciclo di vita, le voci separate (implementazione, integrazioni) e le fonti; l'importo della scelta viene da una quotazione informale."
+    },
+    {
+     "id": "F3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "situazione di lock-in finale attraverso la messa a disposizione del codice sorgente",
+     "nota": "Il rischio di lock-in è trattato bene sul piano qualitativo (codice sorgente, dati in formati accessibili), ma il costo di uscita non è stimato."
+    },
+    {
+     "id": "F6",
+     "applicabile": false,
+     "presenza": "non_applicabile",
+     "qualita": null,
+     "citazione": "",
+     "nota": "Documento del 2020, precedente al Regolamento ACN; inoltre la soluzione è on-premise."
+    },
+    {
+     "id": "G1",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "identificato il software Talaia Open PPM come la soluzione più adatta per i",
+     "nota": "La scelta discende dalla Tabella 1 e dalle motivazioni elencate. Non sono usati pesi. Requisito del progetto."
+    },
+    {
+     "id": "G3",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "è possibile acquisire codice sorgente funzionante e aggiornato e al termine",
+     "nota": "Sono previsti l'implementazione e 120 giorni di supporto alle integrazioni. Il codice sorgente si acquisisce, ma il documento non dice nulla su titolarità delle personalizzazioni, rilascio con licenza aperta e publiccode.yml. Requisito del progetto."
+    },
+    {
+     "id": "G5",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non indica quando rifare la valutazione, per esempio alla scadenza dei 36 mesi. Requisito del progetto."
+    },
+    {
+     "id": "H1",
+     "applicabile": true,
+     "presenza": "parziale",
+     "qualita": 1,
+     "citazione": "soluzione acquisita in modalità on-premise.",
+     "nota": "Dalla scelta on-premise si deduce che i dati restano sull'infrastruttura del Consorzio, ma la loro localizzazione non è dichiarata."
+    },
+    {
+     "id": "H2",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H4",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H6",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "avere a disposizione un database aperto ed eventuali API",
+     "nota": "Database aperto, API e disponibilità del codice sorgente."
+    },
+    {
+     "id": "H7",
+     "applicabile": true,
+     "presenza": "assente",
+     "qualita": 0,
+     "citazione": "",
+     "nota": "Non trattato."
+    },
+    {
+     "id": "H8",
+     "applicabile": true,
+     "presenza": "presente",
+     "qualita": 2,
+     "citazione": "del periodo contrattuale è possibile proseguire liberamente nell’utilizzo del",
+     "nota": "La continuità d'uso dopo il contratto è garantita dal codice sorgente e dalla possibilità di continuare a usare il software."
+    }
+   ],
+   "bloccanti_mancanti": [],
+   "indice_qualita": 0.44,
+   "esito": "parzialmente_conforme",
+   "motivo_non_valutabile": null,
+   "sovranita_digitale": 2,
+   "segnali": [
+    "I2",
+    "I4",
+    "I5",
+    "I9"
+   ],
+   "confidenza": "media",
+   "revisione_umana_consigliata": true,
+   "motivi_revisione": [
+    "allegato_mancante",
+    "affermazioni_da_verificare"
+   ],
+   "sintesi": "Il provvedimento CSI-Piemonte del dicembre 2020 contiene nell'Allegato 1 una vera analisi comparativa. Tre soluzioni di origine open source (Talaia OpenPPM, OrangeScrum, Project-Open) sono provate e confrontate in tabella, e la scelta è motivata con requisiti funzionali. Va riconosciuta l'attenzione al lock-in: codice sorgente e dati in formati accessibili. Restano deboli: la ricerca a riuso e open source (nessuna traccia di Developers Italia, solo directory commerciali); i costi indicativi con perimetri diversi e senza costo di uscita; i requisiti di ammissione del proprietario (sicurezza, accessibilità, protezione dei dati); lo sviluppo ex novo escluso senza stima. Il Business Case (Allegato A), che conterrebbe i dettagli, è omesso.",
+   "miglioramenti": [
+    "C2/D1: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link) prima di quella sulle directory commerciali, e pubblicare il Business Case o la sua sezione sulla ricerca.",
+    "F2/F3: confrontare i costi sui 36 mesi con lo stesso perimetro per tutte le soluzioni (licenza, implementazione, integrazioni, adattamenti) e stimare il costo di uscita.",
+    "E3: dichiarare per Talaia OpenPPM interoperabilità, sicurezza, accessibilità, protezione dei dati ed esportazione completa dei dati in formato aperto, con riscontro contrattuale.",
+    "C4/E1: stimare costi e tempi per adattare la versione community di OpenPPM o OrangeScrum (portfolio management) prima di scegliere la versione non aperta.",
+    "G3: indicare titolarità e rilascio con licenza aperta delle integrazioni sviluppate (art. 69 CAD), con publiccode.yml."
+   ],
+   "_meta": {
+    "sha256": "1e5d754ff7c10290c94460a782b361b9544d9a657615bc167188e3ea59dc29c6",
+    "url": "https://trasparenza.csi.it/media/3629/download",
+    "modello": "claude-opus-5-5",
+    "skill_versione": "0.3 (10/12/2026)",
+    "impronta_skill": "be7c13f240e5",
+    "analizzato_il": "2026-12-11T09:05:46+01:00",
+    "testo_tagliato": false,
+    "costo_usd": 0.3310462,
+    "superata": false
+   },
+   "_calcolato": {
+    "esito": "parzialmente_conforme",
+    "indice_qualita": 0.44,
+    "bloccanti_mancanti": [],
+    "sovranita_digitale": 2
+   },
+   "_controlli": [],
+   "_documento": {
+    "ente": "CSI Piemonte",
+    "tipo_ente": "in_house",
+    "titolo": "Provvedimento affidamento diretto strumento di Project Portfolio e Resource Management",
+    "data_documento": "2020",
+    "url": "https://trasparenza.csi.it/media/3629/download",
+    "classe": "candidato"
    },
    "_revisioni": []
   },

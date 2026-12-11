@@ -1,0 +1,286 @@
+{
+ "versione_requisiti": "0.3",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "Procedimento (RUP) di riferimento per la presente iniziativa (rif. CUI",
+   "nota": "Il documento indica l'ente, l'oggetto, il codice ES23_037, il CUI, la data dell'Allegato 1 (27 luglio 2023), il RUP e la Funzione Acquisti che lo approva. Il CIG non c'è."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Al termine della verifica delle proposte pervenute, si è provveduto ad attivare",
+   "nota": "C'è un confronto reale: avviso pubblico, scenari make, open source, riuso e buy, confronto fra Thales ed Entrust su requisiti e costi. Le parti su riuso e open source restano però sommarie."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Pubblicato il 5 settembre 2023",
+   "nota": "Il documento dà la data di pubblicazione ma non dice dove è pubblicato (requisito del progetto). Per migliorare: indicare la sezione Amministrazione trasparente."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "adottare un meccanismo di cifratura di tipo BYOK (Bring Your Own Key) e",
+   "nota": "Il fabbisogno è ben descritto: requisiti ACN, BYOK, HSM, multi-tenant, requisiti obbligatori e informativi, budget e durata. Il documento completo dei requisiti però non è nel testo."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Il sistema di Enterprise Key Management, oggetto di acquisizione, deve pertanto",
+   "nota": "Le esigenze sono scritte in termini di funzioni. Thales compare però già nell'oggetto ed è usata come termine di paragone («inadeguata rispetto a quella di Thales»). Requisito del progetto."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La continuità con l'esistente non è invocata come motivo."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "equivalenti, né si è rinvenuta alcuna soluzione per il Key Management sul",
+   "nota": "Il documento cita il catalogo Developers Italia con l'esito, ma senza data, parole chiave né link ai risultati."
+  },
+  {
+   "id": "C3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non è indicato nessun candidato a riuso od open source."
+  },
+  {
+   "id": "C4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "scenario “Open Source”: non sono presenti soluzioni per il Key Management",
+   "nota": "L'intera categoria open source è scartata senza una ricerca documentata e senza nominare soluzioni; c'è anche un argomento generico sull'hardware HSM. Requisito del progetto."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "scenario “Open Source”: non sono presenti soluzioni per il Key Management",
+   "nota": "Il documento dichiara che non esistono soluzioni open source, ma non dice dove ha cercato (Developers Italia o altri cataloghi), né quando né con quali parole chiave."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non cita il catalogo europeo EU OSS (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non c'è nessun candidato open source."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Le competenze sono invocate solo per lo sviluppo ex novo, non per scartare l'open source."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "dell’impossibilità di indirizzare, con analoghi criteri, la scelta dell’hardware HSM",
+   "nota": "L'impossibilità di usare riuso od open source è motivata in modo generico: non ci sono candidati nominati né un confronto con i requisiti indispensabili."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "applicabile in quanto il livello di specializzazione (sia di merito sia di",
+   "nota": "Lo sviluppo ex novo è escluso per competenze e sostenibilità, ma senza stima di costi o tempi."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "L’analisi delle proposte relative alla soluzione “Thales CDSP” ha evidenziato la",
+   "nota": "Sicurezza, interoperabilità (API, integrazione) e protezione dei dati sono presenti tra i requisiti. Mancano l'accessibilità e l'esportazione gratuita dei dati in formato aperto."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Il confronto dei costi con le altre proposte a disposizione della soluzione “Thales",
+   "nota": "Il confronto copre costo, interoperabilità, sicurezza, protezione dei dati e affidabilità (cluster). Mancano i formati e le interfacce aperti."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "EURO 106.400,00: importo per subscription della soluzione “Entrust",
+   "nota": "Le voci sono separate per due soluzioni, con fonte. Ma il confronto è su 12 mesi e mette a paragone un HSM con licenza perpetua e uno in servizio: il perimetro non è omogeneo e il ciclo di vita non è considerato."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il costo di uscita (migrazione delle chiavi verso un'altra soluzione) non è stimato. È bloccante perché la scelta è proprietaria."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è del 2023, prima dell'1/8/2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "L’esito dell’analisi comparativa ha portato quindi ad individuare nella soluzione",
+   "nota": "La decisione discende dal confronto tecnico ed economico; non sono usati pesi."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sviluppa né si modifica software."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Si precisa che, entro il termine di scadenza del presente approvvigionamento ci si",
+   "nota": "Il documento prevede una nuova ricognizione prima della scadenza, ma come riserva e non come impegno."
+  },
+  {
+   "id": "H1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La localizzazione dei dati non è indicata."
+  },
+  {
+   "id": "H2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "L'esposizione del fornitore a leggi extra-UE non è considerata."
+  },
+  {
+   "id": "H4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "gestione delle proprie chiavi crittografiche, e che siano definiti e implementati",
+   "nota": "L'obiettivo stesso è l'autonomia dell'amministrazione sulle chiavi (BYOK, root key su HSM)."
+  },
+  {
+   "id": "H6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "per gestire il proprio key material per mezzo di API o Web Interface.",
+   "nota": "Il documento cita API e KMIP, ma senza valutare gli standard aperti o il diritto di audit."
+  },
+  {
+   "id": "H7",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Le dipendenze da fornitori extra-UE non sono considerate."
+  },
+  {
+   "id": "H8",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Manca un piano di continuità se il fornitore ritira il prodotto."
+  }
+ ],
+ "bloccanti_mancanti": [
+  "F3"
+ ],
+ "indice_qualita": 0.47,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
+ "sovranita_digitale": 1,
+ "segnali": [
+  "I2",
+  "I3",
+  "I4",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "allegato_mancante",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Il provvedimento e l'Allegato 1 contengono una valutazione reale, sopra la media: avviso pubblico ex art. 68, scenari make, riuso, open source e buy, confronto documentato fra Thales ed Entrust su requisiti e costi, impegno a una nuova ricognizione. Il riuso e l'open source sono però esclusi con affermazioni non documentate: nessuna ricerca datata né nomi di soluzioni esaminate. Mancano il costo di uscita, bloccante per una scelta proprietaria, e i requisiti di accessibilità ed esportazione dei dati. Il confronto dei costi è su 12 mesi con perimetri diversi. L'esito riguarda il documento, non la legittimità dell'atto.",
+ "miglioramenti": [
+  "F3: stimare il costo di uscita (migrazione delle chiavi e dei connettori verso un'altra soluzione) e inserirlo nel TCO di tutte le soluzioni.",
+  "D1/C2: documentare le ricerche su Developers Italia (data, parole chiave, risultati con link) e indicare dove si è cercato open source.",
+  "C4/E1: nominare le soluzioni open source esaminate e indicare per ciascuna il requisito obbligatorio non coperto e il costo di adattamento (requisito del progetto).",
+  "E3: dichiarare il rispetto dell'accessibilità e dell'esportazione gratuita e completa dei dati in formato aperto, con riscontro contrattuale.",
+  "F2: confrontare i costi sull'intero ciclo di vita (pluriennale) con lo stesso perimetro, HSM in servizio e on-premises."
+ ],
+ "_meta": {
+  "sha256": "02f41488c335a3aa308295f68925665e94c946a19ddeb2146311b26e86752345",
+  "url": "https://trasparenza.csi.it/media/6007/download",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.3 (10/12/2026)",
+  "impronta_skill": "be7c13f240e5",
+  "analizzato_il": "2026-12-11T08:51:58+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.31959020000000005
+ },
+ "_calcolato": {
+  "esito": "non_conforme",
+  "indice_qualita": 0.47,
+  "bloccanti_mancanti": [
+   "F3"
+  ],
+  "sovranita_digitale": 1
+ },
+ "_controlli": []
+}

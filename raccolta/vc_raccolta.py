@@ -5,7 +5,10 @@ Crawler del progetto Valutazione Comparativa (obiettivi #2 e #3, ticket #15 e #1
 
 Flusso:
   semi importa FILE.csv   importa URL di partenza (ricerca web, segnalazioni, crawler dei siti)
-  scarica                 scarica i semi (rispetta robots.txt, una richiesta ogni N secondi per sito);
+  scarica                 scarica i semi (una richiesta ogni N secondi per sito). I semi sono atti pubblicati
+                          per obbligo di legge: se robots.txt li esclude si scaricano lo stesso e il divieto
+                          si registra (art. 9, c. 1, d.lgs. 33/2013 vieta filtri ai motori di ricerca
+                          in «Amministrazione trasparente»); niente CAPTCHA, login o blocchi 403 aggirati;
                           da una pagina HTML segue i link a documenti (PDF, DOC, ODT…) che
                           sembrano valutazioni comparative, un solo livello
   analizza                estrae il testo (pdftotext, OCR con tesseract se serve), riconosce i documenti
@@ -25,6 +28,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sqlite3
 import subprocess
 import sys
@@ -37,7 +41,7 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
-VERSIONE = "0.1"
+VERSIONE = "0.2"
 UA = f"ValutazioneComparativaBot/{VERSIONE} (+https://valutazionecomparativa.it/crawler.html)"
 REPO = Path(__file__).resolve().parent.parent
 PAUSA = 5.0            # secondi fra due richieste allo stesso sito
@@ -55,6 +59,8 @@ CREATE TABLE IF NOT EXISTS file(
   sha256 TEXT PRIMARY KEY, percorso TEXT, mime TEXT, byte INTEGER, primo_url TEXT, scaricato_il TEXT);
 CREATE TABLE IF NOT EXISTS url_file(
   url TEXT, sha256 TEXT, seme TEXT, scaricato_il TEXT, PRIMARY KEY(url, sha256));
+CREATE TABLE IF NOT EXISTS robots_vieta(
+  url TEXT PRIMARY KEY, sito TEXT, visto_il TEXT);
 CREATE TABLE IF NOT EXISTS documenti(
   sha256 TEXT PRIMARY KEY, url TEXT, seme TEXT, ente TEXT, tipo_ente TEXT, titolo TEXT,
   data_documento TEXT, tipo_documento TEXT, oggetto_software TEXT, fornitore_scelto TEXT, esito TEXT,
@@ -129,7 +135,7 @@ def cmd_semi_importa(db, a):
 
 # ---------------------------------------------------------------- scarica
 class Cortese:
-    """Una sessione HTTP che rispetta robots.txt e una pausa per sito."""
+    """Una sessione HTTP con una pausa per sito; legge robots.txt per registrare i divieti."""
 
     def __init__(self, pausa):
         self.s = requests.Session()
@@ -194,14 +200,12 @@ def archivia(db, dati, url, seme, r, corpo):
 
 def cmd_scarica(db, a):
     web = Cortese(a.pausa)
-    righe = db.execute("SELECT url FROM semi WHERE stato IN ('da_scaricare','errore') ORDER BY importato_il LIMIT ?",
+    righe = db.execute("SELECT url FROM semi WHERE stato IN ('da_scaricare','errore','robots_nega') ORDER BY importato_il LIMIT ?",
                        (a.limite,)).fetchall()
     for i, (url,) in enumerate(righe, 1):
         try:
-            if not web.permesso(url):
-                db.execute("UPDATE semi SET stato='robots_nega', ultimo_tentativo=? WHERE url=?", (ora(), url))
-                print(f"[{i}/{len(righe)}] robots.txt nega: {url}")
-                continue
+            if not web.permesso(url):  # atto pubblico: si scarica e si registra il divieto (art. 9 d.lgs. 33/2013)
+                db.execute("INSERT OR REPLACE INTO robots_vieta VALUES(?,?,?)", (url, urllib.parse.urlsplit(url).netloc, ora()))
             r, corpo = web.get(url)
             if r.status_code != 200:
                 raise ValueError(f"HTTP {r.status_code}")
@@ -213,11 +217,14 @@ def cmd_scarica(db, a):
                     dest = urllib.parse.urljoin(r.url, link["href"])
                     testo = (link.get_text(" ", strip=True) + " " + dest)
                     if urllib.parse.urlsplit(dest).path.lower().endswith(EST_DOC) and PAROLE_LINK.search(testo) \
-                            and figli < a.max_figli and web.permesso(dest):
+                            and figli < a.max_figli:
                         try:
                             r2, c2 = web.get(dest)
                             if r2.status_code == 200:
                                 archivia(db, a.dati, dest, url, r2, c2)
+                                if not web.permesso(dest):
+                                    db.execute("INSERT OR REPLACE INTO robots_vieta VALUES(?,?,?)",
+                                               (dest, urllib.parse.urlsplit(dest).netloc, ora()))
                                 figli += 1
                         except (requests.RequestException, ValueError) as e:
                             print("   figlio non scaricato:", dest, e)
@@ -257,6 +264,12 @@ def testo_di(percorso, ocr):
         for x in pag(["script", "style", "nav", "header", "footer"]):
             x.decompose()
         return pag.get_text("\n", strip=True), 1, 0
+    if ext in (".docx", ".odt") and not shutil.which("soffice"):  # senza LibreOffice: XML dentro lo zip
+        import zipfile
+        with zipfile.ZipFile(percorso) as z:
+            xml = z.read("word/document.xml" if ext == ".docx" else "content.xml").decode("utf-8", "replace")
+        xml = re.sub(r"</(w:p|text:p|text:h)>", "\n", xml)
+        return BeautifulSoup(xml, "html.parser").get_text(), 0, 0
     if ext in (".docx", ".odt", ".doc", ".rtf"):
         with tempfile.TemporaryDirectory() as tmp:
             r = subprocess.run(["soffice", "--headless", "--convert-to", "txt:Text", "--outdir", tmp, str(percorso)],
@@ -352,12 +365,14 @@ def cmd_analizza(db, a):
 
 # ---------------------------------------------------------------- esporta / stato
 CAMPI = ["sha256", "url", "ente", "tipo_ente", "titolo", "data_documento", "tipo_documento", "oggetto_software",
-         "fornitore_scelto", "esito", "pagine", "ocr", "punteggio", "classe", "segnali", "cig", "fornitori_citati"]
+         "fornitore_scelto", "esito", "pagine", "ocr", "punteggio", "classe", "segnali", "cig", "fornitori_citati",
+         "robots_vieta"]  # robots.txt del sito esclude il documento: segnale sull'art. 9 d.lgs. 33/2013
 
 
 def cmd_esporta(db, a):
     righe = [dict(r) for r in db.execute(
-        f"SELECT {','.join(CAMPI)} FROM documenti WHERE classe IN ('valutazione_comparativa','candidato') "
+        f"SELECT {','.join(CAMPI[:-1])}, EXISTS(SELECT 1 FROM robots_vieta v WHERE v.url IN "
+        "(documenti.url, documenti.seme)) AS robots_vieta FROM documenti WHERE classe IN ('valutazione_comparativa','candidato') "
         "ORDER BY classe DESC, ente, data_documento")]
     # documenti segnalati (ricerca web, segnalazioni) ma non scaricati: robots.txt, accesso negato, errore
     for r in db.execute("""SELECT url, ente, tipo_ente, titolo, data_documento, tipo_documento, oggetto_software,
