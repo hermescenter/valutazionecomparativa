@@ -11,7 +11,7 @@ Valutazione Comparativa è aperta a tutte e tutti: persone che lavorano nelle pu
 
 {% include telegram.html testo="Unisciti al gruppo Telegram" grande=true %}
 
-Nel gruppo pubblichiamo le novità del progetto, la riforma del CAD, i nuovi strumenti e i dati. Un bot pubblicherà in automatico il registro delle attività.
+Nel gruppo pubblichiamo le novità del progetto, la riforma del CAD, i nuovi strumenti e i dati. Il bot @ValutazioneComparativaBot pubblica in automatico il [registro delle attività](registro.html): le novità importanti appena succedono, il riepilogo del giorno prima alle 8:30 e quello della settimana il lunedì.
 
 ## Su GitHub
 

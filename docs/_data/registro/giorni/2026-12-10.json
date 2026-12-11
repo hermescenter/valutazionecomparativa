@@ -1,0 +1,161 @@
+{
+ "data": "2026-12-10",
+ "settimana": "2026-W50",
+ "fonte": {
+  "vc": "c0103dbbb977d2e8"
+ },
+ "voci": [
+  {
+   "id": "2026-12-10-vc-1",
+   "contesto": "vc",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nasce Valutazione Comparativa: online il sito valutazionecomparativa.it e il gruppo Telegram",
+    "en": "Valutazione Comparativa launches: valutazionecomparativa.it and the Telegram group are online"
+   },
+   "sintesi": {
+    "it": "Il progetto ha un sito pubblico, raggiungibile in HTTPS sul dominio registrato per l'Associazione Hermes. Contiene le pagine Chi siamo, Roadmap, Comunità, Fonti e norme, Kit di identità e «Aderisci e sostieni», che invita organizzazioni e comunità ad aderire. Le licenze sono AGPL-3.0 per il codice, CC BY-SA 4.0 per i contenuti e CC BY 4.0 per il kit di identità. Un gruppo Telegram, raggiungibile da ogni pagina, raccoglie la comunità.",
+    "en": "The project has a public website, reachable over HTTPS on the domain registered to the Hermes Association. It includes the About, Roadmap, Community, Sources and rules, Identity kit and «Join and support» pages, the last inviting organisations and communities to join. The licences are AGPL-3.0 for code, CC BY-SA 4.0 for content and CC BY 4.0 for the identity kit. A Telegram group, linked from every page, brings the community together."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@b925e472e6",
+    "hermescenter/valutazionecomparativa@56e2c224a5",
+    "hermescenter/valutazionecomparativa@19e5e5216b",
+    "hermescenter/valutazionecomparativa@b995a934bb",
+    "hermescenter/valutazionecomparativa@c18eec4bef",
+    "hermescenter/valutazionecomparativa@396096b597",
+    "hermescenter/valutazionecomparativa@d6f7d586ca",
+    "hermescenter/valutazionecomparativa@15cb90e517"
+   ],
+   "n_commit": 8,
+   "issue": [
+    "hermescenter/valutazionecomparativa#1",
+    "hermescenter/valutazionecomparativa#5",
+    "hermescenter/valutazionecomparativa#6"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/",
+    "https://valutazionecomparativa.it/chi-siamo.html",
+    "https://valutazionecomparativa.it/aderisci.html"
+   ]
+  },
+  {
+   "id": "2026-12-10-vc-2",
+   "contesto": "vc",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuova pagina «In Europa» e roadmap aggiornata con lo stato di avanzamento",
+    "en": "New «In Europe» page and roadmap updated with progress status"
+   },
+   "sintesi": {
+    "it": "La pagina «In Europa» descrive come gli Stati membri valutano il software prima di acquistarlo e rimanda all'iniziativa Open Source First. La roadmap ora indica quali attività sono completate, quali in corso e quali da fare.",
+    "en": "The «In Europe» page describes how Member States assess software before buying it and points to the Open Source First initiative. The roadmap now shows which activities are done, which are in progress and which are still to do."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@102acee738"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/europa.html",
+    "https://valutazionecomparativa.it/roadmap.html"
+   ]
+  },
+  {
+   "id": "2026-12-10-vc-4",
+   "contesto": "vc",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Requisiti 0.1, crawler e primo popolamento della base dati: 19 valutazioni riconosciute",
+    "en": "Requirements 0.1, crawler and first database load: 19 assessments identified"
+   },
+   "sintesi": {
+    "it": "Sono pubblicati i requisiti per i documenti di valutazione comparativa (A1-H9). Sono stringenti su riuso, software libero e consultazione dei cataloghi Developers Italia ed EU OSS Catalogue. Un crawler rispettoso dei siti (robots.txt, 5 secondi di pausa per sito) è partito da 107 semi trovati con la ricerca web del 10/12/2026. Ha riconosciuto 19 valutazioni, ha lasciato 23 candidati da rivedere e ha segnalato 63 documenti non scaricati per robots.txt o accesso negato. Il popolamento è un primo risultato, ancora parziale.",
+    "en": "The requirements for comparative assessment documents (A1-H9) are published. They are strict on reuse, free software and checking the Developers Italia and EU OSS Catalogue catalogues. A crawler that respects websites (robots.txt, a 5-second pause per site) started from 107 seeds found by the web search of 10/12/2026. It identified 19 assessments, left 23 candidates for review and flagged 63 documents not downloaded because of robots.txt or denied access. This load is a first, still partial result."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@2829af654e",
+    "hermescenter/valutazionecomparativa@173e4b9419",
+    "hermescenter/valutazionecomparativa@c5ed2f9262"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/valutazionecomparativa#15",
+    "hermescenter/valutazionecomparativa#16",
+    "hermescenter/valutazionecomparativa#25",
+    "hermescenter/valutazionecomparativa#26",
+    "hermescenter/valutazionecomparativa#27"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/requisiti.html",
+    "https://valutazionecomparativa.it/base-dati.html",
+    "https://valutazionecomparativa.it/crawler.html"
+   ]
+  },
+  {
+   "id": "2026-12-10-vc-5",
+   "contesto": "vc",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Analisi LLM di 52 documenti e cruscotto pubblico con revisione umana",
+    "en": "LLM analysis of 52 documents and public dashboard with human review"
+   },
+   "sintesi": {
+    "it": "Un modello linguistico ha analizzato 52 documenti secondo i requisiti, arrivati alla versione 0.3 dopo una revisione avversariale e il confronto con un pannello di modelli (ChatGPT, Grok, DeepSeek e Qwen). Ogni citazione viene ricontrollata nel testo originale. Il cruscotto mostra una qualità da 0 a 3 per ogni requisito, con le citazioni a supporto, e permette di segnalare un errore. Il pannello ha anche indicato 13 nuovi semi verificati per la base dati.",
+    "en": "A language model analysed 52 documents against the requirements, now at version 0.3 after an adversarial review and a comparison with a panel of models (ChatGPT, Grok, DeepSeek and Qwen). Every quotation is re-checked against the original text. The dashboard shows a quality score from 0 to 3 for each requirement, with supporting quotations, and lets readers report an error. The panel also identified 13 new verified seeds for the database."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@ebbc7f677c",
+    "hermescenter/valutazionecomparativa@0663a4f328"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#15",
+    "hermescenter/valutazionecomparativa#22",
+    "hermescenter/valutazionecomparativa#25",
+    "hermescenter/valutazionecomparativa#26"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/cruscotto.html",
+    "https://valutazionecomparativa.it/requisiti.html"
+   ]
+  },
+  {
+   "id": "2026-12-10-vc-3",
+   "contesto": "vc",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Accesso civico e stakeholder: bozza della richiesta FOIA e invito ad AgID",
+    "en": "Civic access and stakeholders: draft FOIA request and invitation to AgID"
+   },
+   "sintesi": {
+    "it": "Il modello di richiesta di accesso civico è arrivato alla bozza 0.4. Chiede i documenti relativi a 2 CIG, include un allegato informativo e usa un tono collaborativo. La giurisprudenza citata si limita al CAD, all'accesso civico e ai contratti pubblici. Le richieste partiranno solo dopo il decreto definitivo e dopo la revisione legale affidata a Fabio. Nella roadmap entra l'obiettivo di coinvolgere gli stakeholder ed è pronta una bozza di invito ad AgID, firmata da Fabio per Hermes Center.",
+    "en": "The civic access request template has reached draft 0.4. It asks for documents relating to 2 CIGs, includes an information annex and uses a collaborative tone. The case law cited is limited to the CAD, civic access and public contracts. Requests will be sent only after the final decree and after the legal review assigned to Fabio. The roadmap adds a stakeholder engagement goal, and a draft invitation to AgID, signed by Fabio for Hermes Center, is ready."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@6cfd81dba7",
+    "hermescenter/valutazionecomparativa@fece44c08a",
+    "hermescenter/valutazionecomparativa@92ac0bbe2f",
+    "hermescenter/valutazionecomparativa@90dcb4c3de",
+    "hermescenter/valutazionecomparativa@ca63d8690c"
+   ],
+   "n_commit": 5,
+   "issue": [
+    "hermescenter/valutazionecomparativa#4",
+    "hermescenter/valutazionecomparativa#5",
+    "hermescenter/valutazionecomparativa#9",
+    "hermescenter/valutazionecomparativa#11",
+    "hermescenter/valutazionecomparativa#20",
+    "hermescenter/valutazionecomparativa#29"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/roadmap.html"
+   ]
+  }
+ ]
+}

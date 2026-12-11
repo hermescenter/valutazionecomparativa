@@ -22,6 +22,7 @@
   - analisi LLM di 52 documenti con `strumenti/analisi_llm.py` (Claude Opus 5.5 senza strumenti, schema JSON), circa 14 $: 0 conformi, 9 parzialmente conformi, 29 non conformi, 14 non valutabili;
   - tutte le citazioni verificate dal programma; 4 schede con incoerenze segnalate;
   - pagina `docs/cruscotto.html` con segnalazione degli errori (`.github/ISSUE_TEMPLATE/segnalazione.yml`) e revisioni umane (`dati/revisioni-umane.csv`).
+- **Registro attività e bot (11/12/2026, D-28):** `strumenti/registro/` (stesso formato dell'Osservatorio), pagina `registro.html`, cron dell'utente ubuntu `15 * * * *` e `30 8 * * *` su `~ubuntu/.local/share/valutazionecomparativa-registro/repo`; log in `…/log/ciclo.log`.
 - Pannello LLM in `strumenti/pannello_llm/` (Chrome condiviso). Il 10/12/2026 Gemini, Mistral e GLM non erano raggiungibili.
 
 ## Da fare (prossimi passi)
