@@ -1,8 +1,10 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_con_valutazione",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "riuso",
  "percorso": "semplificato",
+ "completezza": "valutazione_in_altro_atto",
+ "atto_richiamato": "indagine comparativa svolta nel 2018 effettuata con la consultazione del mercato ex art. 68 CAD [...] procedura \"aperta\" (rif. GA18_005)",
  "requisiti": [
   {
    "id": "A1",
@@ -10,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Torino, 22 febbraio 2021",
-   "nota": "Il documento indica ente, oggetto, codice di procedura (DC21_017_MEPA), RdA, date e ruoli del RUP e della funzione Acquisti. Il CIG non è indicato."
+   "nota": "Il documento indica ente, oggetto, codice di procedura DC21_017_MEPA, date e ruoli di RUP e Funzione Acquisti. Non indica il CIG (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "A seguito dei risultati di un’indagine comparativa svolta nel 2018 effettuata con la",
-   "nota": "Il documento riassume l'esito di un'indagine del 2018 (riuso, make, buy) e motiva l'affidamento con l'urgenza e con l'intervento sulle componenti core del prodotto in uso. Per l'acquisto attuale non confronta alternative."
+   "citazione": "si era dimostrata economicamente più conveniente l’acquisizione di un prodotto dal mercato, rispetto al riuso (per assenza di soluzioni) ed al make (per incompatibilità dell’impatto economico e temporale rispetto alla road map di realizzazione prevista dal Programma PON Metro)",
+   "nota": "Il documento riassume l'esito della valutazione del 2018 per categorie, senza nominare soluzioni né riportare il confronto. Per l'affidamento attuale la motivazione riguarda tempi e continuità del fornitore."
   },
   {
    "id": "A5",
@@ -33,40 +35,40 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’evoluzione della soluzione si rende necessaria per rispondere alla modifica del",
-   "nota": "Il fabbisogno (nuovo regolamento sul pagamento giornaliero), la scadenza del 30 aprile 2021 e il budget sono indicati. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "L’evoluzione della soluzione si rende necessaria per rispondere alla modifica del Regolamento comunale che estende l’obbligo di pagamento digitale giornaliero anche ai titolari di concessione pluriennale",
+   "nota": "Il documento descrive il fabbisogno, le componenti da modificare (base dati, web application, integrazione con PPay), la scadenza del 30 aprile 2021 e il budget. Non distingue requisiti indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Regolamento comunale che estende l’obbligo di pagamento digitale giornaliero",
-   "nota": "L'esigenza è descritta in termini funzionali e normativi; il prodotto compare perché è la soluzione già in uso da modificare."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "acquisizione di servizi professionali di sviluppo per la personalizzazione ed integrazione della soluzione software MercaTO per la gestione del processo di appello e spunta dei mercati della Città di Torino",
+   "nota": "L'esigenza è formulata sul prodotto già in uso, con una motivazione funzionale legata al nuovo Regolamento comunale (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’affidamento a favore di altro Operatore Economico, oltre che incompatibile con i",
-   "nota": "Si invoca la continuità con il fornitore che ha le competenze sul prodotto. Il costo del ricorso ad altro operatore non è stimato (requisito del progetto)."
+   "citazione": "L’affidamento a favore di altro Operatore Economico, oltre che incompatibile con i tempi richiesti dalla variazione normativa, genererebbe un’inefficienza economica non giustificabile.",
+   "nota": "La continuità con il fornitore che ha acquisito le competenze è invocata senza stima del costo di un cambio (requisito del progetto)."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "consultazione del mercato ex art. 68 CAD, la consultazione del Catalogo AgID e i",
-   "nota": "Il documento dichiara una consultazione del catalogo nel 2018, senza data precisa, parole chiave né risultati. Il documento del 2018 non è allegato."
+   "citazione": "la consultazione del Catalogo AgID e i contatti avuti con altre PA e stima del make",
+   "nota": "La ricerca del 2018 è citata senza data, parole chiave né risultati. Il documento riporta «assenza di soluzioni» a riuso, ma il software acquisito è indicato come messo a riuso dalla Regione Umbria con licenza EUPL."
   },
   {
    "id": "C3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "V.B.G., di titolarità della Regione Umbria e da questa messo a disposizione a riuso",
-   "nota": "Il software in uso è indicato come riuso con licenza EUPL. Non sono riportati la conformità dichiarata né i parametri di qualità delle LG."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il candidato V.B.G. della Regione Umbria è nominato, ma il documento non riporta la sua valutazione secondo i parametri delle LG."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso od open source è scartato: il documento riporta l'assenza di soluzioni a riuso nel 2018 e poi modifica un software a riuso già in uso."
+   "nota": "Il documento non scarta candidati nominati: il riuso è indicato come privo di soluzioni e il software scelto è a riuso."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si modifica un software a riuso già in uso."
+   "nota": "Il software modificato è una soluzione a riuso."
   },
   {
    "id": "D3",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Riuso scelto."
+   "nota": "Riuso scelto: non si valutano candidati open source."
   },
   {
    "id": "D6",
@@ -114,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E3",
@@ -130,23 +132,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "contatti avuti con altre PA e stima del make si era dimostrata economicamente più",
-   "nota": "Il documento cita la convenienza economica emersa nel 2018 e dichiara che si applica la normativa sulla protezione dei dati. Gli altri criteri del c. 1-bis non sono trattati."
+   "citazione": "rispetto al riuso (per assenza di soluzioni) ed al make (per incompatibilità dell’impatto economico e temporale rispetto alla road map di realizzazione prevista dal Programma PON Metro)",
+   "nota": "Il confronto considera solo costo e tempi; non tratta formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Le tariffe unitarie poste a base d’asta sono le medesime offerte nell’ambito del",
-   "nota": "Il costo è dettagliato per figura professionale, con la fonte delle tariffe (contratto quadro Consip), ma solo per l'intervento scelto e senza il ciclo di vita."
+   "citazione": "Le tariffe unitarie poste a base d’asta sono le medesime offerte nell’ambito del Contratto Quadro Consip “Sistemi gestionali integrati per le Pubbliche Amministrazioni - Lotto 2” per figure professionali analoghe.",
+   "nota": "Il costo è dettagliato per figure professionali con fonte delle tariffe, ma solo per la soluzione scelta e senza ciclo di vita."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita (non bloccante: non si sceglie il proprietario)."
+   "nota": "Il documento non stima il costo di uscita (non essenziale per una scelta a riuso)."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2021, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -178,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si modifica software a riuso, ma il documento non indica titolarità del codice, rilascio delle modifiche con licenza aperta né publiccode.yml (requisito del progetto)."
+   "nota": "Si modifica il software, ma il documento non indica titolarità delle modifiche, rilascio con licenza aperta o publiccode.yml; il capitolato (Allegato 2) non è nel testo (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,13 +188,28 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento riporta la scadenza del contratto principale al 31/03/2024 ma non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [],
- "indice_qualita": 0.31,
- "esito": "parzialmente_conforme",
- "motivo_non_valutabile": null,
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.26,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
   "I2",
   "I4",
@@ -203,32 +220,49 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante",
   "tipo_documento_incerto",
+  "allegato_mancante",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è un provvedimento di CSI Piemonte, con la richiesta di approvvigionamento allegata. Affida in via diretta, per 18.585 €, la personalizzazione del software a riuso V.B.G./MercaTO (EUPL), già in uso. Descrive l'esigenza normativa, i tempi, le tariffe e la loro fonte, e richiama un'indagine comparativa del 2018 che non è allegata. Non documenta la ricerca nel catalogo, non indica il costo di uscita né il rilascio delle modifiche.",
+ "sintesi": "Il documento è un provvedimento del CSI Piemonte del 22/02/2021 con cui affida direttamente per 18.585 € la personalizzazione di MercaTO, basato su V.B.G. (Regione Umbria, riuso EUPL). Descrive le esigenze legate al nuovo Regolamento comunale. Per riuso e scelta rinvia all'indagine comparativa del 2018 (GA18_005) e la riassume per categorie. Non documenta la ricerca nel catalogo. I costi riguardano solo la soluzione scelta. Mancano il costo di uscita e il rilascio delle modifiche.",
  "miglioramenti": [
-  "Allegare o identificare l'indagine comparativa del 2018 (atto, data, ufficio) e indicare data, parole chiave e risultati della consultazione del catalogo (C2, A3)",
-  "Indicare titolarità del codice delle personalizzazioni e il loro rilascio con licenza aperta e publiccode.yml (G3)",
-  "Riportare per V.B.G. la conformità dichiarata e i parametri di qualità delle LG (C3)",
-  "Stimare il costo del cambio di operatore o di soluzione, compreso il costo di uscita, sull'intero ciclo di vita (B5, F2, F3)",
-  "Indicare dove è pubblicato il documento e quando rifare la valutazione (A5, G5)"
+  "Allegare o indicare con estremi completi l'indagine comparativa del 2018 e riportare data, parole chiave e risultati della ricerca su Developers Italia (C2)",
+  "Spiegare come l'«assenza di soluzioni» a riuso si concilia con l'acquisizione di V.B.G., messo a riuso dalla Regione Umbria, e valutarlo con i parametri delle LG (C3)",
+  "Indicare titolarità delle modifiche, rilascio con licenza EUPL e publiccode.yml (G3)",
+  "Stimare il costo di un cambio di fornitore e il costo di uscita (B5, F3)",
+  "Indicare quando rifare la valutazione, per esempio alla scadenza del 31/03/2024 (G5)"
  ],
  "_meta": {
   "sha256": "766874e8dccbf7cd36ee3269eff8b3679c41d9426e78fc785e49acfd0f63c1a5",
   "url": "https://trasparenza.csi.it/media/4164/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:26:30+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:43:05+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.21186880000000002
+  "costo_usd": 0.2584984
  },
  "_calcolato": {
-  "esito": "parzialmente_conforme",
-  "indice_qualita": 0.31,
-  "bloccanti_mancanti": []
+  "completezza": "valutazione_in_altro_atto",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.26,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
  "_controlli": []
 }

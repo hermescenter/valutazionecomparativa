@@ -1,8 +1,10 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "altro",
  "categoria_scelta": "non_indicata",
  "percorso": "completo",
+ "completezza": "documento_parziale",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
@@ -10,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "DETERMINAZIONE DEL DIRETTORE GENERALE N.221 DEL 07 NOVEMBRE 2022",
-   "nota": "Il documento indica l'ente, l'oggetto, il numero, la data, il Direttore Generale che adotta l'atto e l'ufficio proponente (Direzione Acquisti). Non c'è un CIG, coerente con una consultazione esplorativa."
+   "nota": "Sono indicati ente, numero, data, oggetto, Direttore Generale che adotta e Responsabile del Procedimento; non c'è un CIG, coerente con una consultazione esplorativa (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -18,31 +20,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento avvia una consultazione per svolgere l'analisi comparativa e non confronta soluzioni. Riporta il testo dell'art. 68."
+   "nota": "Il documento avvia l'analisi comparativa e riporta il testo dell'art. 68, ma non confronta soluzioni né motiva l'assenza di alternative."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "5) di pubblicare il presente provvedimento sul portale internet www.soresa.it, nella sezione",
-   "nota": "Il documento prevede la pubblicazione nella sezione Società trasparente del portale."
+   "citazione": "di pubblicare il presente provvedimento sul portale internet www.soresa.it, nella sezione",
+   "nota": "È prevista la pubblicazione nella sezione Società trasparente del portale (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "che la Regione ritiene, pertanto, strategico investire nello sviluppo e potenziamento del Sistema",
-   "nota": "Il fabbisogno è descritto in termini generali. I requisiti generali della piattaforma sono in documenti approvati ma non forniti; non sono indicati requisiti indispensabili, budget o tempi."
+   "citazione": "la Direzione Monitoraggio del SSR di So.Re.Sa. S.p.A. ha provveduto alla redazione dei requisiti generali della piattaforma di cui si necessita",
+   "nota": "Il fabbisogno è descritto in termini generali; i requisiti sono rinviati al questionario, non riportato nel testo. Non sono distinti requisiti indispensabili, budget e tempi."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "un’analisi comparativa ex art. 68 del CAD per l’individuazione di un Sistema Informativo",
-   "nota": "L'esigenza è espressa come tipo di sistema, senza marchi o prodotti."
+   "citazione": "per l’individuazione di un Sistema Informativo Ospedaliero per le Aziende Sanitarie della Regione Campania",
+   "nota": "L'esigenza è espressa come categoria funzionale, senza prodotti o marchi; non sono riportati requisiti misurabili (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con sistemi esistenti."
+   "nota": "Il documento non invoca la continuità con l'esistente."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca su Developers Italia di soluzioni a riuso."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso nel catalogo Developers Italia; prevede solo una consultazione degli operatori di mercato."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso o open source."
+   "nota": "Nessun candidato a riuso od open source è nominato."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si scarta alcun candidato né alcuna categoria."
+   "nota": "Non vengono scartati candidati o categorie."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il riuso non è scelto e il documento non indica ricerche di soluzioni open source."
+   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo (requisito del progetto)."
+   "nota": "Nessuna ricerca nel catalogo europeo EU OSS (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Nessun candidato open source è nominato."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuna soluzione proprietaria è scelta."
+   "nota": "Non viene scelta una soluzione proprietaria."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuna soluzione proprietaria è scelta."
+   "nota": "Non viene scelta una soluzione proprietaria."
   },
   {
    "id": "E3",
@@ -130,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuna soluzione proprietaria è scelta."
+   "nota": "Non viene scelta una soluzione proprietaria."
   },
   {
    "id": "F1",
@@ -138,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "I criteri del c. 1-bis sono riportati come testo della norma, senza applicarli a soluzioni."
+   "nota": "I criteri del c. 1-bis sono trascritti dalla norma ma non applicati a soluzioni."
   },
   {
    "id": "F2",
@@ -146,7 +148,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene stime di costo."
+   "nota": "Il documento non contiene stime di costo complessivo."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita (non bloccante: nessuna scelta proprietaria)."
+   "nota": "Il documento non indica costi di uscita; non essenziale perché la scelta non è proprietaria."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2022, anteriore al Regolamento ACN 21007/2024."
+   "nota": "Documento anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -170,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è una decisione né un metodo di confronto con pesi (requisito del progetto)."
+   "nota": "Non sono indicati metodo di confronto né pesi (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non dice se si svilupperà o modificherà software."
+   "nota": "Il documento non indica sviluppo o modifica di software."
   },
   {
    "id": "G5",
@@ -186,52 +188,89 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Non è indicato quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "A3",
   "C2",
   "D1"
  ],
  "indice_qualita": 0.18,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "documento_parziale",
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
   "I8"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante",
-  "tipo_documento_incerto"
+  "tipo_documento_incerto",
+  "allegato_mancante"
  ],
- "sintesi": "Il documento è la determina con cui So.Re.Sa. avvia una consultazione pubblica esplorativa per l'analisi comparativa ex art. 68 su un Sistema Informativo Ospedaliero regionale; non contiene una scelta. Identifica atto, oggetto e uffici, prevede la pubblicazione e descrive l'esigenza senza marchi. Riporta il testo dell'art. 68 ma non contiene ricerche nei cataloghi, confronti né costi. È una fase iniziale: va valutata la relazione conclusiva dell'analisi, non fornita.",
+ "sintesi": "Il documento è una determina di So.Re.Sa. che avvia una consultazione pubblica esplorativa per un'analisi comparativa ex art. 68 su un Sistema Informativo Ospedaliero regionale; non contiene ancora una scelta. Le esigenze sono indicate in termini generali e rinviate al questionario allegato, non riportato. Il documento non indica ricerche di riuso od open source su Developers Italia. Trascrive l'art. 68 senza confrontare soluzioni né costi. La valutazione è attesa in atti successivi.",
  "miglioramenti": [
-  "Pubblicare l'esito dell'analisi comparativa con il confronto fra le soluzioni emerse dalla consultazione e la scelta motivata (A3)",
-  "Documentare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo (D1, D3)",
-  "Indicare requisiti indispensabili, budget e tempi del sistema, oggi rinviati ad allegati non forniti (B1)",
-  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita, per ogni soluzione (F2, F3)"
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia, prima della consultazione di mercato (C2)",
+  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo EU OSS (D1, D3)",
+  "Riportare nel documento i requisiti indispensabili e non, il budget e i tempi, oggi rinviati al questionario (B1)",
+  "Pubblicare l'esito dell'analisi con il confronto fra le soluzioni sui criteri del c. 1-bis e il costo complessivo, compreso il costo di uscita (A3, F1, F2)"
  ],
  "_meta": {
   "sha256": "d96dbd3703954c233eea64a569eccfe34e4cc57b80f257ac27a9000b9d519887",
   "url": "https://portale.soresa.it/sites/default/files/Determinazione%20n.%20221%20del%2007%20novembre%202022.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:53:43+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:08:09+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1538648
+  "costo_usd": 0.15855439999999998
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.18,
-  "bloccanti_mancanti": [
+  "completezza": "documento_parziale",
+  "essenziali_mancanti": [
    "A3",
    "C2",
    "D1"
-  ]
+  ],
+  "indice_qualita": 0.18,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
  "_controlli": []
 }

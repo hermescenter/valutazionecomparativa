@@ -1,16 +1,18 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
+ "completezza": "valutazione_in_altro_atto",
+ "atto_richiamato": "“Partecipate_consolidato_Business-Case_V01”, allegato alle “Motivazioni dell'approvvigionamento” (Allegato 1) del 6 ottobre 2021, Funzione Organizzativa “P.A. Digitale”",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "All'approvvigionamento in oggetto viene attribuito il CUI S01995120019202100164.",
-   "nota": "Il documento indica ente, oggetto, codice procedura, CUI, date (21/10/2021 e 6/10/2021) e ruoli dei firmatari. Non indica il CIG (requisito del progetto)."
+   "citazione": "Torino, 21 ottobre 2021",
+   "nota": "Il documento indica ente, codice di procedura DB21_096_MEPA, CUI, data, RUP e funzioni firmatarie per ruolo. Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -18,7 +20,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "In ragione di quanto riportato nel “Business Case” e delle tempistiche stringenti",
-   "nota": "Nel testo c'è una motivazione legata ai tempi richiesti dagli Enti; il confronto fra le soluzioni è rinviato al Business Case allegato, che non è nel testo fornito."
+   "nota": "Nel testo c'è un motivo del caso (tempi stretti per la Corte dei Conti), ma nessuna alternativa nominata o confrontata; il confronto è rinviato al Business Case non allegato."
   },
   {
    "id": "A5",
@@ -33,16 +35,24 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Le richieste dei due Enti evidenziano la necessità di una soluzione che, a breve termine,",
-   "nota": "Il documento descrive il fabbisogno (risposta alla Corte dei Conti, integrazione con autenticazione, contabilità e gestione documentale), i tempi e il budget. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "consenta loro di rispondere alle osservazioni della Corte dei Conti in merito alla gestione",
+   "nota": "Fabbisogno, vincolo di tempo e integrazioni richieste (autenticazione, contabilità, documentale) sono descritti; non distingue requisiti indispensabili e non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Le richieste dei due Enti evidenziano la necessità di una soluzione che, a breve termine,",
-   "nota": "Le esigenze sono descritte in termini funzionali; il prodotto compare nella scelta. L'affermazione che il fornitore è l'unico soggetto in grado di garantire i servizi non è motivata nel testo (requisito del progetto)."
+   "citazione": "servizio in grado di rispondere alle richieste della Corte dei Conti in merito al Bilancio",
+   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto compare nella scelta (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la continuità con l'esistente."
   },
   {
    "id": "C2",
@@ -50,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non riporta una ricerca di soluzioni a riuso sul catalogo Developers Italia. Le ricerche documentate riguardano solo convenzioni Consip/SCR e il MEPA; la ricerca di alternative è rinviata al Business Case non fornito."
+   "nota": "Il testo non riporta una ricerca su Developers Italia; la verifica descritta riguarda solo convenzioni Consip, SCR e MEPA. Potrebbe trovarsi nel Business Case non allegato."
   },
   {
    "id": "C3",
@@ -58,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non è nominato alcun candidato a riuso o open source."
+   "nota": "Nel testo non è nominato alcun candidato a riuso od open source."
   },
   {
    "id": "C4",
@@ -66,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non è scartato esplicitamente alcun candidato o categoria; il confronto è rinviato al Business Case."
+   "nota": "Nel testo non è scartato esplicitamente alcun candidato o categoria."
   },
   {
    "id": "D1",
@@ -74,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non riporta una ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il testo non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -82,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non indica una ricerca sul catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Nessuna ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -90,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non è nominato alcun candidato open source."
+   "nota": "Nessun candidato open source nel testo."
   },
   {
    "id": "D6",
@@ -98,15 +108,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca la mancanza di competenze."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si è quindi scelto di avvalersi del modulo “Jpartecipate”",
-   "nota": "La scelta è motivata con i tempi richiesti dagli Enti e con il rinvio al Business Case; il testo non spiega perché nessuna soluzione a riuso od open source soddisfa le esigenze."
+   "citazione": "In ragione di quanto riportato nel “Business Case” e delle tempistiche stringenti",
+   "nota": "Il motivo indicato è generico (tempi) e non spiega perché riuso o open source non soddisfino le esigenze; il resto è rinviato al Business Case."
   },
   {
    "id": "E2",
@@ -114,23 +124,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non confronta l'acquisto con lo sviluppo ex novo e non spiega perché lo sviluppo non sia proporzionato."
+   "nota": "Il testo non confronta l'acquisto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il testo non verifica sulla soluzione scelta i 5 requisiti di ammissione; le dichiarazioni ISO riguardano l'approvvigionamento e non indicano l'esportazione dei dati in formato aperto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "tecnica (aderenza a standard, uso formati aperti, livelli di servizio e sicurezza), vantaggi",
+   "nota": "Standard, formati aperti e sicurezza sono menzionati come trattati nel Business Case; esportazione gratuita dei dati, accessibilità e protezione dei dati non sono indicate per il prodotto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "tecnica (aderenza a standard, uso formati aperti, livelli di servizio e sicurezza)",
-   "nota": "I criteri del c. 1-bis sono nominati come contenuto del Business Case, senza confronto nel testo."
+   "citazione": "tecnica (aderenza a standard, uso formati aperti, livelli di servizio e sicurezza), vantaggi",
+   "nota": "I criteri del c. 1-bis sono elencati come oggetto del Business Case, senza esiti nel testo."
   },
   {
    "id": "F2",
@@ -138,15 +148,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L'importo a base d'asta del canone è stato definito sulla base di un preventivo informale",
-   "nota": "Il documento riporta voci di costo e fonte (preventivo informale, giornate a 300 €) solo per la soluzione scelta e per la durata del contratto, senza confronto del costo complessivo con altre soluzioni."
+   "nota": "Costi a voci separate con giornate e tariffa solo per la soluzione scelta; manca il confronto con lo stesso perimetro per altre soluzioni."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "conseguenze in termini di lock in",
-   "nota": "Il lock-in è citato come tema del Business Case; il testo non stima un costo di uscita."
+   "citazione": "conseguenze in termini di lock in.",
+   "nota": "Il lock-in è citato come tema del Business Case; il costo di uscita non è stimato nel testo."
   },
   {
    "id": "F6",
@@ -154,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2021, precedente all'1/8/2024."
+   "nota": "Documento del 2021, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "In ragione di quanto riportato nel “Business Case” e delle tempistiche stringenti",
-   "nota": "La decisione è ricondotta al Business Case, che non è nel testo; non sono indicati criteri o pesi (requisito del progetto)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il nesso fra confronto e decisione è solo rinviato al Business Case; nessun peso dichiarato (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -170,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'oggetto comprende configurazione e parametrizzazione di un prodotto esistente; le integrazioni sono svolte in un altro contratto."
+   "nota": "L'affidamento riguarda servizio SaaS, configurazione e addestramento; le integrazioni sono svolte in un altro contratto."
   },
   {
    "id": "G5",
@@ -178,57 +188,88 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento fissa la scadenza al 31/12/2024 e parla di una fase transitoria, ma non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il contratto termina il 31/12/2024 ma il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "C2",
-  "D1",
-  "E3"
+  "D1"
  ],
  "indice_qualita": 0.25,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
   "I2",
   "I4",
-  "I7",
-  "I9"
+  "I7"
  ],
  "confidenza": "bassa",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "affermazioni_da_verificare"
+  "data_incerta"
  ],
- "sintesi": "Il documento è il provvedimento di CSI Piemonte del 21/10/2021, con le motivazioni allegate, per l'affidamento diretto a un fornitore del modulo proprietario SaaS Jpartecipate (91.339 €). Descrive esigenze, tempi, costi e ricerche su Consip e MEPA. Il confronto previsto dall'art. 68 CAD è rinviato al «Business Case» allegato, che non è nel testo: per questo il documento non è valutabile. Nel testo mancano la ricerca su Developers Italia, la ricerca open source e i requisiti di ammissione del proprietario.",
+ "sintesi": "Provvedimento del CSI Piemonte (21/10/2021) di affidamento diretto a Municipia del modulo proprietario SaaS «Jpartecipate», 91.339 €. Le esigenze sono descritte: risposta alla Corte dei Conti e integrazione con i sistemi degli enti. Il testo non riporta ricerche di riuso od open source: c'è solo la verifica di convenzioni Consip e SCR. La comparazione art. 68 è rinviata al Business Case allegato, che non è nel testo. I costi riguardano solo la soluzione scelta.",
  "miglioramenti": [
-  "Allegare o pubblicare il Business Case «Partecipate_consolidato_Business-Case_V01» richiamato come valutazione comparativa (A3)",
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source (C2, D1)",
-  "Verificare e documentare per la soluzione scelta interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Spiegare per quali requisiti indispensabili nessuna soluzione a riuso od open source era adeguata, con costi o tempi di adattamento (E1)",
-  "Stimare il costo di uscita e il costo complessivo sul ciclo di vita per le alternative considerate (F2, F3)"
+  "Allegare o pubblicare il Business Case «Partecipate_consolidato_Business-Case_V01» richiamato come comparazione ex art. 68 (A3)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione a riuso od open source è adeguata (E1)",
+  "Riportare per il prodotto scelto i 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e confrontare il TCO con le alternative (F2, F3)"
  ],
  "_meta": {
   "sha256": "88438d7436e08537fa424ebcc615f4a32b0c35157acdd821e6b84c255a5a29e3",
   "url": "https://trasparenza.csi.it/media/4123/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:30:45+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:47:22+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2461968
+  "costo_usd": 0.24398640000000005
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.25,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_in_altro_atto",
+  "essenziali_mancanti": [
    "C2",
-   "D1",
-   "E3"
-  ]
+   "D1"
+  ],
+  "indice_qualita": 0.25,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
- "_controlli": [
-  "requisiti mancanti: B5"
- ]
+ "_controlli": []
 }

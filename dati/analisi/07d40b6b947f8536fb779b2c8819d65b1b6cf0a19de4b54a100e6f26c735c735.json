@@ -1,48 +1,50 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "open_source",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 3,
-   "citazione": "DARE ATTO che I’A.N.A.C. ha attribuito il numero CIG ZC52B1D548;",
-   "nota": "Il documento indica ente, oggetto, CIG, numero e data della determina. Indica anche il Responsabile del Settore I come RUP e firmatario e il consulente esterno come autore della relazione allegata."
+   "citazione": "5. DARE ATTO che I’A.N.A.C. ha attribuito il numero CIG ZC52B1D548;",
+   "nota": "Il documento indica ente, oggetto, numero e data della determinazione, CIG e ruolo del responsabile (Responsabile del Settore I, RUP)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Delta funzionale servizio Studio Storti! Convenzione Consip PEL",
-   "nota": "Il documento confronta tre alternative nominate (offerta del fornitore uscente, offerta scelta, convenzione Consip PEL) su costi e funzioni. Il confronto riguarda i fornitori del servizio e non segue il percorso delle LG (riuso, open source, proprietario)."
+   "citazione": "Quella di Studio Storti è sicuramente più evoluta tecnologicamente e presenta funzioni molto interessanti",
+   "nota": "Il documento confronta l'offerta scelta con quella del fornitore uscente e con la convenzione Consip PEL, su costi e funzioni. Manca il percorso LG completo (ricerca nei cataloghi)."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "DISPORRE la pubblicazione sul sito internet dell’Ente nella sezione",
-   "nota": "La determina dispone la pubblicazione in Amministrazione trasparente (requisito del progetto)."
+   "citazione": "DISPORRE la pubblicazione sul sito internet dell’Ente nella sezione “Amministrazione",
+   "nota": "È prevista la pubblicazione in Amministrazione trasparente della determinazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "non prevedono alcune delle funzionalità ritenute essenziali per le necessità del Comune, quali le",
-   "nota": "Sono indicati funzioni essenziali (collaboration, editing condiviso), numero di caselle, vincoli di tempo per la migrazione e importo. Il documento non distingue in modo esplicito i requisiti indispensabili da quelli desiderabili."
+   "citazione": "prevedono alcune delle funzionalità ritenute essenziali per le necessità del Comune, quali le",
+   "nota": "Il documento indica funzioni essenziali (collaboration, sincronizzazione mobile, editing collaborativo), numero di caselle e vincolo di tempo per la migrazione. Non distingue in modo esplicito requisiti indispensabili e non, né un budget di partenza."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "hmzioni di collaboration suite (agenda, contatti, sincronizzazione dei dispositivi mobile)",
-   "nota": "Le esigenze sono espresse come funzioni; il nome del prodotto compare nell'oggetto e nella scelta (requisito del progetto)."
+   "citazione": "hmzioni di collaboration suite (agenda, contatti, sincronizzazione dei dispositivi mobile) per",
+   "nota": "Le esigenze sono espresse come funzioni; il nome del prodotto compare nell'oggetto dell'affidamento, cioè nella scelta (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non è usata come motivo della scelta: il documento cambia fornitore."
+   "nota": "La continuità con il prodotto esistente non è usata come motivo della scelta; si cambia fornitore."
   },
   {
    "id": "C2",
@@ -58,23 +60,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia. La ricerca è un obbligo delle LG; documentarla è un requisito del progetto."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia. Le offerte esaminate sono state raccolte dai fornitori."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il sistema proposto non richiede l’utilizzo di alcun particolare software e garantisce a più completa compatibilità con tutti gli",
-   "nota": "Per la soluzione scelta sono riportati protocolli standard, certificazioni di sicurezza, impegni su privacy, SLA e PA che la usano, in gran parte dichiarati dal fornitore. Mancano l'accessibilità, il manutentore del software, le dipendenze e la vitalità del progetto."
+   "citazione": "Studio Storti è certificato 1509000 ed 15027001, 15027017 (cloud security), 15027018 (privacy cloud) ed in",
+   "nota": "Per il candidato scelto sono indicati funzioni, certificazioni di sicurezza e privacy, PA che usano il servizio e livelli di servizio. Non sono trattati accessibilità, dipendenze e vitalità del progetto open source."
   },
   {
    "id": "C4",
-   "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "i tempi previsti dalla convenzione non sono compatibili con la necessità di concludere le",
-   "nota": "Le alternative scartate (convenzione Consip, offerta del fornitore uscente, entrambe basate anche su Zimbra) hanno motivazioni specifiche su funzioni, tempi e costi. Per Consip i costi non sono quantificati (requisito del progetto)."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non scarta candidati indicati come riuso od open source; gli scarti riguardano il fornitore uscente e la convenzione Consip."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source sul catalogo Developers Italia. Il confronto riguarda solo offerte commerciali di servizio."
+   "nota": "Il documento sceglie una soluzione open source ma non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,15 +92,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (importo triennale 8.400 euro IVA esclusa)."
+   "nota": "Percorso semplificato (importo di 8.400 euro oltre IVA)."
   },
   {
    "id": "D4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Zimbra Open Source è un prodotta Open Source pertanto rientra nelle logiche del riuso cel software",
-   "nota": "Il carattere open source è dichiarato nell'offerta del fornitore. Il documento non nomina la licenza né la sua approvazione OSI, e non distingue i componenti aggiuntivi (Zextras Suite PRO)."
+   "citazione": "Trattardosi di prodotto Open Source (a codìce sorgente aperto) cermette la massima integrazione ed espansione con",
+   "nota": "L'offerta dichiara la natura open source del prodotto senza indicare la licenza né la sua compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La soluzione scelta è presentata come open source erogata in cloud, non come proprietaria."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E3",
@@ -130,31 +132,31 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Studio Storti è certificato 1509000 ed 15027001, 15027017 (cloud security), 15027018 (privacy cloud)",
-   "nota": "Il confronto considera costo, sicurezza (certificazioni, data center), protezione dei dati, livelli di servizio e protocolli. Formati aperti e interoperabilità non sono confrontati in modo esplicito fra le alternative."
+   "citazione": "il costo annuo del servizio proposto in convenzione risulta complessivamente più oneroso, a",
+   "nota": "Il confronto tocca costo, sicurezza, livelli di servizio e assistenza, backup; formati e interfacce aperti e protezione dei dati sono trattati solo per la soluzione scelta."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l’offerta PROMO (opzione 2) il costo economico IVA compresa è di E. 7679,9 gestione caselle + E.",
-   "nota": "Due offerte sono confrontate con voci separate (gestione, migrazione) e perimetro allineato. Il costo Consip non è quantificato e il ciclo di vita non comprende costi interni né l'uscita; per il percorso semplificato le stime sintetiche sono accettate."
+   "citazione": "Nota: in realtà alla proposta economica di Studio Storti sono state tolte le 10 caselle in più e considerato",
+   "nota": "Il costo è confrontato con lo stesso perimetro di caselle e con la migrazione inclusa, ma su un solo anno e non sull'intero ciclo di vita."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "I dati rimangono di proprietà del cliente e sono sempre a disposizione, anche in caso di recesso del contratto.",
-   "nota": "L'offerta prevede l'export completo dei dati, ma il documento non stima il costo di uscita. Requisito non bloccante perché la scelta non è proprietaria."
+   "citazione": "richiedere un “export” completo dei vostri dati",
+   "nota": "L'offerta prevede l'esportazione completa dei dati, ma il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2019, precedente al Regolamento ACN 2024."
+   "nota": "Documento del 2019, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software per l'ente: si acquista un servizio."
+   "nota": "Servizio SaaS senza sviluppo o modifica di software per l'ente."
   },
   {
    "id": "G5",
@@ -186,16 +188,33 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la scadenza del contratto (31/03/2023) ma non dice quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata del contratto ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "C2",
   "D1"
  ],
- "indice_qualita": 0.5,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "indice_qualita": 0.49,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "descritto"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "medio",
  "segnali": [
   "I2",
   "I4",
@@ -207,31 +226,50 @@
   "testo_incompleto_o_ocr",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina del 2019 che affida per tre anni un servizio di posta in cloud basato su Zimbra open source (8.400 euro IVA esclusa). Con la relazione allegata confronta tre alternative nominate su costi, funzioni, sicurezza e livelli di servizio: l'offerta scelta, quella del fornitore uscente e la convenzione Consip. Non documenta la ricerca di soluzioni a riuso e open source su Developers Italia, che è un obbligo delle LG. Non stima il costo di uscita.",
+ "sintesi": "Il documento è una determina del 2019 che affida per 8.400 euro un servizio di posta cloud basato su Zimbra Open Source e Zextras. Le esigenze sono descritte come funzioni. La scelta deriva dal confronto con il fornitore uscente e con la convenzione Consip, su costi e funzioni. Il documento non indica ricerche di riuso od open source su Developers Italia, la licenza o il costo di uscita. Il merito è medio per C2 e D1 a zero.",
  "miglioramenti": [
   "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Documentare allo stesso modo la ricerca di soluzioni open source su Developers Italia (D1)",
-  "Indicare la licenza dei componenti software (Zimbra OSE, Zextras Suite PRO) e se è approvata OSI (D4)",
-  "Stimare il costo di uscita (export dei dati e migrazione verso un altro fornitore) per tutte le alternative (F3)",
-  "Indicare quando rifare la valutazione, ad esempio prima della scadenza del 31/03/2023 (G5)"
+  "Documentare la ricerca di soluzioni open source su Developers Italia, con le soluzioni trovate (D1)",
+  "Indicare la licenza del software scelto e la sua compatibilità con l'uso previsto (D4)",
+  "Stimare il costo di uscita e di migrazione verso un altro fornitore e calcolare il costo sui tre anni per tutte le offerte (F3, F2)",
+  "Indicare quando rifare la valutazione, per esempio prima della scadenza del 31/03/2023 (G5)"
  ],
  "_meta": {
   "sha256": "07d40b6b947f8536fb779b2c8819d65b1b6cf0a19de4b54a100e6f26c735c735",
   "url": "https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-11T16:18:09+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:21:51+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.564732
+  "costo_usd": 0.4660424
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.5,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "C2",
    "D1"
-  ]
+  ],
+  "indice_qualita": 0.49,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "descritto"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "medio"
  },
  "_controlli": []
 }

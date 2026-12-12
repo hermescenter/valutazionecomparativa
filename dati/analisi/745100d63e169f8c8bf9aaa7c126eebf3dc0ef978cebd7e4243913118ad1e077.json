@@ -1,16 +1,18 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
+ "completezza": "valutazione_in_altro_atto",
+ "atto_richiamato": "Business Case “Enterprise Dashboarding Platform” (Allegato A) all'Allegato 1 “Motivazioni dell’approvvigionamento” del 22 aprile 2020, Funzione Organizzativa “Architetture, Centri di Eccellenza, Ricerca e Sviluppo” (CB20_005_CONSIP)",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Torino, 30 aprile 2020",
-   "nota": "Il documento indica ente, oggetto, codice iniziativa, CUI, date e ruoli (RUP e Funzione Acquisti). Non indica il CIG."
+   "citazione": "(CB20_005_CONSIP)",
+   "nota": "Il documento identifica ente, oggetto, codice interno, CUI, data (30 aprile 2020) e i ruoli di RUP e Funzione Acquisti; non indica il CIG. Requisito del progetto."
   },
   {
    "id": "A3",
@@ -18,7 +20,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "dove si è rilevata la mancanza di software disponibile in riuso da parte della Pubblica Amministrazione e la non perseguibilità della realizzazione di una soluzione totalmente “make”",
-   "nota": "Il documento riporta le conclusioni dell'analisi comparativa ma non nomina né confronta le alternative. Rinvia al Business Case (Allegato A), che non è nel testo."
+   "nota": "Il documento riporta gli esiti dell'analisi comparativa, che è nel Business Case (Allegato A) non incluso; nel testo non ci sono alternative nominate e confrontate."
   },
   {
    "id": "A5",
@@ -26,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato. Requisito del progetto."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Già nel secondo semestre del 2020 sarà necessario rilasciare alcuni Cruscotti",
-   "nota": "Il documento descrive il fabbisogno (cruscotti, self-service BI, analisi predittive), i tempi e il budget. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "alcuni utenti infatti, necessitano di indicatori di sintesi in grado di descrivere l’andamento di specifici fenomeni",
+   "nota": "Sono descritti fabbisogno (cruscotti su YUCCA), tipologie di utenti, funzioni di self service BI e analisi predittive, vincolo di tempo (secondo semestre 2020) e budget; non c'è la distinzione fra requisiti indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "necessitano di indicatori di sintesi in grado di descrivere l’andamento di specifici fenomeni",
-   "nota": "Le esigenze sono descritte in termini funzionali. Il prodotto compare nella scelta. Le esigenze non sono misurabili (requisito del progetto)."
+   "citazione": "In taluni casi inoltre è necessario disporre di funzionalità in grado di supportare scenari di analisi avanzate come analisi predittive e/o previsionali.",
+   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto compare nella scelta, con il richiamo a una sperimentazione precedente. Requisito del progetto."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento richiama la piattaforma «già sperimentata in Consorzio» e la gestione unitaria del parco licenze Microsoft. Non stima i costi di migrazione o formazione per le altre soluzioni (requisito del progetto)."
+   "nota": "Il documento richiama la sperimentazione già fatta in Consorzio e la gestione unitaria del parco licenze Microsoft, senza stimare costi di migrazione o formazione per le alternative. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "si è rilevata la mancanza di software disponibile in riuso da parte della Pubblica Amministrazione",
-   "nota": "Il documento dichiara l'assenza di soluzioni a riuso. Non indica il catalogo Developers Italia, la data, le parole chiave né i risultati."
+   "nota": "L'esito della ricerca del riuso è dichiarato senza catalogo, data, parole chiave o risultati."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento menziona una soluzione open source senza nominarla e non ne valuta né la conformità né i parametri di qualità."
+   "nota": "La soluzione open source affiancata non è nominata né valutata nel documento secondo i parametri delle LG."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "da rivalutare comunque nel corso dei prossimi anni nel caso di evoluzione repentina del software open source",
-   "nota": "L'adozione completa dell'open source è esclusa con un motivo generico sulla maturità del software, senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
+   "nota": "L'adozione totale dell'open source è esclusa senza nominare la soluzione né il requisito indispensabile non coperto. Requisito del progetto."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "la più efficace soluzione eseguibile sia il parziale utilizzo di una soluzione open source",
-   "nota": "Il documento menziona una soluzione open source ma non documenta la ricerca: niente catalogo, data, parole chiave o risultati."
+   "nota": "Il documento indica che l'open source è stato considerato, senza documentare la ricerca su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica la ricerca sul catalogo europeo (requisito del progetto)."
+   "nota": "Nessuna ricerca nel catalogo europeo. Requisito del progetto."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La soluzione open source non è nominata e la licenza non è verificata."
+   "nota": "Per la soluzione open source considerata non è indicata la licenza."
   },
   {
    "id": "D6",
@@ -114,7 +116,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Tale soluzione consente di rispondere alle esigenze progettuali nei tempi richiesti",
-   "nota": "Il proprietario è motivato con i tempi e la maturità dell'open source, senza legare il motivo a requisiti indispensabili né a candidati nominati."
+   "nota": "La motivazione della scelta proprietaria richiama i tempi e i requisiti del Business Case, senza indicare quali requisiti indispensabili l'open source non copre."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "la non perseguibilità della realizzazione di una soluzione totalmente “make”",
-   "nota": "Il documento dichiara che lo sviluppo ex novo non è perseguibile, senza elementi di costo o di tempo."
+   "nota": "Lo sviluppo ex novo è escluso senza motivazione nel testo; il dettaglio sarebbe nel Business Case non allegato."
   },
   {
    "id": "E3",
@@ -130,23 +132,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non verifica i 5 requisiti di ammissione, export dei dati compreso. La sezione 9 dice solo che l'acquisto rientra nell'ambito della normativa sulla protezione dei dati."
+   "nota": "Il documento non dichiara interoperabilità, sicurezza, accessibilità né esportazione dei dati in formato aperto per Power BI; sui dati personali dice solo che le disposizioni si applicano."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "i cui criteri, elementi e risultati sono evidenziati nel “Business Case Enterprise Dashboarding”",
-   "nota": "I criteri del c. 1-bis non sono esposti nel testo: il documento rinvia al Business Case."
+   "citazione": "Questa soluzione potrebbe però non garantire, rispetto ai prezzi del listino Microsoft, le scontistiche ottenute nella Convezione Consip",
+   "nota": "Il confronto nel testo riguarda il canale d'acquisto (Consip o MEPA) su prezzo e tempi, non le soluzioni secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Tale importo è stato determinato tenendo conto dei prezzi di listino della Convenzione Consip “Microsoft Enterprise Agreement 5” e di una durata ipotizzata pari a 25 mesi.",
-   "nota": "I costi sono indicati solo per le licenze della soluzione scelta, per anno e con la fonte. Mancano le altre soluzioni e le altre voci del ciclo di vita."
+   "citazione": "Tale importo è stato determinato tenendo conto dei prezzi di listino della Convenzione Consip “Microsoft Enterprise Agreement 5”",
+   "nota": "Costi per anno e per licenza solo per la soluzione scelta, con fonte del listino; nessun costo per le alternative né altre voci del ciclo di vita."
   },
   {
    "id": "F3",
@@ -162,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2020, prima dell'applicazione del Regolamento ACN 2024."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "le conclusioni dell’analisi sopra citata hanno dato evidenza che la più efficace soluzione eseguibile sia il parziale utilizzo",
-   "nota": "La decisione è presentata come conclusione dell'analisi, che però non è nel testo. Non sono dichiarati pesi (requisito del progetto)."
+   "citazione": "le conclusioni dell’analisi sopra citata hanno dato evidenza che la più efficace soluzione eseguibile",
+   "nota": "La decisione è ricondotta all'analisi del Business Case, ma criteri e pesi non sono nel testo. Requisito del progetto."
   },
   {
    "id": "G3",
@@ -178,60 +180,96 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si acquistano licenze in subscription; il documento non prevede lo sviluppo o la modifica di software."
+   "nota": "L'acquisto riguarda licenze in subscription, non sviluppo o modifica di software."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
+   "presenza": "presente",
+   "qualita": 2,
    "citazione": "consentirebbe di rivalutare nel corso del periodo considerato l’opportunità di una sua totale adozione",
-   "nota": "Il documento prevede di rivalutare la scelta, senza fissare una data o un evento preciso (requisito del progetto)."
+   "nota": "Il documento prevede una rivalutazione legata all'evoluzione dell'open source, con scadenza delle licenze al 30 aprile 2022. Requisito del progetto."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "E3",
   "F3"
  ],
- "indice_qualita": 0.27,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "indice_qualita": 0.3,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
   "I2",
   "I3",
-  "I4"
+  "I4",
+  "I9"
  ],
- "confidenza": "bassa",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto"
+  "esito_vicino_alla_soglia",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è il provvedimento di adesione alla Convenzione Consip Microsoft EA5 per le licenze Power BI (109.672,80 €), con le motivazioni dell'acquisto. Descrive le esigenze funzionali, i tempi e i costi delle licenze. Rinvia per l'analisi comparativa al Business Case (Allegato A), che non è nel testo. Nel testo fornito mancano la ricerca documentata nei cataloghi, la verifica dei requisiti di ammissione e il costo di uscita. La scelta del prodotto va motivata anche quando si acquista tramite Consip.",
+ "sintesi": "Il documento è un provvedimento di CSI Piemonte del 2020 per licenze Microsoft Power BI (109.672,80 € IVA esclusa) tramite Consip EA5, affiancate a una soluzione open source non nominata. Descrive le esigenze in termini funzionali. Del riuso e dell'open source riporta solo gli esiti. La scelta rinvia al Business Case (Allegato A), che non è incluso. Mancano export dei dati, costo di uscita e costi delle alternative. Conformità e merito non sono determinabili senza l'allegato.",
  "miglioramenti": [
-  "Pubblicare o allegare il Business Case «Enterprise Dashboarding Platform» con le soluzioni confrontate e i criteri usati (A3, F1)",
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia, per il riuso e per l'open source (C2, D1)",
-  "Verificare per Power BI interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita verso un'altra soluzione (F3)",
-  "Nominare la soluzione open source considerata e indicare i requisiti indispensabili che non copre (C3, C4)"
+  "Allegare o pubblicare il Business Case “Enterprise Dashboarding Platform” con il confronto fra le soluzioni (A3).",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1).",
+  "Nominare la soluzione open source considerata e indicare per ciascun requisito indispensabile non coperto il motivo dell'esclusione dall'adozione totale (C4, C3).",
+  "Dichiarare per Power BI interoperabilità, sicurezza, protezione dei dati, accessibilità ed esportazione completa dei dati in formato aperto (E3).",
+  "Stimare il TCO di tutte le alternative con lo stesso perimetro, compreso il costo di uscita (F2, F3)."
  ],
  "_meta": {
   "sha256": "745100d63e169f8c8bf9aaa7c126eebf3dc0ef978cebd7e4243913118ad1e077",
   "url": "https://trasparenza.csi.it/media/3592/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:24:03+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:40:32+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.24472080000000002
+  "costo_usd": 0.23591040000000002
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.27,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_in_altro_atto",
+  "essenziali_mancanti": [
    "E3",
    "F3"
-  ]
+  ],
+  "indice_qualita": 0.28,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
- "_controlli": []
+ "_controlli": [
+  "indice_qualita: il modello dice 0.3, le regole danno 0.28"
+ ]
 }

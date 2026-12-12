@@ -1,8 +1,10 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_senza_valutazione",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
@@ -10,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0009811/22 del 01/08/2022",
-   "nota": "Sono indicati amministrazione, protocollo, data, oggetto e firmatario (Segretario Generale); il CIG non è riportato."
+   "nota": "Il documento indica amministrazione, protocollo, data, oggetto e firmatario (Segretario Generale). Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -18,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento afferma che un'analisi comparativa tra le soluzioni di mercato è stata svolta, ma non nomina alternative né le confronta; la formula riprende l'art. 68 c. 1-ter."
+   "nota": "Il documento richiama un'«analisi comparativa tra le varie soluzioni del mercato» e una formula che riprende l'art. 68 c. 1-ter, senza nominare né confrontare alternative."
   },
   {
    "id": "A5",
@@ -26,31 +28,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicato dove la valutazione è pubblicata (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "contribuisca a rendere il sito accessibile garantendo la conformità con il livello",
-   "nota": "Sono descritti il fabbisogno (accessibilità del sito, livello AA WCAG 2.0, Linee guida AgID), la durata e l'importo; non sono distinti i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "strumento che, tramite meccanismi di Artificial Intelligence e mediante una interfaccia di",
+   "nota": "Il fabbisogno è descritto (strumento di accessibilità per conformità WCAG 2.0 livello AA, siti fino a 10.000 pagine, 36 mesi). Non distingue requisiti indispensabili e non, né vincoli di budget e tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "strumento che, tramite meccanismi di Artificial Intelligence e mediante una interfaccia di",
-   "nota": "L'esigenza è descritta in termini funzionali; il prodotto compare nella scelta. Il richiamo alla continuità con la configurazione attuale del sito non è spiegato (requisito del progetto)."
+   "citazione": "contribuisca a rendere il sito accessibile garantendo la conformità con il livello",
+   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto compare solo nella scelta. Requisito del progetto."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "in continuità con l’attuale configurazione presente sul sito “Italia.it”",
-   "nota": "La continuità con la configurazione attuale è richiamata nell'esigenza, ma il documento non stima costi di migrazione o formazione per le alternative (requisito del progetto)."
+   "citazione": "",
+   "nota": "Il documento richiama la continuità con la configurazione attuale del sito Italia.it senza stimare costi di migrazione o formazione per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica una ricerca nel catalogo Developers Italia; la formula sull'impossibilità di accedere a soluzioni della PA riprende la norma."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso o open source."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Riuso e software libero sono esclusi come categorie con una parafrasi dell'art. 68 c. 1-ter, senza soluzioni nominate né requisiti non coperti (requisito del progetto)."
+   "nota": "Riuso e open source sono esclusi con la formula dell'art. 68, senza soluzioni nominate né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (acquisto di 8.240 € IVA esclusa)."
+   "nota": "Percorso semplificato (importo di 8.240 € IVA esclusa)."
   },
   {
    "id": "D4",
@@ -114,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'impossibilità di ricorrere a riuso o software libero è affermata con la formula dell'art. 68 c. 1-ter, senza motivi legati a requisiti o a candidati."
+   "nota": "La motivazione dell'impossibilità è una parafrasi dell'art. 68 c. 1-ter, senza riferimento a requisiti indispensabili o candidati."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo né spiega perché lo sviluppo non sia proporzionato."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo né spiega perché non sarebbe proporzionato."
   },
   {
    "id": "E3",
@@ -130,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non sono dichiarati i 5 requisiti di ammissione della soluzione proprietaria, compresa l'esportazione dei dati in formato aperto."
+   "nota": "Il documento non indica per il prodotto scelto interoperabilità, protezione dei dati, sicurezza, accessibilità del servizio né esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -138,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento richiama una valutazione «tecnica ed economica» ma non riporta il confronto sui criteri del c. 1-bis."
+   "nota": "Il documento non riporta un confronto sui criteri dell'art. 68 c. 1-bis; la «valutazione comparativa di tipo tecnico ed economico» è solo dichiarata."
   },
   {
    "id": "F2",
@@ -146,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’importo della fornitura è di € 8.240,00 (euro ottomiladuecentoquaranta/00) IVA esclusa.",
-   "nota": "È indicato solo il costo della soluzione scelta per 36 mesi, senza voci né confronto con altre soluzioni."
+   "nota": "È indicato solo il costo della soluzione scelta per 36 mesi, senza voci, fonte né costi delle alternative."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il costo di uscita non è indicato."
+   "nota": "Il documento non indica il costo di uscita."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2022, anteriore all'1/8/2024."
+   "nota": "Documento anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -186,10 +188,10 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione alla scadenza dei 36 mesi (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "A3",
   "C2",
   "C4",
@@ -199,41 +201,59 @@
   "F3"
  ],
  "indice_qualita": 0.15,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
  "segnali": [
   "I2",
   "I3",
-  "I4"
+  "I4",
+  "I8"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto"
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina del Ministero del Turismo che affida per 8.240 € IVA esclusa le licenze triennali del software proprietario AccessiWay. Descrive l'esigenza in termini funzionali (accessibilità WCAG 2.0 AA). Afferma che è stata svolta un'analisi comparativa e riprende la formula dell'art. 68, ma non nomina alternative, ricerche nei cataloghi, requisiti di ammissione, costi comparati o costo di uscita. Richiama un'analisi tecnica del 24/06/2022 che non è allegata.",
+ "sintesi": "Il documento è una determina che affida licenze del software proprietario AccessiWay per 36 mesi (8.240 € IVA esclusa). Descrive l'esigenza: uno strumento di accessibilità per la conformità WCAG AA. Per riuso e open source riporta solo la formula dell'art. 68, senza ricerca nei cataloghi. La scelta richiama un'analisi comparativa che non è riportata, senza alternative, costo di uscita né requisiti di ammissione. Richiama un'analisi tecnica del 24/06/2022, che non è allegata.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
-  "Nominare le soluzioni esaminate e, per ciascuna scartata, il requisito indispensabile non coperto (C4, A3)",
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Nominare le soluzioni confrontate e, per ciascuna scartata, il requisito indispensabile non coperto (A3, C4)",
   "Motivare l'impossibilità di usare riuso od open source con riferimento a requisiti e candidati specifici (E1)",
-  "Dichiarare per AccessiWay interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita e quello delle alternative sui 36 mesi (F3, F2)"
+  "Verificare per AccessiWay i 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e i costi delle alternative sullo stesso perimetro di 36 mesi (F3, F2)"
  ],
  "_meta": {
   "sha256": "97d29c06db10cf94d7dbc5705175715d567acbf702b23a25dbda0e69a793352c",
   "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2022/08/Determina_Accessiway-signed.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:32:24+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:43:54+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.20415280000000002
+  "costo_usd": 0.2008624
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.15,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "A3",
    "C2",
    "C4",
@@ -241,7 +261,28 @@
    "E1",
    "E3",
    "F3"
-  ]
+  ],
+  "indice_qualita": 0.15,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

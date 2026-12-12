@@ -1,56 +1,58 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_con_valutazione",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "OGGETTO: Affidamento in house providing al Consorzio CINECA",
-   "nota": "Indica ente, oggetto, numero e data della delibera, ufficio proponente, CUI e il RUP con il suo ruolo. Il CIG non è indicato."
+   "citazione": "Affidamento in house providing al Consorzio CINECA",
+   "nota": "Indica organo, oggetto, data, numero, protocollo, ufficio (UOR) e RUP come ruolo. Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "è stata individuata una soluzione Open Source accreditata AgID […] comporterebbe oneri di integrazione con le altre soluzioni applicative",
-   "nota": "Contiene motivazioni del caso e un confronto sintetico con una soluzione open source e una a riuso, ma le alternative non sono nominate e quindi il confronto non è verificabile da un terzo."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "è stata individuata una soluzione Open Source accreditata AgID",
+   "nota": "Il documento riporta una soluzione open source e una a riuso e le confronta con la scelta su integrazione, competenze e costi. Le alternative non sono nominate."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "sul profilo del committente nella sezione",
-   "nota": "Prevede la pubblicazione della delibera in Amministrazione trasparente (requisito del progetto)."
+   "citazione": "il presente provvedimento viene pubblicato ai sensi dell’art.",
+   "nota": "Prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "rappresentare la coerenza delle politiche di Ateneo con le mission e con",
-   "nota": "Il fabbisogno è descritto con le funzioni attese (azioni strategiche, risorse, indicatori, monitoraggio) e con l'importo; non distingue requisiti indispensabili e non e non indica i tempi."
+   "citazione": "gli indirizzi strategici; individuare le azioni strategiche e riportarle nel",
+   "nota": "Il fabbisogno è descritto per funzioni (strategia, risorse, indicatori, monitoraggio). Non distingue requisiti indispensabili e non, né vincoli di budget e tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "rappresentare la coerenza delle politiche di Ateneo con le mission e con",
-   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto compare nella scelta e nel richiamo all'affidamento precedente (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "- si rende ora necessario acquisire il modulo CPM SPRINT - Performance",
+   "nota": "Le funzioni sono descritte in premessa, ma l'esigenza è poi formulata come acquisizione del prodotto (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "avendo attivato il modulo CPM Sprint solo a partire dal 1°",
-   "nota": "La continuità e l'integrazione già realizzata pesano sulla scelta; le voci di costo della sostituzione sono elencate ma non stimate (requisito del progetto)."
+   "citazione": "costi indiretti derivanti dalla sostituzione del prodotto",
+   "nota": "La continuità e l'integrazione già realizzata pesano nella scelta; i costi di sostituzione sono elencati per voci senza importi (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,31 +60,31 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "nel catalogo dei software a Riuso, sono stati rilevati 13 risultati e",
-   "nota": "Il documento dichiara la consultazione di Developers Italia e il numero dei risultati, senza data, parole chiave, elenco dei risultati né link. Il dettaglio è rinviato alla relazione istruttoria, non allegata."
+   "nota": "Indica la consultazione di Developers Italia e il numero di risultati, senza data, parole chiave, elenco o link. Il dettaglio è rinviato alla relazione istruttoria, non allegata."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "con funzionalità adeguate agli scopi che",
-   "nota": "I candidati sono valutati solo per funzionalità, integrazione e competenze; non sono indicati conformità dichiarata, manutentore, PA utilizzatrici, vitalità."
+   "citazione": "ma che comporterebbe oneri di integrazione con le altre",
+   "nota": "I candidati sono valutati solo su adeguatezza funzionale, integrazione e competenze; mancano conformità e parametri di qualità delle LG."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "ma non è considerato adeguato al contesto",
-   "nota": "Gli scarti sono motivati con oneri di integrazione e mancanza di competenze, senza nominare le soluzioni né stimare costi o tempi di adattamento (requisito del progetto)."
+   "citazione": "solo uno risulta parzialmente pertinente all’ambito",
+   "nota": "Gli scarti hanno un motivo (oneri di integrazione, competenze) ma i candidati non sono nominati e non è indicato il requisito indispensabile non coperto (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "di ricorrere a soluzioni in riuso destinato alla PA o open source quale",
-   "nota": "La ricerca open source su Developers Italia è dichiarata e ha individuato una soluzione, che non è nominata; mancano data, parole chiave e link."
+   "citazione": "è stata individuata una soluzione Open Source accreditata AgID",
+   "nota": "La ricerca open source è dichiarata con un esito, senza nome della soluzione, data, parole chiave o link."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato: rinnovo dello stesso modulo già in uso dal novembre 2022."
+   "nota": "Percorso semplificato: rinnovo dello stesso modulo già in uso dal 2022."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per la soluzione open source individuata non è indicata la licenza né la sua compatibilità con l'uso previsto."
+   "nota": "Per il candidato open source non è indicata la licenza né la sua compatibilità con l'uso."
   },
   {
    "id": "D6",
@@ -106,55 +108,55 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La mancanza di competenze interne è usata per scartare la soluzione a riuso senza considerare l'erogazione come servizio o da un fornitore (requisito del progetto)."
+   "nota": "La mancanza di competenze è usata per scartare il candidato a riuso senza considerare l'erogazione come servizio o da un fornitore (requisito del progetto)."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "un aggravio degli oneri procedurali e gestionali",
-   "nota": "La motivazione si basa su integrazione già realizzata, oneri procedurali e competenze; non indica requisiti indispensabili non coperti dai candidati, che non sono nominati."
+   "citazione": "avendo attivato il modulo CPM Sprint solo a partire dal 1°",
+   "nota": "I motivi sono continuità, oneri di integrazione e competenze, senza legame con requisiti indispensabili né stime di costi o tempi di adattamento."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "per potere affrontare singolarmente lo sviluppo e il mantenimento di",
-   "nota": "Spiega perché lo sviluppo in proprio non è proporzionato, senza stime di costo o tempi."
+   "citazione": "l’Ateneo non dispone delle risorse e quindi delle competenze necessarie",
+   "nota": "Spiega perché lo sviluppo in proprio non è proporzionato; nessuna stima di costi o tempi."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "estrazione dei dati in caso di sostituzione di un sistema",
-   "nota": "Sono richiamati qualifica cloud, continuità operativa e trattamento dei dati; l'esportazione dei dati è descritta come obiettivo futuro, non come esportazione gratuita e completa in formato aperto; l'accessibilità non è trattata."
+   "citazione": "sibile un’integrazione con procedure esterne nonché una più efficace",
+   "nota": "Sono richiamati qualifica cloud, continuità operativa, trattamento dati e una futura migliore estrazione dei dati; accessibilità ed esportazione gratuita e completa in formato aperto non sono indicate."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il Data Center di CINECA è qualificato come CSP",
-   "nota": "Alcuni criteri (sicurezza, interoperabilità, costo) sono richiamati per la soluzione scelta; formati aperti e livelli di servizio non sono trattati e il confronto con le alternative non è sistematico."
+   "citazione": "la soluzione proposta è da considerarsi congrua dal punto di vista",
+   "nota": "Alcuni criteri del c. 1-bis compaiono per la sola soluzione scelta; non c'è un confronto criterio per criterio."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "la soluzione proposta è da considerarsi congrua dal punto di vista",
-   "nota": "Il costo della soluzione scelta è indicato; per l'alternativa open source si afferma un allineamento al prezzo MePA e si elencano voci di costo di sostituzione senza cifre né fonte."
+   "citazione": "nomico in quanto allineata al valore riscontrato nel catalogo MePA per",
+   "nota": "È indicato l'importo della scelta; il prezzo MePA dell'alternativa e le voci di costo di sostituzione non hanno cifre."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "contribuirà a ridurre ulteriormente fenomeni di",
-   "nota": "Il rischio di lock-in è citato e le voci di costo di sostituzione sono elencate, senza una stima del costo di uscita."
+   "citazione": "ritenuto positivo poiché contribuirà a ridurre ulteriormente fenomeni di",
+   "nota": "Il rischio di lock-in è citato; il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 22/9/2023, anteriore all'1/8/2024."
+   "nota": "Documento del 2023, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -178,22 +180,38 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software per l'ente."
+   "nota": "Fornitura SaaS senza sviluppo o modifica di software per l'ente."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "dei servizi di assistenza connessi per il biennio 2023-2024 per un importo",
-   "nota": "La durata biennale fissa una scadenza, ma il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "È indicata la durata biennale, ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [],
- "indice_qualita": 0.39,
- "esito": "parzialmente_conforme",
- "motivo_non_valutabile": null,
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.37,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "medio",
  "segnali": [
+  "I1",
   "I2",
   "I4",
   "I5",
@@ -202,32 +220,49 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
+  "esito_vicino_alla_soglia",
   "allegato_mancante",
-  "tipo_documento_incerto",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una delibera del CdA che affida in house a CINECA il modulo proprietario CPM SPRINT in SaaS per il biennio 2023-2024 (40.287,02 € IVA esclusa). Riporta una ricerca su Developers Italia (13 risultati a riuso, una soluzione open source) e i motivi degli scarti. Non nomina le soluzioni scartate, non documenta la ricerca, non verifica la licenza, non stima il costo di uscita e non tratta tutti i requisiti di ammissione. Il dettaglio è rinviato alla relazione istruttoria del RUP, non allegata.",
+ "sintesi": "Delibera di affidamento in house a CINECA del modulo proprietario CPM SPRINT in SaaS per il biennio 2023-2024 (40.287,02 €). Il documento descrive le esigenze per funzioni. Riporta una ricerca su Developers Italia con una soluzione open source e 13 risultati a riuso, scartati per integrazione e competenze, senza nomi, link o date. La scelta si fonda su continuità e congruità; mancano licenza, export dei dati, costo di uscita stimato. Dettagli rinviati alla relazione istruttoria Prot. 103359/2023.",
  "miglioramenti": [
-  "Indicare data, parole chiave, elenco e link dei risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
-  "Nominare le soluzioni a riuso e open source scartate e indicare per ciascuna il requisito indispensabile non coperto e il costo o i tempi di adattamento (C4, E1)",
-  "Documentare per CPM SPRINT i cinque requisiti di ammissione, in particolare l'esportazione gratuita e completa dei dati in formato aperto e l'accessibilità (E3)",
-  "Stimare con cifre e fonte il costo di uscita e le voci di costo elencate per la sostituzione, con lo stesso perimetro per tutte le soluzioni (F3, F2)",
-  "Indicare la licenza della soluzione open source individuata e la sua compatibilità con l'uso previsto (D4)"
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia, nominando le soluzioni a riuso e open source trovate (C2, D1)",
+  "Per ciascuna soluzione scartata indicare il requisito indispensabile non coperto e stimare costi e tempi di adattamento e integrazione (C4, E1)",
+  "Stimare il costo di uscita e riportare le cifre del confronto con il prezzo MePA della soluzione open source (F3, F2)",
+  "Verificare per CPM SPRINT accessibilità ed esportazione gratuita e completa dei dati in formato aperto, con riscontro contrattuale (E3)",
+  "Indicare la licenza del candidato open source e valutare l'erogazione come servizio prima di scartarlo per competenze (D4, D6)"
  ],
  "_meta": {
   "sha256": "423fde8bf35b75efefe618987536a1720075bc10843d2ded16ba044f53e4e7fb",
   "url": "https://www.uninsubria.it/sites/default/files/2023-09/Delibera%20del%20Consiglio%20di%20Amministrazione%20del%2022%20settembre%202023,%20n.%20236%20-%20Decisione%20di%20contrarre.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:55:34+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T17:12:26+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.28132080000000004
+  "costo_usd": 0.2767504
  },
  "_calcolato": {
-  "esito": "parzialmente_conforme",
-  "indice_qualita": 0.39,
-  "bloccanti_mancanti": []
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.37,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "medio"
  },
  "_controlli": []
 }

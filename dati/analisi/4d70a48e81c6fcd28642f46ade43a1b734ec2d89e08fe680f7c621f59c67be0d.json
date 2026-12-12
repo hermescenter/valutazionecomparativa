@@ -1,8 +1,10 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "altro",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "atto_successivo",
  "categoria_scelta": "riuso",
  "percorso": "completo",
+ "completezza": "valutazione_in_altro_atto",
+ "atto_richiamato": "lettera di mandato n. M_D A0D32CC REG2024 0043928 in data 23-02-2024 (SMD VI Reparto)",
  "requisiti": [
   {
    "id": "A1",
@@ -10,15 +12,15 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "Verbale di valutazione tecnico-economica e congruità offerta n. 22 in data 13/06/2024",
-   "nota": "Il documento indica amministrazione, oggetto, CIG, CUP, data, la commissione che lo redige (con atto di nomina) e l'approvazione del Comandante."
+   "nota": "Il verbale indica comando, oggetto, CIG, CUP, trattativa diretta MePA, data, commissione (presidente, membri) e approvazione del Comandante."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "principio del riuso dell’analogo strumento software realizzato già dall’Arma dei",
-   "nota": "Il documento indica la scelta del riuso di uno strumento di un'altra amministrazione, ma non confronta soluzioni né motiva la scelta con fatti del caso oltre al richiamo alla lettera di mandato."
+   "citazione": "attraverso principio del riuso dell’analogo strumento software realizzato già dall’Arma dei Carabinieri",
+   "nota": "Il verbale riporta la scelta del riuso dello strumento dell'Arma dei Carabinieri, decisa nella lettera di mandato, senza confronto con altre soluzioni."
   },
   {
    "id": "A5",
@@ -33,16 +35,16 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’implementazione di un’AppStore privato dell’AD per la distribuzione delle",
-   "nota": "Il fabbisogno è descritto in una frase; non sono indicati requisiti indispensabili, vincoli di tempo o norme tecniche. Il budget compare solo come importo massimo stimato."
+   "citazione": "acquisire un software per l’implementazione di un’AppStore privato dell’AD per la distribuzione delle applicazioni ad uso esclusivo del personale del Dicastero Difesa",
+   "nota": "È indicato il fabbisogno generale; mancano requisiti indispensabili, vincoli di tempo e norme tecniche."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "l’implementazione di un’AppStore privato dell’AD per la distribuzione delle",
-   "nota": "La richiesta descrive la funzione (AppStore privato) ma indica già lo strumento da riusare, senza requisiti funzionali distinti (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "acquisire un software per l’implementazione di un’AppStore privato dell’AD per la distribuzione delle applicazioni ad uso esclusivo del personale del Dicastero Difesa",
+   "nota": "L'esigenza è descritta in termini di funzione, senza marchi; non è misurabile."
   },
   {
    "id": "B5",
@@ -55,10 +57,10 @@
   {
    "id": "C2",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non contiene traccia di una ricerca sul catalogo Developers Italia: la soluzione a riuso è indicata senza documentare come è stata individuata."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "attraverso principio del riuso dell’analogo strumento software realizzato già dall’Arma dei Carabinieri",
+   "nota": "È individuata una soluzione a riuso di un'altra amministrazione, ma il documento non indica una ricerca sul catalogo Developers Italia (data, parole chiave, risultati)."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per lo strumento a riuso non sono riportati conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) né parametri di qualità (copertura requisiti, manutentore, dipendenze, vitalità)."
+   "nota": "Il candidato a riuso non è valutato per conformità (interoperabilità, dati, sicurezza, accessibilità) né per parametri di qualità."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati o categorie."
+   "nota": "Il documento non scarta candidati né categorie."
   },
   {
    "id": "D1",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso; nessun candidato open source indicato."
+   "nota": "Non ci sono candidati open source."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso; le competenze non sono invocate."
+   "nota": "È scelto il riuso e non si invocano le competenze."
   },
   {
    "id": "E1",
@@ -138,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento verifica la congruità del prezzo e la rispondenza dell'offerta, ma non applica i criteri del c. 1-bis (formati aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio)."
+   "nota": "Il documento non applica i criteri del c. 1-bis; la verifica riguarda la rispondenza dell'offerta alla richiesta."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "complessivo di €. 67.980,00 (sessantasettemilanovecentottanta/00) IVA esente",
-   "nota": "È indicato solo il prezzo dell'offerta per la soluzione scelta, senza ciclo di vita né voci separate."
+   "citazione": "importo complessivo congruito della commessa in €. 67.980,00",
+   "nota": "È indicato solo il prezzo dell'offerta, senza voci del ciclo di vita né confronto."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita; non bloccante perché la scelta è il riuso."
+   "nota": "Non è indicato un costo di uscita (non essenziale per il riuso)."
   },
   {
    "id": "F6",
@@ -170,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto da cui la decisione discenda (requisito del progetto)."
+   "nota": "Il documento non contiene un confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'implementazione affidata a una società fa presumere adattamento del software a riuso; il documento non indica titolarità del codice, licenza aperta o publiccode.yml (requisito del progetto)."
+   "nota": "L'implementazione dello strumento riusato è affidata a una società; il documento non indica titolarità del codice, licenza aperta o publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,51 +188,77 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Non è indicato quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
-  "C2"
- ],
- "indice_qualita": 0.18,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.23,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
   "I2",
-  "I4",
-  "I9"
+  "I4"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "tipo_documento_incerto",
-  "allegato_mancante",
-  "affermazioni_da_verificare"
+  "allegato_mancante"
  ],
- "sintesi": "Il documento è un verbale di congruità dell'offerta per l'implementazione di un AppStore privato della Difesa, che sceglie il riuso dello strumento dell'Arma dei Carabinieri su indicazione di una lettera di mandato. Identifica bene procedimento e firmatari e indica il prezzo. Non documenta la ricerca su Developers Italia, la valutazione del candidato, i criteri del c. 1-bis né il ciclo di vita dei costi. L'eventuale istruttoria potrebbe trovarsi nella lettera di mandato, non fornita.",
+ "sintesi": "Il documento è un verbale di congruità dell'offerta per l'implementazione di un AppStore privato della Difesa tramite riuso dello strumento dell'Arma dei Carabinieri. Descrive il fabbisogno in termini funzionali. Indica la soluzione a riuso senza documentare la ricerca sul catalogo Developers Italia né la valutazione del candidato. I costi riguardano solo l'offerta. La scelta del riuso è nella lettera di mandato del 23-02-2024, da esaminare per conformità e merito.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia svolta prima della scelta (C2)",
-  "Riportare per lo strumento a riuso conformità dichiarata e parametri di qualità delle LG Fase 2.2 (C3)",
-  "Descrivere requisiti indispensabili e vincoli del fabbisogno separati dalla soluzione (B1, B4)",
-  "Stimare il costo complessivo sul ciclo di vita con voci separate e confrontarlo con i criteri del c. 1-bis (F1, F2)",
-  "Indicare titolarità del codice delle modifiche e rilascio con licenza aperta e publiccode.yml (G3)"
+  "Pubblicare o allegare la lettera di mandato del 23-02-2024 con la motivazione della scelta del riuso (A3)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia che ha portato alla soluzione dell'Arma dei Carabinieri (C2)",
+  "Valutare il candidato a riuso per interoperabilità, protezione dei dati, sicurezza, accessibilità e parametri di qualità (C3)",
+  "Stimare il costo complessivo sul ciclo di vita, con voci separate e costo di uscita (F2)",
+  "Indicare titolarità del codice delle modifiche, licenza aperta e publiccode.yml (G3)"
  ],
  "_meta": {
   "sha256": "4d70a48e81c6fcd28642f46ade43a1b734ec2d89e08fe680f7c621f59c67be0d",
   "url": "https://www.difesa.it/assets/allegati/57073/verbale_congruit__offerta_n._22_rev1_firmato.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-11T16:27:45+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:31:27+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1429768
+  "costo_usd": 0.14766639999999998
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.18,
-  "bloccanti_mancanti": [
-   "C2"
-  ]
+  "completezza": "valutazione_in_altro_atto",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.23,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
  "_controlli": []
 }

@@ -1,24 +1,26 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_senza_valutazione",
- "categoria_scelta": "proprietario",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_rinvio",
+ "categoria_scelta": "non_indicata",
  "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "di gara identificata con codice CUI: S80030350484202400006 avente ad oggetto l’acquisizione di un",
-   "nota": "Il documento indica enti, oggetto, CUI, importo, date degli atti e ruoli del RUP. Non riporta il CIG e non dice chi ha redatto la valutazione comparativa."
+   "citazione": "CUI di riferimento del programma triennale: S80030350484202400006;",
+   "nota": "Il documento identifica gli enti, l'oggetto, il CUI, le date degli atti e i RUP con il loro ruolo. Il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "2023 ha condotto una indagine comparativa ai sensi dell’art. 68 del CAD –",
-   "nota": "Il documento afferma che una indagine comparativa è stata svolta nel 2023 e conservata agli atti, senza numero, data precisa o ufficio: non è un rinvio identificato e il contenuto non è riportato."
+   "citazione": "",
+   "nota": "Il documento dice solo che nel 2023 INDIRE ha condotto un'«indagine comparativa ai sensi dell'art. 68 del CAD» «conservata agli atti». Non riporta né il contenuto né gli estremi dell'indagine, quindi non è un rinvio identificato."
   },
   {
    "id": "A5",
@@ -26,23 +28,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 24 luglio 2024",
-   "nota": "È indicata la data di pubblicazione della delibera, non dove è pubblicata la valutazione comparativa (requisito del progetto)."
+   "nota": "Il documento indica la data di pubblicazione ma non dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "efficace ed efficiente alle esigenze delle varie aree dell’Ente: affari",
-   "nota": "Il fabbisogno è indicato per aree (affari generali, contabilità, personale, gestione documentale) con budget di 300.000 euro e durata di 60 mesi; non sono elencati requisiti indispensabili e non indispensabili."
+   "citazione": "maniera efficace ed efficiente alle esigenze delle varie aree dell’Ente: affari",
+   "nota": "Il fabbisogno è indicato per aree (contabilità, segreteria, legale, personale), con importo e durata. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "PROCESSI DELLE AREE CONTABILITÀ, SEGRETERIA, LEGALE E PERSONALE",
-   "nota": "Le esigenze sono espresse in termini di funzioni e non citano prodotti o marchi; non sono misurabili."
+   "citazione": "SaaS, di una soluzione applicativa a supporto dei processi delle aree",
+   "nota": "Le esigenze sono espresse come funzioni e non nominano prodotti o marchi. Non sono misurabili."
   },
   {
    "id": "B5",
@@ -58,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non riporta alcuna ricerca sul catalogo Developers Italia."
+   "nota": "Il documento non indica nessuna ricerca di soluzioni a riuso su Developers Italia."
   },
   {
    "id": "C3",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta esplicitamente candidati o categorie; l'assenza di motivazione è considerata in E1."
+   "nota": "Il documento non scarta esplicitamente candidati o categorie: riporta solo che l'esito dell'indagine ha portato a un acquisto sul mercato."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non riporta ricerche di soluzioni open source."
+   "nota": "Il documento non indica nessuna ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo (requisito del progetto)."
+   "nota": "Il documento non indica nessuna ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Non ci sono candidati open source."
   },
   {
    "id": "D6",
@@ -106,31 +108,31 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "il cui esito ha determinato",
-   "nota": "Il documento dice solo che l'esito dell'indagine ha determinato l'acquisto dal mercato, senza spiegare perché riuso od open source non soddisfano le esigenze."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento indice una gara per una soluzione SaaS senza indicarne la categoria (proprietaria od open source)."
   },
   {
    "id": "E2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Nessun confronto con lo sviluppo ex novo."
+   "nota": "La scelta proprietaria non è dichiarata."
   },
   {
    "id": "E3",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il documento non indica i requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione dei dati in formato aperto); il capitolato non è allegato."
+   "nota": "La scelta proprietaria non è dichiarata."
   },
   {
    "id": "F1",
@@ -138,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La ponderazione 80/20 riguarda la gara, non il confronto fra soluzioni secondo i criteri del c. 1-bis."
+   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis. La ponderazione 80/20 riguarda le offerte della gara."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Importo complessivo posto a base di gara",
-   "nota": "È riportato il quadro economico della sola soluzione da acquisire per 60 mesi, senza confronto né voci del ciclo di vita."
+   "citazione": "Quadro economico somme a disposizione: 300.000,00 oltre IVA al 22% per l’esecuzione dei servizi;",
+   "nota": "Il documento riporta solo la base d'asta su 60 mesi per la soluzione da acquistare. Non scompone le voci, non indica la fonte delle stime e non confronta i costi con altre soluzioni."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita o di migrazione."
+   "nota": "Il documento non indica il costo di uscita."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il servizio è SaaS ma il documento è del 28/06/2024, prima dell'1/8/2024."
+   "nota": "Il documento è anteriore all'1/8/2024 (seduta del 28/06/2024, pubblicazione del 24/07/2024)."
   },
   {
    "id": "G1",
@@ -170,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non mostra un confronto da cui discenda la decisione (requisito del progetto)."
+   "nota": "Il documento non contiene un confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non prevede sviluppo o modifica di software."
+   "nota": "L'oggetto è un servizio SaaS: il documento non prevede lo sviluppo o la modifica di software della PA."
   },
   {
    "id": "G5",
@@ -186,20 +188,35 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicata la durata di 60 mesi, non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata di 60 mesi ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "A3",
   "C2",
-  "D1",
-  "E1",
-  "E3",
-  "F3"
+  "D1"
  ],
- "indice_qualita": 0.15,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "indice_qualita": 0.18,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
  "segnali": [
   "I2",
   "I4"
@@ -210,35 +227,52 @@
   "allegato_mancante",
   "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è la delibera del CdA di CSI-Piemonte, stazione appaltante ausiliaria, che indice per INDIRE una gara per una soluzione SaaS gestionale da 300.000 euro, con allegata la delibera INDIRE n. 63/2024. Indica enti, oggetto, CUI, importo e aree funzionali senza citare marchi. Richiama un'indagine comparativa del 2023 conservata agli atti, ma non la identifica e non ne riporta il contenuto: mancano ricerche nei cataloghi, motivazione della scelta del mercato, requisiti di ammissione e costo di uscita.",
+ "sintesi": "Il documento è la delibera con cui il CdA di CSI Piemonte, come stazione appaltante ausiliaria, indice per INDIRE una gara per una soluzione gestionale SaaS da 300.000 euro. In allegato c'è la delibera INDIRE n. 63/2024. Le esigenze sono descritte per aree funzionali. Il documento richiama un'indagine comparativa del 2023 «agli atti», senza estremi né contenuto. Non documenta ricerche di riuso od open source, né un confronto o costi di uscita. La relazione istruttoria allegata è omessa.",
  "miglioramenti": [
-  "Allegare o identificare con numero, data e ufficio l'indagine comparativa ex art. 68 svolta da INDIRE nel 2023 (A3)",
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source (C2, D1)",
-  "Motivare per soluzioni nominate perché nessuna soluzione a riuso od open source soddisfa i requisiti indispensabili (E1)",
-  "Riportare nei documenti di gara i 5 requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita e di migrazione dei dati al termine dei 60 mesi (F3)"
+  "Allegare l'indagine comparativa del 2023 o indicarne numero, data e ufficio, e riportarne l'esito motivato (A3)",
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo (D1, D3)",
+  "Confrontare le soluzioni con i criteri dell'art. 68 c. 1-bis e un TCO su 60 mesi che comprenda il costo di uscita (F1, F2, F3)",
+  "Distinguere i requisiti indispensabili da quelli non indispensabili per ciascuna area (B1)"
  ],
  "_meta": {
   "sha256": "390d91a3255c7dc5ed16004afe3d0efa4907b22dd08e31adc3f1edae96bbc39f",
   "url": "https://trasparenza.csi.it/media/7610/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:12:42+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:28:10+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2608448
+  "costo_usd": 0.25455439999999996
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.15,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "A3",
    "C2",
-   "D1",
-   "E1",
-   "E3",
-   "F3"
-  ]
+   "D1"
+  ],
+  "indice_qualita": 0.18,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

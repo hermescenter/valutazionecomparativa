@@ -1,48 +1,50 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "N. 63 del 07-02-2025",
-   "nota": "Il documento indica ente, area, numero, data, oggetto, CUP e ruolo del firmatario (Responsabile del Servizio). Il CIG è rinviato a dopo la pubblicazione."
+   "citazione": "Determinazione n. 63 del 07-02-2025 - COMUNE DI BRENDOLA",
+   "nota": "Indica ente, numero, data, oggetto, CUP e Responsabile dell'Area. Il CIG non c'è ancora e non c'è un ruolo distinto per la redazione della valutazione."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il vincolo di cui citato art. 68 del D.Lgs. 07/03/2005, n. 82 non è stato ritenuto applicabile tenuto conto delle necessità di disporre di un servizio connesso ad un software già in uso da parte dell’Ente in modalità cloud computing",
-   "nota": "Il documento dà una motivazione del caso (collegamento con il software in uso) ma non confronta soluzioni. Annuncia una valutazione con un'alternativa commerciale che non viene riportata."
+   "citazione": "È stato considerato opportuno effettuare una valutazione con",
+   "nota": "Come motivo del caso il documento indica il collegamento a un software già in uso in cloud. Non confronta soluzioni alternative."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "mediante la pubblicazione nella sezione Amministrazione Trasparente del portale web comunale",
-   "nota": "È prevista la pubblicazione degli atti della procedura in Amministrazione trasparente (requisito del progetto)."
+   "citazione": "mediante la pubblicazione nella sezione Amministrazione Trasparente",
+   "nota": "Prevede la pubblicazione in Amministrazione trasparente degli atti della procedura."
   },
   {
    "id": "B1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "il fine che, con il servizio oggetto del presente provvedimento si intende perseguire è di adempiere agli obblighi di integrazione con Piattaforma Notifiche Digitali/SEND",
-   "nota": "Sono indicati fabbisogno (integrazione di 2 servizi con SEND), finanziamento PNRR e scadenze. Non sono distinti requisiti indispensabili e non indispensabili."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Piattaforma Notifiche Digitali/SEND di 2 servizi comunali, per il periodo 2025-2027",
+   "nota": "Il fabbisogno (integrazione di 2 servizi con SEND), il finanziamento PNRR e le scadenze sono indicati. Non distingue requisiti indispensabili e non indispensabili; le specifiche tecniche sono quelle del prodotto scelto."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "servizio connesso ad un software già in uso",
-   "nota": "L'esigenza è legata al software del fornitore già in uso, senza spiegare perché solo quel prodotto la soddisfa (requisito del progetto)."
+   "citazione": "Integrazione del SoftWare CIW di gestione dell’imposta IMU, TARI",
+   "nota": "Le caratteristiche del servizio sono descritte a partire dal prodotto CIW già in uso. Requisito del progetto."
   },
   {
    "id": "B5",
@@ -50,15 +52,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La continuità con il software in uso è il motivo della scelta, ma il documento non stima costi di migrazione o integrazione per altre soluzioni (requisito del progetto)."
+   "nota": "Il documento si basa sulla continuità con il software già in uso, ma non stima i costi di migrazione o formazione delle alternative. Requisito del progetto."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "è stato verificato che sul portale del riuso \"Developers Italia\"",
-   "nota": "Il documento indica catalogo, URL, classificazione usata e risultato. Mancano la data della ricerca e il link al risultato; la categoria citata («Digitalizzazione degli avvisi pubblici») non corrisponde all'oggetto SEND."
+   "citazione": "è stato verificato che sul portale del riuso \"Developers Italia\" […] Software CMS open source SiteManager 3 costruito sul modello",
+   "nota": "Il documento indica il catalogo, le categorie usate e l'esito. Mancano la data e i link ai risultati; la categoria indicata («Digitalizzazione degli avvisi pubblici») non corrisponde all'oggetto SEND."
   },
   {
    "id": "C3",
@@ -66,15 +68,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il candidato trovato (SiteManager 3) non è valutato né per conformità né per parametri di qualità."
+   "nota": "Il candidato SiteManager 3 è nominato ma il documento non lo valuta secondo i parametri delle LG."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "tenuto conto delle necessità di disporre di un servizio connesso ad un software già in uso",
-   "nota": "Lo scarto è implicito e generale, senza indicare il requisito indispensabile non coperto dal candidato né costi di adattamento (requisito del progetto)."
+   "citazione": "tenuto conto delle necessità di disporre di un servizio connesso ad un",
+   "nota": "Lo scarto si basa sulla continuità con il software in uso, senza indicare il requisito indispensabile non coperto. Requisito del progetto."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Software CMS open source SiteManager 3",
-   "nota": "La sola ricerca riportata è sul portale del riuso; il risultato è un software open source, ma una ricerca specifica di soluzioni open source per SEND non è documentata."
+   "nota": "Non c'è una ricerca open source distinta: l'unica ricerca su Developers Italia restituisce un CMS open source. Il passo è ambiguo."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (importo 7.000 euro oltre IVA)."
+   "nota": "Percorso semplificato (importo 7.000 € oltre IVA)."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per il candidato open source citato non è verificata la licenza."
+   "nota": "Per il candidato open source nominato non è indicata alcuna verifica della licenza."
   },
   {
    "id": "D6",
@@ -106,15 +108,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "in quanto il vincolo di cui citato art. 68 del D.Lgs. 07/03/2005, n. 82 non è stato ritenuto applicabile",
-   "nota": "La motivazione è la continuità con il software in uso, senza legarla a requisiti indispensabili non coperti da candidati nominati."
+   "citazione": "art. 68 del D.Lgs. 07/03/2005, n. 82 non è stato ritenuto applicabile",
+   "nota": "Come motivo generico è indicata la connessione con il software già in uso in cloud. Non c'è un collegamento a requisiti indispensabili né a candidati."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è confronto con lo sviluppo ex novo né una spiegazione della sua non proporzionalità."
+   "nota": "Non c'è un confronto con lo sviluppo ex novo e non è spiegato perché non sarebbe proporzionato."
   },
   {
    "id": "E3",
@@ -130,7 +132,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Tutte le API sono documentate in formato OpenAPI.",
-   "nota": "È descritta l'interoperabilità tramite API REST; non sono indicati protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto."
+   "nota": "È dichiarata solo l'interoperabilità tramite API. Protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto non sono indicate."
   },
   {
    "id": "F1",
@@ -138,7 +140,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "con prezzi congrui e in linea a quelli di mercato",
-   "nota": "Costo e interfacce sono considerati solo per la soluzione scelta; non c'è confronto sui criteri del c. 1-bis."
+   "nota": "La congruità del prezzo è dichiarata senza confronto e senza gli altri criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -146,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Euro 7.000,00 oltre IVA",
-   "nota": "È indicato il solo prezzo della soluzione scelta per il periodo 2025-2027, senza voci di ciclo di vita né confronto; il quadro economico cita anche «3 anni di eventuale rinnovo»."
+   "nota": "C'è solo il prezzo della soluzione scelta, senza voci del ciclo di vita né confronto."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica un costo di uscita; per la scelta proprietaria il requisito è bloccante."
+   "nota": "Non c'è un costo di uscita; è essenziale perché la scelta è proprietaria."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il servizio è in cloud, ma non sono indicate la classe dei dati e la qualifica ACN (requisito del progetto)."
+   "nota": "Il software in uso è in cloud, ma il documento non indica la classe dei dati né la qualifica ACN. Requisito del progetto."
   },
   {
    "id": "G1",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si acquista un servizio del fornitore su un suo prodotto; non risulta sviluppo di software per la PA."
+   "nota": "Si attiva un servizio già esistente del fornitore; il documento non indica sviluppo o modifica di software per l'ente."
   },
   {
    "id": "G5",
@@ -186,49 +188,82 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata 2025-2027, ma non dice quando rifare la valutazione. Requisito del progetto."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "F3"
  ],
- "indice_qualita": 0.28,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "indice_qualita": 0.26,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "basso",
  "segnali": [
   "I1",
-  "I3",
   "I4",
   "I5",
   "I8"
  ],
- "confidenza": "alta",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è una determina di affidamento diretto a CIW S.r.l. del servizio di integrazione con SEND (7.000 euro oltre IVA), collegato al software proprietario già in uso. Riporta una ricerca su Developers Italia con il risultato e descrive le API del servizio. Non confronta soluzioni, non valuta il candidato trovato e motiva la scelta con la continuità. Non indica il costo di uscita (F3, obbligo), i requisiti di ammissione completi e il confronto con lo sviluppo ex novo.",
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "esito_vicino_alla_soglia"
+ ],
+ "sintesi": "Il documento è una determina di affidamento diretto: affida a CIW, per 7.000 € oltre IVA, l'integrazione con SEND di un software proprietario già in uso. Le esigenze sono indicate in modo sommario a partire dal prodotto. La ricerca su Developers Italia riporta categorie ed esito (SiteManager 3), senza data né link. La scelta è motivata dalla continuità con il software in uso. Mancano il confronto dei costi, il costo di uscita e i requisiti di ammissione completi.",
  "miglioramenti": [
-  "Stimare il costo di uscita dal servizio CIW/SEND, compresa l'esportazione dei dati delle notifiche (F3)",
-  "Indicare per la soluzione scelta protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto, con riscontro (E3)",
-  "Documentare data, parole chiave pertinenti a SEND e risultati con link della ricerca su Developers Italia, distinguendo riuso e open source (C2, D1)",
-  "Per ogni candidato trovato indicare il requisito indispensabile non coperto e il costo o i tempi di adattamento (C4)",
-  "Motivare l'impossibilità del riuso e dell'open source con requisiti indispensabili e candidati nominati, stimando i costi di integrazione con il software in uso (E1, B5)"
+  "Stimare il costo di uscita dal servizio CIW/SEND, cioè la migrazione verso un'altra soluzione (F3).",
+  "Indicare data, parole chiave pertinenti a SEND e risultati con link della ricerca su Developers Italia, distinguendo riuso e open source (C2, D1).",
+  "Per ogni candidato trovato, indicare il requisito indispensabile non coperto e il costo di adattamento (C4, E1).",
+  "Dichiarare i 5 requisiti di ammissione del servizio scelto, compresa l'esportazione gratuita dei dati in formato aperto (E3).",
+  "Confrontare il costo complessivo 2025-2027 della soluzione scelta con quello di almeno un'alternativa, includendo l'integrazione (F2)."
  ],
  "_meta": {
   "sha256": "a7b9e88d05cfc4242aeb363cf9a912c5bd95a29639d887019791c03eb0473d13",
   "url": "https://www.comune.brendola.vi.it/wp-content/uploads/2025/03/DETERMINA_Num_63_Atto-originale.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:52:10+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:06:30+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.30635280000000004
+  "costo_usd": 0.4936396
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.28,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "F3"
-  ]
+  ],
+  "indice_qualita": 0.26,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

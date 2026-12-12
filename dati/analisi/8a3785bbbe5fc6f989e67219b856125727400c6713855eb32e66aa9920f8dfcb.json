@@ -1,24 +1,26 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_con_valutazione",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "open_source",
  "percorso": "semplificato",
+ "completezza": "valutazione_in_altro_atto",
+ "atto_richiamato": "Business Case “Enterprise Integration” (Allegato 1) all'Allegato A \"Motivazioni e Modalità dell’Approvvigionamento\", provvedimento CdA CSI-Piemonte del 24/09/2021 (OMISSIS)",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "SEDUTA DEL 24 SETTEMBRE 2021",
-   "nota": "Il documento indica ente, oggetto, data, CUI, RdA, importo e ruolo del RUP; non riporta il CIG. Requisito del progetto."
+   "citazione": "Oggetto del presente approvvigionamento è l’erogazione del servizio “WSO2 […] dicembre 2024.",
+   "nota": "Il documento indica ente, oggetto, RdA, CUI, data della seduta, RUP e funzioni firmatarie; manca il CIG. Requisito del progetto."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Case “Enterprise Integration” (Allegato 1) – per riesaminare la scelta di continuare",
-   "nota": "Il documento contiene motivazioni del caso (riuso non disponibile, sviluppo non sostenibile, nessun vantaggio delle alternative), ma il confronto è nel Business Case, allegato omesso. Nel testo non sono nominate alternative."
+   "citazione": "Trattandosi di soluzioni general purpose e non applicative, le Pubbliche […] sul mercato non presentano vantaggi funzionali tali da giustificare gli oneri",
+   "nota": "Nel testo ci sono motivazioni del caso, ma le alternative non sono nominate né confrontate; il confronto è rinviato al Business Case omesso."
   },
   {
    "id": "A5",
@@ -33,16 +35,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Rimane come invece esposto la necessità di mantenere livelli di servizio adeguati",
-   "nota": "Il documento descrive il fabbisogno (servizi di supporto, 27 core per servizio, livelli di servizio per sanità e pagamenti) e il budget; non distingue requisiti indispensabili e non."
+   "citazione": "Rimane come invece esposto la necessità di mantenere livelli di servizio adeguati […] della sanità e dei pagamenti elettronici",
+   "nota": "Sono descritti il contesto (ESB, API Manager, servizi sanitari e pagamenti), i core per servizio, il budget e la durata; i requisiti indispensabili non sono distinti dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Oggetto del presente approvvigionamento è l’erogazione del servizio “WSO2",
-   "nota": "L'esigenza è espressa come supporto al prodotto in uso; le funzioni (ESB, API Manager) sono descritte in termini generali. Requisito del progetto."
+   "citazione": "Sotto il profilo tecnico-funzionale, la piattaforma “WSO2” soddisfa ancora oggi",
+   "nota": "L'oggetto coincide con il prodotto in uso e la motivazione funzionale è generica. Requisito del progetto."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Si evidenzia, infatti, che la piattaforma “WSO2”, introdotta in Consorzio nel 2011 a",
-   "nota": "La continuità con la piattaforma in uso pesa nella scelta; gli oneri di cambio sono richiamati ma non stimati nel testo. Requisito del progetto."
+   "nota": "Si fa valere la continuità con la piattaforma in uso e si citano gli oneri di un cambio, ma nel testo questi non sono stimati. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Amministrazioni non risultano aver reso disponibili in riuso prodotti di queste",
-   "nota": "Il documento dichiara l'assenza di soluzioni a riuso senza indicare catalogo, data, parole chiave o risultati."
+   "nota": "Si dichiara l'assenza di soluzioni a riuso senza indicare il catalogo consultato, la data o le parole chiave."
   },
   {
    "id": "C3",
@@ -66,15 +68,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "open standard di interoperabilità - limitando quindi vincoli di lock-in con tecnologie",
-   "nota": "Per WSO2 sono indicati interoperabilità, manutentore e uso dal 2011; mancano sicurezza, accessibilità, dipendenze, vitalità documentata."
+   "nota": "Per WSO2 si citano l'interoperabilità e gli standard aperti; non sono indicati la protezione dei dati, la sicurezza, l'accessibilità né i parametri di qualità delle LG."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "nel Business Case allegato, porta a concludere che le alternative ad oggi presenti",
-   "nota": "Le alternative di mercato sono scartate in blocco senza nominarle né indicare il requisito non coperto. Requisito del progetto."
+   "citazione": "sul mercato non presentano vantaggi funzionali tali da giustificare gli oneri",
+   "nota": "Le alternative di mercato sono scartate come categoria, senza nominarle e senza indicare il requisito non coperto. Requisito del progetto."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non riporta una ricerca di soluzioni open source su Developers Italia o altri cataloghi; l'eventuale analisi è nell'allegato omesso."
+   "nota": "Nel testo non c'è traccia di una ricerca di alternative open source su Developers Italia; l'analisi è rinviata all'allegato omesso."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto)."
+   "nota": "Percorso semplificato: rinnovo del supporto a un prodotto già in uso."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Il software “WSO2” è rilasciato anche con licenza open source e negli anni è",
-   "nota": "Il documento non nomina la licenza open source né verifica l'approvazione OSI; gli aggiornamenti acquistati sono sotto la «WSO2 Commercial License»."
+   "nota": "Si dichiara la licenza open source senza nominarla né verificare l'approvazione OSI; la subscription è regolata dalla «WSO2 Commercial License»."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze sono invocate solo per lo sviluppo ex novo, non per scartare l'open source."
+   "nota": "Le competenze non sono invocate per scartare l'open source (sono citate solo per lo sviluppo ex novo)."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta riguarda il supporto a una piattaforma open source."
+   "nota": "La scelta riguarda una piattaforma open source, non una soluzione proprietaria."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Non si sceglie il proprietario; il documento comunque esclude lo sviluppo custom."
   },
   {
    "id": "E3",
@@ -137,8 +139,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "sul mercato non presentano vantaggi funzionali tali da giustificare gli oneri",
-   "nota": "Il testo richiama costi, standard aperti e livelli di servizio solo per la soluzione scelta; sicurezza e protezione dei dati non sono confrontate."
+   "citazione": "open standard di interoperabilità - limitando quindi vincoli di lock-in con tecnologie",
+   "nota": "Nel testo compaiono costo, standard aperti e livelli di servizio solo per la soluzione scelta, senza un confronto tra soluzioni."
   },
   {
    "id": "F2",
@@ -146,7 +148,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "quotazione informale del produttore WSO2 Inc. basata sul listino aggiornato.",
-   "nota": "Il documento riporta costi unitari, totale triennale, fonte del prezzo e spesa storica 2019-2021, ma solo per la soluzione scelta."
+   "nota": "Sono indicati il canone per core, la fonte del prezzo, il prospetto triennale e la spesa storica 2019-2021, solo per la soluzione scelta."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "comunque implicati da un change, confermando quindi le scelte tecnologiche alla",
-   "nota": "Gli oneri di cambio e il lock-in sono citati senza stima del costo di uscita."
+   "nota": "Si citano gli oneri di un cambio e il lock-in ridotto, senza stimare il costo di uscita."
   },
   {
    "id": "F6",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'appalto riguarda servizi di supporto, non sviluppo o modifica di software."
+   "nota": "Si acquista un servizio di supporto, senza sviluppo o modifica di software."
   },
   {
    "id": "G5",
@@ -186,52 +188,88 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata 2022-2024 ma non quando rifare la valutazione. Requisito del progetto."
+   "nota": "Il documento indica la durata triennale, ma non quando rifare la valutazione. Requisito del progetto."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "D1"
  ],
  "indice_qualita": 0.33,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
   "I1",
   "I2",
   "I4",
-  "I5",
-  "I9"
+  "I5"
  ],
- "confidenza": "bassa",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "affermazioni_da_verificare"
+  "esito_vicino_alla_soglia",
+  "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è una delibera del CdA di CSI-Piemonte, con la nota «Motivazioni e Modalità dell'Approvvigionamento». Rinnova per il triennio 2022-2024 il supporto «WSO2 Subscription» per una piattaforma open source in uso dal 2011. Riporta il fabbisogno, i costi unitari con la fonte del prezzo e la spesa storica. Rinvia l'analisi comparativa al Business Case (Allegato 1), che è omesso. Nel testo mancano la ricerca documentata su riuso e open source, il confronto tra alternative nominate e il costo di uscita.",
+ "sintesi": "È il provvedimento del CdA di CSI-Piemonte che indice l'appalto per la subscription di supporto WSO2 (855.000 €, 2022-2024), una piattaforma open source già in uso. Per le esigenze descrive contesto, servizi e core. Per riuso e open source dichiara che non esistono soluzioni a riuso, ma non documenta alcuna ricerca. Per la scelta esclude lo sviluppo custom. Il confronto fra le alternative è rinviato al Business Case «Enterprise Integration», che è omesso. Per questo conformità formale e merito non si possono determinare.",
  "miglioramenti": [
-  "Pubblicare il Business Case «Enterprise Integration» (Allegato 1) o riportarne nel testo le alternative confrontate e i risultati (A3)",
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni open source su Developers Italia (D1)",
-  "Documentare la ricerca nel catalogo del riuso di Developers Italia con data, parole chiave e link (C2)",
-  "Nominare le alternative scartate e per ciascuna il requisito indispensabile non coperto e il costo dell'adattamento (C4)",
-  "Stimare il costo di migrazione verso un'altra piattaforma e i costi delle alternative sullo stesso perimetro (F3)"
+  "Pubblicare o rendere disponibile il Business Case «Enterprise Integration» con le alternative confrontate (A3)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Nominare le alternative di mercato scartate e, per ciascuna, il requisito indispensabile non coperto (C4)",
+  "Stimare il costo di uscita e di migrazione e confrontarlo con il costo triennale della subscription (F3, B5)",
+  "Indicare la licenza open source di WSO2 e la verifica dell'approvazione OSI (D4)"
  ],
  "_meta": {
   "sha256": "8a3785bbbe5fc6f989e67219b856125727400c6713855eb32e66aa9920f8dfcb",
   "url": "https://trasparenza.csi.it/media/4457/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:31:59+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:48:46+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3040968
+  "costo_usd": 0.32984640000000004
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.33,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_in_altro_atto",
+  "essenziali_mancanti": [
    "D1"
-  ]
+  ],
+  "indice_qualita": 0.33,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
  "_controlli": []
 }

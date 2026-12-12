@@ -1,24 +1,26 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "ACQUISIZIONE DI NUOVE LICENZE SAP ERP “S/4HANA”, “BW/4HANA” E “PAPM”",
-   "nota": "Il documento indica ente, oggetto, data della seduta, RdA, CUI e i ruoli di chi firma (RUP, Funzioni Organizzative, Presidente e Segretario del CdA). Il CIG non è indicato."
+   "citazione": "per l’approvvigionamento in oggetto, il Responsabile Unico del Procedimento (RUP)",
+   "nota": "Indica ente, oggetto, data della seduta, RdA, CUI, RUP e funzioni che firmano. Il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Scenario 3 – alternativa open source: acquisizione della soluzione open source […] iDempiere, selezionata per la comparazione.",
-   "nota": "Sono nominati tre scenari (upgrade SAP, Oracle ERP Cloud, iDempiere) ed è motivata l'esclusione dello sviluppo ex novo. I dati del confronto stanno nel Business Case (Allegato A.1), che non è nel testo."
+   "citazione": "Scenario 3 – alternativa open source: acquisizione della soluzione open source",
+   "nota": "Il documento nomina tre scenari (SAP S/4HANA, Oracle ERP Cloud, iDempiere) e ne riporta l'esito del confronto. I dettagli sono rinviati al Business Case (Allegato A.1), che non è nel testo."
   },
   {
    "id": "A5",
@@ -33,16 +35,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "La nuova piattaforma non dovrà tuttavia essere resa disponibile e utilizzata in modalità […] totalmente analoga alla precedente",
-   "nota": "Il documento descrive obsolescenza, integrazione, interfacce, circa 250 utenti, applicazioni satellite, budget e tempi. Non distingue i requisiti indispensabili dagli altri."
+   "citazione": "complessivo delle prestazioni, sarà dato da un lato dalla disponibilità di interfacce utente più",
+   "nota": "Descrive obsolescenza, gap emersi dall'analisi esterna del 2019, applicazioni satellite e risultati attesi. Non distingue requisiti indispensabili e non, né indica vincoli di budget e tempo in modo strutturato."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "stante quindi la necessità di acquisizione di nuove licenze di moduli SAP",
-   "nota": "L'esigenza è formulata come upgrade della piattaforma SAP, con motivazioni funzionali generali. Requisito del progetto."
+   "citazione": "all’upgrade della piattaforma ERP (incluso modulo BW – Business Warehouse –) dalla",
+   "nota": "L'esigenza è formulata come upgrade dei prodotti SAP in uso, con motivazioni funzionali generiche. Requisito del progetto."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "a fronte degli elevati costi di change di piattaforma che gli scenari",
-   "nota": "Si invocano investimenti pregressi, conoscenza diffusa di SAP e costi di cambio, ma nel testo i costi di migrazione delle alternative non sono quantificati. Requisito del progetto."
+   "nota": "Continuità, investimenti pregressi e conoscenza interna di SAP sono motivi della scelta; i costi di cambio sono richiamati ma non quantificati nel testo. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -65,16 +67,16 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "iDempiere, selezionata per la comparazione. In questo scenario è da prevedersi la",
-   "nota": "Il candidato open source è nominato, ma nel testo non è valutato su conformità e parametri di qualità delle LG (manutentore, PA che lo usano, vitalità, copertura dei requisiti)."
+   "citazione": "le alternative esaminate di piattaforme proprietarie disponibili sul mercato o nelle",
+   "nota": "iDempiere è nominato ma il testo non riporta conformità (interoperabilità, dati, sicurezza, accessibilità) né parametri di qualità come chiede la LG Fase 2.2."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "le alternative esaminate di piattaforme proprietarie disponibili sul mercato o nelle […] community open source per la componente ERP non presentano vantaggi",
-   "nota": "iDempiere è scartato con un motivo comune a tutte le alternative (costo del cambio), senza indicare il requisito indispensabile non coperto né i costi di adattamento. Requisito del progetto."
+   "citazione": "community open source per la componente ERP non presentano vantaggi",
+   "nota": "iDempiere è scartato per assenza di vantaggi e costi di cambio, senza indicare quale requisito indispensabile non copre. Requisito del progetto."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca open source su Developers Italia; iDempiere è indicato senza dire come è stato individuato."
+   "nota": "iDempiere è indicato come 'selezionata per la comparazione' senza traccia di una ricerca open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca sul catalogo europeo. Requisito del progetto."
+   "nota": "Nessuna ricerca nel catalogo europeo. Requisito del progetto."
   },
   {
    "id": "D4",
@@ -98,23 +100,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La licenza di iDempiere e la sua compatibilità con l'uso previsto non sono verificate nel testo."
+   "nota": "Il documento non verifica la licenza di iDempiere."
   },
   {
    "id": "D6",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "La mancanza di competenze interne non è usata per scartare l'open source; la conoscenza di SAP è citata come motivo di continuità (considerata in B5)."
+   "nota": "La conoscenza interna di SAP è un motivo della scelta; non si considera l'erogazione dell'open source come servizio o da un fornitore. Requisito del progetto."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "rappresenta la soluzione economicamente più vantaggiosa per",
-   "nota": "La scelta è motivata con la convenienza economica e la continuità, non con l'impossibilità di soddisfare requisiti indispensabili con soluzioni open source o a riuso."
+   "citazione": "lo scenario 1 che prevede l’evoluzione tecnologica e funzionale rimanendo su una",
+   "nota": "La motivazione è economica (costi di cambio, assenza di vantaggi) senza legarla a requisiti indispensabili non soddisfatti; le cifre sono nel Business Case non allegato."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Lo scenario di tipo interamente “make” non è stato preso in considerazione nel Business",
-   "nota": "Lo sviluppo ex novo è escluso con motivi specifici (complessità, tempi, risorse, rischio, certificazione), senza stima di costi."
+   "nota": "Lo sviluppo ex novo è escluso con motivi specifici (complessità, tempi, risorse, certificazione, esercizio parallelo), senza stima di costi."
   },
   {
    "id": "E3",
@@ -130,15 +132,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non verifica i cinque requisiti di ammissione, in particolare l'esportazione gratuita e completa dei dati in formato aperto. Il par. 10 dice solo che si applica la normativa sui dati personali."
+   "nota": "Il documento non verifica i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "rappresenta la soluzione economicamente più vantaggiosa per",
-   "nota": "Nel testo il confronto riguarda il costo; formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio non sono confrontati fra le soluzioni."
+   "citazione": "sensi dell’art 68 CAD, comma 1bis, a fronte",
+   "nota": "Il confronto è richiamato soprattutto sul costo; formati aperti, interoperabilità, sicurezza, dati e livelli di servizio non sono confrontati fra le soluzioni."
   },
   {
    "id": "F2",
@@ -146,15 +148,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Si passerebbe quindi da un importo annuo relativo ai costi di manutenzione, calcolato al 17%",
-   "nota": "Sono indicati prezzi delle licenze e canoni di manutenzione per le modalità di acquisto da SAP, non il TCO delle alternative Oracle e iDempiere, che sarebbe nel Business Case non allegato. Alcune cifre della tabella risultano mancanti nel testo estratto."
+   "nota": "Le cifre riguardano prezzi delle licenze e manutenzione SAP nei due canali d'acquisto; il TCO delle alternative non è nel testo. Alcune cifre della tabella risultano non estratte."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non stima il costo di uscita dalla piattaforma SAP."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "un change significativo di piattaforma;",
+   "nota": "Il costo di cambio è citato come motivo per restare su SAP, non stimato; il costo di uscita dalla nuova soluzione non è considerato."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, precedente al Regolamento ACN 2024; la soluzione scelta è on premise."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
@@ -170,15 +172,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "La comparazione dei tre differenti scenari effettuata ai sensi dell’art. 68 del Codice",
-   "nota": "La decisione è presentata come esito del confronto, ma criteri e risultati non sono riportati nel testo. Requisito del progetto."
+   "nota": "La decisione richiama il confronto, ma criteri e pesi non sono esposti nel testo. Requisito del progetto."
   },
   {
    "id": "G3",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "L'atto riguarda solo l'acquisto di licenze; i servizi di sviluppo sono oggetto di altro atto."
+   "nota": "Il progetto prevede porting e nuove funzionalità (servizi in altro atto); il documento non tratta titolarità del codice né rilascio. Requisito del progetto."
   },
   {
    "id": "G5",
@@ -186,24 +188,41 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicata la vita utile fino al 2026 ai fini dell'ammortamento, non quando rifare la valutazione. Requisito del progetto."
+   "nota": "Indica la vita utile fino al 2026 ma non quando rifare la valutazione. Requisito del progetto."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "C2",
   "D1",
-  "E3",
-  "F3"
+  "E3"
  ],
- "indice_qualita": 0.28,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "indice_qualita": 0.26,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
  "segnali": [
   "I1",
   "I2",
   "I3",
   "I4",
-  "I5"
+  "I5",
+  "I9"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
@@ -211,35 +230,51 @@
   "allegato_mancante",
   "testo_incompleto_o_ocr"
  ],
- "sintesi": "Provvedimento del CdA del CSI-Piemonte, con le motivazioni allegate, che autorizza l'acquisto di licenze SAP S/4HANA, BW/4HANA e PaPM per 361.284 euro. Il documento nomina tre scenari (SAP, Oracle ERP Cloud, iDempiere) e motiva l'esclusione dello sviluppo ex novo. Non documenta ricerche su Developers Italia, i requisiti di ammissione del proprietario né il costo di uscita. Il Business Case (Allegato A.1) non è nel testo.",
+ "sintesi": "Il documento è un provvedimento del CdA con l'allegato A sulle motivazioni. Autorizza l'acquisto di licenze SAP S/4HANA, BW/4HANA e PaPM (proprietario, 361.284 €). Le esigenze sono descritte a partire dall'upgrade SAP. Il documento confronta SAP, Oracle ERP Cloud e iDempiere ed esclude lo sviluppo ex novo con motivi specifici. Non documenta ricerche su Developers Italia né i requisiti di ammissione. Il Business Case (Allegato A.1), richiamato per i dettagli, non è nel testo.",
  "miglioramenti": [
-  "Documentare la ricerca di soluzioni a riuso e open source su Developers Italia, con data, parole chiave e risultati con link (C2, D1)",
-  "Verificare per SAP S/4HANA interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita dalla piattaforma SAP nel TCO (F3)",
-  "Indicare per iDempiere i requisiti indispensabili non coperti e il costo dell'adattamento, oltre alla licenza (C4, D4)",
-  "Allegare o riportare nel testo il Business Case con il TCO delle tre alternative sullo stesso perimetro (F2)"
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Verificare per SAP S/4HANA i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
+  "Indicare per iDempiere quali requisiti indispensabili non copre e il costo stimato dell'adattamento (C4, E1)",
+  "Pubblicare con l'atto il Business Case con il TCO delle tre soluzioni su perimetro uguale, compreso il costo di uscita (F2, F3)",
+  "Descrivere le esigenze in termini funzionali, separando requisiti indispensabili e non, senza riferimento a SAP (B1, B4)"
  ],
  "_meta": {
   "sha256": "9a418b2ea724a2be6edd5a70073156e04b792516b0bda1df717cf915e6a6ac9b",
   "url": "https://trasparenza.csi.it/media/3603/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:35:36+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:52:35+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3587648
+  "costo_usd": 0.36513439999999997
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.27,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "C2",
    "D1",
-   "E3",
-   "F3"
-  ]
+   "E3"
+  ],
+  "indice_qualita": 0.26,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso"
  },
- "_controlli": [
-  "indice_qualita: il modello dice 0.28, le regole danno 0.27"
- ]
+ "_controlli": []
 }

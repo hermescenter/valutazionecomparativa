@@ -1,16 +1,18 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "open_source",
  "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 3,
-   "citazione": "CUP B31C22001490009-CIG Derivato 9453971FA8",
-   "nota": "Il documento indica ente, oggetto, CUP, CIG, numero e data dell'atto, il funzionario istruttore e il dirigente che adotta l'atto (per ruolo)."
+   "citazione": "OGGETTO: CUP B31C22001490009-CIG Derivato 9453971FA8.",
+   "nota": "Il documento indica ente, sezione, numero e data dell'atto, CUP e CIG, il dirigente che adotta l'atto e il responsabile dell'istruttoria (ruoli)."
   },
   {
    "id": "A3",
@@ -18,7 +20,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "La valutazione effettuata sulla base dei criteri del CAD ha condotto la Regione ad identificare un framework open source,",
-   "nota": "Il documento motiva con fatti del caso (sistema attuale su Oracle Forms, supporto fino al 2025) ma non confronta SmartMonit con altre soluzioni."
+   "nota": "Il documento motiva la sostituzione del sistema MIR (tecnologia Oracle Forms con supporto fino ad agosto 2025) e la scelta di SmartMonit, ma non nomina né confronta le «opzioni alternative» che dichiara di aver valutato."
   },
   {
    "id": "A5",
@@ -26,23 +28,23 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "sarà reso disponibile sul sito istituzionale www.regione.puglia.it nella sezione",
-   "nota": "È prevista la pubblicazione dell'atto, con gli allegati, in Amministrazione trasparente."
+   "nota": "Il documento prevede la pubblicazione nella sezione Amministrazione Trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "è sviluppato con una tecnologia allo stato superata basandosi su ORACLE FORM il cui",
-   "nota": "Il documento descrive il fabbisogno (Reg. UE 2021/1060, art. 69 par. 8 e All. XIV), i moduli richiesti, le scadenze e l'importo. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "il Regolamento UE n. 1060 del 2021 (art. 69 par. 8) impone l’utilizzo di un sistema",
+   "nota": "Le esigenze sono descritte: processi da coprire, vincolo normativo (Reg. UE 2021/1060, All. XIV), fine del supporto Oracle Forms, obiettivi con scadenze e importo. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "il Regolamento UE n. 1060 del 2021 (art. 69 par. 8) impone l’utilizzo di un sistema",
-   "nota": "Le esigenze sono espresse in termini funzionali e normativi; il prodotto compare nella scelta."
+   "citazione": "sistemi informativi in grado di assicurare la piena ed efficace digitalizzazione dell’intero",
+   "nota": "Nella determina le esigenze sono descritte in termini funzionali e il prodotto compare nella scelta; nel Piano dei fabbisogni i servizi richiesti sono già descritti attorno a SmartMonit (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con il sistema esistente non è invocata: il documento prevede il passaggio a un nuovo sistema."
+   "nota": "Il documento non invoca la continuità con il sistema esistente, che anzi viene sostituito."
   },
   {
    "id": "C2",
@@ -58,15 +60,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "(unico sistema pubblicato sul portale istituzionale “Developers Italia”)",
-   "nota": "Il documento indica il catalogo Developers Italia, l'esito e il link alla scheda di SmartMonit. Non indica la data della ricerca, le parole chiave né l'elenco dei risultati."
+   "nota": "Il documento indica il catalogo Developers Italia, l'esito (un solo sistema) e il link alla scheda di SmartMonit; mancano la data della ricerca, le parole chiave e la distinzione fra riuso di PA e open source."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Smart Monit è un framework nato nel 2006 per la realizzazione di gestionali per la PA a supporto degli investimenti",
-   "nota": "Il documento descrive moduli, architettura, interoperabilità, licenza e manutenzione. Non tratta sicurezza, accessibilità e protezione dei dati, né indica quali PA usano il software."
+   "citazione": "E’ costantemente manutenuto ed evoluto e\nrilasciato sotto licenza Open Source “EUPL-1.2”",
+   "nota": "Il candidato è descritto per moduli, architettura, dipendenze (JBoss Wildfly, Keycloak, Pentaho, DBMS) e interoperabilità (PDD, REST/SOAP, CMIS). Non sono indicati manutentore, PA che lo usano, protezione dei dati, sicurezza e accessibilità."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati a riuso od open source."
+   "nota": "Il documento non scarta candidati a riuso o open source: dichiara che la ricerca ha trovato un solo sistema."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "informazioni possono essere acquisite al sito di Developer Italia",
-   "nota": "La ricerca open source su Developers Italia coincide con quella di C2, con link e un esito; mancano data e parole chiave."
+   "nota": "La ricerca open source su Developers Italia è indicata con il link al risultato; non sono indicate data e parole chiave della ricerca."
   },
   {
    "id": "D3",
@@ -90,15 +92,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca nel catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo EU OSS Catalogue (requisito del progetto)."
   },
   {
    "id": "D4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "rilasciato sotto licenza Open Source “EUPL-1.2”. Nello specifico",
-   "nota": "La licenza è indicata; la compatibilità con l'uso previsto e con i componenti di terze parti non è discussa."
+   "citazione": "rilasciato sotto licenza Open Source “EUPL-1.2”",
+   "nota": "La licenza è indicata; il documento non esamina la compatibilità della licenza con l'uso previsto e con lo sviluppo dei microservizi."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E3",
@@ -130,23 +132,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "in grado di conferire in automatico i dati in formato aperto nella piattaforma Open Data regionale e nelle ulteriori piattaforme",
-   "nota": "Il documento cita interoperabilità e formati aperti per la soluzione scelta, ma non confronta le soluzioni sui criteri del c. 1-bis."
+   "citazione": "in grado di conferire in automatico i dati in formato aperto nella piattaforma Open Data regionale",
+   "nota": "Compaiono interoperabilità, formati aperti e livelli di servizio dell'Accordo Quadro, ma solo per la soluzione scelta, senza un confronto con altre soluzioni secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’importo contrattuale complessivo è pari a 3.958.004,20 €",
-   "nota": "Il documento riporta voci e importi del contratto a 48 mesi solo per la soluzione scelta, senza un TCO sul ciclo di vita confrontato con altre soluzioni."
+   "citazione": "il valore complessivo ed omnicomprensivo per l’erogazione dei servizi richiesti per",
+   "nota": "I costi sono dettagliati per servizio e tariffa dell'Accordo Quadro per 48 mesi, solo per la soluzione scelta; non c'è un costo complessivo sul ciclo di vita né un confronto con il perimetro delle alternative."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita; non è bloccante perché la scelta è open source."
+   "nota": "Il documento non stima il costo di uscita (non essenziale perché la scelta è open source)."
   },
   {
    "id": "F6",
@@ -162,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 10/11/2022, prima dell'applicazione del Regolamento ACN 2024."
+   "nota": "Il documento è del 10/11/2022, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Digitale ha condotto la Regione ad identificare il framework open source “SmartMonit”",
-   "nota": "La decisione è motivata come esito di una valutazione, ma il documento non mostra un confronto né un metodo (requisito del progetto)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "La decisione non discende da un confronto documentato fra soluzioni; non sono dichiarati criteri o pesi (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nel testo disponibile non compaiono titolarità del codice, rilascio con licenza aperta e publiccode.yml per gli sviluppi; lo schema di contratto (Allegato 3) non è nel testo estratto."
+   "nota": "Si sviluppano e modificano software; nella parte leggibile non sono indicati titolarità del codice, rilascio con licenza aperta e publiccode.yml (requisito del progetto). Il contratto esecutivo allegato non è nel testo estratto."
   },
   {
    "id": "G5",
@@ -189,10 +191,25 @@
    "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [],
- "indice_qualita": 0.44,
- "esito": "parzialmente_conforme",
- "motivo_non_valutabile": null,
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.42,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "alto",
  "segnali": [
   "I4",
   "I9"
@@ -203,28 +220,45 @@
   "testo_incompleto_o_ocr",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina di adesione all'AQ Consip ID 2212 Lotto 5 che sceglie il framework open source SmartMonit, preso da Developers Italia, per il nuovo sistema di monitoraggio. Descrive le esigenze normative, la scadenza del sistema attuale, la licenza EUPL-1.2 e i moduli, e dà il link alla scheda del catalogo. Non contiene un confronto con altre soluzioni, i dettagli della ricerca, il TCO comparato, il costo di uscita né le clausole sul rilascio del codice. Il testo analizzato è troncato.",
+ "sintesi": "Il documento è la determina della Regione Puglia di adesione all'AQ Consip ID 2212 per sviluppare il sistema di monitoraggio 2021-2027 sul framework open source SmartMonit. Le esigenze sono descritte con vincoli normativi e scadenze. La ricerca indica Developers Italia, il link a SmartMonit e la licenza EUPL-1.2. La scelta è motivata senza nominare le alternative valutate. Mancano costo di uscita, catalogo europeo, obblighi di rilascio del codice e data di revisione, in parte requisiti del progetto.",
  "miglioramenti": [
-  "Indicare data, parole chiave ed elenco dei risultati con link della ricerca su Developers Italia, a sostegno dell'affermazione «unico sistema pubblicato» (C2, D1)",
-  "Confrontare SmartMonit con le alternative considerate, incluso lo sviluppo del sistema esistente, sui criteri del c. 1-bis (A3, F1)",
-  "Stimare il costo complessivo sul ciclo di vita per ciascuna alternativa, con il costo di uscita (F2, F3)",
+  "Indicare le opzioni alternative esaminate (incluso il mantenimento di MIR) e confrontarle con la soluzione scelta (A3, F1)",
+  "Documentare la ricerca su Developers Italia con data, parole chiave ed elenco dei risultati con link (C2, D1)",
   "Indicare titolarità del codice sviluppato, rilascio con licenza aperta e publiccode.yml (G3)",
-  "Valutare per SmartMonit sicurezza, accessibilità, protezione dei dati e le PA che lo usano (C3)"
+  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita (F2, F3)",
+  "Estendere la ricerca al catalogo europeo EU OSS Catalogue (D3)"
  ],
  "_meta": {
   "sha256": "09d60d0327efa0815ebb0129711d47394be1e00b6869d55464a11757f1e9366c",
   "url": "https://trasparenza.regione.puglia.it/sites/default/files/2022-12/165_DIR_2022_00329_VIN_AI_Determina_signed%20(1)_signed_signed(1)_pdf_0.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:48:32+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:01:57+01:00",
   "testo_tagliato": true,
-  "costo_usd": 0.48998080000000005
+  "costo_usd": 0.5149904000000001
  },
  "_calcolato": {
-  "esito": "parzialmente_conforme",
-  "indice_qualita": 0.44,
-  "bloccanti_mancanti": []
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.42,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "alto"
  },
  "_controlli": []
 }

@@ -1,8 +1,10 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
@@ -10,39 +12,39 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0297146/24 del 17/10/2024",
-   "nota": "Il documento indica ente, direzione generale, protocollo, data, firmatario (Direttore Generale) e RUP. Non è indicato il CIG."
+   "nota": "Il documento indica l'ente, la direzione generale, l'oggetto, la data, il protocollo, il firmatario e il RUP. Il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "all’esito di una analisi comparativa tra le varie soluzioni del […] 365 è risultata quella maggiormente idonea e adatta al contesto funzionale del TDH",
-   "nota": "Il documento afferma che un'analisi comparativa sul CRM è stata svolta, ma non nomina le alternative né riporta il confronto; per gli altri prodotti c'è solo la formula dell'art. 68."
+   "citazione": "all’esito di una analisi comparativa tra le varie soluzioni del mercato CRM (Customer Relationship Management), la soluzione Microsoft Dynamics",
+   "nota": "Il documento dichiara un'analisi comparativa fra soluzioni CRM, ma non nomina le alternative e non ne riporta i criteri. Il paragrafo sull'art. 68 riprende il testo della norma."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "nella sezione “Amministrazione Trasparente”, ai sensi dell’art. 29 del D.lgs. 50/2016",
-   "nota": "È prevista la pubblicazione del provvedimento in Amministrazione trasparente (requisito del progetto)."
+   "citazione": "Il presente provvedimento verrà pubblicato sul sito internet del Ministero del Turismo,",
+   "nota": "La determina prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "2024, per n. 36 mesi, prevedendo inoltre un’evoluzione dei servizi in ottica di",
-   "nota": "Il documento indica la durata, il contesto (piattaforma TDH) e obiettivi generali di efficienza e sicurezza; non elenca requisiti indispensabili e non indispensabili né vincoli tecnici."
+   "citazione": "uno schema delle tecnologie necessarie per l’implementazione dei servizi del TDH;",
+   "nota": "Il documento richiama un'analisi tecnica e uno schema delle tecnologie senza riportarne il contenuto. Non indica requisiti funzionali, indispensabili o facoltativi, né vincoli."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "di prodotti Microsoft pienamente corrispondenti ai fabbisogni del TDH",
-   "nota": "I fabbisogni sono espressi come elenco di prodotti Microsoft, con una motivazione funzionale generica (CRM per il TDH). Requisito del progetto."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il fabbisogno è espresso come elenco di prodotti Microsoft con codici di listino, non come funzioni da coprire (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'acquisto è presentato come rinnovo della fornitura in corso; non è stimato il costo di migrazione o formazione per soluzioni alternative (requisito del progetto)."
+   "nota": "L'acquisto è presentato come rinnovo della fornitura in scadenza. Il documento non stima i costi di migrazione o di formazione per le altre soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non riporta alcuna ricerca sul catalogo Developers Italia; c'è solo la formula sull'impossibilità di accedere a soluzioni della PA."
+   "nota": "Il documento non indica nessuna ricerca sul catalogo Developers Italia. C'è solo la formula sull'impossibilità di accedere a soluzioni già disponibili nella PA."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è nominato alcun candidato a riuso o open source."
+   "nota": "Il documento non nomina candidati a riuso o open source."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Riuso e open source sono esclusi con la formula dell'art. 68 c. 1-ter, senza soluzioni nominate né requisiti non coperti (requisito del progetto)."
+   "nota": "Riuso e open source sono esclusi con la formula dell'art. 68, senza motivazioni specifiche (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non riporta una ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento non indica nessuna ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicata la consultazione del catalogo europeo EU OSS Catalogue (requisito del progetto)."
+   "nota": "Il documento non indica nessuna ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -114,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La motivazione dell'impossibilità è una parafrasi dell'art. 68 c. 1-ter, senza requisiti indispensabili né candidati nominati."
+   "nota": "La motivazione dell'impossibilità parafrasa l'art. 68 c. 1-ter e non richiama requisiti né candidati."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è presente un confronto con lo sviluppo ex novo."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -130,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto per i prodotti scelti."
+   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -138,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto fra soluzioni secondo i criteri del c. 1-bis; la valutazione «tecnico ed economica» è solo dichiarata."
+   "nota": "Il documento non confronta soluzioni secondo i criteri del c. 1-bis. Riporta solo il prezzo della soluzione scelta."
   },
   {
    "id": "F2",
@@ -146,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "VERIFICATO che tali prodotti sono ricompresi nel listino della citata Convenzione Consip",
-   "nota": "Sono riportati prezzi unitari, quantità e totale su 36 mesi dal listino Consip, solo per la soluzione scelta e solo per le licenze; manca un TCO comparativo sul ciclo di vita."
+   "nota": "Il documento riporta prezzi unitari, quantità e durata di 36 mesi solo per la soluzione scelta, con il listino della convenzione come fonte. Non c'è un TCO comparato."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicato alcun costo di uscita o di migrazione verso altra soluzione."
+   "nota": "Il documento non indica il costo di uscita."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non qualifica i servizi acquistati come servizi cloud; da verificare in revisione."
+   "nota": "Il documento non dice che si tratta di un servizio cloud. Elenca licenze in abbonamento per utente senza indicare la modalità di erogazione."
   },
   {
    "id": "G1",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software."
+   "nota": "Il documento non prevede lo sviluppo o la modifica di software."
   },
   {
    "id": "G5",
@@ -186,10 +188,11 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata di 36 mesi ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
+  "B4",
   "C2",
   "C4",
   "D1",
@@ -197,9 +200,27 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.15,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "indice_qualita": 0.13,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
  "segnali": [
   "I1",
   "I2",
@@ -208,40 +229,61 @@
   "I5",
   "I9"
  ],
- "confidenza": "alta",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina del Ministero del Turismo (17/10/2024) di adesione alla Convenzione Consip Microsoft EA8 per 667.251 € IVA esclusa su 36 mesi, con prodotti e quantità diversi dal contratto precedente. Contiene identificazione, prezzi dal listino e la pubblicazione prevista. Per il CRM afferma un'analisi comparativa senza riportarla. Non documenta ricerche su riuso e open source, motivazione dell'impossibilità, requisiti di ammissione, costo di uscita né confronto fra soluzioni. L'esito non dipende solo da requisiti del progetto.",
+ "sintesi": "Il documento è una determina del Ministero del Turismo per aderire alla Convenzione Consip Microsoft EA8 per 36 mesi, con una spesa di 667.251 € IVA esclusa: è una scelta proprietaria. Le esigenze sono espresse come elenco di prodotti Microsoft. Si richiama un'analisi tecnica, che non è riportata. Il documento non indica ricerche sui cataloghi di riuso e open source. La parte sull'art. 68 riprende il testo della norma. Mancano il confronto fra soluzioni, il TCO comparato e il costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Motivare l'impossibilità nominando le soluzioni esaminate e, per ciascuna, il requisito indispensabile non coperto e il costo o i tempi di adattamento (E1, C4)",
-  "Verificare e riportare per i prodotti scelti interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita e un TCO sul ciclo di vita con lo stesso perimetro per tutte le soluzioni (F3, F2)",
-  "Allegare o identificare l'analisi comparativa sul CRM citata, con le alternative confrontate (A3)"
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia, per il riuso e per l'open source (C2, D1).",
+  "Descrivere le esigenze come funzioni e requisiti indispensabili, senza nominare prodotti (B4).",
+  "Per ogni soluzione esclusa indicare il requisito indispensabile non coperto e il costo o il tempo per adattarla (C4, E1).",
+  "Riportare la verifica dei 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3).",
+  "Calcolare il TCO di tutte le soluzioni sullo stesso perimetro, compreso il costo di uscita (F2, F3)."
  ],
  "_meta": {
   "sha256": "ed235143cb2ddabf7998aa934172359bb1326521a595134bad62829f689dfbf0",
   "url": "https://ministeroturismo.gov.it/wp-content/uploads/2024/12/3.Determina_licenzeEnterpriseAgreementdiSoftware-Microsoft_signed.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:42:11+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:54:40+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.24119280000000004
+  "costo_usd": 0.22074240000000006
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.15,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
+   "B4",
    "C2",
    "C4",
    "D1",
    "E1",
    "E3",
    "F3"
-  ]
+  ],
+  "indice_qualita": 0.13,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

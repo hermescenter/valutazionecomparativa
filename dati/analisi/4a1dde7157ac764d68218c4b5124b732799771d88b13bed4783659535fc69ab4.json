@@ -1,24 +1,26 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_con_rinvio",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Costituisce oggetto del presente affidamento l’acquisizione dei seguenti servizi,",
-   "nota": "Il documento indica ente, oggetto, seduta del 29/09/2025, CUI e la funzione del RUP che firma la nota. Il CIG non è riportato."
+   "qualita": 3,
+   "citazione": "PROVVEDIMENTO DI ACQUISIZIONE DEI SERVIZI DI MANUTENZIONE",
+   "nota": "Sono indicati ente, organo (CdA), data della seduta, oggetto, CUI, RdA, il RUP con il ruolo e le funzioni che appongono il visto. Il CIG non compare."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Lo scenario TO BE 2 “MAKE” mostra un’opzione più costosa e che richiede tempi",
-   "nota": "La nota riassume un confronto fra mantenimento, scenario BUY, scenario MAKE, open source e riuso, con motivazioni sintetiche. Il dettaglio è rinviato al Business Case, che non è nel testo."
+   "citazione": "Per quanto riguarda lo scenario TO BE 1 “BUY”, sebbene dall’analisi delle risposte",
+   "nota": "L'allegato A confronta per scenari il mantenimento della soluzione attuale, l'acquisto di una soluzione di mercato (BUY), lo sviluppo (MAKE), l'open source e il riuso. Le soluzioni alternative non sono nominate; il dettaglio è rinviato al Business Case, che non è nel testo."
   },
   {
    "id": "A5",
@@ -26,7 +28,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 09 gennaio 2026",
-   "nota": "Compare la data di pubblicazione ma non dove il documento è pubblicato (requisito del progetto)."
+   "nota": "È riportata una data di pubblicazione, ma non la sezione o il sito. Requisito del progetto."
   },
   {
    "id": "B1",
@@ -34,15 +36,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "attraverso la possibilità di gestire dati e informazioni, relativi ai seguenti comparti:",
-   "nota": "Il documento elenca i comparti funzionali e le integrazioni in uso o richieste e cita vincoli economici. Non distingue requisiti indispensabili e non, né quantifica il budget di riferimento."
+   "nota": "Sono elencati i comparti funzionali, le integrazioni esistenti e quelle in valutazione, e si richiamano vincoli economici. I requisiti indispensabili non sono distinti dagli altri e i vincoli di budget non sono quantificati."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "informativi per la gestione del servizio di prevenzione e sicurezza negli ambienti di",
-   "nota": "L'indagine di mercato è descritta in termini funzionali; il prodotto compare come oggetto della manutenzione e della scelta."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "prodotto “SPreSALWeb” utilizzato per la gestione",
+   "nota": "La finalità è formulata come fruibilità del prodotto in uso; le funzioni sono descritte ma sono quelle del prodotto. Requisito del progetto."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "a salvaguardia dell’investimento a suo tempo fatto.",
-   "nota": "La continuità e l'investimento pregresso sono motivi della scelta; il costo di migrazione delle alternative è definito «rilevante» senza stima nel testo (requisito del progetto)."
+   "nota": "La continuità (investimento iniziale, integrazione con i sistemi regionali) è un motivo della scelta; il costo di migrazione è definito «rilevante» senza cifre per le alternative. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "catalogo AGID dei software a riuso e aperti, così come meglio precisato",
-   "nota": "Il documento dice che il catalogo è stato considerato, senza data, parole chiave né risultati; il dettaglio è rinviato al Business Case non fornito."
+   "nota": "Si dichiara di aver considerato il catalogo, senza data, parole chiave né risultati con link; il dettaglio è rinviato al Business Case non riportato."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "La ricerca di soluzioni open source ha evidenziato che quelle individuate non",
-   "nota": "I candidati individuati non sono nominati né valutati con i parametri delle LG (conformità, manutentore, vitalità, PA utilizzatrici)."
+   "nota": "Esistono candidati open source e a riuso, ma non sono nominati né valutati sui parametri delle LG (conformità, manutentore, PA che li usano, vitalità)."
   },
   {
    "id": "C4",
@@ -74,15 +76,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "con altre Regioni funzionali anche a colmarle - a causa di sistemi datati o specifici",
-   "nota": "Open source e riuso sono scartati per categoria, senza nominare le soluzioni né il requisito non coperto. Per migliorare: indicare ogni soluzione e il requisito indispensabile mancante (requisito del progetto)."
+   "nota": "Open source e riuso sono scartati come categorie, senza nominare le soluzioni né il requisito indispensabile non coperto da ciascuna. Requisito del progetto."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "La ricerca di soluzioni open source ha evidenziato che quelle individuate non",
-   "nota": "La ricerca open source è dichiarata senza indicare cataloghi, data, parole chiave e risultati."
+   "citazione": "tenuto in debita considerazione sia le soluzioni commerciali disponibili sia il",
+   "nota": "La ricerca open source è dichiarata senza documentazione (catalogo, data, parole chiave, risultati)."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (manutenzione di software già in uso senza cambio di prodotto)."
+   "nota": "Percorso semplificato (manutenzione di software in uso senza cambio di prodotto)."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento menziona soluzioni open source individuate ma non indica la verifica delle licenze."
+   "nota": "Per i candidati open source individuati non è indicata la licenza."
   },
   {
    "id": "D6",
@@ -114,31 +116,31 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "coprono i requisiti specifici dello SPreSAL. Non sono state trovate parimenti",
-   "nota": "Il motivo dell'impossibilità è generico: non sono indicati i requisiti non coperti né i candidati, né costi o tempi di adattamento."
+   "nota": "Il motivo dello scarto di riuso e open source è generico: non sono nominati i candidati né i requisiti indispensabili non coperti, né i costi di adattamento."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "più lunghi, non rispettando, pertanto, i vincoli economici. Si suggerisce tuttavia di",
-   "nota": "Lo scenario MAKE è considerato e scartato come più costoso e lento, senza cifre o tempi nel testo."
+   "citazione": "Lo scenario TO BE 2 “MAKE” mostra un’opzione più costosa e che richiede tempi",
+   "nota": "Il confronto con lo sviluppo ex novo è presente, ma senza cifre di costo o tempi nel documento."
   },
   {
    "id": "E3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "l’integrazione con l’Archivio Unico Regionale degli Assistiti (AURA) per la",
-   "nota": "Risultano integrazioni (interoperabilità) e una sezione sul trattamento dei dati personali; non sono indicati sicurezza, accessibilità né esportazione gratuita dei dati in formato aperto."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non sono indicati per il prodotto interoperabilità, sicurezza, accessibilità né l'esportazione gratuita dei dati in formato aperto; la sezione sulla protezione dei dati descrive il trattamento, non i requisiti del prodotto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "rispetto all’attuale Soluzione né vantaggi in termini di svincolo dal lock-in.",
-   "nota": "Il confronto nel testo riguarda costo, copertura funzionale, integrazione e lock-in; formati aperti, sicurezza e livelli di servizio non sono confrontati."
+   "citazione": "giustificabile in quanto la piattaforma in uso è pienamente idonea e fortemente",
+   "nota": "Il confronto richiama costo, integrazione e lock-in in modo dichiarativo; formati aperti, sicurezza e livelli di servizio non sono trattati."
   },
   {
    "id": "F2",
@@ -146,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "stato determinato sulla base di un preventivo informale del Fornitore e risulta in",
-   "nota": "Il prospetto economico riguarda solo la soluzione scelta; i costi delle alternative non sono nel testo."
+   "nota": "I costi sono dettagliati solo per la soluzione scelta; per gli scenari BUY e MAKE non sono riportate cifre né un perimetro comune."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "specie di mercato che non evita comunque il lock-in avrebbe comportato un costo",
-   "nota": "Il lock-in è citato, ma il costo di uscita non è stimato."
+   "nota": "Il lock-in è citato ma il costo di uscita dalla soluzione attuale non è stimato."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il prodotto è installato nella server farm regionale; non è descritto un servizio cloud."
+   "nota": "Il prodotto è installato in server farm regionale; non risulta un servizio cloud."
   },
   {
    "id": "G1",
@@ -178,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È prevista manutenzione evolutiva del software; il documento non tratta titolarità delle modifiche, licenza o rilascio del codice (requisito del progetto)."
+   "nota": "È prevista manutenzione evolutiva del prodotto, ma non si tratta della titolarità del codice delle evoluzioni né del rilascio. Requisito del progetto."
   },
   {
    "id": "G5",
@@ -186,50 +188,84 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "Alla fine del 2026 si procederà con una nuova analisi secondo l’articolo 68 del",
-   "nota": "Il documento indica la data della nuova valutazione e il suo scopo."
+   "nota": "È indicato quando rifare la valutazione, prima della scadenza del contratto."
   }
  ],
- "bloccanti_mancanti": [],
- "indice_qualita": 0.4,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "essenziali_mancanti": [
+  "E3"
+ ],
+ "indice_qualita": 0.39,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "medio",
  "segnali": [
+  "I1",
   "I2",
   "I3",
   "I4",
-  "I5",
-  "I7",
-  "I9"
+  "I5"
  ],
- "confidenza": "bassa",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è un provvedimento del CdA del CSI-Piemonte con nota motivazionale. Autorizza la manutenzione ordinaria ed evolutiva del prodotto proprietario SPreSALWeb (178.016 €). La nota riassume un confronto fra mantenimento, scenari BUY e MAKE, open source e riuso, e fissa una nuova analisi a fine 2026. Il dettaglio della valutazione è rinviato al «SPRESAL Business Case 2025», aggiornato all'01.09.2025, che non è nel testo. Ricerche nei cataloghi, candidati scartati e costi delle alternative non sono documentati nel testo.",
+ "sintesi": "Il documento è il provvedimento del CdA di CSI Piemonte che affida a Dedalus la manutenzione del prodotto proprietario SPreSALWeb, con l'allegato A. Il documento descrive le funzioni e le integrazioni. Dichiara una ricerca di riuso e open source senza risultati documentati. Confronta in sintesi gli scenari BUY e MAKE. Non indica i candidati, le licenze, i cinque requisiti di ammissione né il costo di uscita. Il dettaglio è rinviato al Business Case del 01.09.2025, che non è allegato al testo.",
  "miglioramenti": [
-  "Pubblicare insieme al provvedimento il Business Case richiamato, con data, parole chiave e risultati della ricerca su Developers Italia (C2, D1)",
+  "Dichiarare per SPreSALWeb interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto, con riscontro contrattuale (E3)",
+  "Riportare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source (C2, D1)",
   "Nominare le soluzioni a riuso e open source esaminate e indicare per ciascuna il requisito indispensabile non coperto e il costo di adattamento (C4, E1)",
-  "Riportare i costi sul ciclo di vita di tutte le alternative con lo stesso perimetro, compreso il costo di uscita dalla soluzione attuale (F2, F3)",
-  "Dichiarare per SPreSALWeb sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto (E3)",
-  "Disciplinare la titolarità e il rilascio del codice prodotto con la manutenzione evolutiva (G3)"
+  "Riportare le cifre di costo degli scenari BUY e MAKE con lo stesso perimetro e stimare il costo di uscita dalla soluzione attuale (F2, F3)",
+  "Indicare la titolarità e il regime di rilascio del codice prodotto con la manutenzione evolutiva (G3)"
  ],
  "_meta": {
   "sha256": "4a1dde7157ac764d68218c4b5124b732799771d88b13bed4783659535fc69ab4",
   "url": "https://trasparenza.csi.it/media/9813/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:17:44+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:33:52+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3004008
+  "costo_usd": 0.32193039999999995
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.4,
-  "bloccanti_mancanti": []
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
+   "E3"
+  ],
+  "indice_qualita": 0.39,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "medio"
  },
  "_controlli": []
 }

@@ -1,24 +1,26 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Sottoscrizioni Software e servizio TAM Vmware 36 mesi mediante adesione a convenzione",
-   "nota": "Il documento indica amministrazione, oggetto, importo, CIG e CUP (nell'ordinativo), data di firma e ruolo del firmatario (Direttore Generale). Non indica chi ha redatto un'eventuale valutazione."
+   "citazione": "Direzione generale per i sistemi informativi automatizzati",
+   "nota": "Il documento indica amministrazione, oggetto, importo, data di firma, CIG e CUP nell'ordinativo allegato, firmatario (Direttore Generale) e RUP. Non indica chi ha redatto la valutazione."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "all'esito della valutazione comparativa di tipo tecnico ed economico tra le diverse soluzioni disponibili, svolta in conformità a",
-   "nota": "Nell'ordinativo c'è solo la dichiarazione standard del modulo Consip, senza soluzioni confrontate né motivazioni del caso. La relazione tecnica citata in premessa è richiamata per la necessità dell'acquisto, non come valutazione comparativa."
+   "citazione": "",
+   "nota": "Il documento non confronta soluzioni e non spiega perché non ci sono alternative. L'ordinativo contiene solo l'autodichiarazione di aver svolto la valutazione comparativa ai sensi dell'art. 68, che vale qualità 0."
   },
   {
    "id": "A5",
@@ -26,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicato né ne prevede la pubblicazione (requisito del progetto)."
+   "nota": "Il documento non indica la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "VISTA la relazione tecnica del 07/03/2024 prot. 1761.ID da cui si evince la necessità di acquistare",
-   "nota": "Il fabbisogno è descritto in termini generali (cloud privato, orchestrazione, DevOps) e con il numero di core per sede; mancano i requisiti indispensabili distinti dai non indispensabili e le norme tecniche da rispettare."
+   "citazione": "CONSIDERATA la necessità di dotare codesta Amministrazione di un Private Cloud su cui introdurre",
+   "nota": "Il fabbisogno è descritto in termini generali (cloud privato, orchestrazione, DevOps) con i core per sede e il budget; mancano i requisiti indispensabili e non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "CONSIDERATA la necessità di dotare codesta Amministrazione di un Private Cloud su cui introdurre",
-   "nota": "Le premesse descrivono funzioni in termini generici, ma l'oggetto dell'atto è già il prodotto VMware e il fabbisogno è espresso nella metrica di licenza del prodotto (Core16). Non è spiegato perché le esigenze richiedano quel prodotto (requisito del progetto)."
+   "citazione": "Sottoscrizioni Software e servizio TAM Vmware 36 mesi mediante adesione a convenzione",
+   "nota": "Le premesse descrivono funzioni generiche, ma l'oggetto è definito dal marchio VMware e non si spiega perché solo quel prodotto soddisfi le esigenze (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -66,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso o open source è nominato."
+   "nota": "Nessun candidato a riuso od open source è nominato."
   },
   {
    "id": "C4",
@@ -90,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca sul catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Nessuna ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source."
+   "nota": "Non c'è alcun candidato open source."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; la formula dell'ordinativo che richiama l'art. 68 e l'infungibilità non contiene elementi del caso."
+   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; l'obbligo di acquisto tramite Consip riguarda il canale, non la scelta del prodotto."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto fra acquisto e sviluppo ex novo."
+   "nota": "Nessun confronto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -130,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto della soluzione scelta."
+   "nota": "Il documento non verifica interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -138,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto secondo i criteri dell'art. 68 c. 1-bis."
+   "nota": "Nessun confronto fra soluzioni secondo i criteri dell'art. 68 c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "RILEVATA la necessità di procedere all’acquisto dei servizi suddetti per un importo pari ad",
-   "nota": "Sono riportati prezzi unitari, quantità, sconto e ripartizione per esercizio della sola soluzione scelta per 36 mesi; mancano ciclo di vita, altre voci di costo e confronto con altre soluzioni."
+   "citazione": "Esercizio 2026 Euro 7.174.674,59 cap 7503 pg 11",
+   "nota": "Sono indicati solo i costi della soluzione scelta per 36 mesi, con prezzi unitari della convenzione; mancano il ciclo di vita e il confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento di aprile 2024, anteriore all'1/8/2024; inoltre si tratta di un cloud privato in data center propri."
+   "nota": "Documento di aprile 2024, anteriore all'1/8/2024; si tratta inoltre di cloud privato on premise."
   },
   {
    "id": "G1",
@@ -170,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
+   "nota": "La decisione non discende da un confronto documentato (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Acquisto di licenze e servizi, senza sviluppo o modifica di software."
+   "nota": "Non si sviluppa né si modifica software."
   },
   {
    "id": "G5",
@@ -186,10 +188,10 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata di 36 mesi del contratto ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "A3",
   "C2",
   "D1",
@@ -198,8 +200,26 @@
   "F3"
  ],
  "indice_qualita": 0.1,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
  "segnali": [
   "I1",
   "I2",
@@ -208,39 +228,57 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante",
-  "tipo_documento_incerto",
-  "affermazioni_da_verificare"
+  "allegato_mancante"
  ],
- "sintesi": "Il documento è una determina a contrarre della DGSIA con allegato l'ordinativo Consip (Multibrand 6, lotto 5) per licenze VMware Cloud Foundation e servizio TAM per 36 mesi, per 17,5 milioni IVA esclusa. Descrive il fabbisogno di cloud privato, i core per sede e i costi della soluzione scelta. Non contiene ricerche su riuso od open source, confronto, motivazione dell'impossibilità, requisiti di ammissione né costo di uscita. L'adesione a Consip è un canale di acquisto: la scelta del prodotto va comunque motivata.",
+ "sintesi": "Il documento è una determina a contrarre per licenze VMware Cloud Foundation e servizio TAM per 36 mesi, 17,47 milioni di euro IVA esclusa, tramite convenzione Consip, con l'ordinativo allegato. Le esigenze sono descritte in termini generali (cloud privato, core per sede). Non c'è traccia di ricerca di riuso od open source. Non c'è confronto fra soluzioni né motivazione della scelta proprietaria: c'è solo un'autodichiarazione nell'ordinativo. Viene richiamata una relazione tecnica del 07/03/2024 che non è allegata.",
  "miglioramenti": [
-  "Documentare la ricerca su Developers Italia di soluzioni a riuso e open source per virtualizzazione e orchestrazione, con data, parole chiave e risultati con link (C2, D1)",
-  "Motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione open source soddisfa le esigenze (E1, A3)",
-  "Verificare e riportare i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita e il TCO sul ciclo di vita per le alternative considerate (F3, F2)",
-  "Allegare o richiamare in modo esplicito la relazione tecnica del 07/03/2024 se contiene la valutazione comparativa (A3)"
+  "Documentare la ricerca su Developers Italia di soluzioni a riuso e open source per la virtualizzazione e il cloud privato, con data, parole chiave e risultati (C2, D1)",
+  "Motivare con i requisiti indispensabili perché nessuna soluzione a riuso od open source li soddisfa, nominando i candidati esaminati (E1)",
+  "Descrivere le esigenze come funzioni misurabili, separate dal marchio VMware, e spiegare un'eventuale infungibilità (B1, B4)",
+  "Stimare il TCO sul ciclo di vita per le alternative, compreso il costo di uscita da VMware (F2, F3)",
+  "Verificare e riportare i 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "c8b90bb9c8cb6a7a4a0a43d80849cde70bdd919815160880f931bce8fc07dd26",
   "url": "https://www.giustizia.it/cmsresources/cms/documents/dgsia_det_coconsip6_24apr24.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:39:51+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:52:08+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2110848
+  "costo_usd": 0.1993144
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.1,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "A3",
    "C2",
    "D1",
    "E1",
    "E3",
    "F3"
-  ]
+  ],
+  "indice_qualita": 0.1,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

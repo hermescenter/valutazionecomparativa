@@ -1,16 +1,18 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "2FA e servizi connessi fino al 31 dicembre 2024 - CIG",
-   "nota": "Il documento indica ente, area, oggetto, CIG e il ruolo di dirigente e RUP. Il numero del decreto e la data non compaiono nel testo, che rinvia alla data della firma digitale."
+   "citazione": "della soluzione ID_2FA sino al 31 dicembre 2024, per un",
+   "nota": "Sono indicati ente, Area Sistemi Informativi, oggetto, CIG B24045B26D, importo e ruolo del firmatario (Dirigente e RUP). La data è affidata alla firma digitale e non compare nel testo."
   },
   {
    "id": "A3",
@@ -18,7 +20,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "dato che il modulo “IDM-2FA” si posiziona come interlocutore",
-   "nota": "La motivazione è legata al caso (integrazione nativa con l'IdP Shibboleth in hosting presso CINECA), ma il documento non nomina né confronta alternative. Rinvia alla relazione istruttoria del RUP per il dettaglio."
+   "nota": "Il documento motiva la scelta con l'integrazione nativa con l'IdP Shibboleth già in hosting presso il Consorzio. Non nomina né confronta soluzioni alternative."
   },
   {
    "id": "A5",
@@ -26,31 +28,31 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "committente nella sezione “Amministrazione Trasparente”.",
-   "nota": "È prevista la pubblicazione del decreto; la pubblicazione della relazione istruttoria non è indicata (requisito del progetto)."
+   "nota": "Il documento prevede la pubblicazione del decreto in Amministrazione trasparente; non dice se sarà pubblicata anche la relazione istruttoria. Requisito del progetto."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "per i livelli P2 e P3 è obbligatoria l’adozione",
-   "nota": "Il fabbisogno (2FA sull'IdP per lo standard IDEM, dati personali trattati) e il budget sono descritti. I requisiti indispensabili non sono distinti da quelli facoltativi."
+   "citazione": "dell’autenticazione a due fattori sul proprio IdP;",
+   "nota": "Il fabbisogno (2FA sull'IdP per i profili IDEM P2 e P3, trattamento di dati personali) e il budget sono indicati. I requisiti non sono distinti in indispensabili e non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "trasformazione digitale dell’Ateneo, che si adotti la modalità di",
-   "nota": "L'esigenza è espressa in termini di funzione (autenticazione a due fattori sull'IdP esistente); il modulo CINECA compare nella scelta."
+   "citazione": "autenticazione a 2 fattori per l’IdP Shibboleth ospitato in",
+   "nota": "L'esigenza è formulata come funzione (autenticazione a due fattori) sull'infrastruttura esistente; il prodotto IDM-2FA compare nella scelta. Il vincolo all'IdP in hosting presso il Consorzio orienta di fatto verso il fornitore attuale. Requisito del progetto."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "modulo già pienamente integrato;",
-   "nota": "La continuità con l'IdP in hosting è il motivo principale. I costi di integrazione delle alternative sono citati, ma non stimati (requisito del progetto)."
+   "citazione": "terze (riuso o opensource), il livello di integrazione applicativa",
+   "nota": "Il documento invoca l'integrazione già realizzata con l'ecosistema del Consorzio, senza stimare i costi di migrazione o integrazione per le alternative. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "stato consultato il motore di ricerca di Developers Italia per",
-   "nota": "La consultazione di Developers Italia è dichiarata senza data, parole chiave né risultati; il dettaglio è rinviato alla relazione istruttoria."
+   "nota": "La consultazione di Developers Italia è dichiarata senza data, parole chiave o risultati; i dettagli sono rinviati alla relazione istruttoria, non allegata."
   },
   {
    "id": "C3",
@@ -73,8 +75,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "terze (riuso o opensource), il livello di integrazione applicativa",
-   "nota": "Il riuso e l'open source sono scartati come categoria per i maggiori oneri di integrazione, senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
+   "citazione": "comporterebbe un aggravio degli oneri procedurali e",
+   "nota": "Il documento scarta in blocco le soluzioni commerciali, a riuso e open source per gli oneri di integrazione, senza nominare soluzioni né requisiti non coperti. Requisito del progetto."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "riuso destinato alla PA o open source quale opzione",
-   "nota": "La ricerca open source è dichiarata insieme a quella sul riuso, senza documentazione di parole chiave e risultati."
+   "nota": "La ricerca open source è dichiarata insieme a quella del riuso, senza elementi verificabili."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (importo di circa 10.500 euro IVA esclusa)."
+   "nota": "Percorso semplificato (importo di € 10.545,87 oltre IVA)."
   },
   {
    "id": "D4",
@@ -106,15 +108,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento invoca la mancanza di risorse e competenze interne, ma non considera l'open source erogato come servizio o da un fornitore (requisito del progetto)."
+   "nota": "Il documento invoca la mancanza di risorse e competenze per lo sviluppo interno, ma non considera l'open source erogato come servizio o da un fornitore. Requisito del progetto."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "comporterebbe un aggravio degli oneri procedurali e",
-   "nota": "Il motivo è la continuità e l'integrazione con l'esistente; non è legato a requisiti indispensabili non coperti da candidati nominati."
+   "citazione": "piattaforma a riuso o Open Source accreditata AgID in grado",
+   "nota": "L'impossibilità è affermata in forma generica (nessuna piattaforma idonea, integrazione già realizzata), senza candidati nominati né requisiti indispensabili non coperti."
   },
   {
    "id": "E2",
@@ -122,15 +124,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "necessarie per potere affrontare singolarmente lo sviluppo e il",
-   "nota": "Lo sviluppo in proprio è escluso per mancanza di risorse e competenze, senza stima di costi o tempi."
+   "nota": "Lo sviluppo ex novo è escluso per mancanza di risorse e competenze, con una motivazione generica riferita a una «applicazione complessa», senza stime."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "dati in caso di sostituzione di un sistema. Questo trend è",
-   "nota": "Sono richiamati sicurezza (autocertificazione ACN), protezione dei dati e un percorso futuro di interfacce ed estrazione dei dati; accessibilità ed esportazione gratuita e completa in formato aperto non sono dichiarate."
+   "citazione": "dei dati in caso di sostituzione di un sistema. Questo trend è",
+   "nota": "Sono richiamati l'adeguamento ai livelli minimi ACN (sicurezza), il ruolo di responsabile del trattamento e una futura estrazione dei dati tramite micro servizi. Non è indicata l'accessibilità né l'esportazione gratuita e completa dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -138,7 +140,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "anche i tempi e i costi di avvio e, nel tempo anche quelli di",
-   "nota": "I criteri del c. 1-bis sono richiamati in modo qualitativo, senza un confronto fra soluzioni."
+   "nota": "Il confronto con una soluzione commerciale è qualitativo (tempi e costi di integrazione), senza cifre e senza gli altri criteri del c. 1-bis applicati alle alternative."
   },
   {
    "id": "F2",
@@ -146,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "importo complessivo di € 8.145,87 (oltre IVA 22%) a cui si",
-   "nota": "I costi sono indicati solo per la soluzione scelta e solo fino al 31/12/2024."
+   "nota": "Sono indicati solo i costi della soluzione scelta fino al 31/12/2024, senza ciclo di vita né costi delle alternative."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "fenomeni di lock-in eventualmente in essere prevalentemente",
-   "nota": "Il rischio di lock-in è citato, ma il costo di uscita non è stimato."
+   "nota": "Il lock-in è citato, ma il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento di giugno 2024, anteriore all'1/8/2024."
+   "nota": "Documento del 28/06/2024, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -178,58 +180,87 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'affidamento riguarda l'uso e la configurazione di un modulo esistente, non lo sviluppo o la modifica di software per l'ente."
+   "nota": "L'affidamento riguarda l'uso e la configurazione di un servizio, non lo sviluppo o la modifica di software."
   },
   {
    "id": "G5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "sino al 31 dicembre 2024;",
-   "nota": "È indicata la scadenza dell'affidamento, ma non quando rifare la valutazione (requisito del progetto)."
+   "citazione": "della soluzione ID_2FA sino al 31 dicembre 2024, per un",
+   "nota": "La scadenza dell'affidamento è indicata, ma non è collegata a una nuova valutazione. Requisito del progetto."
   }
  ],
- "bloccanti_mancanti": [],
+ "essenziali_mancanti": [],
  "indice_qualita": 0.39,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "medio",
  "segnali": [
   "I2",
   "I3",
   "I4",
-  "I5",
-  "I8",
-  "I9"
+  "I5"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto",
-  "affermazioni_da_verificare"
+  "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è un decreto di affidamento in house a CINECA del modulo proprietario IDM-2FA, di circa 10.500 euro. Motiva la scelta con l'integrazione con l'IdP Shibboleth già in hosting e dichiara una ricerca su Developers Italia senza risultati. Per il dettaglio rinvia alla relazione istruttoria del RUP (Rep. 181/2024, 21/6/2024), che non è fornita. Nel testo mancano la documentazione della ricerca, i candidati confrontati, il costo di uscita, l'accessibilità e l'esportazione dei dati.",
+ "sintesi": "Il documento è un decreto di affidamento in house al Consorzio CINECA del modulo IDM-2FA fino al 31/12/2024 (€ 10.545,87 oltre IVA); la scelta è proprietaria. Le esigenze sono descritte (2FA per i profili IDEM P2 e P3). La ricerca su Developers Italia è dichiarata senza dettagli e i dettagli sono rinviati alla relazione istruttoria Rep. 181/2024, che non è allegata. Il riuso e l'open source sono scartati in blocco per motivi di integrazione. I costi riguardano solo la soluzione scelta, senza costo di uscita.",
  "miglioramenti": [
-  "Allegare o pubblicare la relazione istruttoria Rep. 181/2024 con data, parole chiave e risultati della ricerca su Developers Italia (C2, D1)",
-  "Nominare le soluzioni a riuso, open source e commerciali esaminate e indicare per ciascuna il requisito indispensabile non coperto (C4, E1)",
-  "Dichiarare per il modulo scelto accessibilità ed esportazione gratuita e completa dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita e i costi di integrazione delle alternative sullo stesso perimetro (F3, F2)",
-  "Indicare quando rifare la valutazione, ad esempio alla scadenza del 31/12/2024 (G5)"
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source, oppure allegare la relazione istruttoria (C2, D1)",
+  "Nominare le soluzioni open source di autenticazione a due fattori compatibili con Shibboleth esaminate e indicare per ciascuna il requisito indispensabile non coperto (C4, E1)",
+  "Stimare costo di integrazione e costo di uscita per la soluzione scelta e per almeno un'alternativa (F2, F3)",
+  "Dichiarare accessibilità ed esportazione gratuita e completa dei dati in formato aperto del modulo IDM-2FA (E3)",
+  "Valutare l'erogazione dell'open source come servizio da parte di un fornitore prima di invocare la mancanza di competenze (D6)"
  ],
  "_meta": {
   "sha256": "cbc7f2343fa970861c4a75cdbfd940d77dc9309af1ede8571d4a9ed1677db02f",
   "url": "https://www.uninsubria.it/sites/default/files/2024-07/Decreto%20dirigenziale%20del%2028%20giugno%202024,%20n.%20674.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:59:15+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T17:15:48+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.26442479999999996
+  "costo_usd": 0.2974344
  },
  "_calcolato": {
-  "esito": "non_valutabile",
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [],
   "indice_qualita": 0.39,
-  "bloccanti_mancanti": []
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "medio"
  },
  "_controlli": []
 }

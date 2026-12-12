@@ -1,56 +1,58 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_senza_valutazione",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Oggetto: AGGIORNAMENTO MULTILICENZA 1682 - DITTA DIGICORP INGEGNERIA SRL - EURO 1.708,00 IVA INCLUSA CIG B11DF5E807",
-   "nota": "Indica settore, numero dell'atto, oggetto, CIG e ruolo del firmatario (Dirigente di settore); della data è indicato solo l'anno."
+   "citazione": "AGGIORNAMENTO MULTILICENZA 1682 - DITTA DIGICORP INGEGNERIA SRL -",
+   "nota": "Il documento indica settore, oggetto, CIG, numero di determina e ruolo del dirigente. La data completa dell'atto non compare nel testo, solo l'anno."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il software di cui sopra è già in uso presso l’Ente e la sostituzione dello stesso comporterebbe un aumento dei costi dovuti non solo all’acquisizione ex-novo della nuova licenza",
-   "nota": "C'è una motivazione legata al caso (costo della sostituzione), ma nessuna alternativa è nominata o confrontata. La frase «essa è stata svolta secondo le modalità di legge» è un'autodichiarazione e non un rinvio a un documento identificato."
+   "citazione": "comporterebbe un aumento dei costi dovuti non solo all’acquisizione ex-novo della nuova licenza",
+   "nota": "La motivazione è legata al caso (costo di sostituzione), ma nessuna alternativa è nominata o confrontata. La frase sulla valutazione «svolta secondo le modalità di legge» è un'autodichiarazione."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Atteso il rispetto degli adempimenti previsti dalla normativa in materia di trasparenza di cui all’art. 23 del D.Lgs n. 33/2013",
-   "nota": "Richiama gli obblighi di trasparenza senza dire dove è pubblicata la valutazione (requisito del progetto)."
+   "citazione": "Atteso         il rispetto degli adempimenti previsti dalla normativa in materia di trasparenza di cui",
+   "nota": "Il documento richiama gli obblighi di trasparenza senza dire dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Strade e ferrovie, soluzione che crea modelli digitali a triangoli, a griglia o a curve di livello, permette di ricavare sezioni e profili",
-   "nota": "Descrive funzioni, numero di utenti simultanei (3) e la necessità di aggiornamento normativo; non distingue i requisiti indispensabili dagli altri né indica vincoli di tempo."
+   "citazione": "Strade e ferrovie, soluzione che crea modelli digitali a triangoli, a griglia o a curve di livello",
+   "nota": "Il documento descrive il fabbisogno (progettazione stradale, aggiornamenti normativi, 3 utenti simultanei) e le funzioni in uso, senza distinguere i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "richiesta per l’aggiornamento annuale della licenza d'uso del Software Digicorp Civil Design stante la necessità di uniformarsi ai continui aggiornamenti legislativi",
-   "nota": "L'esigenza è formulata come aggiornamento di un prodotto nominato, con una motivazione funzionale generica (requisito del progetto)."
+   "citazione": "stante la necessità di garantire la funzionalità del Settore attraverso l’omogeneità",
+   "nota": "L'esigenza è formulata come aggiornamento del prodotto in uso, con una motivazione generica di omogeneità (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "stante la necessità di garantire la funzionalità del Settore attraverso l’omogeneità del prodotto in uso",
-   "nota": "La continuità con il prodotto in uso è il motivo principale; i costi di migrazione e formazione sono citati ma non stimati né confrontati (requisito del progetto)."
+   "citazione": "configurazione del nuovo software ed alla necessità di formare il personale dell’Ente che utilizza",
+   "nota": "La continuità è invocata e i costi di cambio sono elencati, ma non stimati né confrontati fra soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso su Developers Italia."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso o open source è nominato."
+   "nota": "Nessun candidato a riuso od open source è indicato."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta esplicitamente candidati o categorie di riuso od open source."
+   "nota": "Il documento non scarta esplicitamente candidati o categorie riuso/open source."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
+   "nota": "Il documento non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto, importo inferiore a 40.000 €)."
+   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto, importo 1.400 € IVA esclusa)."
   },
   {
    "id": "D4",
@@ -106,15 +108,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si invoca la mancanza di competenze interne; la formazione è citata come costo della sostituzione."
+   "nota": "Le competenze non sono invocate per scartare l'open source; la formazione è citata come costo generico di sostituzione."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "la sostituzione dello stesso comporterebbe un aumento dei costi dovuti non solo all’acquisizione ex-novo della nuova licenza",
-   "nota": "La scelta del proprietario è motivata con la continuità e il costo del cambio, senza riferimento a soluzioni a riuso od open source."
+   "citazione": "Evidenziato che il software di cui sopra è già in uso presso l’Ente e la sostituzione dello stesso",
+   "nota": "La motivazione è la continuità e il costo di sostituzione; non si dice perché nessuna soluzione a riuso od open source soddisfi le esigenze."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo né spiega perché lo sviluppo non sia proporzionato."
+   "nota": "Il documento non confronta il proprietario con lo sviluppo ex novo né spiega perché non sia proporzionato."
   },
   {
    "id": "E3",
@@ -130,31 +132,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuno dei cinque requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione dei dati in formato aperto) è indicato per il software."
+   "nota": "Il documento non indica interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il costo complessivo dato dall’aggiornamento del software pur in presenza di un solo fornitore, risulta essere in linea con altre soluzioni di mercato",
-   "nota": "Considera solo il costo, senza nominare le altre soluzioni né le cifre; gli altri criteri del c. 1-bis non sono trattati."
+   "citazione": "dall’aggiornamento del software pur in presenza di un solo fornitore, risulta essere in linea con",
+   "nota": "È considerato solo il costo, con un confronto dichiarato con «altre soluzioni di mercato» non nominate; gli altri criteri del c. 1-bis non compaiono."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "di impegnare la spesa complessiva di Euro 1.708,00 Iva compresa",
-   "nota": "È indicato solo il canone annuale della soluzione scelta, senza ciclo di vita né confronto con altre soluzioni."
+   "citazione": "Aggiornamento n. 03 Licenze",
+   "nota": "Il costo è indicato solo per il rinnovo annuale della soluzione scelta, senza ciclo di vita né costi delle alternative."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "anche all’installazione, alla configurazione del nuovo software ed alla necessità di formare il personale dell’Ente che utilizza l’applicativo",
-   "nota": "Le voci del costo di cambio sono elencate ma non stimate."
+   "citazione": "comporterebbe un aumento dei costi dovuti non solo all’acquisizione ex-novo della nuova licenza",
+   "nota": "I costi di migrazione (installazione, configurazione, formazione) sono citati ma non stimati."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si tratta di un servizio cloud."
+   "nota": "Software installato sui PC, nessun servizio cloud."
   },
   {
    "id": "G1",
@@ -186,17 +188,34 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione; qualifica la spesa come continuativa (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "C2",
   "D1",
   "E3"
  ],
  "indice_qualita": 0.27,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
  "segnali": [
   "I1",
   "I2",
@@ -205,37 +224,58 @@
   "I6",
   "I9"
  ],
- "confidenza": "alta",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "affermazioni_da_verificare"
+  "data_incerta",
+  "affermazioni_da_verificare",
+  "esito_vicino_alla_soglia"
  ],
- "sintesi": "Il documento è una determina della Provincia di Cuneo che rinnova per 1.708 € l'aggiornamento di un software proprietario di progettazione stradale in uso dal 2007. Descrive funzioni e utenti e motiva la scelta con la continuità e il costo del cambio. Non documenta ricerche di riuso od open source, i requisiti di ammissione del proprietario, la stima dei costi di uscita né le soluzioni di mercato citate come termine di confronto.",
+ "sintesi": "Determina della Provincia di Cuneo che rinnova per 1.708 € IVA inclusa la multilicenza proprietaria Civil Design (3 postazioni). Il documento descrive il fabbisogno e le funzioni in uso. Non indica alcuna ricerca di soluzioni a riuso od open source. La scelta si fonda su continuità e costi di sostituzione non stimati, con un confronto di mercato dichiarato senza fonti. Mancano requisiti di ammissione del proprietario, confronto con lo sviluppo ex novo e costo di uscita stimato.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso sul catalogo Developers Italia (C2)",
-  "Documentare la ricerca di soluzioni open source sul catalogo Developers Italia con lo stesso dettaglio (D1)",
-  "Indicare per il software scelto interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Stimare in cifre il costo di uscita e di migrazione e confrontarlo con il canone pluriennale (F3, F2)",
-  "Nominare le altre soluzioni di mercato citate e riportarne i costi con la fonte (F1)"
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia di soluzioni a riuso per progettazione stradale e CAD (C2)",
+  "Documentare la ricerca open source su Developers Italia con data, parole chiave ed esito (D1)",
+  "Dichiarare per Civil Design interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Spiegare perché nessuna soluzione a riuso od open source copre i requisiti indispensabili, nominando i candidati esaminati (E1)",
+  "Stimare il costo di migrazione e formazione e confrontarlo con il canone su più anni, indicando le fonti dei prezzi (F2, F3)"
  ],
  "_meta": {
   "sha256": "a33cf7100d699973254d7baad2c9e143ebb478669ada0e1d25ba3b6217004c4f",
   "url": "https://provinciacuneo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8686718&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:34:51+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:46:30+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.17798080000000002
+  "costo_usd": 0.1743504
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.27,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "C2",
    "D1",
    "E3"
-  ]
+  ],
+  "indice_qualita": 0.27,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

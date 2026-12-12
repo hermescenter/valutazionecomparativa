@@ -1,32 +1,34 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_senza_valutazione",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "atto_successivo",
  "categoria_scelta": "riuso",
- "percorso": "semplificato",
+ "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "DETERMINAZIONE N.268/2022",
-   "nota": "Il documento indica l'ente, il numero dell'atto, l'oggetto, la firma digitale con data e il ruolo del firmatario (Direttore Generale). Non indica chi ha redatto la valutazione."
+   "citazione": "Approvazione e sottoscrizione dello schema di Accordo di collaborazione tra l’Agenzia",
+   "nota": "Indica amministrazione, numero della determinazione, oggetto e firma del Direttore Generale con data digitale; nessun CIG né ufficio redattore della valutazione."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "AgID, in seguito ad una valutazione comparativa di diversi programmi informatici, ha individuato nel Open 2.0 la soluzione tecnologica rispondente alla propria esigenza di completare la Piattaforma per gli appalti di innovazione",
-   "nota": "Il documento dichiara una valutazione comparativa senza identificarla (niente numero, data o ufficio), quindi non è un rinvio. Riporta fatti sul software scelto, ma non nomina né confronta alternative."
+   "citazione": "AgID, in seguito ad una valutazione comparativa di diversi programmi informatici, ha individuato nel Open 2.0 la soluzione tecnologica rispondente alla propria esigenza",
+   "nota": "Il documento afferma che una valutazione comparativa è stata svolta, senza nominare i programmi confrontati né identificare l'atto; riporta fatti del caso sulla soluzione scelta (catalogo, licenza, PA che la usano)."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Di dare mandato al competente Ufficio per la pubblicazione sul sito web istituzionale dell’AgID, nella sezione “Amministrazione Trasparente”",
-   "nota": "La determina prevede la pubblicazione in Amministrazione Trasparente (requisito del progetto)."
+   "citazione": "Di dare mandato al competente Ufficio per la pubblicazione sul sito web istituzionale dell’AgID",
+   "nota": "Prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,15 +36,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "rispondente alla propria esigenza di completare la Piattaforma per gli appalti di innovazione",
-   "nota": "Il fabbisogno è indicato in forma generale. Mancano requisiti indispensabili e non, vincoli di budget e di tempo."
+   "nota": "Il fabbisogno è indicato in termini generali; non sono elencati requisiti indispensabili, vincoli di budget o di tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "ha individuato nel Open 2.0 la soluzione tecnologica rispondente alla propria esigenza",
-   "nota": "L'esigenza è funzionale ma generica e non è distinta dal prodotto scelto; non sono descritte funzioni misurabili (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "offre servizi alle PA per l’emersione dei fabbisogni di innovazione, il coinvolgimento del mercato secondo modelli di open innovation",
+   "nota": "L'esigenza è descritta come funzioni della piattaforma; il prodotto compare solo nella scelta. Requisito del progetto."
   },
   {
    "id": "B5",
@@ -58,15 +60,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "ha reso disponibile il codice sorgente pubblicandolo sul sito developers.italia.it",
-   "nota": "Il documento dice che la soluzione scelta è pubblicata su Developers Italia, ma non documenta una ricerca nel catalogo (data, parole chiave, risultati)."
+   "nota": "Il documento indica che la soluzione scelta è pubblicata su Developers Italia, ma non documenta la ricerca (data, parole chiave, risultati)."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "è utilizzato in rilevanti iniziative pubbliche di open innovation, tra cui le iniziative “Open Innovation Lombardia”, “EROI - La Piattaforma di Open Innovation dell'Emilia-Romagna”, “Open Innovation Campania”",
-   "nota": "Per Open 2.0 sono indicati il manutentore (Regione Lombardia tramite ARIA), la licenza GPL e le PA che lo usano. Mancano la copertura dei requisiti, le dipendenze, la vitalità e la conformità dichiarata su interoperabilità, dati, sicurezza e accessibilità."
+   "citazione": "ha selezionato ed apposto una licenza open source e svolge il ruolo di maintainer",
+   "nota": "Per Open 2.0 indica manutentore, licenza e PA che lo usano (Lombardia, Emilia-Romagna, Campania); non dichiara conformità su interoperabilità, protezione dei dati, sicurezza e accessibilità."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati o categorie scartati; le alternative della valutazione citata non sono indicate."
+   "nota": "Il documento non nomina candidati o categorie scartati; gli altri programmi confrontati non sono indicati."
   },
   {
    "id": "D1",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso; percorso semplificato."
+   "nota": "È scelto il riuso."
   },
   {
    "id": "D4",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso e non si invocano competenze."
+   "nota": "È scelto il riuso e non si invocano le competenze."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "Non è scelto il proprietario."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "Non è scelto il proprietario."
   },
   {
    "id": "E3",
@@ -130,23 +132,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "Non è scelto il proprietario."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis (costo, formati aperti, interoperabilità, sicurezza, dati, livelli di servizio)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "l’Accordo non prevede oneri di una Parte a carico dell’altra",
+   "nota": "Indica l'assenza di oneri fra le parti; non confronta soluzioni sui criteri del c. 1-bis (formati, interoperabilità, sicurezza, dati, livelli di servizio)."
   },
   {
    "id": "F2",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "l’Accordo non prevede oneri di una Parte a carico dell’altra",
-   "nota": "Si indica solo l'assenza di oneri tra le Parti; non ci sono stime dei costi di adozione, adattamento e gestione nel ciclo di vita."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non stima il costo complessivo sul ciclo di vita (adattamento, gestione, manutenzione)."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita indicato; non bloccante perché la scelta è il riuso."
+   "nota": "Non è indicato il costo di uscita; non essenziale perché la scelta è il riuso."
   },
   {
    "id": "F6",
@@ -166,11 +168,11 @@
   },
   {
    "id": "G1",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
-   "citazione": "",
-   "nota": "Percorso semplificato (accordo senza oneri)."
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Di approvare, per i motivi sopra esposti che interamente si richiamano",
+   "nota": "La decisione richiama le premesse, ma il confronto da cui discenderebbe non è riportato (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,56 +180,85 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non dice che il software sarà sviluppato o modificato."
+   "nota": "Il documento non dice che AgID sviluppa o modifica il software."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La durata di 12 mesi riguarda l'accordo; il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "avrà una durata di 12 mesi a decorrere dalla data di perfezionamento dello stesso",
+   "nota": "Indica la durata dell'Accordo, non quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [],
- "indice_qualita": 0.33,
- "esito": "parzialmente_conforme",
- "motivo_non_valutabile": null,
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.39,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "alto",
  "segnali": [
   "I2",
-  "I4",
-  "I8",
-  "I9"
+  "I4"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "tipo_documento_incerto",
-  "affermazioni_da_verificare",
-  "allegato_mancante"
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina AgID che approva un accordo con Regione Lombardia e richiama il riuso del software open source Open 2.0. Documenta manutentore, licenza GPL, pubblicazione su Developers Italia e adozioni presso altre PA. Dichiara una valutazione comparativa di diversi programmi senza identificarla né riportarla. Mancano la ricerca documentata nel catalogo, le alternative confrontate, i criteri del c. 1-bis, i costi del ciclo di vita e i tempi di revisione.",
+ "sintesi": "Determinazione AgID che approva un accordo con Regione Lombardia per il software Open 2.0, scelto a riuso. Il documento indica l'esigenza di completare la piattaforma per gli appalti di innovazione. Riporta che Open 2.0 è su Developers Italia, con licenza GPL, manutentore e PA che lo usano. Afferma una valutazione comparativa senza nominare le alternative né documentare la ricerca. Mancano TCO e costo di uscita. Il merito alto dipende dalla scelta del riuso.",
  "miglioramenti": [
-  "Allegare o identificare (numero, data, ufficio) la valutazione comparativa citata, con le alternative confrontate (A3)",
-  "Documentare la ricerca su Developers Italia con data, parole chiave e risultati con link (C2)",
-  "Indicare i requisiti indispensabili della piattaforma e i vincoli di tempo e budget (B1)",
-  "Confrontare le soluzioni con i criteri del c. 1-bis e stimare i costi di adattamento e gestione (F1, F2)",
-  "Indicare quando rifare la valutazione, ad esempio alla scadenza o al rinnovo dell'accordo (G5)"
+  "Nominare i programmi confrontati e riportare il confronto o identificare l'atto che lo contiene (A3)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia (C2)",
+  "Elencare i requisiti indispensabili, i vincoli di budget e di tempo della piattaforma (B1)",
+  "Stimare il costo complessivo del riuso, compresi adattamento, gestione e costo di uscita (F2, F3)",
+  "Dichiarare per Open 2.0 la conformità su interoperabilità, protezione dei dati, sicurezza e accessibilità (C3)"
  ],
  "_meta": {
   "sha256": "a6912db6ddf35abee04ba4d3864ed3e55e6d6877832977c3bac4432dce543f88",
   "url": "https://trasparenza.agid.gov.it/download/5880.html",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:36:40+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:48:31+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.19521680000000002
+  "costo_usd": 0.20678640000000004
  },
  "_calcolato": {
-  "esito": "parzialmente_conforme",
-  "indice_qualita": 0.33,
-  "bloccanti_mancanti": []
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.39,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "alto"
  },
  "_controlli": []
 }

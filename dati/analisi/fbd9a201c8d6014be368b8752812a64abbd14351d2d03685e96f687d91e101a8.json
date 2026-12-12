@@ -1,8 +1,10 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_con_rinvio",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
@@ -10,47 +12,47 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "OGGETTO: Affidamento in house providing al Consorzio Cineca",
-   "nota": "La delibera indica l'ente, il numero, la data, l'oggetto, l'ufficio (UOR) e il RUP per ruolo. Il CIG non è riportato, anche se è dichiarato l'obbligo di acquisirlo."
+   "nota": "Il documento indica organo, oggetto, data, numero di repertorio e protocollo, ufficio e il RUP come dirigente dell'Area Sistemi Informativi. Il CIG non è riportato, anche se se ne dichiara l'obbligo."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "per i prodotti del Consorzio CINECA, per cui sono potenzialmente […] il livello di integrazione applicativa, sia interna sia",
-   "nota": "Il documento dà una motivazione legata al caso (integrazione già realizzata, oneri di cambio), ma non nomina né confronta alternative. Per il dettaglio rinvia alla relazione istruttoria del RUP."
+   "citazione": "per i prodotti del Consorzio CINECA, per cui sono potenzialmente disponibili soluzioni commerciali o soluzioni terze (riuso o opensource), il livello di integrazione applicativa, sia interna sia esterna, è già stato pienamente realizzato",
+   "nota": "Il documento dà una motivazione legata al caso (integrazione già realizzata) ma non nomina né confronta alternative."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "7. di dare atto che il presente provvedimento viene pubblicato, ai sensi",
-   "nota": "È prevista la pubblicazione nella sezione Amministrazione Trasparente; la relazione istruttoria non risulta pubblicata insieme alla delibera."
+   "citazione": "il presente provvedimento viene pubblicato, ai sensi dell’art. 28 del D.lgs. n. 36/2023, sul profilo del committente nella sezione “Amministrazione Trasparente”",
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente. Requisito del progetto."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "è necessario provvedere all’affidamento dell’insieme delle soluzioni",
-   "nota": "Il fabbisogno coincide con l'elenco dei prodotti in uso. Non sono distinti i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "è necessario provvedere all’affidamento dell’insieme delle soluzioni applicative gestionali d’Ateneo e dei servizi di assistenza connessi per il quinquennio 2025÷2029",
+   "nota": "Il fabbisogno coincide con l'elenco dei prodotti in uso, suddivisi per ambito. Il documento non distingue requisiti indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "le soluzioni attualmente utilizzate dall’Ateneo, attraverso affidamento",
-   "nota": "Il perimetro delle esigenze è definito dai prodotti CINECA già in uso; non c'è una descrizione funzionale indipendente dal fornitore (requisito del progetto)."
+   "citazione": "le soluzioni attualmente utilizzate dall’Ateneo, attraverso affidamento in house providing al Consorzio CINECA, per l’insieme delle soluzioni applicative gestionali d’Ateneo",
+   "nota": "Le esigenze sono espresse come elenco di prodotti CINECA, raggruppati per ambiti funzionali. Requisito del progetto."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "dettagliati nell’allegato atto di affidamento per garantire continuità",
-   "nota": "La continuità è invocata; l'aggravio di oneri del cambio è affermato, ma non stimato per le alternative (requisito del progetto)."
+   "citazione": "il ricorrere al mercato o a soluzioni terze comporterebbe un aggravio degli oneri procedurali e gestionali per l’amministrazione",
+   "nota": "La continuità e l'integrazione esistente sono motivi della scelta. Il costo di migrazione verso le alternative non è stimato. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca su Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -66,15 +68,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina alcun candidato a riuso o open source."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "disponibili soluzioni commerciali o soluzioni terze (riuso o […] a soluzioni terze comporterebbe un aggravio degli oneri procedurali",
-   "nota": "Riuso e open source sono scartati come categorie, senza nominare soluzioni né indicare i requisiti non coperti (requisito del progetto)."
+   "citazione": "il ricorrere al mercato o a soluzioni terze comporterebbe un aggravio degli oneri procedurali e gestionali per l’amministrazione",
+   "nota": "Si scartano in blocco le soluzioni a riuso e open source senza nominarle e senza indicare un requisito indispensabile non coperto. Requisito del progetto."
   },
   {
    "id": "D1",
@@ -90,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca nel catalogo europeo (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo. Requisito del progetto."
   },
   {
    "id": "D4",
@@ -98,71 +100,71 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati open source."
+   "nota": "Non ci sono candidati open source nominati."
   },
   {
    "id": "D6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "La mancanza di competenze è invocata riguardo allo sviluppo in proprio; il documento non considera l'open source erogato come servizio o da un fornitore (requisito del progetto)."
+   "nota": "Le competenze interne sono richiamate a proposito dello sviluppo in proprio, non per scartare l'open source; se ne tiene conto in E2."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "a soluzioni terze comporterebbe un aggravio degli oneri procedurali",
-   "nota": "Il motivo indicato è generico (integrazione esistente, oneri procedurali e gestionali) e non è collegato a requisiti indispensabili né a candidati nominati."
+   "citazione": "per i prodotti del Consorzio CINECA, per cui sono potenzialmente disponibili soluzioni commerciali o soluzioni terze (riuso o opensource), il livello di integrazione applicativa, sia interna sia esterna, è già stato pienamente realizzato",
+   "nota": "La motivazione si basa sulla continuità e sull'integrazione esistente. Non è collegata a requisiti indispensabili né a candidati nominati."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’Ateneo non dispone delle risorse e quindi delle competenze",
-   "nota": "Lo sviluppo in proprio è escluso per mancanza di risorse, senza stime di costi o tempi."
+   "citazione": "l’Ateneo non dispone delle risorse e quindi delle competenze necessarie per potere affrontare singolarmente lo sviluppo e il mantenimento di un’applicazione complessa",
+   "nota": "Lo sviluppo ex novo è escluso con una motivazione generica, senza stima di costi o tempi."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "attività di database administration (backup, import ed export dei",
-   "nota": "Sono citati la sicurezza (adeguamento ai livelli ACN) e l'export dei dati come attività di servizio. Non sono indicati accessibilità, protezione dei dati e un export gratuito e completo in formato aperto."
+   "citazione": "CINECA ha provveduto ad adeguare le infrastrutture e i servizi ai livelli minimi di cui all’allegato A del regolamento “Cloud della PA”",
+   "nota": "Il documento dichiara la sicurezza (livelli minimi cloud) e accenna a interoperabilità ed export dei dati. Non tratta accessibilità né protezione dei dati della soluzione, e non indica l'esportazione gratuita e completa in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "sta intraprendendo un percorso di ristrutturazione dei propri",
-   "nota": "Costo, sicurezza e interfacce sono trattati solo per la soluzione CINECA, senza un confronto con altre soluzioni."
+   "citazione": "il Consorzio CINECA sta intraprendendo un percorso di ristrutturazione dei propri software per organizzarli fornendo interfacce a micro-servizi",
+   "nota": "Il documento tratta alcuni criteri (costi, sicurezza, interfacce) solo per la soluzione scelta, senza confronto con altre."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’importo totale dei canoni di utilizzo delle soluzioni sul periodo",
-   "nota": "I costi quinquennali della soluzione scelta sono dettagliati e confrontati con l'offerta del 2019; mancano i costi delle alternative con lo stesso perimetro."
+   "citazione": "L’importo complessivo totale (canoni di utilizzo delle soluzioni + servizi professionali di assistenza operativa + Servizi professionali per attività di help desk, consulenza specialistica e sviluppo requisiti) sul periodo 2025-2029 ammonta",
+   "nota": "I costi sono dettagliati per voce sui cinque anni e confrontati con l'offerta CINECA del 2019, ma solo per la soluzione scelta, senza un perimetro comune con le alternative."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "contribuirà a ridurre ulteriormente fenomeni di lock-in",
+   "citazione": "Questo trend è ritenuto positivo poiché contribuirà a ridurre ulteriormente fenomeni di lock-in eventualmente in essere",
    "nota": "Il rischio di lock-in è citato, ma il costo di uscita non è stimato."
   },
   {
    "id": "F6",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "qualificazione e l’inserimento sul marketplace ACN dei servizi SaaS",
-   "nota": "Il documento indica lo stato della qualifica ACN (in corso) ma non la classe dei dati trattati (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Il processo di qualificazione e l’inserimento nel marketplace ACN sono attualmente in corso",
+   "nota": "Il documento dice che la qualifica ACN dei servizi SaaS è in corso; non indica la classe dei dati. Requisito del progetto."
   },
   {
    "id": "G1",
@@ -170,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La decisione non deriva da un confronto documentato (requisito del progetto)."
+   "nota": "Non c'è un confronto da cui la decisione discenda e non sono indicati pesi. Requisito del progetto."
   },
   {
    "id": "G3",
@@ -178,62 +180,100 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previste giornate di sviluppo di requisiti richiesti dall'Ateneo, ma il documento non indica titolarità del codice né rilascio (requisito del progetto)."
+   "nota": "L'affidamento comprende lo sviluppo di requisiti richiesti dall'Ateneo; il documento non indica titolarità del codice né rilascio con licenza aperta. Requisito del progetto."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "1° gennaio 2025-31 dicembre 2029;",
-   "nota": "È indicata la durata dell'affidamento, ma non quando rifare la valutazione (requisito del progetto)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento indica la durata fino al 31/12/2029 ma non quando rifare la valutazione. Requisito del progetto."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "C2",
   "D1"
  ],
- "indice_qualita": 0.29,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "indice_qualita": 0.27,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
  "segnali": [
+  "I1",
   "I2",
   "I3",
   "I4",
   "I5",
-  "I8"
+  "I9"
  ],
- "confidenza": "bassa",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto"
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una delibera del CdA che affida in house a CINECA le soluzioni gestionali per il periodo 2025-2029 (3,87 milioni di euro IVA esclusa). Rinvia alla relazione istruttoria del RUP (Rep. 366, Prot. 130718 del 5/12/2024), che non è stata fornita. La delibera dettaglia i costi, la qualifica ACN in corso e la riduzione del lock-in. Non documenta ricerche su Developers Italia, candidati a riuso od open source né costi di uscita.",
+ "sintesi": "Il documento è una delibera del CdA che affida in house a CINECA, per il 2025-2029 e per 3.873.547,60 € IVA esclusa, le soluzioni gestionali dell'Ateneo, in continuità con il quinquennio precedente. Le esigenze coincidono con l'elenco dei prodotti in uso. Riuso e open source sono scartati in blocco, per l'integrazione già realizzata, senza ricerca nei cataloghi. I costi riguardano solo la soluzione scelta e non stimano il costo di uscita. La relazione istruttoria del RUP (Prot. 130718) non è allegata.",
  "miglioramenti": [
-  "Allegare o pubblicare la relazione istruttoria del RUP, con la parte che riguarda l'art. 68 CAD (A3)",
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Nominare le soluzioni alternative esaminate e, per ciascuna, il requisito indispensabile non coperto e il costo dell'adattamento (C4, E1)",
-  "Stimare il costo di uscita, compresa l'esportazione completa dei dati in formato aperto (F3, E3)",
-  "Descrivere le esigenze come funzioni, separate dall'elenco dei prodotti CINECA in uso (B1, B4)"
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia di soluzioni a riuso per ciascun ambito gestionale (C2).",
+  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo, con gli stessi elementi (D1, D3).",
+  "Per ogni soluzione a riuso od open source scartata, indicare il requisito indispensabile non coperto e il costo o i tempi di adattamento (C4, E1).",
+  "Stimare il costo di uscita e di migrazione dei dati e confrontare il TCO sul quinquennio con quello delle alternative (F3, F2).",
+  "Descrivere le esigenze come funzioni e requisiti indispensabili per ambito, senza far riferimento ai prodotti in uso (B1, B4)."
  ],
  "_meta": {
   "sha256": "fbd9a201c8d6014be368b8752812a64abbd14351d2d03685e96f687d91e101a8",
   "url": "https://www.uninsubria.it/sites/default/files/2025-02/Delibera%20n.%20369%20del%20Consiglio%20di%20Amministrazione%20del%2020-12-2024.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T11:03:57+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T17:20:29+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.35436480000000004
+  "costo_usd": 0.3434944
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.29,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "C2",
    "D1"
-  ]
+  ],
+  "indice_qualita": 0.27,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

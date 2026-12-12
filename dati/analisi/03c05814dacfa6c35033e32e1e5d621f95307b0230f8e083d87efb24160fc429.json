@@ -1,24 +1,26 @@
 {
- "versione_requisiti": "0.4",
- "tipo_documento": "determina_con_valutazione",
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "open_source",
  "percorso": "semplificato",
+ "completezza": "valutazione_in_altro_atto",
+ "atto_richiamato": "Business Case “CMDBuild” (Allegato A); Business Case “ITSM – Trouble Ticketing” (Allegato B); Business Case “Facility Management Open Source” (Allegato C), allegati all'Allegato 1 “Motivazioni dell'approvvigionamento” dell'11 febbraio 2022",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
-   "citazione": "Procedimento (RUP) di riferimento per la presente iniziativa (CUI",
-   "nota": "Il documento indica l'ente, l'oggetto, il codice della procedura (DB22_015_MEPA), il CUI, le date (11 e 24 febbraio 2022) e i ruoli del RUP e della Funzione Acquisti. Il CIG non è indicato."
+   "qualita": 2,
+   "citazione": "il Responsabile Unico del Procedimento (RUP) di riferimento per la presente iniziativa (CUI S01995120019202100074)",
+   "nota": "Il documento indica ente, oggetto, codice della procedura (DB22_015_MEPA), CUI, date e ruoli di chi redige e approva. Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si conferma – rispetto ad altre soluzioni analizzate – una scelta tecnicamente ed",
-   "nota": "La motivazione è legata al caso: scelta open source fatta nel 2010, usi in corso, costi storici. Le altre soluzioni analizzate non sono nominate né confrontate nel testo; il confronto viene attribuito ai Business Case allegati, che non sono stati forniti."
+   "citazione": "la Piattaforma “CMDbuild” si conferma – rispetto ad altre soluzioni analizzate – una scelta tecnicamente ed economicamente efficace",
+   "nota": "Il documento motiva la scelta con fatti del caso (uso dal 2010, licenza GPL, nessun costo di licenza) ma rinvia il confronto con le altre soluzioni ai Business Case allegati, che non sono nel testo e non nominano le alternative."
   },
   {
    "id": "A5",
@@ -26,31 +28,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sarà pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il servizio deve consentire di accedere, senza alcun limite e in tempi rapidi, al",
-   "nota": "Descrive il fabbisogno, gli usi della piattaforma, i progetti in corso (Open Maint, Ready2Use), la durata e il budget. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "la gestione e configurazione degli asset tecnologici del CED primario e di Disaster Recovery e a supporto del monitoraggio infrastrutturale",
+   "nota": "Il documento elenca gli usi della piattaforma, i progetti in corso (Open Maint, Ready2Use), le prestazioni richieste al servizio, durata e budget. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Configurazione seguendo le specifiche indicate da ITIL, utilizzando software Open",
-   "nota": "Il servizio da acquistare è definito sul prodotto CMDBuild, come avviene per una manutenzione. L'esigenza funzionale (CMDB secondo ITIL) compare solo in riferimento alla scelta del 2010 (requisito del progetto)."
+   "citazione": "ha scelto di gestire la Configurazione seguendo le specifiche indicate da ITIL, utilizzando software Open Source ed un CMDB distribuito",
+   "nota": "L'oggetto è definito attorno al prodotto CMDBuild, già in uso; l'esigenza funzionale (CMDB secondo ITIL) è richiamata in modo generico (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "la continuità del servizio nei confronti delle Funzioni Organizzative sopra indicate,",
-   "nota": "Il documento usa la continuità come motivo dell'affidamento. Non stima i costi di migrazione e formazione per soluzioni alternative (requisito del progetto)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento motiva l'affidamento anche con la continuità del servizio, ma non stima nel testo i costi di migrazione o formazione per soluzioni diverse (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,15 +60,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nel testo non c'è traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia. La ricognizione citata risale al 2010, non è documentata e riguarda prodotti di mercato; la verifica della sezione 5 riguarda gli strumenti Consip e degli aggregatori."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia. La verifica descritta riguarda solo convenzioni Consip e soggetti aggregatori."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "società Tecnoteca S.r.l., che, in qualità di “Maintainer” ufficiale di CMDBuild, risulta",
-   "nota": "Per CMDBuild il documento indica il manutentore, la licenza e gli usi interni. Non riporta le altre PA che lo usano, la vitalità del progetto, le dipendenze né la conformità dichiarata su interoperabilità, sicurezza e accessibilità."
+   "citazione": "in qualità di “Maintainer” ufficiale di CMDBuild, risulta essere l’unico soggetto titolato",
+   "nota": "Per il candidato CMDBuild il documento indica il manutentore e l'uso dal 2010; non riporta interoperabilità, sicurezza, accessibilità, dipendenze né altre PA che lo usano."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il testo non nomina candidati a riuso od open source scartati: le «altre soluzioni analizzate» non sono identificate né classificate per categoria."
+   "nota": "Il documento non scarta nel testo candidati a riuso o open source nominati; le «altre soluzioni analizzate» sono rinviate ai Business Case."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il riuso non è scelto e il documento non riporta una ricerca di soluzioni open source su Developers Italia. La conferma di CMDBuild si fonda sulla scelta del 2010 e su Business Case che non sono stati forniti."
+   "nota": "Il documento sceglie una soluzione open source ma non documenta una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -97,8 +99,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "sotto la licenza Open Source GPL dalla società Tecnoteca S.r.l.",
-   "nota": "Indica che la licenza è GPL ma non ne specifica la versione. Non verifica la compatibilità della licenza con le evoluzioni previste."
+   "citazione": "la scelta è stata quella del prodotto CMDBuild rilasciato sotto la licenza Open Source GPL dalla società Tecnoteca S.r.l.",
+   "nota": "Il documento indica la licenza GPL; non tratta la compatibilità della licenza con l'uso previsto e con le verticalizzazioni sviluppate."
   },
   {
    "id": "D6",
@@ -114,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La soluzione scelta è open source, non proprietaria."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La soluzione scelta è open source, non proprietaria."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E3",
@@ -130,31 +132,31 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La soluzione scelta è open source, non proprietaria."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "(funzionalità e costi – TCO) che giustificano il protrarsi per i prossimi",
-   "nota": "Dichiara che funzionalità e TCO sono vantaggiosi e rinvia ai Business Case. Nel testo non c'è un confronto su formati, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
+   "citazione": "(funzionalità e costi – TCO) che giustificano il protrarsi per i prossimi 18 mesi del relativo impiego",
+   "nota": "Il documento richiama costi e funzionalità e i livelli di servizio «Gold», ma non confronta le soluzioni sui criteri del c. 1-bis nel testo."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’importo a base d’asta è stato definito sulla base di una quotazione informale della",
-   "nota": "Il documento riporta voci di costo separate, la fonte dei prezzi e i costi storici dal 2016. I costi riguardano solo la soluzione scelta, per 18 mesi, senza confronto sullo stesso perimetro."
+   "citazione": "La tariffa giornaliera a base d’asta per la valorizzazione dell’importo dei servizi professionali di supporto specialistico di cui sopra è pari a Euro 445,00",
+   "nota": "Il documento riporta voci di costo separate, fonte dei prezzi (quotazione informale, tariffe storiche) e i costi degli anni precedenti; il TCO sul ciclo di vita e il confronto sono rinviati ai Business Case."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Nessun costo di uscita indicato. Non è bloccante, perché la scelta non è proprietaria."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "intendendo perseguire la riduzione dei vincoli connessi alla scelta di tecnologie proprietarie",
+   "nota": "Il rischio di lock-in è citato in relazione al proprietario; non è stimato un costo di uscita (non essenziale per la scelta open source)."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2022, anteriore all'1/8/2024; inoltre non si acquista un servizio cloud."
+   "nota": "Documento del 2022, anteriore all'1/8/2024; nessun servizio cloud."
   },
   {
    "id": "G1",
@@ -175,27 +177,44 @@
   {
    "id": "G3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "completamente Open Source per la gestione del patrimonio e del Facility",
-   "nota": "I servizi professionali sviluppano nuove funzionalità. Il documento dichiara l'intento open source ma non indica la titolarità del codice, il rilascio con licenza aperta né publiccode.yml (requisito del progetto)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "I servizi professionali sviluppano nuove funzionalità e verticalizzazioni, ma il documento non indica titolarità del codice, rilascio con licenza aperta o publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Pertanto, nelle more della definizione del progetto Open Maint, al fine di garantire",
-   "nota": "Fissa una durata di 18 mesi legata al progetto Open Maint. Non indica quando o a quali condizioni rifare la valutazione (requisito del progetto)."
+   "citazione": "nelle more della definizione del progetto Open Maint, al fine di garantire la continuità del servizio",
+   "nota": "Il documento lega l'affidamento a 18 mesi e alla definizione del progetto Open Maint, senza indicare quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "C2",
   "D1"
  ],
- "indice_qualita": 0.36,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "indice_qualita": 0.31,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
   "I2",
   "I4",
@@ -206,33 +225,54 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
+  "esito_vicino_alla_soglia",
+  "data_incerta",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è un provvedimento del CSI Piemonte del 24/2/2022. Affida direttamente per 18 mesi la manutenzione e il supporto del software open source CMDBuild, con le motivazioni nell'Allegato 1. Descrive gli usi, i costi e la storia della scelta, fatta nel 2010. Non documenta ricerche su Developers Italia per il riuso e per l'open source (C2, D1, requisiti di legge) né un confronto con alternative nominate. Il confronto viene attribuito a Business Case allegati, che non sono stati forniti.",
+ "sintesi": "Il documento è il provvedimento del 24/02/2022 con le motivazioni (Allegato 1) per l'affidamento diretto, per 18 mesi, della manutenzione e del supporto specialistico su CMDBuild, software open source GPL già in uso dal 2010. Il documento descrive esigenze e usi, costi e licenza. Non documenta ricerche su Developers Italia per riuso od open source. Rinvia il confronto con altre soluzioni e il TCO ai Business Case (Allegati A-C), non presenti nel testo.",
  "miglioramenti": [
   "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2).",
-  "Documentare la ricerca di soluzioni open source su Developers Italia e confrontarle con CMDBuild (D1, A3).",
-  "Riportare nel testo o allegare i Business Case A, B e C con le soluzioni analizzate e i criteri del c. 1-bis (F1).",
-  "Stimare il costo di uscita e di migrazione dei dati da CMDBuild (F3).",
-  "Prevedere titolarità del codice sviluppato, rilascio con licenza aperta e publiccode.yml (G3)."
+  "Documentare la ricerca di soluzioni open source alternative su Developers Italia con lo stesso dettaglio (D1).",
+  "Riportare nel testo, o pubblicare insieme, i Business Case con le soluzioni confrontate e il TCO di ciascuna (A3, F2).",
+  "Indicare titolarità del codice delle verticalizzazioni sviluppate e il loro rilascio con licenza aperta e publiccode.yml (G3).",
+  "Stimare i costi di migrazione e formazione verso soluzioni diverse, se la continuità pesa sulla scelta (B5)."
  ],
  "_meta": {
   "sha256": "03c05814dacfa6c35033e32e1e5d621f95307b0230f8e083d87efb24160fc429",
   "url": "https://trasparenza.csi.it/media/4501/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:58:13+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:12:21+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.30364080000000004
+  "costo_usd": 0.28751040000000005
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.36,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_in_altro_atto",
+  "essenziali_mancanti": [
    "C2",
    "D1"
-  ]
+  ],
+  "indice_qualita": 0.31,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
  "_controlli": []
 }

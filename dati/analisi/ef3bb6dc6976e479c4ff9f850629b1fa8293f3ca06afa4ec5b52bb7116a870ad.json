@@ -1,32 +1,34 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
-   "citazione": "DETERMINA A CONTRARRE PER L'ACQUISIZIONE, AI SENSI DELL'ART. 36, COMMA 2, LETTERA B) DEL D.LGS. N. 50/2016, DI LICENZE SOFTWARE COMMVAULT E AGGIORNAMENTI, IN ATTUAZIONE DELLA DELIBERA DELLA G.R. N. 70/2016 E S.M. C.I.G. 6708917572",
-   "nota": "Il documento indica ente, oggetto, CIG, numero e data dell'atto, struttura proponente, RUP e responsabile della fase di scelta del contraente per ruolo."
+   "qualita": 2,
+   "citazione": "DETERMINAZIONE n° 14017 del 06/09/2016",
+   "nota": "Il documento indica amministrazione, oggetto, CIG, data e ruolo del firmatario. Non indica chi ha redatto la valutazione richiamata (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "effettuata una valutazione comparativa di tipo tecnico ed economico delle diverse soluzioni disponibili sul mercato, in base a quanto evidenziato in tale nota",
-   "nota": "Il documento dichiara di aver svolto una valutazione e riporta motivi del caso (uso di Commvault dal 2014, estensione progressiva), ma non nomina né confronta alternative."
+   "citazione": "effettuata una valutazione comparativa di tipo tecnico ed economico delle diverse soluzioni disponibili sul mercato",
+   "nota": "Il documento dichiara una valutazione comparativa e riporta l'esperienza d'uso di Commvault dal 2014, ma non nomina né confronta alternative."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si provvederà agli adempimenti di cui al D. Lgs. 14 marzo 2013, n. 33 e s.m.",
-   "nota": "Il documento prevede gli adempimenti di trasparenza in modo generico, senza indicare dove sarà pubblicata la valutazione (requisito del progetto)."
+   "citazione": "si provvederà agli adempimenti di cui al D. Lgs. 14 marzo 2013, n. 33",
+   "nota": "Prevede gli adempimenti di trasparenza in modo generico, senza indicare la sezione di pubblicazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,15 +36,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato solo sulle Linee guida AgID del 2019, successive all'atto del 2016."
+   "nota": "Requisito fondato sulle LG AgID 2019, successive al documento del 2016."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "1 - acquisire nuove licenze del software Commvault;",
-   "nota": "Il fabbisogno è espresso con il nome del prodotto; il documento non descrive le funzioni di backup richieste in termini indipendenti dal marchio (requisito del progetto)."
+   "citazione": "",
+   "nota": "L'esigenza è formulata come acquisto di licenze di un prodotto indicato per marchio («acquisire nuove licenze del software Commvault»), senza requisiti funzionali (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La continuità con il software già in uso dal 2014 è il motivo principale; il documento non stima costi di migrazione o formazione per soluzioni diverse (requisito del progetto)."
+   "nota": "La motivazione si fonda sull'uso del prodotto dal 2014 e sulla sua estensione; non è stimato il costo di migrazione o formazione per altre soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulle Linee guida AgID del 2019 e sul catalogo Developers Italia, successivi all'atto del 2016. Il documento comunque non riporta ricerche di soluzioni a riuso."
+   "nota": "La ricerca sul catalogo Developers Italia è prevista dalle LG 2019, successive al documento."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso o open source è indicato; fonte successiva alla data dell'atto."
+   "nota": "Nessun candidato a riuso od open source; requisito fondato sulle LG 2019."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta esplicitamente candidati o categorie di riuso od open source: non li menziona."
+   "nota": "Il documento non scarta esplicitamente alcun candidato o categoria."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulla LG Fase 2.4 (2019), successiva all'atto. Il documento non riporta ricerche di soluzioni open source."
+   "nota": "Requisito fondato sulle LG 2019 (Fase 2.4), successive al documento."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato su fonti successive all'atto del 2016."
+   "nota": "Requisito fondato su fonti successive al documento."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source indicato."
+   "nota": "Nessun candidato open source."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "avendone verificato robustezza, scalabilità, efficacia ed efficienza nella gestione del ciclo di vita del salvataggio dei dati",
-   "nota": "La scelta del proprietario è motivata con l'esperienza d'uso del prodotto già adottato (continuità); il documento non spiega perché soluzioni a riuso od open source non soddisfino le esigenze."
+   "nota": "La scelta proprietaria è motivata con le qualità del prodotto già in uso; non si dice perché soluzioni a riuso o software libero non soddisfano le esigenze (art. 68 c. 1-ter)."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato solo sulle Linee guida AgID del 2019, successive all'atto."
+   "nota": "Requisito fondato sulle LG 2019, successive al documento."
   },
   {
    "id": "E3",
@@ -130,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulla LG Fase 3.1 (2019), successiva all'atto. Il documento non tratta interoperabilità, sicurezza, accessibilità o esportazione dei dati."
+   "nota": "Requisiti di ammissione introdotti dalle LG 2019, successive al documento."
   },
   {
    "id": "F1",
@@ -138,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni sui criteri dell'art. 68 c. 1-bis (costo complessivo, formati aperti, interoperabilità, sicurezza, livelli di servizio)."
+   "nota": "Non c'è confronto fra soluzioni secondo i criteri del c. 1-bis; le caratteristiche sono riferite solo al prodotto scelto."
   },
   {
    "id": "F2",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
-   "citazione": "",
-   "nota": "Requisito fondato sulle Linee guida AgID del 2019. Il documento riporta solo il costo della soluzione scelta (84.000 € IVA esclusa su 2016-2017)."
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "per l'anno 2016 Euro 54.000,00, oltre a Euro 11.880,00 per",
+   "nota": "Sono indicati i costi di licenze e aggiornamento 2017 solo per il prodotto scelto, senza ciclo di vita né confronto."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulla LG § 2.3.2 (2019), successiva all'atto. Il documento non indica costi di uscita."
+   "nota": "Requisito fondato sulle LG 2019 (§ 2.3.2), successive al documento."
   },
   {
    "id": "F6",
@@ -170,15 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non essendoci un confronto documentato, la decisione non discende da un confronto (requisito del progetto)."
-  },
-  {
-   "id": "G3",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
-   "citazione": "",
-   "nota": "Acquisto di licenze, nessuno sviluppo o modifica di software."
+   "nota": "La decisione non discende da un confronto documentato (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,51 +180,90 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la scadenza del contratto (31/12/2017) ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la scadenza del contratto ma non quando rifare la valutazione (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sviluppa né si modifica software."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "B4"
  ],
- "indice_qualita": 0.22,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "indice_qualita": 0.2,
+ "fasi": {
+  "esigenze": {
+   "presente": null,
+   "sforzo": "non_applicabile"
+  },
+  "riuso_open_source": {
+   "presente": null,
+   "sforzo": "non_applicabile"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "basso",
  "segnali": [
   "I1",
-  "I2",
   "I4",
   "I5"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante",
-  "tipo_documento_incerto"
+  "tipo_documento_incerto",
+  "allegato_mancante"
  ],
- "sintesi": "Il documento è una determina a contrarre del 2016 per licenze e aggiornamento Commvault (84.000 € IVA esclusa) tramite RdO sul MePA. Dichiara una valutazione comparativa basata su una nota del Servizio ICT, non allegata, e la motiva con l'uso del prodotto dal 2014. Non nomina alternative, non riporta ricerche di riuso od open source né criteri di confronto. L'esito non conforme dipende dal solo bloccante B4, requisito del progetto; A3 ed E1 hanno qualità 1.",
+ "sintesi": "Determina a contrarre del 2016 per nuove licenze Commvault e aggiornamento 2017 (84.000 € IVA esclusa), prodotto proprietario. Le fasi su esigenze e riuso/open source non sono giudicate perché fondate sulle LG 2019. Il documento dichiara una valutazione comparativa basata sulla nota del Servizio ICT NP/2016/15365, ma riporta solo l'esperienza d'uso del prodotto dal 2014. Non nomina alternative, non confronta costi e indica l'esigenza per marchio. Il merito basso dipende anche da requisiti del progetto.",
  "miglioramenti": [
-  "Descrivere il fabbisogno di backup in termini funzionali e misurabili, senza indicare il marchio (B4)",
-  "Nominare le soluzioni alternative considerate, incluse quelle a riuso e open source, e confrontarle (A3)",
-  "Motivare la scelta del proprietario con i requisiti indispensabili non coperti dalle alternative nominate, oltre alla continuità d'uso (E1)",
-  "Confrontare le soluzioni su costo complessivo, formati aperti, interoperabilità, sicurezza e livelli di servizio (F1)",
-  "Stimare i costi di migrazione e formazione per tutte le soluzioni quando si invoca la continuità (B5)"
+  "Descrivere le esigenze di backup in termini funzionali e misurabili, senza indicare il prodotto (B4)",
+  "Nominare le soluzioni a riuso e open source considerate e motivare per ciascuna perché non soddisfa le esigenze (E1)",
+  "Confrontare le soluzioni con i criteri dell'art. 68 c. 1-bis (F1)",
+  "Stimare il costo complessivo per tutte le soluzioni, compreso il costo di migrazione rispetto alla continuità con l'esistente (F2, B5)",
+  "Indicare quando rifare la valutazione, per esempio alla scadenza del 31/12/2017 (G5)"
  ],
  "_meta": {
   "sha256": "ef3bb6dc6976e479c4ff9f850629b1fa8293f3ca06afa4ec5b52bb7116a870ad",
   "url": "https://trasparenza.regione.emilia-romagna.it/bandi-di-gara-e-contratti/delibere-e-determine-a-contrarre/determina-14017_2016/@@download/file",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:44:01+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:56:50+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2621728
+  "costo_usd": 0.28654240000000003
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.22,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "B4"
-  ]
+  ],
+  "indice_qualita": 0.2,
+  "fasi": {
+   "esigenze": {
+    "presente": null,
+    "sforzo": "non_applicabile"
+   },
+   "riuso_open_source": {
+    "presente": null,
+    "sforzo": "non_applicabile"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

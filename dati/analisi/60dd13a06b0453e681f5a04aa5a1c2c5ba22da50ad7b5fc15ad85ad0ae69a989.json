@@ -1,8 +1,10 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
+ "completezza": "valutazione_in_altro_atto",
+ "atto_richiamato": "Business Case “Manutenzione licenze Veeam” (Allegato 1), allegato alla nota “Motivazioni e Modalità dell’Approvvigionamento” Lotto 3 (Allegato A3) della Funzione Organizzativa “Infrastrutture”, CdA 23 luglio 2021 – pubblicato come OMISSIS",
  "requisiti": [
   {
    "id": "A1",
@@ -10,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "SEDUTA DEL 23 LUGLIO 2021",
-   "nota": "Il documento indica ente, organo, data, oggetto, importo, CUI e funzioni che firmano e vistano. Non riporta il CIG."
+   "nota": "Sono indicati ente, oggetto, data della seduta, CUI, RUP e uffici firmatari; il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "di change, senza però introdurre benefici per il contesto in cui verrebbero utilizzati",
-   "nota": "Il testo riporta solo l'esito sintetico di un'analisi comparativa, senza nominare né confrontare alternative. Il confronto è rinviato al Business Case (Allegato 1), che è omesso."
+   "citazione": "Complessivamente dall’indagine risulta che le alternative ad oggi presenti sul […] maggiori oneri in termini di investimenti e di costi",
+   "nota": "Il documento riporta l'esito di un'analisi comparativa, ma le alternative non sono nominate nel testo: il confronto è rinviato al Business Case omesso."
   },
   {
    "id": "A5",
@@ -26,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,23 +36,23 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "rilevanti è quello delle soluzioni di backup e restore per tutti i sistemi virtuali e",
-   "nota": "Il documento descrive il contesto (backup di macchine virtuali VMware, cloud Nivola), il numero di licenze, la durata e l'importo. Non distingue fra requisiti indispensabili e non indispensabili."
+   "nota": "Sono descritti fabbisogno (backup dei sistemi virtuali, 248 licenze, 36 mesi), contesto e budget; non c'è la distinzione fra requisiti indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "aggiornamenti (anche di sicurezza) che sono garantiti solo dalla piattaforma",
-   "nota": "L'esigenza è la manutenzione delle licenze Veeam. Il motivo per cui solo quel prodotto la soddisfa è indicato in termini generici (requisito del progetto)."
+   "citazione": "licenze “Veeam Availability Suite Enterprise Plus”, attualmente installate presso il",
+   "nota": "L'oggetto è definito dal prodotto; le esigenze funzionali (backup di VM, reportistica sui consumi cloud) sono indicate in modo generico. Requisito del progetto."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "emerso nel Business Case allegato rispetto al perdurare della convenienza della",
-   "nota": "Il documento invoca la convenienza della soluzione in uso e i costi di cambio, ma nel testo non ne dà la stima per le alternative (requisito del progetto)."
+   "citazione": "mercato comportano comunque maggiori oneri in termini di investimenti e di costi",
+   "nota": "La continuità («soluzione AS IS») e i costi di cambio sono invocati senza stima nel testo (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,23 +60,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso su Developers Italia. La verifica sui cataloghi riguarda solo gli strumenti di acquisto Consip, SCR Piemonte e Città Metropolitana."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso su Developers Italia; la verifica riportata riguarda solo i cataloghi Consip e dei soggetti aggregatori."
   },
   {
    "id": "C3",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
-   "citazione": "",
-   "nota": "Nel testo non compare alcun candidato a riuso od open source valutato come alternativa."
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Software Bacula (software free open-source) implementato per tutti i server",
+   "nota": "Bacula è citato come in uso negli ambienti di test, con la sola annotazione «senza supporto»; mancano i parametri di valutazione delle LG."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Complessivamente dall’indagine risulta che le alternative ad oggi presenti sul",
-   "nota": "Le alternative di mercato sono scartate in blocco senza essere nominate e senza indicare il requisito non coperto (requisito del progetto)."
+   "citazione": "aggiornamenti (anche di sicurezza) che sono garantiti solo dalla piattaforma",
+   "nota": "L'esclusione delle alternative per la produzione è motivata in modo generico (supporto e aggiornamenti), senza indicare per ciascuna il requisito non coperto (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia. Bacula è citato solo come software già in uso negli ambienti di test."
+   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,15 +92,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (manutenzione di licenze in uso senza cambio di prodotto)."
+   "nota": "Percorso semplificato (rinnovo della manutenzione senza cambio di prodotto)."
   },
   {
    "id": "D4",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Non ci sono candidati open source valutati."
+   "nota": "Per Bacula non è indicata la verifica della licenza e della compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
@@ -113,8 +115,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "presenta, quale ulteriore punto di forza, una strutturata reportistica sui",
-   "nota": "I motivi della scelta (supporto, aggiornamenti, reportistica, costi di cambio) non sono collegati a candidati a riuso od open source nominati."
+   "citazione": "la soluzione Veeam, oltre a presentare tuttora elementi di convenienza tecnico",
+   "nota": "La motivazione richiama convenienza, supporto e reportistica senza legarli a requisiti indispensabili e a candidati riuso od open source nominati."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene un confronto con lo sviluppo ex novo e non spiega perché lo sviluppo non sarebbe proporzionato."
+   "nota": "Il documento non confronta il proprietario con lo sviluppo ex novo né spiega perché questo non è proporzionato."
   },
   {
    "id": "E3",
@@ -130,31 +132,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non tratta i cinque requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione dei dati). Le dichiarazioni di conformità ISO riguardano l'approvvigionamento, non il prodotto."
+   "nota": "Non sono indicati per Veeam interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto; le sezioni ISO riguardano l'approvvigionamento."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "mercato comportano comunque maggiori oneri in termini di investimenti e di costi",
-   "nota": "Il testo richiama costi e sicurezza degli aggiornamenti. Non tratta formati aperti, interoperabilità, protezione dei dati e livelli di servizio per le alternative."
+   "citazione": "l’opportunità di garantire la sicurezza del supporto e la maggiore frequenza di",
+   "nota": "Sono richiamati costo, sicurezza e supporto, senza un confronto fra soluzioni sui criteri del c. 1-bis nel testo."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "in esito alla quale è stato applicato uno sconto pari al",
-   "nota": "Il documento riporta i costi storici e la base di gara solo per la soluzione in uso. Non contiene un TCO comparato."
+   "citazione": "intercorsa con lo stesso, in esito alla quale è stato applicato uno sconto pari al",
+   "nota": "Sono indicati costi storici 2019-2021 e base d'asta con fonte (negoziazione con il produttore), solo per la soluzione scelta."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "riduzione del lock-in in ambito backup.",
-   "nota": "Il documento cita il lock-in e i costi di change, ma non stima il costo di uscita."
+   "citazione": "riduzione del lock-in in ambito backup",
+   "nota": "Il lock-in è citato, ma il costo di uscita da Veeam non è stimato."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2021, anteriore all'applicazione del Regolamento ACN 2024."
+   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è previsto né lo sviluppo né la modifica di software."
+   "nota": "Non si sviluppa né si modifica software."
   },
   {
    "id": "G5",
@@ -186,20 +188,37 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione, oltre alla scadenza del contratto (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "C2",
   "D1",
   "E3"
  ],
- "indice_qualita": 0.25,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "indice_qualita": 0.24,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
-  "I1",
   "I2",
+  "I3",
   "I4",
   "I5",
   "I9"
@@ -208,34 +227,54 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
+  "tipo_documento_incerto",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è il provvedimento del CdA di CSI-Piemonte del 23/07/2021 con l'Allegato A3. Dispone la manutenzione per 36 mesi di 248 licenze Veeam, per 230.000 €. Descrive il contesto del backup e i costi storici. Riporta l'esito di un'analisi comparativa e rinvia al Business Case (Allegato 1), che è omesso. Nel testo mancano la ricerca su Developers Italia (riuso e open source), i requisiti di ammissione del proprietario e la stima del costo di uscita.",
+ "sintesi": "Il documento è un provvedimento del CdA di CSI Piemonte che indice un appalto SDAPA; il Lotto 3 rinnova la manutenzione di 248 licenze Veeam (proprietario). Le esigenze di backup sono descritte in modo sommario. Non c'è una ricerca di riuso od open source su Developers Italia; Bacula è citato solo come in uso nei test. La scelta rinvia a un Business Case pubblicato come omissis. Mancano i requisiti di ammissione, il make or buy e il costo di uscita.",
  "miglioramenti": [
-  "Pubblicare il Business Case «Manutenzione licenze Veeam» (Allegato 1), o riportarne nel testo le alternative confrontate, i criteri e i risultati (A3, C4).",
-  "Indicare data, parole chiave e risultati, con link, della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1).",
-  "Dichiarare con riscontro i cinque requisiti di ammissione di Veeam, compresa l'esportazione completa dei dati in formato aperto (E3).",
-  "Stimare il costo di uscita e di migrazione e confrontare il TCO con quello delle alternative (F2, F3).",
-  "Indicare la fonte dell'affermazione che supporto e aggiornamenti sono garantiti solo da Veeam e descrivere i requisiti in termini funzionali (B4)."
+  "Pubblicare il Business Case “Manutenzione licenze Veeam” o riportarne nel testo le alternative confrontate e i risultati (A3)",
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Dichiarare per Veeam interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Per Bacula e le altre soluzioni open source indicare il requisito indispensabile non coperto e il costo di adattamento (C4, E1)",
+  "Stimare il costo di uscita da Veeam e quello di cambio per le alternative con lo stesso perimetro (F2, F3)"
  ],
  "_meta": {
   "sha256": "60dd13a06b0453e681f5a04aa5a1c2c5ba22da50ad7b5fc15ad85ad0ae69a989",
   "url": "https://trasparenza.csi.it/media/4788/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:21:56+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:38:21+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.25244880000000003
+  "costo_usd": 0.2782784
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.25,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_in_altro_atto",
+  "essenziali_mancanti": [
    "C2",
    "D1",
    "E3"
-  ]
+  ],
+  "indice_qualita": 0.24,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
  "_controlli": []
 }

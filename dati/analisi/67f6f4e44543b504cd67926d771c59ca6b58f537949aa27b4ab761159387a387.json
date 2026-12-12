@@ -1,40 +1,42 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "EURO 13.188,20 IVA COMPRESA CIG N. ZD636D2F88",
-   "nota": "Il documento indica ente, settore, oggetto, CIG e importo, e il ruolo del dirigente che firma. Il numero e la data dell'atto non coincidono nel testo (1143 del 21/07 e 1139 del 01/08/2022)."
+   "citazione": "OGGETTO: LICENZE SOFTWARE BRICSCAD PRO - DITTA EMICAD DI FOFFANO",
+   "nota": "Sono indicati ente, settore, oggetto, CIG, importo e dirigente firmatario. Il numero dell'atto non è univoco: 1143 nell'intestazione, 1139 nel piè di pagina."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "cad.) e che per i prossimi anni si avrebbe un risparmio di circa Euro 700,00 a licenza",
-   "nota": "L'unico confronto riguarda noleggio e acquisto dello stesso prodotto. La «valutazione comparativa [...] con un altro fornitore» è dichiarata senza indicare né il fornitore né il contenuto della valutazione."
+   "citazione": "Considerato che il software BricsCAD può essere fornito esclusivamente dalla Emicad di Emiliano",
+   "nota": "Il motivo indicato riguarda l'esclusiva del distributore, non l'assenza di software alternativi. La «valutazione comparativa [...] con un altro fornitore» è solo dichiarata e il documento non ne riporta il contenuto."
   },
   {
    "id": "A5",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento richiama in modo generico l'art. 23 del D.Lgs. 33/2013, ma non dice dove è pubblicata la valutazione (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "il rispetto degli adempimenti previsti dalla normativa in materia di trasparenza di cui",
+   "nota": "Il documento richiama in modo generico gli obblighi di trasparenza (art. 23 d.lgs. 33/2013) ma non indica dove è pubblicata la valutazione. Requisito del progetto."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "utilizzato per il disegno tecnico digitale, fondamentale per il",
-   "nota": "Il fabbisogno è indicato in termini generali (disegno tecnico per Viabilità ed Edilizia) e con le quantità. Il documento non elenca requisiti indispensabili e non indispensabili né vincoli tecnici."
+   "citazione": "all’ufficio tecnico in versione a noleggio utilizzato per il disegno tecnico digitale, fondamentale per il",
+   "nota": "Il fabbisogno (disegno tecnico digitale per Viabilità ed Edilizia) e le quantità sono indicati. Mancano i requisiti indispensabili e i vincoli."
   },
   {
    "id": "B4",
@@ -42,7 +44,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'esigenza è espressa con il nome del prodotto (licenze BricsCAD PRO Network) e non con funzioni (requisito del progetto)."
+   "nota": "L'esigenza è formulata fin dall'inizio come acquisto di licenze BricsCAD e non come insieme di funzioni. Requisito del progetto."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento si basa sulla continuità con le licenze già in uso e sulla «continuità del servizio», ma non stima i costi di migrazione o di formazione delle alternative (requisito del progetto)."
+   "nota": "Il documento richiama la continuità del servizio e la sostituzione delle licenze in uso, ma non stima i costi di migrazione o di formazione per altre soluzioni. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -66,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso o open source."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta in modo esplicito soluzioni o categorie a riuso od open source. La frase sull'assenza di alternative riguarda gli operatori economici, ai sensi del codice dei contratti."
+   "nota": "Il documento non scarta né candidati né categorie in modo esplicito."
   },
   {
    "id": "D1",
@@ -90,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si segue il percorso semplificato: importo di 10.810 euro IVA esclusa."
+   "nota": "Percorso semplificato (imponibile 10.810 €)."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source."
+   "nota": "Non c'è alcun candidato open source."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze. L'esclusività del distributore riguarda il canale di acquisto, non la scelta del prodotto."
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze. L'esclusiva del distributore riguarda il prodotto già scelto."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo e non spiega perché questo non sarebbe proporzionato."
+   "nota": "Il documento non confronta acquisto e sviluppo ex novo e non spiega perché lo sviluppo non sia proporzionato."
   },
   {
    "id": "E3",
@@ -130,23 +132,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non tratta nessuno dei 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
+   "nota": "Nessuno dei cinque requisiti di ammissione è indicato, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "anche che il costo attuale annuo per il noleggio del software è di Euro 22.790,00 (Euro 1.080,00",
-   "nota": "Il solo criterio considerato è il costo, e solo per lo stesso prodotto. Formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio non sono trattati."
+   "citazione": "Dato atto che per quanto sopra esposto, il prezzo è ritenuto congruo ed economicamente",
+   "nota": "L'unico criterio considerato è il prezzo, e solo per il prodotto scelto. Gli altri criteri del c. 1-bis non sono indicati."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "rinnovare solo il contratto di manutenzione/aggiornamento annuale, attualmente quotato",
-   "nota": "Il documento riporta i costi di licenza e di manutenzione annua solo per il prodotto scelto, senza un perimetro comune con altre soluzioni."
+   "citazione": "e che per i prossimi anni si avrebbe un risparmio di circa Euro 700,00 a licenza",
+   "nota": "Il documento confronta noleggio e acquisto dello stesso prodotto, con cifre. Non c'è un costo complessivo per soluzioni alternative."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita o di migrazione verso un'altra soluzione."
+   "nota": "Il costo di uscita verso un'altra soluzione non è stimato."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non c'è un servizio cloud e il documento è del 2022."
+   "nota": "Il documento è del 2022, prima dell'applicazione del Regolamento ACN, e non riguarda un servizio cloud."
   },
   {
    "id": "G1",
@@ -170,7 +172,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si segue il percorso semplificato."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -186,10 +188,10 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento prevede rinnovi annuali della manutenzione, ma non dice quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione, pur prevedendo rinnovi annuali della manutenzione. Requisito del progetto."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "B4",
   "C2",
   "D1",
@@ -197,9 +199,27 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.13,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
+ "indice_qualita": 0.16,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
  "segnali": [
   "I1",
   "I2",
@@ -208,41 +228,61 @@
   "I6",
   "I9"
  ],
- "confidenza": "alta",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "data_incerta",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina della Provincia di Cuneo per l'acquisto di licenze BricsCAD e il rinnovo della loro manutenzione (10.810 euro IVA esclusa). Sceglie quindi software proprietario. Riporta il fabbisogno generale e confronta il noleggio con l'acquisto dello stesso prodotto. Dichiara una valutazione comparativa con un altro fornitore senza indicarne il contenuto. Non documenta ricerche di riuso od open source, la motivazione dell'impossibilità, i requisiti di ammissione né il costo di uscita.",
+ "sintesi": "La determina della Provincia di Cuneo affida l'acquisto di licenze BricsCAD (software proprietario) e il rinnovo della manutenzione, per 10.810 € più IVA. Per le esigenze indica il disegno tecnico per Viabilità ed Edilizia, ma le formula attorno al prodotto. Non documenta ricerche di soluzioni a riuso od open source. Per la scelta richiama l'esclusiva del distributore e il risparmio rispetto al noleggio. Dichiara una valutazione comparativa con un altro fornitore senza riportarne il contenuto. Manca il costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Descrivere le esigenze di disegno tecnico come funzioni (formati DWG, interoperabilità, numero di utenti) invece che come prodotto (B4)",
-  "Motivare, con riferimento ai requisiti indispensabili e a soluzioni nominate, perché nessuna alternativa a riuso od open source è adeguata (E1)",
-  "Verificare e riportare i 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita e di migrazione verso un'altra soluzione CAD (F3)"
+  "Indicare data, parole chiave e risultati, con link, della ricerca su Developers Italia di soluzioni a riuso (C2) e open source (D1).",
+  "Descrivere le esigenze come funzioni del disegno tecnico (formati DWG/DXF, funzioni 2D/3D, numero di utenti) senza nominare il prodotto (B4).",
+  "Motivare, per ciascun candidato a riuso od open source, quale requisito indispensabile non è coperto (E1).",
+  "Riportare la verifica dei cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3).",
+  "Stimare il costo di uscita verso un'altra soluzione CAD nel costo complessivo (F3)."
  ],
  "_meta": {
   "sha256": "67f6f4e44543b504cd67926d771c59ca6b58f537949aa27b4ab761159387a387",
   "url": "https://www.provincia.cuneo.it/_allegati/procedure-gara/48690/48690-determinazione-1076241196.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-11T16:30:10+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:34:02+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1853208
+  "costo_usd": 0.20745039999999998
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.13,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
    "B4",
    "C2",
    "D1",
    "E1",
    "E3",
    "F3"
-  ]
+  ],
+  "indice_qualita": 0.16,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso"
  },
  "_controlli": []
 }

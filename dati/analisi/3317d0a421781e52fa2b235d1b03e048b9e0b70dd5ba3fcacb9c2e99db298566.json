@@ -1,24 +1,26 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
+ "completezza": "valutazione_in_altro_atto",
+ "atto_richiamato": "Business Case “Servizio di Contact Center” (Allegato A.1); Avviso Pubblico APIM22_005 (indagine di mercato svolta nel 2022)",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Oggetto della presente richiesta di approvvigionamento è la messa a disposizione",
-   "nota": "Il documento indica ente, oggetto, RdA, CUI, data della seduta del CdA (12/12/2023) e ruolo del RUP. Non indica il CIG."
+   "citazione": "Per l’approvvigionamento in oggetto, il Responsabile Unico del Progetto (RUP)",
+   "nota": "Il documento indica ente, oggetto, RdA, CUI, data della seduta del CdA e ruoli di RUP e funzioni che appongono il visto; non indica il CIG. Requisito del progetto."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Ad oggi l’attuale infrastruttura non garantisce più scalabilità in termini sia",
-   "nota": "Il testo motiva il passaggio al cloud con i limiti della piattaforma on premise. Rinvia al Business Case (Allegato A.1) per l'analisi delle soluzioni, ma nel testo non c'è un confronto fra soluzioni."
+   "citazione": "Case – Servizio di Contact Center” (Allegato A.1), ha avuto come esito la necessità",
+   "nota": "Il documento motiva il passaggio dal sistema on premise al cloud (scalabilità, business continuity) e rinvia all'analisi delle soluzioni nell'Allegato A.1, che non è pubblicato (OMISSIS). Nel testo non c'è un confronto fra soluzioni."
   },
   {
    "id": "A5",
@@ -26,7 +28,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 22 dicembre 2023",
-   "nota": "Il documento riporta la data di pubblicazione, ma non indica la sezione Amministrazione trasparente (requisito del progetto)."
+   "nota": "Il documento riporta la data di pubblicazione ma non dice dove è pubblicato. Requisito del progetto."
   },
   {
    "id": "B1",
@@ -34,15 +36,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "gestione linee telefoniche, autentificazione degli operatori, gruppi,",
-   "nota": "Il documento elenca le funzioni richieste, l'integrazione con il CRM, la Business Continuity, la scadenza del 15/10/2024 e il budget. Non distingue fra requisiti indispensabili e desiderabili."
+   "nota": "Il documento descrive fabbisogno, funzioni richieste, integrazione con il CRM, business continuity, scadenza del 15/10/2024 e budget; non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "configurazioni servizi ad alta complessità, quali, per esempio: gestione",
-   "nota": "Le esigenze sono descritte in termini di funzioni, senza marchi."
+   "citazione": "possibilità di attivare, entro massimo tre mesi dalla richiesta, la modalità",
+   "nota": "Le esigenze sono descritte in termini funzionali, senza indicare prodotti o marchi. Requisito del progetto."
   },
   {
    "id": "B5",
@@ -50,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non usa la continuità con l'esistente come motivo della scelta: la piattaforma attuale viene sostituita."
+   "nota": "Il documento non usa la continuità con l'esistente come motivo: l'obiettivo è sostituire la piattaforma attuale."
   },
   {
    "id": "C2",
@@ -58,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo Developers Italia. Sono documentati un avviso pubblico di mercato (APIM22_005) e la verifica degli strumenti Consip e dei soggetti aggregatori."
+   "nota": "Il documento non indica ricerche di soluzioni a riuso sul catalogo Developers Italia; cita solo un avviso pubblico rivolto al mercato e la verifica delle convenzioni Consip."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non compaiono candidati a riuso od open source."
+   "nota": "Il testo non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -74,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non viene scartato esplicitamente nessun candidato e nessuna categoria a riuso od open source."
+   "nota": "Il testo non scarta esplicitamente candidati o categorie a riuso od open source."
   },
   {
    "id": "D1",
@@ -82,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento non indica ricerche di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo europeo EU OSS Catalogue (requisito del progetto)."
+   "nota": "Il documento non indica ricerche sul catalogo europeo. Requisito del progetto."
   },
   {
    "id": "D4",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non compaiono candidati open source."
+   "nota": "Il testo non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -114,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento sceglie una «soluzione di mercato» in SaaS senza spiegare perché nessuna soluzione a riuso od open source soddisfi le esigenze. La motivazione riguarda solo il passaggio dall'on premise al cloud."
+   "nota": "Il documento motiva la scelta di una soluzione di mercato in cloud con esigenze tecniche, ma non spiega perché soluzioni a riuso od open source non soddisfano le esigenze."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nel documento non c'è un confronto con lo sviluppo ex novo."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -130,23 +132,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "offerto da CSI e la sua integrazione con la soluzione CRM (Customer Relationship",
-   "nota": "Il documento richiede l'integrazione con il CRM e richiama la ISO 27001. Indica che le norme sulla protezione dei dati personali non si applicano. Non tratta l'accessibilità né l'esportazione gratuita dei dati in formato aperto."
+   "nota": "Il documento richiede l'integrazione con il CRM e richiama la ISO 27001; dichiara che l'acquisto non rientra nella disciplina sulla protezione dei dati personali; non tratta accessibilità ed esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "possibilità di attivare, entro massimo tre mesi dalla richiesta, la modalità",
-   "nota": "Nel testo compaiono costo, integrazione e Business Continuity, ma solo per la soluzione da acquistare, senza confronto fra soluzioni."
+   "citazione": "flessibile e una configurazione di Business Continuity, in modo tale che si abbia",
+   "nota": "Il documento considera continuità di servizio, integrazione e costo per la soluzione da acquistare, ma non confronta soluzioni con i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "dell’indagine di mercato svolta nel 2022 (APIM22_005) e tenuto conto delle",
-   "nota": "Il documento riporta i costi a voci separate per 36 mesi e la fonte delle stime, ma solo per la soluzione scelta. Non contiene un TCO sul ciclo di vita né un confronto con altre soluzioni."
+   "citazione": "Gli importi economici sopra riportati sono stati stimati sulla base delle risultanze",
+   "nota": "Il documento riporta voci di costo per 36 mesi della sola soluzione da acquistare, con fonte nell'indagine di mercato 2022; non c'è un TCO comparato sul ciclo di vita."
   },
   {
    "id": "F3",
@@ -154,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica un costo di uscita dalla soluzione SaaS. La migrazione citata riguarda solo il passaggio alla nuova piattaforma."
+   "nota": "Il documento considera la migrazione verso la nuova piattaforma ma non il costo di uscita da questa."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del dicembre 2023, prima dell'1/8/2024."
+   "nota": "Documento del dicembre 2023, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -170,7 +172,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pertanto, alla luce di quanto sopra esposto, vista l’attuale disponibilità, sul canale",
-   "nota": "La decisione richiama l'esito del Business Case, che però non è nel testo. Il documento non dichiara criteri o pesi di confronto (requisito del progetto)."
+   "nota": "La decisione richiama l'esito dell'analisi nell'Allegato A.1, che non è nel testo; non sono indicati criteri o pesi. Requisito del progetto."
   },
   {
    "id": "G3",
@@ -178,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si acquista un servizio SaaS: il documento non prevede sviluppo o modifica di software."
+   "nota": "Il documento riguarda un servizio SaaS, senza sviluppo o modifica di software per l'ente."
   },
   {
    "id": "G5",
@@ -186,18 +188,36 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata di 36 mesi, ma non dice quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata di 36 mesi ma non quando rifare la valutazione. Requisito del progetto."
   }
  ],
- "bloccanti_mancanti": [
+ "essenziali_mancanti": [
   "C2",
   "D1",
   "E1",
   "F3"
  ],
  "indice_qualita": 0.25,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
  "segnali": [
   "I2",
   "I4"
@@ -207,33 +227,53 @@
  "motivi_revisione": [
   "allegato_mancante"
  ],
- "sintesi": "Il documento è la richiesta di approvvigionamento del CSI Piemonte (CdA del 12/12/2023) per una piattaforma di Contact Center in SaaS tramite SDAPA, per 400.000 €. Descrive le esigenze funzionali e i costi della soluzione da acquistare. Rinvia all'analisi comparativa ex art. 68 nel Business Case (Allegato A.1, avviso APIM22_005), che non è pubblicato (OMISSIS). Nel testo mancano le ricerche su Developers Italia, la motivazione dell'esclusione di riuso e open source e il costo di uscita.",
+ "sintesi": "Il documento è la richiesta di approvvigionamento del CSI Piemonte per una piattaforma di Contact Center SaaS di mercato, da acquistare tramite SDAPA (400.000 €). Le esigenze sono descritte in termini funzionali. Non indica ricerche di riuso od open source. Rinvia, per l'analisi comparativa, all'Allegato A.1 «Business Case» e all'avviso APIM22_005, che non sono pubblicati. I costi riguardano solo la soluzione scelta e non comprendono il costo di uscita. Conformità e merito non sono determinabili.",
  "miglioramenti": [
-  "Pubblicare il Business Case (Allegato A.1) con l'analisi comparativa e gli esiti dell'avviso APIM22_005 (A3)",
-  "Indicare data, parole chiave e risultati, con link, della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Motivare per ogni soluzione a riuso od open source esaminata quale requisito indispensabile non copre (E1)",
-  "Stimare il costo di uscita dalla soluzione SaaS e verificare l'esportazione gratuita dei dati in formato aperto (F3, E3)",
-  "Confrontare il TCO delle soluzioni sul ciclo di vita, compreso lo sviluppo ex novo (F2, E2)"
+  "Pubblicare l'Allegato A.1 «Business Case» o riportarne nel testo il confronto fra le soluzioni (A3)",
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Indicare la ricerca di soluzioni open source con data, parole chiave e risultati, e motivare perché non soddisfano le esigenze (D1, E1)",
+  "Stimare il costo di uscita dalla piattaforma SaaS (migrazione dei dati e delle configurazioni) (F3)",
+  "Verificare i 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "3317d0a421781e52fa2b235d1b03e048b9e0b70dd5ba3fcacb9c2e99db298566",
   "url": "https://trasparenza.csi.it/media/6576/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T10:11:48+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T16:27:19+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.21036880000000002
+  "costo_usd": 0.21053840000000001
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.25,
-  "bloccanti_mancanti": [
+  "completezza": "valutazione_in_altro_atto",
+  "essenziali_mancanti": [
    "C2",
    "D1",
    "E1",
    "F3"
-  ]
+  ],
+  "indice_qualita": 0.25,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile"
  },
  "_controlli": []
 }

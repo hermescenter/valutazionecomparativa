@@ -1,15 +1,17 @@
 {
- "versione_requisiti": "0.4",
+ "versione_requisiti": "0.5",
  "tipo_documento": "altro",
  "categoria_scelta": "riuso",
  "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Procedura Telematica per l’affidamento del Servizio di manutenzione",
+   "citazione": "servizi aggiuntivi e SIOPE + -CIG: 99218276A7",
    "nota": "Il documento indica l'ente, l'oggetto e il CIG. Non indica la data né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
   },
   {
@@ -17,8 +19,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "questa amministrazione sceglie di utilizzare il software Open Source Easy Uni.Co. […] distribuito con licenza GPL3 e di proprietà dell’Università degli Studi di Catania",
-   "nota": "Dopo aver citato l'art. 68 c. 1, il documento dichiara la scelta di un software a riuso con licenza, titolare e link. Non confronta alternative e non spiega con fatti del caso perché non ce ne siano."
+   "citazione": "questa amministrazione sceglie di utilizzare il software Open Source Easy Uni.Co. (contabilità CO .FI. […] distribuito con licenza GPL3 e di proprietà dell’Università degli Studi di Catania",
+   "nota": "Dopo aver richiamato l'art. 68 c. 1, il documento indica come scelta un software a riuso di un'altra PA con licenza GPL3. Non confronta questa soluzione con altre."
   },
   {
    "id": "A5",
@@ -33,16 +35,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’importo a base di gara è pari a € 195'000,00 al netto di IVA per tutta la durata del contratto.",
-   "nota": "Il documento descrive in dettaglio funzioni, integrazioni, nuove funzionalità con le scadenze, budget e durata. Non distingue in modo esplicito i requisiti indispensabili da quelli facoltativi."
+   "citazione": "funzionalità al momento non utilizzate dall’Ateneo che rispondono ad obblighi di legge",
+   "nota": "Il documento descrive le funzioni nuove richieste, divise in gruppi con le relative scadenze, le integrazioni, l'importo e la durata. Non distingue in modo esplicito i requisiti indispensabili da quelli facoltativi per il fabbisogno complessivo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il presente Capitolato Tecnico ha per oggetto il servizio di assistenza e manutenzione del software",
-   "nota": "Le esigenze sono descritte come funzioni del prodotto già in uso, che è anche l'oggetto dell'appalto. Mancano esigenze formulate prima e indipendentemente dal prodotto (requisito del progetto)."
+   "citazione": "Sistema di controllo e gestione di crediti e debiti, precedentemente rilevati in sede di",
+   "nota": "L'oggetto è la manutenzione di un prodotto nominato. Le nuove funzioni sono descritte in termini funzionali. Il documento non motiva in termini funzionali la scelta di mantenere il prodotto (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,15 +52,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità come motivo della scelta."
+   "nota": "Il documento non invoca la continuità come motivo."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Le specifiche tecniche di dettaglio del software sono consultabili sul sito https://developers.italia.it/it/software/uni_ct-unict-easy-easy-uni_co_.html.",
-   "nota": "Il documento rinvia alla scheda del software scelto nel catalogo Developers Italia. Non riporta la data della ricerca, le parole chiave né altri risultati."
+   "citazione": "https://developers.italia.it/it/software/uni_ct-unict-easy-easy-uni_co_.html",
+   "nota": "Il documento rimanda alla scheda del software scelto nel catalogo Developers Italia. Non documenta una ricerca di altre soluzioni a riuso (data, parole chiave, risultati)."
   },
   {
    "id": "C3",
@@ -66,7 +68,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Il software Easy si basa sulla libreria Microsoft .NET Framework 4.5.2 ed è realizzato in Visual C#.",
-   "nota": "Il documento descrive licenza, titolare, architettura, dipendenze, funzioni, integrazioni e sicurezza. Non indica l'accessibilità, le altre PA che lo usano né la vitalità del progetto."
+   "nota": "Il documento descrive del candidato le funzioni, le dipendenze tecniche, le integrazioni, la sicurezza, la licenza e il titolare. Non tratta l'accessibilità, la vitalità del progetto né le altre PA che lo usano."
   },
   {
    "id": "C4",
@@ -98,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso: il requisito non si applica (la licenza GPL3 è comunque indicata)."
+   "nota": "La scelta è il riuso: per questa scelta i requisiti D non si applicano."
   },
   {
    "id": "D6",
@@ -106,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze e la scelta è il riuso."
+   "nota": "La scelta è il riuso e il documento non invoca le competenze."
   },
   {
    "id": "E1",
@@ -114,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie un software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E2",
@@ -122,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie un software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E3",
@@ -130,31 +132,31 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie un software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il servizio di Help Desk dovrà essere disponibile dalle ore 09.00 alle ore 17.00 dal Lunedì al",
-   "nota": "Il documento fissa livelli di servizio, requisiti di sicurezza ed estrazione dei dati per la soluzione scelta. Non la confronta con altre soluzioni secondo i criteri del c. 1-bis."
+   "citazione": "Tale processo assicura la conformità alle misure minime di sicurezza previste dal D. Lgs.",
+   "nota": "Il documento tratta la sicurezza, le integrazioni e gli orari dell'assistenza della sola soluzione scelta. Non applica i criteri del c. 1-bis per confrontare soluzioni diverse."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Per i servizi a canone è previsto un corrispettivo complessivo dell’importo massimo di €",
-   "nota": "Il documento riporta solo il canone triennale a base di gara. Non stima il costo sul ciclo di vita, non separa le voci e non indica la fonte dei prezzi."
+   "citazione": "L’importo a base di gara è pari a € 195'000,00 al netto di IVA per tutta la durata del contratto.",
+   "nota": "Il documento indica solo l'importo a base di gara. Non dà voci di costo sul ciclo di vita né la fonte dei prezzi. Non usa il TCO per decidere fra cloud e installazione propria."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non stima il costo di uscita. Prevede l'accesso al codice sorgente e la mappatura del database, ma senza una stima del costo. Non è bloccante, perché la scelta è il riuso."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "richiesta dell’Ateneo dovrà inoltre essere disponibile una mappatura completa delle tabelle,",
+   "nota": "Il documento prevede il rilascio del codice e la mappatura del database, due misure che riducono la dipendenza dal fornitore. Non stima il costo di uscita (per il riuso il requisito non è essenziale)."
   },
   {
    "id": "F6",
@@ -162,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2023, prima dell'1/8/2024."
+   "nota": "Il documento è anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -170,15 +172,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato."
+   "nota": "Il percorso è semplificato."
   },
   {
    "id": "G3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "In qualunque caso dovrà essere rilasciato sotto licenza GPL3 (o successive",
-   "nota": "Il documento chiede che il codice modificato sia rilasciato con licenza GPL3 e che il repository GitHub sia allineato. Non cita la titolarità del codice, il file publiccode.yml né gli allegati delle LG."
+   "citazione": "all’applicativo. In qualunque caso dovrà essere rilasciato sotto licenza GPL3 (o successive",
+   "nota": "Il documento prevede il rilascio in GPL3 del codice modificato e l'allineamento del repository GitHub. Non cita publiccode.yml, la titolarità del codice né gli allegati delle LG (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,13 +188,28 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata del contratto (tre anni), ma non dice quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento non dice quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [],
- "indice_qualita": 0.33,
- "esito": "parzialmente_conforme",
- "motivo_non_valutabile": null,
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.36,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "alto",
  "segnali": [
   "I2",
   "I4"
@@ -204,28 +221,45 @@
   "esito_vicino_alla_soglia",
   "data_incerta"
  ],
- "sintesi": "Il documento è il capitolato tecnico per la manutenzione triennale (195.000 € IVA esclusa) di Easy Uni.Co, software a riuso dell'Università di Catania con licenza GPL3 e presente su Developers Italia. Descrive in dettaglio funzioni, integrazioni e architettura, e chiede di rilasciare il codice modificato in GPL3. Non documenta la ricerca nel catalogo, non confronta alternative, non presenta un TCO con il costo di uscita e non dice quando rifare la valutazione.",
+ "sintesi": "Il documento è il capitolato tecnico per la manutenzione di Easy Uni.Co, software a riuso dell'Università di Catania con licenza GPL3, già in uso. Le esigenze sono descritte in gruppi di funzioni con scadenze. Per il riuso, rimanda alla scheda del software su Developers Italia e ne descrive architettura e integrazioni. Non documenta una ricerca di alternative. Per la scelta, i costi si limitano alla base d'asta, senza confronto né costo di uscita. Prevede il rilascio del codice in GPL3.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati, con link, della ricerca su Developers Italia fatta prima della scelta (C2)",
-  "Motivare la scelta con un confronto, anche sintetico, con le alternative o con i fatti che le escludono (A3)",
-  "Stimare il costo complessivo sul ciclo di vita, a voci separate e con le fonti, compreso il costo di uscita (F2, F3)",
-  "Esprimere le esigenze come requisiti funzionali indispensabili e non, distinti dal prodotto in uso (B4)",
-  "Indicare la data, il ruolo di chi redige e approva, il luogo di pubblicazione e la scadenza per rifare la valutazione (A1, A5, G5)"
+  "Documentare la ricerca su Developers Italia: data, parole chiave e altre soluzioni trovate, con i link (C2).",
+  "Motivare la scelta confrontando Easy Uni.Co con le alternative, oppure spiegare con i fatti del caso perché non ce ne sono (A3).",
+  "Stimare il costo complessivo sulla durata, con voci separate e il costo di uscita, e usarlo per decidere fra cloud e installazione propria (F2, F3).",
+  "Indicare data, ruolo del redattore e luogo di pubblicazione del documento (A1, A5).",
+  "Indicare quando rifare la valutazione, per esempio alla scadenza triennale (G5)."
  ],
  "_meta": {
   "sha256": "bc6852991342e62d705e556fcc65439643ad46928c77acccc7758cf3900cc72d",
   "url": "https://www.unicas.it/media/dl2lglzy/capitolatospecialetecnico.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.4 (11/12/2026)",
-  "impronta_skill": "fdff5bba7d6a",
-  "analizzato_il": "2026-12-12T09:39:00+01:00",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-12T15:51:23+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2907448
+  "costo_usd": 0.33223440000000004
  },
  "_calcolato": {
-  "esito": "parzialmente_conforme",
-  "indice_qualita": 0.33,
-  "bloccanti_mancanti": []
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.36,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "alto"
  },
  "_controlli": []
 }
