@@ -2,21 +2,21 @@
  "data": "2026-12-12",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "48ec422926cfe9d4"
+  "vc": "1b9964e97f72220e"
  },
  "voci": [
   {
-   "id": "2026-12-12-vc-1",
+   "id": "2026-12-12-vc-2",
    "contesto": "vc",
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Completata la rianalisi delle 114 schede con requisiti e skill 0.4",
-    "en": "Re-analysis of the 114 records with requirements and skill 0.4 completed"
+    "it": "Rianalisi delle 114 schede con requisiti e skill 0.4",
+    "en": "Re-analysis of the 114 records with requirements and skills 0.4"
    },
    "sintesi": {
-    "it": "Le 114 schede della base dati sono state rianalizzate con la versione 0.4 dei requisiti e della skill: 24 risultano parzialmente conformi, 47 non conformi, 43 non valutabili e nessuna conforme (con la 0.3 erano 25, 47, 42 e 0). 32 schede cambiano esito; le sintesi sono redatte in modo più sobrio e non trattano più il tema della sovranità digitale.",
-    "en": "The 114 records in the database were re-analysed with version 0.4 of the requirements and skill: 24 are partially compliant, 47 non-compliant, 43 not assessable and none compliant (with 0.3 they were 25, 47, 42 and 0). 32 records change outcome; summaries are written more soberly and no longer address digital sovereignty."
+    "it": "Con la versione 0.4 dei requisiti e degli skill le 114 schede risultano 24 parzialmente conformi, 47 non conformi, 43 non valutabili e 0 conformi (con la 0.3 erano 25/47/42/0); 32 schede cambiano esito. Le sintesi sono state rese più sobrie e non trattano più il tema della sovranità digitale.",
+    "en": "With version 0.4 of the requirements and skills, the 114 records come out as 24 partially compliant, 47 non-compliant, 43 not assessable and 0 compliant (with 0.3 they were 25/47/42/0); 32 records change outcome. Summaries have been made more sober and no longer address digital sovereignty."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@dda8cb5d78"
@@ -24,22 +24,22 @@
    "n_commit": 1,
    "issue": [],
    "link": [
-    "https://valutazionecomparativa.it/base-dati.html",
-    "https://valutazionecomparativa.it/cruscotto.html"
+    "https://valutazionecomparativa.it/cruscotto.html",
+    "https://valutazionecomparativa.it/requisiti.html"
    ]
   },
   {
-   "id": "2026-12-12-vc-2",
+   "id": "2026-12-12-vc-3",
    "contesto": "vc",
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Requisiti e skill 0.5: tre giudizi separati al posto dell'esito unico",
-    "en": "Requirements and skill 0.5: three separate assessments instead of a single outcome"
+    "it": "Requisiti e skill 0.5: completezza, conformità formale per fasi e merito separati",
+    "en": "Requirements and skills 0.5: completeness, formal compliance by phase and merit kept separate"
    },
    "sintesi": {
-    "it": "Con la versione 0.5 ogni documento riceve tre risposte distinte: completezza (la valutazione è nel documento o in un altro atto, con gli estremi), conformità formale (presenza delle tre fasi delle Linee guida AgID, anche sommarie, con lo sforzo di ciascuna: assente, sommario, descritto, documentato) e merito (alto, medio o basso sulla preferenza effettiva per riuso e open source). Il requisito «bloccante» diventa «essenziale»; programma, test, cruscotto e pagine sono allineati, mentre la rianalisi dei 114 documenti è in corso e i numeri potranno cambiare.",
-    "en": "With version 0.5 each document receives three distinct answers: completeness (the assessment is in the document or in another act, with its references), formal compliance (presence of the three phases of the AgID Guidelines, even if summary, with the effort of each: absent, summary, described, documented) and merit (high, medium or low on the actual preference for reuse and open source). The \"blocking\" requirement becomes \"essential\"; program, tests, dashboard and pages are aligned, while the re-analysis of the 114 documents is in progress and the figures may change."
+    "it": "Al posto di un esito unico, ogni documento riceve tre risposte distinte: completezza (la valutazione è nel documento o in un altro atto, di cui si indicano gli estremi); conformità formale, se sono presenti le tre fasi delle Linee guida AgID anche in forma sommaria, con il livello di sforzo di ciascuna (assente, sommario, descritto, documentato); merito alto, medio o basso sulla preferenza effettiva per riuso e open source. I requisiti «bloccanti» diventano «essenziali»; programma, cruscotto e pagine sono stati allineati.",
+    "en": "Instead of a single outcome, each document receives three separate answers: completeness (the assessment is in the document or in another act, whose references are given); formal compliance, if the three phases of the AgID Guidelines are present even in summary form, with the level of effort for each (absent, summary, described, documented); high, medium or low merit on the actual preference for reuse and open source. \"Blocking\" requirements become \"essential\"; the program, dashboard and pages have been aligned."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@c2116a1930"
@@ -48,22 +48,45 @@
    "issue": [],
    "link": [
     "https://valutazionecomparativa.it/requisiti.html",
-    "https://valutazionecomparativa.it/skill.html",
-    "https://valutazionecomparativa.it/cruscotto.html"
+    "https://valutazionecomparativa.it/skill.html"
    ]
   },
   {
-   "id": "2026-12-12-vc-3",
+   "id": "2026-12-12-vc-4",
+   "contesto": "vc",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Analisi delle 114 schede con requisiti e skill 0.5: primi risultati per conformità e merito",
+    "en": "Analysis of the 114 records with requirements and skills 0.5: first results on compliance and merit"
+   },
+   "sintesi": {
+    "it": "Conformità formale: 35 conformi, 34 non conformi e 45 non determinabili, perché la valutazione si trova in un altro atto o il documento non è valutabile. Merito: 7 alto, 21 medio, 41 basso; sono stati annotati 33 atti richiamati e l'esempio nella pagina sugli skill è aggiornato alla 0.5.",
+    "en": "Formal compliance: 35 compliant, 34 non-compliant and 45 not determinable, because the assessment is in another act or the document cannot be assessed. Merit: 7 high, 21 medium, 41 low; 33 referenced acts have been annotated and the example on the skills page has been updated to 0.5."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@0faaa168e2"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/cruscotto.html",
+    "https://valutazionecomparativa.it/base-dati.html",
+    "https://valutazionecomparativa.it/skill.html"
+   ]
+  },
+  {
+   "id": "2026-12-12-vc-1",
    "contesto": "vc",
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "La pagina del registro mostra le voci; aggiornamenti anche nell'Osservatorio",
-    "en": "The log page shows its entries; updates also in the Observatory"
+    "it": "La pagina del Registro attività ora mostra le voci, anche nell'Osservatorio",
+    "en": "The Activity log page now shows its entries, also in the Observatory"
    },
    "sintesi": {
-    "it": "La pagina del registro risultava vuota per un problema nell'ordinamento dei giorni ed è stata corretta. Gli aggiornamenti compaiono ora anche nel registro dell'Osservatorio e sull'account @osservatoriops; è stata inoltre corretta la numerazione di una decisione che duplicava un altro numero.",
-    "en": "The log page appeared empty because of a problem in sorting the days and has been fixed. Updates now also appear in the Observatory's log and on the @osservatoriops account; the numbering of a decision that duplicated another number was also corrected."
+    "it": "La pagina registro.html risultava vuota per un problema nell'ordinamento dei giorni; ora le voci sono visibili. Gli aggiornamenti confluiscono anche nel registro dell'Osservatorio e su @osservatoriops; è stata inoltre corretta la numerazione di una decisione interna (D-31), che doppiava un numero già in uso.",
+    "en": "The registro.html page was empty because of a problem in how days were sorted; entries are now visible. Updates also flow into the Observatory's log and to @osservatoriops; the numbering of an internal decision (D-31), which duplicated a number already in use, was also corrected."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@1daf1e3ae2"
