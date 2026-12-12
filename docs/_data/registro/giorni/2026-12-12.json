@@ -2,7 +2,7 @@
  "data": "2026-12-12",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "3a1426655bb18fce"
+  "vc": "48ec422926cfe9d4"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Completata la rianalisi delle 114 schede con requisiti e skill versione 0.4",
-    "en": "Re-analysis of the 114 records with requirements and skills version 0.4 completed"
+    "it": "Completata la rianalisi delle 114 schede con requisiti e skill 0.4",
+    "en": "Re-analysis of the 114 records with requirements and skill 0.4 completed"
    },
    "sintesi": {
-    "it": "Con la versione 0.4 dei requisiti e delle skill, le 114 schede risultano: 24 parzialmente conformi, 47 non conformi, 43 non valutabili e nessuna conforme (con la 0.3 erano 25, 47, 42 e 0). Per 32 schede l'esito è cambiato. Le sintesi sono ora formulate in modo più sobrio e non fanno più riferimento alla sovranità digitale.",
-    "en": "With version 0.4 of the requirements and skills, the 114 records break down as follows: 24 partially compliant, 47 non-compliant, 43 not assessable and none compliant (with 0.3 the figures were 25, 47, 42 and 0). The outcome changed for 32 records. The summaries are now worded more soberly and no longer refer to digital sovereignty."
+    "it": "Le 114 schede della base dati sono state rianalizzate con la versione 0.4 dei requisiti e della skill: 24 risultano parzialmente conformi, 47 non conformi, 43 non valutabili e nessuna conforme (con la 0.3 erano 25, 47, 42 e 0). 32 schede cambiano esito; le sintesi sono redatte in modo più sobrio e non trattano più il tema della sovranità digitale.",
+    "en": "The 114 records in the database were re-analysed with version 0.4 of the requirements and skill: 24 are partially compliant, 47 non-compliant, 43 not assessable and none compliant (with 0.3 they were 25, 47, 42 and 0). 32 records change outcome; summaries are written more soberly and no longer address digital sovereignty."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@dda8cb5d78"
@@ -24,21 +24,46 @@
    "n_commit": 1,
    "issue": [],
    "link": [
-    "https://valutazionecomparativa.it/"
+    "https://valutazionecomparativa.it/base-dati.html",
+    "https://valutazionecomparativa.it/cruscotto.html"
    ]
   },
   {
    "id": "2026-12-12-vc-2",
    "contesto": "vc",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Requisiti e skill 0.5: tre giudizi separati al posto dell'esito unico",
+    "en": "Requirements and skill 0.5: three separate assessments instead of a single outcome"
+   },
+   "sintesi": {
+    "it": "Con la versione 0.5 ogni documento riceve tre risposte distinte: completezza (la valutazione è nel documento o in un altro atto, con gli estremi), conformità formale (presenza delle tre fasi delle Linee guida AgID, anche sommarie, con lo sforzo di ciascuna: assente, sommario, descritto, documentato) e merito (alto, medio o basso sulla preferenza effettiva per riuso e open source). Il requisito «bloccante» diventa «essenziale»; programma, test, cruscotto e pagine sono allineati, mentre la rianalisi dei 114 documenti è in corso e i numeri potranno cambiare.",
+    "en": "With version 0.5 each document receives three distinct answers: completeness (the assessment is in the document or in another act, with its references), formal compliance (presence of the three phases of the AgID Guidelines, even if summary, with the effort of each: absent, summary, described, documented) and merit (high, medium or low on the actual preference for reuse and open source). The \"blocking\" requirement becomes \"essential\"; program, tests, dashboard and pages are aligned, while the re-analysis of the 114 documents is in progress and the figures may change."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@c2116a1930"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/requisiti.html",
+    "https://valutazionecomparativa.it/skill.html",
+    "https://valutazionecomparativa.it/cruscotto.html"
+   ]
+  },
+  {
+   "id": "2026-12-12-vc-3",
+   "contesto": "vc",
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "La pagina del Registro attività ora mostra le voci, che compaiono anche nell'Osservatorio",
-    "en": "The Activity Log page now shows its entries, which also appear in the Observatory"
+    "it": "La pagina del registro mostra le voci; aggiornamenti anche nell'Osservatorio",
+    "en": "The log page shows its entries; updates also in the Observatory"
    },
    "sintesi": {
-    "it": "La pagina registro.html risultava vuota per un problema nell'ordinamento dei giorni. Ora è corretto e le voci sono visibili. Gli aggiornamenti vengono pubblicati anche nel registro dell'Osservatorio e su @osservatoriops. Inoltre la decisione sulla sovranità digitale è stata rinumerata D-31, perché aveva lo stesso numero (D-29) di quella sulla campagna FOIA.",
-    "en": "The registro.html page was empty because of a problem with how the days were sorted. This is now fixed and the entries are visible. Updates are also published in the Observatory's log and on @osservatoriops. In addition, the decision on digital sovereignty was renumbered D-31, because it had the same number (D-29) as the decision on the FOIA campaign."
+    "it": "La pagina del registro risultava vuota per un problema nell'ordinamento dei giorni ed è stata corretta. Gli aggiornamenti compaiono ora anche nel registro dell'Osservatorio e sull'account @osservatoriops; è stata inoltre corretta la numerazione di una decisione che duplicava un altro numero.",
+    "en": "The log page appeared empty because of a problem in sorting the days and has been fixed. Updates now also appear in the Observatory's log and on the @osservatoriops account; the numbering of a decision that duplicated another number was also corrected."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@1daf1e3ae2"
