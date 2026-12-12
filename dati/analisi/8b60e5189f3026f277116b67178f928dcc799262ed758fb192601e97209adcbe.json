@@ -1,24 +1,24 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_con_valutazione",
- "categoria_scelta": "misto",
+ "categoria_scelta": "proprietario",
  "percorso": "completo",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
-   "citazione": "CUP: C19I23001240006 - PON METRO PLUS - TO1.1.2.1.A SERVIZI",
-   "nota": "Il documento identifica l'ente (CSI Piemonte per la Città di Torino), l'oggetto, il CUP, il CUI, la data della seduta e i ruoli di chi firma (RUP, Funzioni Acquisti e Amministrazione). Il CIG non c'è ancora, perché la gara è in fase di indizione."
+   "qualita": 2,
+   "citazione": "C19I23001240006 - PON METRO PLUS - TO1.1.2.1.A SERVIZI",
+   "nota": "Il documento indica ente, oggetto, CUP, CUI, data della seduta, RUP e funzioni che vistano e firmano. Il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Sono stati quindi analizzati e presentati a COTO i seguenti scenari, rispetto",
-   "nota": "Gli scenari make, riuso e buy sono confrontati con motivazioni legate al caso. Le soluzioni concrete, cioè le quattro risposte all'indagine e la soluzione a riuso, non sono però nominate."
+   "citazione": "Make: escluso per tempi e costi (diseconomico);",
+   "nota": "Il documento confronta tre scenari (make, riuso da Developers Italia, buy) e richiama quattro soluzioni ricevute con l'indagine di mercato. Le soluzioni non sono nominate e il confronto è riportato in sintesi."
   },
   {
    "id": "A5",
@@ -26,7 +26,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 30 maggio 2024",
-   "nota": "Il documento indica la data di pubblicazione ma non il luogo. Per migliorare: indicare la sezione Amministrazione trasparente (requisito del progetto)."
+   "nota": "Il documento riporta la data di pubblicazione ma non dice dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,7 +34,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "per la sostituzione, entro la fine del 2025, dei diversi sistemi (lettera prot. 2641 del",
-   "nota": "Il documento descrive bene il contesto: applicativi obsoleti, più di 1.800 utenti, vincolo di tempo, vincolo Cloud Nivola e budget. I requisiti obbligatori, necessari e premiali però non sono elencati: sono rinviati ai documenti di gara."
+   "nota": "Il documento descrive il contesto, i sistemi da sostituire, l'obiettivo, i tempi e il budget, e cita requisiti obbligatori, necessari e premiali. L'elenco dei requisiti non è nel documento."
   },
   {
    "id": "B4",
@@ -42,7 +42,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "raccolta dei requisiti funzionali e non funzionali di una possibile nuova Piattaforma",
-   "nota": "Le esigenze sono funzionali e non citano un marchio. Il vincolo di installazione su Cloud Nivola riguarda l'infrastruttura, non il prodotto."
+   "nota": "Le esigenze sono espresse in termini funzionali, senza indicare un prodotto. Il vincolo di installazione su Cloud Nivola riguarda l'infrastruttura."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non è usata come motivo della scelta: compare solo per l'affidamento ponte, che è oggetto di un atto separato."
+   "nota": "La continuità con l'esistente non è usata come motivo della scelta."
   },
   {
    "id": "C2",
@@ -58,15 +58,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Adozione di soluzioni a riuso pubblicate sul portale Developers Italia, con",
-   "nota": "Il documento dice di aver consultato Developers Italia, ma non riporta la data, le parole chiave, il nome della soluzione trovata né il link. Per migliorare: documentare la ricerca e i suoi risultati."
+   "nota": "Il documento indica Developers Italia come fonte, ma non riporta data, parole chiave né i risultati con link."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "software dichiarato di prossima pubblicazione. Data l’assenza di alcuni requisiti",
-   "nota": "Il candidato a riuso è descritto solo come «obsoleto» e privo di alcuni requisiti. Mancano la conformità dichiarata e i parametri di qualità delle LG (manutentore, PA che lo usano, vitalità, dipendenze)."
+   "citazione": "soluzione aperta, seppure obsoleta, rispetto a cui va anche segnalato che due",
+   "nota": "Il candidato a riuso non è nominato. Non sono riportati la conformità dichiarata né i parametri di qualità delle LG (manutentore, PA che lo usano, vitalità)."
   },
   {
    "id": "C4",
@@ -74,15 +74,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "necessari da sviluppare e di competenze interne al Consorzio rispetto ad un",
-   "nota": "Lo scarto del riuso è motivato con requisiti mancanti non specificati, con la mancanza di competenze e con un generico «effort». Per migliorare: nominare la soluzione, indicare i requisiti indispensabili non coperti e stimare costi e tempi dell'adattamento (requisito del progetto)."
+   "nota": "Lo scarto del riuso è motivato con requisiti mancanti non specificati, con le competenze interne e con tempi e costi non quantificati. Per migliorare: nominare la soluzione e indicare i requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "soluzione aperta, seppure obsoleta, rispetto a cui va anche segnalato che due",
-   "nota": "Una soluzione aperta è citata, ma manca una ricerca open source documentata (catalogo, data, parole chiave, risultati con link)."
+   "citazione": "Adozione di soluzioni a riuso pubblicate sul portale Developers Italia, con",
+   "nota": "Il documento non descrive una ricerca specifica di software open source nei cataloghi. Riporta la ricerca sul riuso e l'indagine di mercato, senza il dettaglio dei risultati."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo EU OSS non è citato (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo EU OSS (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,23 +98,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per la soluzione aperta e per le proposte basate su di essa non è indicata nessuna verifica della licenza."
+   "nota": "Per la soluzione aperta individuata e per le proposte basate su di essa il documento non indica licenza né compatibilità."
   },
   {
    "id": "D6",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "una soluzione aperta potrà valorizzare la scelta open source conservando",
-   "nota": "Oltre alle competenze interne, il documento considera l'acquisto di servizi professionali e premia in gara le soluzioni aperte offerte dai fornitori. È un elemento positivo; manca una stima dei costi del servizio (requisito del progetto)."
+   "citazione": "tempi e costi – inclusa l’acquisizione di servizi professionali per lo svolgimento",
+   "nota": "Il documento considera, accanto alle competenze interne, l'acquisizione di servizi professionali e cita due operatori che hanno proposto soluzioni basate sul software aperto. Non riporta cifre."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Lo scenario “BUY”, in sintesi, è parso quello più idoneo a permettere i risparmi",
-   "nota": "La gara ammette anche soluzioni proprietarie, che vengono soltanto penalizzate rispetto a quelle aperte. Il documento non spiega con requisiti indispensabili e candidati nominati perché riuso e open source non bastino: richiama solo tempi, costi e competenze."
+   "citazione": "tale da non renderlo lo strumento più adeguato a raggiungere",
+   "nota": "La motivazione contro il riuso e l'open source fa riferimento a competenze, tempi e costi in termini generali, senza indicare i requisiti indispensabili non coperti né stime di adattamento. La gara prevede una premialità per le soluzioni aperte."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Make: escluso per tempi e costi (diseconomico);",
-   "nota": "Lo sviluppo ex novo è escluso senza cifre né tempi stimati. Per un importo di 4,5 milioni serve una stima comparativa."
+   "nota": "Lo sviluppo ex novo è escluso senza stime di costi o tempi."
   },
   {
    "id": "E3",
@@ -130,31 +130,31 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Il presente approvvigionamento rientra nell’ambito di applicazione delle",
-   "nota": "Sono trattate la protezione dei dati e le integrazioni. Mancano sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto come requisiti di ammissione della soluzione."
+   "nota": "Il documento tratta la protezione dei dati e cita le integrazioni. Non richiede né indica accessibilità, sicurezza (ISO 27001 dichiarata non applicabile) ed esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "massima riduzione dei costi nel più breve tempo possibile",
-   "nota": "Il confronto fra gli scenari usa solo costi, tempi e rischio di lock-in. Interoperabilità, sicurezza, formati aperti e livelli di servizio non sono applicati alle alternative."
+   "citazione": "presenta un maggior rischio di potenziale lock-in tecnologico",
+   "nota": "Il confronto usa tempi, costi, copertura dei requisiti e rischio di lock-in. Formati aperti, interoperabilità, sicurezza e livelli di servizio non sono confrontati."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "questi sono stati determinati sulla base degli importi rilevati dalla Indagine di",
-   "nota": "Il dettaglio dei costi su 8 anni, con le fonti (indagine, Catalogo CSI 2024), è ben fatto, ma riguarda solo lo scenario scelto. Manca un TCO con lo stesso perimetro per make e riuso, e l'esclusione del SaaS non discende dal TCO."
+   "citazione": "Gli importi a base d’asta dei servizi e delle figure professionali sono stati",
+   "nota": "Il documento contiene un prospetto dettagliato su otto anni, con fonte dei prezzi (Catalogo CSI 2024, indagine di mercato), ma solo per lo scenario scelto. Le alternative non hanno costi sullo stesso perimetro."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "presenta un maggior rischio di potenziale lock-in tecnologico",
-   "nota": "Il rischio di lock-in è riconosciuto, ma il costo di uscita non è stimato."
+   "citazione": "per permettere la riduzione del rischio di lock-in",
+   "nota": "Il rischio di lock-in è citato, ma il documento non stima un costo di uscita."
   },
   {
    "id": "F6",
@@ -167,18 +167,18 @@
   {
    "id": "G1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "La Città di Torino, a seguito delle risultanze dell’esito dell’Indagine di Mercato",
-   "nota": "La decisione è collegata agli esiti dell'indagine e al confronto fra gli scenari. Per la scelta dello scenario non sono stati usati pesi."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Lo scenario “BUY”, in sintesi, è parso quello più idoneo a permettere i risparmi",
+   "nota": "La scelta è collegata alla sintesi degli scenari, ma il documento non dichiara criteri né pesi del confronto (requisito del progetto). La ponderazione 80/20 riguarda la gara."
   },
   {
    "id": "G3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Sono previsti sviluppi e personalizzazioni (F2, F8), ma il documento non dice nulla sulla titolarità del codice, sulla licenza aperta o su publiccode.yml (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "economiche, prevedendo come criterio di premialità la messa a disposizione di",
+   "nota": "Sono previsti sviluppi e personalizzazioni (F2, F8). Il documento prevede una premialità per soluzioni aperte, ma non indica la titolarità del codice sviluppato, la licenza di rilascio, publiccode.yml né gli allegati LG (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,62 +186,13 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È prevista un'opzione di rinnovo di 48 mesi, ma il documento non indica quando rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Quanto alla modalità di erogazione del servizio, Città di Torino, già nella sua",
-   "nota": "L'installazione su Cloud Nivola fa pensare a un trattamento in UE, ma il documento non lo dichiara."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "una soluzione aperta potrà valorizzare la scelta open source conservando",
-   "nota": "Il codice aperto è premiato, ma non richiesto."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La continuità operativa (ISO 22301) è citata, ma non il caso di ritiro del prodotto da parte del fornitore."
+   "nota": "Il documento prevede un'opzione di rinnovo di 48 mesi, ma non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [],
- "indice_qualita": 0.38,
+ "indice_qualita": 0.37,
  "esito": "parzialmente_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I2",
   "I4",
@@ -251,32 +202,30 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto",
-  "affermazioni_da_verificare"
+  "tipo_documento_incerto"
  ],
- "sintesi": "La delibera e l'Allegato A mostrano un vero confronto fra gli scenari make, riuso e buy, nato da un'indagine di mercato ex art. 68 CAD. Le esigenze sono funzionali e la gara premia le soluzioni open source: due punti a favore. Però la ricerca su Developers Italia non è documentata, la soluzione a riuso non è nominata e lo scarto si basa su motivi generici (competenze, effort). Il costo complessivo è dettagliato solo per lo scenario scelto e manca il costo di uscita. Restano deboli i requisiti di ammissione per un eventuale proprietario e le clausole su codice e licenze per gli sviluppi. L'indagine APIM23_005 e l'analisi tecnico-economica non sono allegate. Il documento è redatto dall'in house.",
+ "sintesi": "Il documento è una delibera del CdA di CSI Piemonte, con l'allegato «Motivazioni e Modalità», che indice una gara per acquistare dal mercato una soluzione per i servizi sociali di Torino, con premialità per le soluzioni aperte. Confronta in sintesi gli scenari make, riuso e buy e riporta un prospetto dei costi dettagliato per lo scenario scelto. Non documenta le ricerche nei cataloghi, non nomina i candidati e non riporta licenze, requisiti di ammissione completi né costo di uscita.",
  "miglioramenti": [
-  "C2/D1: documentare la ricerca su Developers Italia (e su EU OSS, D3) con data, parole chiave e risultati con link, e allegare l'indagine APIM23_005.",
-  "C4/E1: nominare la soluzione a riuso e quelle basate su di essa, indicando i requisiti indispensabili non coperti e una stima di costi e tempi dell'adattamento.",
-  "F2/F3: costruire un TCO con lo stesso perimetro per make, riuso e buy, compreso il costo di uscita.",
-  "E3: inserire fra i requisiti di ammissione interoperabilità, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto.",
-  "G3: prevedere nei documenti di gara la titolarità del codice degli sviluppi, il rilascio con licenza aperta e publiccode.yml."
+  "Indicare data, parole chiave e risultati con link delle ricerche su Developers Italia, per il riuso e per l'open source (C2, D1)",
+  "Nominare la soluzione aperta e le quattro proposte dell'indagine di mercato, indicando per ciascuna i requisiti indispensabili non coperti e il costo dell'adattamento (C4, E1)",
+  "Richiedere nella gara accessibilità, sicurezza ed esportazione gratuita e completa dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e i costi degli scenari alternativi sullo stesso perimetro del TCO (F3, F2)",
+  "Prevedere la titolarità del codice sviluppato e il suo rilascio con licenza aperta e publiccode.yml (G3)"
  ],
  "_meta": {
   "sha256": "8b60e5189f3026f277116b67178f928dcc799262ed758fb192601e97209adcbe",
   "url": "https://trasparenza.csi.it/media/7292/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T12:55:06+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:33:16+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.4874066
+  "costo_usd": 0.3643888
  },
  "_calcolato": {
   "esito": "parzialmente_conforme",
-  "indice_qualita": 0.38,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 0
+  "indice_qualita": 0.37,
+  "bloccanti_mancanti": []
  },
  "_controlli": []
 }

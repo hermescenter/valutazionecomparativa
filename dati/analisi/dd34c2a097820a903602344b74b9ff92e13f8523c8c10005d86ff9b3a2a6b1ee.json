@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.3",
- "tipo_documento": "atto_successivo",
+ "versione_requisiti": "0.4",
+ "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "riuso",
  "percorso": "semplificato",
  "requisiti": [
@@ -9,16 +9,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Prot. n. 0023095 del 11/03/2019",
-   "nota": "Sono identificati l'amministrazione, l'ufficio, l'oggetto, la data, il numero dell'atto e il Direttore Generale come firmatario. Nel testo manca il CIG e non si dice quale ruolo abbia redatto la valutazione."
+   "citazione": "Disposizione n. 1176/2019",
+   "nota": "Il documento indica l'ente, l'ufficio, l'oggetto, il numero, il protocollo, la data e la firma del Direttore Generale. Nel testo non c'è il CIG."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "di proprietà dell’Università degli Studi di Genova",
-   "nota": "La scelta è motivata con fatti del caso: software di un'altra PA, disponibile come open source. Però non si confronta con altre soluzioni. Il documento dichiara una «ampia valutazione comparativa», ma non la riporta e non la identifica."
+   "citazione": "Ideare S.p.A., di proprietà dell’Università degli Studi di Genova",
+   "nota": "Il documento dichiara una «ampia valutazione comparativa» e indica la soluzione scelta e l'amministrazione titolare. Non nomina alternative e non le confronta."
   },
   {
    "id": "A5",
@@ -26,15 +26,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Pubblicato sul sito del committente in data 11/03/2019",
-   "nota": "Sono indicate la pubblicazione sul sito del committente e la data. Non si cita la sezione Amministrazione trasparente (requisito del progetto)."
+   "nota": "Il documento indica la pubblicazione sul sito del committente ai sensi dell'art. 29 del D.Lgs. 50/2016 (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
+   "presenza": "parziale",
+   "qualita": 1,
    "citazione": "strumento informatico per la gestione del rilevante patrimonio",
-   "nota": "Sono descritti il fabbisogno (quadro organico degli spazi), il budget (39.000 € IVA esclusa) e la durata (12 mesi). Mancano i requisiti indispensabili e quelli facoltativi."
+   "nota": "Il documento descrive il fabbisogno generale, l'importo e la durata. Non distingue i requisiti indispensabili da quelli non indispensabili e non indica norme tecniche."
   },
   {
    "id": "B4",
@@ -42,7 +42,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "immobiliare in uso all’Università, al fine di ottenere un quadro",
-   "nota": "L'esigenza è descritta in termini funzionali. Il prodotto compare solo al momento della scelta."
+   "nota": "L'esigenza è descritta in termini funzionali. Il prodotto compare solo nella scelta."
   },
   {
    "id": "B5",
@@ -55,10 +55,10 @@
   {
    "id": "C2",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "InfoSapienza, ha effettuato ampia valutazione comparativa di",
-   "nota": "Il documento dichiara una ricerca che ha portato a una soluzione a riuso. Non indica il catalogo consultato, la data, le parole chiave né i risultati."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica una ricerca nel catalogo Developers Italia: non riporta data, parole chiave né risultati. La frase sulla «ampia valutazione comparativa» è un'autodichiarazione. Il documento è anteriore alla det. AgID 115/2019, ma cita le LG nella versione del 2018 e la priorità del riuso."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "ed, altresì, disponibile in Open Source sullo strumento di code",
-   "nota": "Del candidato si indicano solo la titolarità e la disponibilità su GitHub. Non sono valutati la conformità (interoperabilità, dati, sicurezza, accessibilità) né i parametri di qualità (manutentore, PA che lo usano, vitalità)."
+   "nota": "Il documento indica la titolarità e la disponibilità su GitHub, senza link. Non riporta la conformità dichiarata né i parametri di qualità: copertura dei requisiti, manutentore, PA che lo usano, vitalità."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta né candidati né categorie."
+   "nota": "Il documento non scarta candidati né categorie."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "La scelta è il riuso."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso e il percorso è semplificato."
+   "nota": "La scelta è il riuso e il percorso è semplificato."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso (vedi «Casi frequenti»)."
+   "nota": "La scelta è il riuso."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso e le competenze non sono usate per scartare soluzioni."
+   "nota": "La scelta è il riuso e il documento non invoca le competenze per scartare soluzioni."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è un software proprietario."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è un software proprietario."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è un software proprietario."
   },
   {
    "id": "F1",
@@ -138,7 +138,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento richiama solo la formula di legge della «valutazione di tipo tecnico ed economico». Le soluzioni non sono confrontate con i criteri del c. 1-bis."
+   "nota": "Il documento non confronta soluzioni sui criteri del c. 1-bis: costo, formati aperti, interoperabilità, sicurezza, dati, livelli di servizio."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "stimato per l’acquisto dei servizi predetti l’importo di €",
-   "nota": "C'è solo l'importo dei servizi di avvio per 12 mesi. Mancano il ciclo di vita (manutenzione, estensione a tutto l'Ateneo), le voci separate e la fonte della stima."
+   "nota": "Il documento indica 39.000 € IVA esclusa per 12 mesi di servizi. Riguarda solo la soluzione scelta e non copre il ciclo di vita, le voci separate né la fonte della stima."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il costo di uscita non è stimato. Non è bloccante, perché la scelta non è proprietaria."
+   "nota": "Il documento non indica un costo di uscita. Il requisito non è bloccante, perché la scelta non è proprietaria."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2019, quindi precedente all'1/8/2024, e non riguarda un servizio cloud."
+   "nota": "Documento del 2019, anteriore al Regolamento ACN 2024. Il documento non indica un servizio cloud."
   },
   {
    "id": "G1",
@@ -170,7 +170,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il percorso è semplificato."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'oggetto sono servizi di installazione e configurazione. Lo sviluppo di nuove funzioni è solo eventuale e riguarda una fase futura."
+   "nota": "I servizi riguardano installazione, configurazione e messa in esercizio. Lo sviluppo di nuove funzioni è citato solo come eventuale e successivo."
   },
   {
    "id": "G5",
@@ -186,66 +186,18 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "fornire indicazioni utili per la successiva implementazione della",
-   "nota": "La sperimentazione su un campione di strutture fa da punto di verifica prima dell'estensione, ma il documento non fissa quando rifare la valutazione."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato dove sono trattati i dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "ed, altresì, disponibile in Open Source sullo strumento di code",
-   "nota": "Il codice è aperto e pubblicato su GitHub. Il documento non parla di API, standard e licenza."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "nota": "Il documento prevede una sperimentazione su un campione di strutture prima dell'estensione. Non indica quando rifare la valutazione."
   }
  ],
- "bloccanti_mancanti": [],
- "indice_qualita": 0.39,
- "esito": "parzialmente_conforme",
+ "bloccanti_mancanti": [
+  "C2"
+ ],
+ "indice_qualita": 0.33,
+ "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 1,
  "segnali": [
   "I2",
   "I4",
-  "I8",
   "I9"
  ],
  "confidenza": "media",
@@ -254,29 +206,30 @@
   "tipo_documento_incerto",
   "affermazioni_da_verificare"
  ],
- "sintesi": "È un atto di nomina del RUP che sceglie una soluzione a riuso di un'altra PA (REFTREE UNI, dell'Università di Genova), disponibile come open source su GitHub: è una scelta coerente con l'art. 68 CAD e va riconosciuta. Il documento dichiara una «ampia valutazione comparativa», ma non la riporta e non la identifica con numero o data, quindi non vale come rinvio. Non risultano la ricerca nel catalogo, la valutazione del candidato secondo le LG, il confronto sui criteri del c. 1-bis né un TCO sul ciclo di vita. Nessun requisito bloccante è a zero, quindi l'esito è «parzialmente conforme», ma l'indice di qualità è basso. Le LG AgID definitive sono di maggio 2019, successive all'atto: il documento però ne cita la versione del 2018.",
+ "sintesi": "Il documento è una disposizione del Direttore Generale del 2019 che nomina il RUP per i servizi di installazione di REFTREE UNI, software a riuso di un'altra università acquisito gratuitamente. Documenta l'esigenza in termini funzionali, la titolarità del software e una stima di 39.000 €. Dichiara una valutazione comparativa ma non la riporta e non la identifica. Non documenta la ricerca nel catalogo Developers Italia, il confronto sui criteri del c. 1-bis né il costo di uscita.",
  "miglioramenti": [
-  "C2: allegare o identificare la valutazione comparativa svolta da Referente, AGE e InfoSapienza (numero o data), con il catalogo consultato, la data della ricerca, le parole chiave e i risultati con link.",
-  "C3: per REFTREE UNI indicare la copertura dei requisiti, il manutentore, le altre PA che lo usano, la vitalità del progetto e la conformità dichiarata su interoperabilità, protezione dei dati, sicurezza e accessibilità.",
-  "F1: confrontare le soluzioni esaminate sui criteri dell'art. 68 c. 1-bis (costo complessivo, formati aperti, interoperabilità, sicurezza, livelli di servizio).",
-  "F2/F3: stimare il costo sul ciclo di vita, compresa l'estensione a tutto l'Ateneo e la manutenzione, con la fonte dei prezzi e il costo di un'eventuale uscita.",
-  "B1: elencare i requisiti indispensabili e facoltativi della piattaforma di gestione del patrimonio immobiliare."
+  "Indicare data, parole chiave e risultati con link della ricerca sul catalogo Developers Italia (C2)",
+  "Identificare il documento della valutazione comparativa con titolo o numero, data e ufficio, oppure riportarne il contenuto (A3)",
+  "Riportare per REFTREE UNI il link al repository, le PA che lo usano, il manutentore e la copertura dei requisiti (C3)",
+  "Confrontare le soluzioni sui criteri dell'art. 68 c. 1-bis, con un TCO sul ciclo di vita (F1, F2)",
+  "Stimare il costo di migrazione verso un'altra soluzione (F3)"
  ],
  "_meta": {
   "sha256": "dd34c2a097820a903602344b74b9ff92e13f8523c8c10005d86ff9b3a2a6b1ee",
   "url": "https://web.uniroma1.it/gareappalti/sites/default/files/7863464FC2-Nomina_RUP_Casini.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:44:30+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:54:32+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.20386220000000002
+  "costo_usd": 0.1691808
  },
  "_calcolato": {
-  "esito": "parzialmente_conforme",
-  "indice_qualita": 0.39,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 1
+  "esito": "non_conforme",
+  "indice_qualita": 0.33,
+  "bloccanti_mancanti": [
+   "C2"
+  ]
  },
  "_controlli": []
 }

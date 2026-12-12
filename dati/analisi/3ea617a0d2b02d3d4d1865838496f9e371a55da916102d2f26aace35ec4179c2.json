@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.3",
- "tipo_documento": "determina_con_rinvio",
+ "versione_requisiti": "0.4",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
  "requisiti": [
@@ -9,16 +9,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Oggetto del presente approvvigionamento è l’acquisizione dei servizi di manutenzione software e di supporto specialistico, nonché la fornitura di licenze software per i prodotti attualmente in uso presso la Server Farm del CSI-Piemonte, per il periodo 2023-2025.",
-   "nota": "Sono indicati l'ente, l'oggetto, la seduta del CdA del 21/06/2022, il RUP con il suo ruolo e i codici RdA e CUI. Manca il CIG. Requisito del progetto."
+   "citazione": "SEDUTA DEL 21 GIUGNO 2022",
+   "nota": "Il documento indica ente, organo, data, oggetto, RUP (con il ruolo) e uffici che hanno vistato l'atto. Non indica il CIG."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l’unico prodotto che ad oggi, per maturità funzionale, presenta alcune similitudini con la soluzione sopra citata è il modulo “RDS” (Remote Desktop Service) di Microsoft Windows Server",
-   "nota": "Per Citrix e Veritas il testo nomina alcune alternative (RDS, soluzioni open source con supporto Red Hat) e le confronta su funzioni precise. Per VMware rinvia invece all'analisi comparativa del Business Case A3, che non è pubblicato (omissis)."
+   "citazione": "Tuttavia, tale prodotto non risulta adeguato alla sostituzione di Citrix “Virtual Apps",
+   "nota": "Per ogni lotto il documento nomina almeno un'alternativa (Microsoft RDS, cluster open source con supporto Red Hat, altra soluzione di mercato o open source per VMware) e la confronta con funzioni richieste. Il confronto completo per VMware e Citrix è nei Business Case omessi."
   },
   {
    "id": "A5",
@@ -26,31 +26,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove è pubblicata la valutazione e non ne prevede la pubblicazione. Requisito del progetto."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "compatibilità multipiattaforma (Windows, Solaris, Linux e tutti i maggiori sistemi operativi);",
-   "nota": "Per Citrix e Veritas le funzioni richieste sono elencate; per VMware sono indicati il fabbisogno di crescita, le durate e gli importi. Non si distingue fra requisiti indispensabili e non."
+   "citazione": "- compatibilità multipiattaforma (Windows, Solaris, Linux e tutti i maggiori sistemi",
+   "nota": "Il documento elenca le funzioni richieste per Citrix e Veritas, i vincoli di licensing e supporto per VMware, durata e budget. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Lotto 1 - Servizio di manutenzione licenze software Citrix",
-   "nota": "I lotti sono definiti per marchio. La motivazione funzionale c'è, ma alcuni requisiti dipendono dal prodotto (ad esempio la cifratura nel protocollo proprietario ICA). Requisito del progetto."
+   "citazione": "Lotto 1 - Servizio di manutenzione licenze software Citrix;",
+   "nota": "Il fabbisogno e i lotti sono definiti per marchio. Le funzioni elencate accompagnano il prodotto già in uso e alcune sono caratteristiche del prodotto (es. protocollo ICA) (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "La tecnologia “Citrix” è stata introdotta in CSI-Piemonte a partire dal 1998",
-   "nota": "Il testo invoca l'uso storico e la continuità operativa, ma non stima nel testo i costi di migrazione delle alternative. Requisito del progetto."
+   "citazione": "economici di acquisizione e al TCO, si intende proseguire con l’utilizzo ed il",
+   "nota": "Il documento richiama la continuità operativa e l'uso dei prodotti dal 1998, 2002 e 2007. Non stima nel testo i costi di migrazione e formazione per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,23 +58,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non mostra nessuna ricerca di soluzioni a riuso nel catalogo Developers Italia. La ricerca documentata riguarda solo gli strumenti Consip e degli aggregatori, che sono canali di acquisto."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia. Le verifiche descritte riguardano solo i cataloghi Consip, SCR-Piemonte e Città Metropolitana come strumenti di acquisto."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "lo scenario AS-IS, confrontato con le alternative delineate (altra soluzione di mercato o adozione totale di soluzione open source), sia l’unico in grado di soddisfare pienamente i requisiti funzionali e non funzionali",
-   "nota": "I candidati open source sono valutati solo in termini generali. Mancano la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e i parametri di qualità chiesti dalle LG."
+   "citazione": "Alcune soluzioni in ambiente open source (con",
+   "nota": "Per le soluzioni open source di cluster il documento valuta solo la copertura funzionale e le piattaforme supportate. Mancano i parametri LG (manutentore, comunità, PA che le usano, conformità)."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Inoltre sono utilizzabili esclusivamente per ambienti Linux e non potrebbero quindi sostituire in toto i prodotti Veritas che sono anche installati sui server Unix con sistema operativo Solaris.",
-   "nota": "Lo scarto indica un requisito preciso (il supporto a Solaris), ma riguarda soluzioni open source non nominate e non stima il costo o i tempi dell'adattamento. Requisito del progetto."
+   "citazione": "sono utilizzabili esclusivamente per ambienti Linux e non potrebbero quindi",
+   "nota": "Per Veritas lo scarto è legato a un requisito specifico (Solaris), ma le soluzioni non sono nominate. Per VMware l'open source è scartato con rinvio al Business Case omesso; per Citrix l'open source non è considerato (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non mostra nessuna ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento menziona alternative open source, ma non indica alcuna ricerca su Developers Italia né parole chiave o risultati."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è nessuna ricerca nel catalogo europeo EU OSS. Requisito del progetto."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo EU OSS (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le soluzioni open source citate non sono nominate e la loro licenza non è verificata."
+   "nota": "Per le soluzioni open source citate il documento non verifica la licenza."
   },
   {
    "id": "D6",
@@ -113,8 +113,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Alcune soluzioni in ambiente open source (con supporto Red Hat) si sono nel frattempo evolute ad un livello che si avvicina per il momento solo in parte all’efficacia ed efficienza offerta dal prodotto Veritas.",
-   "nota": "Il motivo è legato a funzioni precise, ma non considera il riuso e non nomina candidati open source. Per VMware la motivazione è solo nel Business Case, che non è pubblicato."
+   "citazione": "Il risultato espresso da tale analisi è che lo scenario AS-IS, confrontato con le",
+   "nota": "La motivazione è in parte legata a requisiti (Veritas su Solaris), in parte rinvia ai Business Case omessi (VMware, Citrix). Le alternative open source non sono nominate e mancano costi e tempi di adattamento."
   },
   {
    "id": "E2",
@@ -122,31 +122,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto fra acquisto e sviluppo ex novo («make or buy»)."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo e non spiega perché quest'ultimo non è proporzionato."
   },
   {
    "id": "E3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "I 5 requisiti di ammissione non sono trattati e l'esportazione dei dati non è citata. La dichiarazione di conformità ISO 27001 riguarda l'approvvigionamento ed è un'autodichiarazione."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Il presente approvvigionamento risulta conforme alle disposizioni ISO 27001:2013.",
+   "nota": "Sono richiamati alcuni aspetti di sicurezza e interoperabilità (cifratura, multipiattaforma), più una dichiarazione ISO 27001. Il documento non tratta l'esportazione gratuita dei dati in formato aperto né l'accessibilità."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "in riferimento alle funzionalità espresse, ai termini economici di acquisizione e al TCO, si intende proseguire con l’utilizzo ed il mantenimento delle licenze oggetto di manutenzione",
-   "nota": "Il testo richiama i criteri senza applicarli; il confronto vero è rinviato ai Business Case."
+   "citazione": "prevede di accedere ad una formula contrattuale denominata “ELA” (Enterprise",
+   "nota": "Nel testo il confronto riguarda soprattutto funzionalità e convenienza economica. Mancano formati aperti, protezione dei dati e livelli di servizio per le alternative."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’importo a base di gara relativo a ciascun servizio è stato definito sulla base dell’andamento dei costi storici",
-   "nota": "I costi sono dettagliati solo per la soluzione in uso. Il TCO delle alternative è nei Business Case, che non sono pubblicati."
+   "citazione": "economici di acquisizione e al TCO, si intende proseguire con l’utilizzo ed il",
+   "nota": "Il TCO è richiamato ma è nei Business Case omessi. Nel testo ci sono solo i costi storici e la base di gara della soluzione in uso."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il costo di uscita non è stimato e il rischio di lock-in non è citato."
+   "nota": "Il documento non indica il costo di uscita dalle soluzioni proprietarie."
   },
   {
    "id": "F6",
@@ -162,15 +162,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2022, prima dell'1/8/2024."
+   "nota": "Documento del 2022, anteriore all'1/8/2024; le opzioni SaaS (VMC on AWS, Carbon Black) ricadono fuori dal requisito per data."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "In ragione dei risultati emersi dalle analisi riportate sul Business Case, ad oggi, perdura pertanto la convenienza tecnico-economica della soluzione AS IS.",
-   "nota": "La decisione si richiama a un confronto che non è nel testo; i pesi non sono dichiarati. Requisito del progetto."
+   "citazione": "In ragione dei risultati emersi dalle analisi riportate sul Business Case, ad oggi,",
+   "nota": "La decisione richiama l'analisi comparativa, ma criteri e pesi non sono nel testo (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,75 +178,25 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa e non si modifica software."
+   "nota": "Il documento non prevede sviluppo o modifica di software."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento indica la durata fino al 31/12/2025, ma non quando rifare la valutazione. Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "production support - Frankfurt",
-   "nota": "Indica la localizzazione UE solo per un servizio SaaS opzionale."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Il CSI ha tuttora necessità di garantire indipendenza da sistemi proprietari per la gestione dei file system",
-   "nota": "L'indipendenza è citata solo rispetto al sistema operativo, non riguardo a codice, audit o standard aperti."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "citazione": "per il periodo 2023-2025.",
+   "nota": "È indicata la durata dei contratti, ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
   "C2",
   "D1",
-  "E3",
   "F3"
  ],
- "indice_qualita": 0.23,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
- "sovranita_digitale": 0,
+ "indice_qualita": 0.27,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
  "segnali": [
   "I1",
   "I2",
@@ -254,42 +204,38 @@
   "I5",
   "I9"
  ],
- "confidenza": "bassa",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto",
-  "affermazioni_da_verificare",
-  "testo_incompleto_o_ocr"
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Delibera del CdA del 2022 per il rinnovo e l'ampliamento delle licenze Citrix, Veritas e VMware (circa 2,9 milioni di euro). Il testo motiva con funzioni precise la scelta di Citrix e Veritas e nomina alcune alternative (RDS, open source con supporto Red Hat). Per il confronto, però, rinvia ai Business Case A1-A3, che sono identificati ma non pubblicati (A1 e A3 omissis): per questo il documento non è valutabile. Nel testo disponibile mancano la ricerca su Developers Italia (riuso e open source), i 5 requisiti di ammissione del proprietario, il costo di uscita e il make or buy. Con queste lacune, il solo testo sarebbe non conforme. Si consiglia di pubblicare i Business Case.",
+ "sintesi": "Il documento è una delibera del CdA del CSI-Piemonte con la nota «Motivazioni e Modalità dell'Approvvigionamento». Indice un appalto specifico SDAPA per manutenzione e licenze Citrix, Veritas e VMware (software proprietario). Per ogni lotto nomina alternative (RDS, cluster open source, scenari VMware) e richiama funzioni richieste. Mancano la ricerca su Developers Italia (riuso e open source) e il costo di uscita. I Business Case con il TCO sono omessi.",
  "miglioramenti": [
-  "C2/D1: documentare la ricerca su Developers Italia di soluzioni a riuso e open source (data, parole chiave, risultati con link) per virtualizzazione, cluster e file system e per la remotizzazione delle applicazioni.",
-  "A3/A5: pubblicare i Business Case A1-A3 (anche in versione sintetica, togliendo i dati riservati) in Amministrazione trasparente, perché lì c'è l'analisi comparativa.",
-  "E3: dichiarare per ogni prodotto i 5 requisiti di ammissione (LG Fase 3.1), compresa l'esportazione gratuita e completa dei dati in formato aperto, con un riscontro contrattuale.",
-  "F3/F2: stimare per tutti gli scenari il costo di uscita e di migrazione (ad esempio verso KVM/Proxmox o verso cluster Linux) con lo stesso perimetro di TCO.",
-  "C4/E1: nominare le soluzioni open source esaminate (ad esempio per Veritas) e indicare per ciascuna il requisito non coperto e il costo o i tempi dell'adattamento (requisito del progetto)."
+  "Documentare la ricerca di soluzioni a riuso su Developers Italia con data, parole chiave e risultati (C2)",
+  "Documentare la ricerca open source su Developers Italia, nominando le soluzioni trovate (D1)",
+  "Stimare per ciascun lotto il costo di uscita e di migrazione verso un'altra soluzione (F3)",
+  "Pubblicare o riportare nel testo i Business Case con TCO e confronto fra gli scenari (F2)",
+  "Indicare per ciascuna soluzione open source scartata il requisito indispensabile non coperto e il costo di adattamento (C4)"
  ],
  "_meta": {
   "sha256": "3ea617a0d2b02d3d4d1865838496f9e371a55da916102d2f26aace35ec4179c2",
   "url": "https://trasparenza.csi.it/media/5078/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T12:34:51+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:15:36+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.4305342
+  "costo_usd": 0.3958328
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.23,
+  "esito": "non_conforme",
+  "indice_qualita": 0.27,
   "bloccanti_mancanti": [
    "C2",
    "D1",
-   "E3",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,15 +10,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "SEDUTA DEL 24 MARZO 2025",
-   "nota": "Il documento indica l'ente, l'oggetto, la data, il CUI e i ruoli di chi redige e approva (RUP, Funzioni Organizzative, CdA). Non indica il CIG né il ruolo del RTD (requisito del progetto)."
+   "nota": "Il documento indica ente, oggetto, data, CUI, RUP e uffici firmatari con il loro ruolo. Non riporta il CIG."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "la scelta di prodotti Microsoft per il Datacenter del CSI-Piemonte non trova",
-   "nota": "Ci sono motivazioni legate al caso (applicativi di mercato che richiedono Windows/SQL Server, 9000 postazioni remotizzate), ma non sono nominate alternative né c'è un confronto. Il confronto per la suite d'ufficio è rinviato all'Allegato A1, che è omesso."
+   "citazione": "di affiancamento all’attuale piattaforma stimato in 18-20 mesi per consentire sia di",
+   "nota": "Il documento dà motivazioni legate al caso (applicativi che richiedono Windows/SQL Server, tempi di migrazione della suite), ma non nomina né confronta alternative. Il confronto è rinviato al Business Case (Allegato A1), che è omesso."
   },
   {
    "id": "A5",
@@ -26,7 +26,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 03 aprile 2025",
-   "nota": "Il documento dà la data di pubblicazione ma non il luogo (sezione Amministrazione trasparente). Requisito del progetto."
+   "nota": "Il documento riporta la data di pubblicazione ma non dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,15 +34,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "sottoscrizioni in continuità per 1100 utenti complessivi afferenti alla Suite",
-   "nota": "Fabbisogno, quantità, contesti d'uso, durata e budget sono descritti. Manca però la distinzione fra requisiti indispensabili e non indispensabili."
+   "nota": "Il documento descrive contesti d'uso, quantità, durata e budget. Non distingue i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "di licenze Microsoft e servizi correlati;",
-   "nota": "Il fabbisogno è formulato come acquisto di licenze Microsoft. Per il datacenter c'è una motivazione funzionale (vincoli degli applicativi), per la suite d'ufficio no. Requisito del progetto."
+   "citazione": "applicazioni che possono funzionare solo su piattaforma Windows Server,",
+   "nota": "L'oggetto è definito come licenze Microsoft. Per il datacenter c'è una motivazione funzionale (applicativi di mercato vincolati), per la suite di produttività le esigenze sono descritte attraverso i prodotti (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,39 +50,39 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "completa competenza tecnica dell’utenza fruitrice sviluppatasi negli ultimi anni di",
-   "nota": "La continuità e le competenze degli utenti pesano sulla scelta. Si stima solo un tempo di affiancamento (18-20 mesi), senza i costi di migrazione e formazione per ciascuna soluzione."
+   "nota": "Il documento invoca continuità, integrazione e competenze degli utenti. Stima i tempi di cambio (18-20 mesi) ma non il costo di migrazione e formazione per le diverse soluzioni."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "né nei cataloghi di riuso per la P.A.",
-   "nota": "La ricerca a riuso è solo dichiarata: mancano il catalogo Developers Italia, la data, le parole chiave e i risultati."
+   "citazione": "Database Management System), né nei cataloghi di riuso per la P.A., né nel",
+   "nota": "Il documento afferma l'assenza di soluzioni nei cataloghi di riuso senza indicare catalogo, data, parole chiave o risultati."
   },
   {
    "id": "C3",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "open-source, tali prodotti hanno per lo più una caratterizzazione “verticale” rispetto",
-   "nota": "Le alternative open source sono giudicate in blocco, senza nominarle. Mancano i parametri delle LG Fase 2.2 (copertura dei requisiti, manutentore, PA che le usano, conformità dichiarata)."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non nomina alcun candidato a riuso o open source; gli eventuali candidati potrebbero essere nel Business Case omesso."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "panorama di software open source (incompatibile con la necessità, da parte degli",
-   "nota": "L'open source viene scartato come intera categoria («immaturità», incompatibilità), senza soluzioni nominate e senza il requisito non coperto da ciascuna. Requisito del progetto."
+   "citazione": "open-source, tali prodotti hanno per lo più una caratterizzazione “verticale” rispetto",
+   "nota": "L'open source è scartato come categoria (immaturità, competenze, tempi) senza nominare soluzioni né il requisito indispensabile non coperto (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "fra le soluzioni disponibili prendendo in considerazione e valutando sia soluzioni",
-   "nota": "Il documento dichiara di aver considerato l'open source, ma non documenta nessuna ricerca su Developers Italia (date, parole chiave, risultati)."
+   "citazione": "panorama di software open source (incompatibile con la necessità, da parte degli",
+   "nota": "Il documento dichiara di aver considerato l'open source ma non documenta una ricerca su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo EU OSS Catalogue non è citato. Requisito del progetto."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo EU OSS (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non è nominato nessun candidato open source specifico."
+   "nota": "Nessun candidato open source è nominato nel testo disponibile."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le competenze e le risorse richieste sono usate contro l'open source, ma non si considera l'erogazione come servizio o da un fornitore. Requisito del progetto."
+   "nota": "Il documento cita le competenze e le risorse richieste dall'open source, ma non considera l'erogazione come servizio o da un fornitore (requisito del progetto)."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’ipotetica sostituzione di tali applicativi con altri che non presentino il vincolo",
-   "nota": "Per il datacenter il motivo è legato ai vincoli degli applicativi, ma senza elenchi verificabili. Per la suite d'ufficio i motivi sono generici (maturità, competenze, continuità) e non ci sono candidati nominati."
+   "nota": "Per il datacenter il motivo è legato al vincolo degli applicativi in uso; per la suite di produttività i motivi sono generici (immaturità, competenze, continuità). Nessun candidato è nominato."
   },
   {
    "id": "E2",
@@ -122,23 +122,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "sviluppate dal CSI (trattandosi di software di sistema operativo o di DBMS –",
-   "nota": "Il make or buy è escluso solo per sistemi operativi e DBMS. Per la suite di collaborazione non c'è nessuna considerazione."
+   "nota": "Lo sviluppo interno è escluso per sistemi operativi e DBMS; per la suite di produttività il documento non lo considera."
   },
   {
    "id": "E3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Nessuno dei 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione gratuita dei dati in formato aperto) è verificato sulla soluzione scelta. La sezione 13 descrive i trattamenti dei dati, non la conformità del prodotto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Estensione delle funzionalità di protezione da minacce informatiche già",
+   "nota": "Il documento descrive funzioni di sicurezza e i ruoli nel trattamento dei dati. Non tratta interoperabilità, accessibilità né esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "sia per il livello di integrazione.",
-   "nota": "Integrazione e costi sono richiamati in modo generico. Manca il confronto sui criteri del c. 1-bis (TCO, formati aperti, interoperabilità, sicurezza, dati, livelli di servizio)."
+   "citazione": "anche dall’analisi riportata nel Business Case allegato, sia antieconomico sia non",
+   "nota": "Il criterio di costo è richiamato in forma di giudizio; formati aperti, interoperabilità, livelli di servizio non sono confrontati fra soluzioni."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Tale importo è stato determinato sulla base dei prezzi di listino “CATALOGO",
-   "nota": "Ci sono costi e fonti dei prezzi solo per la soluzione scelta. Per le alternative si dice «antieconomico» senza cifre: manca un TCO con lo stesso perimetro per tutte le soluzioni."
+   "nota": "I costi sono indicati con fonte (listino Consip, consuntivi) solo per la soluzione scelta; manca un TCO comparato sul ciclo di vita."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "di affiancamento all’attuale piattaforma stimato in 18-20 mesi per consentire sia di",
-   "nota": "È stimato il tempo per uscire dalla piattaforma, non il costo di uscita."
+   "nota": "Il documento stima i tempi di un cambio di piattaforma ma non ne quantifica il costo."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Microsoft 365 è un servizio cloud, ma il documento non indica la classe dei dati né la qualifica ACN del servizio. Requisito del progetto."
+   "nota": "Per i servizi cloud Microsoft 365 il documento non indica la classe dei dati né la qualifica ACN (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -170,7 +170,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "conferma pertanto l’opportunità, ad oggi, di mantenere l’uso della Suite Microsoft.",
-   "nota": "La decisione si fonda su considerazioni generiche e non su un confronto esplicito. Requisito del progetto."
+   "nota": "La decisione richiama l'analisi, ma il confronto non è nel testo disponibile; nessun criterio o peso dichiarato (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,72 +178,21 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'acquisto non prevede sviluppo o modifica di software."
+   "nota": "L'acquisto riguarda licenze e sottoscrizioni, senza sviluppo o modifica di software."
   },
   {
    "id": "G5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "e in ogni caso, nel tempo l’analisi e la verifica di condizioni abilitanti per le",
-   "nota": "Il documento prevede di aggiornare l'analisi, ma senza fissare quando (per esempio prima della scadenza dei 36 mesi). Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicata la localizzazione dei dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è trattata l'esposizione del fornitore a leggi extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato chi gestisce le chiavi crittografiche."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non sono trattati standard aperti né diritto di audit."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La dipendenza da un fornitore extra-UE non è analizzata."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non c'è un piano di continuità se il fornitore ritira prodotto o supporto."
+   "citazione": "implementazioni di un percorso alternativo, tenendo conto delle crescenti",
+   "nota": "Il documento prevede di aggiornare l'analisi nel tempo, senza indicare una scadenza o un evento (requisito del progetto)."
   }
  ],
- "bloccanti_mancanti": [
-  "E3"
- ],
- "indice_qualita": 0.3,
- "esito": "non_conforme",
+ "bloccanti_mancanti": [],
+ "indice_qualita": 0.32,
+ "esito": "parzialmente_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
@@ -257,31 +206,28 @@
   "allegato_mancante",
   "testo_incompleto_o_ocr"
  ],
- "sintesi": "Provvedimento del CdA del CSI Piemonte per l'adesione alla Convenzione Consip «Microsoft Enterprise Agreement 9» (2,88 M€, 36 mesi). La scelta è proprietaria. Merito del documento: descrive in dettaglio il contesto e i vincoli tecnici del datacenter, e dichiara un'analisi comparativa per la suite d'ufficio. Però la ricerca a riuso e open source è solo dichiarata, le alternative non sono nominate e l'open source è scartato in blocco. Il TCO riguarda solo la soluzione scelta. Il requisito bloccante E3 (5 requisiti di ammissione, export dei dati compreso), che è un obbligo delle LG, ha qualità 0: da qui l'esito «non conforme». Il Business Case (Allegato A1) è omesso e mancano le tabelle 1 e 2: il giudizio va rivisto con quei documenti.",
+ "sintesi": "Il documento è la delibera del CdA del CSI-Piemonte che aderisce alla convenzione Consip Microsoft EA9 (2,88 milioni di euro, 36 mesi) e conferma i prodotti Microsoft. Descrive fabbisogno, vincoli degli applicativi di datacenter, costi da listino e tempi stimati di migrazione. Non documenta ricerche nei cataloghi, non nomina alternative e non riporta TCO comparato, costo di uscita né requisiti di ammissione completi. Il Business Case con il confronto (Allegato A1) è omesso.",
  "miglioramenti": [
-  "E3: verificare e documentare, per Microsoft 365 e i prodotti server, interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto, con riferimenti contrattuali (LG Fase 3.1).",
-  "C2/D1: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link) per riuso e open source, prima della scelta (LG Fasi 2.1 e 2.4).",
-  "C4/C3: nominare le soluzioni open source esaminate per la collaborazione (per esempio suite d'ufficio e videoconferenza) e indicare per ciascuna il requisito indispensabile non coperto e il costo di adattamento.",
-  "F2/F3: stimare il TCO a 36 mesi con lo stesso perimetro per tutte le alternative, compreso il costo di uscita da Microsoft, invece di definirle «antieconomiche».",
-  "A3: pubblicare il Business Case (Allegato A1), o almeno la sua parte comparativa, perché la valutazione sia verificabile."
+  "Indicare data, parole chiave e risultati con link delle ricerche su Developers Italia per riuso e open source (C2, D1)",
+  "Nominare le soluzioni open source esaminate per la suite di produttività e per ciascuna il requisito indispensabile non coperto, con costi e tempi di adattamento (C4, E1)",
+  "Pubblicare il Business Case Allegato A1 o riportarne il confronto nel testo (A3)",
+  "Stimare il costo di uscita e un TCO sul ciclo di vita con lo stesso perimetro per tutte le soluzioni (F3, F2)",
+  "Dichiarare per la soluzione scelta interoperabilità, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "1d009aa1d8733a42c33efdf31656d089aadd96e40e475b247a4c782770a50f24",
   "url": "https://trasparenza.csi.it/media/8772/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T09:01:34+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:05:18+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3383142
+  "costo_usd": 0.29477279999999995
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.3,
-  "bloccanti_mancanti": [
-   "E3"
-  ],
-  "sovranita_digitale": 0
+  "esito": "parzialmente_conforme",
+  "indice_qualita": 0.32,
+  "bloccanti_mancanti": []
  },
  "_controlli": []
 }

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "riuso",
  "percorso": "completo",
@@ -10,15 +10,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Deliberazione della Giunta Regionale 15 settembre 2026, n. 14-3039",
-   "nota": "Sono indicati amministrazione, numero e data dell'atto, oggetto, CUP, assessore relatore e settori che hanno svolto l'istruttoria. Manca l'indicazione del ruolo di chi ha redatto la valutazione tecnica (requisito del progetto)."
+   "nota": "Il documento indica ente, numero e data dell'atto, oggetto, CUP, importo e i settori istruttori. Non indica il ruolo di chi ha redatto il documento né il coinvolgimento del RTD."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "è pari ad euro 180.095,85 (pertanto inferiore rispetto alla soluzione di cui alla PTE relativa allo sviluppo ex novo del modulo)",
-   "nota": "C'è un vero confronto tra sviluppo ex novo (378.638,43 €) e riuso della soluzione della Regione Lazio (180.095,85 €), con una scelta motivata. Il percorso delle LG però non è documentato per intero: mancano la ricerca nei cataloghi e i parametri di qualità."
+   "citazione": "una nuova PTE la cui offerta economica, così come rimodulata secondo quanto sopra descritto, è pari ad euro 180.095,85 (pertanto inferiore rispetto alla soluzione di cui alla PTE relativa allo sviluppo ex novo del modulo)",
+   "nota": "Il documento confronta due alternative nominate (sviluppo ex novo e riuso della piattaforma PRP della Regione Lazio) per costo, aderenza funzionale e tempi. Il percorso delle LG non è documentato per intero (ricerca nel catalogo, criteri del c. 1-bis)."
   },
   {
    "id": "A5",
@@ -26,23 +26,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "La presente deliberazione sarà pubblicata sul B.U. della Regione Piemonte",
-   "nota": "È prevista la pubblicazione sul Bollettino Ufficiale, ma non quella in Amministrazione trasparente né quella della documentazione istruttoria (PTE, business case). Requisito del progetto."
+   "nota": "È prevista la pubblicazione sul Bollettino Ufficiale; la sezione Amministrazione trasparente non è menzionata (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "di cui un modulo è dedicato al Piano Regionale di Prevenzione",
-   "nota": "Il fabbisogno generale e il budget PNC sono descritti. I requisiti funzionali sono stati definiti da gruppi di lavoro (DD 646/2025), ma il documento non li riporta e non distingue quelli indispensabili da quelli facoltativi."
+   "citazione": "ha costituito specifici gruppi di lavoro per approfondire e dettagliare i requisiti funzionali dei tre moduli",
+   "nota": "Il fabbisogno (gestione e monitoraggio del Piano Regionale di Prevenzione) e la fonte di finanziamento sono indicati; i requisiti funzionali, indispensabili e non, e i vincoli di tempo non sono riportati nel documento."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "finalizzata a supportare la programmazione, il monitoraggio e la gestione delle attività svolte dagli Enti del Servizio Sanitario Regionale",
-   "nota": "Il fabbisogno è espresso in termini funzionali (gestione del Piano Regionale di Prevenzione). Il prodotto compare solo come esito della ricerca."
+   "citazione": "esigenze connesse alla gestione della programmazione e del monitoraggio del Piano Regionale di Prevenzione della Regione Piemonte",
+   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto compare solo come esito della ricerca e della scelta."
   },
   {
    "id": "B5",
@@ -58,15 +58,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "in seguito ad ulteriori ricerche di mercato del CSI Piemonte è emerso che la Regione Lazio",
-   "nota": "Si dà conto di una ricerca che ha trovato una soluzione a riuso, ma non si citano il catalogo Developers Italia, la data, le parole chiave o gli altri risultati. La ricerca è venuta dopo una prima proposta di sviluppo ex novo."
+   "nota": "È menzionata una ricerca svolta dall'in house, ma il documento non indica il catalogo Developers Italia, la data, le parole chiave né l'elenco dei risultati. La ricerca del riuso risulta successiva alla prima proposta di sviluppo ex novo."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "hanno verificato la rispondenza delle caratteristiche funzionali e architetturali della suddetta soluzione software",
-   "nota": "La verifica funzionale e architetturale è dichiarata, ma non è documentata. Mancano conformità (interoperabilità, dati, sicurezza, accessibilità), manutentore, dipendenze, PA che la usano e vitalità del progetto."
+   "citazione": "hanno verificato la rispondenza delle caratteristiche funzionali e architetturali della suddetta soluzione software alle esigenze connesse alla gestione della programmazione e del monitoraggio del Piano Regionale di Prevenzione della Regione Piemonte",
+   "nota": "La verifica di aderenza funzionale e architetturale è dichiarata senza esiti verificabili; non sono indicate conformità su interoperabilità, protezione dei dati, sicurezza, accessibilità, né manutentore, dipendenze e vitalità del progetto."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuna soluzione a riuso od open source viene scartata: lo sviluppo ex novo scartato non è una soluzione a riuso."
+   "nota": "Nessuna soluzione a riuso od open source viene scartata."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Il riuso è scelto."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Il riuso è scelto."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso: non c'è un candidato open source in senso stretto."
+   "nota": "Nessun candidato open source di terzi; il riuso è scelto."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso e le competenze non sono invocate."
+   "nota": "Il riuso è scelto e le competenze non sono invocate."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è scelto il proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è scelto il proprietario (il confronto con lo sviluppo ex novo comunque c'è)."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E3",
@@ -130,23 +130,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è scelto il proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "comporta vantaggi in termini economici e di velocità di realizzazione",
-   "nota": "Il confronto considera solo costo e tempi. Mancano formati e interfacce aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio (art. 68 c. 1-bis)."
+   "citazione": "questa risulta economicamente più vantaggiosa dello sviluppo ex novo (“MAKE”)",
+   "nota": "Il confronto riguarda costo e tempi di realizzazione; formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio non sono trattati."
   },
   {
    "id": "F2",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
+   "presenza": "presente",
+   "qualita": 2,
    "citazione": "relativa allo sviluppo ex novo del citato modulo, la cui offerta economica era pari ad euro 378.638,43",
-   "nota": "Sono confrontati solo i costi iniziali delle due PTE. La manutenzione rientra nelle offerte annuali del CSI ma non è stimata: mancano il ciclo di vita e le voci separate."
+   "nota": "Sono indicati i costi di realizzazione delle due alternative, con riferimento alle PTE protocollate. I costi di gestione e manutenzione sono rinviati alle offerte annuali senza stima, quindi il ciclo di vita non è coperto."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il costo di uscita non è stimato. Il requisito non è bloccante perché la scelta è il riuso, e la disponibilità del codice sorgente riduce il rischio."
+   "nota": "Il documento non indica un costo di uscita; per il riuso il requisito non è bloccante."
   },
   {
    "id": "F6",
@@ -169,8 +169,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "questa risulta economicamente più vantaggiosa dello sviluppo ex novo (“MAKE”) precedentemente",
-   "nota": "La decisione discende dal confronto economico tra le due alternative. Non sono dichiarati criteri o pesi."
+   "citazione": "comporta vantaggi in termini economici e di velocità di realizzazione",
+   "nota": "La decisione è motivata con gli esiti del confronto (costo e tempi); non sono usati pesi."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "con il diritto della Regione Piemonte di usare, copiare, modificare e redistribuire il software",
-   "nota": "È previsto l'adattamento ed è sancito il diritto di modificare e redistribuire, ma non sono indicati la titolarità delle modifiche fatte dal CSI, il rilascio con licenza aperta e publiccode.yml (requisito del progetto)."
+   "nota": "È previsto l'adattamento con diritto di modifica; non sono indicati titolarità delle modifiche, rilascio con licenza aperta, publiccode.yml o allegati LG nei documenti verso l'in house (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,62 +186,13 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicato quando rivalutare la soluzione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il luogo di trattamento dei dati non è indicato."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "la messa a disposizione del codice sorgente, dei binari e della relativa documentazione",
-   "nota": "Il codice sorgente e la documentazione sono consegnati, con il diritto di modificarli."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le dipendenze da fornitori extra-UE non sono analizzate."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "la concessione gratuita, non esclusiva e a tempo indeterminato del software",
-   "nota": "La concessione a tempo indeterminato con codice sorgente aiuta la continuità, ma non c'è un piano esplicito."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [],
- "indice_qualita": 0.38,
+ "indice_qualita": 0.41,
  "esito": "parzialmente_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 1,
  "segnali": [
   "I2",
   "I4",
@@ -253,29 +204,28 @@
   "esito_vicino_alla_soglia",
   "allegato_mancante"
  ],
- "sintesi": "La delibera sceglie il riuso della piattaforma PRP della Regione Lazio: è il percorso preferito dalle LG, ed è positivo che ottenga codice sorgente e diritto di modifica. Il confronto con lo sviluppo ex novo è vero e quantificato (378.638 € contro 180.096 €). La ricerca del riuso però non è documentata: mancano catalogo Developers Italia, data, parole chiave e risultati. Valutazione del candidato, criteri del c. 1-bis e TCO sul ciclo di vita restano parziali. Ricerca e confronto economico li ha prodotti il CSI Piemonte, che riceve l'affidamento. Nessun bloccante ha qualità 0, ma C2 è a 1: per questo l'esito è parzialmente conforme. Diversi documenti (PTE, business case) sono solo agli atti.",
+ "sintesi": "Il documento è una delibera di Giunta che autorizza il riuso della piattaforma PRP della Regione Lazio. Confronta il riuso con lo sviluppo ex novo e indica costi (180.095,85 contro 378.638,43 euro) e la verifica di aderenza funzionale. Non documenta la ricerca sul catalogo Developers Italia, i criteri del c. 1-bis oltre al costo, i costi del ciclo di vita, quelli di uscita, né quando rifare la valutazione. Ricerca e stime provengono dall'in house affidatario.",
  "miglioramenti": [
-  "C2: documentare la ricerca su Developers Italia con data, parole chiave ed elenco dei risultati con link, prima di scegliere.",
-  "C3: valutare il PRP di Lazio con i parametri delle LG Fase 2.2: conformità dichiarata, manutentore, dipendenze, PA che lo usano, vitalità.",
-  "F2/F3: stimare il TCO sul ciclo di vita (implementazione, manutenzione annua CSI, uscita) per riuso e sviluppo ex novo, con la fonte dei prezzi.",
-  "F1: confrontare le alternative anche su formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio (art. 68 c. 1-bis).",
-  "G3/A5: prevedere titolarità e rilascio delle modifiche con licenza aperta e publiccode.yml, e pubblicare la valutazione in Amministrazione trasparente."
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia, svolta prima della proposta di sviluppo ex novo (C2)",
+  "Riportare per la piattaforma PRP la conformità a interoperabilità, protezione dei dati, sicurezza e accessibilità e i parametri di qualità delle LG (C3)",
+  "Stimare i costi di gestione e manutenzione sul ciclo di vita per entrambe le alternative e il costo di uscita (F2, F3)",
+  "Confrontare le alternative anche su formati aperti, interoperabilità, sicurezza e livelli di servizio (F1)",
+  "Prevedere il rilascio delle modifiche con licenza aperta e publiccode.yml e indicare quando rifare la valutazione (G3, G5)"
  ],
  "_meta": {
   "sha256": "9d9bf1b9d6f6380aaab4392ac51fb36e618cafca2cb305337c4807a07ede6565",
   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/37/attach/dgr_03039_1050_15092026.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:36:03+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:33:59+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.25822220000000007
+  "costo_usd": 0.24276080000000003
  },
  "_calcolato": {
   "esito": "parzialmente_conforme",
-  "indice_qualita": 0.38,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 1
+  "indice_qualita": 0.41,
+  "bloccanti_mancanti": []
  },
  "_controlli": []
 }

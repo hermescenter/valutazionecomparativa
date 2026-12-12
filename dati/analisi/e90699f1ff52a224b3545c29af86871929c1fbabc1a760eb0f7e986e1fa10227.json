@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,15 +10,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "SEDUTA DEL 29 SETTEMBRE 2026",
-   "nota": "Il documento indica l'ente, l'oggetto, la data della seduta, il codice CUI, il RUP con il suo ruolo e gli uffici che hanno apposto il visto. Manca il CIG. Requisito del progetto."
+   "nota": "Il documento indica l'ente, l'oggetto, la data, il CUI, il RUP con il suo ruolo e le funzioni che hanno apposto il visto. Il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Dall’analisi del panorama open source non sono emerse invece soluzioni",
-   "nota": "L'Allegato A riassume le conclusioni su open source, sviluppo interno e mercato, ma qui non nomina né confronta alcuna alternativa. Il confronto è rinviato al Business Case (Allegato A.1), che non è stato pubblicato."
+   "citazione": "Tali soluzioni esaminate sono risultate sostanzialmente analoghe, sotto il profilo funzionale, a quella già in uso e prive di vantaggi tecnici o economici",
+   "nota": "Il documento riporta l'esito sintetico di un confronto, ma non nomina le alternative e non dà elementi per confrontarle. Il confronto viene attribuito al Business Case (Allegato A.1), che è omissato."
   },
   {
    "id": "A5",
@@ -26,15 +26,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 05 novembre 2026",
-   "nota": "Il documento riporta la data di pubblicazione ma non il luogo (sezione di Amministrazione trasparente). Requisito del progetto."
+   "nota": "Il documento indica la data di pubblicazione ma non dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "consentono di monitorare, mediante apposite metriche, le prestazioni delle",
-   "nota": "Il fabbisogno (monitoraggio delle applicazioni critiche), la durata, il budget e le quantità sono descritti. I requisiti indispensabili non sono distinti da quelli facoltativi."
+   "citazione": "consentono di monitorare, mediante apposite metriche, le prestazioni delle applicazioni c.d. business critical, di ricevere tempestivi avvisi in caso di problemi di prestazioni e di generare report",
+   "nota": "Il documento descrive il fabbisogno funzionale, le quantità, il budget e la durata. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
@@ -42,15 +42,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Application Performance Management AppDynamics, mediante accesso alla",
-   "nota": "Il marchio compare già nell'oggetto dell'acquisto e nei codici delle licenze. La scelta è giustificata con motivi funzionali generici e con la continuità. Requisito del progetto."
+   "nota": "L'oggetto dell'acquisto e le quantità sono espressi come prodotto e codici AppDynamics. La motivazione funzionale è generica: efficacia e continuità (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "prive di vantaggi tecnici o economici tali da giustificare gli oneri connessi alla",
-   "nota": "Formazione, migrazione e integrazione sono usate per scartare le alternative, ma nel testo il loro costo non è stimato. Requisito del progetto."
+   "citazione": "prive di vantaggi tecnici o economici tali da giustificare gli oneri connessi alla formazione e all’addestramento necessari per l’introduzione di un nuovo strumento",
+   "nota": "Il documento invoca la continuità e i costi di formazione e migrazione, ma non li stima per le singole soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,31 +58,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non contiene alcuna traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia. La ricerca potrebbe trovarsi nel Business Case, che non è stato fornito."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso nel catalogo Developers Italia. Le verifiche descritte riguardano solo i cataloghi Consip e dei soggetti aggregatori."
   },
   {
    "id": "C3",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il testo fa capire che alcuni prodotti open source sono stati esaminati («tali prodotti»), ma non li nomina e non li valuta con i parametri delle LG (Fasi 2.2 e 2.5)."
+   "nota": "Il testo non nomina alcun candidato a riuso o open source."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Dall’analisi del panorama open source non sono emerse invece soluzioni",
-   "nota": "L'open source è scartato come categoria intera, senza nominare le soluzioni né indicare il requisito indispensabile che non coprono. Requisito del progetto."
+   "citazione": "Dall’analisi del panorama open source non sono emerse invece soluzioni sufficientemente complete e comparabili con quelle disponibili sul mercato.",
+   "nota": "Il documento scarta l'intera categoria open source senza nominare soluzioni né i requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Dall’analisi del panorama open source non sono emerse invece soluzioni",
-   "nota": "Il testo dichiara un'analisi dell'open source, ma senza indicare cataloghi (Developers Italia), date, parole chiave o risultati."
+   "citazione": "Dall’analisi del panorama open source non sono emerse invece soluzioni sufficientemente complete",
+   "nota": "Il documento dichiara un'analisi dell'open source, ma non indica il catalogo consultato, la data, le parole chiave né i risultati."
   },
   {
    "id": "D3",
@@ -90,15 +90,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo EU OSS Catalogue non è citato. Requisito del progetto."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo EU OSS (requisito del progetto)."
   },
   {
    "id": "D4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il testo non verifica la licenza dei prodotti open source che lascia intendere di aver esaminato."
+   "nota": "Il testo non nomina alcun candidato open source."
   },
   {
    "id": "D6",
@@ -106,23 +106,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La mancanza di competenze interne non è usata come motivo per scartare l'open source: gli oneri di formazione sono riferiti alle alternative di mercato."
+   "nota": "Le competenze sono invocate per le alternative di mercato, non per scartare l'open source."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "finalizzato a colmare il gap funzionale di tali prodotti, non risulterebbe coerente con",
-   "nota": "L'impossibilità è motivata in modo generico (soluzioni «non sufficientemente complete», coerenza con gli indirizzi strategici), senza candidati nominati, requisiti non coperti o costi di adattamento."
+   "citazione": "lo scenario di continuità basato su AppDynamics risulta offrire i maggiori vantaggi e le più ampie garanzie in assenza di soluzioni adottabili utili a ridurre diversamente il lock-in",
+   "nota": "Il motivo dichiarato è generico (continuità, completezza): non è legato a requisiti indispensabili né a candidati nominati."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "lo sviluppo interno delle funzionalità mancanti (c.d. “make”)",
-   "nota": "Lo sviluppo interno («make») è considerato e scartato, ma senza stime di costi e tempi."
+   "citazione": "lo sviluppo interno delle funzionalità mancanti (c.d. “make”), finalizzato a colmare il gap funzionale di tali prodotti, non risulterebbe coerente con gli indirizzi strategici del Consorzio né conveniente sotto il profilo tecnico-economico",
+   "nota": "Il documento considera il make solo come completamento dell'open source e senza stime di costi o tempi."
   },
   {
    "id": "E3",
@@ -130,31 +130,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è alcuna dichiarazione su interoperabilità, sicurezza, accessibilità o esportazione gratuita dei dati in formato aperto. La sezione 14 indica solo che si applica la normativa sulla privacy, non che il servizio la rispetti. Il documento dichiara inoltre che l'acquisto non rientra nell'ambito ISO 27001 né in quello della NIS2."
+   "nota": "Il documento non dichiara che la soluzione rispetti interoperabilità, protezione dei dati, sicurezza, accessibilità o esportazione dei dati in formato aperto. La sezione privacy descrive il trattamento, non la conformità del servizio."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "vista tecnico-economico, dell’efficacia, nonché del livello di innovazione, la",
-   "nota": "I criteri usati (tecnico-economico, efficacia, innovazione) non sono quelli del c. 1-bis: mancano formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
+   "citazione": "dal punto di vista tecnico-economico, dell’efficacia, nonché del livello di innovazione",
+   "nota": "I criteri citati non corrispondono a quelli del c. 1-bis: mancano formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "verifiche effettuate rispetto alle attuali condizioni economiche fissate dalla società",
-   "nota": "I costi sono dettagliati e hanno una fonte (il listino del produttore), ma riguardano solo la soluzione scelta. Non c'è un TCO comparativo sul ciclo di vita."
+   "citazione": "si è tenuto conto delle verifiche effettuate rispetto alle attuali condizioni economiche fissate dalla società produttrice",
+   "nota": "Il documento riporta i costi su 36 mesi solo per la soluzione scelta. Mancano i costi delle alternative e del ciclo di vita."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Dall’analisi del lock-in e dal confronto tra le soluzioni alternative, documentati nel",
-   "nota": "Il lock-in è citato, ma il costo di uscita non è stimato nel testo disponibile."
+   "citazione": "A tali oneri si aggiungerebbero i rischi di migrazione derivanti dal cambiamento della soluzione",
+   "nota": "Il documento cita il lock-in e i rischi di migrazione senza stimare il costo di uscita."
   },
   {
    "id": "F6",
@@ -162,15 +162,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il servizio è SaaS e tratta dati personali, ma il documento non indica né la classe dei dati né la qualifica ACN del servizio. Requisito del progetto."
+   "nota": "Per il servizio SaaS il documento non indica la classe dei dati né la qualifica ACN (requisito del progetto)."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Pertanto, alla luce del contesto complessivo, sopra descritto, e delle risultanze di",
-   "nota": "La decisione richiama il Business Case, ma nel testo il confronto e gli eventuali pesi non sono visibili. Requisito del progetto."
+   "citazione": "alla luce del contesto complessivo, sopra descritto, e delle risultanze di cui al Business Case allegato",
+   "nota": "La decisione rinvia al Business Case omissato. Nel testo non sono dichiarati criteri o pesi (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si acquista un servizio SaaS esistente: non si sviluppa né si modifica software."
+   "nota": "Non si sviluppa né si modifica software."
   },
   {
    "id": "G5",
@@ -186,65 +186,16 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice quando rifare la valutazione, per esempio prima della scadenza del 2029. Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non indica dove sono trattati i dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il produttore appartiene a un gruppo extra-UE, ma l'esposizione a leggi extra-UE non è analizzata."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La gestione delle chiavi crittografiche non è trattata."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Codice aperto, diritto di audit e API standard non sono trattati."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le dipendenze critiche da fornitori extra-UE non sono analizzate."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La continuità del servizio in caso di ritiro del prodotto o del supporto non è trattata."
+   "nota": "Il documento indica la durata di 36 mesi ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
   "C2",
   "E3"
  ],
- "indice_qualita": 0.25,
+ "indice_qualita": 0.28,
  "esito": "non_valutabile",
  "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
@@ -258,32 +209,31 @@
   "allegato_mancante",
   "tipo_documento_incerto"
  ],
- "sintesi": "La delibera indice un appalto SDAPA da 861.000 € per il servizio SaaS proprietario AppDynamics (36 mesi). Il confronto delle alternative e l'analisi del lock-in sono rinviati al Business Case identificato (Allegato A.1, «Business-Case-2026-APM_V01»), pubblicato con dicitura OMISSIS: il documento quindi non è valutabile. Il riassunto nell'Allegato A considera open source, sviluppo interno e mercato, e i costi della soluzione scelta sono ben dettagliati. Nel testo disponibile, però, mancano la ricerca documentata su Developers Italia (C2) e la verifica dei 5 requisiti di ammissione, compresa l'esportazione dei dati (E3). Sul testo visibile l'esito sarebbe non conforme e l'indice 0,25. Non si accerta una violazione di legge: il documento pubblicato non mostra l'istruttoria.",
+ "sintesi": "Il documento è una delibera del CdA di CSI-Piemonte con la sua nota motivazionale. Indice una gara SDAPA da 861.000 € per il servizio SaaS proprietario AppDynamics, già in uso. Riassume l'esito di un confronto con il mercato e con l'open source e rinvia al Business Case (Allegato A.1), che è omissato. Il testo non mostra la ricerca su Developers Italia, i candidati nominati, i requisiti di ammissione del proprietario, i costi delle alternative né il costo di uscita.",
  "miglioramenti": [
-  "A3/C2: pubblicare il Business Case (Allegato A.1), oscurando solo i dati riservati, oppure riportarne in sintesi le alternative confrontate, compresa la ricerca su Developers Italia con data, parole chiave e risultati con link.",
-  "E3: dichiarare, con riscontro (contratto, scheda, certificazione), che il servizio rispetta interoperabilità, protezione dei dati, sicurezza e accessibilità, e che consente l'esportazione gratuita e completa dei dati in formato aperto.",
-  "C4/E1: nominare le soluzioni open source esaminate e indicare per ciascuna il requisito indispensabile non coperto e il costo o i tempi stimati per adattarla (requisito del progetto per C4).",
-  "F2/F3/B5: stimare il TCO sui 36 mesi per tutte le soluzioni, con lo stesso perimetro, e il costo di uscita e di migrazione invocato contro le alternative.",
-  "F6/G5: indicare la classe dei dati e la qualifica ACN del servizio cloud, e fissare la nuova valutazione prima della scadenza di dicembre 2029 (requisiti del progetto)."
+  "Pubblicare il Business Case Allegato A.1 o riportarne nel testo le alternative confrontate con criteri e costi (A3, G1)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia, per il riuso e per l'open source (C2, D1)",
+  "Nominare le soluzioni open source esaminate e, per ciascuna, il requisito indispensabile non coperto e il costo di adattamento (C4, E1)",
+  "Dichiarare, con un riscontro, interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione completa dei dati in formato aperto di AppDynamics (E3)",
+  "Stimare il costo di uscita e il TCO delle alternative con lo stesso perimetro (F2, F3)"
  ],
  "_meta": {
   "sha256": "e90699f1ff52a224b3545c29af86871929c1fbabc1a760eb0f7e986e1fa10227",
   "url": "https://trasparenza.csi.it/media/10999/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T13:11:18+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:48:02+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.30853020000000003
+  "costo_usd": 0.2752888
  },
  "_calcolato": {
   "esito": "non_valutabile",
-  "indice_qualita": 0.25,
+  "indice_qualita": 0.28,
   "bloccanti_mancanti": [
    "C2",
    "E3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

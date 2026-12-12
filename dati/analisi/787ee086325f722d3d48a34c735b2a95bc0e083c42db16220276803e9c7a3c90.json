@@ -1,24 +1,24 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
- "percorso": "completo",
+ "percorso": "semplificato",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 3,
-   "citazione": "CONSIGLIO DI AMMINISTRAZIONE SEDUTA DEL 29 SETTEMBRE 2025",
-   "nota": "Sono indicati l'ente, l'oggetto, la data, il CUI, la funzione che redige la nota (il RUP) e l'organo che la approva (il CdA). Il CIG non c'è, ma non è ancora stato assegnato in fase di indizione."
+   "citazione": "il presente approvvigionamento è contemplato nel “Programma Triennale degli Acquisti di Beni e Servizi 2025-2027”3 del CSI-Piemonte (rif. CUI F01995120019202400004)",
+   "nota": "Il documento indica l'ente, l'oggetto, la data della seduta, il CUI, il RUP (per ruolo), la funzione che redige e il CdA che approva. Il CIG non è indicato, ma la procedura è ancora da indire."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Sebbene alcune di queste, come OpenRPA, abbiano mostrato delle potenzialità, la maggior parte non soddisfa i requisiti di una soluzione di tipo enterprise",
-   "nota": "La nota considera l'open source (con OpenRPA nominato), una soluzione ibrida, lo sviluppo ex novo e le soluzioni commerciali. Il confronto però è sintetico: il dettaglio è rinviato al Business Case (Allegato A.1), che è omesso."
+   "citazione": "Sebbene alcune di queste, come OpenRPA, abbiano mostrato delle potenzialità, la maggior parte non soddisfa i requisiti di una soluzione di tipo enterprise8 (scalabilità, monitoraggio centralizzato, ecc.)",
+   "nota": "Il documento riassume un confronto fra open source, soluzione ibrida, sviluppo ex novo e soluzioni commerciali, e nomina almeno un candidato. L'analisi di dettaglio è nel Business Case (Allegato A.1), che è omesso."
   },
   {
    "id": "A5",
@@ -26,15 +26,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 17 novembre 2025",
-   "nota": "Il documento dice la data di pubblicazione ma non dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento riporta la data di pubblicazione ma non dice dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "onde garantire continuità rispetto alla scadenza del contratto attualmente in essere, fissata al 31 maggio 2026",
-   "nota": "Ci sono fabbisogno (automazione RPA), enti destinatari, budget, scadenza e volumi stimati. Manca la distinzione fra requisiti indispensabili e non indispensabili."
+   "citazione": "le esigenze del Consorzio che prevedono l’impiego dei robot nell'automazione limitato a progetti a ciclo di vita breve (o \"veloci\")",
+   "nota": "Il documento descrive finalità, enti destinatari, budget e vincolo temporale (scadenza del contratto al 31/5/2026). Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
@@ -42,15 +42,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Costituisce oggetto del presente approvvigionamento la fornitura a titolo di noleggio di licenze software della Robotic Process Automation Platform UiPath",
-   "nota": "Oggetto e finalità sono descritti a partire dal marchio UiPath. Le esigenze funzionali (scalabilità, monitoraggio centralizzato) sono solo accennate (requisito del progetto)."
+   "nota": "L'oggetto dell'acquisto è il prodotto UiPath. La motivazione funzionale (requisiti enterprise, continuità) è generica (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "offrono i benefici della continuità e sono compatibili con i vincoli temporali ed economici attuali",
-   "nota": "La continuità è un motivo della scelta, ma il costo di migrazione e di formazione non è stimato per le alternative (requisito del progetto)."
+   "citazione": "Tali soluzioni di fatto, pur presentando il rischio di un lock-in9 tecnologico, offrono i benefici della continuità",
+   "nota": "Il documento usa la continuità come argomento, ma non stima il costo di migrazione e formazione per ciascuna soluzione (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,39 +58,39 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nel testo non c'è traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia. La verifica dei cataloghi Consip e SCR riguarda gli strumenti di acquisto, non il riuso."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "come OpenRPA, abbiano mostrato delle potenzialità",
-   "nota": "OpenRPA è nominato, ma non è valutato su conformità, copertura dei requisiti, manutentore, comunità, PA che lo usano o adattabilità."
+   "citazione": "Sebbene alcune di queste, come OpenRPA, abbiano mostrato delle potenzialità",
+   "nota": "Il candidato OpenRPA è nominato ma non viene valutato con i parametri delle LG (conformità, manutentore, PA che lo usano, vitalità, costo di adattamento)."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "ma questa soluzione comporterebbe costi iniziali maggiori, a causa della competenza nell’uso della piattaforma unicamente da parte di personale altamente specializzato, e tempistiche non compatibili con la scadenza del contratto in essere",
-   "nota": "Si scarta l'open source in blocco («la maggior parte») e si scarta la soluzione ibrida per costi e tempi, senza cifre. Manca, per ogni soluzione, il requisito indispensabile non coperto (requisito del progetto)."
+   "citazione": "la maggior parte non soddisfa i requisiti di una soluzione di tipo enterprise8 (scalabilità, monitoraggio centralizzato, ecc.)",
+   "nota": "Lo scarto riguarda l'intera categoria open source. Non dice quale requisito non copre ciascuna soluzione né quanto costerebbe adattarla (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Valutazione Open Source: sono state esaminate diverse piattaforme",
-   "nota": "Una ricerca open source c'è stata, ma non risulta fatta su Developers Italia e non è documentata (data, parole chiave, risultati con link)."
+   "citazione": "sono state esaminate diverse piattaforme \"free ed open source\" per la RPA",
+   "nota": "Il documento dichiara un esame delle piattaforme open source, ma senza catalogo, data, parole chiave né elenco dei risultati."
   },
   {
    "id": "D3",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il catalogo europeo EU OSS Catalogue non è citato (requisito del progetto)."
+   "nota": "Percorso semplificato: rinnovo di un prodotto già in uso senza cambio di prodotto."
   },
   {
    "id": "D4",
@@ -98,31 +98,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La licenza di OpenRPA e delle altre piattaforme open source esaminate non è verificata."
+   "nota": "Per OpenRPA il documento non verifica né la licenza né la sua compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "a causa della competenza nell’uso della piattaforma unicamente da parte di personale altamente specializzato",
-   "nota": "La necessità di competenze specialistiche pesa contro l'ibrido, ma non si considera l'erogazione come servizio o da un fornitore (requisito del progetto)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento invoca la necessità di personale altamente specializzato per la soluzione ibrida, ma non considera l'erogazione come servizio o da un fornitore (requisito del progetto)."
   },
   {
    "id": "E1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "la maggior parte non soddisfa i requisiti di una soluzione di tipo enterprise",
-   "nota": "Il motivo dell'impossibilità è generico: requisiti «enterprise», continuità, tempi. Non è legato ai singoli candidati nominati e non ha stime di adattamento."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "questa soluzione comporterebbe costi iniziali maggiori, a causa della competenza nell’uso della piattaforma unicamente da parte di personale altamente specializzato, e tempistiche non compatibili con la scadenza del contratto in essere",
+   "nota": "La motivazione si richiama a requisiti (scalabilità, monitoraggio centralizzato), a un candidato nominato e ai tempi. Mancano cifre su costi e tempi di adattamento, che potrebbero essere nel Business Case omesso."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "non è contemplato lo scenario “MAKE” poiché la possibilità di implementare con tecnologie di base una piattaforma di Robotics Process Automation",
-   "nota": "Lo sviluppo ex novo è escluso per complessità, tempi e costi, ma senza stime, mentre l'importo è di 420.000 €."
+   "citazione": "non è contemplato lo scenario “MAKE” poiché la possibilità di implementare con tecnologie di base una piattaforma di Robotics Process Automation, data la complessità tecnica di tale approccio, al momento non risulterebbe perseguibile sia in termini di tempo che di costo",
+   "nota": "Lo sviluppo ex novo viene escluso senza alcuna stima di costi o tempi."
   },
   {
    "id": "E3",
@@ -130,15 +130,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "l’approvvigionamento rientra nell’ambito di applicazione delle disposizioni ISO 27001:2022, ISO/IEC 27017 e ISO/IEC 27018",
-   "nota": "Sicurezza e protezione dei dati sono richiamate per ambito di applicazione. Mancano interoperabilità, accessibilità ed esportazione gratuita e completa dei dati in formato aperto."
+   "nota": "Il documento tratta la sicurezza e la protezione dei dati. Non tratta interoperabilità, accessibilità né l'esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "sia in termini di funzionalità espresse sia in termini economici, la soluzione che, ad oggi, risponde maggiormente alle esigenze del Consorzio",
-   "nota": "Mancano il confronto su formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio, e il confronto economico fra le alternative."
+   "citazione": "che rappresenta, sia in termini di funzionalità espresse sia in termini economici, la soluzione che, ad oggi, risponde maggiormente alle esigenze del Consorzio",
+   "nota": "Il documento non confronta le soluzioni sui criteri del c. 1-bis (formati aperti, interoperabilità, sicurezza, livelli di servizio)."
   },
   {
    "id": "F2",
@@ -146,15 +146,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "La spesa prevista è stata definita a fronte di verifica delle condizioni economiche fissate nel listino prezzi UiPath per il 2026",
-   "nota": "I costi sono indicati solo per UiPath, con prezzi di listino e volumi. Non c'è un TCO con lo stesso perimetro per le alternative: potrebbe essere nel Business Case omesso."
+   "nota": "Il documento dettaglia i costi solo per UiPath (prezzi e volumi). Per le alternative c'è solo la frase «costi iniziali maggiori», senza cifre."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "presentando il rischio di un lock-in",
-   "nota": "Il rischio di lock-in è riconosciuto, ma il costo di uscita non è stimato."
+   "citazione": "pur presentando il rischio di un lock-in9 tecnologico",
+   "nota": "Il rischio di lock-in è citato, ma il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -162,15 +162,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il software è erogato «on cloud», ma la nota non indica né la classe dei dati né la qualifica ACN del servizio (requisito del progetto)."
+   "nota": "Le componenti sono messe a disposizione on cloud, ma il documento non indica la classe dei dati né la qualifica ACN del servizio (requisito del progetto)."
   },
   {
    "id": "G1",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "dalle risultanze di cui al Business Case, allegato alla presente, si intende proseguire con l’acquisizione di licenze a tempo determinato della piattaforma UiPath",
-   "nota": "La decisione rinvia alle risultanze del Business Case, che non è allegato. Il nesso fra confronto e scelta non si verifica dal testo (requisito del progetto)."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si noleggiano licenze: l'oggetto non comprende lo sviluppo né la modifica di software."
+   "nota": "Si acquistano licenze; il documento non prevede sviluppo o modifica del software della piattaforma."
   },
   {
    "id": "G5",
@@ -186,64 +186,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "La durata triennale del nuovo Accordo Quadro è stata definita in via prudenziale, considerata l’incertezza attuale circa la definizione ed i tempi di attuazione delle soluzioni “ibride”",
-   "nota": "Il collegamento con le soluzioni ibride future è un buon segnale, ma non c'è un impegno esplicito a rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La nota non dice dove sono trattati i dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "L'esposizione del fornitore a leggi extra-UE non è considerata."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La gestione delle chiavi crittografiche non è trattata."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Codice aperto, audit e API standard non sono trattati."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le dipendenze critiche da fornitori extra-UE non sono analizzate."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La continuità richiamata dalla ISO 22301 riguarda i servizi erogati, non il caso in cui il fornitore ritiri il prodotto o il supporto."
+   "nota": "Il documento collega la durata allo studio sulle soluzioni ibride, ma non dice quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
   "C2"
  ],
- "indice_qualita": 0.33,
+ "indice_qualita": 0.35,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
@@ -252,36 +203,36 @@
   "I5",
   "I7"
  ],
- "confidenza": "bassa",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante"
+  "allegato_mancante",
+  "tipo_documento_incerto"
  ],
- "sintesi": "La delibera indice il noleggio triennale di licenze UiPath (420.000 €). Il merito: la nota riconosce il lock-in e prevede di ridurre i volumi man mano che arriveranno alternative ibride. Una valutazione comparativa c'è, ma è sintetica: l'open source è scartato in blocco (OpenRPA nominato), l'ibrido e lo sviluppo ex novo sono esclusi per costi e tempi, senza cifre. Il Business Case con il dettaglio (Allegato A.1) è omesso. L'esito è non conforme perché manca la ricerca di soluzioni a riuso su Developers Italia (C2), che è un obbligo delle LG. Sono deboli anche i 5 requisiti di ammissione, il TCO comparato e il costo di uscita. La valutazione è redatta dall'in house che eroga il servizio agli enti.",
+ "sintesi": "Il documento è la deliberazione del CdA di CSI-Piemonte, con l'Allegato A, che indice un appalto specifico SDAPA per le licenze UiPath (proprietario, 420.000 €). Riassume un confronto con open source (OpenRPA), soluzione ibrida, sviluppo ex novo e soluzioni commerciali. Non documenta la ricerca su Developers Italia (C2, obbligo), né la licenza dei candidati, l'export dei dati, il costo di uscita e la qualifica cloud. Il Business Case (Allegato A.1) è omesso.",
  "miglioramenti": [
-  "C2/D1: documentare la ricerca su Developers Italia (riuso e open source), con data, parole chiave e risultati con link (LG Fasi 2.1 e 2.4).",
-  "C4/E1: per OpenRPA e le altre piattaforme esaminate, indicare il requisito indispensabile non coperto e il costo o i tempi stimati per adattarle (art. 68 c. 1-ter).",
-  "E3: verificare e riportare per UiPath interoperabilità, accessibilità ed esportazione gratuita e completa dei dati e delle automazioni in formato aperto (LG Fase 3.1).",
-  "F2/F3: pubblicare, anche per estratto, il TCO del Business Case con lo stesso perimetro per tutte le alternative e con la stima del costo di uscita (LG § 2.3.2, § 2.7).",
-  "F6: indicare la classe dei dati trattati e la qualifica ACN del servizio cloud UiPath (requisito del progetto, Regolamento ACN 21007/2024)."
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Per OpenRPA e per le altre piattaforme open source esaminate, indicare licenza, requisito indispensabile non coperto e costo o tempi di adattamento (C4, D4, C3)",
+  "Dichiarare per UiPath i 5 requisiti di ammissione, compresa l'esportazione gratuita e completa dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e i costi del ciclo di vita delle alternative con lo stesso perimetro (F3, F2)",
+  "Pubblicare o allegare il Business Case A.1 e indicare la classe dei dati e la qualifica ACN del servizio cloud (A3, F6)"
  ],
  "_meta": {
   "sha256": "787ee086325f722d3d48a34c735b2a95bc0e083c42db16220276803e9c7a3c90",
   "url": "https://trasparenza.csi.it/media/9624/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T12:49:42+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:28:31+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.37279819999999997
+  "costo_usd": 0.32541680000000006
  },
  "_calcolato": {
   "esito": "non_conforme",
-  "indice_qualita": 0.33,
+  "indice_qualita": 0.35,
   "bloccanti_mancanti": [
    "C2"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

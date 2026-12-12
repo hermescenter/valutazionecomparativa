@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.3",
- "tipo_documento": "determina_senza_valutazione",
+ "versione_requisiti": "0.4",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
  "requisiti": [
@@ -10,7 +10,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0009200/22 del 20/07/2022",
-   "nota": "Amministrazione, protocollo, data, oggetto e firmatario (Segretario Generale) sono indicati; manca il CIG e non è chiaro chi abbia redatto la valutazione. Requisito del progetto."
+   "nota": "Sono indicati l'amministrazione, il protocollo, la data, l'oggetto e il firmatario (Segretario Generale). Il CIG non è indicato."
   },
   {
    "id": "A3",
@@ -18,7 +18,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "C'è solo la formula di rito dell'art. 68 e un generico «all'esito di una analisi comparativa tra le varie soluzioni del mercato», senza alternative nominate né confronto. La valutazione non compare nel documento e non è richiamato un atto identificato."
+   "nota": "Il documento riporta la formula dell'art. 68 e afferma che è stata svolta un'«analisi comparativa tra le varie soluzioni del mercato», ma non nomina né confronta alternative."
   },
   {
    "id": "A5",
@@ -26,15 +26,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non si indica dove sia pubblicata la valutazione. Requisito del progetto."
+   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "software che consenta di integrare e automatizzare l’effettuazione di studi di User",
-   "nota": "Il fabbisogno (studi di User Experience, reclutamento dei partecipanti, reportistica) è descritto, ma senza distinguere i requisiti indispensabili da quelli non indispensabili e senza vincoli di tempo."
+   "citazione": "partecipanti secondo il target di riferimento, la raccolta dei risultati ottenuti e la successiva",
+   "nota": "Il fabbisogno (studi di User Experience sul TDH: interviste, reclutamento, reportistica) è descritto. Non distingue i requisiti indispensabili da quelli non indispensabili e non indica i vincoli di tempo."
   },
   {
    "id": "B4",
@@ -42,7 +42,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "software che consenta di integrare e automatizzare l’effettuazione di studi di User",
-   "nota": "Le esigenze sono espresse in termini di funzioni e il prodotto compare solo nella scelta. Si potrebbe renderle misurabili. Requisito del progetto."
+   "nota": "L'esigenza è descritta in termini funzionali. Il prodotto compare solo al momento della scelta."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non è invocata."
+   "nota": "Il documento non invoca la continuità con l'esistente."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna traccia di una ricerca nel catalogo Developers Italia: c'è solo l'affermazione di rito sull'impossibilità del riuso."
+   "nota": "Il documento non contiene alcuna traccia di ricerca sul catalogo Developers Italia (data, parole chiave, risultati)."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non sono indicati candidati a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le categorie riuso e open source sono escluse con una parafrasi del c. 1-ter, senza motivazioni specifiche. Requisito del progetto."
+   "nota": "Riuso e open source sono esclusi solo con la parafrasi dell'art. 68 c. 1-ter, senza soluzioni nominate né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è documentata alcuna ricerca di soluzioni open source."
+   "nota": "Il documento non contiene alcuna traccia di ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo EU OSS Catalogue. Requisito del progetto."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'impossibilità è affermata con la parafrasi dell'art. 68 c. 1-ter, senza legarla a requisiti indispensabili né a candidati nominati."
+   "nota": "La motivazione dell'impossibilità consiste nella parafrasi dell'art. 68 c. 1-ter, senza riferimenti a requisiti o a candidati."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto con lo sviluppo ex novo (make or buy)."
+   "nota": "Il documento non contiene un confronto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è verificato nessuno dei 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione dei dati in formato aperto)."
+   "nota": "Il documento non tratta nessuno dei 5 requisiti di ammissione, esportazione dei dati compresa."
   },
   {
    "id": "F1",
@@ -138,15 +138,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le soluzioni non sono confrontate con i criteri del c. 1-bis."
+   "nota": "Il documento non applica i criteri del c. 1-bis a soluzioni diverse."
   },
   {
    "id": "F2",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Compare solo l'importo massimo della licenza scelta (138.600 € IVA esclusa), senza costo del ciclo di vita né confronto con altre soluzioni."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "L’importo massimo di aggiudicazione della fornitura è determinato in € 138.600,00 (euro",
+   "nota": "È indicato solo l'importo massimo per la soluzione scelta, senza ciclo di vita, voci separate o confronto."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita né migrazione stimati; per una scelta proprietaria il requisito è bloccante."
+   "nota": "Il documento non indica un costo di uscita."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2022, anteriore all'1/8/2024."
+   "nota": "Il documento è del 20/07/2022, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -170,7 +170,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La decisione non discende da un confronto visibile nel documento. Requisito del progetto."
+   "nota": "La scelta non discende da un confronto documentato (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si acquista una licenza con ore di consulenza UX, senza sviluppare né modificare software."
+   "nota": "Il documento non prevede lo sviluppo né la modifica di software."
   },
   {
    "id": "G5",
@@ -186,55 +186,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La licenza è annuale, ma non si dice quando rifare la valutazione. Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato (opzionale)."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato (opzionale)."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato (opzionale)."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato (opzionale)."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato (opzionale)."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato (opzionale)."
+   "nota": "Per una licenza annuale il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -246,39 +198,39 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.1,
+ "indice_qualita": 0.12,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I2",
   "I3",
-  "I4"
+  "I4",
+  "I8"
  ],
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "La determina affida una licenza proprietaria annuale (Applause Platform, 138.600 € IVA esclusa) per gli studi di User Experience dell'Hub del Turismo Digitale. Il fabbisogno è descritto in modo funzionale, senza nominare un marchio, e questo è un buon punto di partenza. La valutazione comparativa però è solo affermata con la formula di rito dell'art. 68 e non è richiamato alcun atto identificato. Mancano: la ricerca documentata di soluzioni a riuso e open source, le motivazioni degli scarti, la dimostrazione dell'impossibilità, i requisiti di ammissione del proprietario, il TCO e il costo di uscita. L'esito «non conforme» dipende anche da requisiti di legge (A3, C2, D1, E1, E3, F3), non solo da requisiti del progetto.",
+ "sintesi": "Il documento è una determina del Ministero del Turismo per una licenza annuale Applause Platform (software proprietario) da 138.600 € IVA esclusa, con trattativa diretta su MePA. Descrive in termini funzionali l'esigenza di studi di User Experience per il TDH. Per la valutazione comparativa riporta solo la formula dell'art. 68. Non documenta la ricerca nei cataloghi, le alternative, i requisiti di ammissione né il costo di uscita.",
  "miglioramenti": [
-  "C2/D1: documentare la ricerca su Developers Italia (riuso e open source) con data, parole chiave (es. «user testing», «usability») e risultati con link; aggiungere il catalogo europeo (D3).",
-  "A3/E1/C4: nominare le alternative esaminate e, per ciascuna scartata, indicare il requisito indispensabile non coperto e perché adattarla costa troppo o richiede troppo tempo; richiamare questa motivazione nel dispositivo.",
-  "E3: verificare e riportare per la piattaforma scelta interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto, con riscontri contrattuali.",
-  "F2/F3: stimare il costo complessivo sul ciclo di vita per tutte le soluzioni, con voci separate e fonte dei prezzi, compreso il costo di uscita.",
-  "G5/B1: distinguere i requisiti indispensabili da quelli non indispensabili e indicare quando rifare la valutazione, visto che la licenza è annuale."
+  "Nominare le soluzioni confrontate e indicare per ciascuna i requisiti coperti, al posto della formula dell'art. 68 (A3)",
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per il riuso e l'open source (C2, D1)",
+  "Motivare l'impossibilità di usare riuso od open source con i requisiti indispensabili non coperti da candidati nominati (E1, C4)",
+  "Verificare e documentare per Applause Platform i 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e il TCO pluriennale di tutte le soluzioni confrontate (F3, F2)"
  ],
  "_meta": {
   "sha256": "9c883bfc5d6463ef478774edb59996ff7391c7a916ba70d35147963030b6243c",
   "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2022/07/Determina-APPLAUSE-PLATFORM-ASYSTEL-signed.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:35:34+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:33:03+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.19618219999999997
+  "costo_usd": 0.18190079999999997
  },
  "_calcolato": {
   "esito": "non_conforme",
-  "indice_qualita": 0.1,
+  "indice_qualita": 0.12,
   "bloccanti_mancanti": [
    "A3",
    "C2",
@@ -287,8 +239,7 @@
    "E1",
    "E3",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

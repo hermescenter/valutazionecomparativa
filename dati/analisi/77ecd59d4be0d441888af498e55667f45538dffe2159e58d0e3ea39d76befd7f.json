@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "riuso",
  "percorso": "semplificato",
@@ -9,16 +9,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "(DC20_038_MEPA)",
-   "nota": "Sono indicati l'ente (CSI-Piemonte per la Città Metropolitana di Torino), l'oggetto, il codice della procedura, le date (28/02/2020 e 3/04/2020) e i ruoli di RUP e firmatari. Manca il CIG (requisito del progetto)."
+   "citazione": "Torino, 3 aprile 2020",
+   "nota": "Il documento indica ente, oggetto, codice di procedura DC20_038_MEPA, data, RUP e firmatario con il loro ruolo. Non indica il CIG."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "ha svolto un’analisi comparativa e specifica indagine di mercato di cui al suddetto “Business Case”, individuando nel riuso del software open “VBG” la modalità ottimale per soddisfare l’esigenza emersa",
-   "nota": "Il testo spiega perché la soluzione attuale va sostituita, ma il confronto fra le alternative è rinviato all'Allegato A «Business Case», che non è fornito."
+   "citazione": "La soluzione attualmente in uso risulta ormai piuttosto obsoleta sotto il profilo tecnologico.",
+   "nota": "Il documento motiva con fatti del caso la sostituzione della soluzione in uso. Il confronto fra soluzioni è rinviato al Business Case (Allegato A), che non è nel testo."
   },
   {
    "id": "A5",
@@ -26,15 +26,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove sarà pubblicato. Requisito del progetto."
+   "nota": "Il documento non dice dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "in grado di evolvere e colloquiare più facilmente con altre applicazioni, con modalità a servizi (ad es. web services di tipo SOAP o RESTful), e che offra una migliore copertura funzionale",
-   "nota": "Il fabbisogno è descritto con fatti del caso: volumi delle pratiche, interoperabilità, pagoPA, budget e durata. I requisiti indispensabili non sono separati da quelli desiderabili."
+   "citazione": "in grado di evolvere e colloquiare più facilmente con altre applicazioni, con modalità a servizi (ad es. web services di tipo SOAP o RESTful)",
+   "nota": "Il documento descrive contesto, volumi (circa 100.000 pratiche), esigenze di interoperabilità (pagoPA, servizi web), budget e durata. Non distingue i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
@@ -42,7 +42,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "La Città Metropolitana di Torino ha manifestato quindi l’esigenza di dotarsi di una soluzione più moderna e completa dell’attuale",
-   "nota": "Le esigenze descrivono funzioni. Il prodotto compare solo nella scelta."
+   "nota": "Le esigenze sono espresse in termini di funzioni; il prodotto compare solo nella scelta."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non viene invocata: anzi, la soluzione in uso viene sostituita."
+   "nota": "Il documento non invoca la continuità: sostituisce la soluzione esistente."
   },
   {
    "id": "C2",
@@ -58,15 +58,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "messo a disposizione in riuso gratuito dalla Regione Umbria sul portale del catalogo nazionale del riuso (developers.italia.it)",
-   "nota": "Il catalogo è citato come fonte del software, ma la ricerca non è documentata: mancano data, parole chiave e altri risultati. Potrebbe essere nel Business Case, che non è fornito."
+   "nota": "Il documento nomina il catalogo Developers Italia e la soluzione trovata. Non indica data, parole chiave né gli altri risultati della ricerca."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’operatore economico che ha realizzato la soluzione open source con licenza EUPL-1.2 “VBG - Virtual Business Gate” per la Regione Umbria",
-   "nota": "Per il candidato sono indicati licenza, manutentore e PA che lo usa. Mancano la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e la copertura dei requisiti."
+   "citazione": "L’operatore economico che ha realizzato la soluzione open source con licenza EUPL-1.2 “VBG - Virtual Business Gate” per la Regione Umbria, è la società PA Evolution S.r.l.",
+   "nota": "Il documento indica licenza, realizzatore e una PA che usa la soluzione. Non riporta la conformità (interoperabilità, dati, sicurezza, accessibilità) né la copertura dei requisiti."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo fornito non viene scartato nessun candidato a riuso od open source."
+   "nota": "Il documento non indica candidati a riuso od open source scartati."
   },
   {
    "id": "D1",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È stato scelto il riuso e il percorso è semplificato."
+   "nota": "È stato scelto il riuso; percorso semplificato."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È stato scelto il riuso: il requisito non si applica. La licenza (EUPL-1.2) è comunque indicata."
+   "nota": "È stato scelto il riuso (la licenza EUPL-1.2 è comunque indicata)."
   },
   {
    "id": "D6",
@@ -114,7 +114,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è stato scelto un prodotto proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è stato scelto un prodotto proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E3",
@@ -130,15 +130,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è stato scelto un prodotto proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "con le altre piattaforme con le quali è opportuno poter colloquiare secondo standard nazionali (ad esempio i sistemi di pagamenti elettronici pagoPA)",
-   "nota": "L'interoperabilità è citata come esigenza, ma nel testo non c'è un confronto con i criteri del c. 1-bis (costo, formati, sicurezza, dati, livelli di servizio)."
+   "citazione": "Per tale motivo si è considerato diseconomico procedere con un’evoluzione che la portasse all’integrazione ed interoperabilità con le altre applicazioni",
+   "nota": "Il documento richiama costo e interoperabilità solo per scartare l'evoluzione della soluzione esistente, senza cifre. Non confronta le soluzioni sui criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’importo deriva da un preventivo informale del fornitore proposto sulla base delle attività richieste.",
-   "nota": "È indicato solo il costo dei servizi per la soluzione scelta. Manca il costo sul ciclo di vita (gestione, manutenzione, hosting) e manca il confronto."
+   "nota": "Il documento indica solo il costo dei servizi per 12 mesi della soluzione scelta. Non indica i costi del ciclo di vita né quelli delle alternative."
   },
   {
    "id": "F3",
@@ -154,15 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il costo di uscita. Non è bloccante, perché la soluzione scelta è a riuso."
-  },
-  {
-   "id": "F6",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
-   "citazione": "",
-   "nota": "Il documento è del 2020, prima dell'1/8/2024, e non riguarda un servizio cloud."
+   "nota": "Il documento prevede la migrazione dei dati dalla soluzione esistente, ma non stima il costo di uscita dalla nuova soluzione (non bloccante per il riuso)."
   },
   {
    "id": "G1",
@@ -170,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il percorso è semplificato."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -178,7 +170,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È prevista una personalizzazione del software, ma il testo non indica titolarità delle modifiche, rilascio con licenza aperta, publiccode.yml o allegati LG. Requisito del progetto."
+   "nota": "Il documento affida servizi di personalizzazione, ma non dice nulla su titolarità e rilascio delle modifiche con licenza aperta né su publiccode.yml (requisito del progetto)."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Documento del 2020, precedente al Regolamento ACN 2024."
   },
   {
    "id": "G5",
@@ -186,95 +186,47 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non dice quando rifare la valutazione. Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Opzionale: il testo non dice dove sono trattati i dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Opzionale: non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Opzionale: non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "soluzione open source con licenza EUPL-1.2",
-   "nota": "Il codice è aperto, con licenza indicata, e le interfacce sono a servizi standard (SOAP/REST)."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Opzionale: non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Opzionale: la dipendenza da un solo fornitore («unico detentore delle competenze») non è affrontata come rischio di continuità."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [],
  "indice_qualita": 0.31,
  "esito": "non_valutabile",
  "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
- "sovranita_digitale": 1,
  "segnali": [
   "I2",
   "I4",
-  "I7"
+  "I7",
+  "I9"
  ],
- "confidenza": "media",
+ "confidenza": "bassa",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante"
+  "allegato_mancante",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il provvedimento di CSI-Piemonte sceglie il riuso del software open source VBG (EUPL-1.2), che la Regione Umbria rende disponibile su Developers Italia: è una scelta coerente con l'art. 68 CAD. Il fabbisogno è descritto bene, con volumi, interoperabilità e pagoPA, ed è neutrale rispetto ai prodotti. L'analisi comparativa però è rinviata all'Allegato A «Business Case – Soluzione per la gestione delle Concessioni Stradali», che non è fornito. Per questo il documento è non valutabile. Nel testo disponibile mancano: la documentazione della ricerca nel catalogo, il TCO con il costo di uscita, le clausole sul rilascio delle personalizzazioni e l'indicazione di dove viene pubblicato il documento. La valutazione la scrive CSI, ente in house dell'amministrazione.",
+ "sintesi": "Il documento è il provvedimento con cui CSI Piemonte, ente in house, avvia l'affidamento diretto (38.000 €) dei servizi di personalizzazione di VBG, software open source in riuso della Regione Umbria (EUPL-1.2), per la Città Metropolitana di Torino. Descrive le esigenze e cita il catalogo Developers Italia. Per l'analisi comparativa rinvia al Business Case (Allegato A), che non è nel testo: per questo l'esito è non valutabile. La valutazione è redatta dall'in house che riceve l'affidamento.",
  "miglioramenti": [
-  "A3: pubblicare insieme al provvedimento l'Allegato A «Business Case», che contiene il confronto fra le alternative, oppure riportarne una sintesi nelle Motivazioni.",
-  "C2: documentare la ricerca su Developers Italia: data, parole chiave, risultati con link ed esito per ciascuno.",
-  "G3: prevedere che le personalizzazioni di VBG siano di titolarità della PA e rilasciate con licenza EUPL-1.2 e publiccode.yml, come indicano l'art. 69 CAD e le LG § 3.7-3.9 (requisito del progetto).",
-  "F2/F3: stimare il costo sul ciclo di vita (gestione, manutenzione, hosting) e il costo di uscita, anche in forma sintetica.",
-  "C3: dichiarare per VBG la conformità su interoperabilità, protezione dei dati, sicurezza e accessibilità, e la copertura dei requisiti."
+  "Allegare o pubblicare il Business Case (Allegato A) con il confronto fra le soluzioni (A3)",
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia (C2)",
+  "Riportare per VBG la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e la copertura dei requisiti (C3)",
+  "Prevedere titolarità e rilascio delle personalizzazioni con licenza aperta e publiccode.yml (G3)",
+  "Stimare il costo sul ciclo di vita, compreso il costo di uscita (F2, F3)"
  ],
  "_meta": {
   "sha256": "77ecd59d4be0d441888af498e55667f45538dffe2159e58d0e3ea39d76befd7f",
   "url": "https://trasparenza.csi.it/media/3671/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T12:48:08+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:27:15+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1980542
+  "costo_usd": 0.18435279999999998
  },
  "_calcolato": {
   "esito": "non_valutabile",
   "indice_qualita": 0.31,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 1
+  "bloccanti_mancanti": []
  },
  "_controlli": []
 }

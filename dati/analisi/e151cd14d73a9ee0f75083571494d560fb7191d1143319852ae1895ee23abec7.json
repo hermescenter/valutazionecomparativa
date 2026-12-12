@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -7,18 +7,18 @@
   {
    "id": "A1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
+   "presenza": "parziale",
+   "qualita": 1,
    "citazione": "Relazione istruttoria ai sensi dell’art. 7 del decreto legislativo 31 marzo 2023 n. 36",
-   "nota": "Sono indicati ufficio (Area Sistemi Informativi), oggetto, offerta di riferimento e RUP con il decreto di nomina. Mancano la data della relazione e il CIG (requisito del progetto)."
+   "nota": "Il documento indica l'oggetto, l'ufficio (Area Sistemi Informativi) e il ruolo del RUP. Nel testo estratto non compaiono il nome dell'ente, la data del documento e il CIG (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Fra le soluzioni Open Source accreditata AgID con funzionalità per la pianificazione strategica è stata rilevata una",
-   "nota": "Sono nominate e discusse alternative concrete (Gzoom open source, PP&C a riuso) e c'è un confronto di costi su MePA. Il percorso LG non è però completo: mancano licenza, requisiti di ammissione e costo di uscita."
+   "citazione": "È stata effettuata una comparazione dei costi rilevati sul Mercato Elettronico della Pubblica Amministrazione",
+   "nota": "Il documento nomina le alternative (PP&C a riuso, Gzoom open source) e le confronta con la soluzione CINECA su integrazioni, competenze e costi."
   },
   {
    "id": "A5",
@@ -26,23 +26,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove viene pubblicato. Per rimediare basta indicare la sezione di Amministrazione trasparente (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "definire gli indicatori, determinarne la baseline e associarli agli obiettivi e valorizzare i target attesi;",
-   "nota": "Il fabbisogno funzionale è descritto in modo dettagliato. Non sono distinti i requisiti indispensabili da quelli desiderabili e non sono esplicitati i vincoli di tempo."
+   "citazione": "rappresentare la coerenza delle politiche di Ateneo con le mission e con gli indirizzi strategici;",
+   "nota": "Le funzioni richieste sono elencate in dettaglio e il budget è indicato. Non distingue i requisiti indispensabili da quelli desiderabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l’adozione dei moduli CINECA CPM SPRINT e UGOV HR Valutazione prestazioni, poiché la gestione dei piani",
-   "nota": "La richiesta iniziale nomina il prodotto, ma le esigenze sono poi espresse come funzioni. L'integrazione nativa con i moduli U-GOV, che di fatto favorisce CINECA, è motivata (requisito del progetto)."
+   "citazione": "l’adozione dei moduli CINECA CPM SPRINT e UGOV HR Valutazione prestazioni",
+   "nota": "La richiesta d'origine nomina il prodotto, ma le esigenze sono descritte come funzioni, compresa l'integrazione automatica con i sistemi di personale e budget (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,15 +50,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "si ritiene non opportuno valutare in questo momento una sostituzione del modulo",
-   "nota": "La continuità con l'esistente pesa sulla scelta, ma i costi di migrazione e di integrazione delle alternative sono descritti senza cifre. Per migliorare: stimarli per ciascuna soluzione (requisito del progetto)."
+   "nota": "Il documento invoca la continuità con il modulo avviato nel 2022 e cita i costi di integrazione e migrazione senza stimarli per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "valore “Software a riuso”, mantenendo il selettore relativo allo “stato di sviluppo” impostato sul valore “stabile”",
-   "nota": "Ricerca su Developers Italia ben documentata: filtri, parole chiave, numero di risultati ed esiti allegati. Manca la data della ricerca."
+   "citazione": "Il testo utilizzato per le ricerche (che utilizza le parole in OR) è stato “Pianificazione strategica”",
+   "nota": "Il documento indica il catalogo, i filtri, le parole chiave e il numero dei risultati (13), con un allegato. Non indica la data della ricerca."
   },
   {
    "id": "C3",
@@ -66,15 +66,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Pubblicata da ATS Città metropolitana di Milano e usata da una amministrazione",
-   "nota": "Per PP&C sono indicati il manutentore, le PA che lo usano, la tecnologia e la copertura funzionale. Manca la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) chiesta dalla LG Fase 2.2."
+   "nota": "Per PP&C sono indicati titolare, PA utilizzatrice, tecnologie, competenze e copertura funzionale. Non è riportata la conformità dichiarata (interoperabilità, protezione dei dati, sicurezza, accessibilità)."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "come ad esempio il modulo per la gestione del budget che è il cuore di questo applicativo e per il quale",
-   "nota": "Ogni scarto ha motivi specifici: integrazioni con budget, contabilità e anagrafiche, infrastruttura, sovrapposizioni. Il costo dell'adattamento non è quantificato (requisito del progetto)."
+   "citazione": "come ad esempio il modulo per la gestione del budget che è il cuore di questo applicativo",
+   "nota": "PP&C e Gzoom sono scartati con motivi specifici (integrazioni con budget e personale, importazioni manuali). I costi e i tempi di adattamento non sono quantificati (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "la ricerca relativa all’esistenza di soluzioni Open Source è stata effettuata impostando l’apposito selettore sul",
-   "nota": "La ricerca open source su Developers Italia è documentata con filtri e parole chiave, e i risultati sono allegati. Manca la data della ricerca."
+   "nota": "La ricerca open source su Developers Italia è documentata con filtri, parole chiave, esito (Gzoom) e allegato. Manca la data."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto): requisito del progetto escluso."
+   "nota": "Percorso semplificato (rinnovo dello stesso prodotto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per Gzoom non si verificano la licenza (approvata OSI) né la sua compatibilità con l'uso previsto. Per rimediare: indicare la licenza e il repository."
+   "nota": "Il documento non verifica la licenza di Gzoom."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "dalle quali si evince che il canone SaaS comprensivo di Assistenza, Manutenzione correttiva e adeguativa",
-   "nota": "Il documento invoca la mancanza di competenze, ma per Gzoom considera anche l'erogazione SaaS da un fornitore. Per PP&C questa opzione non è esaminata (requisito del progetto)."
+   "nota": "Le competenze interne sono invocate per PP&C. Per Gzoom il documento considera l'erogazione come servizio SaaS da fornitore, con i prezzi MePA (requisito del progetto)."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Come indicato nei paragrafi precedenti, non è stato rilevato alcun prodotto disponibile in modalità riuso o",
-   "nota": "La motivazione è legata a candidati nominati e a requisiti di integrazione. I costi e i tempi di adattamento non sono quantificati."
+   "nota": "La motivazione richiama i requisiti di integrazione e i candidati nominati. I costi di adattamento non sono stimati."
   },
   {
    "id": "E2",
@@ -122,39 +122,39 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Nello sviluppo di una applicazione ad hoc (opzione make), le competenze e le risorse per potere affrontare lo",
-   "nota": "Lo sviluppo ex novo è considerato e scartato per motivi di competenze e di proporzionalità. Nel percorso semplificato questa spiegazione sintetica basta."
+   "nota": "Il documento spiega perché lo sviluppo ex novo non è proporzionato (competenze, esigenze comuni agli atenei), senza stima di costi."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "nonché una più efficace estrazione dei dati in caso di sostituzione di un sistema o di un componente applicativo.",
-   "nota": "Interoperabilità (API), protezione dei dati (CINECA responsabile del trattamento) e qualifica cloud sono richiamate. Mancano l'accessibilità e l'esportazione gratuita e completa dei dati in formato aperto."
+   "citazione": "attività di database administration (backup, import ed export dei dati",
+   "nota": "Il documento cita la qualificazione ACN, la nomina a responsabile del trattamento e l'export dei dati. Non tratta l'accessibilità e non precisa che l'esportazione è gratuita, completa e in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il Data Center di CINECA è qualificato sul marketplace ACN come CSP e offre una serie di servizi SaaS",
-   "nota": "Il confronto tocca costo, interoperabilità, sicurezza e livelli di assistenza. Mancano i formati e le interfacce aperti come criterio comparato."
+   "citazione": "Il Data Center di CINECA è qualificato sul marketplace ACN come CSP (Cloud Service Provider)",
+   "nota": "Il confronto riguarda costi, integrazione, sicurezza (qualifica ACN) e livelli di servizio dell'help desk. Formati aperti e protezione dei dati non sono confrontati fra le soluzioni."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "È stata effettuata una comparazione dei costi rilevati sul Mercato Elettronico della Pubblica Amministrazione",
-   "nota": "Ci sono cifre con fonte (MePA, date) e la metodologia TCO è descritta. Il perimetro però non è omogeneo: i costi di integrazione di Gzoom non sono stimati e manca il ciclo di vita."
+   "citazione": "L’importo complessivo dei canoni di servizio relativi all’utilizzo del modulo CPM SPRINT e servizi",
+   "nota": "Il documento riporta il costo CINECA (40.287,02 €) e i prezzi MePA di Gzoom con la data. I costi di integrazione dell'alternativa non sono quantificati e il perimetro non è uguale; per il resto rinvia alla valutazione del 2019 (Rep. 16/2019)."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "annui per l’uso degli strumenti in uso durante una fase di migrazione, avvio e sostituzione al fine di non",
-   "nota": "Il rischio di lock-in è riconosciuto, ma il costo di uscita da SPRINT non è stimato. La valutazione Rep. 16/2019 è solo richiamata e non è nel testo."
+   "citazione": "sarebbe necessario continuare a corrispondere al Consorzio CINECA i costi",
+   "nota": "Il documento cita il lock-in e i costi durante una migrazione, senza stimare il costo di uscita dalla soluzione scelta."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2023, anteriore all'1/8/2024."
+   "nota": "Documento del 2023, precedente all'1/8/2024."
   },
   {
    "id": "G1",
@@ -170,7 +170,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato: requisito del progetto escluso."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Servizio SaaS senza sviluppo o modifica di software per l'Ateneo."
+   "nota": "L'affidamento riguarda l'uso di un servizio esistente, senza sviluppo o modifica per l'ente."
   },
   {
    "id": "G5",
@@ -186,62 +186,13 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Anche qualora si decidesse di agire in tal senso, e questa Amministrazione verifica periodicamente lo stato degli",
-   "nota": "La durata 2023-2024 è indicata e si cita una verifica periodica, ma non quando né in quali casi si rifà la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La localizzazione dei dati non è indicata."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "la strategia di sviluppo tecnologico delle soluzioni: l’architettura applicative delle nuove soluzioni è",
-   "nota": "Le API sono citate come percorso del fornitore, senza standard aperti né diritto di audit."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "nota": "Il documento indica una verifica periodica del mercato e la durata biennale, senza fissare quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [],
- "indice_qualita": 0.53,
+ "indice_qualita": 0.51,
  "esito": "parzialmente_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I4",
   "I5",
@@ -252,29 +203,28 @@
  "motivi_revisione": [
   "testo_incompleto_o_ocr"
  ],
- "sintesi": "Relazione istruttoria per il rinnovo in house a CINECA del modulo CPM SPRINT (2023-2024, 40.287 € IVA esclusa). Il documento fa una valutazione vera. Documenta bene la ricerca su Developers Italia (filtri, parole chiave, allegati). Esamina due alternative nominate (PP&C a riuso, Gzoom open source) con motivi di scarto specifici e confronta i prezzi MePA. Restano deboli i requisiti di ammissione del proprietario: mancano l'accessibilità e l'export gratuito in formato aperto. Mancano anche la stima del costo di uscita, la verifica della licenza di Gzoom e la quantificazione dei costi di integrazione delle alternative. Esito parzialmente conforme: nessun bloccante a zero, ma E3 e F3 sono sotto 2 e l'indice è basso. Testo troncato negli allegati.",
+ "sintesi": "Il documento è la relazione istruttoria per il rinnovo biennale, tramite affidamento in house a CINECA, del modulo proprietario CPM SPRINT. Documenta le ricerche su Developers Italia per il riuso e l'open source, con parole chiave, filtri e allegati. Scarta PP&C e Gzoom con motivi legati alle integrazioni e confronta i prezzi MePA. Mancano la verifica della licenza, l'accessibilità e l'export in formato aperto della soluzione scelta e la stima del costo di uscita. Il testo è troncato.",
  "miglioramenti": [
-  "E3: dichiarare, con riscontro contrattuale, accessibilità ed esportazione gratuita e completa dei dati di SPRINT in formato aperto (LG Fase 3.1).",
-  "F3: stimare il costo di uscita da SPRINT (migrazione dei dati, integrazioni, doppio canone durante la transizione) e riportare nel testo i dati della valutazione Rep. 16/2019.",
-  "F2/C4: quantificare i costi di integrazione di Gzoom e PP&C con U-Budget, U-GOV e CSA, per confrontare un TCO con lo stesso perimetro.",
-  "D4: indicare la licenza di Gzoom e verificare che sia approvata OSI e compatibile con l'uso previsto.",
-  "G5/A5: indicare quando si rifarà la valutazione (per esempio prima del rinnovo 2025) e dove è pubblicata la relazione."
+  "Dichiarare per CPM SPRINT accessibilità ed esportazione gratuita e completa dei dati in formato aperto, con riscontro contrattuale (E3)",
+  "Stimare il costo di uscita da CPM SPRINT, cioè migrazione dei dati e ricostruzione delle integrazioni (F3)",
+  "Quantificare i costi di integrazione di Gzoom e calcolare il TCO con lo stesso perimetro per tutte le soluzioni (F2)",
+  "Verificare e riportare la licenza di Gzoom e la sua approvazione OSI (D4)",
+  "Indicare la data delle ricerche su Developers Italia e i link ai risultati (C2)"
  ],
  "_meta": {
   "sha256": "e151cd14d73a9ee0f75083571494d560fb7191d1143319852ae1895ee23abec7",
   "url": "https://www.uninsubria.it/sites/default/files/2023-09/Relazione_Istruttoria_allegati.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T13:26:00+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T11:01:38+01:00",
   "testo_tagliato": true,
-  "costo_usd": 0.5459382
+  "costo_usd": 0.5298168000000001
  },
  "_calcolato": {
   "esito": "parzialmente_conforme",
-  "indice_qualita": 0.53,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 0
+  "indice_qualita": 0.51,
+  "bloccanti_mancanti": []
  },
  "_controlli": []
 }

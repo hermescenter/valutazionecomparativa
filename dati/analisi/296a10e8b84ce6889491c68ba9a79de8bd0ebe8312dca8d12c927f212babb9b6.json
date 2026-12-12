@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -10,7 +10,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Relazione istruttoria ai sensi dell’art.192 del decreto legislativo 18 aprile 2016 n. 50 e s.m.i.",
-   "nota": "Sono indicati l'ufficio (Area Sistemi Informativi), l'oggetto, l'offerta e la data della firma digitale. Mancano il CIG e il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
+   "nota": "Il documento indica ufficio (Area Sistemi Informativi), oggetto, periodo, numero dell'offerta e data della firma digitale. Non indica il CIG né il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -18,7 +18,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Una soluzione commerciale disponibile sul mercato che presenta caratteristiche analoghe a quella oggetto",
-   "nota": "Il documento nomina e discute una soluzione a riuso (Partecipo) e una commerciale (EasyLesson), oltre alla soluzione scelta. Il confronto c'è, ma non segue tutto il percorso delle LG."
+   "nota": "Il documento nomina e confronta una soluzione a riuso (Partecipo di ISPRA) e una commerciale (EasyLesson/EasyAcademy) con la soluzione scelta. Il percorso delle LG non è completo né verificabile in tutte le fasi."
   },
   {
    "id": "A5",
@@ -26,39 +26,39 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove sarà pubblicato. Per migliorare: indicare la pubblicazione in Amministrazione trasparente (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Allo scopo di regolare il flusso di accesso alle strutture didattiche per la frequenza delle lezioni da parte degli",
-   "nota": "Il fabbisogno è descritto (contingentare gli accessi, tracciare i contatti), insieme a requisiti tecnici come l'autenticazione SAML/Shibboleth e l'integrazione con libretto e orario. Non c'è una distinzione esplicita fra requisiti indispensabili e non, e mancano i vincoli di budget e di tempo."
+   "citazione": "di contingentare gli accessi alle aule universitarie e integrata con il sistema Esse3 e con l’applicazione University",
+   "nota": "Il fabbisogno (contingentamento degli accessi, tracciamento dei contatti, integrazione con carriera e orario, autenticazione SAML/SPID) è descritto. Non distingue requisiti indispensabili e non, né indica vincoli di budget e di tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’adozione dell’applicazione Student Booking, da un lato, consente all’Ateneo di regolamentare il flusso degli",
-   "nota": "L'esigenza nasce già legata al prodotto (l'Ateneo ha chiesto a CINECA di adottare Student Booking), con una motivazione funzionale. Per migliorare: scrivere le esigenze come funzioni, senza nominare il prodotto (requisito del progetto)."
+   "citazione": "studenti nel rispetto delle misure definite nel protocollo di sicurezza, l’Ateneo ha richiesto a CINECA di",
+   "nota": "L'esigenza è presentata insieme al prodotto già richiesto (Student Booking) e all'integrazione con prodotti dello stesso fornitore (Esse3, University Planner). Per migliorare: descrivere le funzioni e le interfacce richieste indipendentemente dal prodotto (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "(per integrazione sui flussi e sui dati) a quelle di Student Booking richiederebbe la sostituzione di più",
-   "nota": "La continuità con Esse3 e University Planner pesa molto sulla scelta. I costi di sostituzione sono elencati per voce ma senza cifre, né per l'alternativa né per la soluzione scelta (requisito del progetto)."
+   "citazione": "componenti applicative con tutti i costi diretti e indiretti che ne deriverebbero, come indicato in precedenza.",
+   "nota": "La continuità con la suite CINECA in uso è il motivo principale; il costo di sostituzione è elencato per voci ma non stimato per nessuna soluzione (requisito del progetto)."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "La ricerca relativa all’esistenza di soluzioni a riuso è stata effettuata, mantenendo come",
-   "nota": "La ricerca su Developers Italia è documentata con parole chiave («Online Booking»), filtri ed esito (Partecipo di ISPRA). Mancano la data della ricerca e i link ai risultati. Inoltre la ricerca sembra fatta dopo l'adozione sperimentale del 2020."
+   "citazione": "ambito di ricerca “Online Booking” e senza restringere l’ambito di applicazione all’ambito",
+   "nota": "La ricerca su Developers Italia è documentata con parola chiave, filtri ed esito (una soluzione a riuso). Mancano la data della ricerca e i link ai risultati."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "esclusivamente presso la struttura che l’ha realizzata ed è stata concepita in maniera “generalizzata” e",
-   "nota": "Di Partecipo si esaminano la diffusione, l'architettura, l'interoperabilità e l'autenticazione (SAML, SPID). Mancano la licenza, il manutentore, la vitalità del progetto, l'accessibilità e la protezione dei dati."
+   "nota": "Per il candidato Partecipo il documento esamina PA che lo usano, integrazione, autenticazione (SAML, SPID, CAS). Non considera manutentore, vitalità, accessibilità, protezione dei dati e sicurezza."
   },
   {
    "id": "C4",
@@ -74,15 +74,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "risulta supportare il protocollo SAML per autenticazione Shibboleth usata dall’Ateneo per l’accesso ai servizi",
-   "nota": "Partecipo è scartato per requisiti precisi (SAML/Shibboleth, SPID, integrazione con libretto e orario). Non si stimano il costo e i tempi per adattarlo (requisito del progetto)."
+   "nota": "Lo scarto di Partecipo indica requisiti specifici non coperti (integrazione, SAML/Shibboleth, SPID). Non stima costo o tempi dell'adattamento (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "La ricerca relativa all’esistenza di soluzioni Open Source è stata effettuata impostando come",
-   "nota": "La ricerca open source su Developers Italia indica parole chiave e filtro. Mancano la data e l'elenco dei risultati con i link: l'esito («non esiste una piattaforma») è dichiarato senza dettagli."
+   "citazione": "Ad oggi non esiste una piattaforma Open Source accreditata AgID in grado di soddisfare il fabbisogno di",
+   "nota": "La ricerca open source su Developers Italia è documentata con parola chiave e filtro; l'esito è espresso in forma generica, senza data né elenco dei risultati esaminati."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (30.000 € IVA esclusa in quattro anni): D3 non si applica."
+   "nota": "Percorso semplificato (importo complessivo di 30.000 € IVA esclusa)."
   },
   {
    "id": "D4",
@@ -98,15 +98,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è nominato nessun candidato open source."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il documento invoca la scarsità di competenze interne, ma non considera l'open source erogato come servizio o da un fornitore (requisito del progetto)."
+   "nota": "Le competenze interne sono richiamate per lo sviluppo in proprio, non per scartare l'open source."
   },
   {
    "id": "E1",
@@ -114,47 +114,47 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Per le ragioni esposte l’applicazione non può essere presa in considerazione per le esigenze dell’Ateneo.",
-   "nota": "L'esclusione del riuso si fonda su requisiti precisi e su un candidato nominato. Mancano i costi e i tempi di adattamento, e le conclusioni non richiamano esplicitamente l'impossibilità."
+   "nota": "La motivazione si lega a requisiti specifici e a un candidato nominato. Mancano costi o tempi di adattamento e le conclusioni non la richiamano."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "In particolare, l’opzione “make” presuppone la presenza di una",
-   "nota": "Il confronto make or buy resta generale, legato alle risorse IT interne. Non si spiega perché sviluppare questa specifica applicazione non sia proporzionato."
+   "citazione": "buy) e lo sviluppo software interno (opzione make). Nell’opzione buy occorre poi individuare un compromesso",
+   "nota": "Il confronto make or buy è trattato in termini generali (risorse e competenze interne), senza riferimento a costi o tempi per questo caso."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "attività di database administration (backup, import ed export dei dati, aggiornamento del data base connesso",
-   "nota": "Sono richiamati l'integrazione, il trattamento dei dati e l'export dei dati in generale. La qualificazione SaaS risulta solo richiesta. Non sono dichiarati né l'accessibilità né l'esportazione gratuita e completa dei dati in formato aperto."
+   "citazione": "derivanti al CINECA dalla nomina di quest’ultimo a Responsabile esterno del trattamento di dati personali.",
+   "nota": "Sono richiamati protezione dei dati, integrazione e qualificazione cloud del fornitore. Non sono indicate accessibilità né l'esportazione gratuita e completa dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il valore aggiunto e sostanziale del modulo riguarda appunto il suo grado di integrazione e interazione con le",
-   "nota": "Il confronto poggia quasi solo sull'integrazione. Costo complessivo, formati aperti, sicurezza e protezione dei dati non sono confrontati fra le soluzioni; i livelli di servizio sono descritti solo per CINECA."
+   "citazione": "indicati dall’Ateneo, che comporti un intervento di durata non superiore alla mezza giornata; il servizio di help",
+   "nota": "Livelli di servizio, interoperabilità e dati sono descritti solo per la soluzione scelta, non confrontati fra le soluzioni."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’importo complessivo dei canoni relativi alla piattaforma Student Booking sul periodo 1° gennaio",
-   "nota": "Il TCO è descritto come metodo, ma ci sono cifre solo per il canone della soluzione scelta. Mancano stime per EasyLesson o per il riuso."
+   "citazione": "2021 - 31 dicembre 2024 ammonta a € 30.000,00 IVA esclusa.",
+   "nota": "È indicato solo il canone della soluzione scelta; le voci del TCO sono elencate in astratto senza importi per le alternative."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Questo trend è ritenuto positivo poiché contribuirà a ridurre fenomeni di lock-in eventualmente in essere",
-   "nota": "Il rischio di lock-in è citato, ma il costo di uscita da Student Booking non è stimato."
+   "citazione": "Nella valutazione della congruità è necessario prendere in considerazione il costo di migrazione verso una o più",
+   "nota": "Il costo di migrazione e il lock-in sono citati ma non stimati."
   },
   {
    "id": "F6",
@@ -170,7 +170,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato: G1 non si applica."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si acquisisce l'uso di un prodotto esistente, senza sviluppi commissionati dall'Ateneo."
+   "nota": "Si acquisisce un servizio esistente del consorzio; il documento non prevede sviluppi o modifiche per l'Ateneo."
   },
   {
    "id": "G5",
@@ -186,62 +186,13 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "e questa Amministrazione verifica periodicamente lo stato degli strumenti disponibili sul mercato, sarebbe",
-   "nota": "Si dichiara una verifica periodica generica. Manca un impegno a rifare la valutazione alla scadenza del 31/12/2024 (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Il Data Center di CINECA è qualificato come CSP (Cloud Service Provider) dal 7 marzo 2019 come risulta dal",
-   "nota": "Il data center di CINECA è indicato, ma non si dichiara esplicitamente che i dati sono trattati in UE."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "fornendo interfacce di microservizi attraverso le quali sarà possibile un’integrazione con procedure esterne",
-   "nota": "Le API sono annunciate solo come evoluzione futura."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "nota": "Il documento indica una verifica periodica generica, senza scadenza o evento che faccia rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [],
- "indice_qualita": 0.44,
+ "indice_qualita": 0.47,
  "esito": "parzialmente_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
@@ -254,29 +205,28 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "La relazione sull'affidamento in house a CINECA di Student Booking (30.000 € in 2021-2024) documenta in modo apprezzabile la ricerca su Developers Italia: parole chiave, filtri e un candidato a riuso (Partecipo), scartato per requisiti precisi come SAML e SPID. Nomina anche un'alternativa commerciale. Le esigenze però nascono già legate al prodotto e la ricerca sembra fatta dopo l'adozione sperimentale del 2020. I costi sono indicati solo per la soluzione scelta, il costo di uscita non è stimato e i requisiti di ammissione del proprietario, in particolare l'export dei dati in formato aperto, sono dichiarati solo in parte. Nessun bloccante è a zero; l'indice è basso (0,44).",
+ "sintesi": "Il documento è la relazione istruttoria (art. 192 d.lgs. 50/2016) per l'affidamento in house a CINECA di Student Booking, 30.000 € per il periodo 2021-2024. Documenta la ricerca su Developers Italia con parola chiave e filtri e scarta la soluzione a riuso Partecipo per requisiti specifici; confronta anche una soluzione commerciale. Non contiene stime di TCO e del costo di uscita per le alternative, la verifica dei requisiti di ammissione né il riferimento alla pubblicazione.",
  "miglioramenti": [
-  "E3: dichiarare, con un riscontro nel contratto o in una scheda, interoperabilità, sicurezza, accessibilità, protezione dei dati ed esportazione gratuita e completa dei dati in formato aperto.",
-  "F2/F3: stimare il TCO sul quadriennio con lo stesso perimetro per Student Booking, EasyLesson e il riuso adattato, compreso il costo di uscita da Student Booking.",
-  "B4: scrivere le esigenze come funzioni misurabili (prenotazione, integrazione con libretto e orario via API, SSO SAML/SPID) prima di nominare il prodotto (requisito del progetto).",
-  "C2/D1: indicare la data della ricerca e l'elenco dei risultati con i link, e svolgerla prima della scelta.",
-  "G5: fissare la nuova valutazione alla scadenza del 31/12/2024 o al venir meno dell'esigenza legata all'emergenza (requisito del progetto)."
+  "Indicare data della ricerca, parole chiave e link ai risultati su Developers Italia, con l'elenco delle soluzioni open source esaminate (C2, D1)",
+  "Dichiarare per Student Booking accessibilità, sicurezza ed esportazione gratuita e completa dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e il TCO per la soluzione scelta e per le alternative con lo stesso perimetro (F3, F2)",
+  "Descrivere le esigenze come funzioni e interfacce senza indicare il prodotto (B4)",
+  "Indicare dove è pubblicata la relazione e quando rifare la valutazione (A5, G5)"
  ],
  "_meta": {
   "sha256": "296a10e8b84ce6889491c68ba9a79de8bd0ebe8312dca8d12c927f212babb9b6",
   "url": "https://archivio.uninsubria.it/sites/default/files/Bandi_gara/Servizi/Relazione%20Istruttoria_AffidamentoSBK.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T13:16:51+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:53:01+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3890382
+  "costo_usd": 0.36403679999999994
  },
  "_calcolato": {
   "esito": "parzialmente_conforme",
-  "indice_qualita": 0.44,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 0
+  "indice_qualita": 0.47,
+  "bloccanti_mancanti": []
  },
  "_controlli": []
 }

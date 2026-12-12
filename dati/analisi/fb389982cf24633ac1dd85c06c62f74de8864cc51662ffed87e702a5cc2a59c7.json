@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -9,40 +9,40 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "SmartHCM per gestione Servizi al Personale Città di Torino\" CIG B61FF48F90, nell'ambito del PN",
-   "nota": "Amministrazione, oggetto, CIG, CUP, data e ruolo del firmatario (P.O. con delega) sono indicati. Manca l'indicazione di chi ha redatto un'eventuale valutazione comparativa (requisito del progetto)."
+   "citazione": "di dare atto che il Responsabile Unico del Progetto è il Funzionario in E.Q.",
+   "nota": "Il documento indica ente, oggetto, CIG, CUP, data e ruolo del firmatario. Non indica chi ha redatto una valutazione comparativa distinta (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Per tutte queste motivazioni si è scelto di adottare una soluzione di mercato (vedasi paragrafo 3.1",
-   "nota": "La PTE spiega con fatti del caso perché abbandonare la suite attuale (obsolescenza, fine del supporto, accessibilità), ma nel testo disponibile non c'è un confronto fra soluzioni alternative a riuso, open source o di mercato. Il paragrafo 3.1 citato non rientra nel testo analizzato."
+   "citazione": "Il superamento di questi limiti, tecnologici e funzionali avrebbe richiesto il passaggio alla soluzione",
+   "nota": "Il documento motiva con fatti del caso l'abbandono della suite Oracle HR e di SPI e nomina l'alternativa HCM-Cloud, ma non confronta soluzioni a riuso, open source o di mercato. Il paragrafo 3.1 della PTE, richiamato, non è nel testo disponibile."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "il presente provvedimento è rilevante ai fini della pubblicazione nella sezione",
-   "nota": "È prevista la pubblicazione in Amministrazione trasparente della determina (requisito del progetto)."
+   "citazione": "che il presente provvedimento è rilevante ai fini della pubblicazione nella sezione",
+   "nota": "La determina prevede la pubblicazione in Amministrazione Trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il progetto consiste nello sviluppo di una nuova piattaforma per la gestione delle risorse umane. In",
-   "nota": "Le funzioni attuali (giuridico, stipendi, presenze) e le personalizzazioni per la Città sono descritte in dettaglio, insieme a budget e scadenze. Non si distingue però fra requisiti indispensabili e non indispensabili."
+   "citazione": "Il progetto consiste nello sviluppo di una nuova piattaforma per la gestione delle risorse umane.",
+   "nota": "La PTE descrive in dettaglio le funzioni attuali (gestione giuridica, contabilità economica, presenze) e il budget, ma non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "l'attuale suite in uso al Comune di Torino (HR/SPI/IRISWIN/IRISWEB) con la nuova piattaforma",
-   "nota": "Già nell'oggetto e nella descrizione del progetto l'esigenza è formulata come avvio di un prodotto preciso (SmartHCM). Le funzioni richieste sono descritte, ma non sono separate dalla scelta del prodotto (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Calcolo anzianità pensionistica: la funzionalità consente di determinare i periodi di servizio",
+   "nota": "Le esigenze sono descritte come funzioni; il prodotto SmartHCM compare nell'oggetto e nella scelta (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non è invocata come motivo della scelta: anzi, il sistema attuale viene sostituito."
+   "nota": "Nel testo disponibile la continuità con l'esistente non è invocata come motivo della scelta."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nel testo disponibile non risulta alcuna ricerca di soluzioni a riuso su Developers Italia. Per rimediare: documentare la ricerca (data, parole chiave, risultati con link) prima della scelta (LG Fase 2.1)."
+   "nota": "Il testo disponibile non contiene traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo disponibile non compaiono candidati a riuso o open source."
+   "nota": "Nel testo disponibile non compaiono candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo disponibile non si scartano candidati o categorie a riuso od open source."
+   "nota": "Nel testo disponibile non si scartano esplicitamente candidati o categorie a riuso od open source."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nel testo disponibile non c'è traccia di una ricerca di soluzioni open source (LG Fase 2.4, «DEVE»)."
+   "nota": "Il testo disponibile non documenta una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non risulta consultato il catalogo europeo EU OSS Catalogue (requisito del progetto)."
+   "nota": "Nessuna ricerca nel catalogo europeo EU OSS (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scarsità di competenze è citata per la piattaforma Oracle attuale, non per scartare l'open source."
+   "nota": "La scarsità di competenze è citata per Oracle, non per scartare l'open source."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si sceglie una «soluzione di mercato» senza spiegare perché nessuna soluzione a riuso od open source soddisfi le esigenze. I motivi addotti riguardano solo i limiti del sistema attuale (art. 68 c. 1-ter)."
+   "nota": "Il testo disponibile motiva l'abbandono dei sistemi attuali, non l'impossibilità di soluzioni a riuso od open source. La motivazione potrebbe trovarsi nel paragrafo 3.1 della PTE, non incluso nel testo."
   },
   {
    "id": "E2",
@@ -122,15 +122,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto con lo sviluppo ex novo («make or buy»), anche se la PA dispone dei sorgenti del sistema stipendiale attuale (LG § 2.6)."
+   "nota": "Il documento non confronta l'acquisizione della soluzione di mercato con uno sviluppo ex novo."
   },
   {
    "id": "E3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "dei dati e dei processi amministrativi e i livelli di sicurezza informatica e dei dati nel rispetto del GDPR.",
-   "nota": "Interoperabilità, sicurezza e GDPR sono richiamati come principi generali del programma, non verificati sul prodotto. Manca l'esportazione gratuita e completa dei dati in formato aperto (LG Fase 3.1)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il testo disponibile non verifica per SmartHCM i 5 requisiti di ammissione, export dei dati in formato aperto compreso. La sezione 3.8 della PTE (sicurezza e dati personali) è oltre il testo disponibile."
   },
   {
    "id": "F1",
@@ -138,7 +138,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’utilizzo di versioni obsolete espone il servizio a rischi legati alla sicurezza della infrastruttura e delle",
-   "nota": "Sicurezza e accessibilità sono discusse solo per il sistema attuale. Mancano un confronto fra alternative con i criteri del c. 1-bis."
+   "nota": "Sicurezza e accessibilità sono discusse per i sistemi attuali, non come criteri di confronto fra soluzioni."
   },
   {
    "id": "F2",
@@ -146,15 +146,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "TOTALE (Salvo conguaglio a fine esercizio)",
-   "nota": "I costi sono indicati solo per i servizi di avvio della soluzione scelta. Mancano canoni o licenze sul ciclo di vita e le altre alternative con lo stesso perimetro."
+   "nota": "Sono indicati i costi delle sole attività di avvio della soluzione scelta; mancano costi di licenza o servizio sul ciclo di vita e i costi delle alternative."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "integrazione con un sistema di gestione economica (mantenendo comunque peraltro il lock in delle",
-   "nota": "Il lock-in è citato solo per l'alternativa Oracle HCM-Cloud scartata. Per la soluzione scelta non è stimato alcun costo di uscita (LG § 2.3.2)."
+   "citazione": "mantenendo comunque peraltro il lock in delle",
+   "nota": "Il lock-in è citato per l'alternativa HCM-Cloud; non è stimato il costo di uscita dalla soluzione scelta."
   },
   {
    "id": "F6",
@@ -162,15 +162,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si usano ambienti cloud (Nivola) e c'è una sezione Cloud, ma nel testo disponibile non sono indicate la classe dei dati né la qualifica ACN (requisito del progetto)."
+   "nota": "Il progetto usa ambienti cloud Nivola; il testo disponibile non indica classe dei dati né qualifica ACN (requisito del progetto)."
   },
   {
    "id": "G1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La decisione non discende da un confronto fra soluzioni documentato (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "si è pertanto deciso di adottare una soluzione di",
+   "nota": "La decisione è dichiarata come conseguenza dei limiti dei sistemi attuali, senza confronto documentato fra soluzioni (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previste integrazioni e sviluppi (conto «Sviluppo software e manutenzione evolutiva»), ma non si dice nulla di titolarità del codice, licenza aperta o publiccode.yml (art. 69; requisito del progetto)."
+   "nota": "Sono previste integrazioni e configurazioni; il documento non indica titolarità del codice né rilascio con licenza aperta (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,68 +186,19 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non si indica quando rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicata la localizzazione dei dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è trattata l'esposizione del fornitore a leggi extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato chi gestisce le chiavi crittografiche."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le API sono citate solo come principio generale."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non sono analizzate le dipendenze critiche da fornitori extra-UE."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La fine del supporto è analizzata per il sistema attuale, non per la nuova soluzione."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
   "C2",
   "D1",
-  "E1"
+  "E1",
+  "E3"
  ],
- "indice_qualita": 0.22,
+ "indice_qualita": 0.24,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
-  "I1",
   "I2",
   "I4",
   "I7"
@@ -258,33 +209,33 @@
   "testo_incompleto_o_ocr",
   "allegato_mancante"
  ],
- "sintesi": "Determina di affidamento in house a CSI Piemonte (1,56 M€) per avviare la piattaforma SmartHCM al posto della suite HR attuale. La PTE dell'affidatario spiega bene i limiti del sistema attuale (obsolescenza, supporto scaduto, accessibilità) e descrive in dettaglio le funzioni. Nel testo analizzato, però, mancano: la ricerca di soluzioni a riuso e open source, la motivazione dell'impossibilità di usarle, il confronto con lo sviluppo ex novo e il costo di uscita. Le motivazioni sono scritte dall'in house affidatario. Il testo è stato tagliato al 24%: il paragrafo 3.1 «Motivazioni della soluzione intrapresa» e gli allegati 2-4 non sono stati letti. L'esito va quindi verificato sul documento completo.",
+ "sintesi": "Il documento è una determina di affidamento in house al CSI Piemonte per l'avvio della piattaforma di mercato SmartHCM, con allegata la PTE redatta dal CSI. Descrive in dettaglio le funzioni dei sistemi attuali e i motivi per abbandonarli. Nel testo disponibile, tagliato prima del paragrafo 3.1, mancano la ricerca su Developers Italia di riuso e open source, la motivazione dell'impossibilità, i requisiti di ammissione e il costo di uscita.",
  "miglioramenti": [
-  "C2/D1: documentare la ricerca su Developers Italia (riuso e open source) per la gestione del personale, con data, parole chiave e risultati con link.",
-  "E1: motivare perché nessuna soluzione a riuso od open source copre i requisiti indispensabili, nominando i candidati esaminati, e richiamare questa motivazione nella determina.",
-  "F2/F3: stimare il TCO sul ciclo di vita (canoni, licenze, servizi) per tutte le alternative, compreso il costo di uscita dalla soluzione scelta.",
-  "E3: verificare i 5 requisiti di ammissione del prodotto scelto, in particolare l'esportazione gratuita e completa dei dati in formato aperto.",
-  "B4: descrivere le esigenze in termini funzionali e misurabili, separandole dal nome del prodotto (requisito del progetto)."
+  "Documentare la ricerca su Developers Italia di soluzioni a riuso e open source per la gestione del personale, con data, parole chiave e risultati con link (C2, D1)",
+  "Motivare perché nessuna soluzione a riuso od open source nominata soddisfa i requisiti indispensabili, richiamandolo nella determina (E1)",
+  "Verificare e riportare per SmartHCM interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il TCO sul ciclo di vita per tutte le soluzioni, compresi licenze o canoni e costo di uscita (F2, F3)",
+  "Far redigere la valutazione comparativa dall'ente e non dall'affidatario in house (A3)"
  ],
  "_meta": {
   "sha256": "fb389982cf24633ac1dd85c06c62f74de8864cc51662ffed87e702a5cc2a59c7",
   "url": "https://risorse.comune.torino.it/bandi/pdf/files/informativi/DD-2141-2025-TESTO_ATTO_ver_per_pubbl.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:40:24+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:44:58+01:00",
   "testo_tagliato": true,
-  "costo_usd": 0.47912220000000005
+  "costo_usd": 0.42532080000000005
  },
  "_calcolato": {
   "esito": "non_conforme",
-  "indice_qualita": 0.22,
+  "indice_qualita": 0.24,
   "bloccanti_mancanti": [
    "C2",
    "D1",
-   "E1"
-  ],
-  "sovranita_digitale": 0
+   "E1",
+   "E3"
+  ]
  },
  "_controlli": []
 }

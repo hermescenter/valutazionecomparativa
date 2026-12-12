@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,15 +10,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "SEDUTA DEL 29 LUGLIO 2026",
-   "nota": "Il documento indica l'ente, l'oggetto, la data, il CUI e il ruolo del RUP (Funzione Organizzativa Servizi Digitali). Il CIG non è riportato perché la procedura è ancora da indire (requisito del progetto)."
+   "nota": "Indica l'organo deliberante, l'oggetto, la data, il RUP e le funzioni che firmano, con il loro ruolo. Non indica il CIG (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Dall’analisi è emersa la maggiore convenienza dello scenario Buy On Premise.",
-   "nota": "Nomina gli scenari Make, Buy On Premise e Buy SaaS e riporta l'esito. Il confronto però sta nel Business Case (Allegato A.1), che è omesso dalla pubblicazione."
+   "citazione": "quale sono stati analizzati gli scenari Make, Buy On Premise e Buy SaaS.",
+   "nota": "Il testo nomina gli scenari e dà alcuni motivi del caso, cioè la scadenza di novembre 2026 e la specializzazione richiesta. Il confronto è rinviato al Business Case (Allegato A.1), che non è pubblicato (OMISSIS)."
   },
   {
    "id": "A5",
@@ -26,7 +26,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 07 agosto 2026",
-   "nota": "Riporta la data di pubblicazione ma non dice dove. Va indicata la sezione di Amministrazione trasparente (requisito del progetto)."
+   "nota": "Indica la data di pubblicazione ma non dove l'atto è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,7 +34,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "La soluzione dovrà essere evolvibile e interoperabile con piattaforme di intelligenza",
-   "nota": "Fabbisogno funzionale ben descritto, con la scadenza (novembre 2026) e il budget. Manca la distinzione tra requisiti indispensabili e non indispensabili."
+   "nota": "Descrive il fabbisogno, i vincoli di tempo (novembre 2026) e il budget. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
@@ -42,7 +42,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "correlare e rappresentare in modo efficace dati e documenti clinici, supportando il",
-   "nota": "Le esigenze sono espresse in termini funzionali, senza marchi né prodotti."
+   "nota": "Le esigenze sono descritte in termini di funzioni, senza marchi. Non sono misurabili."
   },
   {
    "id": "B5",
@@ -50,15 +50,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non è invocata come motivo."
+   "nota": "Il documento non invoca la continuità con l'esistente."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "individuare eventuali soluzioni disponibili in riuso o open source. L’analisi non ha",
-   "nota": "Si dichiara una ricerca di soluzioni a riuso, ma non si nomina il catalogo Developers Italia e mancano data, parole chiave e risultati."
+   "citazione": "il CSI-Piemonte ha svolto una preliminare analisi di mercato volta a […] individuare eventuali soluzioni disponibili in riuso o open source.",
+   "nota": "Il documento dichiara un'analisi, ma non indica il catalogo Developers Italia, la data, le parole chiave né i risultati."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo disponibile non compare nessun candidato a riuso od open source."
+   "nota": "Nel testo non compare nessun candidato a riuso od open source."
   },
   {
    "id": "C4",
@@ -74,15 +74,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Gli ulteriori scenari considerati (riuso, open source) non sono risultati praticabili",
-   "nota": "Le categorie riuso e open source sono scartate per intero, senza nominare soluzioni né i requisiti non coperti (requisito del progetto)."
+   "nota": "Le categorie riuso e open source sono scartate per intero, senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "individuare eventuali soluzioni disponibili in riuso o open source. L’analisi non ha",
-   "nota": "La ricerca open source è dichiarata senza indicare i cataloghi consultati né i risultati."
+   "citazione": "individuare eventuali soluzioni disponibili in riuso o open source.",
+   "nota": "La ricerca open source è dichiarata senza indicare il catalogo, le parole chiave o i risultati."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non si cita il catalogo europeo EU OSS Catalogue (requisito del progetto)."
+   "nota": "Il documento non menziona il catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non è nominato nessun candidato open source."
+   "nota": "Nel testo non compare nessun candidato open source."
   },
   {
    "id": "D6",
@@ -106,31 +106,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'open source è scartato anche per l'impossibilità della realizzazione interna e per la specializzazione richiesta. Non si valuta l'erogazione da parte di un fornitore, che pure è prevista dall'Accordo Quadro (personalizzazione di soluzioni open source/riuso) (requisito del progetto)."
+   "nota": "L'open source è legato all'impossibilità di realizzazione interna e alla specializzazione richiesta. Il documento non considera l'open source erogato da un fornitore o come servizio (requisito del progetto)."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "evidenziato soluzioni idonee a soddisfare il complesso insieme di requisiti",
-   "nota": "Il motivo è generico: non indica i requisiti indispensabili non soddisfatti né i candidati esaminati."
+   "citazione": "rispettivamente per indisponibilità di soluzioni e per l’impossibilità di realizzazione",
+   "nota": "Il motivo è generico: non nomina candidati né requisiti indispensabili non coperti."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "risultato non percorribile in considerazione dei tempi di realizzazione incompatibili",
-   "nota": "Lo sviluppo interno è valutato e scartato con motivi del caso (scadenza di novembre 2026, specializzazione richiesta, costi). Mancano le cifre, che sarebbero nel Business Case omesso."
+   "citazione": "È stato altresì valutato lo scenario di realizzazione interna della soluzione, che è […] risultato non percorribile in considerazione dei tempi di realizzazione incompatibili",
+   "nota": "Lo scenario make è considerato e scartato per i tempi e la specializzazione richiesta. Il testo non riporta stime di costi o tempi, che sono rinviate al Business Case."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "La soluzione dovrà essere evolvibile e interoperabile con piattaforme di intelligenza",
-   "nota": "Sono richiamati l'interoperabilità, la protezione dei dati e la NIS2. Manca l'esportazione gratuita e completa dei dati in formato aperto."
+   "citazione": "14. Conformità alle disposizioni in materia di protezione dei dati personali",
+   "nota": "Il documento tratta interoperabilità, protezione dei dati e sicurezza (NIS2). Non tratta l'accessibilità né l'esportazione gratuita e completa dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -138,7 +138,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "interna (make) nei tempi richiesti oltre che di una maggiore onerosità in termini di",
-   "nota": "I criteri del c. 1-bis (costo, formati aperti, interoperabilità, sicurezza, livelli di servizio) non sono applicati in modo esplicito alle alternative."
+   "nota": "Il documento cita il costo come criterio senza cifre di confronto. Gli altri criteri del c. 1-bis non sono confrontati fra le soluzioni."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Servizi accessori - Canone fruizione soluzione per 4 anni",
-   "nota": "I costi sono dettagliati solo per la soluzione scelta, sui 4 anni. Il confronto tra on premise e SaaS è rinviato al Business Case omesso."
+   "nota": "Le voci di costo sono dettagliate solo per la soluzione scelta, sulla base d'asta di 48 mesi. Il confronto fra on premise e SaaS è rinviato all'allegato non pubblicato."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è stimato alcun costo di uscita. Per una soluzione proprietaria il requisito è bloccante."
+   "nota": "Il documento non indica il costo di uscita o di migrazione. Per una soluzione proprietaria il requisito è bloccante."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è on premise. Lo scenario SaaS è stato scartato."
+   "nota": "La soluzione scelta è on premise. Il documento non indica un servizio cloud."
   },
   {
    "id": "G1",
@@ -170,7 +170,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Dall’analisi è emersa la maggiore convenienza dello scenario Buy On Premise.",
-   "nota": "La decisione richiama il confronto, ma criteri e pesi non sono visibili (requisito del progetto)."
+   "nota": "La decisione richiama un confronto che non è nel testo. I pesi non sono dichiarati (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previsti sviluppi e personalizzazioni (P1, P3-P5), ma nulla è detto su titolarità del codice, licenza aperta, publiccode.yml e allegati delle LG (requisito del progetto)."
+   "nota": "Sono previsti sviluppi, personalizzazioni e MEV, ma il documento non indica la titolarità del codice, la licenza aperta né publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -186,55 +186,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicato quando rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il luogo di trattamento dei dati non è indicato."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è trattata l'esposizione del fornitore a leggi extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è trattata la gestione delle chiavi crittografiche."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non sono trattati codice aperto, diritto di audit e API non proprietarie."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non sono trattate le dipendenze critiche da fornitori extra-UE."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La continuità di servizio è citata solo come conformità ISO 22301, senza riferimento al ritiro del prodotto."
+   "nota": "Il documento indica la durata di 48 mesi ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -243,44 +195,42 @@
  "indice_qualita": 0.32,
  "esito": "non_valutabile",
  "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
- "sovranita_digitale": 0,
  "segnali": [
   "I2",
   "I3",
   "I4",
   "I7"
  ],
- "confidenza": "media",
+ "confidenza": "bassa",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto"
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Delibera del CdA del CSI-Piemonte (29/07/2026) che indice un appalto specifico nell'AQ Consip Sanità Digitale 2 per acquistare una soluzione proprietaria on premise da 1,66 M€. La valutazione comparativa è nel Business Case (Allegato A.1), identificato per titolo e come allegato dell'atto, ma omesso dalla pubblicazione: per questo il documento risulta non valutabile. Il testo disponibile descrive bene le esigenze in termini funzionali e motiva lo scarto dello sviluppo interno. Riuso e open source sono però scartati in blocco, senza catalogo né candidati nominati, e manca il costo di uscita (F3 bloccante). Se il giudizio si basasse solo su questo testo, l'esito sarebbe non conforme. La valutazione è redatta dall'in house che riceve la richiesta dalla Regione (I7).",
+ "sintesi": "Il documento è una delibera del CdA del CSI-Piemonte, con l'Allegato A. Indice un appalto specifico sull'AQ Consip per una soluzione proprietaria on premise da 1,66 milioni di euro. Descrive le esigenze in termini di funzioni e scarta lo sviluppo interno per i tempi. Riuso e open source sono scartati senza ricerca documentata. La valutazione è rinviata al Business Case (Allegato A.1), che non è pubblicato. Sul solo testo manca il costo di uscita (F3).",
  "miglioramenti": [
-  "A3: pubblicare il Business Case (Allegato A.1), almeno nelle parti relative alla valutazione ex art. 68 CAD, omettendo solo i dati riservati.",
-  "C2/D1: documentare la ricerca su Developers Italia (e sul catalogo europeo, D3) con data, parole chiave e risultati con link.",
-  "C4/E1: nominare le soluzioni a riuso od open source esaminate e, per ciascuna, il requisito indispensabile non coperto e il costo o i tempi dell'adattamento.",
-  "F3: stimare il costo di uscita (migrazione dei dati e dei cruscotti verso un'altra soluzione) e prevedere nel capitolato l'esportazione gratuita dei dati in formato aperto (E3).",
-  "G3: indicare titolarità del codice sviluppato, licenza aperta, publiccode.yml e allegati delle LG per le personalizzazioni P1-P5."
+  "Pubblicare il Business Case (Allegato A.1) o riportarne nel testo il confronto fra gli scenari (A3)",
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Stimare il costo di uscita e di migrazione dei dati della soluzione proprietaria (F3)",
+  "Per ogni soluzione esaminata indicare il requisito indispensabile non coperto e il costo dell'adattamento (C4, E1)",
+  "Dichiarare i 5 requisiti di ammissione, compresi l'accessibilità e l'export gratuito dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "a41c33f5bb00bcdd24ee582da0fe4bb78bd66e8121e92bfd645469b2205da9a4",
   "url": "https://trasparenza.csi.it/media/10825/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T12:58:57+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:36:45+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3119942
+  "costo_usd": 0.3220328
  },
  "_calcolato": {
   "esito": "non_valutabile",
   "indice_qualita": 0.32,
   "bloccanti_mancanti": [
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -10,31 +10,31 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "per l’anno 2024 – CIG B1F01F7F48",
-   "nota": "Il documento indica l'ente, l'oggetto, il CIG, il decreto e il RUP (per ruolo). La data compare solo come «data della firma digitale» e non è scritta nel testo. Requisito del progetto."
+   "nota": "Indica ente, area, oggetto, CIG e ruolo del dirigente e RUP; la data è affidata alla firma digitale e non compare nel testo."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’eventuale adozione di una soluzione commerciale con",
-   "nota": "La motivazione è legata al caso (integrazione con i moduli CINECA già in uso, ricerca su Developers Italia senza esito), ma nessuna alternativa è nominata e confrontata. Per i dettagli il decreto rinvia alla relazione istruttoria."
+   "citazione": "Le soluzioni individuate fra quelle in riuso non sono",
+   "nota": "Riporta motivi del caso (integrazione con moduli in uso, ricerca senza esiti utili) ma non nomina né confronta alternative; il dettaglio è rinviato alla relazione istruttoria."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "committente nella sezione “Amministrazione Trasparente”",
-   "nota": "È prevista la pubblicazione del decreto in Amministrazione trasparente. Non è detto se sarà pubblicata anche la relazione istruttoria. Requisito del progetto."
+   "citazione": "nella sezione “Amministrazione Trasparente”.",
+   "nota": "Prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "gestionali delle seguenti fasi: selezione e reclutamento,",
-   "nota": "Il documento descrive il fabbisogno (libreria delle competenze, fasi del ciclo HR), la scadenza (entro il 2024) e l'importo. Non separa i requisiti indispensabili da quelli desiderabili."
+   "citazione": "di gestione delle competenze al fine di migliorare gli aspetti",
+   "nota": "Descrive fabbisogno, fasi da supportare e budget; non distingue requisiti indispensabili e non indispensabili né i vincoli di tempo oltre il 2024."
   },
   {
    "id": "B4",
@@ -42,15 +42,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "acquisire il modulo HR Suite Competenze di CINECA poiché",
-   "nota": "Le esigenze sono funzionali, ma il prodotto è chiesto dopo una dimostrazione e prima della ricerca, e la motivazione funzionale è generica («risponde pienamente»). Requisito del progetto."
+   "nota": "Le esigenze sono funzionali, ma il prodotto è individuato dopo una dimostrazione del fornitore e l'integrazione con moduli CINECA in uso opera come requisito (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "formazione e di migrazione con un impatto rilevante anche sulla",
-   "nota": "Si invoca la continuità con i moduli U-GOV già in uso. I costi di integrazione, formazione e migrazione delle alternative sono descritti a parole, senza stime. Requisito del progetto."
+   "citazione": "rispetto a quello di un modulo già pienamente integrato.",
+   "nota": "La continuità con i moduli in uso è il motivo principale; i costi di integrazione e migrazione delle alternative sono descritti ma non stimati (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "stato consultato il motore di ricerca di Developers Italia per",
-   "nota": "La consultazione del catalogo è dichiarata, ma senza data, parole chiave o risultati con link («come meglio esplicitato in relazione»). Sembra avvenuta dopo la richiesta del modulo."
+   "nota": "Dichiara la consultazione di Developers Italia senza data, parole chiave né elenco dei risultati; il dettaglio è rinviato alla relazione."
   },
   {
    "id": "C3",
@@ -66,15 +66,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento menziona soluzioni a riuso trovate, ma non le nomina e non le valuta con i parametri delle LG (Fasi 2.2 e 2.5)."
+   "nota": "Il documento menziona soluzioni a riuso individuate ma non le nomina né le valuta con i parametri delle LG."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Le soluzioni individuate fra quelle in riuso non sono",
-   "nota": "Le soluzioni a riuso sono scartate in blocco come «non pertinenti», senza nominarle e senza indicare il requisito non coperto. Requisito del progetto."
+   "citazione": "pertinenti alla tematica e, per tale ragione, non sono",
+   "nota": "Scarta in blocco le soluzioni a riuso trovate senza nominarle né indicare il requisito non coperto (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "riuso destinato alla PA o open source quale opzione",
-   "nota": "La ricerca open source è dichiarata nella stessa consultazione di Developers Italia, senza documentarla."
+   "nota": "La ricerca dichiarata comprende l'open source, senza documentazione di parole chiave, data e risultati."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (importo di 8.600 € IVA esclusa): D3 non si applica."
+   "nota": "Percorso semplificato (importo 8.600 € IVA esclusa)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source è individuato."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze sono invocate contro lo sviluppo in proprio (vedi E2), non per scartare l'open source."
+   "nota": "La mancanza di competenze è invocata contro lo sviluppo in proprio, non per scartare l'open source."
   },
   {
    "id": "E1",
@@ -114,39 +114,39 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "piattaforma a riuso o Open Source accreditata AgID in grado",
-   "nota": "L'impossibilità è affermata in termini generici, senza candidati nominati né requisiti indispensabili non coperti. Il dispositivo richiama le premesse e la relazione del RUP."
+   "nota": "Motivo generico: assenza di soluzioni idonee e continuità con i moduli in uso, senza candidati nominati né requisiti indispensabili non coperti."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l’Ateneo non dispone delle risorse e quindi delle competenze",
-   "nota": "Il documento spiega perché lo sviluppo in proprio non è proporzionato (complessità, esigenze comuni a tutti gli atenei). Per un importo di questa dimensione la spiegazione è sufficiente."
+   "citazione": "mantenimento di un’applicazione complessa, la quale",
+   "nota": "Spiega perché lo sviluppo in proprio non è proporzionato, sufficiente per il percorso semplificato."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "con procedure esterne nonché una più efficace estrazione dei",
-   "nota": "Sono richiamati la sicurezza (autocertificazione ACN), il trattamento dei dati e una futura interoperabilità tramite microservizi. Mancano l'accessibilità e la garanzia di esportazione gratuita e completa dei dati in formato aperto."
+   "citazione": "quest’ultimo a Responsabile esterno del trattamento di dati",
+   "nota": "Cita protezione dei dati, autocertificazione ACN e un futuro miglioramento dell'estrazione dei dati; accessibilità ed esportazione completa in formato aperto non sono dichiarate."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "ai costi di una piattaforma similare, devono essere aggiunti tutti",
-   "nota": "Costi, integrazione e sicurezza sono trattati solo per la soluzione CINECA. Le alternative non sono confrontate sui criteri del c. 1-bis."
+   "citazione": "con procedure esterne nonché una più efficace estrazione dei",
+   "nota": "Costo, interoperabilità e sicurezza sono trattati solo per la soluzione scelta, senza confronto con altre."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "è previsto nessun canone di servizio aggiuntivo rispetto a",
-   "nota": "È indicato solo il costo una tantum di 8.600 €. Il canone in corso non è quantificato, l'affidamento quadro scade nel 2024 e mancano le cifre per le alternative."
+   "citazione": "tantum pari a € 8.600,00 (oltre IVA 22%).",
+   "nota": "Indica il costo della soluzione scelta e l'assenza di canoni aggiuntivi; i costi delle alternative sono descritti solo qualitativamente."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "fenomeni di lock-in eventualmente in essere prevalentemente",
-   "nota": "Il rischio di lock-in è citato, ma il costo di uscita non è stimato."
+   "nota": "Il rischio di lock-in è citato, il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 3/6/2024, prima dell'1/8/2024."
+   "nota": "Documento del giugno 2024, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si attiva un modulo esistente: non si sviluppa né si modifica software per l'Ateneo."
+   "nota": "Si avvia un modulo esistente, senza sviluppo o modifica di software per l'ente."
   },
   {
    "id": "G5",
@@ -186,97 +186,47 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione, anche se l'affidamento quadro 2020-2024 è in scadenza. Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La localizzazione dei dati non è indicata."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "micro servizi attraverso le quali sarà possibile un’integrazione",
-   "nota": "Le interfacce aperte sono annunciate solo come evoluzione futura. Non ci sono codice aperto né diritto di audit."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [],
  "indice_qualita": 0.37,
  "esito": "non_valutabile",
  "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
- "sovranita_digitale": 0,
  "segnali": [
   "I2",
   "I3",
   "I4",
-  "I5"
+  "I5",
+  "I8"
  ],
- "confidenza": "media",
+ "confidenza": "bassa",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante",
-  "tipo_documento_incerto"
+  "allegato_mancante"
  ],
- "sintesi": "Il decreto affida a CINECA, in house, l'avvio del modulo HR-SUITE Competenze (8.600 € + IVA). Per la ricerca su Developers Italia rinvia alla relazione istruttoria del RUP, che è identificata (Rep. 159/2024, Prot. 52110 del 30/5/2024) ma non è fornita: per questo l'esito è «non valutabile». Il decreto ha comunque buoni elementi: esigenze funzionali, ricerca nel catalogo dichiarata, una spiegazione sullo sviluppo in proprio, i riferimenti ACN. Sul testo del solo decreto l'indice è 0,37 e nessun bloccante è a zero: il documento risulterebbe parzialmente conforme. Ricerca e scarti sono generici, il modulo è chiesto prima della ricerca, e mancano il costo di uscita e la garanzia di esportazione dei dati.",
+ "sintesi": "Il documento è un decreto di affidamento in house a CINECA dell'avvio del modulo proprietario HR-SUITE Competenze (8.600 € IVA esclusa). Descrive le esigenze, dichiara una consultazione di Developers Italia senza risultati utili e spiega perché lo sviluppo interno non è proporzionato. Rinvia alla relazione istruttoria Prot. 52110 del 30/05/2024, non fornita. Non documenta parole chiave, risultati, candidati scartati, costi delle alternative né costo di uscita.",
  "miglioramenti": [
-  "C2: pubblicare insieme al decreto la ricerca su Developers Italia, con data, parole chiave e risultati con link, e farla prima della richiesta del modulo.",
-  "C4/E1: nominare le soluzioni a riuso od open source trovate e indicare per ciascuna il requisito indispensabile non coperto e il costo di adattamento (C4 è requisito del progetto).",
-  "F2/F3: stimare il TCO sull'intera durata, compreso il canone in corso, con lo stesso perimetro per le alternative, e il costo di uscita da CINECA.",
-  "E3: dichiarare l'accessibilità e l'esportazione gratuita e completa dei dati in formato aperto, con un riscontro contrattuale.",
-  "G5: indicare quando rifare la valutazione, per esempio alla scadenza dell'affidamento quadro 2020-2024 (requisito del progetto)."
+  "Allegare o pubblicare la relazione istruttoria Prot. 52110 del 30/05/2024 con la valutazione comparativa (A3)",
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia (C2, D1)",
+  "Nominare le soluzioni a riuso od open source trovate e indicare per ciascuna il requisito indispensabile non coperto (C4)",
+  "Stimare il costo di uscita e dichiarare l'esportazione completa dei dati in formato aperto (F3, E3)",
+  "Indicare quando rifare la valutazione, ad esempio alla scadenza dell'affidamento quinquennale (G5)"
  ],
  "_meta": {
   "sha256": "f21cfbfcd92f8d0864cebb540543380c2cacd98a99497e80d80d4795c11a8612",
   "url": "https://www.uninsubria.it/sites/default/files/2024-07/Decreto%20dirigenziale%20del%203%20giugno%202024,%20n.%20595.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T13:27:22+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T11:02:43+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3084542
+  "costo_usd": 0.2706528
  },
  "_calcolato": {
   "esito": "non_valutabile",
   "indice_qualita": 0.37,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 0
+  "bloccanti_mancanti": []
  },
  "_controlli": []
 }

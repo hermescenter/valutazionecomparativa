@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "riuso",
  "percorso": "completo",
@@ -10,7 +10,7 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "N. 00265 del 28/12/2024 del Registro delle Determinazioni della AOO 193",
-   "nota": "L'atto indica l'amministrazione, l'oggetto, il CUP, il CIG dell'accordo quadro e la data. Indica anche i ruoli di chi ha proposto l'atto (E.Q. responsabile delle sub-azioni) e di chi lo ha adottato (dirigente di Sezione, RUP)."
+   "nota": "Il documento indica ente, sezione, oggetto, CUP, CIG dell'accordo quadro, data e ruoli di chi propone e di chi firma."
   },
   {
    "id": "A3",
@@ -18,7 +18,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "ad oggi sono intermediati in MyPay – Puglia 188 Enti pubblici, per un totale di oltre 2.600 servizi di pagamento",
-   "nota": "La scelta di far evolvere la piattaforma a riuso MyPay è motivata con fatti del caso: la comunità SPAC, gli enti che la adottano, i volumi. Manca però un confronto con altre soluzioni e una ricostruzione del percorso previsto dalle LG."
+   "nota": "La scelta di far evolvere la piattaforma MyPay, in riuso, è motivata con fatti del caso (comunità SPAC, enti intermediati). Non c'è un confronto con alternative."
   },
   {
    "id": "A5",
@@ -26,47 +26,47 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "nella Sezione Amministrazione Trasparente del sito istituzionale della Regione Puglia, sotto sezione \"Provvedimenti dirigenti amministrativi\"",
-   "nota": "L'atto prevede la pubblicazione in Amministrazione trasparente e indica la sottosezione."
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente e indica la sottosezione."
   },
   {
    "id": "B1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "occorre procedere ad un’evoluzione della piattaforma dei pagamenti, nell’ottica della convergenza e dell’integrazione con le ulteriori piattaforme regionali e nazionali",
-   "nota": "Il fabbisogno è descritto con dati (188 enti, transazioni) e con il budget (2 milioni di euro). Mancano i requisiti indispensabili separati da quelli desiderabili e i vincoli di tempo. Il Piano dei fabbisogni non è allegato."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "è necessario procedere con affidamento dei servizi di sviluppo di Supporto Tecnico Specialistico ICT, Sviluppo e Manutenzione evolutiva del software",
+   "nota": "Il documento indica il fabbisogno in termini generali e lo stanziamento (2.000.000 €). Non distingue i requisiti indispensabili da quelli non indispensabili e non indica i tempi; il piano dei fabbisogni non è nel testo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Sviluppo ed evoluzione della piattaforma di intermediazione dei pagamenti elettronici “MyPay - Puglia” della Regione Puglia e delle altre Amministrazioni intermediate",
-   "nota": "L'esigenza coincide con un prodotto, anche se è una piattaforma pubblica a riuso e non un marchio commerciale; la motivazione funzionale (portale unico dei pagamenti) è generica. Requisito del progetto."
+   "citazione": "occorre procedere ad un’evoluzione della piattaforma dei pagamenti, nell’ottica della convergenza e dell’integrazione con le ulteriori piattaforme regionali e nazionali",
+   "nota": "Le esigenze sono legate alla piattaforma esistente (MyPay, software a riuso), con una motivazione funzionale generica (intermediazione dei pagamenti, integrazione). Requisito del progetto."
   },
   {
    "id": "B5",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "L'atto invoca la continuità («in continuità con gli interventi già avviati») ma non stima i costi di migrazione o di formazione. Requisito del progetto."
+   "nota": "Il documento non invoca le abitudini degli utenti né la continuità del fornitore come motivo della scelta del software."
   },
   {
    "id": "C2",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "la Regione Puglia partecipa sin dalla sua costituzione attivamente, anche con la collaborazione di InnovaPuglia S.p.A., alla Comunità sui Pagamenti Elettronici SPAC",
-   "nota": "La soluzione a riuso è individuata attraverso la comunità SPAC. Non c'è traccia di una ricerca sul catalogo Developers Italia: mancano data, parole chiave e risultati."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica una ricerca sul catalogo Developers Italia (data, parole chiave, risultati)."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l’hanno adottata con la forma del riuso gratuito, tra cui altre regioni, città metropolitane e provincie autonome",
-   "nota": "Alcuni parametri di qualità ci sono: le PA che usano la piattaforma, la comunità e il manutentore, la vitalità, l'integrazione con pagoPA. Mancano la conformità dichiarata su protezione dei dati, sicurezza e accessibilità, le dipendenze e le competenze."
+   "citazione": "da ultimo alla Community ha aderito la stessa PagoPA S.p.A.",
+   "nota": "Per MyPay il documento indica la comunità che lo mantiene, le PA che lo usano e l'integrazione con il nodo pagoPA. Non riporta licenza, protezione dei dati, sicurezza, accessibilità né copertura dei requisiti."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuna soluzione a riuso od open source viene scartata."
+   "nota": "Il documento non scarta candidati a riuso od open source."
   },
   {
    "id": "D1",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso: per i casi frequenti di requisiti.md D4 non si applica."
+   "nota": "È scelto il riuso; D4 non si applica in questo caso."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso e le competenze non sono invocate."
+   "nota": "È scelto il riuso e il documento non invoca le competenze."
   },
   {
    "id": "E1",
@@ -138,7 +138,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "la presenza di PagoPA SpA nella Community assicura scelte di sviluppo che vanno sempre nella direzione di perfetta integrazione con il nodo nazionale",
-   "nota": "È trattata solo l'interoperabilità, in forma dichiarativa. Mancano il costo complessivo, i formati aperti, la sicurezza, la protezione dei dati e i livelli di servizio."
+   "nota": "Il documento richiama solo l'interoperabilità con il nodo nazionale. Gli altri criteri del c. 1-bis non sono trattati."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "per un importo complessivo di € 1.444.500,00, oltre IVA",
-   "nota": "C'è solo l'importo dell'ordine per la soluzione scelta: nessun costo sul ciclo di vita, nessuna voce separata, nessun confronto."
+   "nota": "Il documento riporta l'importo dell'ordine e lo stanziamento. Non contiene un costo sul ciclo di vita con le voci separate."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il costo di uscita non è considerato. Per la scelta del riuso il requisito non è bloccante."
+   "nota": "Il documento non indica un costo di uscita; il requisito non è bloccante perché è scelto il riuso."
   },
   {
    "id": "F6",
@@ -162,15 +162,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'affidamento riguarda servizi applicativi di sviluppo e conduzione. Il testo non indica l'acquisto di un servizio cloud qualificato."
+   "nota": "L'acquisto riguarda servizi applicativi di sviluppo e conduzione, non l'acquisto di un servizio cloud identificato nel testo."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "con DGR n. 1303/2024 la Regione Puglia ha approvato la partecipazione alla Community SPAC Reload",
-   "nota": "La decisione segue la scelta strategica del riuso, non un confronto documentato. Requisito del progetto."
+   "citazione": "il suddetto Piano Operativo soddisfa le esigenze dell’Amministrazione.",
+   "nota": "La decisione è motivata ma non discende da un confronto tra soluzioni. Requisito del progetto."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "l’attuale modello della comunità si fonda sullo sviluppo da parte di tutti i partecipanti di pratiche e di software libero o a codice sorgente aperto",
-   "nota": "Si sviluppa software, ma l'atto non dice chi è titolare del codice, né prevede il rilascio con licenza aperta e publiccode.yml o gli allegati LG nell'ordine. La copia dell'art. 69 non conta. Requisito del progetto."
+   "nota": "Il documento richiama il modello aperto della comunità e riporta il testo dell'art. 69. Non indica titolarità del codice sviluppato, licenza, publiccode.yml né allegati delle LG nei documenti d'ordine."
   },
   {
    "id": "G5",
@@ -186,62 +186,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicato quando rifare la valutazione. Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non è indicato il luogo di trattamento dei dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "l’attuale modello della comunità si fonda sullo sviluppo da parte di tutti i partecipanti di pratiche e di software libero o a codice sorgente aperto",
-   "nota": "Il codice aperto è richiamato per la comunità, senza indicare licenza, repository o API."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "nota": "Il documento non indica quando rifare la valutazione."
   }
  ],
- "bloccanti_mancanti": [],
- "indice_qualita": 0.4,
- "esito": "parzialmente_conforme",
+ "bloccanti_mancanti": [
+  "C2"
+ ],
+ "indice_qualita": 0.38,
+ "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I2",
   "I4",
@@ -251,33 +204,33 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante",
-  "affermazioni_da_verificare",
-  "tipo_documento_incerto"
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "La determina aderisce all'AQ Consip ID 2610 per far evolvere MyPay-Puglia, una piattaforma a riuso della comunità SPAC. La scelta del riuso è positiva ed è motivata con fatti concreti: gli enti che adottano la piattaforma, i volumi, la presenza di PagoPA nella comunità. Il documento però non mostra una ricerca documentata su Developers Italia, né un confronto con i criteri del c. 1-bis, né un TCO con il costo di uscita. Mancano anche gli obblighi dell'art. 69 sul codice sviluppato (titolarità, rilascio, publiccode.yml). Il Piano dei fabbisogni e il Piano operativo non sono allegati. L'adesione all'AQ è un canale di acquisto, non sostituisce la valutazione. L'esito riguarda il documento, non la legittimità dell'atto.",
+ "sintesi": "Il documento è una determina di adesione all'accordo quadro Consip ID 2610 per lo sviluppo e l'evoluzione di MyPay-Puglia, software a riuso della comunità SPAC (1.444.500 € IVA esclusa). Documenta la comunità, gli enti che usano la piattaforma, l'integrazione con pagoPA e la pubblicazione. Non documenta la ricerca su Developers Italia, i requisiti indispensabili, il costo sul ciclo di vita con il costo di uscita, né gli obblighi di rilascio del codice sviluppato.",
  "miglioramenti": [
-  "C2: documentare la ricerca su Developers Italia (data, parole chiave, risultati con link), compresa la scheda di MyPay/MyPivot.",
-  "G3: prevedere nell'ordine e nel Piano operativo la titolarità regionale del codice, il rilascio con licenza aperta e publiccode.yml nel repository della comunità, e gli allegati LG.",
-  "F2/F3: stimare il costo sul ciclo di vita dell'evoluzione e il costo di uscita, indicando la fonte dei prezzi.",
-  "C3/F1: dichiarare la conformità di MyPay su protezione dei dati, sicurezza e accessibilità, e confrontarla con i criteri dell'art. 68 c. 1-bis.",
-  "G5: indicare quando rifare la valutazione, per esempio alla scadenza dell'ordine o se cambiano le specifiche di pagoPA."
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia, anche per confermare MyPay rispetto ad altre soluzioni a riuso (C2)",
+  "Elencare i requisiti indispensabili e non indispensabili dell'evoluzione, con tempi e vincoli (B1)",
+  "Riportare per MyPay licenza, protezione dei dati, sicurezza, accessibilità e copertura dei requisiti (C3)",
+  "Indicare titolarità del codice sviluppato, licenza aperta, publiccode.yml e allegati delle LG nel piano operativo (G3)",
+  "Stimare il costo sul ciclo di vita con le voci separate, compreso il costo di uscita, e indicare quando rifare la valutazione (F2, F3, G5)"
  ],
  "_meta": {
   "sha256": "0beffb32f8a35e6a6d66a6efc3261345b71493f8bda7a1d648cd87b11ffed595",
   "url": "https://trasparenza.regione.puglia.it/sites/default/files/2024-12/193_DIR_2024_00265_DeterminaPUB_pdf.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:42:26+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:49:33+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3241142
+  "costo_usd": 0.2764928
  },
  "_calcolato": {
-  "esito": "parzialmente_conforme",
-  "indice_qualita": 0.4,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 0
+  "esito": "non_conforme",
+  "indice_qualita": 0.38,
+  "bloccanti_mancanti": [
+   "C2"
+  ]
  },
  "_controlli": []
 }

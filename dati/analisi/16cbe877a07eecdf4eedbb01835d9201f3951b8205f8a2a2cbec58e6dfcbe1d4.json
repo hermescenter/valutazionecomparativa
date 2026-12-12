@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -9,16 +9,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Responsabile unico del procedimento, nominato con DDG n. 166/2023 Prot. n. 25281 del 17 febbraio 2023 è",
-   "nota": "Sono indicati l'ufficio (Area Sistemi Informativi), l'oggetto, il RUP e gli estremi dell'offerta. Mancano il CIG e una data esplicita: c'è solo la firma digitale."
+   "citazione": "Relazione istruttoria ai sensi dell’art. 7 del decreto legislativo 31 marzo 2023 n. 36",
+   "nota": "Sono indicati l'oggetto, l'ufficio redattore (Area Sistemi Informativi), il ruolo del firmatario (RUP e dirigente) e gli estremi dell'atto di affidamento. Mancano il CIG e una data esplicita: c'è solo la firma digitale."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il valore aggiunto e sostanziale del modulo riguarda appunto il suo grado di integrazione e interazione con le",
-   "nota": "C'è una motivazione legata al caso (integrazione con la suite U-GOV) e una ricerca nel catalogo, ma il documento non nomina né confronta alternative."
+   "citazione": "In particolare, l’eventuale adozione di una soluzione commerciale con caratteristiche analoghe (per integrazione",
+   "nota": "Il documento motiva la scelta con fatti del caso (integrazione nativa con la suite U-GOV, ricerca nel catalogo). Non nomina e non confronta soluzioni alternative."
   },
   {
    "id": "A5",
@@ -26,23 +26,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’esigenza espressa riguardava non solo la gestione del catalogo annuale dei corsi, delle diverse edizioni degli",
-   "nota": "Il fabbisogno funzionale è descritto bene. Mancano la distinzione fra requisiti indispensabili e non indispensabili e i vincoli di budget e di tempo."
+   "citazione": "di partecipazione, di produrre in maniera agevolata e immediata il curriculum formativo di ciascun dipendente",
+   "nota": "Il fabbisogno è descritto in dettaglio (catalogo corsi, convocazioni, presenze, attestati, curriculum formativo, reportistica) e l'importo è indicato. I requisiti indispensabili non sono distinti dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "di partecipazione, di produrre in maniera agevolata e immediata il curriculum formativo di ciascun dipendente",
-   "nota": "Le esigenze sono descritte in termini di funzioni. Però l'ufficio ha chiesto il prodotto specifico già nel 2021, dopo una dimostrazione (requisito del progetto)."
+   "citazione": "L’esigenza espressa riguardava non solo la gestione del catalogo annuale dei corsi, delle diverse edizioni degli",
+   "nota": "Le esigenze sono descritte come funzioni. Il prodotto compare nella richiesta dell'ufficio, fatta dopo una dimostrazione, e l'integrazione con la suite U-GOV pesa sulla scelta (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Perciò ai costi di una piattaforma similare, devono essere aggiunti tutti quelli diretti di realizzazione delle citate",
-   "nota": "L'integrazione con l'esistente è il motivo principale, ma i costi di integrazione e migrazione delle alternative non sono stimati in cifre (requisito del progetto)."
+   "nota": "Il documento invoca l'integrazione con l'esistente ed elenca le voci di costo di un'alternativa (integrazioni, formazione, migrazione), ma non le stima."
   },
   {
    "id": "C2",
@@ -58,15 +58,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "È stata condotta una ricerca mediante parola chiave “Corsi”, “Piano Formazione” e “Formazione” sia con selettore",
-   "nota": "La ricerca su Developers Italia è documentata con le parole chiave e con le schermate allegate. Mancano la data, i link e l'elenco leggibile dei risultati. La ricerca è stata fatta dopo la scelta del prodotto, avvenuta nel 2021."
+   "nota": "Sono indicati il catalogo Developers Italia, le parole chiave e i filtri, e i risultati sono in allegato. Mancano la data della ricerca e i link ai risultati nel testo; gli allegati estratti non sono leggibili."
   },
   {
    "id": "C3",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non nomina nessun candidato a riuso od open source."
+   "nota": "Le ricerche allegate sembrano restituire risultati, ma il documento non valuta nessun candidato secondo i parametri delle LG."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Come indicato nei paragrafi precedenti, non è stato rilevato alcun prodotto disponibile in modalità riuso o",
-   "nota": "Le categorie riuso e open source sono scartate come «non idonee», senza nominare soluzioni né dire quale requisito non coprono. Per migliorare: elencare i risultati della ricerca e indicare per ciascuno il requisito mancante (requisito del progetto)."
+   "nota": "Le categorie riuso e open source sono escluse in blocco, senza nominare soluzioni e senza indicare il requisito che non coprono (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "impostato al valore “Software open source”, sia con selettore impostato al valore “Software a Riuso”.",
-   "nota": "Ricerca open source su Developers Italia con parole chiave dichiarate. Mancano la data e i link ai risultati."
+   "nota": "La ricerca open source su Developers Italia è documentata con parole chiave e filtro. Manca la data della ricerca e i risultati non sono elencati nel testo."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato: rinnovo dello stesso prodotto, sotto i 40.000 €."
+   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto, importo sotto 40.000 €)."
   },
   {
    "id": "D4",
@@ -98,15 +98,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati open source."
+   "nota": "Il testo non nomina candidati open source."
   },
   {
    "id": "D6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "La scarsità di competenze interne è invocata, ma non si considera l'open source erogato come servizio o da un fornitore (requisito del progetto)."
+   "nota": "La scarsità di competenze interne è invocata contro lo sviluppo in proprio, non per scartare l'open source."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "accreditata AgID in grado di soddisfare il fabbisogno di Ateneo per la gestione di un piano della formazione.",
-   "nota": "L'impossibilità è dichiarata in modo generico e appoggiata soprattutto sull'integrazione con la suite in uso. Non è collegata a requisiti indispensabili né a candidati nominati."
+   "nota": "L'impossibilità è affermata in modo generale, con un rinvio agli allegati, senza legarla a requisiti indispensabili e a candidati nominati."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Nello sviluppo di una applicazione ad hoc (opzione make), le competenze e le risorse per potere affrontare lo",
-   "nota": "È spiegato perché lo sviluppo ex novo non è proporzionato. Per un acquisto di questo importo la spiegazione è sufficiente."
+   "nota": "Il confronto make or buy è motivato con le competenze e con le esternalità consortili. Per l'importo dell'acquisto basta questa spiegazione."
   },
   {
    "id": "E3",
@@ -130,15 +130,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "attività di database administration (backup, import ed export dei dati, aggiornamento del data base connesso ad",
-   "nota": "Sono richiamati in parte sicurezza (qualifica ACN), protezione dei dati (CINECA responsabile del trattamento) e interoperabilità. Mancano l'accessibilità e la garanzia di un export gratuito e completo dei dati in formato aperto."
+   "nota": "Sono citati l'export dei dati come attività di servizio, l'integrazione, la qualificazione cloud e il ruolo di responsabile del trattamento. Mancano l'accessibilità e l'esportazione gratuita e completa in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Non ci sono costi aggiuntivi, durante la durata dell’accordo, per gli aggiornamenti delle procedure per essere",
-   "nota": "Alcuni criteri del c. 1-bis (costo, assistenza, integrazione) sono trattati solo per la soluzione scelta. Mancano i formati aperti e un confronto fra soluzioni."
+   "citazione": "mezza giornata; il servizio di help desk sistemistico che comporti un intervento di durata non superiore alla",
+   "nota": "Costo, interoperabilità e livelli di servizio sono descritti solo per la soluzione scelta, senza confronto con altre soluzioni."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "2023 ammonta a € 11.416,60 (oltre IVA 22%) per il biennio 2023÷2024.",
-   "nota": "Le voci del TCO sono elencate in astratto, ma le cifre ci sono solo per il canone della soluzione scelta. Il documento rinvia a una valutazione del 2019 riferita ad altri moduli."
+   "nota": "Il documento elenca le voci del TCO ma quantifica solo il canone della soluzione scelta. Per la congruità rinvia al documento Rep. 16/2019, che non è allegato."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "I software di natura gestionale si prestano naturalmente a creare fenomeni di lock-in e si potrebbe quindi pensare",
-   "nota": "Il rischio di lock-in è riconosciuto, ma il costo di uscita non è stimato."
+   "nota": "Il rischio di lock-in è citato; il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2023, prima dell'1/8/2024."
+   "nota": "Documento del 2023, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software."
+   "nota": "Servizio SaaS senza sviluppo o modifica di software per l'ente."
   },
   {
    "id": "G5",
@@ -186,64 +186,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Anche qualora si decidesse di agire in tal senso, e questa Amministrazione verifica periodicamente lo stato degli",
-   "nota": "Una verifica periodica è dichiarata, ma non è indicato quando rifare la valutazione, per esempio alla scadenza del 2024 (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non dice esplicitamente dove sono trattati i dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "a) la strategia di sviluppo tecnologico delle soluzioni: l’architettura applicative delle nuove soluzioni è",
-   "nota": "Le API sono citate come evoluzione futura del fornitore, senza impegni contrattuali."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "nota": "Il documento indica una verifica periodica del mercato e la durata biennale, ma non dice quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [],
  "indice_qualita": 0.41,
  "esito": "parzialmente_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
-  "I2",
+  "I3",
   "I4",
   "I5",
   "I8"
@@ -251,31 +202,31 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "testo_incompleto_o_ocr"
+  "testo_incompleto_o_ocr",
+  "allegato_mancante"
  ],
- "sintesi": "La relazione accompagna il rinnovo biennale (11.416,60 € più IVA) del modulo U-GOV Sviluppo e Formazione affidato in house a CINECA. Va riconosciuto che descrive bene il fabbisogno funzionale e documenta una ricerca su Developers Italia, con parole chiave e schermate allegate, per riuso e open source. Però riuso e open source sono scartati in blocco, senza nominare soluzioni. La scelta si fonda soprattutto sull'integrazione con la suite in uso. I costi ci sono solo per la soluzione scelta, il costo di uscita non è stimato e la ricerca è successiva alla scelta del prodotto, fatta nel 2021. Nessun bloccante è a zero, ma l'indice è basso. Le schermate allegate non sono leggibili nel testo estratto.",
+ "sintesi": "Il documento è la relazione istruttoria per rinnovare per il biennio 2023-2024, in house a CINECA, il modulo proprietario U-GOV Sviluppo e Formazione (11.416,60 € più IVA). Descrive in dettaglio il fabbisogno e documenta una ricerca su Developers Italia, con parole chiave e filtri riuso e open source. Non nomina né valuta i candidati trovati, non quantifica il costo di alternative e di uscita e dichiara solo in parte i requisiti di ammissione del proprietario.",
  "miglioramenti": [
-  "C4: elencare i risultati della ricerca su Developers Italia e indicare per ciascuno il requisito indispensabile non coperto e il costo dell'adattamento.",
-  "C2: aggiungere la data della ricerca e i link ai risultati, e farla prima di scegliere il prodotto, non solo al rinnovo.",
-  "F3: stimare il costo di uscita (export dei dati, migrazione, nuove integrazioni) per il modulo U-GOV.",
-  "E3: dichiarare accessibilità ed esportazione gratuita e completa dei dati in formato aperto, con un riscontro nel contratto o nella scheda del servizio.",
-  "G5: indicare quando rifare la valutazione, per esempio alla scadenza del biennio 2024."
+  "Elencare i risultati delle ricerche su Developers Italia con data e link e indicare per ciascuno il requisito indispensabile non coperto (C2, C4)",
+  "Motivare l'impossibilità del riuso e dell'open source con requisiti indispensabili e candidati nominati (E1)",
+  "Documentare i 5 requisiti di ammissione, compresi l'accessibilità e l'esportazione gratuita e completa dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e i costi delle alternative con lo stesso perimetro (F3, F2)",
+  "Valutare gli eventuali candidati secondo i parametri delle LG (C3)"
  ],
  "_meta": {
   "sha256": "16cbe877a07eecdf4eedbb01835d9201f3951b8205f8a2a2cbec58e6dfcbe1d4",
   "url": "https://www.uninsubria.it/sites/default/files/2023-10/Relazione%20istruttoria.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T13:15:32+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:51:52+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.4215782
+  "costo_usd": 0.40979679999999996
  },
  "_calcolato": {
   "esito": "parzialmente_conforme",
   "indice_qualita": 0.41,
-  "bloccanti_mancanti": [],
-  "sovranita_digitale": 0
+  "bloccanti_mancanti": []
  },
  "_controlli": []
 }

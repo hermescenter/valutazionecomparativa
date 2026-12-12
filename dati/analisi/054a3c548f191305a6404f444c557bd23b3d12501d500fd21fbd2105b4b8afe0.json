@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "atto_successivo",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -10,7 +10,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Il Responsabile della Funzione Organizzativa “Acquisti e Affari Corporate”:",
-   "nota": "Sono indicati l'ente, l'oggetto, i codici di procedura (DB19_184_MEPA, PR20_008_MEPA), le date (17 e 18/12/2020) e i ruoli (RUP, DEC, funzione acquisti). Il CIG non è indicato."
+   "nota": "Il documento indica l'ente, i riferimenti della procedura (DB19_184_MEPA, PR20_008_MEPA), le date e i ruoli di chi firma (RUP, DEC). Non indica il CIG."
   },
   {
    "id": "A3",
@@ -18,7 +18,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "nelle more dell’aggiudicazione della gara - indetta alla fine del mese di ottobre 2020 e che si stima verrà aggiudicata nel mese di maggio 2021",
-   "nota": "La proroga è motivata con un fatto concreto (la gara per la nuova soluzione non è ancora aggiudicata), ma il documento non confronta soluzioni. La valutazione comparativa ex art. 68 è citata senza identificarla, quindi non vale come rinvio."
+   "nota": "La proroga è motivata con un fatto del caso: la transizione verso un nuovo servizio in gara. Il documento non confronta soluzioni per il periodo di proroga."
   },
   {
    "id": "A5",
@@ -26,31 +26,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove è pubblicato. Requisito del progetto."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il software consente di produrre tutti gli elaborati tecnico amministrativi necessari alla progettazione e realizzazione di opere e lavori pubblici.",
-   "nota": "Il fabbisogno e il vincolo di tempo (sei mesi) sono descritti in termini generali. Mancano i requisiti indispensabili e quelli non indispensabili."
+   "citazione": "il software consente di produrre tutti gli elaborati tecnico amministrativi necessari alla progettazione e realizzazione di opere e lavori pubblici",
+   "nota": "Descrive in generale la funzione del software e il bisogno di transizione; non elenca requisiti indispensabili né vincoli tecnici."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il software Alice Gestione Integrata Lavori supporta attualmente lo svolgimento di alcune attività della Città di Torino in materia di lavori pubblici.",
-   "nota": "L'oggetto è la manutenzione di un prodotto nominato e la funzione è descritta in modo generico. Questo è comprensibile per una proroga transitoria, ma va motivato. Requisito del progetto."
+   "citazione": "dovendo garantire continuità di servizio nei confronti della Città di Torino",
+   "nota": "L'oggetto è la manutenzione di un prodotto nominato, motivata con la continuità del servizio durante la transizione (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "supporto Specialistico (gg/pp a consumo) necessario a gestire la migrazione e il passaggio alle nuove soluzioni.",
-   "nota": "La continuità di servizio è il motivo principale. Il costo della transizione è indicato solo in parte (supporto a consumo) e non è confrontato con le alternative. Requisito del progetto."
+   "citazione": "risulta comunque necessario un periodo di transizione dal vecchio sistema verso il nuovo",
+   "nota": "La continuità è il motivo principale; il documento indica il costo del supporto alla transizione ma non un confronto dei costi fra soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non mostra alcuna ricerca di soluzioni a riuso su Developers Italia. La verifica sulle convenzioni Consip/SCR riguarda i prezzi, non il riuso."
+   "nota": "Il documento non indica ricerche nel catalogo Developers Italia. La verifica citata riguarda solo le convenzioni Consip e regionali."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è indicato alcun candidato a riuso od open source."
+   "nota": "Non sono indicati candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta esplicitamente candidati o categorie."
+   "nota": "Il documento non scarta candidati o categorie nominati."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non mostra alcuna ricerca di soluzioni open source."
+   "nota": "Il documento non indica ricerche di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (proroga della manutenzione senza cambio di prodotto)."
+   "nota": "Percorso semplificato (manutenzione dello stesso prodotto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non c'è un candidato open source."
+   "nota": "Nessun candidato open source."
   },
   {
    "id": "D6",
@@ -113,8 +113,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "dovendo garantire continuità di servizio nei confronti della Città di Torino",
-   "nota": "Il motivo è la continuità nel periodo di transizione: è generico rispetto all'impossibilità di usare riuso od open source, anche solo per sei mesi."
+   "citazione": "i tempi di preparazione della gara sopra citata si sono dilungati rispetto a quanto inizialmente previsto",
+   "nota": "Il motivo della scelta è il ritardo della nuova gara e la continuità; non si spiega perché soluzioni a riuso od open source non soddisfino le esigenze nel periodo."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto con lo sviluppo ex novo. Per una proroga breve basta una frase che spieghi perché non è proporzionato."
+   "nota": "Il documento non confronta la proroga con lo sviluppo ex novo né spiega perché non sia proporzionato."
   },
   {
    "id": "E3",
@@ -130,15 +130,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non si verificano i 5 requisiti di ammissione (export dei dati compreso). Il § 9 dice solo che si applica la normativa sui dati personali."
+   "nota": "Il documento non dichiara i cinque requisiti di ammissione; la sezione sui dati personali dice solo che la disciplina si applica, e manca l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "al fine di verificare, in costanza di contratto, eventuali parametri economici migliorativi ed attivare l'iter di adeguamento o di recesso.",
-   "nota": "Si considera solo il costo (con verifica delle convenzioni). Gli altri criteri del c. 1-bis mancano."
+   "citazione": "si è proceduto alla verifica dell'eventuale sussistenza di Convenzioni attive nei cataloghi di Consip S.p.A.",
+   "nota": "L'unico criterio considerato è il costo, tramite la verifica delle convenzioni; mancano gli altri criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -146,15 +146,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’importo deriva dal corrispettivo definito nel contratto in essere.",
-   "nota": "I costi storici 2017-2020 e la fonte del prezzo riguardano solo la soluzione in uso. Non c'è un perimetro comune con altre soluzioni."
+   "nota": "Riporta i costi storici e quelli della proroga solo per la soluzione in uso, senza ciclo di vita né confronto."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "“a consumo” (n. 40 giornate) in quanto non verranno fruiti entro il 31 dicembre 2020, per un importo massimo stimato di spesa pari a Euro 16.000,00",
-   "nota": "Il supporto al passaggio verso le nuove soluzioni è stimato (40 giornate a 400 €). Non sono stimati gli altri costi di migrazione dei dati."
+   "citazione": "supporto Specialistico (gg/pp a consumo) necessario a gestire la migrazione e il passaggio alle nuove soluzioni",
+   "nota": "Il costo del supporto alla migrazione è stimato (40 giornate, 16.000 euro); non è indicato il metodo né il costo complessivo di uscita."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, anteriore all'1/8/2024."
+   "nota": "Documento del 2020, precedente al Regolamento ACN."
   },
   {
    "id": "G1",
@@ -178,63 +178,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La proroga non prevede sviluppo o modifica di software."
+   "nota": "La proroga riguarda la manutenzione, senza sviluppo o modifica indicati."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "nelle more dell’aggiudicazione della gara",
-   "nota": "La scadenza (30/6/2021) e il passaggio alla nuova soluzione sono indicati, ma non è indicato quando rifare la valutazione se la gara slitta. Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La riduzione del lock-in è citata solo per il futuro servizio, senza elementi."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "per il periodo dal 1° gennaio 2021 al 30 giugno 2021",
+   "nota": "La proroga ha una scadenza ed è legata all'aggiudicazione della nuova gara."
   }
  ],
  "bloccanti_mancanti": [
@@ -242,10 +194,9 @@
   "D1",
   "E3"
  ],
- "indice_qualita": 0.27,
+ "indice_qualita": 0.29,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I2",
   "I4",
@@ -260,33 +211,32 @@
   "tipo_documento_incerto",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è la proroga tecnica di sei mesi (2021) della manutenzione di un software proprietario, chiesta dall'in house CSI Piemonte nel periodo di transizione verso una nuova soluzione messa a gara. Va riconosciuto che la proroga è motivata con fatti concreti (gara indetta, aggiudicazione prevista) e che il costo del passaggio è stimato. Il documento cita però una valutazione comparativa ex art. 68 senza identificarla: non mostra ricerche di riuso od open source e non verifica i requisiti di ammissione del proprietario (C2, D1, E3 bloccanti, tutti OBBLIGO). L'esito riguarda il documento: non dice che la valutazione non sia stata fatta.",
+ "sintesi": "Il documento è il provvedimento del 2020 con cui l'ente in house proroga di sei mesi la manutenzione di un software proprietario, in attesa della nuova gara. Contiene i motivi della transizione, i costi storici e la stima del supporto alla migrazione. Cita una valutazione comparativa art. 68 senza identificarla. Non documenta ricerche su Developers Italia, né per il riuso né per l'open source, e non dichiara i requisiti di ammissione del software proprietario.",
  "miglioramenti": [
-  "A3/C2: identificare con numero, data e ufficio la valutazione comparativa ex art. 68 svolta per la nuova gara; se copre anche la fase transitoria, il rinvio basta.",
-  "C2/D1: documentare in poche righe la ricerca su Developers Italia (data, parole chiave, risultati con link), anche per una proroga breve.",
-  "E3: indicare se il prodotto in uso garantisce l'esportazione completa e gratuita dei dati in formato aperto, decisiva per la migrazione, e gli altri 4 requisiti di ammissione.",
-  "E1/E2: spiegare in una frase perché per sei mesi non esiste un'alternativa praticabile e perché lo sviluppo ex novo non è proporzionato.",
-  "F3: stimare, oltre alle 40 giornate di supporto, l'intero costo di migrazione dei dati verso la nuova soluzione."
+  "Identificare la valutazione comparativa art. 68 richiamata (numero, data, ufficio) o allegarla (A3)",
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca di soluzioni open source con la stessa evidenza (D1)",
+  "Dichiarare per la soluzione prorogata interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto (E3)",
+  "Spiegare perché lo sviluppo ex novo non è proporzionato per il periodo di proroga (E2)"
  ],
  "_meta": {
   "sha256": "054a3c548f191305a6404f444c557bd23b3d12501d500fd21fbd2105b4b8afe0",
   "url": "https://trasparenza.csi.it/media/3160/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T08:54:10+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:59:04+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2180342
+  "costo_usd": 0.19061279999999997
  },
  "_calcolato": {
   "esito": "non_conforme",
-  "indice_qualita": 0.27,
+  "indice_qualita": 0.29,
   "bloccanti_mancanti": [
    "C2",
    "D1",
    "E3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

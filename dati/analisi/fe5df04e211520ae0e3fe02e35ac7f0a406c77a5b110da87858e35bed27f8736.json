@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.3",
- "tipo_documento": "determina_senza_valutazione",
+ "versione_requisiti": "0.4",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
  "requisiti": [
@@ -9,32 +9,32 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Oggetto: AGGIORNAMENTO SOFTWARE ACCA - LICENZE PRIMUS, CERTUS E MANTUS -",
-   "nota": "Sono indicati l'ente, il numero di determina 10497/2023, l'oggetto, il CIG ZA33AA6949 e il ruolo di chi firma (Dirigente del Settore Sistemi Informativi). Manca la data completa dell'atto: c'è solo l'anno."
+   "citazione": "AGGIORNAMENTO SOFTWARE ACCA - LICENZE PRIMUS, CERTUS E MANTUS -",
+   "nota": "Il documento indica oggetto, numero di determina, CIG, settore e ruolo del firmatario. La data è indicata solo con l'anno 2023."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Dato atto che appare diseconomico ogni tipo di eventuale sostituzione del software Acca in uso,",
-   "nota": "C'è una motivazione legata al caso (il costo di sostituzione e di formazione), ma nessuna alternativa viene nominata o confrontata. La «valutazione tecnico-economica» del Settore Viabilità è richiamata senza estremi, quindi non conta come rinvio."
+   "citazione": "il software di cui sopra è già in uso presso l’Ente ed una sostituzione dello stesso porterebbe ad un aumento dei costi dovuto a spese di acquisizione ex novo della licenza (di norma superiore al solo canone di aggiornamento)",
+   "nota": "Il documento riporta una motivazione legata al caso (costi di sostituzione e formazione), ma non nomina né confronta soluzioni alternative."
   },
   {
    "id": "A5",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "C'è solo il richiamo generico agli obblighi dell'art. 23 del D.Lgs. 33/2013. Il documento non dice dove viene pubblicata la valutazione (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "il rispetto degli adempimenti previsti dalla normativa in materia di trasparenza di cui",
+   "nota": "Richiamo generico agli obblighi di trasparenza (art. 23 d.lgs. 33/2013), senza indicare dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il Decreto Legge del Fare convertito in legge nel 2013, introduce la gestione separata della mano",
-   "nota": "Il fabbisogno è indicato: computi e contabilità dei lavori pubblici conformi alla normativa. Non sono elencati i requisiti indispensabili e quelli non indispensabili, né i vincoli di tempo."
+   "citazione": "introduce la gestione separata della mano",
+   "nota": "Il fabbisogno (progetti e contabilità di lavori pubblici conformi alla normativa, gestione separata della manodopera) è indicato, ma mancano requisiti indispensabili e non, e vincoli di budget e tempo."
   },
   {
    "id": "B4",
@@ -42,15 +42,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "provvedere all’aggiornamento delle nuove versioni dei software ACCA per poter redigere",
-   "nota": "L'esigenza è formulata come aggiornamento di un prodotto con marchio, accompagnata da una motivazione funzionale generica (requisito del progetto)."
+   "nota": "L'esigenza è espressa come aggiornamento di un prodotto specifico, con una motivazione funzionale generica (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "e alla necessità di formazione del personale dell’Ente che utilizza l’applicativo.",
-   "nota": "La continuità con l'esistente è il motivo principale. I costi di migrazione e di formazione sono citati ma non stimati (requisito del progetto)."
+   "citazione": "poiché comporterebbe un costo eccessivo rispetto al solo aggiornamento delle licenze utilizzate",
+   "nota": "La continuità con il software in uso e la formazione del personale sono il motivo principale; il costo di migrazione e formazione non è stimato per alcuna alternativa (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non risulta alcuna ricerca di soluzioni a riuso su Developers Italia. La verifica su MePA e sulle convenzioni Consip riguarda il canale di acquisto, non il riuso."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia; la sola verifica citata riguarda offerte sul MePA."
   },
   {
    "id": "C3",
@@ -66,15 +66,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è individuato nessun candidato a riuso o open source."
+   "nota": "Nessun candidato a riuso o open source è nominato."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "poiché comporterebbe un costo eccessivo rispetto al solo aggiornamento delle licenze utilizzate",
-   "nota": "Ogni sostituzione viene scartata in blocco per il costo, senza nominare soluzioni a riuso o open source né i requisiti che non coprirebbero (requisito del progetto)."
+   "citazione": "appare diseconomico ogni tipo di eventuale sostituzione del software Acca in uso",
+   "nota": "Si scartano in blocco tutte le alternative senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non risulta alcuna ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato: rinnovo dello stesso prodotto, sotto soglia."
+   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto, importo sotto soglia)."
   },
   {
    "id": "D4",
@@ -98,23 +98,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source."
+   "nota": "Nessun candidato open source è nominato."
   },
   {
    "id": "D6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "La formazione del personale è usata come argomento contro il cambio, ma non si valuta l'erogazione come servizio o da un fornitore (requisito del progetto)."
+   "nota": "Il documento cita la formazione del personale, non la mancanza di competenze interne per gestire l'open source."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Dato atto che appare diseconomico ogni tipo di eventuale sostituzione del software Acca in uso,",
-   "nota": "Il motivo è generico (continuità e costo di sostituzione) e non è legato a requisiti indispensabili né a candidati a riuso od open source nominati."
+   "citazione": "il software di cui sopra è già in uso presso l’Ente ed una sostituzione dello stesso",
+   "nota": "La scelta del proprietario si fonda su continuità e costi di sostituzione, senza riferimento a requisiti indispensabili non coperti da soluzioni a riuso od open source."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto con lo sviluppo ex novo. Nel percorso semplificato basterebbe spiegare in una frase perché lo sviluppo non è proporzionato."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo né spiega perché non sia proporzionato."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è dichiarato nessuno dei 5 requisiti di ammissione: interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione dei dati in formato aperto."
+   "nota": "Nessuno dei 5 requisiti di ammissione (interoperabilità, dati, sicurezza, accessibilità, esportazione dei dati in formato aperto) è indicato."
   },
   {
    "id": "F1",
@@ -138,15 +138,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "dall’aggiornamento del software pur in presenza di un solo fornitore, risulta essere in linea con",
-   "nota": "L'unico criterio considerato è il costo. Mancano formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
+   "nota": "Si considera solo il costo, dichiarato in linea con altre soluzioni di mercato senza indicarle; gli altri criteri del c. 1-bis non sono trattati."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "n. 15 Licenze Primus",
-   "nota": "Il costo annuale è dettagliato solo per la soluzione scelta. L'affermazione che sia «in linea con altre soluzioni di mercato» non ha fonte, e non c'è una stima sul ciclo di vita."
+   "citazione": "contratto annuale di assistenza",
+   "nota": "Il costo è dettagliato per voci solo per la soluzione scelta e per un anno; non c'è ciclo di vita né confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il costo di uscita dal software in uso. Sono citati solo i costi per entrare in un software nuovo."
+   "nota": "Il documento non stima il costo di uscita né cita il rischio di lock-in."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si tratta di un servizio cloud e il documento è anteriore all'1/8/2024."
+   "nota": "Documento del 2023, anteriore al Regolamento ACN 2024; nessun servizio cloud indicato."
   },
   {
    "id": "G1",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuno sviluppo né modifica di software."
+   "nota": "Non si sviluppa né si modifica software."
   },
   {
    "id": "G5",
@@ -186,55 +186,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice quando rifare la valutazione, anche se la spesa è definita «a carattere continuativo» (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "nota": "Il documento non indica quando rifare la valutazione, pur trattandosi di spese a carattere continuativo (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -243,10 +195,9 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.2,
+ "indice_qualita": 0.23,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
   "I1",
   "I2",
@@ -255,40 +206,39 @@
   "I6",
   "I9"
  ],
- "confidenza": "media",
+ "confidenza": "alta",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "affermazioni_da_verificare",
-  "tipo_documento_incerto"
+  "data_incerta",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "La determina rinnova le licenze proprietarie ACCA (Primus, Certus, Mantus) e l'assistenza, per 5.722 € IVA esclusa. Si applica il percorso semplificato. La scelta si basa sulla continuità e sul costo di sostituzione, che però non viene stimato. La «valutazione tecnico-economica» del Settore Viabilità è richiamata senza estremi, quindi non vale come rinvio. Il documento non mostra la ricerca di soluzioni a riuso od open source su Developers Italia, i requisiti di ammissione del software proprietario né il costo di uscita, e questo porta all'esito non conforme. L'affermazione che il costo sia «in linea con altre soluzioni di mercato» non ha fonte. Sono fatti bene l'identificazione dell'atto (con il CIG) e il dettaglio dei costi.",
+ "sintesi": "Il documento è una determina della Provincia di Cuneo per l'aggiornamento delle licenze ACCA Primus, Certus e Mantus e l'assistenza annuale (5.722 € IVA esclusa), software proprietario già in uso. Motiva la scelta con continuità, costi di sostituzione e formazione, e riporta il dettaglio dei costi. Non documenta ricerche su Developers Italia per riuso e open source, i requisiti di ammissione del proprietario né il costo di uscita; afferma senza fonte che il costo è in linea con il mercato.",
  "miglioramenti": [
-  "C2/D1: documentare in poche righe la ricerca su Developers Italia (data, parole chiave come «computo metrico» e «contabilità lavori», risultati con link) per il riuso e per l'open source.",
-  "E3: dichiarare che ACCA soddisfa interoperabilità, protezione dei dati, sicurezza e accessibilità, e che permette di esportare gratis e per intero i dati in formato aperto, indicando dove lo prevedono il contratto o la scheda prodotto.",
-  "F3/B5: stimare il costo di uscita e quello di migrazione e formazione, anche in modo sintetico, invece di dire solo che sono «eccessivi».",
-  "E1/C4: collegare la scelta del proprietario ai requisiti indispensabili (per esempio la gestione separata della manodopera) che le alternative nominate non coprono; in alternativa, se esiste, citare con numero e data la valutazione del Settore Viabilità.",
-  "G5: indicare quando rifare la valutazione, per esempio alla scadenza del contratto annuale di assistenza."
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Dichiarare per il software scelto interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita verso un'altra soluzione e confrontare i costi su più anni con almeno un'alternativa (F3, F2)",
+  "Nominare le alternative considerate e per ciascuna il requisito indispensabile non coperto, con la stima dei costi di migrazione e formazione (C4, B5, E1)",
+  "Indicare quando rifare la valutazione, ad esempio alla scadenza del contratto annuale di assistenza (G5)"
  ],
  "_meta": {
   "sha256": "fe5df04e211520ae0e3fe02e35ac7f0a406c77a5b110da87858e35bed27f8736",
   "url": "https://provinciacuneo.trasparenza-valutazione-merito.it/web/trasparenza/pga-g?p_p_id=jcitygovgare_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovgare_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovgare_WAR_jcitygovalbiportlet_id=6461822",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:40:37+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:45:45+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.19135420000000003
+  "costo_usd": 0.1673728
  },
  "_calcolato": {
   "esito": "non_conforme",
-  "indice_qualita": 0.2,
+  "indice_qualita": 0.23,
   "bloccanti_mancanti": [
    "C2",
    "D1",
    "E3",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

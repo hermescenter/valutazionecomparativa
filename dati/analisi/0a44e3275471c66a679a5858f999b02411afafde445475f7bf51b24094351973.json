@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.3",
- "tipo_documento": "determina_con_valutazione",
+ "versione_requisiti": "0.4",
+ "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
  "requisiti": [
@@ -9,16 +9,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "PROVVEDIMENTO DI INDIZIONE DELL’APPALTO SPECIFICO A LOTTI",
-   "nota": "Sono indicati l'ente, l'organo (CdA, seduta del 30/07/2025), l'oggetto, i CUI e il RUP con il suo ruolo. Manca il CIG; firmatari e visti sono indicati per funzione organizzativa."
+   "citazione": "SEDUTA DEL 30 LUGLIO 2025",
+   "nota": "Il documento indica l'ente (CdA del CSI-Piemonte), l'oggetto, la data, i CUI, il RUP con il suo ruolo e le funzioni che hanno vistato. Il CIG non è indicato perché la gara non è ancora indetta."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "lo scenario AS-IS, come da Business Case allegato alla presente, confrontato con le alternative delineate (ovvero: altra soluzione di mercato o adozione totale di soluzione open source), sia l’unico in grado di soddisfare",
-   "nota": "Il documento riassume l'esito di un confronto, ma non nomina le alternative e non mostra il confronto: il dettaglio è nei Business Case A1 e A2, che non sono nel testo. Per Veeam non risulta alcun confronto."
+   "citazione": "confrontato con le alternative delineate (ovvero: altra soluzione di mercato o adozione totale di soluzione open source), sia l’unico in grado di soddisfare",
+   "nota": "Il testo descrive il contesto del caso (cambio di licensing Broadcom, costo per core) e richiama un confronto con due categorie di alternative. Il confronto vero e proprio è rinviato ai Business Case A1 e A2, che non sono nel testo."
   },
   {
    "id": "A5",
@@ -26,31 +26,31 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 23 settembre 2025",
-   "nota": "C'è la data di pubblicazione, ma non la sezione (Amministrazione trasparente). Requisito del progetto."
+   "nota": "Il documento indica la data di pubblicazione ma non dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "si era già stimato un fabbisogno di nuove acquisizioni di licenze perpetue pari a 30 socket (CPU fisiche) con inclusa la garanzia software per tre anni",
-   "nota": "Fabbisogno, contesto (cambio di licensing Broadcom), quantità, budget e durata sono descritti bene. Mancano i requisiti indispensabili distinti da quelli desiderabili."
+   "citazione": "stimato un fabbisogno di nuove acquisizioni di licenze perpetue pari a 30 socket",
+   "nota": "Il documento indica fabbisogno, quantità, durata, budget e vincoli (scadenza dei contratti al 31/12/2025, patch di sicurezza). Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "in ambiti infrastrutturali ove non si prevede evoluzione tecnologica e aggiornamenti di release software del virtualizzatore per retro-compatibilità con ambienti virtuali basati su versioni obsolete dei sistemi operativi",
-   "nota": "I lotti sono definiti per marchio (Veeam, VMware), con motivazioni funzionali solo generiche (retro-compatibilità, integrazione con l'esistente). Requisito del progetto: descrivere le funzioni richieste (virtualizzazione, DR, rete virtuale, backup) senza nominare prodotti."
+   "citazione": "Lotto 2 - Fornitura di sottoscrizioni software VMware e servizi correlati.",
+   "nota": "I lotti sono definiti per marchio (Veeam, VMware). Come motivazione il documento indica la continuità dell'infrastruttura esistente e la retrocompatibilità, ma non fissa requisiti funzionali indipendenti dal prodotto (requisito del progetto)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "per continuare a garantire continuità operativa e sicurezza delle piattaforme che erogano pubblici servizi",
-   "nota": "La continuità è un motivo centrale, ma nel testo non sono stimati per ogni alternativa i costi di migrazione e di formazione (forse sono nel Business Case non fornito). Requisito del progetto."
+   "citazione": "continuità operativa e sicurezza delle piattaforme che erogano pubblici servizi",
+   "nota": "La continuità è un motivo centrale della scelta. Nel testo non è stimato il costo di migrazione verso le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di una ricerca di soluzioni a riuso sul catalogo Developers Italia. Va fatta prima della scelta e documentata con data, parole chiave e risultati (LG Fase 2.1)."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia. La verifica sui cataloghi Consip e degli aggregatori riguarda gli strumenti di acquisto, non il riuso."
   },
   {
    "id": "C3",
@@ -66,15 +66,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo nessun candidato a riuso od open source è nominato e valutato come alternativa: KVM/OpenStack e Bacula compaiono solo come tecnologie già in uso."
+   "nota": "Il testo non nomina candidati a riuso o open source da valutare: cita solo la categoria «soluzione open source». Eventuali candidati potrebbero essere nel Business Case A2, che non è fornito."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "confrontato con le alternative delineate (ovvero: altra soluzione di mercato o adozione totale di soluzione open source)",
-   "nota": "Viene scartata tutta la categoria open source senza nominare soluzioni né i requisiti indispensabili non coperti. Requisito del progetto: indicare per ogni soluzione il requisito mancante e il costo o i tempi dell'adattamento."
+   "citazione": "adozione totale di soluzione open source), sia l’unico in grado di soddisfare",
+   "nota": "Il documento scarta l'intera categoria open source senza nominare soluzioni né i requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è una ricerca open source documentata su Developers Italia (LG Fase 2.4, «DEVE»). Eppure l'ente usa già KVM/OpenStack: è un buon punto di partenza da valorizzare."
+   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia. Le tecnologie open source citate (KVM, Openstack, Bacula) sono già in uso e non sono presentate come risultati di una ricerca."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo EU OSS non viene consultato. Requisito del progetto."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo EU OSS (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nel testo non c'è un candidato open source specifico di cui verificare la licenza."
+   "nota": "Il testo non nomina un candidato open source valutato."
   },
   {
    "id": "D6",
@@ -106,15 +106,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non vengono invocate come motivo."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "sia l’unico in grado di soddisfare pienamente i requisiti funzionali e non funzionali, nonché vincoli temporali ed anche economici sottesi",
-   "nota": "L'impossibilità è affermata in modo generico, senza legarla a requisiti indispensabili e a candidati nominati. Per Veeam manca del tutto."
+   "citazione": "pienamente i requisiti funzionali e non funzionali, nonché vincoli temporali ed",
+   "nota": "La motivazione dell'impossibilità è enunciata in termini generali. Non è collegata a requisiti indispensabili specifici né a candidati nominati: rinvia al Business Case."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto con lo sviluppo ex novo («make or buy»). Basterebbe spiegare perché non è proporzionato (LG § 2.6)."
+   "nota": "Il documento non contiene un confronto tra acquisto e sviluppo ex novo, né spiega perché lo sviluppo non sarebbe proporzionato."
   },
   {
    "id": "E3",
@@ -130,31 +130,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non si verificano i 5 requisiti di ammissione (interoperabilità, protezione dei dati, sicurezza, accessibilità, esportazione dei dati in formato aperto). Le dichiarazioni di conformità ISO sono autodichiarazioni e non li sostituiscono (LG Fase 3.1)."
+   "nota": "Il documento non verifica i 5 requisiti di ammissione per i prodotti VMware e Veeam, compresa l'esportazione dei dati in formato aperto. Le dichiarazioni di conformità ISO sono generiche."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "più convenienti sotto il profilo non solo economico, ovvero più sostenibili e aperte anche in una ottica di medio - lungo periodo",
-   "nota": "I criteri del c. 1-bis sono evocati, ma nel testo il confronto è solo economico; mancano formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
+   "citazione": "valore di listino sul catalogo del produttore e dei prezzi disponibili sull’attuale",
+   "nota": "Il confronto mostrato riguarda il prezzo (sconti rispetto al listino e alla Convenzione Consip) e la sicurezza (patch). Non tratta formati aperti, interoperabilità e livelli di servizio delle alternative."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’importo a base di gara relativo a ciascun lotto è stato definito sulla base dell’andamento dei costi storici",
-   "nota": "Ci sono costi dettagliati solo per la soluzione scelta. Il TCO delle alternative, con lo stesso perimetro, è rinviato al Business Case non fornito."
+   "citazione": "dell’andamento dei costi storici, a fronte di verifica delle condizioni fissate dai",
+   "nota": "I costi sono dettagliati solo per la soluzione scelta, sul triennio. Il TCO delle alternative non è nel testo."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "in ottica di diversificazione e mitigazione del lock-in",
-   "nota": "Il rischio di lock-in è riconosciuto e ci sono azioni di mitigazione, ma il costo di uscita non è stimato."
+   "citazione": "Nei Data Center del CSI-Piemonte, in ottica di diversificazione e mitigazione del",
+   "nota": "Il documento cita il rischio di lock-in e le misure di diversificazione, ma non stima un costo di uscita."
   },
   {
    "id": "F6",
@@ -162,15 +162,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'acquisto riguarda software installato nei datacenter dell'ente, non un servizio cloud di terzi."
+   "nota": "L'oggetto è software installato nei data center dell'ente, non l'acquisto di un servizio cloud."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "dalle risultanze di cui al Business Case allegato alla presente, si intende proseguire con l’utilizzo delle tecnologie di cui sopra",
-   "nota": "Si dice che la decisione discende dal Business Case, ma nel testo il confronto e i pesi non si vedono. Requisito del progetto."
+   "citazione": "dalle risultanze di cui al Business Case allegato alla presente, si intende proseguire",
+   "nota": "La decisione è ricondotta al Business Case, che non è nel testo. Il metodo e gli eventuali pesi non sono indicati (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,63 +178,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software."
+   "nota": "L'acquisto non prevede sviluppo né modifica di software."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "uniformando di conseguenza le scadenze dei relativi contratti al fine di poter opportunamente definire in maniera organica una strategia coerente per il triennio 2026-2028",
-   "nota": "Un orizzonte triennale c'è, ma non si dice quando rifare la valutazione. Requisito del progetto."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La localizzazione dei dati non è trattata."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "L'esposizione dei fornitori a leggi extra-UE non è trattata."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La gestione delle chiavi non è trattata."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Codice aperto e standard non proprietari non sono considerati come criterio."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La dipendenza da fornitori extra-UE non è valutata come tale."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "senza la possibilità di rinnovare la manutenzione software e di beneficiare di alcun tipo di supporto tecnico e aggiornamento software, comprese le patch di sicurezza",
-   "nota": "Il documento analizza con fatti concreti gli effetti del ritiro della manutenzione sulle licenze perpetue e le misure adottate (congelamento, consolidamento)."
+   "nota": "Il documento indica la durata dei contratti (2026-2028) ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -242,10 +194,9 @@
   "D1",
   "E3"
  ],
- "indice_qualita": 0.28,
- "esito": "non_conforme",
- "motivo_non_valutabile": null,
- "sovranita_digitale": 1,
+ "indice_qualita": 0.26,
+ "esito": "non_valutabile",
+ "motivo_non_valutabile": "rinvio_a_documento_non_fornito",
  "segnali": [
   "I1",
   "I2",
@@ -258,36 +209,34 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto",
   "affermazioni_da_verificare"
  ],
- "sintesi": "La deliberazione e l'Allegato A descrivono bene il contesto: il cambio di licensing VMware/Broadcom, l'inventario delle licenze, i costi e le misure già adottate per ridurre il lock-in (Hyper-V, OLVM, KVM/OpenStack). La valutazione comparativa è però solo riassunta: alternative e TCO sono rinviati ai Business Case A1 e A2, che non sono nel testo. Per Veeam non c'è alcun confronto. Mancano la ricerca su Developers Italia (riuso e open source) e la verifica dei 5 requisiti di ammissione del proprietario: per questo l'esito è non conforme. Il giudizio riguarda il documento disponibile, non la legittimità dell'atto: i Business Case potrebbero colmare in parte le lacune.",
+ "sintesi": "Il documento è la delibera del CdA del CSI-Piemonte del 30/07/2025, con la nota Allegato A, che indice un appalto SDAPA da 3,5 milioni di euro per licenze Veeam e VMware (proprietario). Descrive il contesto del licensing Broadcom e i costi. Per la valutazione comparativa rinvia ai Business Case A1 e A2, che non sono forniti. Nel testo mancano la ricerca su Developers Italia, i candidati open source nominati e la verifica dei requisiti di ammissione.",
  "miglioramenti": [
-  "C2/D1: documentare la ricerca su Developers Italia, con data, parole chiave e risultati con link, per virtualizzazione (es. KVM/OpenStack, già in uso) e backup.",
-  "E3: verificare e riportare per VMware e Veeam interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto, con il riscontro (contratto, scheda).",
-  "A3/C4/E1: pubblicare in allegato i Business Case A1 e A2 e nominare le alternative esaminate, con il requisito indispensabile non coperto da ciascuna e il costo o i tempi di migrazione.",
-  "F2/F3: riportare il TCO di tutte le alternative sul triennio con lo stesso perimetro, compreso il costo di uscita da VMware.",
-  "B4: descrivere le esigenze come funzioni (virtualizzazione, DR, rete virtuale, backup) e non come prodotti (requisito del progetto)."
+  "Pubblicare insieme alla delibera i Business Case A1 e A2 (A3).",
+  "Documentare la ricerca su Developers Italia per riuso e open source, con data, parole chiave e risultati con link (C2, D1).",
+  "Nominare le soluzioni open source esaminate (es. piattaforme basate su KVM) e indicare per ciascuna il requisito indispensabile non coperto e il costo dell'adattamento (C4, E1).",
+  "Verificare per VMware e Veeam i 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3).",
+  "Stimare il costo di uscita e il TCO delle alternative sul triennio, con lo stesso perimetro della soluzione scelta (F2, F3)."
  ],
  "_meta": {
   "sha256": "0a44e3275471c66a679a5858f999b02411afafde445475f7bf51b24094351973",
   "url": "https://trasparenza.csi.it/media/9343/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T08:58:51+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:03:09+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.36410620000000005
+  "costo_usd": 0.3422048
  },
  "_calcolato": {
-  "esito": "non_conforme",
-  "indice_qualita": 0.28,
+  "esito": "non_valutabile",
+  "indice_qualita": 0.26,
   "bloccanti_mancanti": [
    "C2",
    "D1",
    "E3"
-  ],
-  "sovranita_digitale": 1
+  ]
  },
  "_controlli": []
 }

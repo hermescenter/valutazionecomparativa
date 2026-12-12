@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,15 +10,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Sottoscrizioni Software e servizio TAM Vmware 36 mesi mediante adesione a convenzione",
-   "nota": "L'atto indica l'amministrazione, l'oggetto, la data della firma, il CIG (nell'ordinativo allegato), il ruolo del firmatario (Direttore Generale) e quello del RUP. Manca però un documento di valutazione con un redattore indicato (requisito del progetto)."
+   "nota": "Il documento indica amministrazione, oggetto, importo, CIG e CUP (nell'ordinativo), data di firma e ruolo del firmatario (Direttore Generale). Non indica chi ha redatto un'eventuale valutazione."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "",
-   "nota": "Non ci sono alternative confrontate. C'è solo la dichiarazione standard dell'ordinativo Consip («valutazione comparativa ... svolta in conformità a quanto disposto dall'art. 68»): è un'autodichiarazione e vale qualità 0. La relazione tecnica prot. 1761.ID è richiamata solo per la necessità di acquisto, non come valutazione comparativa."
+   "citazione": "all'esito della valutazione comparativa di tipo tecnico ed economico tra le diverse soluzioni disponibili, svolta in conformità a",
+   "nota": "Nell'ordinativo c'è solo la dichiarazione standard del modulo Consip, senza soluzioni confrontate né motivazioni del caso. La relazione tecnica citata in premessa è richiamata per la necessità dell'acquisto, non come valutazione comparativa."
   },
   {
    "id": "A5",
@@ -26,23 +26,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non si dice dove è pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato né ne prevede la pubblicazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "CONSIDERATA la necessità di dotare codesta Amministrazione di un Private Cloud su cui introdurre",
-   "nota": "Il fabbisogno (cloud privato, orchestrazione, DevOps) e le quantità di core per sede sono descritti in modo generico. Mancano i requisiti indispensabili distinti da quelli facoltativi e i vincoli di tempo."
+   "citazione": "VISTA la relazione tecnica del 07/03/2024 prot. 1761.ID da cui si evince la necessità di acquistare",
+   "nota": "Il fabbisogno è descritto in termini generali (cloud privato, orchestrazione, DevOps) e con il numero di core per sede; mancano i requisiti indispensabili distinti dai non indispensabili e le norme tecniche da rispettare."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Sottoscrizioni Software e servizio TAM Vmware 36 mesi",
-   "nota": "Il marchio è già nell'oggetto dell'acquisto, giustificato solo dalla generica esigenza di un cloud privato. Per migliorare: descrivere funzioni misurabili e, se solo VMware le soddisfa, spiegare perché (requisito del progetto)."
+   "citazione": "CONSIDERATA la necessità di dotare codesta Amministrazione di un Private Cloud su cui introdurre",
+   "nota": "Le premesse descrivono funzioni in termini generici, ma l'oggetto dell'atto è già il prodotto VMware e il fabbisogno è espresso nella metrica di licenza del prodotto (Core16). Non è spiegato perché le esigenze richiedano quel prodotto (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'infrastruttura esistente non è invocata espressamente come motivo della scelta."
+   "nota": "Il documento non invoca esplicitamente la continuità con l'esistente come motivo della scelta."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna traccia di ricerca di soluzioni a riuso su Developers Italia. Va documentata con data, parole chiave e risultati."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso od open source è stato individuato."
+   "nota": "Nessun candidato a riuso o open source è nominato."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non viene scartato nessun candidato e nessuna categoria in modo esplicito."
+   "nota": "Il documento non scarta esplicitamente candidati o categorie."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca di soluzioni open source documentata (per esempio piattaforme di virtualizzazione e cloud privato open source)."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -98,7 +98,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source."
+   "nota": "Nessun candidato open source."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca la mancanza di competenze."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca la motivazione del perché nessuna soluzione a riuso od open source soddisfi le esigenze. Il richiamo all'obbligo di acquistare tramite Consip riguarda il canale di acquisto, non la scelta del prodotto."
+   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; la formula dell'ordinativo che richiama l'art. 68 e l'infungibilità non contiene elementi del caso."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il confronto tra acquisto e sviluppo ex novo («make or buy»)."
+   "nota": "Nessun confronto fra acquisto e sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non si verificano interoperabilità, protezione dei dati, sicurezza, accessibilità né l'esportazione dei dati in formato aperto."
+   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto della soluzione scelta."
   },
   {
    "id": "F1",
@@ -138,15 +138,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto secondo i criteri del c. 1-bis: sono riportati solo i prezzi della soluzione scelta."
+   "nota": "Nessun confronto secondo i criteri dell'art. 68 c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Importo>5000000 e <= 50000000, sconto 15%",
-   "nota": "Sono indicati i costi di licenze e servizio TAM per 36 mesi, con il prezzo di convenzione, ma solo per la soluzione scelta: mancano il ciclo di vita complessivo e il confronto con le alternative."
+   "citazione": "RILEVATA la necessità di procedere all’acquisto dei servizi suddetti per un importo pari ad",
+   "nota": "Sono riportati prezzi unitari, quantità, sconto e ripartizione per esercizio della sola soluzione scelta per 36 mesi; mancano ciclo di vita, altre voci di costo e confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il costo di uscita. Per una piattaforma di cloud privato di questa dimensione la migrazione è una voce rilevante."
+   "nota": "Il documento non stima il costo di uscita."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è di aprile 2024, prima dell'1/8/2024."
+   "nota": "Documento di aprile 2024, anteriore all'1/8/2024; inoltre si tratta di un cloud privato in data center propri."
   },
   {
    "id": "G1",
@@ -170,7 +170,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La decisione non discende da un confronto (requisito del progetto)."
+   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -178,7 +178,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software."
+   "nota": "Acquisto di licenze e servizi, senza sviluppo o modifica di software."
   },
   {
    "id": "G5",
@@ -186,55 +186,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicata la durata di 36 mesi, ma non quando rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Milano, Napoli e Palermo e nei Locali Tecnici Distrettuali ancora in via di consolidamento;",
-   "nota": "Il cloud privato è nei CED nazionali e distrettuali dell'amministrazione, quindi in Italia."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta l'esposizione del fornitore a leggi extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la gestione delle chiavi crittografiche."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta codice aperto, audit o standard aperti."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la dipendenza critica da un fornitore extra-UE."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la continuità se cambiano le condizioni di prodotto o supporto."
+   "nota": "Il documento indica la durata di 36 mesi del contratto ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -248,7 +200,6 @@
  "indice_qualita": 0.1,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 1,
  "segnali": [
   "I1",
   "I2",
@@ -258,25 +209,26 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto"
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Determina a contrarre con ordinativo Consip (Multibrand 6, lotto 5) per licenze VMware Cloud Foundation e servizio TAM per 36 mesi, per circa 17,5 milioni di euro IVA esclusa. La parte amministrativa e contabile è curata, con importi, capitoli di spesa e quantità per sede. Il documento però non mostra una valutazione comparativa: nessuna ricerca di riuso od open source, nessuna motivazione dell'impossibilità, nessuna verifica dei requisiti di ammissione né del costo di uscita. L'unico riferimento è la dichiarazione standard dell'ordinativo. L'adesione a Consip è il canale d'acquisto, non sostituisce la motivazione della scelta del prodotto. La relazione tecnica prot. 1761.ID del 07/03/2024 non è allegata: se contiene la valutazione, l'esito va rivisto.",
+ "sintesi": "Il documento è una determina a contrarre della DGSIA con allegato l'ordinativo Consip (Multibrand 6, lotto 5) per licenze VMware Cloud Foundation e servizio TAM per 36 mesi, per 17,5 milioni IVA esclusa. Descrive il fabbisogno di cloud privato, i core per sede e i costi della soluzione scelta. Non contiene ricerche su riuso od open source, confronto, motivazione dell'impossibilità, requisiti di ammissione né costo di uscita. L'adesione a Consip è un canale di acquisto: la scelta del prodotto va comunque motivata.",
  "miglioramenti": [
-  "A3/E1: allegare o redigere una valutazione comparativa che spieghi, con riferimento ai requisiti indispensabili, perché nessuna soluzione a riuso od open source di virtualizzazione e cloud privato è adeguata, e richiamarla nella determina.",
-  "C2/D1: documentare la ricerca su Developers Italia (riuso e open source) e sul catalogo EU OSS (D3), con data, parole chiave e risultati con link.",
-  "F2/F3: stimare il costo complessivo sul ciclo di vita per tutte le alternative, compreso il costo di migrazione verso un'altra piattaforma.",
-  "E3: verificare e riportare i 5 requisiti di ammissione della soluzione proprietaria, in particolare l'esportazione completa dei dati e delle configurazioni in formato aperto.",
-  "B4: descrivere le esigenze in termini funzionali e misurabili, senza partire dal marchio; se solo un prodotto le soddisfa, spiegarlo (requisito del progetto)."
+  "Documentare la ricerca su Developers Italia di soluzioni a riuso e open source per virtualizzazione e orchestrazione, con data, parole chiave e risultati con link (C2, D1)",
+  "Motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione open source soddisfa le esigenze (E1, A3)",
+  "Verificare e riportare i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e il TCO sul ciclo di vita per le alternative considerate (F3, F2)",
+  "Allegare o richiamare in modo esplicito la relazione tecnica del 07/03/2024 se contiene la valutazione comparativa (A3)"
  ],
  "_meta": {
   "sha256": "c8b90bb9c8cb6a7a4a0a43d80849cde70bdd919815160880f931bce8fc07dd26",
   "url": "https://www.giustizia.it/cmsresources/cms/documents/dgsia_det_coconsip6_24apr24.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:37:58+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:39:51+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2144262
+  "costo_usd": 0.2110848
  },
  "_calcolato": {
   "esito": "non_conforme",
@@ -288,8 +240,7 @@
    "E1",
    "E3",
    "F3"
-  ],
-  "sovranita_digitale": 1
+  ]
  },
  "_controlli": []
 }

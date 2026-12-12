@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.3",
+ "versione_requisiti": "0.4",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,23 +10,23 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "AGID DETERMINA DG n. 0000292 - 27-11-2023",
-   "nota": "Sono indicati amministrazione, numero, data, oggetto, il Direttore Generale e il RUP. Manca il CIG del nuovo affidamento (requisito del progetto)."
+   "nota": "Il documento indica l'ente, l'oggetto, il numero, la data, il RUP e chi ha firmato. Non riporta il CIG del nuovo affidamento."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "CONSIDERATO che l’adesione ad iniziative quali il Lotto 3 - ID 2212 […] non è stata possibile, in quanto alla data del 16 maggio u.s. si è riscontrato l’esaurimento del",
-   "nota": "Ci sono motivazioni legate al caso (contratto ponte, massimale Consip esaurito, gruppo di lavoro in corso), ma nessuna alternativa viene confrontata. Il richiamo a una valutazione comparativa svolta «a suo tempo» non la identifica."
+   "citazione": "il GdL così nominato ha avviato e svolto vari sondaggi e demo sui prodotti attualmente",
+   "nota": "Il documento motiva il contratto ponte con la continuità e con il massimale esaurito dell'AQ Consip. Menziona sondaggi e verifiche informali, ma non nomina né confronta soluzioni."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
+   "qualita": 2,
    "citazione": "la pubblicazione sul sito istituzionale dell’AgID nella sezione “Amministrazione Trasparente”",
-   "nota": "La pubblicazione in Amministrazione trasparente è prevista in modo esplicito."
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -34,7 +34,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "il sistema attualmente in uso presenta delle criticità, dovute sia all’utilizzo di un DB Oracle che",
-   "nota": "Fabbisogno, criticità, durata (12 mesi) e budget sono descritti. Non distingue i requisiti indispensabili dagli altri."
+   "nota": "Il documento indica esigenze specifiche (flussi delle fatture elettroniche, criticità del sistema attuale, durata di 12 mesi, budget). Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
@@ -42,7 +42,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "amministrativo/contabile e gestione risorse umane, in continuità con la soluzione software",
-   "nota": "L'esigenza è legata alla continuità con il prodotto in uso, e l'affidamento va al produttore senza una motivazione funzionale specifica. Requisito del progetto."
+   "nota": "L'esigenza è legata alla continuità con il software in uso e il fornitore è indicato come proprietario e produttore, con una motivazione generica (requisito del progetto)."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La continuità e la conoscenza del sistema da parte degli utenti sono i motivi principali, ma i costi di migrazione e di formazione non sono stimati per le alternative. Requisito del progetto."
+   "nota": "Il documento invoca la continuità e la conoscenza del sistema da parte degli utenti, ma non stima i costi di migrazione o di formazione per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per questo affidamento non c'è traccia di una ricerca su Developers Italia. La valutazione fra soluzioni in riuso del 2017 riguarda l'acquisizione originaria e non è documentata né allegata."
+   "nota": "Per questo affidamento il documento non indica alcuna ricerca su Developers Italia. La valutazione fra soluzioni a riuso citata riguarda l'adozione di JSIS e non è identificata."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non esamina candidati a riuso o open source."
+   "nota": "Il documento non indica candidati a riuso o open source per questo affidamento."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non viene scartato in modo esplicito nessun candidato e nessuna categoria a riuso o open source."
+   "nota": "Il documento non scarta esplicitamente candidati o categorie a riuso o open source."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di una ricerca di soluzioni open source. I «sondaggi e demo» del gruppo di lavoro riguardano prodotti commerciali."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo EU OSS non è consultato (requisito del progetto)."
+   "nota": "Il documento non indica alcuna ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -106,15 +106,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La mancanza di competenze interne non è usata come motivo."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "verifiche condotte, che sussistono le ragioni di economicità ed efficienza nell’erogazione dei servizi",
-   "nota": "La scelta del produttore si basa su economicità e continuità. Manca una motivazione dell'impossibilità di usare soluzioni a riuso o open source."
+   "citazione": "si rende necessario un contratto ponte, per un periodo strettamente necessario alla chiusura delle",
+   "nota": "La scelta è motivata con la continuità in attesa del nuovo sistema. Il documento non spiega perché nessuna soluzione a riuso od open source soddisfi le esigenze."
   },
   {
    "id": "E2",
@@ -122,31 +122,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto con lo sviluppo ex novo («make or buy»), né una spiegazione del perché non sarebbe proporzionato."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "CONSIDERATO che per tale fornitura l’OE è nominato Responsabile del trattamento dei dati personali",
-   "nota": "Riguarda solo la protezione dei dati. Non tratta interoperabilità, sicurezza, accessibilità né l'esportazione gratuita dei dati in formato aperto."
+   "citazione": "ai sensi e per gli effetti di cui all’art. 28 del Regolamento (UE) 2016/679 e ss.mm.ii.;",
+   "nota": "Il documento riporta solo la nomina del fornitore a responsabile del trattamento. Non tratta interoperabilità, sicurezza, accessibilità ed esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le soluzioni non sono confrontate con i criteri del comma 1-bis."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "verifiche condotte, che sussistono le ragioni di economicità ed efficienza nell’erogazione dei servizi",
+   "nota": "Il documento dichiara economicità ed efficienza senza confrontare le soluzioni sui criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "per un periodo massimo di 12 mesi e per un importo massimo complessivo di euro 108.640,00 IVA",
-   "nota": "Le voci di costo sono distinte, ma solo per la soluzione scelta e solo per 12 mesi, senza ciclo di vita e senza confronto."
+   "citazione": "Imponibile 12 m. IVA esclusa",
+   "nota": "Il documento riporta voci di costo separate solo per la soluzione scelta e solo per 12 mesi. Non indica il costo del ciclo di vita né quello delle alternative."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Manca il costo di uscita, anche se è già prevista la migrazione verso un nuovo sistema. Il requisito è bloccante perché la scelta è proprietaria."
+   "nota": "Il documento non stima il costo di uscita, sebbene il contratto sia presentato come un ponte verso un nuovo sistema."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2023, prima dell'1/8/2024."
+   "nota": "Il documento è del 27/11/2023, prima dell'1/8/2024."
   },
   {
    "id": "G1",
@@ -178,63 +178,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previste giornate di «Assistenza / Sviluppo», ma non si parla di titolarità né di rilascio del codice sviluppato (requisito del progetto)."
+   "nota": "Sono previste giornate di assistenza e sviluppo, ma il documento non tratta la titolarità del codice né il rilascio con licenza aperta (requisito del progetto)."
   },
   {
    "id": "G5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "rende necessario un contratto ponte, per un periodo strettamente necessario alla chiusura delle",
-   "nota": "Il documento dice che la scelta è temporanea, legata alla chiusura dei lavori del gruppo di lavoro e alla durata di 12 mesi."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la localizzazione dei dati."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta l'esposizione a leggi extra-UE."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la gestione delle chiavi."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta codice aperto, API o standard."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta le dipendenze extra-UE."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non tratta la continuità in caso di ritiro del prodotto."
+   "citazione": "in attesa dell’esito conclusivo del GdL per l’implementazione di un nuovo Sistema Integrato (SI), si",
+   "nota": "Il documento lega la nuova scelta alla conclusione dei lavori del GdL e fissa a 12 mesi la durata del ponte (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
@@ -245,9 +197,7 @@
  "indice_qualita": 0.26,
  "esito": "non_conforme",
  "motivo_non_valutabile": null,
- "sovranita_digitale": 0,
  "segnali": [
-  "I1",
   "I2",
   "I4",
   "I5",
@@ -257,25 +207,25 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "affermazioni_da_verificare"
+  "tipo_documento_incerto"
  ],
- "sintesi": "La determina affida a GPI S.p.A., produttore della suite, un contratto ponte di 12 mesi (108.640 € IVA esclusa). Comprende nuove licenze e un canone SaaS. Sono fatti bene la descrizione delle esigenze e delle criticità, la scadenza della scelta e la pubblicazione prevista. Non c'è però una valutazione comparativa per questo acquisto: mancano la ricerca a riuso e open source su Developers Italia, la motivazione dell'impossibilità, i requisiti di ammissione e il costo di uscita. La valutazione del 2017 non è identificata e riguardava un'altra configurazione. Il gruppo di lavoro ha esaminato solo prodotti commerciali. Le verifiche del RUP (nota prot. 14950/2023) non sono allegate. L'esito «non conforme» dipende anche da requisiti di legge (C2, D1, F3).",
+ "sintesi": "Il documento è una determina di AgID che affida a GPI S.p.A., tramite TD MePA, un contratto ponte di 12 mesi per una soluzione proprietaria SaaS (108.640 € IVA esclusa). Descrive esigenze, costi della soluzione scelta, il massimale esaurito dell'AQ Consip e i lavori di un GdL. Non documenta ricerche su Developers Italia per riuso od open source, confronti fra soluzioni, motivazione dell'impossibilità né costo di uscita. La nota del RUP con le verifiche non è allegata.",
  "miglioramenti": [
-  "C2/D1: documentare la ricerca su Developers Italia di soluzioni a riuso e open source per la gestione contabile e del personale, con data, parole chiave e risultati con link, anche per un contratto ponte.",
-  "E1: motivare perché nessuna soluzione a riuso od open source soddisfa le esigenze, anche temporaneamente, e richiamare la motivazione nella decisione.",
-  "F3/F2: stimare il costo di uscita (migrazione dei dati verso il nuovo sistema) e confrontare il TCO con le alternative, invece di dare i costi della sola soluzione scelta.",
-  "E3: verificare e riportare i 5 requisiti di ammissione, in particolare l'esportazione gratuita e completa dei dati in formato aperto, decisiva in vista della migrazione.",
-  "A3: allegare o identificare la nota del RUP prot. 14950/2023 e la valutazione comparativa originaria, indicando se e perché sono ancora valide."
+  "Documentare la ricerca di soluzioni a riuso su Developers Italia con data, parole chiave e risultati con link (C2)",
+  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo (D1, D3)",
+  "Stimare il costo di uscita e di migrazione verso il nuovo sistema integrato (F3)",
+  "Motivare perché nessuna soluzione a riuso od open source soddisfa i requisiti indispensabili, nominando i candidati esaminati (E1)",
+  "Verificare e riportare i 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "815150c718494591790c321565d8ddceba754d695ce1b60f7d81aa6561f65782",
   "url": "https://trasparenza.agid.gov.it/download/6464.html",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-10T18:34:02+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T09:28:52+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2827702000000001
+  "costo_usd": 0.23808880000000002
  },
  "_calcolato": {
   "esito": "non_conforme",
@@ -284,8 +234,7 @@
    "C2",
    "D1",
    "F3"
-  ],
-  "sovranita_digitale": 0
+  ]
  },
  "_controlli": []
 }

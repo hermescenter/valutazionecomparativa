@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.3",
- "tipo_documento": "altro",
+ "versione_requisiti": "0.4",
+ "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "open_source",
  "percorso": "semplificato",
  "requisiti": [
@@ -10,15 +10,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Torino, 19 novembre 2019",
-   "nota": "Indica ente, oggetto, codice della procedura (DC19_150_MEPA), data, RUP e Direttore Acquisti. Manca il CIG."
+   "nota": "Sono indicati ente, oggetto, codice di procedura DC19_150_MEPA, data e ruoli: Direttore Acquisti e RUP della Direzione P.A. Digitale. Il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’analisi comparativa per l’individuazione della soluzione ai sensi dell’art. 68 del CAD.",
-   "nota": "Il documento riassume un'analisi comparativa del 2018 su Merc@TO, ma non la contiene. Per Open Modulistica non c'è alcun confronto fra soluzioni."
+   "citazione": "Tale analisi comparativa ha messo a confronto il TCO (total cost of ownership) derivante dalla valutazione delle diverse opzioni",
+   "nota": "Il confronto citato riguarda la scelta del 2018 per la spunta dei mercati e non è riportato. Per la piattaforma Open Modulistica il documento non confronta soluzioni."
   },
   {
    "id": "A5",
@@ -26,23 +26,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "uno strumento trasversale di piattaforma basato su componenti open che consenta di realizzare form di raccolta dati per",
-   "nota": "Il fabbisogno di Open Modulistica è descritto in sintesi, con budget e scadenza. Mancano i requisiti indispensabili e quelli facoltativi."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "dematerializzare le istanze che innescano i procedimenti amministrativi",
+   "nota": "Sono descritti il fabbisogno, il budget (35.000 euro) e il termine (31 marzo 2020). Per Open Modulistica non sono distinti i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "dematerializzare le istanze che innescano i procedimenti amministrativi",
-   "nota": "L'esigenza è descritta in termini di funzioni. La componente «La stanza del cittadino» compare solo come punto di partenza del prototipo."
+   "citazione": "uno strumento trasversale di piattaforma basato su componenti open che consenta di realizzare form di raccolta dati",
+   "nota": "L'esigenza è descritta in termini di funzioni. Il componente «La stanza del cittadino» compare solo come punto di partenza della soluzione."
   },
   {
    "id": "B5",
@@ -50,7 +50,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non viene invocata per il software. L'esperienza pregressa riguarda la scelta del fornitore del servizio."
+   "nota": "Il documento non invoca la continuità con il software esistente: le esperienze precedenti riguardano il fornitore del servizio di consulenza."
   },
   {
    "id": "C2",
@@ -58,7 +58,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non risulta alcuna ricerca di soluzioni a riuso su Developers Italia per Open Modulistica. La verifica descritta riguarda solo le convenzioni Consip e il MEPA."
+   "nota": "Il documento non indica una ricerca su Developers Italia. Le verifiche riportate riguardano solo le convenzioni Consip e i cataloghi dei soggetti aggregatori."
   },
   {
    "id": "C3",
@@ -66,7 +66,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La componente open «La stanza del cittadino» è indicata ma non valutata con i parametri delle LG (Fasi 2.2 e 2.5)."
+   "nota": "Nomina un componente open («La stanza del cittadino») ma non ne valuta la conformità né i parametri di qualità. L'assessment di Merc@TO è l'oggetto del servizio affidato, non una valutazione presente nel documento."
   },
   {
    "id": "C4",
@@ -74,7 +74,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta alcun candidato né alcuna categoria."
+   "nota": "Il documento non scarta né candidati né categorie."
   },
   {
    "id": "D1",
@@ -82,7 +82,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si sceglie una base open source senza una ricerca documentata su Developers Italia."
+   "nota": "Il riuso non è la scelta e il documento non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -90,7 +90,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (35.000 € IVA esclusa)."
+   "nota": "Con il percorso semplificato (35.000 euro IVA esclusa) il requisito non si applica."
   },
   {
    "id": "D4",
@@ -98,7 +98,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "gestita sotto licenza EUPL per la Regione Umbria dalla società stessa insieme a Umbria Digitale Scarl",
-   "nota": "La licenza è indicata per Merc@TO/VBG. Per la componente di Open Modulistica la licenza non è verificata."
+   "nota": "La licenza è indicata solo per la piattaforma VBG. Non è indicata per il componente scelto come base di Open Modulistica, e la compatibilità con l'uso previsto non è verificata."
   },
   {
    "id": "D6",
@@ -106,7 +106,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate per scartare l'open source."
+   "nota": "Il documento non invoca la mancanza di competenze per scartare l'open source."
   },
   {
    "id": "E1",
@@ -114,7 +114,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è un software proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E2",
@@ -122,7 +122,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è un software proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E3",
@@ -130,7 +130,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è un software proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "F1",
@@ -138,7 +138,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto con i criteri dell'art. 68 c. 1-bis."
+   "nota": "Per Open Modulistica le soluzioni non sono confrontate con i criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -146,7 +146,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L'importo a base d'asta è stato determinato stimando un impegno di circa 100 giornate a una tariffa giornaliera pari a Euro 350,00/gg,",
-   "nota": "C'è solo il costo della consulenza, con la fonte della tariffa. Manca il costo sul ciclo di vita della soluzione."
+   "nota": "Il documento stima, con una fonte, solo il costo del servizio di consulenza. Non c'è un costo sul ciclo di vita della soluzione e mancano i costi delle alternative."
   },
   {
    "id": "F3",
@@ -154,7 +154,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita. Il requisito non è bloccante, perché la scelta non è proprietaria."
+   "nota": "Il costo di uscita non è indicato. Il requisito non è bloccante, perché la scelta non è proprietaria."
   },
   {
    "id": "F6",
@@ -162,7 +162,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2019, prima dell'1/8/2024."
+   "nota": "Il documento è del 2019, quindi precedente al Regolamento ACN 2024."
   },
   {
    "id": "G1",
@@ -170,15 +170,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato."
+   "nota": "Con il percorso semplificato il requisito non si applica."
   },
   {
    "id": "G3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "secondo quanto indicato nell’Allegato A delle linee guida",
-   "nota": "Il documento prevede la pubblicazione del codice secondo l'Allegato A, con licenza e tag SPDX, e dichiara che CSI ha acquisito i sorgenti. Non cita publiccode.yml né la titolarità del codice di Open Modulistica."
+   "citazione": "secondo quanto indicato nell’Allegato A delle linee guida, ovvero provveda a creare il file di licenza",
+   "nota": "Sono indicati l'acquisizione del codice, la pubblicazione su repository, il file di licenza e i tag SPDX per Merc@TO. Non sono indicati publiccode.yml né la licenza di rilascio di Open Modulistica."
   },
   {
    "id": "G5",
@@ -186,102 +186,53 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non indica quando rifare la valutazione (requisito del progetto)."
-  },
-  {
-   "id": "H1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H2",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H6",
-   "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "messa a disposizione del software attraverso i repository del codice sorgente ad accesso libero",
-   "nota": "Codice aperto e pubblicazione in repository pubblici."
-  },
-  {
-   "id": "H7",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
-  },
-  {
-   "id": "H8",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non trattato."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "bloccanti_mancanti": [
   "C2",
   "D1"
  ],
- "indice_qualita": 0.24,
- "esito": "non_valutabile",
- "motivo_non_valutabile": "non_pertinente_o_illeggibile",
- "sovranita_digitale": 1,
+ "indice_qualita": 0.26,
+ "esito": "non_conforme",
+ "motivo_non_valutabile": null,
  "segnali": [
   "I2",
-  "I7",
-  "I9"
+  "I4",
+  "I7"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "tipo_documento_incerto",
-  "affermazioni_da_verificare"
+  "data_incerta",
+  "allegato_mancante"
  ],
- "sintesi": "È l'indizione di un affidamento diretto per una consulenza: l'assessment di Merc@TO (base VBG, licenza EUPL) per pubblicarlo a riuso e il supporto a Open Modulistica. Il software di Merc@TO è stato scelto nel 2018 con un'analisi comparativa redatta dall'in house stesso. Qui è solo riassunta, senza estremi né allegato. Per questo il documento è considerato non pertinente. Vanno riconosciute l'attenzione al rilascio del codice secondo l'Allegato A e la scelta di componenti open. Open Modulistica, però, parte da una componente open senza una ricerca documentata su Developers Italia (C2, D1): se valutato, il documento sarebbe non conforme. L'importo autorizzato (35.500 €) non coincide con quello del prospetto (35.000 €).",
+ "sintesi": "Il documento è il provvedimento del 19/11/2019 con cui CSI Piemonte affida un servizio di consulenza per l'assessment di Merc@TO e per costruire Open Modulistica con componenti open. Documenta gli obblighi di pubblicazione del codice (Allegato A, SPDX). Cita un'analisi comparativa art. 68 del 2018, non identificata e non allegata. Non documenta ricerche su Developers Italia né confronti per Open Modulistica. La non conformità dipende da C2 e D1, requisiti di obbligo.",
  "miglioramenti": [
-  "C2/D1: documentare la ricerca su Developers Italia per Open Modulistica (data, parole chiave, risultati con link) prima di scegliere la componente di partenza.",
-  "A3: allegare o identificare con numero e data l'analisi comparativa del 2018 su Merc@TO, oggi solo riassunta.",
-  "C3/D4: valutare «La stanza del cittadino» con i parametri delle LG (copertura dei requisiti, manutentore, licenza, PA che la usano, vitalità).",
-  "G3: prevedere il file publiccode.yml e la titolarità del codice di Open Modulistica per l'amministrazione.",
-  "F2/F3: stimare il costo sul ciclo di vita della soluzione e quello di un'eventuale uscita, non solo il costo della consulenza."
+  "Documentare la ricerca su Developers Italia di soluzioni a riuso per la modulistica online, con data, parole chiave e risultati con link (C2)",
+  "Documentare la ricerca di soluzioni open source su Developers Italia, con lo stesso dettaglio (D1)",
+  "Valutare «La stanza del cittadino» e gli altri candidati secondo le LG Fasi 2.2 e 2.5, indicando licenza e compatibilità (C3, D4)",
+  "Identificare l'analisi comparativa del 2018 (atto, data, ufficio) e allegarla, oppure riportarne il confronto (A3)",
+  "Stimare il costo complessivo sul ciclo di vita di Open Modulistica, compreso il costo di uscita (F2, F3)"
  ],
  "_meta": {
   "sha256": "fa1a7f46e9ff6fa2673b5fe7d8779dc4cd2bda57dcc8a5d1b5d638fe9247c71d",
   "url": "https://trasparenza.csi.it/media/3317/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.3 (10/12/2026)",
-  "impronta_skill": "be7c13f240e5",
-  "analizzato_il": "2026-12-11T13:14:21+01:00",
+  "skill_versione": "0.4 (11/12/2026)",
+  "impronta_skill": "fdff5bba7d6a",
+  "analizzato_il": "2026-12-12T10:50:43+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.23775820000000003
+  "costo_usd": 0.22435680000000002
  },
  "_calcolato": {
-  "esito": "non_valutabile",
-  "indice_qualita": 0.24,
+  "esito": "non_conforme",
+  "indice_qualita": 0.26,
   "bloccanti_mancanti": [
    "C2",
    "D1"
-  ],
-  "sovranita_digitale": 1
+  ]
  },
  "_controlli": []
 }
