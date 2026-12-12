@@ -2,21 +2,43 @@
  "data": "2026-12-12",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "fb0f212dc5439525"
+  "vc": "3a1426655bb18fce"
  },
  "voci": [
   {
    "id": "2026-12-12-vc-1",
    "contesto": "vc",
-   "tipo": "pubblicazione",
+   "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Il Registro attività è ora visibile sul sito e arriva anche all'Osservatorio",
-    "en": "The activity log is now visible on the website and also reaches the Observatory"
+    "it": "Completata la rianalisi delle 114 schede con requisiti e skill versione 0.4",
+    "en": "Re-analysis of the 114 records with requirements and skills version 0.4 completed"
    },
    "sintesi": {
-    "it": "La pagina del Registro attività risultava vuota per un problema nell'ordinamento dei giorni; ora mostra le voci regolarmente. Gli aggiornamenti del progetto confluiscono anche nel registro dell'Osservatorio e nel canale @osservatoriops, così chi segue questi canali può restare informato. È stata inoltre corretta la numerazione delle decisioni: quella sulla sovranità digitale diventa D-31, per non sovrapporsi alla D-29 sulla campagna di accesso civico.",
-    "en": "The activity log page appeared empty because of a problem in how the days were sorted; it now displays the entries correctly. Project updates also flow into the Observatory's log and the @osservatoriops channel, so people following those channels can stay informed. The numbering of decisions was also corrected: the one on digital sovereignty becomes D-31, so that it no longer overlaps with D-29 on the freedom of information campaign."
+    "it": "Con la versione 0.4 dei requisiti e delle skill, le 114 schede risultano: 24 parzialmente conformi, 47 non conformi, 43 non valutabili e nessuna conforme (con la 0.3 erano 25, 47, 42 e 0). Per 32 schede l'esito è cambiato. Le sintesi sono ora formulate in modo più sobrio e non fanno più riferimento alla sovranità digitale.",
+    "en": "With version 0.4 of the requirements and skills, the 114 records break down as follows: 24 partially compliant, 47 non-compliant, 43 not assessable and none compliant (with 0.3 the figures were 25, 47, 42 and 0). The outcome changed for 32 records. The summaries are now worded more soberly and no longer refer to digital sovereignty."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@dda8cb5d78"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-12-vc-2",
+   "contesto": "vc",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "La pagina del Registro attività ora mostra le voci, che compaiono anche nell'Osservatorio",
+    "en": "The Activity Log page now shows its entries, which also appear in the Observatory"
+   },
+   "sintesi": {
+    "it": "La pagina registro.html risultava vuota per un problema nell'ordinamento dei giorni. Ora è corretto e le voci sono visibili. Gli aggiornamenti vengono pubblicati anche nel registro dell'Osservatorio e su @osservatoriops. Inoltre la decisione sulla sovranità digitale è stata rinumerata D-31, perché aveva lo stesso numero (D-29) di quella sulla campagna FOIA.",
+    "en": "The registro.html page was empty because of a problem with how the days were sorted. This is now fixed and the entries are visible. Updates are also published in the Observatory's log and on @osservatoriops. In addition, the decision on digital sovereignty was renumbered D-31, because it had the same number (D-29) as the decision on the FOIA campaign."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@1daf1e3ae2"
