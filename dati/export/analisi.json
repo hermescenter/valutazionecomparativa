@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-12T11:04:59+01:00",
- "skill_versione": "0.4 (11/12/2026)",
- "impronta_skill": "fdff5bba7d6a",
+ "aggiornato": "2026-12-12T15:20:34+01:00",
+ "skill_versione": "0.5 (12/12/2026)",
+ "impronta_skill": "db91930204c3",
  "licenza": "CC BY-SA 4.0",
  "schede": [
   {
@@ -231,15 +231,32 @@
     "analizzato_il": "2026-12-12T09:55:32+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.25133279999999997,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.29,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.29,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -478,14 +495,31 @@
     "analizzato_il": "2026-12-12T09:56:57+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3371288,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.45,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.45,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -725,15 +759,34 @@
     "analizzato_il": "2026-12-12T09:58:13+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.30364080000000004,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.36,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.36,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -976,16 +1029,35 @@
     "analizzato_il": "2026-12-12T09:59:04+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.19061279999999997,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.29,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.29,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -1226,14 +1298,31 @@
     "analizzato_il": "2026-12-12T10:00:10+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.25694480000000003,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.42,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.42,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -1474,16 +1563,35 @@
     "analizzato_il": "2026-12-12T09:46:57+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2460848,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.37,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "D1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.37,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -1720,12 +1828,29 @@
     "analizzato_il": "2026-12-12T10:01:08+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3186808,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.33,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -1963,17 +2088,36 @@
     "analizzato_il": "2026-12-12T09:47:41+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1391808,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.17,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.17,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -2212,15 +2356,34 @@
     "analizzato_il": "2026-12-11T16:18:09+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.564732,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.5,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.5,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -2457,12 +2620,29 @@
     "analizzato_il": "2026-12-12T10:02:10+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3039328,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.39,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -2697,12 +2877,29 @@
     "analizzato_il": "2026-12-12T09:48:32+01:00",
     "testo_tagliato": true,
     "costo_usd": 0.48998080000000005,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.44,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "alto"
    },
    "_controlli": [],
    "_documento": {
@@ -2945,16 +3142,35 @@
     "analizzato_il": "2026-12-12T10:03:09+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3422048,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.26,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.26,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -3193,14 +3409,33 @@
     "analizzato_il": "2026-12-12T09:49:33+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2764928,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.38,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2"
-    ]
+    ],
+    "indice_qualita": 0.38,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -3439,14 +3674,31 @@
     "analizzato_il": "2026-12-12T10:04:17+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3193168,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.33,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.33,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -3460,10 +3712,12 @@
    "_revisioni": []
   },
   {
-   "versione_requisiti": "0.4",
+   "versione_requisiti": "0.5",
    "tipo_documento": "valutazione_autonoma",
    "categoria_scelta": "riuso",
    "percorso": "completo",
+   "completezza": "valutazione_nel_documento",
+   "atto_richiamato": null,
    "requisiti": [
     {
      "id": "A1",
@@ -3471,15 +3725,15 @@
      "presenza": "parziale",
      "qualita": 1,
      "citazione": "Il Comune di Trani presenta un contesto applicativo integrato",
-     "nota": "Il documento indica l'amministrazione e l'oggetto. Nel testo estratto mancano CIG, data, ufficio o ruolo di chi redige e di chi approva (requisito del progetto)."
+     "nota": "Il documento indica l'ente ma non riporta data, CIG, né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
     },
     {
      "id": "A3",
      "applicabile": true,
      "presenza": "presente",
      "qualita": 2,
-     "citazione": "Dall’analisi delle caratteristiche della soluzione è possibile evincere che sono previsti i moduli di cui necessita il Comune di Trani per la migrazione del proprio ERP",
-     "nota": "Il documento segue le fasi delle LG e sceglie una soluzione a riuso nominata, con fatti del caso: copertura dei moduli, connettività, migrazione dei dati. Le LG chiudono la valutazione con la scelta del riuso, ma il documento esamina un solo candidato."
+     "citazione": "Dall’analisi delle caratteristiche della soluzione è possibile evincere che sono previsti i moduli di cui",
+     "nota": "Il documento segue il percorso del riuso con fatti del caso (copertura dei moduli, migrazione, connettività, competenze del CED); la copertura dei requisiti è affermata senza una tabella di riscontro."
     },
     {
      "id": "A5",
@@ -3487,15 +3741,15 @@
      "presenza": "assente",
      "qualita": 0,
      "citazione": "",
-     "nota": "Il documento non dice dove è pubblicato né prevede la pubblicazione (requisito del progetto)."
+     "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
     },
     {
      "id": "B1",
      "applicabile": true,
      "presenza": "presente",
      "qualita": 2,
-     "citazione": "I principali vincoli che condizionano l'approvvigionamento della soluzione software sono di ordine economico e temporale.",
-     "nota": "Il documento descrive in dettaglio fabbisogno, funzioni per ogni area, budget triennale, tempi (sei mesi) e norme tecniche. Non distingue i requisiti indispensabili da quelli non indispensabili."
+     "citazione": "Disponibilità di bilancio prevista per il triennio 2026-2028:",
+     "nota": "Fabbisogno, processi, funzioni per ciascun applicativo, budget, tempi (sei mesi) e norme tecniche sono descritti; il documento non distingue i requisiti indispensabili da quelli non indispensabili."
     },
     {
      "id": "B4",
@@ -3503,31 +3757,31 @@
      "presenza": "presente",
      "qualita": 2,
      "citazione": "La procedura software deve consentire l'espletamento delle seguenti funzioni di base:",
-     "nota": "Le esigenze sono scritte come funzioni. Il marchio citato (terminali Solari) riguarda l'hardware già in uso da integrare, non il software da scegliere."
+     "nota": "Le esigenze sono espresse come funzioni; il prodotto compare solo nella fase di ricerca e scelta. Le funzioni non sono misurabili."
     },
     {
      "id": "B5",
      "applicabile": true,
      "presenza": "parziale",
      "qualita": 1,
-     "citazione": "l’impatto della migrazione della banca dati nonché dei repository documentale che costituiscono il patrimonio informativo dell’Ente è praticamente pari a zero",
-     "nota": "Il documento invoca la continuità con la scelta precedente e l'assenza di migrazione dei dati, ma non stima i costi di migrazione e di formazione per altre soluzioni (requisito del progetto)."
+     "citazione": "Alla luce di quanto esposto, e in continuità con la scelta già operata da questa Amministrazione, si è valutato,",
+     "nota": "La continuità con SIMEL2 e il costo di migrazione nullo pesano nella scelta; i costi di migrazione e formazione non sono stimati per altre soluzioni (requisito del progetto)."
     },
     {
      "id": "C2",
      "applicabile": true,
      "presenza": "presente",
      "qualita": 2,
-     "citazione": "https://developers.italia.it/it/software/9c07d69d-f66e-44b7-93ff-f19509e47dcf.html e pubblicato dal Comune di Salerno",
-     "nota": "Il documento indica il catalogo Developers Italia e il link alla soluzione trovata. Non indica la data, le parole chiave né gli altri risultati della ricerca."
+     "citazione": "https://developers.italia.it/it/software/9c07d69d-f66e-44b7-93ff-f19509e47dcf.html e pubblicato dal Comune",
+     "nota": "La ricerca su Developers Italia è indicata con il link alla soluzione trovata; mancano data, parole chiave e l'elenco degli altri risultati."
     },
     {
      "id": "C3",
      "applicabile": true,
      "presenza": "presente",
      "qualita": 2,
-     "citazione": "Internamente al Comune di Trani è presente un Ufficio Centro Elaborazione Dati nel sono presenti capacità e competenze",
-     "nota": "Il documento tratta copertura dei requisiti, titolare, requisiti tecnici, competenze interne, interoperabilità con le piattaforme nazionali e protezione dei dati. Mancano accessibilità e sicurezza della soluzione, vitalità del progetto e i nomi delle PA che la usano («molteplici»)."
+     "citazione": "Internamente al Comune di Trani è presente un Ufficio Centro Elaborazione Dati nel sono presenti capacità e",
+     "nota": "Sono trattati copertura dei requisiti, titolare (Comune di Salerno), competenze interne, interoperabilità con le piattaforme nazionali e protezione dei dati; le PA che la usano non sono nominate («molteplici») e accessibilità, sicurezza e vitalità del progetto non sono verificate."
     },
     {
      "id": "C4",
@@ -3543,7 +3797,7 @@
      "presenza": "non_applicabile",
      "qualita": null,
      "citazione": "",
-     "nota": "È stato scelto il riuso."
+     "nota": "È scelto il riuso."
     },
     {
      "id": "D3",
@@ -3551,7 +3805,7 @@
      "presenza": "non_applicabile",
      "qualita": null,
      "citazione": "",
-     "nota": "È stato scelto il riuso."
+     "nota": "È scelto il riuso."
     },
     {
      "id": "D4",
@@ -3559,7 +3813,7 @@
      "presenza": "non_applicabile",
      "qualita": null,
      "citazione": "",
-     "nota": "È stato scelto il riuso: secondo i casi frequenti D4 non si applica."
+     "nota": "È scelto il riuso; non sono esaminati candidati open source."
     },
     {
      "id": "D6",
@@ -3567,7 +3821,7 @@
      "presenza": "non_applicabile",
      "qualita": null,
      "citazione": "",
-     "nota": "È stato scelto il riuso."
+     "nota": "È scelto il riuso."
     },
     {
      "id": "E1",
@@ -3575,7 +3829,7 @@
      "presenza": "non_applicabile",
      "qualita": null,
      "citazione": "",
-     "nota": "Non si sceglie software proprietario."
+     "nota": "Non si sceglie il proprietario."
     },
     {
      "id": "E2",
@@ -3583,7 +3837,7 @@
      "presenza": "non_applicabile",
      "qualita": null,
      "citazione": "",
-     "nota": "Non si sceglie software proprietario."
+     "nota": "Non si sceglie il proprietario."
     },
     {
      "id": "E3",
@@ -3591,55 +3845,55 @@
      "presenza": "non_applicabile",
      "qualita": null,
      "citazione": "",
-     "nota": "Non si sceglie software proprietario."
+     "nota": "Non si sceglie il proprietario."
     },
     {
      "id": "F1",
      "applicabile": true,
      "presenza": "parziale",
      "qualita": 1,
-     "citazione": "la protezione dei dati personali garantendo, al contempo, la disponibilità di informazioni strutturate e facilmente reperibili ai soggetti abilitati",
-     "nota": "Il documento dichiara interoperabilità e protezione dei dati per la soluzione scelta, senza confronto sui criteri del c. 1-bis. Non tratta costo complessivo e livelli di servizio."
+     "citazione": "Rispetto del D.L. 82/2021 sull'obbligo di qualificazione ACN per i servizi cloud forniti alla PA,",
+     "nota": "Sicurezza, interoperabilità, protezione dei dati e lock-in sono richiamati come caratteristiche della soluzione, senza un confronto sui criteri del c. 1-bis e senza livelli di servizio."
     },
     {
      "id": "F2",
      "applicabile": true,
      "presenza": "parziale",
      "qualita": 1,
-     "citazione": "Capitolo 1139 bilancio 2026: euro 200.000,00",
-     "nota": "Il documento indica lo stanziamento triennale e le attività previste, ma non stima i costi per voce, non indica fonti dei prezzi e non usa il TCO per scegliere fra installazione propria e cloud (IaaS o SaaS)."
+     "citazione": "Tali somme sono state previste per assicurare la disponibilità e la messa in produzione della soluzione da",
+     "nota": "Il documento indica lo stanziamento (200.000 euro l'anno per tre anni) e le attività incluse, senza voci di costo separate, fonte dei prezzi né confronto fra installazione propria e cloud."
     },
     {
      "id": "F3",
      "applicabile": true,
      "presenza": "parziale",
      "qualita": 1,
-     "citazione": "la forte riduzione del rischio di lock-in nei propri servizi, attraverso l’utilizzo di software a codice aperto",
-     "nota": "Il documento cita il rischio di lock-in ma non stima un costo di uscita. Non bloccante perché la scelta è il riuso."
+     "citazione": "la forte riduzione del rischio di lock-in nei propri servizi, attraverso l’utilizzo di software a codice",
+     "nota": "Il rischio di lock-in è citato; il costo di uscita non è stimato."
     },
     {
      "id": "F6",
      "applicabile": true,
      "presenza": "parziale",
      "qualita": 1,
-     "citazione": "l’individuazione di una piattaforma Cloud adeguata (modello IaaS o SaaS) qualificata sul marketplace di AgID/ACN",
-     "nota": "Il documento richiede la qualifica ACN in termini generali. Non indica la classe dei dati né il servizio qualificato (requisito del progetto)."
+     "citazione": "nonché l’individuazione di una piattaforma Cloud adeguata (modello IaaS o SaaS) qualificata sul",
+     "nota": "La qualifica ACN è richiesta in termini generali; la classe dei dati e il servizio qualificato non sono indicati (requisito del progetto)."
     },
     {
      "id": "G1",
      "applicabile": true,
      "presenza": "parziale",
      "qualita": 1,
-     "citazione": "Pertanto l'Ente ha avviato la FASE 1 e successivamente la FASE 2, individuando una soluzione idonea sulla piattaforma developersitalia.it.",
-     "nota": "La decisione discende dall'esame di un solo candidato, già indicato in premessa come scelta in continuità. Non ci sono criteri o pesi dichiarati (requisito del progetto)."
+     "citazione": "Pertanto l'Ente ha avviato la FASE 1 e successivamente la FASE 2, individuando una soluzione idonea sulla",
+     "nota": "La scelta discende dall'esame di un solo candidato, senza criteri o pesi dichiarati (requisito del progetto)."
     },
     {
      "id": "G3",
      "applicabile": true,
      "presenza": "parziale",
      "qualita": 1,
-     "citazione": "La realizzazione del nuovo sistema informatico comunale presuppone che la Ditta aggiudicataria dovrà provvedere alla manutenzione correttiva, adattativa, normativa, personalizzata, di tutto il software acquisito in riuso.",
-     "nota": "È prevista la manutenzione evolutiva e personalizzata. Il documento non tratta la titolarità delle modifiche, il rilascio con licenza aperta, publiccode.yml né gli allegati delle LG per la gara (requisito del progetto)."
+     "citazione": "Una siffatta soluzione, di proprietà",
+     "nota": "Sono previste manutenzione adattativa e personalizzazioni; il documento accenna alla proprietà della soluzione ma non indica licenza aperta, publiccode.yml né allegati delle LG per i documenti di gara (requisito del progetto)."
     },
     {
      "id": "G5",
@@ -3650,45 +3904,74 @@
      "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
     }
    ],
-   "bloccanti_mancanti": [],
+   "essenziali_mancanti": [],
    "indice_qualita": 0.4,
-   "esito": "parzialmente_conforme",
-   "motivo_non_valutabile": null,
+   "fasi": {
+    "esigenze": {
+     "presente": true,
+     "sforzo": "descritto"
+    },
+    "riuso_open_source": {
+     "presente": true,
+     "sforzo": "descritto"
+    },
+    "scelta": {
+     "presente": true,
+     "sforzo": "sommario"
+    }
+   },
+   "fasi_mancanti": [],
+   "conformita_formale": "conforme",
+   "merito": "alto",
    "segnali": [
     "I4",
-    "I5",
     "I9"
    ],
-   "confidenza": "media",
+   "confidenza": "alta",
    "revisione_umana_consigliata": true,
    "motivi_revisione": [
-    "testo_incompleto_o_ocr",
-    "data_incerta",
     "affermazioni_da_verificare"
    ],
-   "sintesi": "Il documento è la relazione art. 68 del Comune di Trani. Sceglie a riuso SIMEL2 EVO del Comune di Salerno, trovato su Developers Italia con link. Descrive in dettaglio esigenze, budget e tempi, poi valuta il candidato per copertura dei requisiti, migrazione e competenze. Mancano data e parole chiave della ricerca, confronto sui criteri del c. 1-bis, TCO per voci, costo di uscita, indicazioni sul rilascio delle modifiche, pubblicazione e scadenza della valutazione.",
+   "sintesi": "Relazione del Comune di Trani che sceglie a riuso SIMEL2 EVO del Comune di Salerno. Il documento descrive in dettaglio esigenze, funzioni, budget e tempi. La ricerca su Developers Italia indica il link alla soluzione e la valuta su copertura, migrazione, competenze e interoperabilità. La scelta è motivata in modo sommario. Mancano data, parole chiave della ricerca, voci di costo, costo di uscita, PA utilizzatrici nominate e scadenza della valutazione, in gran parte requisiti del progetto.",
    "miglioramenti": [
-    "Indicare data, parole chiave e tutti i risultati della ricerca su Developers Italia, con i link (C2).",
-    "Stimare il costo complessivo sulla durata per voci (migrazione, manutenzione, hosting cloud, formazione) con le fonti, incluso il costo di uscita (F2, F3).",
-    "Completare la valutazione del candidato con accessibilità, sicurezza, vitalità del progetto ed elenco delle PA che lo usano (C3).",
-    "Prevedere titolarità delle modifiche, rilascio con licenza aperta e publiccode.yml e gli allegati delle LG nei documenti di gara (G3).",
-    "Indicare data, ruolo di chi redige e approva, CIG, luogo di pubblicazione e quando rifare la valutazione (A1, A5, G5)."
+    "Indicare data, parole chiave e l'elenco dei risultati della ricerca su Developers Italia (C2)",
+    "Riportare per ciascun requisito indispensabile il riscontro della copertura in SIMEL2 EVO e nominare le PA che lo usano (C3)",
+    "Separare le voci di costo sul ciclo di vita con la fonte dei prezzi e stimare il costo di uscita (F2, F3)",
+    "Indicare licenza, rilascio con publiccode.yml e titolarità delle modifiche previste negli atti di gara (G3)",
+    "Indicare la scadenza o gli eventi che richiedono una nuova valutazione (G5)"
    ],
    "_meta": {
     "sha256": "10813c6f436362e4398225f3112f26ed8f33741f2022838c44aae81171cb58d8",
     "url": "https://trani.trasparenza-valutazione-merito.it/web/trasparenza/papca-p?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5203433&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
     "modello": "claude-opus-5-5",
-    "skill_versione": "0.4 (11/12/2026)",
-    "impronta_skill": "fdff5bba7d6a",
-    "analizzato_il": "2026-12-11T16:19:13+01:00",
+    "skill_versione": "0.5 (12/12/2026)",
+    "impronta_skill": "db91930204c3",
+    "analizzato_il": "2026-12-12T15:20:34+01:00",
     "testo_tagliato": false,
-    "costo_usd": 0.35536880000000004,
+    "costo_usd": 0.478972,
     "superata": false
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.4,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "alto"
    },
    "_controlli": [],
    "_documento": {
@@ -3926,17 +4209,38 @@
     "analizzato_il": "2026-12-11T16:19:52+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1417528,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.08,
-    "bloccanti_mancanti": [
+    "completezza": "modulo_d_ordine",
+    "essenziali_mancanti": [
      "A3",
      "B4",
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.08,
+    "fasi": {
+     "esigenze": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "esigenze",
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -4176,16 +4480,35 @@
     "analizzato_il": "2026-12-11T16:20:46+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1931088,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.31,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.31,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -4422,12 +4745,29 @@
     "analizzato_il": "2026-12-12T10:51:52+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.40979679999999996,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.41,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -4670,19 +5010,39 @@
     "analizzato_il": "2026-12-11T16:21:32+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1889848,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.12,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "D1",
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.12,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [
     "indice_qualita: il modello dice 0.13, le regole danno 0.12"
@@ -4922,12 +5282,29 @@
     "analizzato_il": "2026-12-12T10:05:18+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.29477279999999995,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.32,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -5163,12 +5540,29 @@
     "analizzato_il": "2026-12-12T10:06:39+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3616168,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.5,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "alto"
    },
    "_controlli": [],
    "_documento": {
@@ -5407,16 +5801,35 @@
     "analizzato_il": "2026-12-12T10:07:34+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2304608,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.25,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.25,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -5652,12 +6065,29 @@
     "analizzato_il": "2026-12-12T10:08:38+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2713648,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.48,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -5897,14 +6327,31 @@
     "analizzato_il": "2026-12-12T10:09:38+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2690648,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.31,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.31,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -6143,14 +6590,33 @@
     "analizzato_il": "2026-12-12T10:10:56+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3495168,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.4,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2"
-    ]
+    ],
+    "indice_qualita": 0.4,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -6390,12 +6856,29 @@
     "analizzato_il": "2026-12-11T16:22:36+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.40453680000000003,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.33,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -6632,12 +7115,29 @@
     "analizzato_il": "2026-12-12T10:53:01+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.36403679999999994,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.47,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -6876,17 +7376,36 @@
     "analizzato_il": "2026-12-11T16:23:32+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2446928,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.23,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.23,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -7127,12 +7646,11 @@
     "analizzato_il": "2026-12-11T16:24:15+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2222448,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.18,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "C4",
@@ -7140,7 +7658,28 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.18,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -7379,17 +7918,37 @@
     "analizzato_il": "2026-12-12T10:11:48+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.21036880000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.25,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E1",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.25,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -7631,19 +8190,39 @@
     "analizzato_il": "2026-12-12T10:12:42+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2608448,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.15,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "D1",
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.15,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -7883,15 +8462,34 @@
     "analizzato_il": "2026-12-12T10:13:32+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2122968,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.33,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.33,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -8129,15 +8727,32 @@
     "analizzato_il": "2026-12-12T10:14:26+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2521968,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.29,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.29,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -8374,12 +8989,29 @@
     "analizzato_il": "2026-12-12T10:54:21+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.44143279999999996,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.41,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "riuso_open_source": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -8621,16 +9253,35 @@
     "analizzato_il": "2026-12-12T10:15:36+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3958328,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.27,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.27,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -8868,15 +9519,32 @@
     "analizzato_il": "2026-12-12T10:16:38+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.23791679999999998,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.43,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.43,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -9112,12 +9780,29 @@
     "analizzato_il": "2026-12-11T16:25:16+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.22265280000000004,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.31,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -9355,12 +10040,29 @@
     "analizzato_il": "2026-12-12T10:55:34+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.28132080000000004,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.39,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -9593,12 +10295,29 @@
     "analizzato_il": "2026-12-11T16:26:17+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2295128,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.39,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "riuso_open_source": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "alto"
    },
    "_controlli": [],
    "_documento": {
@@ -9838,12 +10557,29 @@
     "analizzato_il": "2026-12-12T10:17:44+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3004008,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.4,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -10084,12 +10820,11 @@
     "analizzato_il": "2026-12-11T16:26:55+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1821688,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.06,
-    "bloccanti_mancanti": [
+    "completezza": "modulo_d_ordine",
+    "essenziali_mancanti": [
      "A3",
      "B4",
      "C2",
@@ -10097,7 +10832,29 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.06,
+    "fasi": {
+     "esigenze": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "esigenze",
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -10336,14 +11093,33 @@
     "analizzato_il": "2026-12-11T16:27:45+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1429768,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.18,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2"
-    ]
+    ],
+    "indice_qualita": 0.18,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -10580,12 +11356,29 @@
     "analizzato_il": "2026-12-12T10:19:00+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3323888,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.33,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -10827,17 +11620,36 @@
     "analizzato_il": "2026-12-12T10:20:00+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2407528,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.27,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.27,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -11078,12 +11890,11 @@
     "analizzato_il": "2026-12-11T16:28:20+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1414528,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.06,
-    "bloccanti_mancanti": [
+    "completezza": "modulo_d_ordine",
+    "essenziali_mancanti": [
      "A3",
      "B4",
      "C2",
@@ -11091,7 +11902,29 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.06,
+    "fasi": {
+     "esigenze": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "esigenze",
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -11330,14 +12163,33 @@
     "analizzato_il": "2026-12-12T09:50:36+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2843368,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.44,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2"
-    ]
+    ],
+    "indice_qualita": 0.44,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -11575,14 +12427,31 @@
     "analizzato_il": "2026-12-12T10:21:00+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.30631679999999994,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.3,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.3,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -11824,16 +12693,35 @@
     "analizzato_il": "2026-12-11T16:29:17+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1875368,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.24,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.24,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -12075,16 +12963,35 @@
     "analizzato_il": "2026-12-12T10:21:56+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.25244880000000003,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.25,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.25,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -12330,19 +13237,39 @@
     "analizzato_il": "2026-12-11T16:30:10+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1853208,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.13,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "B4",
      "C2",
      "D1",
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.13,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -12582,15 +13509,32 @@
     "analizzato_il": "2026-12-12T10:22:59+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3028048,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.31,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.31,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -12831,16 +13775,35 @@
     "analizzato_il": "2026-12-11T16:30:59+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1424528,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.2,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.2,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -13084,12 +14047,11 @@
     "analizzato_il": "2026-12-11T16:31:37+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1514048,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.07,
-    "bloccanti_mancanti": [
+    "completezza": "non_pertinente_o_illeggibile",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "C4",
@@ -13097,7 +14059,28 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.07,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -13340,12 +14323,11 @@
     "analizzato_il": "2026-12-11T16:32:19+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1576408,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.04,
-    "bloccanti_mancanti": [
+    "completezza": "modulo_d_ordine",
+    "essenziali_mancanti": [
      "A3",
      "B4",
      "C2",
@@ -13353,7 +14335,29 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.04,
+    "fasi": {
+     "esigenze": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "esigenze",
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -13594,12 +14598,11 @@
     "analizzato_il": "2026-12-12T09:26:22+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.22532000000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.06,
-    "bloccanti_mancanti": [
+    "completezza": "modulo_d_ordine",
+    "essenziali_mancanti": [
      "A3",
      "B4",
      "C2",
@@ -13607,7 +14610,29 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.06,
+    "fasi": {
+     "esigenze": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "esigenze",
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -13844,12 +14869,29 @@
     "analizzato_il": "2026-12-12T09:27:16+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3595248,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.33,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "riuso_open_source": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -13941,21 +14983,38 @@
     "analizzato_il": "2026-12-12T09:27:55+01:00",
     "testo_tagliato": true,
     "costo_usd": 0.36901680000000003,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.4,
-    "bloccanti_mancanti": [
-     "A3",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3"
-    ]
+    ],
+    "indice_qualita": 0.5,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [
     "A3: ripetuto",
     "requisiti mancanti: B4, B5, C2, C3, C4, D1, D3, D4, D6, E1, E2, E3, F1, F2, F3, F6, G1, G3, G5",
-    "indice_qualita: il modello dice 0.22, le regole danno 0.4",
-    "bloccanti_mancanti: il modello dice ['A3', 'C2', 'D1'], le regole danno ['A3', 'A3']"
+    "indice_qualita: il modello dice 0.22, le regole danno 0.5"
    ],
    "_documento": {
     "ente": "Città di Torino",
@@ -14193,15 +15252,32 @@
     "analizzato_il": "2026-12-12T10:24:03+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.24472080000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.27,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.27,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -14437,12 +15513,29 @@
     "analizzato_il": "2026-12-12T10:25:33+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.44849680000000003,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.44,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -14681,12 +15774,29 @@
     "analizzato_il": "2026-12-12T10:26:30+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.21186880000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.31,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -14923,12 +16033,29 @@
     "analizzato_il": "2026-12-12T10:27:15+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.18435279999999998,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.31,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -15169,14 +16296,33 @@
     "analizzato_il": "2026-12-12T10:28:31+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.32541680000000006,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.35,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2"
-    ]
+    ],
+    "indice_qualita": 0.35,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -15417,16 +16563,35 @@
     "analizzato_il": "2026-12-12T09:28:52+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.23808880000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.26,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.26,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -15667,12 +16832,11 @@
     "analizzato_il": "2026-12-12T09:29:38+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2518848,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.18,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "C4",
@@ -15680,7 +16844,28 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.18,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -15921,14 +17106,31 @@
     "analizzato_il": "2026-12-12T10:29:44+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2788008,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.41,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.41,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -16161,16 +17363,35 @@
     "analizzato_il": "2026-12-12T10:30:45+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2461968,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.25,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.25,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [
     "requisiti mancanti: B5"
@@ -16412,14 +17633,33 @@
     "analizzato_il": "2026-12-12T10:31:59+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3040968,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.33,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.33,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -16655,16 +17895,36 @@
     "analizzato_il": "2026-12-12T09:51:17+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.39047279999999995,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.28,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.28,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -16900,12 +18160,29 @@
     "analizzato_il": "2026-12-12T10:33:16+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3643888,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.37,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -17143,14 +18420,31 @@
     "analizzato_il": "2026-12-12T09:30:35+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2651448,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.29,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.29,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -17391,16 +18685,35 @@
     "analizzato_il": "2026-12-12T09:31:36+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.24538880000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.24,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.24,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -17640,12 +18953,29 @@
     "analizzato_il": "2026-12-12T10:56:57+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.4735648,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.4,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -17889,12 +19219,11 @@
     "analizzato_il": "2026-12-12T09:32:24+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.20415280000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.15,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "C4",
@@ -17902,7 +19231,28 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.15,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -18146,16 +19496,35 @@
     "analizzato_il": "2026-12-12T10:34:31+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.4251688,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.3,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.3,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -18398,17 +19767,36 @@
     "analizzato_il": "2026-12-12T10:35:36+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3587648,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.27,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.27,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [
     "indice_qualita: il modello dice 0.28, le regole danno 0.27"
@@ -18652,12 +20040,11 @@
     "analizzato_il": "2026-12-12T09:33:03+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.18190079999999997,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.12,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "C4",
@@ -18665,7 +20052,28 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.12,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -18901,12 +20309,29 @@
     "analizzato_il": "2026-12-12T09:33:59+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.24276080000000003,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.41,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "alto"
    },
    "_controlli": [],
    "_documento": {
@@ -19148,16 +20573,35 @@
     "analizzato_il": "2026-12-12T09:34:51+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.17798080000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.27,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.27,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -19396,14 +20840,31 @@
     "analizzato_il": "2026-12-12T10:36:45+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3220328,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.32,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.32,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -19646,17 +21107,36 @@
     "analizzato_il": "2026-12-12T09:35:46+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2463808,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.18,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.18,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -19894,12 +21374,29 @@
     "analizzato_il": "2026-12-12T09:36:40+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.19521680000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.33,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -20136,14 +21633,31 @@
     "analizzato_il": "2026-12-12T09:52:10+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.30635280000000004,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.28,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.28,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -20385,15 +21899,34 @@
     "analizzato_il": "2026-12-12T10:37:50+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3011488,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.33,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.33,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -20629,12 +22162,29 @@
     "analizzato_il": "2026-12-12T10:39:28+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3588128,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.56,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "alto"
    },
    "_controlli": [],
    "_documento": {
@@ -20870,12 +22420,11 @@
     "analizzato_il": "2026-12-12T09:37:15+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1478808,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.06,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "B4",
      "C2",
@@ -20883,7 +22432,28 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.06,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [
     "requisiti mancanti: B5"
@@ -21120,12 +22690,29 @@
     "analizzato_il": "2026-12-12T09:38:09+01:00",
     "testo_tagliato": true,
     "costo_usd": 0.5216328,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.33,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -21361,12 +22948,29 @@
     "analizzato_il": "2026-12-12T09:39:00+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2907448,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.33,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -21605,14 +23209,33 @@
     "analizzato_il": "2026-12-12T09:53:06+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3219168,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.45,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2"
-    ]
+    ],
+    "indice_qualita": 0.45,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -21856,19 +23479,39 @@
     "analizzato_il": "2026-12-12T09:39:51+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2110848,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.1,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "D1",
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.1,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -22103,12 +23746,29 @@
     "analizzato_il": "2026-12-12T10:58:10+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3926968,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "documento_parziale",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.38,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "riuso_open_source": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -22348,12 +24008,29 @@
     "analizzato_il": "2026-12-12T10:59:15+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.26442479999999996,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.39,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -22591,12 +24268,29 @@
     "analizzato_il": "2026-12-12T10:40:55+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.31564080000000005,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.38,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -22838,15 +24532,34 @@
     "analizzato_il": "2026-12-12T10:42:13+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.27546479999999995,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.26,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.26,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -23088,12 +24801,11 @@
     "analizzato_il": "2026-12-12T09:40:27+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1832208,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.07,
-    "bloccanti_mancanti": [
+    "completezza": "modulo_d_ordine",
+    "essenziali_mancanti": [
      "A3",
      "B4",
      "C2",
@@ -23101,7 +24813,29 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.07,
+    "fasi": {
+     "esigenze": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "esigenze",
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [
     "F2: parziale senza citazione"
@@ -23341,12 +25075,29 @@
     "analizzato_il": "2026-12-12T10:43:28+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3584728,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.38,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -23585,15 +25336,34 @@
     "analizzato_il": "2026-12-12T10:44:41+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3048208,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.33,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.33,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [
     "indice_qualita: il modello dice 0.35, le regole danno 0.33"
@@ -23832,12 +25602,29 @@
     "analizzato_il": "2026-12-12T11:00:23+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3575288,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.33,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -24075,16 +25862,36 @@
     "analizzato_il": "2026-12-12T09:53:43+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1538648,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.18,
-    "bloccanti_mancanti": [
+    "completezza": "documento_parziale",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.18,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -24322,14 +26129,33 @@
     "analizzato_il": "2026-12-12T09:54:32+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1691808,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.33,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2"
-    ]
+    ],
+    "indice_qualita": 0.33,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -24564,12 +26390,29 @@
     "analizzato_il": "2026-12-12T11:01:38+01:00",
     "testo_tagliato": true,
     "costo_usd": 0.5298168000000001,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "parzialmente_conforme",
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.51,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "descritto"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -24806,14 +26649,33 @@
     "analizzato_il": "2026-12-12T10:45:51+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.3393568,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.38,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2"
-    ]
+    ],
+    "indice_qualita": 0.38,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -25054,15 +26916,34 @@
     "analizzato_il": "2026-12-12T10:46:56+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2783728,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.28,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.28,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [
     "indice_qualita: il modello dice 0.3, le regole danno 0.28"
@@ -25297,14 +27178,33 @@
     "analizzato_il": "2026-12-12T09:41:05+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.11572479999999999,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.2,
-    "bloccanti_mancanti": [
+    "completezza": "documento_parziale",
+    "essenziali_mancanti": [
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.2,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -25545,15 +27445,34 @@
     "analizzato_il": "2026-12-12T10:48:02+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2752888,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.28,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.28,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -25798,19 +27717,39 @@
     "analizzato_il": "2026-12-12T09:42:11+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.24119280000000004,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.15,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "C4",
      "D1",
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.15,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -26057,12 +27996,11 @@
     "analizzato_il": "2026-12-12T09:43:00+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2427048,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.14,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "A3",
      "B4",
      "C2",
@@ -26071,7 +28009,28 @@
      "E1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.14,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -26310,14 +28269,31 @@
     "analizzato_il": "2026-12-12T09:44:01+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2621728,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.22,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "B4"
-    ]
+    ],
+    "indice_qualita": 0.22,
+    "fasi": {
+     "esigenze": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "riuso_open_source": {
+      "presente": null,
+      "sforzo": "non_applicabile"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -26554,12 +28530,29 @@
     "analizzato_il": "2026-12-12T11:02:43+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.2706528,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.37,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -26797,12 +28790,29 @@
     "analizzato_il": "2026-12-12T10:49:10+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.36702880000000004,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [],
     "indice_qualita": 0.37,
-    "bloccanti_mancanti": []
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -27038,16 +29048,36 @@
     "analizzato_il": "2026-12-12T10:49:45+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.12334879999999998,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.15,
-    "bloccanti_mancanti": [
+    "completezza": "documento_parziale",
+    "essenziali_mancanti": [
      "A3",
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.15,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -27287,15 +29317,34 @@
     "analizzato_il": "2026-12-12T10:50:43+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.22435680000000002,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.26,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.26,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "medio"
    },
    "_controlli": [],
    "_documento": {
@@ -27536,17 +29585,37 @@
     "analizzato_il": "2026-12-12T09:44:58+01:00",
     "testo_tagliato": true,
     "costo_usd": 0.42532080000000005,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.24,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E1",
      "E3"
-    ]
+    ],
+    "indice_qualita": 0.24,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "descritto"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": false,
+      "sforzo": "assente"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source",
+     "scelta"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {
@@ -27787,15 +29856,34 @@
     "analizzato_il": "2026-12-12T11:03:57+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.35436480000000004,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_valutabile",
-    "indice_qualita": 0.29,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_in_altro_atto",
+    "essenziali_mancanti": [
      "C2",
      "D1"
-    ]
+    ],
+    "indice_qualita": 0.29,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_determinabile",
+    "merito": "non_determinabile"
    },
    "_controlli": [],
    "_documento": {
@@ -28039,17 +30127,36 @@
     "analizzato_il": "2026-12-12T09:45:45+01:00",
     "testo_tagliato": false,
     "costo_usd": 0.1673728,
-    "superata": false
+    "superata": true
    },
    "_calcolato": {
-    "esito": "non_conforme",
-    "indice_qualita": 0.23,
-    "bloccanti_mancanti": [
+    "completezza": "valutazione_nel_documento",
+    "essenziali_mancanti": [
      "C2",
      "D1",
      "E3",
      "F3"
-    ]
+    ],
+    "indice_qualita": 0.23,
+    "fasi": {
+     "esigenze": {
+      "presente": true,
+      "sforzo": "sommario"
+     },
+     "riuso_open_source": {
+      "presente": false,
+      "sforzo": "assente"
+     },
+     "scelta": {
+      "presente": true,
+      "sforzo": "sommario"
+     }
+    },
+    "fasi_mancanti": [
+     "riuso_open_source"
+    ],
+    "conformita_formale": "non_conforme",
+    "merito": "basso"
    },
    "_controlli": [],
    "_documento": {

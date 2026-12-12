@@ -36,7 +36,7 @@ Entrambi applicano i [requisiti 0.3](requisiti.html). Sono nel repository con li
 | **a cosa serve** | dire se un documento pubblicato da una PA contiene una valutazione comparativa fatta bene | aiutare un ufficio a scrivere la valutazione prima di un acquisto o di un rinnovo |
 | **per chi** | cittadini, giornalisti, RTD, revisori, il nostro [cruscotto](cruscotto.html) | uffici acquisti, RUP, RTD |
 | **entra** | il testo del documento (determina, relazione, allegato) | le risposte dell'ufficio: oggetto, importo, esigenze, preventivi, ricerche fatte |
-| **esce** | un JSON conforme a `schema.json`: per ognuno dei 23 requisiti presenza, qualità 0-3, citazione e nota; esito, sintesi, miglioramenti | una bozza di documento breve, con i segnaposto `[DA COMPLETARE: …]` per i dati che mancano |
+| **esce** | un JSON conforme a `schema.json`: per ognuno dei 23 requisiti presenza, qualità 0-3, citazione e nota; completezza, conformità formale (tre fasi delle LG con lo sforzo di ciascuna), merito; sintesi, miglioramenti | una bozza di documento breve, con i segnaposto `[DA COMPLETARE: …]` per i dati che mancano |
 | **file** | `SKILL.md`, `requisiti.md`, `schema.json` | `SKILL.md`, `requisiti.md` |
 
 ### Caratteristiche comuni
@@ -120,7 +120,7 @@ jq -n --rawfile istr SKILL.md --rawfile req requisiti.md \
   ]}' | curl -s http://localhost:11434/api/chat -d @- | jq -r .message.content
 ```
 
-Un modello piccolo segue peggio le regole: controllate con più attenzione citazioni ed esito.
+Un modello piccolo segue peggio le regole: controllate con più attenzione citazioni, fasi e merito.
 
 ## 4. Esempi pratici {#esempi}
 
@@ -182,7 +182,7 @@ Che cosa fa lo skill, secondo il suo [`SKILL.md`]({{ site.repo }}/blob/main/skil
 2. **Fa un'intervista in un solo messaggio**, solo su ciò che manca: chi redige e chi approva (ruoli), RTD coinvolto, CIG; che cosa deve fare il software (funzioni, non marchi); requisiti indispensabili; installazione propria o cloud e classe dei dati; preventivi con la fonte; ricerche già fatte.
 3. **Scrive la bozza** con le sole sezioni che servono: dati ed esigenze; ricerca di riuso su Developers Italia (data, parole chiave, risultati con link, motivo di ogni scarto); costi, compreso il **costo di uscita**; decisione e **quando rifare la valutazione** (per esempio alla scadenza del rinnovo).
 4. **Non inventa.** Se non ha accesso alla rete, non scrive risultati di ricerca: dà all'ufficio le istruzioni e una tabella vuota. Una ricerca documentata che non trova nulla di pertinente è un esito valido.
-5. **Controlla la bozza** con lo skill di analisi, se c'è; elenca i `[DA COMPLETARE]` aperti; se un requisito bloccante è a zero scrive in testa **«Bozza non pronta: manca …»**; ricorda che il documento è dell'ufficio, che deve rileggerlo, verificarlo e firmarlo.
+5. **Controlla la bozza** con lo skill di analisi, se c'è; elenca i `[DA COMPLETARE]` aperti; se manca una fase o un requisito essenziale è a zero scrive in testa **«Bozza non pronta: manca …»**; ricorda che il documento è dell'ufficio, che deve rileggerlo, verificarlo e firmarlo.
 
 Un pezzo di bozza della sezione sul riuso, come la imposta lo skill:
 
@@ -203,7 +203,7 @@ claude -p --model claude-opus-5-5 --tools "" --output-format json \
 - `--tools ""`: il modello lavora **senza strumenti**, così il testo del documento non può fargli eseguire nulla;
 - `--json-schema`: l'uscita deve rispettare lo schema; il risultato è nel campo `structured_output` della risposta;
 - `--system-prompt`: lo skill sostituisce le istruzioni predefinite;
-- dopo il modello, il programma **controlla** che ogni citazione sia nel testo, ricalcola esito e indice con le regole dei requisiti e segnala le differenze. Le revisioni umane prevalgono sul giudizio del modello.
+- dopo il modello, il programma **controlla** che ogni citazione sia nel testo, ricalcola fasi, sforzo, conformità formale, merito e indice con le regole dei requisiti e segnala le differenze. Le revisioni umane prevalgono sul giudizio del modello.
 
 Il primo giro (52 documenti, 10/12/2026) è costato circa 14 $ (dato in [STATE.md]({{ site.repo }}/blob/main/STATE.md)).
 
@@ -211,7 +211,7 @@ Il primo giro (52 documenti, 10/12/2026) è costato circa 14 $ (dato in [STATE.m
 
 - **Il modello sbaglia.** Può leggere male un passo, dimenticare un allegato, dare una qualità troppo alta o troppo bassa.
 - **Verificate le citazioni.** Ogni requisito presente deve avere una frase che si ritrova, uguale, nel documento.
-- **Non è un giudizio sull'ente.** L'esito riguarda il documento letto, non la legittimità dell'atto né le persone.
+- **Non è un giudizio sull'ente.** Le tre risposte riguardano il documento letto, non la legittimità dell'atto né le persone.
 - **Serve una revisione umana**, soprattutto quando lo skill la consiglia (`revisione_umana_consigliata`).
 - **Una bozza prodotta con lo skill resta dell'ufficio**: va riletta, verificata e firmata da chi ne risponde.
 - **Avete trovato un errore?** Usate il pulsante «Segnala un errore o rivedi la scheda» nella scheda del [cruscotto](cruscotto.html) o aprite una [issue]({{ site.repo }}/issues). Le proposte sugli skill vanno sulle issue [#25]({{ site.repo }}/issues/25) (analisi) e [#26]({{ site.repo }}/issues/26) (produzione).

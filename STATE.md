@@ -1,6 +1,6 @@
 # STATE — punto di ripresa
 
-**Aggiornato:** 11/12/2026 (campagna FOIA a tutti gli enti che hanno acquistato software, D-29)
+**Aggiornato:** 12/12/2026 (requisiti e skill 0.5: tre risposte separate, D-33)
 
 ## Fatto
 - Repository `hermescenter/valutazionecomparativa`: README, LICENSE (AGPL-3.0), AGENTS.md, CLAUDE.md, DECISIONI.md, STATE.md. `BRIEF.md` solo in locale (D-13).
@@ -12,10 +12,10 @@
 - Pubblicazione sul server: GitHub Actions → ramo `sito` → `~/sito` con cron ogni 10 minuti → Caddy; GoatCounter sito 3 (`deploy/LEGGIMI.md`).
 
 - Pagina `docs/skill.md` (11/12/2026): formato Agent Skills, i due skill del progetto, come usarli con Claude, ChatGPT/Codex, Gemini, Mistral, Copilot e modelli locali, esempi (scheda Trani, rinnovo di un gestionale, riga di comando). Voci [da verificare]: formato di caricamento in ChatGPT, cartella di Mistral Vibe Code, Copilot di Microsoft 365.
-- Requisiti e skill LLM **0.4** dell'11/12/2026 (D-31: tolta la sovranità digitale, tono sobrio; 23 requisiti A-G). Storia: 0.2 dalla revisione avversariale su documenti reali (`lavoro/revisione-avversariale.md`, locale), 0.3 dalla revisione di ChatGPT, Grok, DeepSeek e Qwen (`revisioni/llm/2026-12-10-sintesi-revisioni-skill.md`); skill di 55 e 66 righe, schema JSON a parte; ricerca su Linee guida e modelli (`docs/ricerca/linee-guida-e-modelli.md`).
+- Requisiti e skill LLM **0.5** del 12/12/2026 (D-33): al posto dell'esito unico tre risposte separate, cioè completezza, conformità formale alle tre fasi delle LG con lo sforzo di ciascuna, merito alto/medio/basso; calcolo in `strumenti/analisi_llm.py` (`calcola`), test in `tests/test_analisi.py`. Prima: Requisiti e skill LLM **0.4** dell'11/12/2026 (D-31: tolta la sovranità digitale, tono sobrio; 23 requisiti A-G). Storia: 0.2 dalla revisione avversariale su documenti reali (`lavoro/revisione-avversariale.md`, locale), 0.3 dalla revisione di ChatGPT, Grok, DeepSeek e Qwen (`revisioni/llm/2026-12-10-sintesi-revisioni-skill.md`); skill di 55 e 66 righe, schema JSON a parte; ricerca su Linee guida e modelli (`docs/ricerca/linee-guida-e-modelli.md`).
 - Crawler v0.1 (`raccolta/`), base dati in `~valutazionecomparativa/dati` (SQLite + archivio sha256); primo giro 10/12/2026 su 107 semi: 19 valutazioni, 23 candidati, 63 non scaricati (52 robots.txt di CSI Piemonte, 10 Insubria 403, 1 errore). Esportazione in `dati/export/` e pagina Base dati.
 - Crawler v0.2 (11/12/2026, D-26): i documenti obbligatori esclusi da `robots.txt` si scaricano e il divieto si registra (art. 9 d.lgs. 33/2013). Scaricati i 51 documenti di CSI Piemonte e la pagina INDIRE: ora 33 valutazioni e 70 candidati. Gli 11 rimasti (10 Insubria 403, 1 Regione Marche TLS) scaricati con `raccolta/rete/scarica.mjs` (D-27: Chrome dal server, poi connessione residenziale). Base dati: 120 semi tutti scaricati, 36 valutazioni, 78 candidati.
-- Analisi LLM con requisiti e skill **0.4** di tutte le **114 schede** (D-31), finita il 12/12/2026: 24 parzialmente conformi, 47 non conformi, 43 non valutabili, 0 conformi (con la 0.3: 25 / 47 / 42 / 0); 32 schede hanno cambiato esito; 8 con controlli automatici da rivedere; costo circa 32 $. Script di ripresa automatica: `lavoro/rianalisi-04.sh`.
+- Rianalisi con requisiti e skill **0.5** (D-33) in corso dal 12/12/2026 con `lavoro/rianalisi-05.sh` (riparte da sola, log `lavoro/analisi-05.log`). Prima: Analisi LLM con requisiti e skill **0.4** di tutte le **114 schede** (D-31), finita il 12/12/2026: 24 parzialmente conformi, 47 non conformi, 43 non valutabili, 0 conformi (con la 0.3: 25 / 47 / 42 / 0); 32 schede hanno cambiato esito; 8 con controlli automatici da rivedere; costo circa 32 $. Script di ripresa automatica: `lavoro/rianalisi-04.sh`.
 
 - **Primo ciclo del cruscotto (10/12/2026):**
   - nuovi semi verificati dal pannello LLM (`dati/semi/pannello-llm-2026-12-10.csv`);

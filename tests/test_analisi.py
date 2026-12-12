@@ -10,7 +10,7 @@ def scheda(reqs, scelta="proprietario"):
     ids = A.schema_ids()
     righe = {i: {"id": i, "applicabile": False, "presenza": "non_applicabile", "qualita": None, "citazione": "", "nota": ""} for i in ids}
     righe.update({r["id"]: r for r in reqs})
-    return {"categoria_scelta": scelta, "motivo_non_valutabile": None, "requisiti": list(righe.values())}
+    return {"categoria_scelta": scelta, "completezza": "valutazione_nel_documento", "requisiti": list(righe.values())}
 
 
 def r(i, q, cit=""):
@@ -34,13 +34,58 @@ def test_citazione_inventata_segnalata():
     assert any(p.startswith("C2: citazione non trovata") for p in problemi)
 
 
-def test_bloccante_a_zero_non_conforme():
-    s = scheda([r("A3", 0), r("B1", 3, "Si è consultato il catalogo Developers Italia")])
-    calc, _ = A.controlla(s, TESTO)
-    assert calc["esito"] == "non_conforme" and calc["bloccanti_mancanti"] == ["A3"]
+C = "Si è consultato il catalogo Developers Italia"
 
 
-def test_f3_bloccante_solo_per_proprietario():
-    s = scheda([r("A3", 2, "Si è consultato il catalogo Developers Italia"), r("F3", 0)], scelta="riuso")
+def test_tre_fasi_sommarie_conforme_formale():
+    s = scheda([r("B1", 1, C), r("C2", 1, C), r("D1", 1, C), r("A3", 1, C), r("E1", 1, C), r("E3", 0), r("F3", 0)])
     calc, _ = A.controlla(s, TESTO)
-    assert "F3" not in calc["bloccanti_mancanti"]
+    assert calc["conformita_formale"] == "conforme" and calc["fasi_mancanti"] == []
+    assert calc["fasi"]["esigenze"] == {"presente": True, "sforzo": "sommario"}
+    assert calc["merito"] == "basso" and calc["essenziali_mancanti"] == ["E3", "F3"]
+
+
+def test_fase_di_rito_non_conforme_formale():
+    s = scheda([r("B1", 2, C), r("C2", 0), r("A3", 2, C)], scelta="open_source")
+    calc, _ = A.controlla(s, TESTO)
+    assert calc["conformita_formale"] == "non_conforme" and calc["fasi_mancanti"] == ["riuso_open_source"]
+    assert calc["fasi"]["riuso_open_source"]["sforzo"] == "assente"
+
+
+def test_sforzo_documentato():
+    s = scheda([r("B1", 3, C), r("B4", 2, C), r("C2", 3, C), r("A3", 3, C)], scelta="riuso")
+    calc, _ = A.controlla(s, TESTO)
+    assert calc["fasi"]["esigenze"]["sforzo"] == "documentato" and calc["fasi"]["riuso_open_source"]["sforzo"] == "documentato"
+
+
+def test_merito_sale_con_riuso_ma_essenziale_a_zero_lo_limita():
+    base = [r("B1", 2, C), r("C2", 2, C), r("A3", 2, C), r("F1", 1, C)]
+    assert A.controlla(scheda(base, scelta="riuso"), TESTO)[0]["merito"] == "alto"
+    assert A.controlla(scheda(base, scelta="misto"), TESTO)[0]["merito"] == "medio"
+    calc, _ = A.controlla(scheda(base + [r("C4", 0)], scelta="riuso"), TESTO)
+    assert calc["merito"] == "medio" and calc["essenziali_mancanti"] == ["C4"]
+
+
+def test_proprietario_senza_ricerca_merito_basso():
+    s = scheda([r("B1", 3, C), r("C2", 0), r("D1", 0), r("A3", 3, C), r("E1", 3, C), r("E3", 3, C), r("F1", 3, C), r("F2", 3, C), r("F3", 3, C)])
+    assert A.controlla(s, TESTO)[0]["merito"] == "basso"
+
+
+def test_rinvio_ad_altro_atto_non_determinabile():
+    s = scheda([r("A3", 0)])
+    s["completezza"] = "valutazione_in_altro_atto"
+    calc, _ = A.controlla(s, TESTO)
+    assert calc["conformita_formale"] == "non_determinabile" and calc["merito"] == "non_determinabile"
+
+
+def test_fase_non_applicabile_non_conta():
+    s = scheda([r("B1", 1, C), r("A3", 1, C)])  # C2 e D1 non si applicano (atto anteriore alle LG)
+    calc, _ = A.controlla(s, TESTO)
+    assert calc["fasi"]["riuso_open_source"] == {"presente": None, "sforzo": "non_applicabile"}
+    assert calc["conformita_formale"] == "conforme"
+
+
+def test_f3_essenziale_solo_per_proprietario():
+    s = scheda([r("A3", 2, C), r("F3", 0)], scelta="riuso")
+    calc, _ = A.controlla(s, TESTO)
+    assert "F3" not in calc["essenziali_mancanti"]

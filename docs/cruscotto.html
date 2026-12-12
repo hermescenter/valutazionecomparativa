@@ -1,11 +1,18 @@
 ---
 title: Cruscotto delle valutazioni comparative
-description: "Cruscotto pubblico: per ogni documento di valutazione comparativa (art. 68 CAD) pubblicato da una PA, presenza e qualità di ciascun requisito secondo un'analisi LLM con citazioni dal testo, controlli automatici e revisione umana. Si può segnalare un errore."
+description: "Cruscotto pubblico: per ogni documento di valutazione comparativa (art. 68 CAD) pubblicato da una PA, completezza, conformità formale alle tre fasi delle Linee guida AgID con lo sforzo di ciascuna, merito della scelta e qualità di ogni requisito, da un'analisi LLM con citazioni, controlli automatici e revisione umana."
 ---
 <div class="vc-testo">
 <h1>Cruscotto delle valutazioni comparative</h1>
 
 <p class="vc-lead">Per ogni documento raccolto nella <a href="{{ '/base-dati.html' | relative_url }}">base dati</a>, un modello linguistico (LLM) controlla i <a href="{{ '/requisiti.html' | relative_url }}">requisiti</a> uno per uno. Per ciascuno dice se c'è e con che qualità, da 0 a 3, e cita la frase del documento su cui si basa.</p>
+
+<p>Da questi dati un programma ricava <strong>tre risposte separate</strong>:</p>
+<ol>
+<li><strong>Completezza</strong>: la valutazione è nel documento, oppure in un altro atto che il documento richiama? Non è un giudizio.</li>
+<li><strong>Conformità formale</strong>: ci sono le tre fasi delle Linee guida AgID (esigenze, riuso e open source, scelta motivata), anche scritte in modo sommario? Per ogni fase si misura lo <strong>sforzo</strong>: assente, sommario, descritto, documentato.</li>
+<li><strong>Merito</strong> (alto, medio, basso): quanto la scelta privilegia davvero riuso e open source, con ricerche e confronti verificabili. Usa anche i requisiti del progetto e non è un giudizio di legge.</li>
+</ol>
 
 <div class="vc-avviso" role="note">
 <p><strong>È una prima lettura automatica, non un giudizio sull'ente.</strong> Il modello può sbagliare. Per questo:</p>
@@ -25,12 +32,14 @@ description: "Cruscotto pubblico: per ogni documento di valutazione comparativa 
 
 <form id="vc-filtri" class="vc-filtri" role="search" aria-label="Filtra i documenti">
   <label>Cerca <input type="search" id="f-testo" placeholder="ente, documento…"></label>
-  <label>Esito <select id="f-esito"><option value="">tutti</option><option value="conforme">conforme</option><option value="parzialmente_conforme">parzialmente conforme</option><option value="non_conforme">non conforme</option><option value="non_valutabile">non valutabile</option></select></label>
+  <label>Conformità formale <select id="f-formale"><option value="">tutte</option><option value="conforme">conforme</option><option value="non_conforme">non conforme</option><option value="non_determinabile">non determinabile</option></select></label>
+  <label>Merito <select id="f-merito"><option value="">tutti</option><option value="alto">alto</option><option value="medio">medio</option><option value="basso">basso</option><option value="non_determinabile">non determinabile</option></select></label>
+  <label>Completezza <select id="f-completezza"><option value="">tutte</option><option value="valutazione_nel_documento">valutazione nel documento</option><option value="valutazione_in_altro_atto">valutazione in altro atto</option><option value="modulo_d_ordine">modulo d'ordine</option><option value="documento_parziale">documento parziale</option><option value="non_pertinente_o_illeggibile">non pertinente o illeggibile</option></select></label>
   <label>Scelta <select id="f-scelta"><option value="">tutte</option><option value="riuso">riuso</option><option value="open_source">open source</option><option value="proprietario">proprietario</option><option value="misto">misto</option><option value="sviluppo_ex_novo">sviluppo ex novo</option><option value="non_indicata">non indicata</option></select></label>
   <label class="vc-check"><input type="checkbox" id="f-rivedere"> solo da rivedere</label>
 </form>
 
-<div class="vc-legenda-q" aria-hidden="true"><span class="q q3">3</span> completo e verificabile <span class="q q2">2</span> specifico ma incompleto <span class="q q1">1</span> solo dichiarato <span class="q q0">0</span> assente o di rito <span class="q qna">–</span> non si applica <span class="vc-bl">⛔</span> bloccante</div>
+<div class="vc-legenda-q" aria-hidden="true"><span class="q q3">3</span> completo e verificabile <span class="q q2">2</span> specifico ma incompleto <span class="q q1">1</span> solo dichiarato <span class="q q0">0</span> assente o di rito <span class="q qna">–</span> non si applica <span class="vc-bl">⛔</span> essenziale · fasi: <span class="vc-fase s-documentato">✓</span> documentato <span class="vc-fase s-descritto">D</span> descritto <span class="vc-fase s-sommario">S</span> sommario <span class="vc-fase s-assente">0</span> assente</div>
 
 <div class="vc-matrice-box" tabindex="0" role="region" aria-label="Tabella dei documenti e dei requisiti, scorrevole">
 <table class="vc-matrice" id="vc-matrice">
@@ -56,11 +65,16 @@ description: "Cruscotto pubblico: per ogni documento di valutazione comparativa 
   <ul>
   <li>verifica che ogni citazione sia alla lettera nel testo;</li>
   <li>verifica che presenza e qualità siano coerenti;</li>
-  <li>ricalcola l'esito con le regole pubbliche dei requisiti.</li>
+  <li>ricalcola fasi, sforzo, conformità formale e merito con le regole pubbliche dei requisiti.</li>
   </ul>
   Le discrepanze compaiono nella scheda come «controlli automatici».</li>
 <li>Una persona rivede le schede, a partire da quelle segnalate come «da rivedere». Le correzioni stanno in <a href="{{ site.repo }}/blob/main/dati/revisioni-umane.csv">revisioni-umane.csv</a> e prevalgono sul giudizio del modello.</li>
 <li>Le segnalazioni arrivano come <a href="{{ site.repo }}/issues?q=label%3Asegnalazione">ticket pubblici</a> oppure nel <a href="{{ site.telegram }}">gruppo Telegram</a>.</li>
 </ol>
-<p><strong>Esiti:</strong> «non conforme» se manca un requisito bloccante; «conforme» se tutti i bloccanti hanno almeno qualità 2 e l'indice di qualità è almeno 0,70; «non valutabile» se il documento rinvia a una valutazione che non è nel testo o è un modulo d'ordine.</p>
+<p><strong>Regole in breve</strong> (complete nei <a href="{{ '/requisiti.html#tre-risposte-per-ogni-documento' | relative_url }}">requisiti</a>):</p>
+<ul>
+<li><strong>Conformità formale</strong>: «conforme» se le tre fasi ci sono, anche in modo sommario (qualità almeno 1 dei requisiti chiave B1, C2, D1, A3, E1). La formula di rito non basta. «Non determinabile» se la valutazione non è nel documento.</li>
+<li><strong>Sforzo di una fase</strong>: media delle qualità dei suoi requisiti, da «assente» a «documentato».</li>
+<li><strong>Merito</strong>: parte dall'indice di qualità (alto da 0,67, medio da 0,34). Sale di un livello se si sceglie riuso od open source. Non supera «medio» se un requisito essenziale ⛔ è a zero. È «basso» se si sceglie il proprietario senza traccia della ricerca di riuso e open source.</li>
+</ul>
 </div>

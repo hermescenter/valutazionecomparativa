@@ -5,15 +5,19 @@
   var D = JSON.parse(document.getElementById("vc-dati").textContent);
   var REQ = JSON.parse(document.getElementById("vc-req").textContent).requisiti;
   var R = {}; REQ.forEach(function (r) { R[r.id] = r; });
-  var ESITO = {conforme: "conforme", parzialmente_conforme: "parzialmente conforme", non_conforme: "non conforme", non_valutabile: "non valutabile"};
+  var FORMALE = {conforme: "conforme", non_conforme: "non conforme", non_determinabile: "non determinabile"};
+  var MERITO = {alto: "alto", medio: "medio", basso: "basso", non_determinabile: "non determinabile"};
+  var COMPLETEZZA = {valutazione_nel_documento: "valutazione nel documento", valutazione_in_altro_atto: "valutazione in altro atto",
+    modulo_d_ordine: "modulo d'ordine", documento_parziale: "documento parziale", non_pertinente_o_illeggibile: "non pertinente o illeggibile"};
+  var FASI = {esigenze: "1. Esigenze", riuso_open_source: "2. Riuso e open source", scelta: "3. Scelta motivata"};
+  var SFORZO = {assente: "assente", sommario: "sommario", descritto: "descritto", documentato: "documentato", non_applicabile: "non si applica"};
+  var SIGLA = {assente: "0", sommario: "S", descritto: "D", documentato: "✓", non_applicabile: "–"};
   var SCELTA = {riuso: "riuso", open_source: "open source", proprietario: "proprietario", sviluppo_ex_novo: "sviluppo ex novo", misto: "misto", non_indicata: "non indicata"};
   var TIPO = {valutazione_autonoma: "valutazione autonoma", determina_con_valutazione: "determina con valutazione", determina_senza_valutazione: "determina senza valutazione",
     determina_con_rinvio: "determina con rinvio a una valutazione", ordinativo_convenzione: "ordinativo di convenzione", affidamento_in_house: "affidamento in house",
     atto_successivo: "atto successivo", relazione_parziale: "relazione parziale", altro: "altro"};
-  var MOTIVO = {rinvio_a_documento_non_fornito: "rinvia a una valutazione che non è nel testo", modulo_d_ordine: "è un modulo d'ordine",
-    documento_parziale: "è un documento parziale", non_pertinente_o_illeggibile: "non pertinente o illeggibile"};
   var MOTIVI_REV = {testo_incompleto_o_ocr: "testo incompleto o letto con OCR", allegato_mancante: "manca un allegato citato", tipo_documento_incerto: "tipo di documento incerto",
-    esito_vicino_alla_soglia: "esito vicino alla soglia", data_incerta: "data incerta", possibili_istruzioni_nel_documento: "possibili istruzioni rivolte all'analisi nel testo",
+    esito_vicino_alla_soglia: "vicino a una soglia", data_incerta: "data incerta", possibili_istruzioni_nel_documento: "possibili istruzioni rivolte all'analisi nel testo",
     affermazioni_da_verificare: "affermazioni da verificare"};
   var PRES = {presente: "presente", parziale: "parziale", assente: "assente", non_applicabile: "non si applica"};
 
@@ -22,11 +26,14 @@
 
   // revisioni umane: righe {sha256, requisito, campo, valore, revisore, ticket, nota, data}
   D.schede.forEach(function (s) {
-    s.rev = {}; s.esitoFinale = s._calcolato.esito; s.rivista = false;
+    var c = s._calcolato;
+    s.rev = {}; s.formale = c.conformita_formale; s.merito = c.merito; s.completezza = c.completezza; s.rivista = false;
     (s._revisioni || []).forEach(function (r) {
       s.rivista = true;
       if (r.requisito && r.requisito !== "generale") s.rev[r.requisito] = r;
-      if (r.campo === "esito" && r.valore) s.esitoFinale = r.valore;
+      if (r.campo === "conformita_formale" && FORMALE[r.valore]) s.formale = r.valore;
+      if (r.campo === "merito" && MERITO[r.valore]) s.merito = r.valore;
+      if (r.campo === "completezza" && COMPLETEZZA[r.valore]) s.completezza = r.valore;
     });
     s.daRivedere = !s.rivista && (s.revisione_umana_consigliata || (s._controlli || []).length > 0);
     s.q = {}; s.requisiti.forEach(function (r) {
@@ -47,7 +54,8 @@
   }
 
   function testa() {
-    var th = '<tr><th scope="col" class="vc-sticky">Documento</th><th scope="col">Scelta</th><th scope="col">Esito</th><th scope="col" title="indice di qualità 0-1">Indice</th>';
+    var th = '<tr><th scope="col" class="vc-sticky">Documento</th><th scope="col">Scelta</th><th scope="col">Conformità formale</th><th scope="col">Merito</th>' +
+      '<th scope="col" title="sforzo per fase: esigenze, riuso e open source, scelta motivata (0 assente, S sommario, D descritto, ✓ documentato)">Fasi</th><th scope="col" title="indice di qualità 0-1">Indice</th>';
     colonne.forEach(function (id) {
       th += '<th scope="col" class="qh" title="' + h(id + (R[id].bloccante ? " (bloccante)" : "") + ": " + R[id].breve) + '">' + id + (R[id].bloccante ? "<span class=vc-bl>⛔</span>" : "") + "</th>";
     });
@@ -55,12 +63,14 @@
   }
 
   function filtrate() {
-    var t = document.getElementById("f-testo").value.toLowerCase(), e = document.getElementById("f-esito").value,
+    var t = document.getElementById("f-testo").value.toLowerCase(), fo = document.getElementById("f-formale").value,
+        me = document.getElementById("f-merito").value, co = document.getElementById("f-completezza").value,
         sc = document.getElementById("f-scelta").value, rv = document.getElementById("f-rivedere").checked;
     return D.schede.filter(function (s) {
       var d = s._documento || {};
       return (!t || ((d.ente || "") + " " + (d.titolo || "")).toLowerCase().indexOf(t) >= 0) &&
-        (!e || s.esitoFinale === e) && (!sc || s.categoria_scelta === sc) && (!rv || s.daRivedere);
+        (!fo || s.formale === fo) && (!me || s.merito === me) && (!co || s.completezza === co) &&
+        (!sc || s.categoria_scelta === sc) && (!rv || s.daRivedere);
     });
   }
 
@@ -70,18 +80,33 @@
     document.querySelector("#vc-matrice tbody").innerHTML = l.map(function (s) {
       var d = s._documento || {}, ind = s._calcolato.indice_qualita;
       var tr = '<tr><th scope="row" class="vc-sticky"><a href="#d=' + corto(s._meta.sha256) + '">' + h(d.ente || "ente non indicato") + "</a><br><small>" + h((d.titolo || "").slice(0, 80)) + "</small></th>" +
-        "<td>" + h(SCELTA[s.categoria_scelta] || "") + '</td><td><span class="vc-esito ' + s.esitoFinale + '">' + ESITO[s.esitoFinale] + "</span></td><td>" + (ind == null ? "–" : ind.toFixed(2).replace(".", ",")) + "</td>";
+        "<td>" + h(SCELTA[s.categoria_scelta] || "") + "</td><td>" + badgeFormale(s) + "</td><td>" + badgeMerito(s) + "</td><td>" + chipFasi(s) + "</td><td>" + (ind == null ? "–" : ind.toFixed(2).replace(".", ",")) + "</td>";
       colonne.forEach(function (id) { tr += cella(s, id); });
       return tr + "<td>" + (s.rivista ? '<span class="vc-rev ok">rivista</span>' : s.daRivedere ? '<span class="vc-rev da">da rivedere</span>' : '<span class="vc-rev llm">solo LLM</span>') + "</td></tr>";
-    }).join("") || '<tr><td colspan="' + (colonne.length + 5) + '">Nessun documento con questi filtri.</td></tr>';
+    }).join("") || '<tr><td colspan="' + (colonne.length + 7) + '">Nessun documento con questi filtri.</td></tr>';
     riepilogo(l);
   }
 
+  function badgeFormale(s) {
+    return '<span class="vc-esito f-' + s.formale + '">' + FORMALE[s.formale] + "</span>" +
+      (s.formale === "non_determinabile" ? '<br><small>' + h(COMPLETEZZA[s.completezza] || "") + "</small>" : "");
+  }
+  function badgeMerito(s) { return '<span class="vc-esito m-' + s.merito + '">' + MERITO[s.merito] + "</span>"; }
+  function chipFasi(s) {
+    var f = s._calcolato.fasi || {};
+    return '<span class="vc-fasi">' + Object.keys(FASI).map(function (k) {
+      var x = f[k] || {sforzo: "non_applicabile"};
+      return '<span class="vc-fase s-' + x.sforzo + '" title="' + h(FASI[k] + ": " + SFORZO[x.sforzo]) + '">' + SIGLA[x.sforzo] + "</span>";
+    }).join("") + "</span>";
+  }
+
   function riepilogo(l) {
-    var n = {}; l.forEach(function (s) { n[s.esitoFinale] = (n[s.esitoFinale] || 0) + 1; });
+    var nf = {}, nm = {};
+    l.forEach(function (s) { nf[s.formale] = (nf[s.formale] || 0) + 1; nm[s.merito] = (nm[s.merito] || 0) + 1; });
     var riv = l.filter(function (s) { return s.rivista; }).length;
     var x = '<div class="vc-tile"><b>' + l.length + "</b>documenti analizzati</div>";
-    Object.keys(ESITO).forEach(function (k) { x += '<div class="vc-tile ' + k + '"><b>' + (n[k] || 0) + "</b>" + ESITO[k] + "</div>"; });
+    Object.keys(FORMALE).forEach(function (k) { x += '<div class="vc-tile f-' + k + '"><b>' + (nf[k] || 0) + "</b>formale: " + FORMALE[k] + "</div>"; });
+    ["alto", "medio", "basso"].forEach(function (k) { x += '<div class="vc-tile m-' + k + '"><b>' + (nm[k] || 0) + "</b>merito " + MERITO[k] + "</div>"; });
     document.getElementById("vc-riepilogo").innerHTML = x + '<div class="vc-tile"><b>' + riv + "</b>riviste da persona</div>";
   }
 
@@ -98,10 +123,16 @@
     if (!s) { box.hidden = true; return; }
     var d = s._documento || {}, c = s._calcolato, m = s._meta;
     var x = '<p><a href="#">← torna alla tabella</a></p><h2>' + h(d.ente || "") + "</h2><p class=vc-lead>" + h(d.titolo || "") + "</p>";
-    x += '<p><span class="vc-esito ' + s.esitoFinale + '">' + ESITO[s.esitoFinale] + "</span> " +
-      (s.esitoFinale === "non_valutabile" && s.motivo_non_valutabile ? "(" + h(MOTIVO[s.motivo_non_valutabile]) + ") " : "") +
-      "· indice di qualità " + (c.indice_qualita == null ? "–" : c.indice_qualita.toFixed(2).replace(".", ",")) +
-      " · bloccanti mancanti: " + (c.bloccanti_mancanti.length ? h(c.bloccanti_mancanti.join(", ")) : "nessuno") + "</p>";
+    x += '<dl class="vc-tre"><div><dt>Completezza</dt><dd>' + h(COMPLETEZZA[s.completezza] || "") +
+      (s.atto_richiamato ? "<br><small>atto richiamato: " + h(s.atto_richiamato) + "</small>" : "") + "</dd></div>" +
+      "<div><dt>Conformità formale</dt><dd>" + badgeFormale(s) + (c.fasi_mancanti && c.fasi_mancanti.length ? "<br><small>manca: " + h(c.fasi_mancanti.map(function (k) { return FASI[k]; }).join(", ")) + "</small>" : "") + "</dd></div>" +
+      "<div><dt>Merito</dt><dd>" + badgeMerito(s) + "<br><small>indice di qualità " + (c.indice_qualita == null ? "–" : c.indice_qualita.toFixed(2).replace(".", ",")) +
+      " · essenziali a zero: " + (c.essenziali_mancanti && c.essenziali_mancanti.length ? h(c.essenziali_mancanti.join(", ")) : "nessuno") + "</small></dd></div></dl>";
+    x += '<table class="vc-req vc-tabfasi"><caption>Le tre fasi delle Linee guida e lo sforzo di ciascuna</caption><thead><tr><th scope="col">Fase</th><th scope="col">C\'è?</th><th scope="col">Sforzo</th></tr></thead><tbody>' +
+      Object.keys(FASI).map(function (k) {
+        var f = (c.fasi || {})[k] || {presente: null, sforzo: "non_applicabile"};
+        return '<tr><th scope="row">' + FASI[k] + "</th><td>" + (f.presente == null ? "non si applica" : f.presente ? "sì" : "no") + '</td><td><span class="vc-fase s-' + f.sforzo + '">' + SIGLA[f.sforzo] + "</span> " + SFORZO[f.sforzo] + "</td></tr>";
+      }).join("") + "</tbody></table>";
     x += "<p class=small>Tipo: " + h(TIPO[s.tipo_documento] || s.tipo_documento) + " · scelta: " + h(SCELTA[s.categoria_scelta]) + " · percorso " + h(s.percorso) +
       " · data " + h(d.data_documento || "–") + ' · <a href="' + h(d.url) + '">documento originale</a> · sha256 <code>' + corto(m.sha256) + "</code><br>" +
       "Analisi: " + h(m.modello) + ", skill " + h(m.skill_versione) + ", " + h((m.analizzato_il || "").slice(0, 10)) + " · confidenza " + h(s.confidenza) +
@@ -134,7 +165,7 @@
   }
 
   testa(); righe();
-  ["f-testo", "f-esito", "f-scelta", "f-rivedere"].forEach(function (id) { document.getElementById(id).addEventListener("input", righe); });
+  ["f-testo", "f-formale", "f-merito", "f-completezza", "f-scelta", "f-rivedere"].forEach(function (id) { document.getElementById(id).addEventListener("input", righe); });
   document.getElementById("vc-filtri").addEventListener("submit", function (e) { e.preventDefault(); });
   window.addEventListener("hashchange", rotta); rotta();
 })();

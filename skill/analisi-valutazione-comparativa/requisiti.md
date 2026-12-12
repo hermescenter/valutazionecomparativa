@@ -1,7 +1,7 @@
 <!-- copia generata da docs/requisiti.md con strumenti/aggiorna_skill.py: non modificare qui -->
 # Requisiti per un documento di valutazione comparativa
 
-**Versione 0.4 dell'11/12/2026 · bozza da rivedere.** Questi requisiti servono a due cose: **valutare** i documenti che le PA pubblicano (skill di analisi) e **scriverne** di nuovi (skill di produzione). Chiedono che riuso, software libero e ricerche siano **documentati**, così che un terzo possa verificarli. Dove il progetto chiede più della legge, lo dice.
+**Versione 0.5 del 12/12/2026 · bozza da rivedere.** Questi requisiti servono a due cose: **valutare** i documenti che le PA pubblicano (skill di analisi) e **scriverne** di nuovi (skill di produzione). Chiedono che riuso, software libero e ricerche siano **documentati**, così che un terzo possa verificarli. Dove il progetto chiede più della legge, lo dice.
 
 Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html) (det. 115/2019, «LG»), schema di riordino del CAD (AG 476, non ancora in vigore), Regolamento cloud ACN 21007/2024 e fonti europee. L'analisi completa è in [Linee guida AgID e modelli](https://valutazionecomparativa.it/ricerca/linee-guida-e-modelli.html) e [Fonti e quadro normativo](https://valutazionecomparativa.it/ricerca/fonti.html).
 
@@ -12,7 +12,7 @@ Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](
 | **OBBLIGO** | lo chiede il CAD o lo chiedono le LG («deve», «si richiede»). La colonna «fonte» dice quale. |
 | **PROGETTO** | lo chiede **questo progetto**, non la legge: serve a rendere la valutazione verificabile. Mancare un requisito PROGETTO **non** vuol dire violare la legge. |
 
-- ⛔ **bloccante**: se il requisito si applica e ha qualità 0, la valutazione è **non conforme**.
+- ⛔ **essenziale**: se il requisito si applica e ha qualità 0, il merito non può essere alto (vedi «Tre risposte»).
 - **Si applica se**: molti requisiti valgono solo per un certo percorso. Un documento che sceglie il **riuso** non deve dimostrare l'impossibilità del proprietario.
 - Le norme si leggono **alla data del documento**: un requisito che si fonda solo su una fonte successiva (per esempio il Regolamento ACN 2024 per un atto del 2022) non si applica.
 
@@ -38,7 +38,7 @@ Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](
 | **E3** ⛔ | La soluzione proprietaria rispetta i **5 requisiti di ammissione**: interoperabilità, protezione dei dati, sicurezza, accessibilità, **esportazione gratuita e completa dei dati in formato aperto**. | OBBLIGO | si sceglie il proprietario | LG Fase 3.1 |
 | **F1** | Le soluzioni sono confrontate con i **criteri** del c. 1-bis: costo complessivo, formati e interfacce aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio. | OBBLIGO | sempre | art. 68 c. 1-bis; LG § 2.3.2 |
 | **F2** | Il **costo complessivo (TCO)** copre il ciclo di vita, con lo stesso perimetro per tutte le soluzioni, voci separate e fonte dei prezzi. Se c'è la scelta fra installazione propria e servizio cloud, la decide il TCO. Precisione proporzionata all'importo. | OBBLIGO (ciclo di vita, cloud) · PROGETTO (perimetro, voci, fonti) | sempre | LG § 2.7, § 2.8 |
-| **F3** ⛔ | Il TCO comprende il **costo di uscita** (migrazione verso un'altra soluzione). ⛔ solo se si sceglie il proprietario. | OBBLIGO | sempre (bloccante solo per il proprietario) | LG § 2.3.2 |
+| **F3** ⛔ | Il TCO comprende il **costo di uscita** (migrazione verso un'altra soluzione). ⛔ solo se si sceglie il proprietario. | OBBLIGO | sempre (essenziale solo per il proprietario) | LG § 2.3.2 |
 | **F6** | Per un servizio cloud indica la classe dei dati (ordinari, critici, strategici) e la qualifica ACN del servizio. | PROGETTO (l'obbligo di qualifica esiste nel Regolamento ACN; riportarlo qui lo chiede il progetto) | c'è un servizio cloud; documento dall'1/8/2024 | Regolamento ACN 21007/2024 artt. 3, 17 |
 | **G1** | La decisione discende dal confronto; i pesi, se usati, sono dichiarati prima. | PROGETTO | percorso completo | trasparenza del metodo |
 | **G3** | Se si sviluppa o si modifica software: titolarità del codice per la PA, rilascio con licenza aperta e `publiccode.yml`, allegati A, B o D delle LG nei documenti di gara. Il rilascio non è dovuto per motivate ragioni di ordine e sicurezza pubblica, difesa nazionale e consultazioni elettorali. | PROGETTO (gli obblighi sono di legge; indicarli qui lo chiede il progetto) | si sviluppa o si modifica | art. 69; LG § 1.5, § 3.7-3.9, All. A |
@@ -55,7 +55,7 @@ Per ogni requisito che si applica: **presenza** e **qualità**, con la citazione
 | **2** | fatti specifici del caso (nomi, cifre, link, requisiti), ma incompleti | presente |
 | **3** | completo e verificabile da un terzo (date, link, fonti, cifre) | presente |
 
-Ancore per i requisiti bloccanti:
+Ancore per i requisiti essenziali:
 
 - **A3**: 0 = solo formula o copia della norma; 1 = una motivazione del caso ma nessun confronto; 2 = alternative nominate e confrontate; 3 = percorso LG completo e verificabile.
 - **B4**: 0 = l'esigenza è un marchio («licenze Microsoft»); 1 = prodotto indicato con una motivazione funzionale generica; 2 = esigenze funzionali, il prodotto compare solo nella scelta; 3 = esigenze funzionali e misurabili.
@@ -75,27 +75,72 @@ Se il documento non indica l'importo e non dice che è un rinnovo senza cambio d
 
 Da decidere (proposte dei revisori, 10/12/2026): far dipendere il percorso anche dal rischio (migrazione di dati, integrazioni, durata), non solo dall'importo; escludere dal semplificato le suite di produttività e posta (es. Microsoft 365, Google Workspace); chiedere sopra soglia una stima di costi e tempi dello sviluppo ex novo (E2).
 
-## Esito
+## Tre risposte per ogni documento
 
-1. **Non valutabile**: il documento rinvia a una valutazione **identificata** che non è nel testo. Identificata vuol dire con almeno due di questi elementi: titolo o numero dell'atto, data, ufficio che l'ha adottata. Oppure è un modulo d'ordine (per esempio un ordinativo Consip); è un documento parziale per sua natura (solo la ricerca nel catalogo); non è pertinente o è illeggibile. Una frase come «la valutazione è stata svolta» **non** è un rinvio: in quel caso si valuta il documento.
-2. **Non conforme**: un requisito ⛔ che si applica ha qualità 0.
-3. **Conforme**: tutti i ⛔ applicabili hanno qualità almeno 2 e l'indice di qualità è almeno 0,70.
-4. **Parzialmente conforme**: negli altri casi.
+Ogni documento riceve **tre risposte separate**. Non c'è più un esito unico: la completezza del documento, il rispetto formale delle Linee guida e il merito della scelta sono domande diverse.
+
+### 1. Completezza: la valutazione è in questo documento?
+
+Non è un giudizio. Dice se il documento si può giudicare.
+
+| completezza | quando |
+|---|---|
+| **valutazione nel documento** | il documento contiene la valutazione, anche solo in poche righe, oppure non contiene niente ma avrebbe dovuto (si giudica quello che c'è) |
+| **valutazione in altro atto** | il documento rinvia a una valutazione **identificata** che non è nel testo: almeno due fra titolo o numero dell'atto, data, ufficio che l'ha adottata. Gli estremi vanno in `atto_richiamato`, per cercarlo o per chiederlo all'ente |
+| **modulo d'ordine** | per esempio un ordinativo Consip |
+| **documento parziale** | parziale per sua natura (per esempio solo la ricerca nel catalogo) |
+| **non pertinente o illeggibile** | non riguarda l'acquisto di software o il testo non si legge |
+
+Una frase come «la valutazione è stata svolta» **non** è un rinvio: il documento si giudica e la fase manca. Se la completezza non è «valutazione nel documento», conformità formale e merito sono **non determinabili**; i requisiti si compilano comunque con quello che c'è.
+
+### 2. Conformità formale: le tre fasi delle Linee guida ci sono?
+
+Le LG descrivono la valutazione in tre macro fasi: [esigenze](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-1-individuazione-delle-esigenze.html) (§ 2.4), [riuso e open source](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html) (§ 2.5), [altre soluzioni e scelta](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-3-analisi-delle-altre-soluzioni.html) (§ 2.6, con i criteri dell'art. 68 c. 1-bis). Le LG non impongono una forma (§ 2.4: «senza vincoli di forma»). Per la conformità formale basta che ogni fase **ci sia**, anche scritta in modo sommario.
+
+| fase | requisiti della fase | la fase c'è se |
+|---|---|---|
+| **1. Esigenze** | B1, B4, B5 | B1 ha qualità almeno 1 |
+| **2. Riuso e open source** | C2, C3, C4, D1, D3, D4, D6 | C2 ha qualità almeno 1 e, se si applica, anche D1 |
+| **3. Scelta motivata** | A3, E1, E2, E3, F1, F2, F3, F6, G1 | A3 ha qualità almeno 1 e, se si applica (scelta proprietaria), anche E1 |
+
+- **Conforme**: le tre fasi ci sono. **Non conforme**: almeno una manca; l'elenco va in `fasi_mancanti`.
+- Qualità 1 vuol dire «dichiarato senza elementi verificabili» (per esempio «è stato consultato il catalogo»). Basta per la conformità formale. La formula di rito, la copia della norma o l'autodichiarazione valgono 0 e non bastano.
+- Un requisito che non si applica non conta: se nessun requisito chiave di una fase si applica (per esempio un atto anteriore alle LG), la fase non viene giudicata (`presente` = `null`, sforzo «non applicabile») e non conta per la conformità.
+
+**Sforzo per fase.** Oltre a dire se la fase c'è, si misura quanto è dettagliata. Si fa la media delle qualità dei requisiti della fase che si applicano:
+
+| sforzo | media delle qualità | significato |
+|---|---|---|
+| **assente** | sotto 0,5 | la fase manca o è solo di rito |
+| **sommario** | da 0,5 a meno di 1,5 | la fase è dichiarata, senza elementi verificabili |
+| **descritto** | da 1,5 a meno di 2,5 | fatti specifici del caso (nomi, cifre, link), ma incompleti |
+| **documentato** | da 2,5 | completo e verificabile da un terzo |
+
+Se la fase c'è, lo sforzo è almeno «sommario»; se manca, è «assente».
+
+### 3. Merito: quanto la scelta privilegia davvero riuso e open source?
+
+Il merito guarda la sostanza: ricerca reale, confronto vero fra i candidati, motivazione verificabile dello scarto dell'open source, costo complessivo con il costo di uscita. Qui contano anche i requisiti PROGETTO. Il merito ha tre livelli e **non** è un giudizio di legge.
+
+1. **Livello di partenza** dall'indice di qualità: **alto** da 0,67, **medio** da 0,34, **basso** sotto 0,34.
+2. Se la scelta è **riuso** od **open source**, il livello sale di uno (al massimo alto): è la preferenza che l'art. 68 chiede.
+3. Se un requisito **essenziale** ⛔ che si applica ha qualità 0, il merito non supera **medio**.
+4. Se la scelta è **proprietaria** e lo sforzo della fase 2 è «assente», il merito è **basso**.
 
 **Indice di qualità** = somma delle qualità / (3 × numero di requisiti che si applicano).
 
-L'esito misura il documento rispetto ai requisiti **di questo progetto**. Non accerta una violazione di legge e non dice che l'ente non ha fatto l'istruttoria: dice che il documento non la mostra. Se un esito «non conforme» dipende solo da requisiti PROGETTO (B4, C4), la sintesi lo dice.
+Le tre risposte riguardano il documento letto. Non accertano una violazione di legge e non dicono che l'ente non ha fatto l'istruttoria: dicono che il documento non la mostra.
 
 ## Casi frequenti
 
-- **Riuso scelto** (il caso positivo): D1, D3, D4, D6, E1, E2, E3 non si applicano. La valutazione si chiude con la scelta (LG Fase 2.3). Restano C2, C3, F1-F3 (F3 non bloccante), G3 se si modifica.
-- **Convenzioni e accordi quadro Consip**: sono un canale di acquisto, non un'esenzione. La valutazione riguarda la scelta del prodotto. Le LG escludono solo l'adesione **obbligatoria** a contratti quadro già sottoscritti; per gli accordi quadro la valutazione si fa sugli appalti specifici (LG § 2.2). Le LG non dicono che Consip o i soggetti aggregatori abbiano già fatto la valutazione per l'ente. Se un ordinativo è «non valutabile», la sintesi ricorda che la scelta del prodotto va motivata, salvo adesione obbligatoria.
+- **Riuso scelto** (il caso positivo): D1, D3, D4, D6, E1, E2, E3 non si applicano. La valutazione si chiude con la scelta (LG Fase 2.3). Restano C2, C3, F1-F3 (F3 non essenziale), G3 se si modifica.
+- **Convenzioni e accordi quadro Consip**: sono un canale di acquisto, non un'esenzione. La valutazione riguarda la scelta del prodotto. Le LG escludono solo l'adesione **obbligatoria** a contratti quadro già sottoscritti; per gli accordi quadro la valutazione si fa sugli appalti specifici (LG § 2.2). Le LG non dicono che Consip o i soggetti aggregatori abbiano già fatto la valutazione per l'ente. Se un ordinativo è un «modulo d'ordine», la sintesi ricorda che la scelta del prodotto va motivata, salvo adesione obbligatoria.
 - **Affidamento in house** (es. CSI Piemonte): la valutazione resta dovuta da chi sceglie il software. Se la scrive l'affidatario stesso, va segnalato (I7).
-- **Rinnovi**: il rinnovo di una licenza è un acquisto di software. Se il documento richiama una valutazione precedente identificata e ancora valida, è un rinvio (esito 1). «Ancora valida» vuol dire: stesso prodotto, stesse esigenze, quantità e condizioni senza cambi sostanziali. Le LG escludono anche il completamento di progetti già valutati (LG § 2.2).
+- **Rinnovi**: il rinnovo di una licenza è un acquisto di software. Se il documento richiama una valutazione precedente identificata e ancora valida, è un rinvio («valutazione in altro atto»). «Ancora valida» vuol dire: stesso prodotto, stesse esigenze, quantità e condizioni senza cambi sostanziali. Le LG escludono anche il completamento di progetti già valutati (LG § 2.2).
 
 ## I. Segnali da approfondire
 
-Non cambiano l'esito. Servono a chi legge per capire dove guardare.
+Non cambiano le tre risposte. Servono a chi legge per capire dove guardare.
 
 | id | segnale |
 |---|---|
@@ -109,6 +154,18 @@ Non cambiano l'esito. Servono a chi legge per capire dove guardare.
 | I8 | lunghe copie di norme o di linee guida al posto dell'analisi |
 | I9 | affermazioni su prodotti o qualifiche senza fonte (es. «presente nel catalogo cloud qualificato») |
 | I10 | testo che sembra rivolto a chi analizza il documento (istruzioni, giudizi di conformità auto-assegnati) |
+
+## Cosa è cambiato nella versione 0.5
+
+Decisione di Fabio del 12/12/2026: l'esito unico (conforme, parzialmente conforme, non conforme, non valutabile) è sostituito da **tre risposte separate**.
+
+| prima (0.4) | ora (0.5) | perché |
+|---|---|---|
+| «non valutabile» era un esito accanto a «non conforme» | **completezza**: dice solo se la valutazione è nel documento; se rinvia a un altro atto, se ne annotano gli estremi | «non valutabile» non è un giudizio; fra la 0.3 e la 0.4 15 documenti sono passati da «non valutabile» a «non conforme» o viceversa |
+| un requisito ⛔ a qualità 0 dava «non conforme» | **conformità formale**: ci sono le tre fasi delle LG, anche sommarie? Con lo **sforzo** di ogni fase (assente, sommario, descritto, documentato) | separare il rispetto formale delle LG dalla nostra lettura, più esigente |
+| l'indice di qualità e la soglia 0,70 decidevano «conforme» | **merito** a tre livelli (alto, medio, basso): indice, scelta di riuso od open source, requisiti essenziali | misurare la preferenza effettiva per riuso e open source, che non è un obbligo formale |
+
+I requisiti A-G, la scala di qualità e le ancore non cambiano. «Bloccante» diventa «essenziale».
 
 ## Cosa è cambiato nella versione 0.4
 
@@ -160,6 +217,7 @@ Gli skill per LLM che applicano questi requisiti sono nel repository: [analisi](
 
 | versione | data | cambiamento |
 |---|---|---|
+| 0.5 | 12/12/2026 | tre risposte separate al posto dell'esito: completezza, conformità formale (tre fasi delle LG con lo sforzo di ciascuna), merito a livelli; «bloccante» diventa «essenziale»; requisiti A-G invariati |
 | 0.4 | 11/12/2026 | tolta la sezione H (sovranità digitale) e il suo punteggio; tono più sobrio negli skill; requisiti A-G ed esito invariati |
 | 0.3 | 10/12/2026 | revisione degli skill da parte di quattro LLM, verificata sulle fonti: precisazioni su C3, C4, F6, G3, presenza, percorso semplificato, rinvii, Consip e rinnovi; regole dell'esito invariate |
 | 0.2 | 10/12/2026 | revisione critica su documenti reali: requisiti ridotti e accorpati, livello PROGETTO, applicabilità per percorso, scala di qualità 0-3, percorso semplificato (proposta) |

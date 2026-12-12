@@ -47,7 +47,13 @@ def versione_skill():
     return ""
 
 
-BLOCCANTI = {"A3", "B4", "C2", "C4", "D1", "E1", "E3", "F3"}
+ESSENZIALI = {"A3", "B4", "C2", "C4", "D1", "E1", "E3", "F3"}  # ⛔ in requisiti.md
+# fase → (requisiti della fase, requisiti chiave che devono avere qualità ≥ 1 se si applicano)
+FASI = {"esigenze": (("B1", "B4", "B5"), ("B1",)),
+        "riuso_open_source": (("C2", "C3", "C4", "D1", "D3", "D4", "D6"), ("C2", "D1")),
+        "scelta": (("A3", "E1", "E2", "E3", "F1", "F2", "F3", "F6", "G1"), ("A3", "E1"))}
+VECCHIO_MOTIVO = {"rinvio_a_documento_non_fornito": "valutazione_in_altro_atto", "modulo_d_ordine": "modulo_d_ordine",
+                  "documento_parziale": "documento_parziale", "non_pertinente_o_illeggibile": "non_pertinente_o_illeggibile"}
 
 
 def normalizza(t):
@@ -79,7 +85,7 @@ def in_testo(pezzo, norm):
 
 def controlla(ris, testo):
     """Controlli deterministici dopo il modello: citazioni presenti nel testo, coerenza presenza/qualità,
-    esito ricalcolato con le regole di requisiti.md. Restituisce (calcolato, problemi)."""
+    tre risposte ricalcolate con le regole di requisiti.md. Restituisce (calcolato, problemi)."""
     problemi = []
     norm = normalizza(testo)
     visti = set()
@@ -102,24 +108,50 @@ def controlla(ris, testo):
     mancano = sorted(set(schema_ids()) - visti)
     if mancano:
         problemi.append("requisiti mancanti: " + ", ".join(mancano))
-    appl = [r for r in ris["requisiti"] if r["applicabile"] and r["qualita"] is not None]
-    bloc = sorted(r["id"] for r in appl if r["id"] in BLOCCANTI and r["qualita"] == 0
-                  and (r["id"] != "F3" or ris["categoria_scelta"] == "proprietario"))
-    indice = round(sum(r["qualita"] for r in appl) / (3 * len(appl)), 2) if appl else None
-    bloc_ok = all(r["qualita"] >= 2 for r in appl if r["id"] in BLOCCANTI
-                  and (r["id"] != "F3" or ris["categoria_scelta"] == "proprietario"))
-    if ris.get("motivo_non_valutabile"):
-        esito = "non_valutabile"
-    elif bloc:
-        esito = "non_conforme"
-    elif bloc_ok and indice is not None and indice >= 0.70:
-        esito = "conforme"
-    else:
-        esito = "parzialmente_conforme"
-    for campo, val in (("esito", esito), ("indice_qualita", indice), ("bloccanti_mancanti", bloc)):
-        if ris.get(campo) != val:
+    calc = calcola(ris)
+    for campo, val in calc.items():
+        if campo in ris and ris.get(campo) != val:
             problemi.append(f"{campo}: il modello dice {ris.get(campo)!r}, le regole danno {val!r}")
-    return {"esito": esito, "indice_qualita": indice, "bloccanti_mancanti": bloc}, problemi
+    return calc, problemi
+
+
+def calcola(ris):
+    """Le tre risposte di requisiti.md («Tre risposte per ogni documento»), con regole fisse:
+    completezza (dal modello), conformità formale (tre fasi delle LG, con lo sforzo), merito a livelli."""
+    q = {r["id"]: r["qualita"] for r in ris["requisiti"] if r["applicabile"] and r["qualita"] is not None}
+    scelta = ris.get("categoria_scelta")
+    completezza = ris.get("completezza") or VECCHIO_MOTIVO.get(ris.get("motivo_non_valutabile"), "valutazione_nel_documento")
+    ess = sorted(i for i, v in q.items() if i in ESSENZIALI and v == 0 and (i != "F3" or scelta == "proprietario"))
+    indice = round(sum(q.values()) / (3 * len(q)), 2) if q else None
+    fasi = {}
+    for nome, (membri, chiave) in FASI.items():
+        chiavi = [i for i in chiave if i in q]
+        presente = all(q[i] >= 1 for i in chiavi) if chiavi else None
+        vals = [q[i] for i in membri if i in q]
+        if presente is None:
+            sforzo = "non_applicabile"
+        elif not presente:
+            sforzo = "assente"
+        else:
+            m = sum(vals) / len(vals)
+            sforzo = "documentato" if m >= 2.5 else "descritto" if m >= 1.5 else "sommario"
+        fasi[nome] = {"presente": presente, "sforzo": sforzo}
+    mancanti = [n for n, f in fasi.items() if f["presente"] is False]
+    if completezza != "valutazione_nel_documento":
+        formale = merito = "non_determinabile"
+    else:
+        formale = "non_conforme" if mancanti else "conforme"
+        livelli = ["basso", "medio", "alto"]
+        lv = 0 if indice is None else 2 if indice >= 0.67 else 1 if indice >= 0.34 else 0
+        if scelta in ("riuso", "open_source"):
+            lv = min(lv + 1, 2)
+        if ess:
+            lv = min(lv, 1)
+        if scelta == "proprietario" and fasi["riuso_open_source"]["sforzo"] == "assente":
+            lv = 0
+        merito = livelli[lv]
+    return {"completezza": completezza, "essenziali_mancanti": ess, "indice_qualita": indice, "fasi": fasi,
+            "fasi_mancanti": mancanti, "conformita_formale": formale, "merito": merito}
 
 
 def schema_ids():
@@ -195,7 +227,9 @@ def esegui(a):
                         "analizzato_il": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
                         "testo_tagliato": tagliato, "costo_usd": costo}
         ris["_calcolato"], ris["_controlli"] = controlla(ris, testo)
-        print("  esito:", ris["_calcolato"]["esito"], "· controlli:", len(ris["_controlli"]), flush=True)
+        c = ris["_calcolato"]
+        print("  completezza:", c["completezza"], "· formale:", c["conformita_formale"], "· merito:", c["merito"],
+              "· controlli:", len(ris["_controlli"]), flush=True)
         f.write_text(json.dumps(ris, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         fatti += 1
     print("analizzati:", fatti)
@@ -230,7 +264,8 @@ def esporta(_a=None):
            "skill_versione": versione_skill(), "impronta_skill": imp, "licenza": "CC BY-SA 4.0",
            "schede": schede}
     (REPO / "docs/_data/analisi.json").write_text(json.dumps(out, ensure_ascii=False) + "\n", encoding="utf-8")
-    esiti = {sc["_meta"]["sha256"]: {"esito": sc["_calcolato"]["esito"], "indice": sc["_calcolato"]["indice_qualita"]} for sc in schede}
+    esiti = {sc["_meta"]["sha256"]: {k: sc["_calcolato"][k] for k in ("completezza", "conformita_formale", "merito")}
+             | {"indice": sc["_calcolato"]["indice_qualita"]} for sc in schede}
     (REPO / "docs/_data/esiti.json").write_text(json.dumps(esiti, ensure_ascii=False) + "\n", encoding="utf-8")
     (REPO / "dati/export/analisi.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("esportate", len(schede), "schede")

@@ -1,15 +1,17 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://valutazionecomparativa.it/skill/analisi/schema-0.3.json",
-  "title": "Analisi di una valutazione comparativa (art. 68 CAD) - requisiti 0.3",
+  "$id": "https://valutazionecomparativa.it/skill/analisi/schema-0.5.json",
+  "title": "Analisi di una valutazione comparativa (art. 68 CAD) - requisiti 0.5",
   "type": "object",
   "additionalProperties": false,
-  "required": ["versione_requisiti", "tipo_documento", "categoria_scelta", "percorso", "requisiti", "bloccanti_mancanti", "indice_qualita", "esito", "motivo_non_valutabile", "segnali", "confidenza", "revisione_umana_consigliata", "motivi_revisione", "sintesi", "miglioramenti"],
+  "required": ["versione_requisiti", "tipo_documento", "categoria_scelta", "percorso", "completezza", "atto_richiamato", "requisiti", "essenziali_mancanti", "indice_qualita", "fasi", "fasi_mancanti", "conformita_formale", "merito", "segnali", "confidenza", "revisione_umana_consigliata", "motivi_revisione", "sintesi", "miglioramenti"],
   "properties": {
-    "versione_requisiti": {"type": "string", "enum": ["0.4", "0.3", "0.2"]},
+    "versione_requisiti": {"type": "string", "enum": ["0.5"]},
     "tipo_documento": {"type": "string", "enum": ["valutazione_autonoma", "determina_con_valutazione", "determina_senza_valutazione", "determina_con_rinvio", "ordinativo_convenzione", "affidamento_in_house", "atto_successivo", "relazione_parziale", "altro"]},
     "categoria_scelta": {"type": "string", "enum": ["riuso", "open_source", "proprietario", "sviluppo_ex_novo", "misto", "non_indicata"]},
     "percorso": {"type": "string", "enum": ["completo", "semplificato"]},
+    "completezza": {"type": "string", "enum": ["valutazione_nel_documento", "valutazione_in_altro_atto", "modulo_d_ordine", "documento_parziale", "non_pertinente_o_illeggibile"]},
+    "atto_richiamato": {"type": ["string", "null"]},
     "requisiti": {
       "type": "array",
       "items": {
@@ -26,10 +28,21 @@
         }
       }
     },
-    "bloccanti_mancanti": {"type": "array", "items": {"type": "string", "enum": ["A3", "B4", "C2", "C4", "D1", "E1", "E3", "F3"]}},
+    "essenziali_mancanti": {"type": "array", "items": {"type": "string", "enum": ["A3", "B4", "C2", "C4", "D1", "E1", "E3", "F3"]}},
     "indice_qualita": {"type": ["number", "null"]},
-    "esito": {"type": "string", "enum": ["conforme", "parzialmente_conforme", "non_conforme", "non_valutabile"]},
-    "motivo_non_valutabile": {"enum": ["rinvio_a_documento_non_fornito", "modulo_d_ordine", "documento_parziale", "non_pertinente_o_illeggibile", null]},
+    "fasi": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["esigenze", "riuso_open_source", "scelta"],
+      "properties": {
+        "esigenze": {"type": "object", "additionalProperties": false, "required": ["presente", "sforzo"], "properties": {"presente": {"type": ["boolean", "null"]}, "sforzo": {"type": "string", "enum": ["assente", "sommario", "descritto", "documentato", "non_applicabile"]}}},
+        "riuso_open_source": {"type": "object", "additionalProperties": false, "required": ["presente", "sforzo"], "properties": {"presente": {"type": ["boolean", "null"]}, "sforzo": {"type": "string", "enum": ["assente", "sommario", "descritto", "documentato", "non_applicabile"]}}},
+        "scelta": {"type": "object", "additionalProperties": false, "required": ["presente", "sforzo"], "properties": {"presente": {"type": ["boolean", "null"]}, "sforzo": {"type": "string", "enum": ["assente", "sommario", "descritto", "documentato", "non_applicabile"]}}}
+      }
+    },
+    "fasi_mancanti": {"type": "array", "items": {"type": "string", "enum": ["esigenze", "riuso_open_source", "scelta"]}},
+    "conformita_formale": {"type": "string", "enum": ["conforme", "non_conforme", "non_determinabile"]},
+    "merito": {"type": "string", "enum": ["alto", "medio", "basso", "non_determinabile"]},
     "segnali": {"type": "array", "items": {"type": "string", "enum": ["I1", "I2", "I3", "I4", "I5", "I6", "I7", "I8", "I9", "I10"]}},
     "confidenza": {"type": "string", "enum": ["alta", "media", "bassa"]},
     "revisione_umana_consigliata": {"type": "boolean"},

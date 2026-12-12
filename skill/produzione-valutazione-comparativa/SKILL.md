@@ -5,7 +5,7 @@ description: Aiuta un ufficio di una pubblica amministrazione italiana a scriver
 
 # Produzione di una valutazione comparativa (art. 68 CAD)
 
-**Versione:** 0.4 (11/12/2026)
+**Versione:** 0.5 (12/12/2026)
 
 Progetto Valutazione Comparativa · https://valutazionecomparativa.it · requisiti: `requisiti.md` in questa cartella (gli id A1…G5 rimandano lì).
 
@@ -32,7 +32,7 @@ Chiedi oggetto, importo complessivo sulla durata e se è un rinnovo di software 
 
 ## Struttura
 
-Usa solo le sezioni che si applicano (colonna «si applica se» di `requisiti.md`); una sezione che non aggiunge fatti si omette. Se si sceglie il riuso, il documento si chiude dopo la sezione 2 e la sezione 6.
+Usa solo le sezioni che si applicano (colonna «si applica se» di `requisiti.md`); una sezione che non aggiunge fatti si omette. Le sezioni seguono le tre fasi delle Linee guida (`requisiti.md`, «Tre risposte»): esigenze (1), riuso e open source (2-3), scelta motivata (4-5). Ogni fase deve esserci; più è documentata, più alto è il merito. Se si sceglie il riuso, il documento si chiude dopo la sezione 2 e la sezione 6.
 
 ```
 VALUTAZIONE COMPARATIVA DELLE SOLUZIONI SOFTWARE (art. 68 d.lgs. 82/2005; Linee guida AgID, det. 115/2019)
@@ -58,7 +58,7 @@ Esempio di sezione 2 nel percorso semplificato:
 
 ## Controllo finale
 
-1. Se disponibile, applica lo skill `analisi-valutazione-comparativa` alla bozza, come farebbe un revisore esterno. Il suo esito non certifica la legittimità dell'atto.
+1. Se disponibile, applica lo skill `analisi-valutazione-comparativa` alla bozza, come farebbe un revisore esterno. Le sue tre risposte (completezza, conformità formale, merito) non certificano la legittimità dell'atto.
 2. Elenca i segnaposto `[DA COMPLETARE]` ancora aperti.
-3. Se un requisito ⛔ ha qualità 0, scrivi in testa alla bozza: **«Bozza non pronta: manca [id e cosa]»**.
+3. Se manca una delle tre fasi o un requisito ⛔ essenziale ha qualità 0, scrivi in testa alla bozza: **«Bozza non pronta: manca [fase o id, e cosa]»**.
 4. Ricorda all'ufficio che il documento è suo: deve rileggerlo, verificare ogni dato e firmarlo.
