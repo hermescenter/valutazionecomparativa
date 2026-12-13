@@ -5,7 +5,7 @@ Vale per qualunque agente (Claude Code, Codex, Cursor, Copilot, Gemini…) e per
 ## 1. Prima di iniziare
 
 1. Leggi `STATE.md` (punto di ripresa) e `DECISIONI.md` (decisioni prese e aperte).
-2. Guarda le [issue aperte](https://github.com/hermescenter/valutazionecomparativa/issues): ogni lavoro è legato a un'issue (`#n` nei commit).
+2. Guarda le [issue aperte](https://github.com/hermescenter/valutazionecomparativa/issues). **Un ticket per ogni lavoro** (regola di Fabio del 13/12/2026, D-34): ogni funzionalità da fare, base dati da creare o analisi ha un ticket GitHub **aperto prima di iniziare** e **ben documentato** (che cosa, perché, piano a caselle, quando è fatto). Lo si **tiene aggiornato** mentre si lavora (caselle spuntate, commenti con commit e numeri) e lo si **chiude** alla fine con l'esito. Se più avanti lo stesso tema riprende, si apre un **ticket nuovo** che rimanda al vecchio («Seguito di #n»), senza riaprire quello chiuso.
 3. Un altro agente può lavorare in parallelo: `git pull --rebase` prima di ogni push e committa **solo i file che hai toccato** (niente `git add -A`).
 
 ## 2. Repository e sito sempre allineati
@@ -42,6 +42,6 @@ Ogni modifica di comportamento, di stato o di decisione aggiorna, **nello stesso
 
 ## 6. Commit
 
-- Messaggi **in italiano**, piccoli e frequenti, con il riferimento all'issue (`#n`) quando c'è.
+- Messaggi **in italiano**, piccoli e frequenti, con il riferimento al ticket (`#n`): ogni commit ha il suo ticket (§ 1).
 - Un commit contiene il codice **e** la documentazione allineata (§ 2).
 - I file temporanei vanno in `lavoro/` (ignorata da git), mai in `/tmp`.

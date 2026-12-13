@@ -33,6 +33,7 @@
   - Manca: scelte A-13 e A-14, revisione legale (#20), testo allineato al decreto in GU, caselle PEC reali e via libera di Fabio.
 
 ## Da fare (prossimi passi)
+- **Regola dei ticket (13/12/2026, D-34, #51):** ogni lavoro ha un ticket aperto, aggiornato e chiuso. Aperti: #47 (100 nuovi documenti, in corso), #48 (atti richiamati), #49 (merito, domanda per Fabio), #50 (pipeline aperta agli agenti, proposta), #30-#37 (interfacce). Chiusi a posteriori: #38-#46.
 - **Interfacce web per gli skill** (priorità bassa, 13/12/2026): epica #30, interfacce #31 (analisi) e #32 (produzione), prove comuni #33, scenari #34 (dentro lo skill), #35 (esperimento Gemini Nano), #36 (ponte OpenRouter), #37 (LLM lato server). Niente applicazione da installare.
 - **Revisione umana** delle 52 schede del cruscotto, a partire da quelle «da rivedere»: le correzioni vanno in `dati/revisioni-umane.csv`, poi `python3 strumenti/analisi_llm.py --esporta`. Dopo un cambio di requisiti o skill: `python3 strumenti/analisi_llm.py` rifà solo le schede superate.
 - Decisioni aperte per Fabio: A-10 (percorso semplificato), A-11 (PROGETTO e D3 non bloccante), A-12 (pubblicare subito le schede LLM), A-13 (dettagli della selezione dei CIG: elenco dei gestionali, PaaS, soglia), A-14 (informazioni e allegato nelle richieste di ACO).
