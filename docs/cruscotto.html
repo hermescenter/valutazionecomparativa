@@ -41,7 +41,7 @@ description: "Cruscotto pubblico: per ogni documento di valutazione comparativa 
   <label class="vc-check"><input type="checkbox" id="f-rivedere"> solo da rivedere</label>
 </form>
 
-<div class="vc-legenda-q" aria-hidden="true"><span class="q q3">3</span> completo e verificabile <span class="q q2">2</span> specifico ma incompleto <span class="q q1">1</span> solo dichiarato <span class="q q0">0</span> assente o di rito <span class="q qna">–</span> non si applica <span class="vc-bl">⛔</span> essenziale · fasi: <span class="vc-fase s-documentato">✓</span> documentato <span class="vc-fase s-descritto">D</span> descritto <span class="vc-fase s-sommario">S</span> sommario <span class="vc-fase s-assente">0</span> assente</div>
+<div class="vc-legenda-q" aria-hidden="true"><span class="q q3">3</span> completo e verificabile <span class="q q2">2</span> specifico ma incompleto <span class="q q1">1</span> solo dichiarato <span class="q q0">0</span> assente o di rito <span class="q qna">–</span> non si applica <span class="vc-bl">⛔</span> essenziale · fasi: <span class="vc-sf s-documentato">✓</span> documentato <span class="vc-sf s-descritto">D</span> descritto <span class="vc-sf s-sommario">S</span> sommario <span class="vc-sf s-assente">0</span> assente</div>
 
 <div class="vc-matrice-box" tabindex="0" role="region" aria-label="Tabella dei documenti e dei requisiti, scorrevole">
 <table class="vc-matrice" id="vc-matrice">
@@ -97,11 +97,11 @@ description: "Cruscotto pubblico: per ogni documento di valutazione comparativa 
 </tbody></table>
 <p>Per ogni fase si misura anche lo <strong>sforzo</strong>: la media delle qualità dei requisiti della fase che si applicano.</p>
 <table class="vc-req"><thead><tr><th scope="col">sforzo</th><th scope="col">media delle qualità</th></tr></thead><tbody>
-<tr><td><span class="vc-fase s-assente">0</span> assente</td><td>sotto 0,5, oppure la fase manca</td></tr>
-<tr><td><span class="vc-fase s-sommario">S</span> sommario</td><td>da 0,5 a meno di 1,5 (se la fase c'è, lo sforzo è almeno sommario)</td></tr>
-<tr><td><span class="vc-fase s-descritto">D</span> descritto</td><td>da 1,5 a meno di 2,5</td></tr>
-<tr><td><span class="vc-fase s-documentato">✓</span> documentato</td><td>da 2,5</td></tr>
-<tr><td><span class="vc-fase s-non_applicabile">–</span> non si applica</td><td>nessun requisito chiave della fase si applica</td></tr>
+<tr><td><span class="vc-sf s-assente">0</span> assente</td><td>sotto 0,5, oppure la fase manca</td></tr>
+<tr><td><span class="vc-sf s-sommario">S</span> sommario</td><td>da 0,5 a meno di 1,5 (se la fase c'è, lo sforzo è almeno sommario)</td></tr>
+<tr><td><span class="vc-sf s-descritto">D</span> descritto</td><td>da 1,5 a meno di 2,5</td></tr>
+<tr><td><span class="vc-sf s-documentato">✓</span> documentato</td><td>da 2,5</td></tr>
+<tr><td><span class="vc-sf s-non_applicabile">–</span> non si applica</td><td>nessun requisito chiave della fase si applica</td></tr>
 </tbody></table>
 <p>La conformità formale usa solo requisiti di legge (B1, C2, D1, A3, E1).</p>
 

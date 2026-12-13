@@ -158,7 +158,7 @@
     var nd = s.formale === "non_determinabile";
     return '<span class="vc-fasi' + (nd ? " vc-muto" : "") + '">' + Object.keys(FASI).map(function (k) {
       var x = f[k] || {sforzo: "non_applicabile"};
-      return '<span class="vc-fase s-' + x.sforzo + '"' + tip((nd ? "Non giudicata: la valutazione non è nel documento (" + (COMPLETEZZA[s.completezza] || "") + "). Valori solo indicativi.\n" : "") + spiegaFase(s, k)) + ">" + SIGLA[x.sforzo] + "</span>";
+      return '<span class="vc-sf s-' + x.sforzo + '"' + tip((nd ? "Non giudicata: la valutazione non è nel documento (" + (COMPLETEZZA[s.completezza] || "") + "). Valori solo indicativi.\n" : "") + spiegaFase(s, k)) + ">" + SIGLA[x.sforzo] + "</span>";
     }).join("") + "</span>";
   }
 
@@ -200,7 +200,7 @@
         var f = (c.fasi || {})[k] || {presente: null, sforzo: "non_applicabile"};
         var md = ((c.spiegazione || {}).medie_fasi || {})[k];
         return '<tr><th scope="row">' + FASI[k] + "<br><small>" + MEMBRI[k].join(", ") + "</small></th><td>" + (f.presente == null ? "non si applica" : f.presente ? "sì" : "no") +
-          '</td><td><span class="vc-fase s-' + f.sforzo + '">' + SIGLA[f.sforzo] + "</span> " + SFORZO[f.sforzo] + (md != null ? "<br><small>media delle qualità " + num(md) + "</small>" : "") + "</td></tr>";
+          '</td><td><span class="vc-sf s-' + f.sforzo + '">' + SIGLA[f.sforzo] + "</span> " + SFORZO[f.sforzo] + (md != null ? "<br><small>media delle qualità " + num(md) + "</small>" : "") + "</td></tr>";
       }).join("") + "</tbody></table>";
     x += "<p class=small>Tipo: " + h(TIPO[s.tipo_documento] || s.tipo_documento) + " · scelta: " + h(SCELTA[s.categoria_scelta]) + " · percorso " + h(s.percorso) +
       " · data " + h(d.data_documento || "–") + ' · <a href="' + h(d.url) + '">documento originale</a> · sha256 <code>' + corto(m.sha256) + "</code><br>" +

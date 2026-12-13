@@ -96,8 +96,8 @@ td.q,span.q{text-align:center;font-weight:700}
 td.q.umano{outline:2px solid var(--vc);outline-offset:-2px}
 .vc-esito{display:inline-block;border-radius:4px;padding:.1rem .45rem;font-size:.8rem;font-weight:700;white-space:nowrap}
 .vc-esito.f-conforme,.vc-esito.m-alto{background:#d1f0e2;color:#00513a}.vc-esito.m-medio{background:#fdecc8;color:#6b3f00}.vc-esito.f-non_conforme,.vc-esito.m-basso{background:#f9d5db;color:#7a1023}.vc-esito.f-non_determinabile,.vc-esito.m-non_determinabile{background:#e9ecef;color:#33475b}
-.vc-fasi{display:inline-flex;gap:2px}.vc-fase{display:inline-block;min-width:1.4rem;text-align:center;border-radius:3px;font-weight:700;font-size:.8rem}
-.vc-fase.s-documentato{background:#c8ecd9;color:#00402c}.vc-fase.s-descritto{background:#e5f5ec;color:#00513a}.vc-fase.s-sommario{background:#fdecc8;color:#6b3f00}.vc-fase.s-assente{background:#f9d5db;color:#7a1023}.vc-fase.s-non_applicabile{background:#f2f4f6;color:#5c6f82;font-weight:400}
+.vc-fasi{display:inline-flex;gap:2px}.vc-sf{display:inline-block;min-width:1.4rem;text-align:center;border-radius:3px;font-weight:700;font-size:.8rem}
+.vc-sf.s-documentato{background:#c8ecd9;color:#00402c}.vc-sf.s-descritto{background:#e5f5ec;color:#00513a}.vc-sf.s-sommario{background:#fdecc8;color:#6b3f00}.vc-sf.s-assente{background:#f9d5db;color:#7a1023}.vc-sf.s-non_applicabile{background:#f2f4f6;color:#5c6f82;font-weight:400}
 .vc-tre{display:flex;flex-wrap:wrap;gap:.75rem 2rem;margin:1rem 0}.vc-tre dt{font-size:.85rem;color:#33475b}.vc-tre dd{margin:0}
 .vc-testo table.vc-tabfasi{margin-bottom:1rem}.vc-tabfasi caption{caption-side:top;font-size:.85rem;color:#33475b}
 .vc-rev{font-size:.75rem;border-radius:3px;padding:.05rem .35rem}.vc-rev.ok{background:#d1f0e2;color:#00513a}.vc-rev.da{background:#fdecc8;color:#6b3f00}.vc-rev.llm{background:#e9ecef;color:#33475b}
@@ -109,4 +109,4 @@ td.q.umano{outline:2px solid var(--vc);outline-offset:-2px}
 /* spiegazioni al passaggio del mouse, con il focus o con un tocco (cruscotto.js) */
 [data-tip]{cursor:help}.vc-th{border-bottom:1px dotted currentColor}.vc-th:focus-visible,.vc-tile:focus-visible{outline:2px solid var(--vc);outline-offset:2px}
 .vc-tip{position:absolute;z-index:1000;max-width:min(26rem,calc(100vw - 16px));background:#17324d;color:#fff;padding:.55rem .75rem;border-radius:6px;font-size:.85rem;line-height:1.4;white-space:pre-line;box-shadow:0 4px 14px rgba(0,0,0,.25);pointer-events:none}
-.vc-muto .vc-fase{background:#f2f4f6;color:#5c6f82;font-weight:400}
+.vc-muto .vc-sf{background:#f2f4f6;color:#5c6f82;font-weight:400}
