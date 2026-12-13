@@ -2,7 +2,7 @@
  "data": "2026-12-13",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "0723ddf065fc8280"
+  "vc": "6527b14d9721ad25"
  },
  "voci": [
   {
@@ -15,8 +15,8 @@
     "en": "Dashboard: full methodology published, with explanations for every column and value"
    },
    "sintesi": {
-    "it": "Il cruscotto ha ora una sezione Metodologia che descrive raccolta, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione che compare con il mouse, il tasto Tab o un tocco; per merito, fasi e indice mostra il calcolo del singolo documento, così ogni numero è verificabile.",
-    "en": "The dashboard now has a Methodology section describing collection, requirements and scale, the three answers with their phases, effort and merit, model, checks, human review, limitations and data. Every column heading and every value has an explanation that appears on mouse hover, Tab key or tap; for merit, phases and index it shows the calculation for the individual document, so every number can be checked."
+    "it": "Il cruscotto ha ora una sezione Metodologia che descrive raccolta dei documenti, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione che compare con il mouse, il tasto Tab o un tocco; per merito, fasi e indice mostra il calcolo fatto sul singolo documento, così ogni punteggio è verificabile.",
+    "en": "The dashboard now has a Methodology section describing document collection, requirements and scale, the three answers with their phases, effort and merit, model, checks, review, limitations and data. Every column heading and every value has an explanation shown on mouse hover, Tab key or tap; for merit, phases and index it shows the calculation for the individual document, so every score can be verified."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@5ef159f2d3",
@@ -34,17 +34,18 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Base dati: 153 nuovi documenti candidati dalla ricerca web e arricchimento riprendibile",
-    "en": "Database: 153 new candidate documents from web search and resumable enrichment"
+    "it": "Base dati: 153 nuove fonti dalla ricerca web, scaricate e analizzate",
+    "en": "Database: 153 new sources from web search, downloaded and analysed"
    },
    "sintesi": {
-    "it": "Una ricerca sul web divisa per aree (Nord, Centro, Sud, Isole, enti centrali e regioni, università e sanità, prodotti) ha individuato 153 nuovi punti di partenza, esclusi i 123 indirizzi già noti. Una nuova procedura li importa, scarica, classifica, analizza con i criteri attuali e pubblica, riprendendo da dove si era fermata; i risultati arriveranno man mano che l'elaborazione procede.",
-    "en": "A web search split by area (North, Centre, South, Islands, central bodies and regions, universities and healthcare, products) found 153 new starting points, excluding the 123 addresses already known. A new procedure imports, downloads, classifies, analyses them with the current criteria and publishes them, resuming from where it stopped; results will appear as processing proceeds."
+    "it": "Ricerche web condotte con agenti software su Nord, Centro, Sud, Isole, enti centrali e regioni, università e sanità e prodotti hanno individuato 153 nuovi punti di partenza, esclusi i 123 indirizzi già noti. Una nuova procedura di arricchimento, che riprende da dove si è fermata, li ha importati, scaricati, classificati e analizzati con i criteri attuali; i numeri del risultato sono riportati nel ticket #47.",
+    "en": "Web searches carried out with software agents covering the North, Centre, South, Islands, central bodies and regions, universities and healthcare, and products identified 153 new starting points, excluding the 123 addresses already known. A new resumable enrichment procedure imported, downloaded, classified and analysed them with the current criteria; the resulting figures are reported in ticket #47."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@f3b99aebd5"
+    "hermescenter/valutazionecomparativa@f3b99aebd5",
+    "hermescenter/valutazionecomparativa@979b23dfec"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/valutazionecomparativa#47"
    ],
@@ -55,15 +56,41 @@
   {
    "id": "2026-12-13-vc-3",
    "contesto": "vc",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Un ticket pubblico per ogni lavoro, aggiornato e chiuso con l'esito",
+    "en": "One public ticket for every piece of work, kept updated and closed with the outcome"
+   },
+   "sintesi": {
+    "it": "Con la decisione D-34 ogni lavoro del progetto ha un ticket GitHub aperto prima di iniziare, documentato, aggiornato e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato a posteriori nei ticket #38-#46, quello in corso nei ticket #47-#50.",
+    "en": "With decision D-34, every piece of project work has a GitHub ticket opened before starting, documented, kept updated and closed with the outcome; follow-ups go into a new ticket linked to the previous one. Work already done has been documented retrospectively in tickets #38-#46, ongoing work in tickets #47-#50."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@401119d94f"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#38",
+    "hermescenter/valutazionecomparativa#46",
+    "hermescenter/valutazionecomparativa#47",
+    "hermescenter/valutazionecomparativa#50",
+    "hermescenter/valutazionecomparativa#51"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-13-vc-4",
+   "contesto": "vc",
    "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "Roadmap: interfacce web per gli skill di analisi e produzione, a bassa priorità",
+    "it": "Roadmap: interfacce web per gli skill di analisi e produzione, a priorità bassa",
     "en": "Roadmap: web interfaces for the analysis and production skills, low priority"
    },
    "sintesi": {
-    "it": "La roadmap include ora un'epica (#30) con le interfacce web per l'analisi (#31) e la produzione (#32) delle valutazioni comparative, le prove comuni (#33) e gli scenari su dove far girare il modello (#34-#37), con Gemini Nano come esperimento.",
-    "en": "The roadmap now includes an epic (#30) with web interfaces for the analysis (#31) and production (#32) of comparative assessments, shared tests (#33) and scenarios on where to run the model (#34-#37), with Gemini Nano as an experiment."
+    "it": "La roadmap include ora, a priorità bassa, interfacce web per usare gli skill di analisi e di produzione delle valutazioni comparative, con prove comuni e diversi scenari su dove far girare il modello, tra cui Gemini Nano come esperimento.",
+    "en": "The roadmap now includes, at low priority, web interfaces for using the skills that analyse and produce comparative assessments, with shared tests and several scenarios for where the model runs, including Gemini Nano as an experiment."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@40c5ab1120"
@@ -80,42 +107,16 @@
    "link": [
     "https://valutazionecomparativa.it/roadmap.html"
    ]
-  },
-  {
-   "id": "2026-12-13-vc-4",
-   "contesto": "vc",
-   "tipo": "metodo",
-   "rilevante": false,
-   "titolo": {
-    "it": "Regola di lavoro: un ticket pubblico per ogni attività, aggiornato e chiuso con l'esito",
-    "en": "Working rule: one public ticket for every task, kept updated and closed with the outcome"
-   },
-   "sintesi": {
-    "it": "Per decisione di Fabio (D-34), ogni lavoro ha un ticket GitHub aperto prima di iniziare, documentato, aggiornato e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato a posteriori (#38-#46) e quello in corso in #47-#50.",
-    "en": "By Fabio's decision (D-34), every task has a GitHub ticket opened before starting, documented, kept updated and closed with the outcome; follow-ups go into a new ticket linked to the previous one. Work already done has been documented retrospectively (#38-#46) and ongoing work in #47-#50."
-   },
-   "commit": [
-    "hermescenter/valutazionecomparativa@401119d94f"
-   ],
-   "n_commit": 1,
-   "issue": [
-    "hermescenter/valutazionecomparativa#38",
-    "hermescenter/valutazionecomparativa#46",
-    "hermescenter/valutazionecomparativa#47",
-    "hermescenter/valutazionecomparativa#50",
-    "hermescenter/valutazionecomparativa#51"
-   ],
-   "link": []
   }
  ],
  "kpi": {
-  "valutazioni": 36,
-  "candidati": 78,
-  "schede": 114,
+  "valutazioni": 75,
+  "candidati": 134,
+  "schede": 209,
   "delta": {
-   "valutazioni": 0,
-   "candidati": 0,
-   "schede": 0
+   "valutazioni": 39,
+   "candidati": 56,
+   "schede": 95
   }
  }
 }
