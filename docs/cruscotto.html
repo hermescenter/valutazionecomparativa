@@ -24,6 +24,8 @@ description: "Cruscotto pubblico: per ogni documento di valutazione comparativa 
 <p>Gli obblighi di legge e i requisiti chiesti dal progetto sono indicati separatamente.</p>
 </div>
 
+<p class="small">Come leggere i dati: <a href="#metodologia">metodologia completa</a> in fondo alla pagina. Passa il mouse, tocca o raggiungi con il tasto Tab i titoli delle colonne e i valori: compare la spiegazione.</p>
+
 {% assign a = site.data.analisi %}
 {% if a and a.schede.size > 0 %}
 <p class="small text-muted">Aggiornato: {{ a.aggiornato | slice: 0, 10 }} · requisiti e skill {{ a.skill_versione }} · dati CC BY-SA 4.0: <a href="{{ site.repo }}/blob/main/dati/export/analisi.json">analisi.json</a> · metodo: <a href="{{ site.repo }}/tree/main/skill/analisi-valutazione-comparativa">skill di analisi</a> (<a href="{{ '/skill.html' | relative_url }}">come usare gli skill</a>) e <a href="{{ site.repo }}/blob/main/strumenti/analisi_llm.py">script</a></p>
@@ -57,24 +59,92 @@ description: "Cruscotto pubblico: per ogni documento di valutazione comparativa 
 <p>Le prime analisi compariranno qui a breve.</p>
 {% endif %}
 
-<h2>Come funziona</h2>
-<ol>
-<li>Il <a href="{{ '/crawler.html' | relative_url }}">crawler</a> scarica il documento dal sito dell'ente ed estrae il testo.</li>
-<li>Lo <a href="{{ site.repo }}/blob/main/skill/analisi-valutazione-comparativa/SKILL.md">skill di analisi</a> guida il modello. Il modello lavora senza accesso a internet né ad altri strumenti, e la sua risposta deve seguire uno <a href="{{ site.repo }}/blob/main/skill/analisi-valutazione-comparativa/schema.json">schema fisso</a>.</li>
-<li>Un programma rifà i controlli che non vanno lasciati al modello:
-  <ul>
-  <li>verifica che ogni citazione sia alla lettera nel testo;</li>
-  <li>verifica che presenza e qualità siano coerenti;</li>
-  <li>ricalcola fasi, sforzo, conformità formale e merito con le regole pubbliche dei requisiti.</li>
-  </ul>
-  Le discrepanze compaiono nella scheda come «controlli automatici».</li>
-<li>Una persona rivede le schede, a partire da quelle segnalate come «da rivedere». Le correzioni stanno in <a href="{{ site.repo }}/blob/main/dati/revisioni-umane.csv">revisioni-umane.csv</a> e prevalgono sul giudizio del modello.</li>
-<li>Le segnalazioni arrivano come <a href="{{ site.repo }}/issues?q=label%3Asegnalazione">ticket pubblici</a> oppure nel <a href="{{ site.telegram }}">gruppo Telegram</a>.</li>
-</ol>
-<p><strong>Regole in breve</strong> (complete nei <a href="{{ '/requisiti.html#tre-risposte-per-ogni-documento' | relative_url }}">requisiti</a>):</p>
+<h2 id="metodologia">Metodologia</h2>
+
+<p>Versione dei requisiti e degli skill: {{ site.data.analisi.skill_versione }}. Le regole complete sono nei <a href="{{ '/requisiti.html' | relative_url }}">requisiti</a>; le decisioni che le hanno cambiate sono in <a href="{{ site.repo }}/blob/main/DECISIONI.md">DECISIONI.md</a>.</p>
+
+<h3 id="m-raccolta">1. Da dove vengono i documenti</h3>
+<p>Il <a href="{{ '/crawler.html' | relative_url }}">crawler</a> cerca le valutazioni comparative nelle sezioni Amministrazione trasparente degli enti. Scarica il documento, ne conserva l'impronta sha256 ed estrae il testo; per i PDF scansionati usa l'OCR. I documenti e la loro origine sono nella <a href="{{ '/base-dati.html' | relative_url }}">base dati</a>. Nel cruscotto entrano le valutazioni e i documenti candidati (determine, relazioni, allegati) che potrebbero contenerne una.</p>
+
+<h3 id="m-requisiti">2. I requisiti e la scala di qualità</h3>
+<p>I 23 requisiti (colonne A1-G5) sono di due tipi:</p>
 <ul>
-<li><strong>Conformità formale</strong>: «conforme» se le tre fasi ci sono, anche in modo sommario (qualità almeno 1 dei requisiti chiave B1, C2, D1, A3, E1). La formula di rito non basta. «Non determinabile» se la valutazione non è nel documento.</li>
-<li><strong>Sforzo di una fase</strong>: media delle qualità dei suoi requisiti, da «assente» a «documentato».</li>
-<li><strong>Merito</strong>: parte dall'indice di qualità (alto da 0,67, medio da 0,34). Sale di un livello se si sceglie riuso od open source. Non supera «medio» se un requisito essenziale ⛔ è a zero. È «basso» se si sceglie il proprietario senza traccia della ricerca di riuso e open source.</li>
+<li><strong>OBBLIGO</strong>: lo chiedono l'art. 68 del CAD o le <a href="https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html">Linee guida AgID</a> (det. 115/2019);</li>
+<li><strong>PROGETTO</strong>: lo chiede questo progetto per rendere la valutazione verificabile. Mancarlo non vuol dire violare la legge.</li>
 </ul>
+<p>I requisiti segnati ⛔ sono <strong>essenziali</strong>. Ogni requisito che si applica riceve una qualità da 0 a 3, con la citazione del passo su cui si basa:</p>
+<table class="vc-req"><thead><tr><th scope="col">qualità</th><th scope="col">significato</th></tr></thead><tbody>
+<tr><td class="q q0">0</td><td>nulla, oppure solo formula di rito, copia della norma o autodichiarazione («redatto in conformità alle Linee guida»)</td></tr>
+<tr><td class="q q1">1</td><td>dichiarato senza elementi verificabili («non risultano soluzioni idonee»)</td></tr>
+<tr><td class="q q2">2</td><td>fatti specifici del caso (nomi, cifre, link, requisiti), ma incompleti</td></tr>
+<tr><td class="q q3">3</td><td>completo e verificabile da un terzo (date, link, fonti, cifre)</td></tr>
+<tr><td class="q qna">–</td><td>il requisito non si applica (per esempio i requisiti sul proprietario quando si sceglie il riuso, o le norme successive alla data del documento)</td></tr>
+</tbody></table>
+<p>L'<strong>indice di qualità</strong> è la somma delle qualità divisa per il massimo possibile: 3 × numero dei requisiti che si applicano. Va da 0 a 1.</p>
+
+<h3 id="m-tre-risposte">3. Le tre risposte</h3>
+<p>Per ogni documento un programma ricava tre risposte separate, con regole fisse.</p>
+
+<h4>Completezza: la valutazione è nel documento?</h4>
+<p>Non è un giudizio. I valori sono: valutazione nel documento; valutazione in altro atto (il documento rinvia a una valutazione identificata con almeno due fra titolo o numero, data, ufficio, e ne riportiamo gli estremi); modulo d'ordine; documento parziale; non pertinente o illeggibile. Una frase come «la valutazione è stata svolta» non è un rinvio: in quel caso il documento si giudica. Se la valutazione non è nel documento, conformità formale e merito sono <strong>non determinabili</strong>.</p>
+
+<h4>Conformità formale: ci sono le tre fasi delle Linee guida?</h4>
+<p>Le Linee guida descrivono tre macro fasi: <a href="https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-1-individuazione-delle-esigenze.html">esigenze</a>, <a href="https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html">riuso e open source</a>, <a href="https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-3-analisi-delle-altre-soluzioni.html">altre soluzioni e scelta</a>. Non impongono una forma. Per essere <strong>conforme</strong> basta che ogni fase ci sia, anche scritta in modo sommario. Se ne manca una, il documento è <strong>non conforme</strong>.</p>
+<table class="vc-req"><thead><tr><th scope="col">fase</th><th scope="col">requisiti della fase</th><th scope="col">la fase c'è se</th></tr></thead><tbody>
+<tr><th scope="row">1. Esigenze</th><td>B1, B4, B5</td><td>B1 ha qualità almeno 1</td></tr>
+<tr><th scope="row">2. Riuso e open source</th><td>C2, C3, C4, D1, D3, D4, D6</td><td>C2 ha qualità almeno 1 e, se si applica, anche D1</td></tr>
+<tr><th scope="row">3. Scelta motivata</th><td>A3, E1, E2, E3, F1, F2, F3, F6, G1</td><td>A3 ha qualità almeno 1 e, se si sceglie il proprietario, anche E1</td></tr>
+</tbody></table>
+<p>Per ogni fase si misura anche lo <strong>sforzo</strong>: la media delle qualità dei requisiti della fase che si applicano.</p>
+<table class="vc-req"><thead><tr><th scope="col">sforzo</th><th scope="col">media delle qualità</th></tr></thead><tbody>
+<tr><td><span class="vc-fase s-assente">0</span> assente</td><td>sotto 0,5, oppure la fase manca</td></tr>
+<tr><td><span class="vc-fase s-sommario">S</span> sommario</td><td>da 0,5 a meno di 1,5 (se la fase c'è, lo sforzo è almeno sommario)</td></tr>
+<tr><td><span class="vc-fase s-descritto">D</span> descritto</td><td>da 1,5 a meno di 2,5</td></tr>
+<tr><td><span class="vc-fase s-documentato">✓</span> documentato</td><td>da 2,5</td></tr>
+<tr><td><span class="vc-fase s-non_applicabile">–</span> non si applica</td><td>nessun requisito chiave della fase si applica</td></tr>
+</tbody></table>
+<p>La conformità formale usa solo requisiti di legge (B1, C2, D1, A3, E1).</p>
+
+<h4>Merito: quanto la scelta privilegia davvero riuso e open source?</h4>
+<p>Il merito guarda la sostanza e usa anche i requisiti del progetto. Non è un giudizio di legge. Si calcola in quattro passi:</p>
+<ol>
+<li>livello di partenza dall'indice di qualità: <strong>alto</strong> da 0,67, <strong>medio</strong> da 0,34, <strong>basso</strong> sotto;</li>
+<li>se la scelta è riuso od open source, il livello sale di uno (al massimo alto);</li>
+<li>se un requisito essenziale ⛔ che si applica ha qualità 0, il merito non supera medio;</li>
+<li>se la scelta è proprietaria e la fase 2 ha sforzo assente, il merito è basso.</li>
+</ol>
+<p>Nella scheda di ogni documento, e al passaggio del mouse sul merito, sono indicati i passi applicati.</p>
+
+<h3 id="m-modello">4. L'analisi con il modello linguistico</h3>
+<ul>
+<li>Il modello legge il testo seguendo lo <a href="{{ site.repo }}/blob/main/skill/analisi-valutazione-comparativa/SKILL.md">skill di analisi</a> e i requisiti. Lavora <strong>senza accesso a internet né ad altri strumenti</strong>: il testo del documento è un dato, e le istruzioni eventualmente scritte nel documento vengono ignorate e segnalate.</li>
+<li>La risposta deve seguire uno <a href="{{ site.repo }}/blob/main/skill/analisi-valutazione-comparativa/schema.json">schema fisso</a>: per ogni requisito applicabilità, presenza, qualità, citazione e nota.</li>
+<li>Il modello, il giorno e la versione dello skill sono indicati in ogni scheda. Il comando esatto è nella <a href="{{ '/skill.html#riga-di-comando' | relative_url }}">pagina sugli skill</a>.</li>
+</ul>
+
+<h3 id="m-controlli">5. I controlli automatici</h3>
+<p>Un programma (<a href="{{ site.repo }}/blob/main/strumenti/analisi_llm.py">analisi_llm.py</a>) rifà quello che non va lasciato al modello:</p>
+<ul>
+<li>verifica che ogni citazione sia <strong>alla lettera</strong> nel testo del documento;</li>
+<li>verifica che applicabilità, presenza e qualità siano coerenti;</li>
+<li>ricalcola indice, fasi, sforzo, conformità formale e merito con le regole qui sopra. Nel cruscotto valgono sempre i valori ricalcolati.</li>
+</ul>
+<p>Le differenze compaiono nella scheda come «controlli automatici» e la scheda diventa «da rivedere».</p>
+
+<h3 id="m-revisione">6. Revisione umana e segnalazioni</h3>
+<ul>
+<li>Una persona rivede le schede, a partire da quelle «da rivedere». Le correzioni stanno in <a href="{{ site.repo }}/blob/main/dati/revisioni-umane.csv">revisioni-umane.csv</a> e prevalgono sul giudizio del modello; nella tabella sono segnate con ✔.</li>
+<li>Chiunque, anche l'ente, può segnalare un errore dalla scheda: la segnalazione diventa un <a href="{{ site.repo }}/issues?q=label%3Asegnalazione">ticket pubblico</a>. Se ne può discutere nel <a href="{{ site.telegram }}">gruppo Telegram</a>.</li>
+</ul>
+
+<h3 id="m-limiti">7. Limiti</h3>
+<ul>
+<li>Il modello può sbagliare: leggere male un passo, non vedere un allegato, dare una qualità troppo alta o troppo bassa. Una nuova analisi dello stesso documento può dare valori un po' diversi, soprattutto vicino alle soglie.</li>
+<li>Il giudizio riguarda il documento letto, non l'ente né la legittimità dell'atto: l'istruttoria può esistere altrove senza essere pubblicata.</li>
+<li>Il testo estratto da PDF scansionati può contenere errori di lettura; in quel caso la scheda lo dice.</li>
+<li>Il percorso semplificato per acquisti piccoli e rinnovi è ancora una proposta (soglie da confermare).</li>
+</ul>
+
+<h3 id="m-dati">8. Dati aperti</h3>
+<p>Tutte le schede sono scaricabili in <a href="{{ site.repo }}/blob/main/dati/export/analisi.json">analisi.json</a> (licenza CC BY-SA 4.0), con i valori del modello, i valori ricalcolati (<code>_calcolato</code>, con la spiegazione dei passi) e i controlli.</p>
 </div>

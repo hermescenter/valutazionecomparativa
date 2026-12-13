@@ -123,11 +123,12 @@ def calcola(ris):
     completezza = ris.get("completezza") or VECCHIO_MOTIVO.get(ris.get("motivo_non_valutabile"), "valutazione_nel_documento")
     ess = sorted(i for i, v in q.items() if i in ESSENZIALI and v == 0 and (i != "F3" or scelta == "proprietario"))
     indice = round(sum(q.values()) / (3 * len(q)), 2) if q else None
-    fasi = {}
+    fasi, medie = {}, {}
     for nome, (membri, chiave) in FASI.items():
         chiavi = [i for i in chiave if i in q]
         presente = all(q[i] >= 1 for i in chiavi) if chiavi else None
         vals = [q[i] for i in membri if i in q]
+        medie[nome] = round(sum(vals) / len(vals), 2) if vals else None
         if presente is None:
             sforzo = "non_applicabile"
         elif not presente:
@@ -137,21 +138,28 @@ def calcola(ris):
             sforzo = "documentato" if m >= 2.5 else "descritto" if m >= 1.5 else "sommario"
         fasi[nome] = {"presente": presente, "sforzo": sforzo}
     mancanti = [n for n, f in fasi.items() if f["presente"] is False]
+    passi = []  # come si arriva al merito, per la spiegazione nel cruscotto
     if completezza != "valutazione_nel_documento":
         formale = merito = "non_determinabile"
     else:
         formale = "non_conforme" if mancanti else "conforme"
         livelli = ["basso", "medio", "alto"]
         lv = 0 if indice is None else 2 if indice >= 0.67 else 1 if indice >= 0.34 else 0
-        if scelta in ("riuso", "open_source"):
-            lv = min(lv + 1, 2)
-        if ess:
-            lv = min(lv, 1)
-        if scelta == "proprietario" and fasi["riuso_open_source"]["sforzo"] == "assente":
+        passi.append(f"indice {indice} → {livelli[lv]}")
+        if scelta in ("riuso", "open_source") and lv < 2:
+            lv += 1
+            passi.append(f"scelta {scelta.replace('_', ' ')}: +1 → {livelli[lv]}")
+        if ess and lv > 1:
+            lv = 1
+            passi.append(f"essenziali a zero ({', '.join(ess)}): al massimo medio")
+        if scelta == "proprietario" and fasi["riuso_open_source"]["sforzo"] == "assente" and lv > 0:
             lv = 0
+            passi.append("proprietario senza ricerca di riuso e open source: basso")
         merito = livelli[lv]
     return {"completezza": completezza, "essenziali_mancanti": ess, "indice_qualita": indice, "fasi": fasi,
-            "fasi_mancanti": mancanti, "conformita_formale": formale, "merito": merito}
+            "fasi_mancanti": mancanti, "conformita_formale": formale, "merito": merito,
+            "spiegazione": {"medie_fasi": medie, "passi_merito": passi, "requisiti_applicabili": len(q),
+                            "somma_qualita": sum(q.values())}}
 
 
 def schema_ids():

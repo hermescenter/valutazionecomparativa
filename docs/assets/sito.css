@@ -105,3 +105,8 @@ td.q.umano{outline:2px solid var(--vc);outline-offset:-2px}
 .vc-avvisi{background:#f5f7fa;border-left:4px solid var(--vc-grigio);padding:.6rem 1rem;margin:1rem 0;font-size:.9rem}.vc-avvisi p{margin:.2rem 0}
 .vc-req th,.vc-req td{vertical-align:top}.vc-req th[scope=row]{min-width:12rem;max-width:18rem;font-weight:400}.vc-req td.q{min-width:5rem}
 .vc-req blockquote{margin:0;font-size:.85rem;padding:.4rem .6rem}
+
+/* spiegazioni al passaggio del mouse, con il focus o con un tocco (cruscotto.js) */
+[data-tip]{cursor:help}.vc-th{border-bottom:1px dotted currentColor}.vc-th:focus-visible,.vc-tile:focus-visible{outline:2px solid var(--vc);outline-offset:2px}
+.vc-tip{position:absolute;z-index:1000;max-width:min(26rem,calc(100vw - 16px));background:#17324d;color:#fff;padding:.55rem .75rem;border-radius:6px;font-size:.85rem;line-height:1.4;white-space:pre-line;box-shadow:0 4px 14px rgba(0,0,0,.25);pointer-events:none}
+.vc-muto .vc-fase{background:#f2f4f6;color:#5c6f82;font-weight:400}

@@ -20,6 +20,34 @@
     esito_vicino_alla_soglia: "vicino a una soglia", data_incerta: "data incerta", possibili_istruzioni_nel_documento: "possibili istruzioni rivolte all'analisi nel testo",
     affermazioni_da_verificare: "affermazioni da verificare"};
   var PRES = {presente: "presente", parziale: "parziale", assente: "assente", non_applicabile: "non si applica"};
+  // requisiti di ogni fase e requisiti chiave (come in strumenti/analisi_llm.py e in requisiti.html)
+  var MEMBRI = {esigenze: ["B1", "B4", "B5"], riuso_open_source: ["C2", "C3", "C4", "D1", "D3", "D4", "D6"],
+    scelta: ["A3", "E1", "E2", "E3", "F1", "F2", "F3", "F6", "G1"]};
+  var CHIAVE = {esigenze: "B1", riuso_open_source: "C2 e, se si applica, D1", scelta: "A3 e, se si applica, E1"};
+  var FASE_DI = {}; Object.keys(MEMBRI).forEach(function (k) { MEMBRI[k].forEach(function (id) { FASE_DI[id] = k; }); });
+  var QUAL = {0: "nulla, oppure solo formula di rito, copia della norma o autodichiarazione", 1: "dichiarato senza elementi verificabili",
+    2: "fatti specifici del caso (nomi, cifre, link), ma incompleti", 3: "completo e verificabile da un terzo"};
+  var SFORZO_SPIEGA = {assente: "la fase manca o è solo di rito (media sotto 0,5)", sommario: "dichiarata senza elementi verificabili (media da 0,5 a meno di 1,5)",
+    descritto: "fatti specifici del caso, ma incompleti (media da 1,5 a meno di 2,5)", documentato: "completa e verificabile da un terzo (media da 2,5)",
+    non_applicabile: "nessun requisito chiave della fase si applica (per esempio un atto anteriore alle Linee guida)"};
+  var SCELTA_SPIEGA = {riuso: "software di un'altra PA, preso dal catalogo Developers Italia", open_source: "software con licenza approvata OSI",
+    proprietario: "software con licenza proprietaria o servizio cloud proprietario", sviluppo_ex_novo: "software sviluppato per l'ente",
+    misto: "combinazione di più soluzioni", non_indicata: "il documento non dice che cosa sceglie"};
+  var COMPL_SPIEGA = {valutazione_nel_documento: "il documento contiene la valutazione, anche in poche righe, oppure avrebbe dovuto contenerla",
+    valutazione_in_altro_atto: "il documento rinvia a una valutazione identificata (almeno due fra titolo o numero, data, ufficio) che non è nel testo",
+    modulo_d_ordine: "è un modulo d'ordine, per esempio un ordinativo Consip", documento_parziale: "è parziale per sua natura, per esempio solo la ricerca nel catalogo",
+    non_pertinente_o_illeggibile: "non riguarda l'acquisto di software o il testo non si legge"};
+  var TIP = {
+    documento: "Ente e titolo del documento. Clic sul nome per aprire la scheda: citazioni, note, fasi e pulsante per segnalare un errore.",
+    scelta: "Che cosa sceglie il documento: riuso (software di un'altra PA), open source, proprietario, sviluppo ex novo, misto o non indicata. Per un rinnovo è la categoria del software rinnovato.",
+    formale: "Ci sono le tre fasi delle Linee guida AgID, anche scritte in modo sommario? 1 esigenze, 2 riuso e open source, 3 scelta motivata.\nConforme: tutte e tre. Non conforme: ne manca almeno una. Non determinabile: la valutazione non è nel documento (per esempio rinvia a un altro atto).\nUsa solo requisiti di legge.",
+    merito: "Quanto la scelta privilegia davvero riuso e open source, con ricerche e confronti verificabili.\nParte dall'indice di qualità (alto da 0,67, medio da 0,34, altrimenti basso); sale di un livello se si sceglie riuso od open source; al massimo medio se un requisito essenziale ⛔ è a zero; basso se si sceglie il proprietario senza traccia della ricerca.\nUsa anche i requisiti del progetto: non è un giudizio di legge.",
+    fasi: "Sforzo di ciascuna fase, nell'ordine 1 esigenze, 2 riuso e open source, 3 scelta motivata. È la media delle qualità dei requisiti della fase.\n0 assente · S sommario · D descritto · ✓ documentato · – non si applica.",
+    indice: "Indice di qualità da 0 a 1: somma delle qualità dei requisiti che si applicano, divisa per il massimo possibile (3 × numero dei requisiti che si applicano).",
+    revisione: "Rivista: una persona ha controllato la scheda. Da rivedere: il modello chiede una revisione o i controlli automatici hanno trovato differenze. Solo LLM: nessuna revisione umana ancora."
+  };
+  function num(x, d) { return x == null ? "–" : (+x).toFixed(d == null ? 2 : d).replace(".", ","); }
+  function tip(testo) { return ' data-tip="' + h(testo) + '"'; }
 
   function h(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); }
   function corto(s) { return s.slice(0, 12); }
@@ -49,17 +77,22 @@
     var c = s.q[id];
     if (!c) return '<td class="q qna">?</td>';
     var t = c.q == null ? "–" : c.q, cls = c.q == null ? "qna" : "q" + c.q;
-    var tit = id + " · " + PRES[c.r.presenza] + (c.q != null ? " · qualità " + c.q : "") + (c.umano ? " · rivisto da persona" : "");
-    return '<td class="q ' + cls + (c.umano ? " umano" : "") + '" title="' + h(tit) + '">' + t + (c.umano ? "<sup>✔</sup>" : "") + "</td>";
+    var tit = id + " · " + R[id].breve + "\n" + (c.q == null ? "Non si applica" + (c.r.nota ? ": " + c.r.nota : ".") :
+      "Qualità " + c.q + ": " + QUAL[c.q] + " (" + PRES[c.r.presenza] + ")." + (c.r.nota ? "\nNota: " + c.r.nota : "")) +
+      (c.umano ? "\nRivisto da una persona." : "");
+    return '<td class="q ' + cls + (c.umano ? " umano" : "") + '"' + tip(tit) + ">" + t + (c.umano ? "<sup>✔</sup>" : "") + "</td>";
   }
 
   function testa() {
-    var th = '<tr><th scope="col" class="vc-sticky">Documento</th><th scope="col">Scelta</th><th scope="col">Conformità formale</th><th scope="col">Merito</th>' +
-      '<th scope="col" title="sforzo per fase: esigenze, riuso e open source, scelta motivata (0 assente, S sommario, D descritto, ✓ documentato)">Fasi</th><th scope="col" title="indice di qualità 0-1">Indice</th>';
+    function c(nome, chiave, cls) { return '<th scope="col"' + (cls ? ' class="' + cls + '"' : "") + '><span class="vc-th" tabindex="0"' + tip(TIP[chiave]) + ">" + nome + "</span></th>"; }
+    var th = "<tr>" + c("Documento", "documento", "vc-sticky") + c("Scelta", "scelta") + c("Conformità formale", "formale") + c("Merito", "merito") + c("Fasi", "fasi") + c("Indice", "indice");
     colonne.forEach(function (id) {
-      th += '<th scope="col" class="qh" title="' + h(id + (R[id].bloccante ? " (bloccante)" : "") + ": " + R[id].breve) + '">' + id + (R[id].bloccante ? "<span class=vc-bl>⛔</span>" : "") + "</th>";
+      var r = R[id], f = FASE_DI[id];
+      var testo = id + (r.bloccante ? " ⛔ essenziale" : "") + " · " + r.livello + (f ? " · " + FASI[f] : " · documentazione (fuori dalle fasi)") + "\n" + r.testo +
+        "\nValori: qualità da 0 a 3; – il requisito non si applica a questo documento.";
+      th += '<th scope="col" class="qh"><span class="vc-th" tabindex="0"' + tip(testo) + ">" + id + (r.bloccante ? "<span class=vc-bl>⛔</span>" : "") + "</span></th>";
     });
-    document.querySelector("#vc-matrice thead").innerHTML = th + '<th scope="col">Revisione</th></tr>';
+    document.querySelector("#vc-matrice thead").innerHTML = th + c("Revisione", "revisione") + "</tr>";
   }
 
   function filtrate() {
@@ -80,23 +113,52 @@
     document.querySelector("#vc-matrice tbody").innerHTML = l.map(function (s) {
       var d = s._documento || {}, ind = s._calcolato.indice_qualita;
       var tr = '<tr><th scope="row" class="vc-sticky"><a href="#d=' + corto(s._meta.sha256) + '">' + h(d.ente || "ente non indicato") + "</a><br><small>" + h((d.titolo || "").slice(0, 80)) + "</small></th>" +
-        "<td>" + h(SCELTA[s.categoria_scelta] || "") + "</td><td>" + badgeFormale(s) + "</td><td>" + badgeMerito(s) + "</td><td>" + chipFasi(s) + "</td><td>" + (ind == null ? "–" : ind.toFixed(2).replace(".", ",")) + "</td>";
+        "<td><span" + tip((SCELTA[s.categoria_scelta] || "") + ": " + (SCELTA_SPIEGA[s.categoria_scelta] || "")) + ">" + h(SCELTA[s.categoria_scelta] || "") + "</span></td><td>" + badgeFormale(s) + "</td><td>" + badgeMerito(s) + "</td><td>" + chipFasi(s) + "</td><td><span" + tip(spiegaIndice(s)) + ">" + num(ind) + "</span></td>";
       colonne.forEach(function (id) { tr += cella(s, id); });
-      return tr + "<td>" + (s.rivista ? '<span class="vc-rev ok">rivista</span>' : s.daRivedere ? '<span class="vc-rev da">da rivedere</span>' : '<span class="vc-rev llm">solo LLM</span>') + "</td></tr>";
+      return tr + "<td>" + (s.rivista ? '<span class="vc-rev ok"' + tip("Una persona ha controllato la scheda; le sue correzioni prevalgono sul modello.") + ">rivista</span>" :
+        s.daRivedere ? '<span class="vc-rev da"' + tip("Da rivedere: " + motiviRevisione(s)) + ">da rivedere</span>" :
+        '<span class="vc-rev llm"' + tip("Solo lettura automatica: nessuna persona ha ancora controllato la scheda.") + ">solo LLM</span>") + "</td></tr>";
     }).join("") || '<tr><td colspan="' + (colonne.length + 7) + '">Nessun documento con questi filtri.</td></tr>';
     riepilogo(l);
   }
 
+  function spiegaFase(s, k) {
+    var f = (s._calcolato.fasi || {})[k] || {presente: null, sforzo: "non_applicabile"}, sp = s._calcolato.spiegazione || {};
+    var m = (sp.medie_fasi || {})[k];
+    return FASI[k] + ": " + (f.presente == null ? "non si applica" : f.presente ? "c'è" : "manca") + ", sforzo " + SFORZO[f.sforzo] + ".\n" + SFORZO_SPIEGA[f.sforzo] +
+      (m != null ? "\nMedia delle qualità: " + num(m) + " su " + MEMBRI[k].filter(function (id) { return s.q[id] && s.q[id].q != null; }).join(", ") + "." : "") +
+      "\nLa fase c'è se " + CHIAVE[k] + " hanno qualità almeno 1.";
+  }
+  function spiegaIndice(s) {
+    var sp = s._calcolato.spiegazione || {};
+    return "Indice di qualità " + num(s._calcolato.indice_qualita) + (sp.requisiti_applicabili ? " = somma delle qualità " + sp.somma_qualita + " / (3 × " + sp.requisiti_applicabili + " requisiti che si applicano)." : ".");
+  }
+  function motiviRevisione(s) {
+    var m = (s.motivi_revisione || []).map(function (k) { return MOTIVI_REV[k] || k; });
+    if ((s._controlli || []).length) m.push("controlli automatici: " + s._controlli.join("; "));
+    return m.join("; ") || "revisione consigliata dal modello";
+  }
   function badgeFormale(s) {
-    return '<span class="vc-esito f-' + s.formale + '">' + FORMALE[s.formale] + "</span>" +
+    var c = s._calcolato, t;
+    if (s.formale === "non_determinabile") t = "Non determinabile: " + (COMPLETEZZA[s.completezza] || "") + ". " + (COMPL_SPIEGA[s.completezza] || "") + "." + (s.atto_richiamato ? "\nAtto richiamato: " + s.atto_richiamato : "");
+    else if (s.formale === "conforme") t = "Conforme: le tre fasi ci sono.\n" + Object.keys(FASI).map(function (k) { return FASI[k] + ": sforzo " + SFORZO[(c.fasi[k] || {}).sforzo || "non_applicabile"]; }).join("\n");
+    else t = "Non conforme: manca " + (c.fasi_mancanti || []).map(function (k) { return FASI[k]; }).join(" e ") + ".\nUna fase manca se il suo requisito chiave è assente o solo di rito (qualità 0).";
+    return '<span class="vc-esito f-' + s.formale + '"' + tip(t) + ">" + FORMALE[s.formale] + "</span>" +
       (s.formale === "non_determinabile" ? '<br><small>' + h(COMPLETEZZA[s.completezza] || "") + "</small>" : "");
   }
-  function badgeMerito(s) { return '<span class="vc-esito m-' + s.merito + '">' + MERITO[s.merito] + "</span>"; }
+  function badgeMerito(s) {
+    var sp = s._calcolato.spiegazione || {}, t;
+    if (s.merito === "non_determinabile") t = "Non determinabile: la valutazione non è nel documento (" + (COMPLETEZZA[s.completezza] || "") + ").";
+    else t = "Merito " + MERITO[s.merito] + ". Come ci si arriva:\n" + (sp.passi_merito || []).map(function (p) { return "· " + p.replace(/(\d)\.(\d)/g, "$1,$2"); }).join("\n") +
+      ((s._calcolato.essenziali_mancanti || []).length ? "\nRequisiti essenziali a zero: " + s._calcolato.essenziali_mancanti.join(", ") + "." : "");
+    return '<span class="vc-esito m-' + s.merito + '"' + tip(t) + ">" + MERITO[s.merito] + "</span>";
+  }
   function chipFasi(s) {
     var f = s._calcolato.fasi || {};
-    return '<span class="vc-fasi">' + Object.keys(FASI).map(function (k) {
+    var nd = s.formale === "non_determinabile";
+    return '<span class="vc-fasi' + (nd ? " vc-muto" : "") + '">' + Object.keys(FASI).map(function (k) {
       var x = f[k] || {sforzo: "non_applicabile"};
-      return '<span class="vc-fase s-' + x.sforzo + '" title="' + h(FASI[k] + ": " + SFORZO[x.sforzo]) + '">' + SIGLA[x.sforzo] + "</span>";
+      return '<span class="vc-fase s-' + x.sforzo + '"' + tip((nd ? "Non giudicata: la valutazione non è nel documento (" + (COMPLETEZZA[s.completezza] || "") + "). Valori solo indicativi.\n" : "") + spiegaFase(s, k)) + ">" + SIGLA[x.sforzo] + "</span>";
     }).join("") + "</span>";
   }
 
@@ -104,10 +166,14 @@
     var nf = {}, nm = {};
     l.forEach(function (s) { nf[s.formale] = (nf[s.formale] || 0) + 1; nm[s.merito] = (nm[s.merito] || 0) + 1; });
     var riv = l.filter(function (s) { return s.rivista; }).length;
-    var x = '<div class="vc-tile"><b>' + l.length + "</b>documenti analizzati</div>";
-    Object.keys(FORMALE).forEach(function (k) { x += '<div class="vc-tile f-' + k + '"><b>' + (nf[k] || 0) + "</b>formale: " + FORMALE[k] + "</div>"; });
-    ["alto", "medio", "basso"].forEach(function (k) { x += '<div class="vc-tile m-' + k + '"><b>' + (nm[k] || 0) + "</b>merito " + MERITO[k] + "</div>"; });
-    document.getElementById("vc-riepilogo").innerHTML = x + '<div class="vc-tile"><b>' + riv + "</b>riviste da persona</div>";
+    var TF = {conforme: "le tre fasi delle Linee guida ci sono, anche sommarie", non_conforme: "manca almeno una delle tre fasi",
+      non_determinabile: "la valutazione non è nel documento: rinvio a un altro atto, modulo d'ordine, documento parziale o non pertinente"};
+    var TM = {alto: "preferenza per riuso e open source documentata", medio: "documentazione in parte verificabile", basso: "poca documentazione, o proprietario senza traccia della ricerca"};
+    function tile(cls, n, testo, spiega) { return '<div class="vc-tile ' + cls + '" tabindex="0"' + tip(spiega) + "><b>" + n + "</b>" + testo + "</div>"; }
+    var x = tile("", l.length, "documenti analizzati", "Documenti mostrati con i filtri attuali.");
+    Object.keys(FORMALE).forEach(function (k) { x += tile("f-" + k, nf[k] || 0, "formale: " + FORMALE[k], "Conformità formale " + FORMALE[k] + ": " + TF[k] + "."); });
+    ["alto", "medio", "basso"].forEach(function (k) { x += tile("m-" + k, nm[k] || 0, "merito " + MERITO[k], "Merito " + MERITO[k] + ": " + TM[k] + ". Regole nella sezione Metodologia."); });
+    document.getElementById("vc-riepilogo").innerHTML = x + tile("", riv, "riviste da persona", "Schede controllate da una persona; le correzioni stanno in revisioni-umane.csv.");
   }
 
   function issue(s, req, tipo) {
@@ -127,11 +193,14 @@
       (s.atto_richiamato ? "<br><small>atto richiamato: " + h(s.atto_richiamato) + "</small>" : "") + "</dd></div>" +
       "<div><dt>Conformità formale</dt><dd>" + badgeFormale(s) + (c.fasi_mancanti && c.fasi_mancanti.length ? "<br><small>manca: " + h(c.fasi_mancanti.map(function (k) { return FASI[k]; }).join(", ")) + "</small>" : "") + "</dd></div>" +
       "<div><dt>Merito</dt><dd>" + badgeMerito(s) + "<br><small>indice di qualità " + (c.indice_qualita == null ? "–" : c.indice_qualita.toFixed(2).replace(".", ",")) +
-      " · essenziali a zero: " + (c.essenziali_mancanti && c.essenziali_mancanti.length ? h(c.essenziali_mancanti.join(", ")) : "nessuno") + "</small></dd></div></dl>";
-    x += '<table class="vc-req vc-tabfasi"><caption>Le tre fasi delle Linee guida e lo sforzo di ciascuna</caption><thead><tr><th scope="col">Fase</th><th scope="col">C\'è?</th><th scope="col">Sforzo</th></tr></thead><tbody>' +
+      " · essenziali a zero: " + (c.essenziali_mancanti && c.essenziali_mancanti.length ? h(c.essenziali_mancanti.join(", ")) : "nessuno") +
+      ((c.spiegazione || {}).passi_merito && c.spiegazione.passi_merito.length ? "<br>" + h(c.spiegazione.passi_merito.join(" · ").replace(/(\d)\.(\d)/g, "$1,$2")) : "") + "</small></dd></div></dl>";
+    x += '<table class="vc-req vc-tabfasi"><caption>Le tre fasi delle Linee guida e lo sforzo di ciascuna</caption><thead><tr><th scope="col">Fase e requisiti</th><th scope="col">C\'è?</th><th scope="col">Sforzo</th></tr></thead><tbody>' +
       Object.keys(FASI).map(function (k) {
         var f = (c.fasi || {})[k] || {presente: null, sforzo: "non_applicabile"};
-        return '<tr><th scope="row">' + FASI[k] + "</th><td>" + (f.presente == null ? "non si applica" : f.presente ? "sì" : "no") + '</td><td><span class="vc-fase s-' + f.sforzo + '">' + SIGLA[f.sforzo] + "</span> " + SFORZO[f.sforzo] + "</td></tr>";
+        var md = ((c.spiegazione || {}).medie_fasi || {})[k];
+        return '<tr><th scope="row">' + FASI[k] + "<br><small>" + MEMBRI[k].join(", ") + "</small></th><td>" + (f.presente == null ? "non si applica" : f.presente ? "sì" : "no") +
+          '</td><td><span class="vc-fase s-' + f.sforzo + '">' + SIGLA[f.sforzo] + "</span> " + SFORZO[f.sforzo] + (md != null ? "<br><small>media delle qualità " + num(md) + "</small>" : "") + "</td></tr>";
       }).join("") + "</tbody></table>";
     x += "<p class=small>Tipo: " + h(TIPO[s.tipo_documento] || s.tipo_documento) + " · scelta: " + h(SCELTA[s.categoria_scelta]) + " · percorso " + h(s.percorso) +
       " · data " + h(d.data_documento || "–") + ' · <a href="' + h(d.url) + '">documento originale</a> · sha256 <code>' + corto(m.sha256) + "</code><br>" +
@@ -163,6 +232,27 @@
     var m = location.hash.match(/^#d=([0-9a-f]{6,64})$/);
     if (m) scheda(m[1]); else document.getElementById("vc-scheda").hidden = true;
   }
+
+  // Spiegazioni: un solo riquadro mobile (role=tooltip) per tutti gli elementi con data-tip.
+  // Si apre al passaggio del mouse, con il focus da tastiera o con un tocco; si chiude con Esc o toccando altrove.
+  var box = document.createElement("div"), corrente = null, aperto = 0;
+  box.id = "vc-tip"; box.className = "vc-tip"; box.setAttribute("role", "tooltip"); box.hidden = true; document.body.appendChild(box);
+  function mostra(el) {
+    if (corrente === el) return;
+    nascondi(); corrente = el; aperto = Date.now(); box.textContent = el.getAttribute("data-tip"); box.hidden = false; el.setAttribute("aria-describedby", "vc-tip");
+    var r = el.getBoundingClientRect(), w = box.offsetWidth, hh = box.offsetHeight;
+    var left = Math.max(8, Math.min(r.left, document.documentElement.clientWidth - w - 8));
+    var top = r.bottom + 6 + hh > window.innerHeight && r.top - 6 - hh > 0 ? r.top - 6 - hh : r.bottom + 6;
+    box.style.left = (left + window.scrollX) + "px"; box.style.top = (top + window.scrollY) + "px";
+  }
+  function nascondi() { if (corrente) corrente.removeAttribute("aria-describedby"); corrente = null; box.hidden = true; }
+  document.addEventListener("mouseover", function (e) { var el = e.target.closest && e.target.closest("[data-tip]"); if (el) mostra(el); else if (!box.contains(e.target)) nascondi(); });
+  document.addEventListener("focusin", function (e) { var el = e.target.closest && e.target.closest("[data-tip]"); if (el) mostra(el); else nascondi(); });
+  document.addEventListener("click", function (e) { var el = e.target.closest && e.target.closest("[data-tip]"); if (el && !e.target.closest("a")) { if (corrente === el && Date.now() - aperto > 400) nascondi(); else mostra(el); } else if (!el) nascondi(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") nascondi(); });
+  function scorre() { if (corrente && Date.now() - aperto > 400) nascondi(); }  // lo scorrimento che porta in vista l'elemento non chiude
+  window.addEventListener("scroll", scorre, {passive: true});
+  document.querySelector(".vc-matrice-box").addEventListener("scroll", scorre, {passive: true});
 
   testa(); righe();
   ["f-testo", "f-formale", "f-merito", "f-completezza", "f-scelta", "f-rivedere"].forEach(function (id) { document.getElementById(id).addEventListener("input", righe); });
