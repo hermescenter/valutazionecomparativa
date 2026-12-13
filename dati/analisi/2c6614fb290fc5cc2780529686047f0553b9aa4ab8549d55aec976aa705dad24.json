@@ -1,0 +1,279 @@
+{
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "open_source",
+ "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "N. 192 del 15/12/2021",
+   "nota": "Sono indicati ente, numero, data, oggetto, responsabile del procedimento, proponente e pareri. Il CIG non c'è perché si tratta di un atto di indirizzo (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "risponde appieno alle esigenze di modernizzazione del sistema informativo integrato di questo",
+   "nota": "La scelta di SIMEL2 è motivata con caratteristiche del prodotto. Il documento non nomina altre soluzioni e non le confronta."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "è pubblicata all’Albo Pretorio del",
+   "nota": "È indicata la pubblicazione all'Albo Pretorio, non in Amministrazione trasparente (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "VERIFICATO CHE alcuni Settori sono tutt'oggi sprovvisti di adeguati software gestionali in grado di consentire una",
+   "nota": "Il fabbisogno è descritto in termini generali. Il documento non distingue i requisiti indispensabili da quelli non indispensabili e non indica vincoli di budget o di tempo."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "CONSIDERATO altresì che la suite software SIMEL2 impiega una interfaccia software maggiormente funzionale",
+   "nota": "Le esigenze sono esposte soprattutto come vantaggi del prodotto scelto e non come funzioni misurabili definite prima della scelta (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la continuità con un prodotto in uso come motivo della scelta."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "CONSULTATO il catalogo Developers Italia di AGID all’indirizzo https://developers.italia.it/it/software previsto […] disponibile all’indirizzo https://developers.italia.it/it/software/c_h703-root-simel_2",
+   "nota": "Sono indicati il catalogo e il link al risultato. Mancano la data, le parole chiave e l'elenco degli altri risultati."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "la stessa è conforme alle Misure Minime Sicurezza",
+   "nota": "Per SIMEL2 sono dichiarate la sicurezza e alcune funzioni (SPID, PagoPA, banca dati integrata). Mancano manutentore, dipendenze, PA che lo usano, vitalità, accessibilità e protezione dei dati."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non scarta né candidati né categorie."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "CONSTATATO che sul catalogo nella sezione “Software open source di interesse per la Pubblica",
+   "nota": "La ricerca di software open source è stata fatta sulla sezione dedicata del catalogo Developers Italia, con link al risultato. Mancano la data e le parole chiave."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica una ricerca sul catalogo europeo (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica la licenza di SIMEL2 né la sua compatibilità con l'uso previsto."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca le competenze interne."
+  },
+  {
+   "id": "E1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La scelta non è proprietaria."
+  },
+  {
+   "id": "E2",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La scelta non è proprietaria."
+  },
+  {
+   "id": "E3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La scelta non è proprietaria."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "senza sostenere costi per le licenze",
+   "nota": "I criteri del c. 1-bis sono riportati come testo della norma. Per SIMEL2 sono dichiarati l'assenza di costi di licenza, l'interoperabilità e la sicurezza, senza un confronto con altre soluzioni."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "il presente provvedimento presenta refluenze economico/finanziarie sul bilancio 22/24 , ancorché ad oggi non",
+   "nota": "I costi sono dichiarati non quantificabili. Il documento non contiene stime sul ciclo di vita (implementazione, migrazione, supporto)."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non stima il costo di uscita. Il lock-in è citato solo come principio generale delle linee guida (requisito non essenziale per questa scelta)."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento è anteriore all'1/8/2024 e non indica un servizio cloud."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "DI PROCEDERE, per le motivazioni espresse in premessa",
+   "nota": "La decisione richiama le premesse, ma queste non contengono un confronto fra soluzioni (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non dice se il software sarà sviluppato o modificato."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+  }
+ ],
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.31,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "medio",
+ "segnali": [
+  "I4",
+  "I8",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "esito_vicino_alla_soglia",
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Delibera di Giunta del 2021, atto di indirizzo, che sceglie la suite open source SIMEL2 dal catalogo Developers Italia. Il documento descrive esigenze generiche, formulate soprattutto come vantaggi del prodotto. Indica la consultazione del catalogo con il link al risultato, ma non la data né le parole chiave. La scelta non è confrontata con altre soluzioni. Mancano licenza, costi quantificati e costo di uscita. La preferenza per l'open source alza il merito; le lacune riguardano anche requisiti del progetto.",
+ "miglioramenti": [
+  "Indicare data, parole chiave ed elenco dei risultati della ricerca su Developers Italia, con i link (C2, D1)",
+  "Indicare la licenza di SIMEL2 e verificare che sia approvata OSI e compatibile con l'uso previsto (D4)",
+  "Stimare il costo complessivo sul ciclo di vita (migrazione dei dati, configurazione, assistenza, formazione), indicando le fonti (F2)",
+  "Valutare SIMEL2 con i parametri delle LG: manutentore, PA che lo usano, vitalità, dipendenze, accessibilità e protezione dei dati (C3)",
+  "Descrivere i requisiti indispensabili prima della scelta e confrontare almeno un'altra soluzione del catalogo (B1, A3)"
+ ],
+ "_meta": {
+  "sha256": "2c6614fb290fc5cc2780529686047f0553b9aa4ab8549d55aec976aa705dad24",
+  "url": "https://mazaradelvallo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&p_p_col_id=column-1&p_p_col_count=1&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5614036&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-13T10:22:38+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.24786640000000004
+ },
+ "_calcolato": {
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.31,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "medio",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.0,
+    "riuso_open_source": 1.0,
+    "scelta": 0.8
+   },
+   "passi_merito": [
+    "indice 0.31 → basso",
+    "scelta open source: +1 → medio"
+   ],
+   "requisiti_applicabili": 15,
+   "somma_qualita": 14
+  }
+ },
+ "_controlli": []
+}

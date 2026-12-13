@@ -1,0 +1,292 @@
+{
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 3,
+   "citazione": "A FAVORE DELLA DITTA SISCOM SPA. CIG 9120502C56",
+   "nota": "Indica ente, oggetto, CIG, numero e data della determina, il Responsabile del Settore Tecnico che la adotta e il RUP (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "è stata effettuata un’analisi di tipo comparativo, ai sensi dell’art. 68 del CAD",
+   "nota": "Il documento confronta due fornitori proprietari, quello attuale e quello scelto, su prezzo, qualifica cloud e alcune funzioni, senza cifre per il fornitore attuale. L'analisi richiamata non è identificata né allegata e non considera riuso od open source."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "decorrenti dall’ultimo di pubblicazione della",
+   "nota": "Cita solo la pubblicazione all'albo pretorio per i termini di ricorso, non Amministrazione trasparente (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "migrazione e l’allineamento dei dati in tempi congrui e comunque non oltre il 31/12/2022",
+   "nota": "Indica il fabbisogno (sostituzione del fornitore, integrazione PagoPA, conservazione a norma), l'elenco dei moduli in uso e il vincolo di tempo. Non distingue requisiti indispensabili e non indispensabili."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "questa amministrazione vuole affidarsi ad un partner tecnologico maggiormente in",
+   "nota": "Le esigenze sono espresse in termini di fornitore ('partner tecnologico') più che di funzioni misurabili; l'oggetto dell'atto nomina già la ditta scelta (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la continuità con l'esistente: cambia fornitore."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia; cita solo una generica indagine di mercato."
+  },
+  {
+   "id": "C3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Nessun candidato a riuso od open source è nominato."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Nessun candidato o categoria di riuso od open source viene scartato in modo esplicito."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna ricerca sul catalogo europeo (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Nessun candidato open source."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la mancanza di competenze interne."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze; la menzione del riuso è solo nominale."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessun confronto con lo sviluppo ex novo né spiegazione della sua non proporzionalità."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "in particolare è emerso che la SISCOM SpA è stata qualificata da Agid",
+   "nota": "Dichiara la qualifica AgID come CSP e SaaS e la conservazione a norma; non tratta accessibilità, protezione dei dati né l'esportazione gratuita dei dati in formato aperto."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "che i prezzi applicati dalla SISCOM SPA risultano inferiori rispetto a quanto richiesto",
+   "nota": "Il confronto riguarda prezzo, qualifica cloud e alcune funzioni, senza cifre per l'alternativa; non considera formati aperti, interoperabilità e livelli di servizio."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "CANONE ANNO 2022 €. 8.540,00 (€ 7.000,00 + IVA)",
+   "nota": "Riporta i canoni 2022-2025 solo per la soluzione scelta (l'elenco ripete tre volte l'anno 2023); non indica i costi dell'alternativa né un perimetro comune."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessun costo di uscita dalla soluzione scelta; la migrazione indicata è quella in ingresso."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Documento del 28/02/2022, anteriore all'applicazione del Regolamento ACN (1/8/2024)."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "DI INDIRE, per i motivi citati in premessa, la procedura",
+   "nota": "La decisione rinvia alle premesse; non ci sono criteri o pesi dichiarati (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Si acquisisce un servizio SaaS esistente, senza sviluppo o modifica di software."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Indica la fine del contratto (31/12/2025) ma non quando rifare la valutazione (requisito del progetto)."
+  }
+ ],
+ "essenziali_mancanti": [
+  "C2",
+  "D1",
+  "E1",
+  "F3"
+ ],
+ "indice_qualita": 0.25,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_conforme",
+ "merito": "basso",
+ "segnali": [
+  "I2",
+  "I4",
+  "I9"
+ ],
+ "confidenza": "alta",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Il documento è una determina a contrarre del 2022 per affidare a Siscom software gestionali in cloud (49.000 € IVA esclusa). Descrive le esigenze: sostituzione del fornitore, PagoPA, conservazione e migrazione entro il 2022. Non indica ricerche di soluzioni a riuso od open source. Confronta due fornitori proprietari su prezzo e qualifica AgID, senza cifre per l'alternativa né costo di uscita. L'analisi comparativa citata non è identificata. Mancano la motivazione dell'impossibilità e il confronto con lo sviluppo ex novo.",
+ "miglioramenti": [
+  "Documentare la ricerca su Developers Italia con data, parole chiave e risultati con link (C2).",
+  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo (D1, D3).",
+  "Motivare per quali requisiti indispensabili nessuna soluzione a riuso od open source è adeguata (E1).",
+  "Stimare il costo di uscita e confrontare il TCO di tutte le alternative con lo stesso perimetro (F3, F2).",
+  "Verificare e indicare i 5 requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)."
+ ],
+ "_meta": {
+  "sha256": "8d84e758374d4691552fbb235ddd84f7526f85a5ca06d9fd5ab3e2e070cbfa0a",
+  "url": "https://www.comune.adro.bs.it/sites/default/files/2025-05/det_50-determinaSERVIZIO%20DI%20FORNITURA,%20MANUTENZIONE%20DI%20SOFTWARE%20E%20ASSISTENZA.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-13T10:58:03+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.2611784
+ },
+ "_calcolato": {
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [
+   "C2",
+   "D1",
+   "E1",
+   "F3"
+  ],
+  "indice_qualita": 0.25,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_conforme",
+  "merito": "basso",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.5,
+    "riuso_open_source": 0.0,
+    "scelta": 0.62
+   },
+   "passi_merito": [
+    "indice 0.25 → basso"
+   ],
+   "requisiti_applicabili": 16,
+   "somma_qualita": 12
+  }
+ },
+ "_controlli": []
+}

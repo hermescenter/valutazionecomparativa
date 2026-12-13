@@ -1,0 +1,290 @@
+{
+ "versione_requisiti": "0.5",
+ "tipo_documento": "altro",
+ "categoria_scelta": "proprietario",
+ "percorso": "completo",
+ "completezza": "documento_parziale",
+ "atto_richiamato": null,
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "L’Ente Pubblico Economico “Agenzia delle entrate-Riscossione”",
+   "nota": "Indica amministrazione, oggetto e data (Roma, 16/11/2020); non indica CIG né il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "All’esito della consultazione l’Agenzia effettuerà la valutazione",
+   "nota": "Il documento non contiene una valutazione: annuncia che sarà svolta dopo la consultazione di mercato."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "personale di operare; i ticket gestiti al mese sono in media 10.000.",
+   "nota": "Descrive fabbisogno, volumi (8000 licenze più 600, 10.000 ticket al mese), processi serviti, durata triennale e costo stimato di circa 168.000 euro. Non distingue i requisiti indispensabili da quelli facoltativi."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Il sistema è realizzato con tecnologia Java enterprise ed installato",
+   "nota": "Le esigenze sono descritte come specifiche del prodotto in uso (Askme), comprese le tecnologie, e le alternative devono soddisfare «gli stessi requisiti della soluzione già presente» (requisito del progetto)."
+  },
+  {
+   "id": "B5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "presente, descrivere la compatibilità e la continuità con la gestione dei",
+   "nota": "La continuità con i dati esistenti è posta come domanda agli operatori e si chiede il costo di sostituzione, ma il documento non stima il costo di migrazione per le soluzioni (requisito del progetto)."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+  },
+  {
+   "id": "C3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non nomina candidati a riuso od open source."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non scarta candidati né categorie."
+  },
+  {
+   "id": "D1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "analoghe, con la preferenza per sistemi aperti e licenze open,",
+   "nota": "Il documento dichiara una preferenza per sistemi aperti e chiede alternative agli operatori di mercato, ma non indica una ricerca open source su Developers Italia."
+  },
+  {
+   "id": "D3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna ricerca nel catalogo europeo EU OSS Catalogue (requisito del progetto)."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Nessun candidato open source nominato."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la mancanza di competenze interne."
+  },
+  {
+   "id": "E1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "L'intenzione è il rinnovo della manutenzione e l'ampliamento delle licenze del prodotto proprietario; il documento non motiva l'impossibilità di soluzioni a riuso od open source."
+  },
+  {
+   "id": "E2",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non confronta il prodotto proprietario con uno sviluppo ex novo."
+  },
+  {
+   "id": "E3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "servizi REST per permettere l’integrazione con qualunque altra",
+   "nota": "Interoperabilità (REST) e sicurezza (SSO, profilazione) sono descritte come caratteristiche del prodotto; non sono indicate protezione dei dati, accessibilità ed esportazione completa e gratuita dei dati in formato aperto (c'è solo un export CSV degli elementi selezionati)."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis; chiede agli operatori elementi per farlo."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "(centosessantottomila/00), IVA esclusa",
+   "nota": "C'è una stima complessiva solo per la soluzione in uso, senza voci separate né fonte; per le alternative si chiede agli operatori un range di costo."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non stima il costo di uscita dalla soluzione proprietaria."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024; la soluzione è on premises."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Nessuna decisione né pesi dichiarati (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "supporto specialistico per adeguamenti dell’attuale sistema.",
+   "nota": "Sono previsti adeguamenti del sistema, ma il documento non indica titolarità del codice né rilascio (requisito del progetto)."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+  }
+ ],
+ "essenziali_mancanti": [
+  "A3",
+  "C2",
+  "D1",
+  "E1",
+  "F3"
+ ],
+ "indice_qualita": 0.15,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "riuso_open_source": {
+   "presente": false,
+   "sforzo": "assente"
+  },
+  "scelta": {
+   "presente": false,
+   "sforzo": "assente"
+  }
+ },
+ "fasi_mancanti": [
+  "riuso_open_source",
+  "scelta"
+ ],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
+ "segnali": [
+  "I1",
+  "I2",
+  "I4"
+ ],
+ "confidenza": "alta",
+ "revisione_umana_consigliata": false,
+ "motivi_revisione": [],
+ "sintesi": "Il documento è un avviso di consultazione preliminare di mercato per il rinnovo della manutenzione del software proprietario Askme e l'ampliamento delle licenze. Descrive fabbisogno, volumi e costo stimato, ma con le specifiche del prodotto in uso. Dichiara una preferenza per l'open source e chiede alternative agli operatori. Non contiene ricerca su Developers Italia, confronto né scelta motivata: rinvia a una valutazione comparativa successiva, da cercare presso l'ente.",
+ "miglioramenti": [
+  "Pubblicare la valutazione comparativa successiva alla consultazione, con il confronto delle soluzioni e la motivazione della scelta (A3, E1)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Descrivere le esigenze come funzioni, separando i requisiti indispensabili da quelli facoltativi e senza riferimento al prodotto in uso (B1, B4)",
+  "Stimare il costo di uscita e un TCO con lo stesso perimetro per tutte le soluzioni (F2, F3)",
+  "Verificare per Askme protezione dei dati, accessibilità ed esportazione completa dei dati in formato aperto (E3)"
+ ],
+ "_meta": {
+  "sha256": "098c2b2540077ebcd7c83eddcbc1eb61adb1436d02415ebc9e97d0e80609a519",
+  "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/bandi-avvisi/Doc_cons_mercato_manut_TroubleTicketing_20201116.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-13T10:10:15+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.26861440000000003
+ },
+ "_calcolato": {
+  "completezza": "documento_parziale",
+  "essenziali_mancanti": [
+   "A3",
+   "C2",
+   "D1",
+   "E1",
+   "F3"
+  ],
+  "indice_qualita": 0.15,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "riuso_open_source": {
+    "presente": false,
+    "sforzo": "assente"
+   },
+   "scelta": {
+    "presente": false,
+    "sforzo": "assente"
+   }
+  },
+  "fasi_mancanti": [
+   "riuso_open_source",
+   "scelta"
+  ],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.33,
+    "riuso_open_source": 0.0,
+    "scelta": 0.25
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 18,
+   "somma_qualita": 8
+  }
+ },
+ "_controlli": []
+}

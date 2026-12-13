@@ -1,0 +1,280 @@
+{
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "riuso",
+ "percorso": "semplificato",
+ "completezza": "valutazione_nel_documento",
+ "atto_richiamato": null,
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "l'implementazione del software \"ICARO EVO\". Impresa Maggioli spa - Spesa Euro 29.951,00",
+   "nota": "Il documento indica l'ente, il servizio, l'oggetto, il CUP, il numero e la data dell'atto e il ruolo di chi firma (dirigente di servizio, RUP). Non riporta il CIG e non dice chi ha redatto la valutazione sul riuso (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "piattaforma SIMEL2 è stata individuata come la soluzione che risponde in modo più",
+   "nota": "Il documento richiama un'analisi comparativa nel catalogo, ma non nomina le alternative esaminate e non le confronta. La «Relazione sul Riuso» è citata solo per titolo, senza data né numero, quindi non è un rinvio identificato."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "5. di dare atto che il presente atto viene pubblicato all'Albo Pretorio online del",
+   "nota": "Il documento prevede la pubblicazione all'Albo pretorio, non nella sezione Amministrazione trasparente (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "ha evidenziato la stringente necessità di sostituire l'attuale software di gestione del",
+   "nota": "Il fabbisogno è descritto con elementi del caso: gestione del personale, servizi sociali e sociosanitari, contabilità, gestione documentale, interoperabilità con GEPI, LEPS. Non distingue fra requisiti indispensabili e non indispensabili e non indica vincoli di budget e di tempo per l'intera piattaforma."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "personale, dotarsi di un sistema integrato per i servizi sociali e sociosanitari,",
+   "nota": "Le esigenze descrivono funzioni. I nomi dei prodotti (SIMEL2, ICARO EVO) compaiono solo nella scelta. Requisito del progetto."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la continuità con l'esistente per scegliere il software. Motiva con la manutenzione solo l'affidamento al fornitore."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "a seguito di un'analisi comparativa nel Catalogo dei Software a Riuso per la PA, la",
+   "nota": "Il documento dichiara una ricerca nel catalogo del riuso, ma non ne indica la data, le parole chiave e i risultati con i link."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "requisiti di interoperabilità, sicurezza informatica e conformità normativa, in",
+   "nota": "Per SIMEL2 il documento dichiara interoperabilità e sicurezza rinviando alla Relazione sul Riuso, che non è allegata. Non tratta protezione dei dati, accessibilità, dipendenze, competenze, PA che lo usano e vitalità. Indica il manutentore (Maggioli)."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non scarta candidati o categorie in modo esplicito."
+  },
+  {
+   "id": "D1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Si sceglie il riuso."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Si sceglie il riuso; percorso semplificato."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Si sceglie il riuso: non ci sono candidati open source distinti."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca le competenze interne."
+  },
+  {
+   "id": "E1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La scelta dichiarata non è proprietaria."
+  },
+  {
+   "id": "E2",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La scelta dichiarata non è proprietaria."
+  },
+  {
+   "id": "E3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "La scelta dichiarata non è proprietaria."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "soluzione è conforme al principio \"Do No Significant Harm\" (DNSH) e ai requisiti di",
+   "nota": "Il documento dichiara per la sola soluzione scelta interoperabilità e cybersicurezza. Non confronta soluzioni su costo complessivo, formati aperti, protezione dei dati e livelli di servizio."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "pari a € 24.550,00 + IVA (22%). La fatturazione avverrà in un'unica soluzione alla",
+   "nota": "Il documento indica solo il costo della fase di assessment. Non stima il costo delle fasi successive (installazione, migrazione, formazione) né il canone SaaS sul ciclo di vita."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica il costo di uscita. La migrazione citata riguarda l'ingresso nella nuova piattaforma. Non essenziale perché la scelta non è proprietaria."
+  },
+  {
+   "id": "F6",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Service\" (SaaS) ed è qualificata da AGID e pubblicata sul Cloud Marketplace6. La",
+   "nota": "Il documento dichiara una qualifica AgID del servizio SaaS senza estremi. Non indica la classe dei dati né la qualifica ACN (requisito del progetto)."
+  },
+  {
+   "id": "G1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Percorso semplificato."
+  },
+  {
+   "id": "G3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "L'atto riguarda l'analisi preliminare e la parametrizzazione. Non risulta lo sviluppo o la modifica del codice."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+  }
+ ],
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.36,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "sommario"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "conforme",
+ "merito": "alto",
+ "segnali": [
+  "I2",
+  "I4",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto",
+  "allegato_mancante",
+  "esito_vicino_alla_soglia",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Determina di affidamento diretto a Maggioli dell'analisi preliminare per ICARO EVO, modulo di SIMEL2, dichiarato software a riuso. Il documento descrive le esigenze di più servizi. Richiama una ricerca nel catalogo del riuso e una Relazione sul Riuso, che non è allegata né identificata. Non riporta la data, le parole chiave e le alternative della ricerca. Non contiene il costo complessivo sul ciclo di vita, il costo di uscita e la classe dei dati per il servizio SaaS.",
+ "miglioramenti": [
+  "Indicare data, parole chiave e risultati con link della ricerca sul catalogo Developers Italia (C2)",
+  "Identificare la Relazione sul Riuso con numero, data e ufficio, oppure allegarla, e nominare le alternative confrontate (A3)",
+  "Valutare SIMEL2/ICARO EVO anche su protezione dei dati, accessibilità, PA che lo usano e vitalità (C3)",
+  "Stimare il costo complessivo di tutte le fasi e del canone SaaS sul ciclo di vita, con il costo di uscita (F2, F3)",
+  "Indicare la classe dei dati trattati e gli estremi della qualifica ACN del servizio cloud (F6)"
+ ],
+ "_meta": {
+  "sha256": "279c8d93b9882b1e9ba9f0ae2e8bcfb12ad2c231080e369f5d29cbaee46d6fdc",
+  "url": "https://bandieconcorsi.comune.trieste.it/contenuti/allegati/dim_2490_2025.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-13T10:17:05+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.24127839999999998
+ },
+ "_calcolato": {
+  "completezza": "valutazione_nel_documento",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.36,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "sommario"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "conforme",
+  "merito": "alto",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.0,
+    "scelta": 0.8
+   },
+   "passi_merito": [
+    "indice 0.36 → medio",
+    "scelta riuso: +1 → alto"
+   ],
+   "requisiti_applicabili": 12,
+   "somma_qualita": 13
+  }
+ },
+ "_controlli": []
+}

@@ -1,0 +1,275 @@
+{
+ "versione_requisiti": "0.5",
+ "tipo_documento": "determina_con_valutazione",
+ "categoria_scelta": "riuso",
+ "percorso": "completo",
+ "completezza": "documento_parziale",
+ "atto_richiamato": null,
+ "requisiti": [
+  {
+   "id": "A1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "l'adozione al riuso del VBG (CIG: ZC135F0500)",
+   "nota": "Il documento indica ente, oggetto, CIG, data, servizio proponente e ruoli (Dirigente, RUP). Non indica chi ha redatto la valutazione delle soluzioni software (requisito del progetto)."
+  },
+  {
+   "id": "A3",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "individuata la soluzione a riuso della Regione Umbria denominata \"VBG\"",
+   "nota": "Il documento motiva l'esigenza con fatti del caso e indica la soluzione a riuso individuata, ma non riporta un confronto con altre soluzioni."
+  },
+  {
+   "id": "A5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
+  },
+  {
+   "id": "B1",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "comunicato che a partire dal 2023 sarà fuori assistenza. L'esigenza di cambiare l'applicativo […] di migrazione a database PostgreSQL",
+   "nota": "Il documento descrive fabbisogno, procedimenti gestiti, volumi, integrazioni e vincolo temporale. I requisiti sono nel documento di Analisi dei Fabbisogni, che non è allegato."
+  },
+  {
+   "id": "B4",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "costituito da una suite di moduli basati su un motore di workflow che permette di disegnare i",
+   "nota": "Le esigenze sono descritte in termini funzionali; il prodotto attuale compare come sistema da sostituire, non come requisito."
+  },
+  {
+   "id": "B5",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la continuità con l'esistente: il prodotto in uso viene sostituito."
+  },
+  {
+   "id": "C2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "licenza EUPL 1.2, resa disponibile attraverso il Catalogo Developers Italia da cui è possibile",
+   "nota": "Il documento cita il catalogo Developers Italia e la soluzione trovata, senza data, parole chiave, link o altri risultati della ricerca."
+  },
+  {
+   "id": "C3",
+   "applicabile": true,
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "stato dato mandato di Animatore e di maintainer dello stesso a PuntoZero scarl, società in […] la verifica di qualificazione per",
+   "nota": "Per VBG il documento indica licenza, manutentore, comunità di PA e richiesta di verifica di qualificazione. Non dichiara interoperabilità, protezione dei dati, sicurezza e accessibilità."
+  },
+  {
+   "id": "C4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non scarta candidati o categorie a riuso od open source."
+  },
+  {
+   "id": "D1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Scelta di riuso."
+  },
+  {
+   "id": "D3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Scelta di riuso."
+  },
+  {
+   "id": "D4",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Scelta di riuso."
+  },
+  {
+   "id": "D6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Scelta di riuso."
+  },
+  {
+   "id": "E1",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie il proprietario."
+  },
+  {
+   "id": "E2",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie il proprietario."
+  },
+  {
+   "id": "E3",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Non si sceglie il proprietario."
+  },
+  {
+   "id": "F1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis."
+  },
+  {
+   "id": "F2",
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "riuso. Tra le attività da analizzare per l'individuazione dei costi ricadono l'adeguamento alle",
+   "nota": "L'atto avvia la stima dei costi di adeguamento e migrazione dei dati; il TCO sul ciclo di vita non è ancora presente."
+  },
+  {
+   "id": "F3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non stima un costo di uscita dalla nuova soluzione (non essenziale per il riuso)."
+  },
+  {
+   "id": "F6",
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Documento del 2022, anteriore al Regolamento ACN 2024."
+  },
+  {
+   "id": "G1",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non riporta un confronto da cui discende la decisione (requisito del progetto)."
+  },
+  {
+   "id": "G3",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Sono previste implementazioni specifiche per il Comune; il documento non indica titolarità del codice né rilascio con licenza aperta (requisito del progetto)."
+  },
+  {
+   "id": "G5",
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+  }
+ ],
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.28,
+ "fasi": {
+  "esigenze": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "riuso_open_source": {
+   "presente": true,
+   "sforzo": "descritto"
+  },
+  "scelta": {
+   "presente": true,
+   "sforzo": "sommario"
+  }
+ },
+ "fasi_mancanti": [],
+ "conformita_formale": "non_determinabile",
+ "merito": "non_determinabile",
+ "segnali": [
+  "I2",
+  "I9"
+ ],
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto",
+  "allegato_mancante",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Il documento è una determina che affida un servizio da 1.750 € oltre IVA per stimare i costi di adozione a riuso di VBG (Regione Umbria), in sostituzione di Civilia Open. È un passo intermedio di una valutazione ancora in corso. Descrive esigenze, volumi e integrazioni. Indica la soluzione a riuso con licenza EUPL 1.2, il manutentore e il catalogo Developers Italia, senza documentare la ricerca. Mancano il confronto con altre soluzioni e il TCO.",
+ "miglioramenti": [
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia (C2)",
+  "Allegare o pubblicare l'Analisi dei Fabbisogni con i requisiti indispensabili (B1)",
+  "Riportare la conformità di VBG su interoperabilità, protezione dei dati, sicurezza e accessibilità (C3)",
+  "Esporre il TCO sul ciclo di vita con adeguamento, migrazione, manutenzione e fonti dei costi (F2)",
+  "Prevedere titolarità e rilascio con licenza aperta delle personalizzazioni sviluppate per il Comune (G3)"
+ ],
+ "_meta": {
+  "sha256": "f7a3571be6f3db69d801415c9400c20ccafcbbaf90bd6e52758c7d107f5326c0",
+  "url": "https://pubblicazioneatti.comune.prato.it/doc/prato/DD_2022_0000813_3.pdf",
+  "modello": "claude-opus-5-5",
+  "skill_versione": "0.5 (12/12/2026)",
+  "impronta_skill": "db91930204c3",
+  "analizzato_il": "2026-12-13T11:31:39+01:00",
+  "testo_tagliato": false,
+  "costo_usd": 0.19407839999999998
+ },
+ "_calcolato": {
+  "completezza": "documento_parziale",
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.28,
+  "fasi": {
+   "esigenze": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "riuso_open_source": {
+    "presente": true,
+    "sforzo": "descritto"
+   },
+   "scelta": {
+    "presente": true,
+    "sforzo": "sommario"
+   }
+  },
+  "fasi_mancanti": [],
+  "conformita_formale": "non_determinabile",
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.5,
+    "scelta": 0.4
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 13,
+   "somma_qualita": 11
+  }
+ },
+ "_controlli": []
+}
