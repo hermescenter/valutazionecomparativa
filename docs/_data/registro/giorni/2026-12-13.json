@@ -2,7 +2,7 @@
  "data": "2026-12-13",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "5f1bd91c059f02b5"
+  "vc": "0ac0fde92e4392fe"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Cruscotto: pubblicata la metodologia completa, con spiegazioni su ogni colonna e valore",
-    "en": "Dashboard: full methodology published, with explanations for every column and value"
+    "it": "Cruscotto: pubblicata la metodologia completa, con spiegazioni su ogni titolo e valore",
+    "en": "Dashboard: full methodology published, with explanations for every heading and value"
    },
    "sintesi": {
-    "it": "Il cruscotto ha ora una sezione Metodologia: descrive raccolta dei documenti, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello usato, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione che compare con il mouse, il tasto Tab o un tocco; per merito, fasi e indice mostra il calcolo fatto sul singolo documento, così ogni punteggio è verificabile.",
-    "en": "The dashboard now has a Methodology section: it describes document collection, requirements and scale, the three answers with their phases, effort and merit, the model used, checks, human review, limitations and data. Every column heading and every value has an explanation that appears on mouse hover, with the Tab key or on tap; for merit, phases and index it shows the calculation for the individual document, so every score can be verified."
+    "it": "Il cruscotto ha ora una sezione Metodologia che descrive raccolta dei documenti, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello usato, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione consultabile con il mouse, la tastiera o un tocco; per merito, fasi e indice la spiegazione mostra il calcolo sul singolo documento, così ogni numero è verificabile.",
+    "en": "The dashboard now has a Methodology section describing document collection, requirements and scale, the three answers with their phases, effort and merit, the model used, checks, human review, limitations and data. Every column heading and every value has an explanation available via mouse, keyboard or tap; for merit, phases and index the explanation shows the calculation for the individual document, so every number can be verified."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@5ef159f2d3",
@@ -31,15 +31,15 @@
   {
    "id": "2026-12-13-vc-2",
    "contesto": "vc",
-   "tipo": "metodo",
+   "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "Roadmap: pianificate le interfacce web per gli skill di analisi e produzione",
-    "en": "Roadmap: web interfaces for the analysis and production skills planned"
+    "it": "Roadmap: interfacce web per gli skill di analisi e produzione, a priorità bassa",
+    "en": "Roadmap: web interfaces for the analysis and production skills, low priority"
    },
    "sintesi": {
-    "it": "Aggiunta alla roadmap, con priorità bassa, un'attività dedicata alle interfacce web per gli skill di analisi e di produzione delle valutazioni comparative, con prove comuni e diversi scenari su dove far girare il modello, tra cui un esperimento con Gemini Nano.",
-    "en": "A low-priority work item has been added to the roadmap for web interfaces to the skills for analysing and producing comparative assessments, with shared tests and several scenarios for where the model runs, including an experiment with Gemini Nano."
+    "it": "La roadmap include un nuovo filone di lavoro a priorità bassa: interfacce web per gli skill di analisi e di produzione delle valutazioni comparative, prove comuni e diversi scenari su dove far girare il modello, tra cui un esperimento con Gemini Nano.",
+    "en": "The roadmap includes a new low-priority line of work: web interfaces for the skills that analyse and produce comparative assessments, shared tests and several scenarios for where the model runs, including an experiment with Gemini Nano."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@40c5ab1120"
@@ -56,6 +56,32 @@
    "link": [
     "https://valutazionecomparativa.it/roadmap.html"
    ]
+  },
+  {
+   "id": "2026-12-13-vc-3",
+   "contesto": "vc",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Nuova regola di lavoro: un ticket pubblico per ogni attività, aggiornato e chiuso con l'esito",
+    "en": "New working rule: a public ticket for every task, kept up to date and closed with the outcome"
+   },
+   "sintesi": {
+    "it": "Ogni lavoro del progetto ha ora un ticket GitHub aperto prima di iniziare, documentato, aggiornato durante il lavoro e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato con ticket a posteriori, rendendo il percorso del progetto più tracciabile.",
+    "en": "Every piece of project work now has a GitHub ticket opened before starting, documented, updated during the work and closed with the outcome; follow-ups go into a new ticket linked to the previous one. Work already done has been documented with retrospective tickets, making the project's history easier to trace."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@401119d94f"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#38",
+    "hermescenter/valutazionecomparativa#46",
+    "hermescenter/valutazionecomparativa#47",
+    "hermescenter/valutazionecomparativa#50",
+    "hermescenter/valutazionecomparativa#51"
+   ],
+   "link": []
   }
  ],
  "kpi": {
