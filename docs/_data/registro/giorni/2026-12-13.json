@@ -2,7 +2,7 @@
  "data": "2026-12-13",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "0ac0fde92e4392fe"
+  "vc": "0723ddf065fc8280"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Cruscotto: pubblicata la metodologia completa, con spiegazioni su ogni titolo e valore",
-    "en": "Dashboard: full methodology published, with explanations for every heading and value"
+    "it": "Cruscotto: pubblicata la metodologia completa, con spiegazioni su ogni colonna e valore",
+    "en": "Dashboard: full methodology published, with explanations for every column and value"
    },
    "sintesi": {
-    "it": "Il cruscotto ha ora una sezione Metodologia che descrive raccolta dei documenti, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello usato, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione consultabile con il mouse, la tastiera o un tocco; per merito, fasi e indice la spiegazione mostra il calcolo sul singolo documento, così ogni numero è verificabile.",
-    "en": "The dashboard now has a Methodology section describing document collection, requirements and scale, the three answers with their phases, effort and merit, the model used, checks, human review, limitations and data. Every column heading and every value has an explanation available via mouse, keyboard or tap; for merit, phases and index the explanation shows the calculation for the individual document, so every number can be verified."
+    "it": "Il cruscotto ha ora una sezione Metodologia che descrive raccolta, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione che compare con il mouse, il tasto Tab o un tocco; per merito, fasi e indice mostra il calcolo del singolo documento, così ogni numero è verificabile.",
+    "en": "The dashboard now has a Methodology section describing collection, requirements and scale, the three answers with their phases, effort and merit, model, checks, human review, limitations and data. Every column heading and every value has an explanation that appears on mouse hover, Tab key or tap; for merit, phases and index it shows the calculation for the individual document, so every number can be checked."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@5ef159f2d3",
@@ -31,15 +31,39 @@
   {
    "id": "2026-12-13-vc-2",
    "contesto": "vc",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Base dati: 153 nuovi documenti candidati dalla ricerca web e arricchimento riprendibile",
+    "en": "Database: 153 new candidate documents from web search and resumable enrichment"
+   },
+   "sintesi": {
+    "it": "Una ricerca sul web divisa per aree (Nord, Centro, Sud, Isole, enti centrali e regioni, università e sanità, prodotti) ha individuato 153 nuovi punti di partenza, esclusi i 123 indirizzi già noti. Una nuova procedura li importa, scarica, classifica, analizza con i criteri attuali e pubblica, riprendendo da dove si era fermata; i risultati arriveranno man mano che l'elaborazione procede.",
+    "en": "A web search split by area (North, Centre, South, Islands, central bodies and regions, universities and healthcare, products) found 153 new starting points, excluding the 123 addresses already known. A new procedure imports, downloads, classifies, analyses them with the current criteria and publishes them, resuming from where it stopped; results will appear as processing proceeds."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@f3b99aebd5"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#47"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-13-vc-3",
+   "contesto": "vc",
    "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "Roadmap: interfacce web per gli skill di analisi e produzione, a priorità bassa",
+    "it": "Roadmap: interfacce web per gli skill di analisi e produzione, a bassa priorità",
     "en": "Roadmap: web interfaces for the analysis and production skills, low priority"
    },
    "sintesi": {
-    "it": "La roadmap include un nuovo filone di lavoro a priorità bassa: interfacce web per gli skill di analisi e di produzione delle valutazioni comparative, prove comuni e diversi scenari su dove far girare il modello, tra cui un esperimento con Gemini Nano.",
-    "en": "The roadmap includes a new low-priority line of work: web interfaces for the skills that analyse and produce comparative assessments, shared tests and several scenarios for where the model runs, including an experiment with Gemini Nano."
+    "it": "La roadmap include ora un'epica (#30) con le interfacce web per l'analisi (#31) e la produzione (#32) delle valutazioni comparative, le prove comuni (#33) e gli scenari su dove far girare il modello (#34-#37), con Gemini Nano come esperimento.",
+    "en": "The roadmap now includes an epic (#30) with web interfaces for the analysis (#31) and production (#32) of comparative assessments, shared tests (#33) and scenarios on where to run the model (#34-#37), with Gemini Nano as an experiment."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@40c5ab1120"
@@ -58,17 +82,17 @@
    ]
   },
   {
-   "id": "2026-12-13-vc-3",
+   "id": "2026-12-13-vc-4",
    "contesto": "vc",
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Nuova regola di lavoro: un ticket pubblico per ogni attività, aggiornato e chiuso con l'esito",
-    "en": "New working rule: a public ticket for every task, kept up to date and closed with the outcome"
+    "it": "Regola di lavoro: un ticket pubblico per ogni attività, aggiornato e chiuso con l'esito",
+    "en": "Working rule: one public ticket for every task, kept updated and closed with the outcome"
    },
    "sintesi": {
-    "it": "Ogni lavoro del progetto ha ora un ticket GitHub aperto prima di iniziare, documentato, aggiornato durante il lavoro e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato con ticket a posteriori, rendendo il percorso del progetto più tracciabile.",
-    "en": "Every piece of project work now has a GitHub ticket opened before starting, documented, updated during the work and closed with the outcome; follow-ups go into a new ticket linked to the previous one. Work already done has been documented with retrospective tickets, making the project's history easier to trace."
+    "it": "Per decisione di Fabio (D-34), ogni lavoro ha un ticket GitHub aperto prima di iniziare, documentato, aggiornato e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato a posteriori (#38-#46) e quello in corso in #47-#50.",
+    "en": "By Fabio's decision (D-34), every task has a GitHub ticket opened before starting, documented, kept updated and closed with the outcome; follow-ups go into a new ticket linked to the previous one. Work already done has been documented retrospectively (#38-#46) and ongoing work in #47-#50."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@401119d94f"
