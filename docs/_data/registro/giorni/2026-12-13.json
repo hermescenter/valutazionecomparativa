@@ -2,7 +2,7 @@
  "data": "2026-12-13",
  "settimana": "2026-W50",
  "fonte": {
-  "vc": "59934f189b5636bb"
+  "vc": "5f1bd91c059f02b5"
  },
  "voci": [
   {
@@ -11,17 +11,18 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Cruscotto: pubblicata la metodologia completa e le spiegazioni su titoli e valori",
-    "en": "Dashboard: full methodology published, with explanations for headings and values"
+    "it": "Cruscotto: pubblicata la metodologia completa, con spiegazioni su ogni colonna e valore",
+    "en": "Dashboard: full methodology published, with explanations for every column and value"
    },
    "sintesi": {
-    "it": "Il cruscotto ha ora una sezione Metodologia che descrive raccolta, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione accessibile con il mouse, il tasto Tab o un tocco; per merito, fasi e indice mostra il calcolo fatto sul singolo documento, così ogni punteggio è verificabile.",
-    "en": "The dashboard now has a Methodology section describing data collection, requirements and scale, the three answers with their phases, effort and merit, model, checks, human review, limits and data. Every column heading and every value has an explanation available via mouse, Tab key or tap; for merit, phases and index it shows the calculation for the individual document, so every score can be verified."
+    "it": "Il cruscotto ha ora una sezione Metodologia: descrive raccolta dei documenti, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello usato, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione che compare con il mouse, il tasto Tab o un tocco; per merito, fasi e indice mostra il calcolo fatto sul singolo documento, così ogni punteggio è verificabile.",
+    "en": "The dashboard now has a Methodology section: it describes document collection, requirements and scale, the three answers with their phases, effort and merit, the model used, checks, human review, limitations and data. Every column heading and every value has an explanation that appears on mouse hover, with the Tab key or on tap; for merit, phases and index it shows the calculation for the individual document, so every score can be verified."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@5ef159f2d3"
+    "hermescenter/valutazionecomparativa@5ef159f2d3",
+    "hermescenter/valutazionecomparativa@09df8d4533"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": [
     "https://valutazionecomparativa.it/cruscotto.html"
@@ -30,22 +31,31 @@
   {
    "id": "2026-12-13-vc-2",
    "contesto": "vc",
-   "tipo": "bugfix",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Cruscotto: risolto un conflitto grafico tra riquadri di sforzo e fasi della roadmap",
-    "en": "Dashboard: fixed a display conflict between effort boxes and roadmap phases"
+    "it": "Roadmap: pianificate le interfacce web per gli skill di analisi e produzione",
+    "en": "Roadmap: web interfaces for the analysis and production skills planned"
    },
    "sintesi": {
-    "it": "I riquadri che mostrano lo sforzo usano ora uno stile proprio e non interferiscono più con la visualizzazione delle fasi della roadmap.",
-    "en": "The boxes showing effort now use their own style and no longer interfere with the display of the roadmap phases."
+    "it": "Aggiunta alla roadmap, con priorità bassa, un'attività dedicata alle interfacce web per gli skill di analisi e di produzione delle valutazioni comparative, con prove comuni e diversi scenari su dove far girare il modello, tra cui un esperimento con Gemini Nano.",
+    "en": "A low-priority work item has been added to the roadmap for web interfaces to the skills for analysing and producing comparative assessments, with shared tests and several scenarios for where the model runs, including an experiment with Gemini Nano."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@09df8d4533"
+    "hermescenter/valutazionecomparativa@40c5ab1120"
    ],
    "n_commit": 1,
-   "issue": [],
-   "link": []
+   "issue": [
+    "hermescenter/valutazionecomparativa#30",
+    "hermescenter/valutazionecomparativa#31",
+    "hermescenter/valutazionecomparativa#32",
+    "hermescenter/valutazionecomparativa#33",
+    "hermescenter/valutazionecomparativa#34",
+    "hermescenter/valutazionecomparativa#37"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/roadmap.html"
+   ]
   }
  ],
  "kpi": {
