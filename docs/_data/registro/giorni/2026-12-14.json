@@ -1,8 +1,62 @@
 {
  "data": "2026-12-14",
  "settimana": "2026-W51",
- "fonte": {},
- "voci": [],
+ "fonte": {
+  "vc": "d22dc0220d354afa"
+ },
+ "voci": [
+  {
+   "id": "2026-12-14-vc-1",
+   "contesto": "vc",
+   "tipo": "sviluppo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Avviata la raccolta di un corpo di atti di acquisto di software, con una pagina per i numeri",
+    "en": "Collection of a body of software procurement documents started, with a page for the figures"
+   },
+   "sintesi": {
+    "it": "Una nuova procedura sceglie un campione stratificato di acquisti di software (per CIG), ne recupera gli atti dai portali delle amministrazioni e cerca nei testi i richiami all'art. 68, alla valutazione comparativa, al riuso, al comma 1-ter e all'open source. Il materiale viene esportato come dati aperti e preparato per l'analisi con modelli linguistici. La pagina dei numeri è online, ma i risultati saranno pubblicati solo a raccolta conclusa.",
+    "en": "A new pipeline selects a stratified sample of software purchases (by CIG), retrieves their documents from the administrations' portals and searches the texts for references to Art. 68, comparative assessment, reuse, paragraph 1-ter and open source. The material is exported as open data and prepared for analysis with language models. The figures page is online, but results will be published only once collection is complete."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@3cd3e4264e"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#53"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/numeri.html",
+    "https://valutazionecomparativa.it/base-dati.html"
+   ]
+  },
+  {
+   "id": "2026-12-14-vc-2",
+   "contesto": "vc",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Recupero degli atti più affidabile su portali con moduli di ricerca e configurazioni datate",
+    "en": "More reliable document retrieval from portals with search forms and older configurations"
+   },
+   "sintesi": {
+    "it": "La raccolta ora interroga direttamente i moduli pubblici di ricerca per CIG, apre le pagine di dettaglio dei portali ASP.NET e i siti con impostazioni di sicurezza datate, e smette di interrogare un sito dopo tre rifiuti consecutivi. I file già scaricati passano subito all'archivio della base dati, perché alcuni link agli allegati scadono e non si possono riaprire in seguito.",
+    "en": "The collection now queries public CIG search forms directly, opens detail pages on ASP.NET portals and sites with outdated security settings, and stops querying a site after three consecutive refusals. Files already downloaded go straight into the database archive, because some attachment links expire and cannot be reopened later."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@f4d472412a",
+    "hermescenter/valutazionecomparativa@8ad665a2b0",
+    "hermescenter/valutazionecomparativa@18d72eb449"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/valutazionecomparativa#53"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/base-dati.html"
+   ]
+  }
+ ],
  "kpi": {
   "valutazioni": 75,
   "candidati": 134,
