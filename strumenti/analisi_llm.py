@@ -49,7 +49,7 @@ def versione_skill():
 
 ESSENZIALI = {"A3", "B4", "C2", "C4", "D1", "E1", "E3", "F3"}  # ⛔ in requisiti.md
 # fase → (requisiti della fase, requisiti chiave che devono avere qualità ≥ 1 se si applicano)
-FASI = {"esigenze": (("B1", "B4", "B5"), ("B1",)),
+FASI = {"esigenze": (("B1", "B4", "B5"), ("B1", "B4")),
         "riuso_open_source": (("C2", "C3", "C4", "D1", "D3", "D4", "D6"), ("C2", "D1")),
         "scelta": (("A3", "E1", "E2", "E3", "F1", "F2", "F3", "F6", "G1"), ("A3", "E1"))}
 VECCHIO_MOTIVO = {"rinvio_a_documento_non_fornito": "valutazione_in_altro_atto", "modulo_d_ordine": "modulo_d_ordine",

@@ -23,7 +23,7 @@
   // requisiti di ogni fase e requisiti chiave (come in strumenti/analisi_llm.py e in requisiti.html)
   var MEMBRI = {esigenze: ["B1", "B4", "B5"], riuso_open_source: ["C2", "C3", "C4", "D1", "D3", "D4", "D6"],
     scelta: ["A3", "E1", "E2", "E3", "F1", "F2", "F3", "F6", "G1"]};
-  var CHIAVE = {esigenze: "B1", riuso_open_source: "C2 e, se si applica, D1", scelta: "A3 e, se si applica, E1"};
+  var CHIAVE = {esigenze: "B1 e B4 (niente marchi senza motivazione)", riuso_open_source: "C2 e, se si applica, D1", scelta: "A3 e, se si applica, E1"};
   var FASE_DI = {}; Object.keys(MEMBRI).forEach(function (k) { MEMBRI[k].forEach(function (id) { FASE_DI[id] = k; }); });
   var QUAL = {0: "nulla, oppure solo formula di rito, copia della norma o autodichiarazione", 1: "dichiarato senza elementi verificabili",
     2: "fatti specifici del caso (nomi, cifre, link), ma incompleti", 3: "completo e verificabile da un terzo"};

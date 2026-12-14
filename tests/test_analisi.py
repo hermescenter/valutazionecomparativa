@@ -89,3 +89,9 @@ def test_f3_essenziale_solo_per_proprietario():
     s = scheda([r("A3", 2, C), r("F3", 0)], scelta="riuso")
     calc, _ = A.controlla(s, TESTO)
     assert "F3" not in calc["essenziali_mancanti"]
+
+
+def test_marchio_senza_motivazione_non_conforme_formale():
+    s = scheda([r("B1", 2, C), r("B4", 0), r("C2", 2, C), r("D1", 1, C), r("A3", 2, C), r("E1", 1, C)])
+    calc, _ = A.controlla(s, TESTO)
+    assert calc["fasi_mancanti"] == ["esigenze"] and calc["conformita_formale"] == "non_conforme"

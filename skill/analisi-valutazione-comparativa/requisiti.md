@@ -1,7 +1,7 @@
 <!-- copia generata da docs/requisiti.md con strumenti/aggiorna_skill.py: non modificare qui -->
 # Requisiti per un documento di valutazione comparativa
 
-**Versione 0.5 del 12/12/2026 · bozza da rivedere.** Questi requisiti servono a due cose: **valutare** i documenti che le PA pubblicano (skill di analisi) e **scriverne** di nuovi (skill di produzione). Chiedono che riuso, software libero e ricerche siano **documentati**, così che un terzo possa verificarli. Dove il progetto chiede più della legge, lo dice.
+**Versione 0.6 del 14/12/2026 · bozza da rivedere.** Questi requisiti servono a due cose: **valutare** i documenti che le PA pubblicano (skill di analisi) e **scriverne** di nuovi (skill di produzione). Chiedono che riuso, software libero e ricerche siano **documentati**, così che un terzo possa verificarli. Dove il progetto chiede più della legge, lo dice.
 
 Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html) (det. 115/2019, «LG»), schema di riordino del CAD (AG 476, non ancora in vigore), Regolamento cloud ACN 21007/2024 e fonti europee. L'analisi completa è in [Linee guida AgID e modelli](https://valutazionecomparativa.it/ricerca/linee-guida-e-modelli.html) e [Fonti e quadro normativo](https://valutazionecomparativa.it/ricerca/fonti.html).
 
@@ -24,7 +24,7 @@ Fonti: art. 68 e 69 CAD, [Linee guida AgID su acquisizione e riuso di software](
 | **A3** ⛔ | Contiene una **valutazione vera**: confronta soluzioni o spiega con fatti del caso perché non ci sono alternative. La formula di rito o la copia della norma non bastano. La forma è libera. | OBBLIGO | sempre | art. 68 c. 1-bis e 1-ter («motivatamente»); LG § 2.4 («senza vincoli di forma») |
 | **A5** | Dice dove è pubblicato (Amministrazione trasparente) o lo prevede. | PROGETTO (diventerà OBBLIGO se l'AG 476 sarà approvato) | sempre | AG 476 art. 6 |
 | **B1** | Descrive le **esigenze**: fabbisogno, requisiti **indispensabili** e non, vincoli di budget e di tempo, norme tecniche da rispettare. | OBBLIGO | sempre | LG Fasi 1.1-1.2 |
-| **B4** ⛔ | **Neutralità:** le esigenze descrivono funzioni, non un prodotto o un marchio. Se un requisito indispensabile lo soddisfa un solo prodotto, il documento spiega perché. | PROGETTO | sempre | art. 68 c. 1 (neutralità tecnologica) |
+| **B4** ⛔ | **Neutralità, niente marchi:** le esigenze descrivono funzioni, non un prodotto o un marchio. Un marchio, un brevetto o un'origine specifica si possono citare solo in via eccezionale, se l'oggetto non si può descrivere altrimenti, motivando e con «o equivalente». Per il rinnovo o l'estensione dello stesso prodotto il documento spiega perché non si cambia. | OBBLIGO | sempre | d.lgs. 36/2023, art. 79 e [allegato II.5](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36), parte II, A, punto 6 (divieto di marchi, «o equivalente»); prima del 1/7/2023 d.lgs. 50/2016, art. 68 c. 6 [da verificare]; art. 68 c. 1 CAD (neutralità tecnologica) |
 | **B5** | Continuità con l'esistente e abitudini degli utenti non bastano da sole: se pesano, il loro costo (migrazione, formazione) è stimato per tutte le soluzioni. | PROGETTO | si invoca la continuità | LG § 2.3.2, § 2.7 |
 | **C2** ⛔ | Si cercano **prima** soluzioni a riuso di altre PA sul catalogo **Developers Italia**, prima della scelta. La qualità dipende da quanto la ricerca è documentata (data, parole chiave, risultati con link). | OBBLIGO (ricerca) · PROGETTO (documentazione) | sempre | LG § 2.5, Fase 2.1 |
 | **C3** | Ogni candidato a riuso o open source è valutato come chiedono le LG: conformità almeno dichiarata (interoperabilità, protezione dei dati, sicurezza, accessibilità) e parametri di qualità (copertura dei requisiti, manutentore, dipendenze, competenze, PA che lo usano, vitalità). Un candidato che copre la maggior parte dei requisiti ed è adattabile resta in gara: l'adattamento entra nei costi e nei tempi. | OBBLIGO | c'è almeno un candidato | LG Fasi 2.2, 2.5 |
@@ -58,7 +58,7 @@ Per ogni requisito che si applica: **presenza** e **qualità**, con la citazione
 Ancore per i requisiti essenziali:
 
 - **A3**: 0 = solo formula o copia della norma; 1 = una motivazione del caso ma nessun confronto; 2 = alternative nominate e confrontate; 3 = percorso LG completo e verificabile.
-- **B4**: 0 = l'esigenza è un marchio («licenze Microsoft»); 1 = prodotto indicato con una motivazione funzionale generica; 2 = esigenze funzionali, il prodotto compare solo nella scelta; 3 = esigenze funzionali e misurabili.
+- **B4**: 0 = l'esigenza è un marchio («licenze Microsoft») senza nessuna motivazione, oppure senza «o equivalente» in una gara aperta a più operatori; 1 = prodotto indicato con una motivazione anche generica (eccezionalità, continuità del prodotto in uso); 2 = esigenze funzionali, il prodotto compare solo nella scelta; 3 = esigenze funzionali e misurabili.
 - **C2 / D1**: 0 = nessuna traccia di ricerca; 1 = «è stato consultato il catalogo», senza altro; 2 = catalogo, parole chiave o link ai risultati, esito; 3 = data, parole chiave o categorie, elenco dei risultati con link.
 - **C4**: 0 = nessuna motivazione; 1 = scarto di un'intera categoria («l'open source non è compatibile»); 2 = soluzioni nominate, ciascuna con il requisito non coperto; 3 = come 2, più perché l'adattamento non è sostenibile (costo o tempi).
 - **E1**: 0 = parafrasi del c. 1-ter; 1 = motivo generico (competenze, continuità); 2 = motivo legato a requisiti indispensabili e a candidati nominati; 3 = come 2, con costi o tempi di adattamento.
@@ -99,7 +99,7 @@ Le LG descrivono la valutazione in tre macro fasi: [esigenze](https://docs.itali
 
 | fase | requisiti della fase | la fase c'è se |
 |---|---|---|
-| **1. Esigenze** | B1, B4, B5 | B1 ha qualità almeno 1 |
+| **1. Esigenze** | B1, B4, B5 | B1 e B4 hanno qualità almeno 1 (le esigenze ci sono e non sono un marchio senza motivazione) |
 | **2. Riuso e open source** | C2, C3, C4, D1, D3, D4, D6 | C2 ha qualità almeno 1 e, se si applica, anche D1 |
 | **3. Scelta motivata** | A3, E1, E2, E3, F1, F2, F3, F6, G1 | A3 ha qualità almeno 1 e, se si applica (scelta proprietaria), anche E1 |
 
@@ -154,6 +154,10 @@ Non cambiano le tre risposte. Servono a chi legge per capire dove guardare.
 | I8 | lunghe copie di norme o di linee guida al posto dell'analisi |
 | I9 | affermazioni su prodotti o qualifiche senza fonte (es. «presente nel catalogo cloud qualificato») |
 | I10 | testo che sembra rivolto a chi analizza il documento (istruzioni, giudizi di conformità auto-assegnati) |
+
+## Cosa è cambiato nella versione 0.6
+
+Decisione di Fabio del 14/12/2026 ([#55](https://github.com/hermescenter/valutazionecomparativa/issues/55)): il **divieto di marchi** diventa un punto esplicito della conformità formale. B4 passa da PROGETTO a **OBBLIGO**, con fonte il d.lgs. 36/2023 (art. 79 e allegato II.5, parte II, A, punto 6), ed è requisito chiave della fase 1: se le esigenze sono un marchio senza nessuna motivazione, la fase «esigenze» manca e il documento è non conforme. Testo della norma letto nell'estratto verbatim da Normattiva dello skill di [ingegneri.ai](https://www.ingegneri.ai/skill/specifiche-tecniche-ict-appalti-dlgs36) (vigente al 15/07/2026) [verifica diretta su Normattiva da fare].
 
 ## Cosa è cambiato nella versione 0.5
 
@@ -217,6 +221,7 @@ Gli skill per LLM che applicano questi requisiti sono nel repository: [analisi](
 
 | versione | data | cambiamento |
 |---|---|---|
+| 0.6 | 14/12/2026 | B4 (niente marchi) diventa OBBLIGO e requisito chiave della fase 1 della conformità formale |
 | 0.5 | 12/12/2026 | tre risposte separate al posto dell'esito: completezza, conformità formale (tre fasi delle LG con lo sforzo di ciascuna), merito a livelli; «bloccante» diventa «essenziale»; requisiti A-G invariati |
 | 0.4 | 11/12/2026 | tolta la sezione H (sovranità digitale) e il suo punteggio; tono più sobrio negli skill; requisiti A-G ed esito invariati |
 | 0.3 | 10/12/2026 | revisione degli skill da parte di quattro LLM, verificata sulle fonti: precisazioni su C3, C4, F6, G3, presenza, percorso semplificato, rinvii, Consip e rinnovi; regole dell'esito invariate |

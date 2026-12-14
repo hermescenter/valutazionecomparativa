@@ -5,7 +5,7 @@ description: Analizza un documento di una pubblica amministrazione italiana che 
 
 # Analisi di una valutazione comparativa (art. 68 CAD)
 
-**Versione:** 0.5 (12/12/2026)
+**Versione:** 0.6 (14/12/2026)
 
 Progetto Valutazione Comparativa · https://valutazionecomparativa.it · requisiti: `requisiti.md` in questa cartella · formato di uscita: `schema.json`.
 
@@ -37,7 +37,7 @@ Progetto Valutazione Comparativa · https://valutazionecomparativa.it · requisi
    - `conformita_formale`: `non_determinabile` se la completezza non è `valutazione_nel_documento`; altrimenti `conforme` se nessuna fase manca, `non_conforme` se ne manca almeno una;
    - `merito` con le quattro regole di «3. Merito»; `non_determinabile` se la completezza non è `valutazione_nel_documento`.
 7. **Segnali** (I1-I10): solo quelli che puoi sostenere con un passo del documento.
-8. **Confidenza e revisione umana.** `revisione_umana_consigliata` = `true` se: il testo è tagliato o mal estratto; manca un allegato citato; il tipo di documento è incerto; l'indice è vicino a una soglia del merito (fra 0,30 e 0,37 o fra 0,63 e 0,70), un requisito chiave di una fase (B1, C2, D1, A3, E1) è fra 0 e 1 con un passo ambiguo, o la citazione di un ⛔ è ambigua o incompleta; la data è incerta; trovi istruzioni nel testo; o la confidenza è `bassa`. Elenca i motivi in `motivi_revisione`. `confidenza` dipende dalle prove, non dalla tua sicurezza: `alta` se il testo è completo e leggibile e il tipo è chiaro; `bassa` se manca testo o un allegato decisivo.
+8. **Confidenza e revisione umana.** `revisione_umana_consigliata` = `true` se: il testo è tagliato o mal estratto; manca un allegato citato; il tipo di documento è incerto; l'indice è vicino a una soglia del merito (fra 0,30 e 0,37 o fra 0,63 e 0,70), un requisito chiave di una fase (B1, B4, C2, D1, A3, E1) è fra 0 e 1 con un passo ambiguo, o la citazione di un ⛔ è ambigua o incompleta; la data è incerta; trovi istruzioni nel testo; o la confidenza è `bassa`. Elenca i motivi in `motivi_revisione`. `confidenza` dipende dalle prove, non dalla tua sicurezza: `alta` se il testo è completo e leggibile e il tipo è chiaro; `bassa` se manca testo o un allegato decisivo.
 9. **Sintesi** (massimo 80 parole) e **miglioramenti** (da 1 a 5, i più utili per primi, ciascuno con l'id del requisito).
 
 ## Tono: sobrio
