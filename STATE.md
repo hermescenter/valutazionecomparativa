@@ -33,7 +33,7 @@
   - Manca: scelte A-13 e A-14, revisione legale (#20), testo allineato al decreto in GU, caselle PEC reali e via libera di Fabio.
 
 ## Da fare (prossimi passi)
-- **Obiettivo 10 (14/12/2026, D-36):** analisi economica ed econometrica, epica #60 con #61-#68, Fase 6 della roadmap. Primo passo: knowledge base (#61).
+- **Obiettivo 10 (14/12/2026, D-36):** analisi economica ed econometrica, epica #60 con #61-#70, Fase 6 della roadmap. Primo passo: knowledge base (#61). D-37: valutazioni pre-fatte per le soluzioni più usate (#69) e modelli econometrici prima della stima del risparmio mancato (#70), che servirà a Preferiamo Software Libero 0.2-0.3 e alle Corti dei conti.
 - **GitHub (#59):** descrizione, homepage e argomenti aggiornati il 14/12/2026; anteprima social caricata il 14/12/2026 (`docs/brand/png/anteprima-github.png`). Al cambio di indirizzo o di logo: vedi AGENTS.md § 4.
 - **Approfondimenti e contatti (14/12/2026, #57, #58):** pagina `approfondimenti.html` con 150 letture di terzi (dati in `docs/_data/approfondimenti.json`, ricerca in `lavoro/approfondimenti/`). Contatti tracciati in `comunicazione/contatti.csv`: inviati ingegneri.ai #530 e #531, web app AgID/Nexa teamdigitale/devita-ccros-valcomp-software-pa#2. Bozze email e LinkedIn per Fabio in `comunicazione/bozze-contatti/lotto-1-2026-12-14.md` (10 persone): le invia Fabio.
 - **Requisiti e skill 0.6 (14/12/2026, D-35, #55):** B4 (niente marchi, d.lgs. 36/2023 all. II.5) è OBBLIGO e requisito chiave della fase «esigenze». Rianalisi di tutte le schede lanciata con `strumenti/arricchisci.sh dati/semi/ricerca-web-2026-12-13.csv` (staccata; riprende se rilanciata; pubblica da sola). Contributo a ingegneri.ai: ingegneri-livorno/skill-per-ingegneri#530 e #531 (#56).
