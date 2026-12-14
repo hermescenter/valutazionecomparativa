@@ -13,6 +13,7 @@ Ogni fase è idempotente e riprendibile; lo stato sta in $VC_DATI/corpo/corpo.sq
   segnali             segnali per documento (art. 68 CAD, valutazione comparativa, riuso, comma 1-ter, open source)
   base-dati           CIG dei documenti già nella base dati del progetto (valutazioni.sqlite)
   esporta             dati/export/corpo.csv e il file di semi dati/semi/corpo-<data>.csv
+  consegna --semi F   passa alla base dati del progetto i file degli atti del file dei semi (per arricchisci.sh)
   ripassa [--esiti E] toglie i tentativi con quegli esiti (si rifanno al prossimo giro di «atti»)
   stato               conteggi
 
@@ -949,6 +950,43 @@ def cmd_esporta(db, a):
     print(f"esporta: {len(rr)} righe in {p.relative_to(REPO)}, {len(semi)} semi in {ps.relative_to(REPO)}", flush=True)
 
 
+def sbusta(b):
+    """Contenuto di una busta .p7m (CAdES) o il file stesso."""
+    if b[:4] == b"%PDF" or b[:2] == b"PK":
+        return b
+    with tempfile.TemporaryDirectory(dir=TMP) as t:
+        i, o = Path(t) / "x.p7m", Path(t) / "x.out"
+        i.write_bytes(b)
+        for forma in ("DER", "PEM", "SMIME"):
+            subprocess.run(["openssl", "smime", "-verify", "-noverify", "-inform", forma, "-in", str(i), "-out", str(o)],
+                           capture_output=True, timeout=120)
+            if o.exists() and o.stat().st_size > 100:
+                return o.read_bytes()
+    return b
+
+
+def cmd_consegna(db, a):
+    """Passa alla base dati del progetto (valutazioni.sqlite) i file degli atti nel file dei semi, già scaricati qui:
+    molti link agli allegati (es. Halley con token) non si riaprono a freddo. Poi arricchisci.sh li analizza."""
+    sys.path.insert(0, str(REPO / "raccolta"))
+    import vc_raccolta as V
+    vdb = V.apri(a.dati)
+    V.cmd_semi_importa(vdb, argparse.Namespace(file=[a.semi]))
+    n = 0
+    for r in csv.DictReader(open(a.semi, encoding="utf-8")):
+        d = db.execute("SELECT percorso, mime FROM documento WHERE url=? AND percorso!='' LIMIT 1", (r["url"],)).fetchone()
+        if not d or not Path(d["percorso"]).exists():
+            continue
+        if vdb.execute("SELECT 1 FROM semi WHERE url=? AND stato='scaricato'", (r["url"],)).fetchone():
+            continue
+        b = sbusta(Path(d["percorso"]).read_bytes())
+        V.archivia(vdb, a.dati, r["url"], r["url"], V.Risposta(r["url"], "application/pdf" if b[:4] == b"%PDF" else d["mime"]), b)
+        vdb.execute("UPDATE semi SET stato='scaricato', ultimo_tentativo=?, errore=NULL WHERE url=?", (ora(), r["url"]))
+        vdb.commit()
+        n += 1
+    print(f"consegna: {n} atti passati alla base dati", flush=True)
+
+
 def cmd_stato(db, a):
     print("CIG nell'universo:", db.execute("SELECT COUNT(*) FROM cig").fetchone()[0])
     print("per fonte:", dict(db.execute("SELECT fonte, COUNT(*) FROM cig GROUP BY fonte").fetchall()))
@@ -974,6 +1012,8 @@ def main():
     x.add_argument("--obiettivo", type=int, default=500)
     x.add_argument("--limite", type=int, default=0)
     x.add_argument("--lotto", type=int, default=0)
+    x = sp.add_parser("consegna")
+    x.add_argument("--semi", required=True)
     x = sp.add_parser("ripassa")
     x.add_argument("--esiti", default="pagina,non-trovato,errore")
     x = sp.add_parser("esporta")
@@ -984,7 +1024,7 @@ def main():
     requests.packages.urllib3.disable_warnings()
     db = apri(a.dati)
     {"campione": cmd_campione, "riusa": cmd_riusa, "atti": cmd_atti, "testo": cmd_testo, "segnali": cmd_segnali,
-     "categoria": cmd_categoria, "base-dati": cmd_base_dati, "ripassa": cmd_ripassa, "esporta": cmd_esporta, "stato": cmd_stato}[a.cmd](db, a)
+     "categoria": cmd_categoria, "base-dati": cmd_base_dati, "ripassa": cmd_ripassa, "consegna": cmd_consegna, "esporta": cmd_esporta, "stato": cmd_stato}[a.cmd](db, a)
 
 
 if __name__ == "__main__":

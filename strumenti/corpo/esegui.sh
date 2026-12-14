@@ -51,6 +51,7 @@ Claude-Session: https://claude.ai/code/session_01D25ELQLPLC7nFjSUUAYAhY"
 fi
 # analisi LLM dei soli atti che citano l'art. 68 o una valutazione comparativa (ha il suo lock e il suo log)
 if [ -s "$SEMI" ] && [ "$(wc -l < "$SEMI")" -gt 1 ]; then
+  proprietario "$C consegna --semi $SEMI" || echo "ATTENZIONE: consegna dei file alla base dati"
   strumenti/arricchisci.sh "$SEMI"
 fi
 echo "FINE $(date '+%F %T')"

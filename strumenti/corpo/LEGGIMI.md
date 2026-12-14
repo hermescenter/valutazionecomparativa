@@ -18,6 +18,7 @@ Tutte in `corpo.py`; ognuna è idempotente e riprende da dove si è fermata. Sta
 | `segnali` | Ricerche di testo per documento (versione in `V_SEGNALI`): art. 68 con un rinvio al CAD entro 250 caratteri; «valutazione comparativa» entro 400 caratteri da parole sul software; Developers Italia, catalogo, riuso del software, art. 69 CAD; comma 1-ter vicino all'art. 68 o «impossibilità» di riuso/open source; software libero / open source; CIG citati; tipo di atto dalle prime righe. |
 | `categoria` | Prima regola che corrisponde in `categorie.yaml` (oggetto, CPV, fornitore, classe). |
 | `esporta` | `dati/export/corpo.csv` (CC BY-SA 4.0, una riga per CIG tentato o con documenti) e `dati/semi/corpo-<data>.csv` con i soli atti che citano l'art. 68 o la valutazione comparativa, per l'analisi LLM con `strumenti/arricchisci.sh`. |
+| `consegna --semi F` | Passa alla base dati del progetto (`valutazioni.sqlite`, archivio) i file degli atti del file dei semi, già scaricati qui: molti link agli allegati (es. Halley, con un token di sessione) non si riaprono a freddo. Va prima di `strumenti/arricchisci.sh`. |
 | `ripassa --esiti …` | Toglie i tentativi con quegli esiti, così il prossimo `atti` li rifà (dopo un miglioramento degli adattatori). |
 | `stato` | Conteggi. |
 
@@ -37,7 +38,7 @@ Tutto insieme, staccato dalla sessione (lock, `nice`, log in `lavoro/corpo.log`)
 
     setsid nohup strumenti/corpo/esegui.sh >/dev/null 2>&1 </dev/null &
 
-Riprende da solo dai CIG non ancora tentati. Quando i CIG con l'atto arrivano a 500 (`OBIETTIVO=500`), esporta, aggiorna i numeri, controlla il sito, committa e pubblica **solo** `dati/export/corpo.csv`, il file dei semi e `docs/_data/corpo.json`, poi lancia `strumenti/arricchisci.sh` sui semi (analisi LLM con lo skill attuale). Le fasi del crawler girano come utente `valutazionecomparativa`.
+Riprende da solo dai CIG non ancora tentati. Quando i CIG con l'atto arrivano a 500 (`OBIETTIVO=500`), esporta, aggiorna i numeri, controlla il sito, committa e pubblica **solo** `dati/export/corpo.csv`, il file dei semi e `docs/_data/corpo.json`, poi `consegna` e `strumenti/arricchisci.sh` sui semi (analisi LLM con lo skill attuale). Le fasi del crawler girano come utente `valutazionecomparativa`.
 
 Una fase sola, a mano:
 
