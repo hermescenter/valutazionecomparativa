@@ -32,6 +32,7 @@ Ogni modifica di comportamento, di stato o di decisione aggiorna, **nello stesso
 - Accessibilità: contrasto AA, link «Vai al contenuto», intestazioni in ordine, testo alternativo, funziona da mobile.
 - SEO: titolo e `description` in ogni pagina, Open Graph, JSON-LD nel layout, `sitemap.xml` (plugin), `robots.txt`, `llms.txt`.
 - Il kit di identità si modifica solo in `docs/brand/genera.py` e si rigenera con `python3 docs/brand/genera.py`.
+- **Se cambia l'indirizzo del sito o il logo** (#59): aggiornare nello stesso giro la homepage e la descrizione del repository GitHub (`gh repo edit hermescenter/valutazionecomparativa --homepage … --description …`), l'anteprima social (Settings → Social preview, file `docs/brand/png/anteprima-github.png`, rigenerato da `genera.py`), il README, `docs/_config.yml`, `deploy/` e i testi del bot e del gruppo Telegram.
 
 ## 5. Server, enti e comunicazioni
 
