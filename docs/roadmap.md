@@ -51,7 +51,7 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 - {:.da} Analisi su un campione: dove le PA pubblicano oggi le valutazioni ([#14](https://github.com/hermescenter/valutazionecomparativa/issues/14)).
 - {:.corso} Schema della base dati e archivio dei documenti: prima versione con il crawler, [base dati](base-dati.html) online ([#15](https://github.com/hermescenter/valutazionecomparativa/issues/15)).
 - {:.corso} Programma di raccolta ([crawler](crawler.html), `raccolta/`): v0.1 sui documenti trovati con ricerche web; poi sui siti degli enti con il crawler di Transparency Monitor ([#16](https://github.com/hermescenter/valutazionecomparativa/issues/16)).
-- {:.da} Fotografia **prima** della riforma: quante valutazioni sono pubbliche oggi e dove ([#17](https://github.com/hermescenter/valutazionecomparativa/issues/17)).
+- {:.corso} Fotografia **prima** della riforma: quante valutazioni sono pubbliche oggi e dove ([#17](https://github.com/hermescenter/valutazionecomparativa/issues/17)); dal 14/12/2026 corpo di almeno 500 acquisti di software con il loro atto e [primi numeri](numeri.html) su art. 68 e valutazione comparativa ([#53](https://github.com/hermescenter/valutazionecomparativa/issues/53)).
 - {:.corso} Iter del riordino del CAD (Atto del Governo n. 476, parere atteso entro l'11/1/2027) e modello standard AgID ([#18](https://github.com/hermescenter/valutazionecomparativa/issues/18)).
 - {:.da} Coinvolgimento dei Responsabili per la transizione digitale e di enti pilota ([#13](https://github.com/hermescenter/valutazionecomparativa/issues/13)).
 </div>

@@ -22,6 +22,10 @@ Per i documenti già analizzati, la colonna «analisi LLM» porta alla scheda ne
 
 **Segnalato, non scaricato:** documento trovato con ricerche sul web o segnalato, ma che il crawler non ha potuto scaricare nemmeno con un browser vero e da una connessione residenziale; i metadati vengono dalla ricerca e non sono verificati dal crawler. I documenti esclusi solo da `robots.txt` invece si scaricano: per l'[art. 9 del d.lgs. 33/2013](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33~art9) l'«Amministrazione trasparente» deve restare aperta ai motori di ricerca.
 
+## Acquisti di software con il loro atto
+
+Dal 14/12/2026 raccogliamo anche un **corpo di acquisti di software** (CIG con categoria, fornitore e l'atto che lo decide), per misurare quanti atti citano l'art. 68 del CAD o una valutazione comparativa: [primi numeri](numeri.html), dati in [corpo.csv]({{ site.repo }}/blob/main/dati/export/corpo.csv). I documenti della base dati che citano un CIG sono collegati ai dati di ANAC (fonte `base_dati` nel CSV).
+
 ## Che cosa raccogliamo
 
 Per ogni documento: ente, titolo, data, tipo (valutazione autonoma, determina che la contiene, allegato), oggetto del software, soluzione scelta ed esito (riuso, open source, proprietario, cloud), CIG, fornitori citati, impronta sha256 del file e indirizzo di origine. I file originali restano nell'archivio del progetto; pubblichiamo metadati e link.

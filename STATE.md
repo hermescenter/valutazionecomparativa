@@ -1,6 +1,6 @@
 # STATE — punto di ripresa
 
-**Aggiornato:** 12/12/2026 (requisiti e skill 0.5: tre risposte separate, D-33)
+**Aggiornato:** 14/12/2026 (corpo degli atti di acquisto di software, #53)
 
 ## Fatto
 - Repository `hermescenter/valutazionecomparativa`: README, LICENSE (AGPL-3.0), AGENTS.md, CLAUDE.md, DECISIONI.md, STATE.md. `BRIEF.md` solo in locale (D-13).
@@ -33,6 +33,7 @@
   - Manca: scelte A-13 e A-14, revisione legale (#20), testo allineato al decreto in GU, caselle PEC reali e via libera di Fabio.
 
 ## Da fare (prossimi passi)
+- **In corso (14/12/2026, #53): corpo di almeno 500 acquisti di software con il loro atto** (CIG, categoria, fornitore, importo, atto), per i primi numeri su art. 68 e valutazione comparativa. Codice in `strumenti/corpo/` (istruzioni in `strumenti/corpo/LEGGIMI.md`); stato in `~valutazionecomparativa/dati/corpo/corpo.sqlite`; pagina `docs/numeri.md` («Primi numeri», dati in `docs/_data/corpo.json` da `strumenti/corpo/numeri.py`); esportazione `dati/export/corpo.csv`. Campione stratificato di 44.806 CIG in ordine fisso (lotto 1 = primi 1.500); all'avvio 146 CIG con atto (91 da atti dell'Osservatorio, 44 dalla base dati, 11 dal crawler). Pilota su 100 CIG: 9 % di atti trovati con il percorso generico; poi adattatore Halley (ricerca dei bandi per CIG), dettagli a due livelli, TLS vecchio. Proposta A-15 per Fabio. **Gira staccato** (`lavoro/corpo.log`): a 500 CIG con atto esporta, aggiorna i numeri, pubblica e lancia `strumenti/arricchisci.sh` sui semi `dati/semi/corpo-<data>.csv`. **Se si è fermato, rilanciare**: `setsid nohup strumenti/corpo/esegui.sh >/dev/null 2>&1 </dev/null &` (riprende dai CIG non tentati). Conteggi: `sudo -u valutazionecomparativa -H bash -lc 'cd /home/valutazionecomparativa/valutazione-comparativa && python3 strumenti/corpo/corpo.py stato'`.
 - **In corso (13/12/2026, #47): 153 semi nuovi** in `dati/semi/ricerca-web-2026-12-13.csv` (ricerca web con agenti; pannello LLM senza risultati). La pipeline `strumenti/arricchisci.sh` (staccata, log `lavoro/arricchisci.log`) importa, scarica, classifica, analizza e pubblica da sola. **Se si è interrotta, rilanciare**: `setsid nohup strumenti/arricchisci.sh dati/semi/ricerca-web-2026-12-13.csv >/dev/null 2>&1 </dev/null &` (riprende da dove era). Secondo giro proposto: albi Halley e Gazzetta Amministrativa (script in `lavoro/ricerca-1213/cs-tmp/bin/`), enti `usedBy` del catalogo Developers Italia, e-pal.it via connessione residenziale.
 - **Regola dei ticket (13/12/2026, D-34, #51):** ogni lavoro ha un ticket aperto, aggiornato e chiuso. Aperti: #47 (100 nuovi documenti, in corso), #48 (atti richiamati), #49 (merito, domanda per Fabio), #50 (pipeline aperta agli agenti, proposta), #30-#37 (interfacce). Chiusi a posteriori: #38-#46.
 - **Interfacce web per gli skill** (priorità bassa, 13/12/2026): epica #30, interfacce #31 (analisi) e #32 (produzione), prove comuni #33, scenari #34 (dentro lo skill), #35 (esperimento Gemini Nano), #36 (ponte OpenRouter), #37 (LLM lato server). Niente applicazione da installare.

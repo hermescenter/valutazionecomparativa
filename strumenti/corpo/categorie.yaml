@@ -1,0 +1,64 @@
+# Categorie del software per il corpo degli atti (#53). Versione 0.1 del 14/12/2026 (proposta, da rivedere sul campione).
+# Ogni CIG prende la PRIMA categoria che corrisponde, nell'ordine dell'elenco. Prima le categorie di dominio
+# (riconosciute dall'oggetto del CIG, dal CPV o dal fornitore), poi quelle per tipo di acquisto (classe della regola
+# della campagna, strumenti/campagna_aco/regola.yaml), infine «altro».
+# Campi di una regola (tutti facoltativi, basta che UNO corrisponda):
+#   oggetto      espressione regolare sull'oggetto del CIG in MAIUSCOLO (BDNCP / imbuto dell'Osservatorio)
+#   cpv          prefissi del codice CPV (solo cifre)
+#   fornitore    espressione regolare sugli aggiudicatari in MAIUSCOLO
+#   servizio     valori della colonna «servizio» dell'imbuto dell'Osservatorio (marchio riconosciuto)
+#   classe       classi della regola della campagna (cloud, licenza, sviluppo, fornitura, supporto, manutenzione)
+formato: valutazionecomparativa.categorie-software/1
+versione: "0.1"
+data: 2026-12-14
+categorie:
+  - codice: produttivita-posta
+    nome: Suite di produttività e posta
+    oggetto: 'MICROSOFT ?365|OFFICE ?365|\bM365\b|\bO365\b|MS ?OFFICE|PACCHETT[OI] OFFICE|LICENZ[EA] OFFICE|GOOGLE WORKSPACE|G ?SUITE|WORKSPACE|POSTA ELETTRONICA|CASELL[EA] (DI )?POSTA|\bEMAIL\b|E-MAIL|EXCHANGE|ZIMBRA|LIBRE ?OFFICE|COLLABORA|TEAMS\b|SHAREPOINT|ONEDRIVE|PRODUTTIVIT'
+  - codice: sicurezza
+    nome: Sicurezza informatica e backup
+    oggetto: 'ANTIVIRUS|ANTI-VIRUS|FIREWALL|ENDPOINT|SICUREZZA INFORMATIC|CYBER|\bSOC\b|\bSIEM\b|\bEDR\b|\bXDR\b|ANTISPAM|ANTI-SPAM|VULNERABILIT|BACKUP|DISASTER RECOVERY|KASPERSKY|SOPHOS|FORTINET|FORTIGATE|ESET|TREND ?MICRO|CROWDSTRIKE|SENTINEL ?ONE|VEEAM|ACRONIS|BITDEFENDER|PALO ALTO|CHECK ?POINT'
+    cpv: ['48730', '48731', '48732', '48760', '48761', '48710']
+  - codice: sanita
+    nome: Sanità
+    oggetto: 'SANITAR|CLINIC|OSPEDAL|\bPACS\b|\bRIS\b|\bLIS\b|CARTELLA (CLINICA|INFERMIERISTICA)|FASCICOLO SANITARIO|\bCUP\b|FARMAC|LABORATORIO ANALISI|RADIOLOG|PRONTO SOCCORSO|ANATOMIA PATOLOGICA|TRASFUSIONAL|DIALISI|ONCOLOG|TELEMEDICIN|TELEMONITORAGGIO|AMBULATORI|\bADT\b|ASL\b|AZIENDA SANITARIA|\bSSN\b|\bSSR\b'
+    cpv: ['48814']
+    fornitore: 'DEDALUS|^GPI\b|EXPRIVIA HEALTH|ENGINEERING INGEGNERIA INFORMATICA.*SANIT|OLIDATA SANIT|AGFA|ESAOTE|INSIEL MERCATO'
+  - codice: scuola-universita
+    nome: Scuola e università
+    oggetto: 'REGISTRO ELETTRONICO|SEGRETERIA DIGITALE|DIDATTIC|STUDENT|ALUNN|SCUOLA|SCOLASTIC|ESSE3|UNIVERSIT|ATENEO|PIATTAFORMA E-LEARNING|E-LEARNING|LMS\b|MOODLE|AULA'
+    fornitore: 'SPAGGIARI|ARGO SOFTWARE|MADISOFT|AXIOS|CINECA|NUVOLA|ISI SVILUPPO|LEARNING CITY'
+  - codice: documentale-protocollo
+    nome: Documentale, protocollo e conservazione
+    oggetto: 'PROTOCOLLO INFORMATICO|PROTOCOLLO|DOCUMENTAL|GESTIONE DOCUMENT|CONSERVAZIONE (SOSTITUTIVA|DIGITALE|A NORMA)|CONSERVATORE|FIRMA (DIGITALE|ELETTRONICA|REMOTA)|ALBO PRETORIO|ATTI AMMINISTRATIV|DELIBERE E DETERMINE|ARCHIVI(O|AZIONE) DIGITAL|DEMATERIALIZZAZ|FASCICOLO INFORMATICO|FLUSSI DOCUMENTALI'
+    cpv: ['48311', '48312', '48313', '48317']
+  - codice: gis
+    nome: GIS e territorio
+    oggetto: '\bGIS\b|\bS\.?I\.?T\.?\b|CARTOGRAF|TERRITORIAL|CATAST|ESRI|ARCGIS|QGIS|WEBGIS|TOPOGRAF|URBANISTIC|PIANO REGOLATORE|TOPONOMAST'
+    cpv: ['48326']
+  - codice: sito-web-app
+    nome: Siti web, portali e app
+    oggetto: 'SITO WEB|SITO ISTITUZIONALE|SITO INTERNET|SITI WEB|PORTALE|\bAPP\b|APPLICAZION[EI] MOBIL|APP MOBIL|ESPERIENZA DEL CITTADINO|MISURA 1\.4\.1|1\.4\.1|SERVIZI ON ?LINE|SERVIZI DIGITALI|ACCESSIBILIT|WEB ?SITE|INTRANET|CMS\b|WORDPRESS|DRUPAL'
+  - codice: gestionale-ente
+    nome: Gestionali dell'ente (contabilità, tributi, personale, servizi)
+    oggetto: 'GESTIONAL|CONTABILIT|TRIBUT|PAGHE|STIPEND|PERSONALE|RISORSE UMANE|PRESENZE|ANAGRAF|DEMOGRAF|STATO CIVILE|ELETTORAL|\bERP\b|\bSAP\b|BILANCIO|POLIZIA (LOCALE|MUNICIPALE)|CONTRAVVENZION|SANZIONI|\bSUAP\b|\bSUE\b|EDILIZI|PAGOPA|PAGO PA|ECONOMAT|INVENTARI|PATRIMONI|CIMITERIAL|SERVIZI SOCIALI|PROCEDIMENTI|APPALTI|GARE TELEMATICHE|E-PROCUREMENT|FATTURAZIONE|ACQUEDOTT|UTENZE|BILLING|CRM\b|HELP ?DESK|TICKETING'
+    fornitore: 'MAGGIOLI|HALLEY|DEDA NEXT|DEDAGROUP|DEDA GROUP|APKAPPA|SISCOM|TEAMSYSTEM|ZUCCHETTI|^DIGITALPA|^PA DIGITALE|KIBERNETES|MUNICIPIA|DATAGRAPH|STARCH|PALITALSOFT|AUTOMATED\*?DATA\*?SYSTEMS|^ADS\b|GIES|^INAZ|ACCA SOFTWARE|INSIEL|SAP ITALIA|INFOR|SOLUZIONI PA'
+  - codice: cloud-hosting
+    nome: Cloud e hosting
+    classe: [cloud]
+    oggetto: 'CLOUD|HOSTING|DATA ?CENTER|\bSAAS\b|\bIAAS\b|\bPAAS\b|HOUSING|AZURE|\bAWS\b|AMAZON WEB'
+  - codice: licenze-prodotti
+    nome: Licenze di prodotti (sistemi, progettazione, grafica, database)
+    oggetto: 'ADOBE|ACROBAT|AUTOCAD|AUTODESK|VMWARE|ORACLE|WINDOWS|MICROSOFT|SQL SERVER|RED HAT|CITRIX|SOLIDWORKS|MATLAB|SPSS|SAS\b|ARCHICAD|PRIMUS|ACCA\b|BENTLEY|CORELDRAW|STATA|MATHEMATICA|LICENZ'
+    classe: [licenza]
+  - codice: sviluppo-su-misura
+    nome: Sviluppo su misura
+    classe: [sviluppo]
+  - codice: manutenzione-assistenza
+    nome: Manutenzione, assistenza e servizi sul software
+    classe: [manutenzione, supporto]
+  - codice: fornitura-generica
+    nome: Fornitura di software (generica)
+    classe: [fornitura]
+  - codice: altro
+    nome: Altro
