@@ -429,10 +429,20 @@ RX_HREF = re.compile(r"""\bhref\s*=\s*["']([^"'#>]+)["'][^>]*>(.{0,2500}?)</a"""
 RX_DATAHREF = re.compile(r"""\bdata-href\s*=\s*["']([^"'#>]+)["']()""", re.I)
 
 
+def posizioni(cig, t):
+    """Occorrenze del CIG in una pagina HTML, senza l'eco della ricerca (value="CIG", ?cig=CIG)."""
+    return [m.start() for m in re.finditer(re.escape(cig), t, re.I)
+            if not re.search(r"value\s*=\s*[\"']?$|[?&](cig|q|s|search|keys)=$", t[max(0, m.start() - 30):m.start()], re.I)]
+
+
+def citato(cig, r):
+    return r is not None and bool(posizioni(cig, r.text))
+
+
 def link_vicino(r, cig, finestra=4000):
     """Link della pagina vicini alle occorrenze del CIG (righe della stessa tabella o scheda); tutti se la pagina è piccola."""
     t = r.text
-    pos = [m.start() for m in re.finditer(re.escape(cig), t)] or [m.start() for m in re.finditer(re.escape(cig.lower()), t)]
+    pos = posizioni(cig, t)
     out = []
     trovati = list(RX_HREF.finditer(t)) + list(RX_DATAHREF.finditer(t))
     for m in sorted(trovati, key=lambda m: m.start()):
@@ -596,7 +606,7 @@ class Crawler:
                     p = s.get(az, params=dati_f, timeout=60)
             except Exception:
                 return None
-            return p if p.status_code == 200 and cig in p.text.upper() else None
+            return p if p.status_code == 200 and citato(cig, p) else None
         return None
 
     def ricerca_interna(self, s, cig, r):
@@ -630,13 +640,13 @@ class Crawler:
                 p = prendi(s, u)
             except Exception:
                 return None
-            return p if p.status_code == 200 and cig in p.text.upper() else None
+            return p if p.status_code == 200 and citato(cig, p) else None
         g = re.search(r"<meta[^>]+generator[^>]+content=[\"']([^\"']+)", r.text, re.I)
         if g and "wordpress" in g.group(1).lower():
             p0 = urlsplit(r.url)
             try:
                 p = prendi(s, f"{p0.scheme}://{p0.netloc}/?s={cig}")
-                return p if p.status_code == 200 and cig in p.text.upper() else None
+                return p if p.status_code == 200 and citato(cig, p) else None
             except Exception:
                 return None
         return None
@@ -650,7 +660,7 @@ class Crawler:
         except Exception:
             return None
         rec["pagine"] += 1
-        return p if p.status_code == 200 and cig in p.text.upper() else None
+        return p if p.status_code == 200 and citato(cig, p) else None
 
     def portaleappalti(self, s, cig, r, rec):
         m = re.search(r"codice=(G\d+)", r.url + r.text)
@@ -699,7 +709,7 @@ class Crawler:
             rec["visti"].discard(link)
             self.scarica_doc(s, cig, r.url, "pvl-link", rec)
         else:
-            trovata = r if cig in r.text.upper() else None
+            trovata = r if citato(cig, r) else None
             if not trovata and rec["famiglia"] == "halley":
                 trovata = self.halley(s, cig, r.url if "/zf/" in r.url or "/hh/" in r.url else link, rec)
             if rec["famiglia"] == "portaleappalti":
@@ -722,7 +732,7 @@ class Crawler:
                     except Exception:
                         continue
                     rec["pagine"] += 1
-                    if p.status_code == 200 and cig in p.text.upper():
+                    if p.status_code == 200 and citato(cig, p):
                         trovata = p
                         break
                 if not trovata:
