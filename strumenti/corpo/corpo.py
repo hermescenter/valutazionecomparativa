@@ -503,9 +503,45 @@ class Crawler:
         rec["documenti"] += 1
         rec["confermati"] += conf
 
+    def postback(self, s, r, target, arg):
+        """ASP.NET: il «dettaglio» è un __doPostBack; si rimanda il modulo pubblico con __EVENTTARGET (niente login)."""
+        m = re.search(r"<form\b([^>]*)>(.*?)</form>", r.text, re.I | re.S)
+        if not m or re.search(r"type\s*=\s*[\"']?password", m.group(2), re.I):
+            return None
+        az = re.search(r"action\s*=\s*[\"']([^\"']*)", m.group(1), re.I)
+        az = urljoin(r.url, html.unescape(az.group(1)) if az and az.group(1) else r.url)
+        dati_f = {}
+        for ia in re.findall(r"<input\b([^>]*)>", m.group(2), re.I):
+            if re.search(r"type\s*=\s*[\"']?hidden", ia, re.I):
+                n = re.search(r"name\s*=\s*[\"']([^\"']+)", ia, re.I)
+                v = re.search(r"value\s*=\s*[\"']([^\"']*)", ia, re.I)
+                if n:
+                    dati_f[n.group(1)] = html.unescape(v.group(1)) if v else ""
+        dati_f["__EVENTTARGET"], dati_f["__EVENTARGUMENT"] = target, arg
+        try:
+            attendi(az)
+            p = s.post(az, data=dati_f, timeout=60)
+        except Exception:
+            return None
+        return p if p.status_code == 200 else None
+
     def documenti_da(self, s, cig, r, rec, profondita=1):
         """Da una pagina che cita il CIG: documenti vicini al CIG e, un livello sotto, pagine di dettaglio dell'atto."""
         n_doc, n_det = 0, 0
+        if profondita > 0 and "__VIEWSTATE" in r.text:
+            pos = [m.start() for m in re.finditer(re.escape(cig), r.text)]
+            for m in re.finditer(r"__doPostBack\(&#39;([^&]+)&#39;,&#39;([^&]*)&#39;\)|__doPostBack\('([^']+)','([^']*)'\)", r.text):
+                t, ar = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+                if n_det >= 2 or not re.search(r"dett|visual|apri|scheda|view", t, re.I) or not any(abs(m.start() - q) < 4000 for q in pos):
+                    continue
+                if ("pb:" + t) in rec["visti"] or len(rec["visti"]) >= MAX_RICHIESTE:
+                    continue
+                rec["visti"].add("pb:" + t)
+                n_det += 1
+                p = self.postback(s, r, t, ar)
+                if p is not None and "html" in p.headers.get("content-type", ""):
+                    rec["pagine"] += 1
+                    self.documenti_da(s, cig, p, rec, profondita - 1)
         for u, tx in link_vicino(r, cig):
             if rec["confermati"] >= 3 or n_doc >= 8 or len(rec["visti"]) >= MAX_RICHIESTE:
                 break
