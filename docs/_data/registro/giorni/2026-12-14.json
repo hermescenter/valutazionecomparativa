@@ -2,7 +2,7 @@
  "data": "2026-12-14",
  "settimana": "2026-W51",
  "fonte": {
-  "vc": "dd49505bde53e36e"
+  "vc": "66ea88d3322b41aa"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Corpo degli atti di acquisto di software: raccolti 583 acquisti con il relativo atto",
-    "en": "Corpus of software purchase records: 583 purchases collected with their records"
+    "it": "Corpo degli atti di acquisto di software: 583 acquisti con l'atto recuperato",
+    "en": "Corpus of software purchase records: 583 purchases with the record retrieved"
    },
    "sintesi": {
-    "it": "È pronta una raccolta riprendibile che parte da un campione stratificato di CIG di software, recupera gli atti dai portali degli enti e vi cerca riferimenti all'art. 68, alla valutazione comparativa, al riuso e all'open source. La prima raccolta conta 583 acquisti di software con l'atto, esportati in formato aperto. I numeri saranno pubblicati nella pagina dedicata a raccolta finita. Nel corso della giornata il recupero è stato reso più affidabile anche su portali con moduli di ricerca particolari o configurazioni di sicurezza datate.",
-    "en": "A resumable collection process is ready: it starts from a stratified sample of software CIG codes, retrieves the records from the administrations' portals and looks in them for references to art. 68, comparative assessment, reuse and open source. The first collection counts 583 software purchases with their records, exported in an open format. The numbers will be published on the dedicated page once collection is complete. During the day, retrieval was also made more reliable on portals with unusual search forms or outdated security configurations."
+    "it": "Nuova raccolta che parte da un campione stratificato di CIG di software, recupera gli atti dai portali degli enti e vi cerca segnali come art. 68, valutazione comparativa, riuso, comma 1-ter e open source. La prima esecuzione ha prodotto 583 acquisti di software con l'atto, un'esportazione dei dati e la pagina dei numeri; i documenti trovati sono passati alla base dati per l'analisi.",
+    "en": "A new collection starts from a stratified sample of software CIG codes, retrieves the records from the administrations' portals and looks in them for signals such as art. 68, comparative assessment, reuse, paragraph 1-ter and open source. The first run produced 583 software purchases with their record, a data export and the numbers page; the documents found were passed to the database for analysis."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@3cd3e4264e",
@@ -24,14 +24,17 @@
     "hermescenter/valutazionecomparativa@8ad665a2b0",
     "hermescenter/valutazionecomparativa@18d72eb449",
     "hermescenter/valutazionecomparativa@de64aecec8",
-    "hermescenter/valutazionecomparativa@6dcf8efec2"
+    "hermescenter/valutazionecomparativa@6dcf8efec2",
+    "hermescenter/valutazionecomparativa@57bb9b91fd"
    ],
-   "n_commit": 6,
+   "n_commit": 7,
    "issue": [
+    "hermescenter/valutazionecomparativa#47",
     "hermescenter/valutazionecomparativa#53"
    ],
    "link": [
-    "https://valutazionecomparativa.it/numeri.html"
+    "https://valutazionecomparativa.it/numeri.html",
+    "https://valutazionecomparativa.it/base-dati.html"
    ]
   },
   {
@@ -44,8 +47,8 @@
     "en": "Requirements and skills 0.6: the ban on naming brands becomes a formal obligation"
    },
    "sintesi": {
-    "it": "Il requisito B4, che vieta di indicare marchi salvo eccezione motivata con la formula «o equivalente», diventa un obbligo fondato sul d.lgs. 36/2023 (art. 79 e allegato II.5) ed è requisito chiave della fase «esigenze». Test, cruscotto e metodologia sono stati allineati; la rianalisi dei documenti è in corso, quindi i punteggi possono cambiare. La pagina sugli skill rimanda ora anche allo skill sulle specifiche tecniche ICT negli appalti di ingegneri.ai, spiegando dove i due strumenti si sovrappongono e come usarli in sequenza.",
-    "en": "Requirement B4, which forbids naming brands unless an exception is justified with the wording \"or equivalent\", becomes an obligation based on Legislative Decree 36/2023 (art. 79 and annex II.5) and is a key requirement of the \"needs\" phase. Tests, dashboard and methodology have been aligned; reanalysis of the documents is in progress, so scores may change. The skills page now also points to the skill on ICT technical specifications in procurement by ingegneri.ai, explaining where the two tools overlap and how to use them in sequence."
+    "it": "Il requisito B4 (niente marchi salvo eccezione motivata con «o equivalente») diventa un OBBLIGO fondato sul d.lgs. 36/2023 (art. 79 e allegato II.5) e requisito chiave della fase «esigenze»; cruscotto, test e metodologia sono allineati e la rianalisi dei documenti è in corso. La pagina sugli skill rimanda ora anche allo skill di ingegneri.ai sulle specifiche tecniche ICT negli appalti, spiegando sovrapposizioni e uso in sequenza.",
+    "en": "Requirement B4 (no brand names unless a justified exception with «or equivalent») becomes an OBLIGATION based on Legislative Decree 36/2023 (art. 79 and annex II.5) and a key requirement of the «needs» phase; dashboard, tests and methodology are aligned and the re-analysis of documents is in progress. The skills page now also points to the ingegneri.ai skill on ICT technical specifications in procurement, explaining overlaps and sequential use."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@fb02484bde",
@@ -73,8 +76,8 @@
     "en": "New Further Reading page with 150 third-party resources"
    },
    "sintesi": {
-    "it": "Una nuova pagina raccoglie 150 contributi di terzi sul tema: articoli, studi, slide, webinar, corsi, progetti, comunità e persone di riferimento. È separata dalle fonti normative e raggiungibile dal piè di pagina e dalla pagina Fonti e norme.",
-    "en": "A new page collects 150 third-party contributions on the topic: articles, studies, slides, webinars, courses, projects, communities and reference people. It is kept separate from the legal sources and reachable from the footer and from the Sources and laws page."
+    "it": "Una pagina raccoglie 150 risorse esterne (articoli, studi, slide, webinar, corsi, progetti, comunità) sul tema, separata dalle fonti normative e collegata dal piè di pagina e da Fonti e norme.",
+    "en": "A page gathers 150 external resources (articles, studies, slides, webinars, courses, projects, communities) on the topic, kept separate from the legal sources and linked from the footer and from Sources and rules."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@b7cece2247"
@@ -94,21 +97,24 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Nuovo obiettivo 10: analisi economica ed econometrica del software nella PA",
-    "en": "New goal 10: economic and econometric analysis of software in public administration"
+    "it": "Roadmap: nuovo obiettivo di analisi economica ed econometrica",
+    "en": "Roadmap: new goal on economic and econometric analysis"
    },
    "sintesi": {
-    "it": "La roadmap si arricchisce di una sesta fase dedicata all'analisi economica: base di conoscenza, lacune della ricerca, una metodologia versionata per il costo totale di possesso (TCO), scenari, un rendiconto pensato per le Corti dei conti, una campagna informativa e webinar con la guida di un legale esperto del settore. Home e roadmap sono state aggiornate.",
-    "en": "The roadmap gains a sixth phase dedicated to economic analysis: a knowledge base, research gaps, a versioned total cost of ownership (TCO) methodology, scenarios, a report designed for the Courts of Auditors, an information campaign and webinars guided by a lawyer expert in the field. Home page and roadmap have been updated."
+    "it": "La roadmap aggiunge l'obiettivo 10: base di conoscenza, metodologia versionata del costo totale di possesso (TCO), scenari, un rendiconto per le Corti dei conti e una campagna informativa con webinar. Valutazioni già pronte a favore dell'open source e una stima del risparmio mancato diventano prerequisiti delle comunicazioni agli enti e alle Corti dei conti.",
+    "en": "The roadmap adds goal 10: a knowledge base, a versioned total cost of ownership (TCO) methodology, scenarios, a report for the Courts of Auditors and an information campaign with webinars. Ready-made assessments in favour of open source and an estimate of missed savings become prerequisites for communications to administrations and the Courts of Auditors."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@64a2a8bc72"
+    "hermescenter/valutazionecomparativa@64a2a8bc72",
+    "hermescenter/valutazionecomparativa@a05c4c2984"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/valutazionecomparativa#60",
     "hermescenter/valutazionecomparativa#61",
-    "hermescenter/valutazionecomparativa#68"
+    "hermescenter/valutazionecomparativa#68",
+    "hermescenter/valutazionecomparativa#69",
+    "hermescenter/valutazionecomparativa#70"
    ],
    "link": [
     "https://valutazionecomparativa.it/roadmap.html"
@@ -117,40 +123,15 @@
   {
    "id": "2026-12-14-vc-5",
    "contesto": "vc",
-   "tipo": "dati",
-   "rilevante": false,
-   "titolo": {
-    "it": "Base dati ampliata con nuovi documenti da ricerca web e dal corpo degli atti",
-    "en": "Database expanded with new documents from web search and the records corpus"
-   },
-   "sintesi": {
-    "it": "Sono stati scaricati e analizzati i nuovi documenti emersi dalla ricerca web del 13 dicembre e dal corpo degli atti di oggi. I numeri sono riportati nel ticket di lavoro.",
-    "en": "New documents from the 13 December web search and from today's records corpus were downloaded and analysed. The numbers are reported in the work ticket."
-   },
-   "commit": [
-    "hermescenter/valutazionecomparativa@e829cdd6f9",
-    "hermescenter/valutazionecomparativa@57bb9b91fd"
-   ],
-   "n_commit": 2,
-   "issue": [
-    "hermescenter/valutazionecomparativa#47"
-   ],
-   "link": [
-    "https://valutazionecomparativa.it/base-dati.html"
-   ]
-  },
-  {
-   "id": "2026-12-14-vc-6",
-   "contesto": "vc",
-   "tipo": "documentazione",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
     "it": "Piano dei contatti: 152 destinatari in Italia per far conoscere il progetto",
-    "en": "Outreach plan: 152 recipients in Italy to present the project"
+    "en": "Outreach plan: 152 recipients in Italy to introduce the project"
    },
    "sintesi": {
-    "it": "Preparati i lotti 2-4 dei contatti: 74 tra istituzioni e PA e 78 tra società civile, media, università e professionisti, con priorità alta (41), media (66) e bassa (45) e testi adattati per enti, testate e ricerca. I recapiti precisi restano fuori dal repository pubblico.",
-    "en": "Contact batches 2-4 were prepared: 74 institutions and public administrations and 78 civil society, media, university and professional contacts, with high (41), medium (66) and low (45) priority and texts adapted for administrations, media outlets and research. Precise contact details are kept outside the public repository."
+    "it": "Preparato un registro dei contatti con 152 destinatari, 74 tra istituzioni e PA e 78 tra società civile, media, università e professionisti, con priorità (alta 41, media 66, bassa 45) e bozze dei messaggi per Fabio. I recapiti precisi restano fuori dal repository.",
+    "en": "A contact register was prepared with 152 recipients, 74 among institutions and public administrations and 78 among civil society, media, universities and professionals, with priorities (high 41, medium 66, low 45) and draft messages for Fabio. Precise contact details are kept outside the repository."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@1e85ea3dfe"
@@ -162,6 +143,30 @@
    "link": []
   },
   {
+   "id": "2026-12-14-vc-6",
+   "contesto": "vc",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Base dati arricchita con i documenti della ricerca web del 13 dicembre",
+    "en": "Database enriched with documents from the 13 December web search"
+   },
+   "sintesi": {
+    "it": "I nuovi documenti individuati dalla ricerca web del 13 dicembre sono stati scaricati e analizzati e sono entrati nella base dati.",
+    "en": "The new documents identified by the 13 December web search were downloaded, analysed and added to the database."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@e829cdd6f9"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#47"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/base-dati.html"
+   ]
+  },
+  {
    "id": "2026-12-14-vc-7",
    "contesto": "vc",
    "tipo": "infrastruttura",
@@ -171,8 +176,8 @@
     "en": "GitHub repository social preview updated"
    },
    "sintesi": {
-    "it": "Caricata l'immagine di anteprima del repository su GitHub e documentato come rifarla; descrizione, homepage e anteprima vanno aggiornate a ogni cambio di indirizzo o logo.",
-    "en": "The repository preview image was uploaded to GitHub and the procedure to regenerate it was documented; description, homepage and preview must be updated whenever the address or logo changes."
+    "it": "Caricata l'anteprima social del repository e documentato come rifarla, insieme a descrizione e homepage, a ogni cambio di indirizzo o di logo.",
+    "en": "The repository social preview was uploaded, with documentation on how to regenerate it, along with the description and homepage, whenever the address or logo changes."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@5f425e766a",
