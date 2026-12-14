@@ -87,3 +87,19 @@ Stato al **10/12/2026**. Le date sono **proposte** e cambieranno con il lavoro r
 - {:.da} Aggiornamento periodico della base dati e del cruscotto, rapporti pubblici, strumenti allineati al modello AgID ([#29](https://github.com/hermescenter/valutazionecomparativa/issues/29)).
 - {:.da} Coinvolgimento degli stakeholder continuo: nuove adesioni, collaborazione con AgID e con le istituzioni ([#9](https://github.com/hermescenter/valutazionecomparativa/issues/9)).
 </div>
+
+<div class="vc-fase" markdown="1">
+## Fase 6 · Analisi economica ed econometrica
+<span class="vc-quando">2027 (date da definire)</span> · obiettivo 10 ([#60](https://github.com/hermescenter/valutazionecomparativa/issues/60))
+
+Analisi economiche ed econometriche collegate al costo totale di possesso (TCO) dei documenti di valutazione comparativa. Richiesta di Fabio del 14/12/2026.
+
+- {:.da} Knowledge base italiana e internazionale sull'economia del software pubblico: TCO, riuso, open source, lock-in ([#61](https://github.com/hermescenter/valutazionecomparativa/issues/61)).
+- {:.da} Lacune della ricerca ([#62](https://github.com/hermescenter/valutazionecomparativa/issues/62)).
+- {:.da} Metodologia di analisi economica consolidata e versionata ([#63](https://github.com/hermescenter/valutazionecomparativa/issues/63)).
+- {:.da} Software aperto per la valutazione economica dei progetti software e infrastrutturali ([#64](https://github.com/hermescenter/valutazionecomparativa/issues/64)).
+- {:.da} Scenari: vantaggio o svantaggio economico delle scelte nelle valutazioni comparative ([#65](https://github.com/hermescenter/valutazionecomparativa/issues/65)).
+- {:.da} Rendiconto tecnico-economico per le Corti dei conti, con linee guida di valutazione della spesa ICT e i rischi di danno erariale ([#66](https://github.com/hermescenter/valutazionecomparativa/issues/66)).
+- {:.da} Campagna di informazione verso le Corti dei conti nazionali e regionali, con invii approvati da Fabio ([#67](https://github.com/hermescenter/valutazionecomparativa/issues/67)).
+- {:.da} Webinar a guida dell'avv. Marco Ciurcina con specialisti di settore ([#68](https://github.com/hermescenter/valutazionecomparativa/issues/68)).
+</div>
