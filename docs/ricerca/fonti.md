@@ -11,6 +11,8 @@ Regola del documento: ogni affermazione ha il link a una fonte primaria che abbi
 
 ---
 
+Letture di terzi (articoli, studi, corsi, progetti), che non sono fonti normative: [Approfondimenti](../approfondimenti.html).
+
 ## 1. Art. 68, 69 e 70 del CAD
 
 ### Art. 68: analisi comparativa delle soluzioni
