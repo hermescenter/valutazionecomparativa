@@ -216,7 +216,20 @@ claude -p --model claude-opus-5-5 --tools "" --output-format json \
 
 Il primo giro (52 documenti, 10/12/2026) è costato circa 14 $ (dato in [STATE.md]({{ site.repo }}/blob/main/STATE.md)).
 
-## 5. Avvertenze {#avvertenze}
+## 5. Skill collegati di altri progetti {#collegati}
+
+### Specifiche tecniche ICT negli appalti (ingegneri.ai)
+
+Il progetto [Skill per Ingegneri](https://www.ingegneri.ai/skill/specifiche-tecniche-ict-appalti-dlgs36), dell'Ordine degli Ingegneri della Provincia di Livorno, pubblica uno skill nello stesso formato del nostro (Agent Skills, licenza MIT, versione 0.1.0-alpha; letto il 14/12/2026 al [commit d508a64](https://github.com/ingegneri-livorno/skill-per-ingegneri/tree/d508a6407664256769b1ba75f038fd0527627867/skills/specifiche-tecniche-ict-appalti-dlgs36)). Ha due compiti:
+
+| compito | che cosa fa | rapporto con i nostri skill |
+|---|---|---|
+| `analisi-comparativa-soluzioni` | elenca le soluzioni dell'art. 68 c. 1, applica i criteri del c. 1-bis, ricorda la condizione del c. 1-ter e le clausole di riuso e titolarità dell'art. 69 | si sovrappone allo skill di produzione, in forma più breve: non chiede la ricerca documentata su Developers Italia, il costo di uscita né le fasi delle Linee guida AgID. Per la valutazione comparativa usate il nostro skill di produzione |
+| `formula-specifiche-tecniche` | controlla che le specifiche del capitolato seguano gli artt. 79 e 80 e l'allegato II.5 del d.lgs. 36/2023: requisiti funzionali o norme, clausola «o equivalente», niente marchi o brevetti salvo eccezione motivata | **complementare**: copre il passo **dopo** la valutazione comparativa, cioè la scrittura della gara. Serve a mantenere nella gara la neutralità chiesta dal nostro requisito B4 |
+
+Uso consigliato: prima il nostro skill di produzione per la valutazione comparativa, poi `formula-specifiche-tecniche` per il capitolato, poi il nostro skill di analisi per il controllo finale. Le norme citate da quello skill sono collegate a Normattiva dai suoi autori; non le abbiamo ancora verificate una per una ([#54]({{ site.repo }}/issues/54)).
+
+## 6. Avvertenze {#avvertenze}
 
 - **Il modello sbaglia.** Può leggere male un passo, dimenticare un allegato, dare una qualità troppo alta o troppo bassa.
 - **Verificate le citazioni.** Ogni requisito presente deve avere una frase che si ritrova, uguale, nel documento.
