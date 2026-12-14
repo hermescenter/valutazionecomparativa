@@ -2,32 +2,34 @@
  "data": "2026-12-14",
  "settimana": "2026-W51",
  "fonte": {
-  "vc": "d22dc0220d354afa"
+  "vc": "ac0afc086fd6cd27"
  },
  "voci": [
   {
    "id": "2026-12-14-vc-1",
    "contesto": "vc",
-   "tipo": "sviluppo",
+   "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Avviata la raccolta di un corpo di atti di acquisto di software, con una pagina per i numeri",
-    "en": "Collection of a body of software procurement documents started, with a page for the figures"
+    "it": "Avviata la raccolta del corpo degli atti di acquisto di software, con la pagina dei numeri",
+    "en": "Collection of the corpus of software procurement documents started, with the numbers page"
    },
    "sintesi": {
-    "it": "Una nuova procedura sceglie un campione stratificato di acquisti di software (per CIG), ne recupera gli atti dai portali delle amministrazioni e cerca nei testi i richiami all'art. 68, alla valutazione comparativa, al riuso, al comma 1-ter e all'open source. Il materiale viene esportato come dati aperti e preparato per l'analisi con modelli linguistici. La pagina dei numeri è online, ma i risultati saranno pubblicati solo a raccolta conclusa.",
-    "en": "A new pipeline selects a stratified sample of software purchases (by CIG), retrieves their documents from the administrations' portals and searches the texts for references to Art. 68, comparative assessment, reuse, paragraph 1-ter and open source. The material is exported as open data and prepared for analysis with language models. The figures page is online, but results will be published only once collection is complete."
+    "it": "È partita la raccolta di un campione stratificato di acquisti di software (per CIG): per ogni acquisto si recuperano gli atti pubblicati, se ne estrae il testo e si cercano segnali come il richiamo all'art. 68, la valutazione comparativa, il riuso, il comma 1-ter e l'open source. I risultati confluiranno in un file di dati aperto e nella nuova pagina dei numeri, che verrà popolata a raccolta finita. Il dato è provvisorio: per ora gli atti sono stati recuperati per l'11% dei primi 257 CIG.",
+    "en": "Collection has started on a stratified sample of software purchases (by CIG tender code): for each purchase the published documents are retrieved, their text extracted and signals searched for, such as references to art. 68, comparative assessment, reuse, paragraph 1-ter and open source. The results will feed an open data file and the new numbers page, which will be filled in once collection is complete. The figure is provisional: so far documents have been retrieved for 11% of the first 257 CIGs."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@3cd3e4264e"
+    "hermescenter/valutazionecomparativa@3cd3e4264e",
+    "hermescenter/valutazionecomparativa@4c5d472181"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/valutazionecomparativa#53"
    ],
    "link": [
     "https://valutazionecomparativa.it/numeri.html",
-    "https://valutazionecomparativa.it/base-dati.html"
+    "https://valutazionecomparativa.it/base-dati.html",
+    "https://valutazionecomparativa.it/roadmap.html"
    ]
   },
   {
@@ -36,24 +38,49 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Recupero degli atti più affidabile su portali con moduli di ricerca e configurazioni datate",
-    "en": "More reliable document retrieval from portals with search forms and older configurations"
+    "it": "Recupero degli atti più affidabile sui portali delle amministrazioni",
+    "en": "More reliable retrieval of documents from administrations' portals"
    },
    "sintesi": {
-    "it": "La raccolta ora interroga direttamente i moduli pubblici di ricerca per CIG, apre le pagine di dettaglio dei portali ASP.NET e i siti con impostazioni di sicurezza datate, e smette di interrogare un sito dopo tre rifiuti consecutivi. I file già scaricati passano subito all'archivio della base dati, perché alcuni link agli allegati scadono e non si possono riaprire in seguito.",
-    "en": "The collection now queries public CIG search forms directly, opens detail pages on ASP.NET portals and sites with outdated security settings, and stops querying a site after three consecutive refusals. Files already downloaded go straight into the database archive, because some attachment links expire and cannot be reopened later."
+    "it": "Lo strumento di raccolta ora interroga i moduli di ricerca pubblici per CIG, apre le pagine di dettaglio dei portali ASP.NET e i siti con configurazioni di sicurezza datate, e smette di interrogare un sito dopo tre rifiuti consecutivi. Inoltre non scambia più per pertinente una pagina che ripete il CIG solo nella ricerca, e consegna subito alla base dati i file già scaricati, perché alcuni link agli allegati scadono e non si riaprono in seguito.",
+    "en": "The collection tool now queries public search forms by CIG, opens detail pages on ASP.NET portals and on sites with outdated security configurations, and stops querying a site after three consecutive refusals. It also no longer treats as relevant a page that repeats the CIG only in the search field, and hands already downloaded files straight to the database, because some attachment links expire and cannot be reopened later."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@f4d472412a",
     "hermescenter/valutazionecomparativa@8ad665a2b0",
-    "hermescenter/valutazionecomparativa@18d72eb449"
+    "hermescenter/valutazionecomparativa@18d72eb449",
+    "hermescenter/valutazionecomparativa@de64aecec8"
    ],
-   "n_commit": 3,
+   "n_commit": 4,
    "issue": [
     "hermescenter/valutazionecomparativa#53"
    ],
    "link": [
     "https://valutazionecomparativa.it/base-dati.html"
+   ]
+  },
+  {
+   "id": "2026-12-14-vc-3",
+   "contesto": "vc",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Pagina sugli skill: rimando allo skill sulle specifiche tecniche ICT di ingegneri.ai",
+    "en": "Skills page: link to the ingegneri.ai skill on ICT technical specifications"
+   },
+   "sintesi": {
+    "it": "La pagina sugli skill ha una nuova sezione dedicata agli skill collegati di altri progetti, a partire da quello di ingegneri.ai sulle specifiche tecniche ICT negli appalti: spiega che cosa fa, dove si sovrappone, dove è complementare e come usarli in sequenza. Il rimando è stato aggiunto anche a llms.txt.",
+    "en": "The skills page has a new section on related skills from other projects, starting with the ingegneri.ai skill on ICT technical specifications in procurement: it explains what it does, where it overlaps, where it is complementary and how to use them in sequence. The reference has also been added to llms.txt."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@6dbfc47045"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#54"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/skill.html"
    ]
   }
  ],
