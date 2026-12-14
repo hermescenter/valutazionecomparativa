@@ -2,86 +2,141 @@
  "data": "2026-12-14",
  "settimana": "2026-W51",
  "fonte": {
-  "vc": "ac0afc086fd6cd27"
+  "vc": "0e36e41a18e9b157"
  },
  "voci": [
   {
-   "id": "2026-12-14-vc-1",
-   "contesto": "vc",
-   "tipo": "dati",
-   "rilevante": true,
-   "titolo": {
-    "it": "Avviata la raccolta del corpo degli atti di acquisto di software, con la pagina dei numeri",
-    "en": "Collection of the corpus of software procurement documents started, with the numbers page"
-   },
-   "sintesi": {
-    "it": "È partita la raccolta di un campione stratificato di acquisti di software (per CIG): per ogni acquisto si recuperano gli atti pubblicati, se ne estrae il testo e si cercano segnali come il richiamo all'art. 68, la valutazione comparativa, il riuso, il comma 1-ter e l'open source. I risultati confluiranno in un file di dati aperto e nella nuova pagina dei numeri, che verrà popolata a raccolta finita. Il dato è provvisorio: per ora gli atti sono stati recuperati per l'11% dei primi 257 CIG.",
-    "en": "Collection has started on a stratified sample of software purchases (by CIG tender code): for each purchase the published documents are retrieved, their text extracted and signals searched for, such as references to art. 68, comparative assessment, reuse, paragraph 1-ter and open source. The results will feed an open data file and the new numbers page, which will be filled in once collection is complete. The figure is provisional: so far documents have been retrieved for 11% of the first 257 CIGs."
-   },
-   "commit": [
-    "hermescenter/valutazionecomparativa@3cd3e4264e",
-    "hermescenter/valutazionecomparativa@4c5d472181"
-   ],
-   "n_commit": 2,
-   "issue": [
-    "hermescenter/valutazionecomparativa#53"
-   ],
-   "link": [
-    "https://valutazionecomparativa.it/numeri.html",
-    "https://valutazionecomparativa.it/base-dati.html",
-    "https://valutazionecomparativa.it/roadmap.html"
-   ]
-  },
-  {
    "id": "2026-12-14-vc-2",
    "contesto": "vc",
-   "tipo": "sviluppo",
-   "rilevante": false,
+   "tipo": "metodo",
+   "rilevante": true,
    "titolo": {
-    "it": "Recupero degli atti più affidabile sui portali delle amministrazioni",
-    "en": "More reliable retrieval of documents from administrations' portals"
+    "it": "Requisiti 0.6: il divieto di indicare marchi diventa obbligo di conformità formale",
+    "en": "Requirements 0.6: the ban on naming brands becomes a formal compliance obligation"
    },
    "sintesi": {
-    "it": "Lo strumento di raccolta ora interroga i moduli di ricerca pubblici per CIG, apre le pagine di dettaglio dei portali ASP.NET e i siti con configurazioni di sicurezza datate, e smette di interrogare un sito dopo tre rifiuti consecutivi. Inoltre non scambia più per pertinente una pagina che ripete il CIG solo nella ricerca, e consegna subito alla base dati i file già scaricati, perché alcuni link agli allegati scadono e non si riaprono in seguito.",
-    "en": "The collection tool now queries public search forms by CIG, opens detail pages on ASP.NET portals and on sites with outdated security configurations, and stops querying a site after three consecutive refusals. It also no longer treats as relevant a page that repeats the CIG only in the search field, and hands already downloaded files straight to the database, because some attachment links expire and cannot be reopened later."
+    "it": "Il requisito B4, che vieta di indicare marchi, diventa un OBBLIGO con fonte nel d.lgs. 36/2023 (art. 79 e allegato II.5) ed è un requisito chiave della fase «esigenze»; lo skill di produzione ammette un marchio solo con eccezione motivata e la formula «o equivalente». Test, cruscotto e metodologia sono allineati; la rianalisi delle valutazioni è in corso, quindi i numeri possono cambiare. La pagina sugli skill rimanda ora anche allo skill sulle specifiche tecniche ICT negli appalti di ingegneri.ai, complementare per la scrittura del capitolato.",
+    "en": "Requirement B4, which forbids naming brands, becomes an OBLIGATION grounded in Legislative Decree 36/2023 (Art. 79 and Annex II.5) and is a key requirement of the \"needs\" phase; the production skill allows a brand only with a justified exception and the wording \"or equivalent\". Tests, dashboard and methodology have been aligned; re-analysis of the assessments is in progress, so the figures may change. The skills page now also points to ingegneri.ai's skill on ICT technical specifications in procurement, which complements it for drafting tender specifications."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@f4d472412a",
-    "hermescenter/valutazionecomparativa@8ad665a2b0",
-    "hermescenter/valutazionecomparativa@18d72eb449",
-    "hermescenter/valutazionecomparativa@de64aecec8"
+    "hermescenter/valutazionecomparativa@fb02484bde",
+    "hermescenter/valutazionecomparativa@44de540488",
+    "hermescenter/valutazionecomparativa@6dbfc47045"
    ],
-   "n_commit": 4,
+   "n_commit": 3,
    "issue": [
-    "hermescenter/valutazionecomparativa#53"
+    "hermescenter/valutazionecomparativa#54",
+    "hermescenter/valutazionecomparativa#55"
    ],
    "link": [
-    "https://valutazionecomparativa.it/base-dati.html"
+    "https://valutazionecomparativa.it/requisiti.html",
+    "https://valutazionecomparativa.it/skill.html",
+    "https://valutazionecomparativa.it/cruscotto.html"
    ]
   },
   {
    "id": "2026-12-14-vc-3",
    "contesto": "vc",
-   "tipo": "documentazione",
-   "rilevante": false,
+   "tipo": "pubblicazione",
+   "rilevante": true,
    "titolo": {
-    "it": "Pagina sugli skill: rimando allo skill sulle specifiche tecniche ICT di ingegneri.ai",
-    "en": "Skills page: link to the ingegneri.ai skill on ICT technical specifications"
+    "it": "Nuova pagina Approfondimenti con 150 letture di terzi",
+    "en": "New Further Reading page with 150 third-party resources"
    },
    "sintesi": {
-    "it": "La pagina sugli skill ha una nuova sezione dedicata agli skill collegati di altri progetti, a partire da quello di ingegneri.ai sulle specifiche tecniche ICT negli appalti: spiega che cosa fa, dove si sovrappone, dove è complementare e come usarli in sequenza. Il rimando è stato aggiunto anche a llms.txt.",
-    "en": "The skills page has a new section on related skills from other projects, starting with the ingegneri.ai skill on ICT technical specifications in procurement: it explains what it does, where it overlaps, where it is complementary and how to use them in sequence. The reference has also been added to llms.txt."
+    "it": "La pagina raccoglie 150 risorse di terzi su questi temi (articoli, studi, slide, webinar, corsi, progetti, comunità), separate dalle fonti normative e collegate dal piè di pagina e dalla pagina Fonti e norme.",
+    "en": "The page gathers 150 third-party resources on these topics (articles, studies, slides, webinars, courses, projects, communities), kept separate from the legal sources and linked from the footer and from the Sources and Law page."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@6dbfc47045"
+    "hermescenter/valutazionecomparativa@b7cece2247"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/valutazionecomparativa#54"
+    "hermescenter/valutazionecomparativa#57",
+    "hermescenter/valutazionecomparativa#58"
    ],
    "link": [
-    "https://valutazionecomparativa.it/skill.html"
+    "https://valutazionecomparativa.it/approfondimenti.html"
    ]
+  },
+  {
+   "id": "2026-12-14-vc-4",
+   "contesto": "vc",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Roadmap: nuovo obiettivo di analisi economica ed econometrica",
+    "en": "Roadmap: new objective on economic and econometric analysis"
+   },
+   "sintesi": {
+    "it": "L'obiettivo 10 (Fase 6) prevede una base di conoscenza, la mappa delle lacune della ricerca, una metodologia versionata per il costo totale di possesso (TCO), software e scenari, un rendiconto pensato per le Corti dei conti, una campagna informativa e un webinar. Home e roadmap sono state aggiornate.",
+    "en": "Objective 10 (Phase 6) includes a knowledge base, a map of research gaps, a versioned total cost of ownership (TCO) methodology, software and scenarios, a report designed for the Courts of Auditors, an information campaign and a webinar. The home page and roadmap have been updated."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@64a2a8bc72"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#60",
+    "hermescenter/valutazionecomparativa#61",
+    "hermescenter/valutazionecomparativa#68"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/roadmap.html",
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-14-vc-1",
+   "contesto": "vc",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Corpo degli atti di acquisto di software: avviata la raccolta su un campione di CIG",
+    "en": "Corpus of software procurement records: collection started on a sample of CIGs"
+   },
+   "sintesi": {
+    "it": "Una nuova procedura raccoglie gli atti di un campione stratificato di acquisti di software (CIG) e vi cerca i segnali dell'art. 68: valutazione comparativa, riuso, comma 1-ter, open source. Il recupero funziona ora anche con i portali delle gare più diffusi e i file già scaricati passano direttamente all'archivio della base dati. La raccolta è in corso: per ora sono stati recuperati gli atti dell'11% dei primi 257 CIG; i numeri saranno pubblicati nella pagina dedicata a raccolta finita.",
+    "en": "A new procedure collects the records of a stratified sample of software purchases (CIGs) and looks in them for the signals of Article 68: comparative assessment, reuse, paragraph 1-ter, open source. Retrieval now also works with the most common tender portals, and files already downloaded go straight into the database archive. Collection is in progress: so far records have been retrieved for 11% of the first 257 CIGs; the figures will be published on the dedicated page once collection is complete."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@3cd3e4264e",
+    "hermescenter/valutazionecomparativa@f4d472412a",
+    "hermescenter/valutazionecomparativa@8ad665a2b0",
+    "hermescenter/valutazionecomparativa@18d72eb449",
+    "hermescenter/valutazionecomparativa@de64aecec8",
+    "hermescenter/valutazionecomparativa@4c5d472181"
+   ],
+   "n_commit": 6,
+   "issue": [
+    "hermescenter/valutazionecomparativa#53"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/numeri.html",
+    "https://valutazionecomparativa.it/base-dati.html"
+   ]
+  },
+  {
+   "id": "2026-12-14-vc-5",
+   "contesto": "vc",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Piano dei contatti: 152 destinatari in Italia per far conoscere il progetto",
+    "en": "Outreach plan: 152 recipients in Italy to introduce the project"
+   },
+   "sintesi": {
+    "it": "È stato preparato il piano dei contatti con istituzioni e PA (74) e con società civile, media, università e professionisti (78), con priorità alta per 41, media per 66 e bassa per 45, e testi adattati a enti, testate e ricerca. I recapiti precisi restano in un elenco di lavoro fuori dal repository pubblico.",
+    "en": "An outreach plan has been prepared covering institutions and public administrations (74) and civil society, media, universities and professionals (78), with high priority for 41, medium for 66 and low for 45, and texts tailored to public bodies, media outlets and research. Exact contact details remain in a working list outside the public repository."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@1e85ea3dfe"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#58"
+   ],
+   "link": []
   }
  ],
  "kpi": {
