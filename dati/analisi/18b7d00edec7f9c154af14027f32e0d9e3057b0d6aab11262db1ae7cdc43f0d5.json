@@ -1,18 +1,18 @@
 {
- "versione_requisiti": "0.5",
- "tipo_documento": "altro",
+ "versione_requisiti": "0.6",
+ "tipo_documento": "ordinativo_convenzione",
  "categoria_scelta": "riuso",
  "percorso": "completo",
- "completezza": "documento_parziale",
+ "completezza": "modulo_d_ordine",
  "atto_richiamato": null,
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
+   "presenza": "presente",
+   "qualita": 2,
    "citazione": "Il presente documento costituisce il Piano Operativo per i servizi richiesti dall’Amministrazione Comune di",
-   "nota": "Il documento indica ente, oggetto e data (02/04/2025) ed è redatto dal RTI fornitore. Non riporta CIG né il ruolo di chi lo approva per l'ente (requisito del progetto)."
+   "nota": "Il documento indica l'ente, l'oggetto, la data (02/04/2025) e il numero del pre-ordine. Non indica il CIG né il ruolo di chi lo approva per l'ente: è redatto dal raggruppamento fornitore (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,23 +20,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni e non motiva l'assenza di alternative: è la proposta tecnico-economica del fornitore."
+   "nota": "Il documento descrive i servizi e l'organizzazione del fornitore. Non confronta soluzioni e non spiega perché si sceglie il software a riuso SIMEL2 EVO."
   },
   {
    "id": "A5",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Correzione: requisito applicabile sempre; vedi nota successiva."
+   "nota": "Il documento non indica dove è pubblicato; la dicitura «Uso pubblico» non è un'indicazione di pubblicazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "utilizzato, come concordato con l’Amministrazione, con l’obiettivo di effettuare interventi di configurazione,",
-   "nota": "Gli obiettivi dei servizi sono descritti in modo generico; requisiti indispensabili, vincoli e norme tecniche sono rinviati al Piano dei Fabbisogni, non allegato."
+   "citazione": "tramite la messa a punto del software, e di personalizzazione, finalizzati a coprire, attraverso una limitata",
+   "nota": "Gli obiettivi dei servizi sono descritti in termini generali; le esigenze di dettaglio sono rinviate al Piano dei Fabbisogni del 24/03/2025, non incluso. Mancano requisiti indispensabili, vincoli di budget e di tempo."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non descrive esigenze funzionali indipendenti dal prodotto: l'oggetto è definito dal software SIMEL2 EVO (requisito del progetto)."
+   "nota": "L'oggetto è definito attorno al prodotto SIMEL2 EVO, senza esigenze funzionali indipendenti dal prodotto e senza spiegare perché si resta sullo stesso prodotto."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non è invocata come motivo della scelta."
+   "nota": "Il documento non invoca la continuità come motivo della scelta."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca nel catalogo Developers Italia; il carattere «a riuso» del software è solo enunciato nel titolo."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per SIMEL2 EVO non sono indicati conformità, manutentore, PA che lo usano né altri parametri di qualità delle LG."
+   "nota": "Il candidato a riuso SIMEL2 EVO non è valutato per conformità (interoperabilità, dati, sicurezza, accessibilità) né per parametri di qualità."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Il documento non scarta candidati o categorie."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è un software a riuso."
+   "nota": "La scelta è di riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è un software a riuso."
+   "nota": "La scelta è di riuso."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source indicato."
+   "nota": "Nessun candidato open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è un software a riuso e le competenze non sono invocate."
+   "nota": "Le competenze non sono invocate."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto secondo i criteri dell'art. 68 c. 1-bis."
+   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "(IVA esclusa), determinato sulla base dei servizi che l’Amministrazione intende acquisire, limitatamente a quelli indicati nell’Accordo Quadro.",
-   "nota": "È indicato l'importo contrattuale (265.985,10 euro IVA esclusa) solo per la soluzione scelta, senza ciclo di vita né confronto; le tabelle dei servizi non sono nel testo estratto."
+   "citazione": "duecentosessantacinquemilanovecentottantacinque/10) (IVA esclusa), determinato sulla base dei servizi che",
+   "nota": "È indicato solo l'importo complessivo del contratto esecutivo per la soluzione scelta; le tabelle di dettaglio non sono leggibili nel testo e manca un TCO sul ciclo di vita."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita indicato (non essenziale per una scelta a riuso)."
+   "nota": "Il documento non stima il costo di uscita (non essenziale per una scelta di riuso)."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È previsto un servizio di migrazione al cloud ma non sono indicate classe dei dati e qualifica ACN (requisito del progetto)."
+   "nota": "È prevista una migrazione al cloud, ma il documento non indica la classe dei dati né la qualifica ACN del servizio (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto da cui discenda la decisione (requisito del progetto)."
+   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si personalizza e modifica il software, ma non sono indicati titolarità del codice, licenza aperta, publiccode.yml o allegati delle LG (requisito del progetto)."
+   "nota": "Sono previste personalizzazioni e sviluppi ad hoc, ma il documento non indica titolarità del codice, licenza aperta, publiccode.yml o rilascio del riuso (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicata la durata di 24 mesi, ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata contrattuale ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -196,11 +196,11 @@
   "B4",
   "C2"
  ],
- "indice_qualita": 0.07,
+ "indice_qualita": 0.1,
  "fasi": {
   "esigenze": {
-   "presente": true,
-   "sforzo": "sommario"
+   "presente": false,
+   "sforzo": "assente"
   },
   "riuso_open_source": {
    "presente": false,
@@ -212,52 +212,53 @@
   }
  },
  "fasi_mancanti": [
+  "esigenze",
   "riuso_open_source",
   "scelta"
  ],
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
-  "I4",
-  "I7"
+  "I1",
+  "I4"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "testo_incompleto_o_ocr",
-  "tipo_documento_incerto",
-  "allegato_mancante"
+  "allegato_mancante",
+  "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è il Piano Operativo redatto dal RTI fornitore nell'Accordo Quadro Consip SAC3 PAL per la personalizzazione, la migrazione al cloud e la manutenzione del software a riuso SIMEL2 EVO del Comune di Ragusa (265.985,10 euro IVA esclusa). Descrive servizi, organizzazione e importo. Non contiene la ricerca nel catalogo Developers Italia, la valutazione del candidato a riuso né un confronto. La valutazione comparativa, se esiste, va cercata negli atti dell'ente (Piano dei Fabbisogni del 24/03/2025 o determina di affidamento).",
+ "sintesi": "Il documento è il Piano Operativo redatto dal raggruppamento fornitore nell'Accordo Quadro Consip SAC3 PAL per la personalizzazione, la migrazione al cloud e la manutenzione del software a riuso SIMEL2 EVO del Comune di Ragusa (265.985,10 € IVA esclusa). Descrive servizi, metodi e risorse. Non contiene le esigenze funzionali, che rinvia al Piano dei Fabbisogni, né una ricerca nel catalogo o un confronto fra soluzioni. La scelta del prodotto va motivata dall'ente in un atto distinto.",
  "miglioramenti": [
-  "Allegare o indicare l'atto dell'ente con la valutazione comparativa, con estremi di numero, data e ufficio (A3)",
-  "Documentare la ricerca su Developers Italia con data, parole chiave e risultati, incluso SIMEL2 EVO con link alla scheda (C2)",
-  "Valutare SIMEL2 EVO con i parametri delle LG: conformità, manutentore, PA che lo usano, vitalità (C3)",
-  "Descrivere le esigenze in termini funzionali e i requisiti indispensabili, senza partire dal prodotto (B4)",
-  "Indicare titolarità del codice delle personalizzazioni, licenza aperta e rilascio con publiccode.yml (G3)"
+  "Allegare o richiamare con gli estremi la valutazione comparativa dell'ente, con il confronto che porta a SIMEL2 EVO (A3)",
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia, compresa la scheda di SIMEL2 EVO (C2)",
+  "Descrivere le esigenze in termini funzionali e spiegare perché si resta sullo stesso prodotto (B4)",
+  "Prevedere la titolarità del codice delle personalizzazioni, il rilascio con licenza aperta e il publiccode.yml (G3)",
+  "Per la migrazione al cloud indicare la classe dei dati e la qualifica ACN del servizio (F6)"
  ],
  "_meta": {
   "sha256": "18b7d00edec7f9c154af14027f32e0d9e3057b0d6aab11262db1ae7cdc43f0d5",
   "url": "https://ragusa.trasparenza-valutazione-merito.it/web/trasparenza/storico-atti?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&p_p_col_id=column-1&p_p_col_count=1&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=17796245&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:12:53+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:42:33+01:00",
   "testo_tagliato": true,
-  "costo_usd": 0.48197840000000003
+  "costo_usd": 0.483597
  },
  "_calcolato": {
-  "completezza": "documento_parziale",
+  "completezza": "modulo_d_ordine",
   "essenziali_mancanti": [
    "A3",
    "B4",
    "C2"
   ],
-  "indice_qualita": 0.08,
+  "indice_qualita": 0.1,
   "fasi": {
    "esigenze": {
-    "presente": true,
-    "sforzo": "sommario"
+    "presente": false,
+    "sforzo": "assente"
    },
    "riuso_open_source": {
     "presente": false,
@@ -269,6 +270,7 @@
    }
   },
   "fasi_mancanti": [
+   "esigenze",
    "riuso_open_source",
    "scelta"
   ],
@@ -281,11 +283,9 @@
     "scelta": 0.17
    },
    "passi_merito": [],
-   "requisiti_applicabili": 13,
-   "somma_qualita": 3
+   "requisiti_applicabili": 14,
+   "somma_qualita": 4
   }
  },
- "_controlli": [
-  "indice_qualita: il modello dice 0.07, le regole danno 0.08"
- ]
+ "_controlli": []
 }

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "non_indicata",
  "percorso": "completo",
@@ -10,17 +10,17 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
-   "citazione": "D7; CIG: B7C8440EBB",
-   "nota": "Il documento indica ente, numero e data dell'atto (DD 5501 del 15/09/2025), oggetto, CUP, CIG, il RUP e la firma della P.O. con delega (ruoli)."
+   "qualita": 2,
+   "citazione": "SVILUPPO PER IL SI DELLA POLIZIA LOCALE – FASE 1” CIG B7C8440EBB",
+   "nota": "Il documento indica ente, ufficio, oggetto, CIG, CUP, data e il ruolo di chi firma e del RUP. Non distingue chi ha redatto la parte di valutazione (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "La decisione sulla soluzione intrapresa sarà oggetto di deliverable della prima fornitura della presente",
-   "nota": "Il documento non contiene un confronto fra soluzioni: rinvia la scelta a un'analisi comparativa futura, da produrre con la fornitura 1, non ancora esistente e non identificata."
+   "citazione": "",
+   "nota": "Il documento non confronta soluzioni: la PTE rinvia la scelta a un'analisi comparativa futura, deliverable della fornitura 1, con la sola dichiarazione che sarà conforme all'art. 68 CAD."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "che il presente provvedimento è rilevante ai fini della pubblicazione nella sezione",
-   "nota": "È prevista la pubblicazione della determina in Amministrazione trasparente; non si dice dove sarà pubblicata l'analisi comparativa futura (requisito del progetto)."
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il sistema attuale di notifiche degli atti in uso presso la Polizia Locale di Torino è obsoleto e presenta",
-   "nota": "Il documento descrive fabbisogno, obiettivi (notifica digitale, PEC, app IO, SEND, ANPR, INAD, rendicontazione per fruitore) e budget; i requisiti indispensabili e non indispensabili saranno raccolti nella fornitura 1."
+   "citazione": "L'obiettivo della proposta è di rinnovare il sistema di notifiche atti attualmente in uso alla Polizia",
+   "nota": "Sono descritti stato attuale, obiettivi, integrazioni (ANPR, INAD, SEND, PEC, appIO), budget e durata di 21 mesi; non sono distinti i requisiti indispensabili da quelli non indispensabili, rinviati alla fornitura 1."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Modernizzare il sistema, implementando una piattaforma di invio notifiche andando il più",
-   "nota": "Le esigenze sono espresse in termini funzionali, senza marchi di prodotto; restano vincoli già fissati (integrazione DOQUI-ACTA, infrastruttura Nivola)."
+   "citazione": "Integrazione con le piattaforme nazionali, quali ANPR, INAD e SEND",
+   "nota": "Le esigenze sono espresse in termini funzionali, senza marchi di prodotto; non sono misurabili."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con il sistema attuale non è invocata come motivo: il sistema PMUNA viene dismesso."
+   "nota": "La continuità con l'esistente non è invocata: il sistema attuale è da dismettere."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo disponibile non documenta alcuna ricerca su Developers Italia; la ricerca di soluzioni a riuso è indicata come attività futura della fornitura 1."
+   "nota": "Il documento non riporta nessuna ricerca su Developers Italia; la ricerca di soluzioni a riuso è prevista come attività successiva all'affidamento."
   },
   {
    "id": "C3",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si scarta alcun candidato né alcuna categoria."
+   "nota": "Non è scartato nessun candidato né categoria."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il riuso non è scelto e il documento non mostra una ricerca open source; l'analisi è rinviata alla fornitura 1."
+   "nota": "Il riuso non è scelto e il documento non riporta nessuna ricerca open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Nessuna ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source è nominato."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non sceglie una soluzione proprietaria: la categoria è rinviata all'analisi futura."
+   "nota": "Il documento non sceglie una soluzione proprietaria; la categoria è rinviata all'analisi futura."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario; il confronto con lo scenario MAKE è previsto nella fornitura 1."
+   "nota": "Non si sceglie il proprietario."
   },
   {
    "id": "E3",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto fra soluzioni secondo i criteri dell'art. 68 c. 1-bis; il richiamo all'art. 68 c. 2 riguarda l'interoperabilità delle piattaforme nazionali."
+   "nota": "Non c'è confronto fra soluzioni secondo i criteri del c. 1-bis; i dettagli tecnici sono rinviati all'esito dell'indagine di mercato."
   },
   {
    "id": "F2",
@@ -148,15 +148,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "TOTALE (Salvo conguaglio a fine esercizio)",
-   "nota": "Il documento riporta i costi delle forniture affidate al CSI, non un costo complessivo sul ciclo di vita confrontato fra soluzioni."
+   "nota": "Ci sono i costi delle forniture CSI con giornate e tariffe, ma non un costo complessivo sul ciclo di vita né per soluzioni alternative."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "del lock-in e la tabella SWOT.",
-   "nota": "Il rischio di lock-in è citato (tabella rischi e deliverable dell'analisi) senza stima del costo di uscita; la fornitura 7 riguarda la dismissione del sistema attuale."
+   "citazione": "Lock-in fornitore in",
+   "nota": "Il rischio di lock-in è citato nella tabella dei rischi, senza stima del costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per i servizi Private Cloud Nivola il testo disponibile non indica la classe dei dati né la qualifica ACN (requisito del progetto)."
+   "nota": "È previsto il cloud privato Nivola, senza classe dei dati né qualifica ACN del servizio (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'affidamento e l'impegno di spesa precedono il confronto, che sarà prodotto dopo; non ci sono criteri o pesi dichiarati (requisito del progetto)."
+   "nota": "La decisione di affidamento non discende da un confronto; non sono dichiarati criteri o pesi (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo disponibile non indica titolarità del codice, licenza aperta o publiccode.yml per lo sviluppo previsto (requisito del progetto); la parte tagliata della PTE va verificata."
+   "nota": "Si prevede sviluppo; nel testo letto non compaiono titolarità del codice, licenza aperta o publiccode.yml (requisito del progetto). Il testo è tagliato."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Non è indicato quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -196,7 +196,7 @@
   "C2",
   "D1"
  ],
- "indice_qualita": 0.24,
+ "indice_qualita": 0.22,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -226,25 +226,26 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "testo_incompleto_o_ocr",
-  "allegato_mancante"
+  "allegato_mancante",
+  "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è la determina di affidamento in house al CSI Piemonte (526.958,40 €) del nuovo sistema di notifiche della Polizia Locale, con la PTE allegata. Non indica una soluzione: l'analisi comparativa ex art. 68 è rinviata a un deliverable della fornitura 1, redatto dall'affidatario. Le esigenze sono descritte in termini funzionali. Il documento non mostra ricerche di riuso od open source né un confronto fra soluzioni. Il testo è tagliato.",
+ "sintesi": "Il documento è una determina di affidamento in house al CSI Piemonte (526.958,40 €) per sviluppare il nuovo sistema di notifiche della Polizia Locale, con la PTE allegata. Le esigenze sono descritte in termini funzionali. Nel testo non c'è ricerca su riuso né open source. La scelta della soluzione è rinviata a un'analisi comparativa futura, che redigerà l'affidatario. Mancano il confronto, il TCO e il costo di uscita. Il testo letto è tagliato.",
  "miglioramenti": [
-  "Prima di affidare le forniture di sviluppo, documentare la ricerca su Developers Italia con data, parole chiave e risultati con link (C2).",
-  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo EU OSS (D1, D3).",
-  "Adottare e pubblicare l'analisi comparativa come atto dell'ente, con gli estremi, prima della scelta; se la redige il CSI, farla approvare dall'ente (A3, G1).",
-  "Indicare la classe dei dati e la qualifica ACN dei servizi cloud Nivola (F6).",
-  "Indicare titolarità del codice, licenza aperta e publiccode.yml per il software sviluppato (G3)."
+  "Fare e documentare la ricerca su Developers Italia prima dell'affidamento, indicando data, parole chiave e risultati con link (C2)",
+  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo (D1, D3)",
+  "Allegare o richiamare con gli estremi l'analisi comparativa della fornitura 1 prima di affidare le forniture 3-7 (A3)",
+  "Confrontare le soluzioni con i criteri dell'art. 68 c. 1-bis e un TCO sul ciclo di vita che includa il costo di uscita (F1, F2, F3)",
+  "Indicare la classe dei dati e la qualifica ACN del servizio cloud Nivola (F6)"
  ],
  "_meta": {
   "sha256": "719bf3b7d57f448ac6cc69bba8b65d1ab50d466f4e8d7b6ac43d555552b6cc21",
   "url": "https://bandi.comune.torino.it/sites/default/files/allegati/bandi/2025/2903/DD-5501-2025.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:39:00+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:52:22+01:00",
   "testo_tagliato": true,
-  "costo_usd": 0.42838640000000006
+  "costo_usd": 0.41924900000000004
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -253,7 +254,7 @@
    "C2",
    "D1"
   ],
-  "indice_qualita": 0.24,
+  "indice_qualita": 0.22,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -273,7 +274,19 @@
    "scelta"
   ],
   "conformita_formale": "non_conforme",
-  "merito": "basso"
+  "merito": "basso",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 0.0,
+    "scelta": 0.33
+   },
+   "passi_merito": [
+    "indice 0.22 → basso"
+   ],
+   "requisiti_applicabili": 15,
+   "somma_qualita": 10
+  }
  },
  "_controlli": []
 }

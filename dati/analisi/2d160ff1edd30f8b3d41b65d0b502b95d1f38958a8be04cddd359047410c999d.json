@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,39 +12,39 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0001762/22 del 02/02/2022",
-   "nota": "Il documento indica amministrazione, direzione generale, oggetto, data e firmatario (Direttore Generale); non indica CIG né chi ha redatto la parte istruttoria."
+   "nota": "Il documento indica amministrazione, ufficio, protocollo, data, firmatario (Direttore Generale) e RUP. Non indica il CIG né chi ha redatto la valutazione (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "VERIFICATO ai sensi dell’articolo 68 del decreto legislativo 7 marzo 2005, n. 82, Codice",
-   "nota": "Il documento riporta la formula dell'art. 68 c. 1-ter senza nominare né confrontare soluzioni e senza rinviare a un atto identificato."
+   "citazione": "",
+   "nota": "Il considerato «VERIFICATO ai sensi dell'articolo 68» riproduce il testo del c. 1-ter come formula di rito. Non nomina né confronta soluzioni."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "12. Di adempiere agli obblighi di pubblicazione sul sito web istituzionale del Ministero del",
-   "nota": "Il documento prevede la pubblicazione sul sito istituzionale e su serviziocontrattipubblici.it (requisito del progetto)."
+   "citazione": "Di adempiere agli obblighi di pubblicazione sul sito web istituzionale del Ministero del",
+   "nota": "La determina prevede la pubblicazione sul sito istituzionale; non riguarda una valutazione separata (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Integration Platform – Full Life Cycle API Management che ha l’obiettivo di supportare",
-   "nota": "Le esigenze sono descritte per cinque componenti con funzioni specifiche e basi d'asta per lotto; non sono distinti requisiti indispensabili e non, né vincoli di tempo."
+   "citazione": "Soluzione di Enterprise Search as a Service, che dovrà essere in grado di indicizzare,",
+   "nota": "Le esigenze dei cinque lotti sono descritte per funzioni, con basi d'asta per lotto. Non distinguono requisiti indispensabili e non, né i vincoli di tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Soluzione di Enterprise Search as a Service, che dovrà essere in grado di indicizzare,",
-   "nota": "Le esigenze descrivono funzioni senza nominare prodotti o marchi (requisito del progetto)."
+   "citazione": "Integration Platform – Full Life Cycle API Management che ha l’obiettivo di supportare",
+   "nota": "Le esigenze sono espresse in termini funzionali, senza marchi o prodotti. Non sono misurabili."
   },
   {
    "id": "B5",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia di soluzioni a riuso."
+   "nota": "Il documento non indica alcuna ricerca nel catalogo Developers Italia; c'è solo la formula sull'impossibilità di accedere a soluzioni della PA."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non sono nominati candidati a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Riuso e software libero sono esclusi con la sola formula di rito, senza soluzioni nominate né requisiti non coperti (requisito del progetto)."
+   "nota": "Riuso e open source sono esclusi come categorie con la sola formula normativa, senza motivazione del caso (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
+   "nota": "Il documento non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo (requisito del progetto)."
+   "nota": "Il documento non cita il catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source nominati."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca la mancanza di competenze."
   },
   {
    "id": "E1",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica i cinque requisiti di ammissione, export dei dati compreso; i capitolati tecnici citati non sono nel testo."
+   "nota": "Il documento non indica i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è confronto fra soluzioni secondo i criteri del c. 1-bis; è indicato solo il criterio di aggiudicazione dell'offerta economicamente più vantaggiosa."
+   "nota": "Il criterio dell'offerta economicamente più vantaggiosa riguarda la gara, non il confronto fra soluzioni con i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "a. corrispettivo massimo di competenza dei fornitori = € 12.400.000,00",
-   "nota": "Sono indicate le basi d'asta per lotto e il quadro economico, solo per la soluzione da acquistare e senza ciclo di vita né fonti dei prezzi."
+   "citazione": "Per un totale di € 12.400.000,00 (euro dodicimilioniquattrocentomila) IVA esclusa;",
+   "nota": "Ci sono solo le basi d'asta della soluzione scelta, senza ciclo di vita né confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2022, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2022, anteriore all'applicazione del Regolamento ACN (1/8/2024)."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'atto riguarda licenze d'uso e servizi; il testo non indica sviluppo o modifica di software."
+   "nota": "I lotti riguardano licenze d'uso e servizi, non sviluppo o modifica di software."
   },
   {
    "id": "G5",
@@ -223,28 +223,29 @@
  "merito": "basso",
  "segnali": [
   "I2",
+  "I3",
   "I4"
  ],
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "Il documento è una determina del 2022 che avvia una gara SDAPA in cinque lotti (12,4 milioni di euro IVA esclusa) per licenze d'uso e servizi dell'Hub del Turismo Digitale. Descrive le esigenze in termini funzionali, senza marchi. Non indica ricerche di soluzioni a riuso od open source. La scelta si basa su una formula che riprende l'art. 68 c. 1-ter, senza confronto fra soluzioni, requisiti di ammissione, sviluppo ex novo o costo di uscita.",
+ "sintesi": "Il documento è una determina del 2022 per una gara SDAPA in cinque lotti (12,4 milioni di euro) che acquista licenze d'uso e servizi proprietari per l'Hub del Turismo Digitale. Le esigenze sono descritte per funzioni, senza marchi. Per riuso e open source c'è solo la formula dell'art. 68 c. 1-ter, senza una ricerca nei cataloghi. Il documento non confronta soluzioni e non indica né il costo complessivo né il costo di uscita.",
  "miglioramenti": [
-  "Documentare la ricerca su Developers Italia di soluzioni a riuso e open source per ciascun lotto, con data, parole chiave e risultati con link (C2, D1)",
-  "Sostituire la formula di rito con una motivazione che nomini i candidati e i requisiti indispensabili che non coprono (A3, E1, C4)",
-  "Indicare per le soluzioni proprietarie i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
-  "Stimare il costo complessivo sul ciclo di vita per tutte le soluzioni, compreso il costo di uscita (F2, F3)",
-  "Confrontare l'acquisto di licenze con lo sviluppo ex novo della piattaforma (E2)"
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per ciascun lotto (C2, D1).",
+  "Per ogni lotto, nominare le soluzioni a riuso od open source esaminate e indicare quale requisito indispensabile non coprono (C4, E1).",
+  "Confrontare le alternative con i criteri del c. 1-bis e con un costo complessivo sul ciclo di vita che comprenda il costo di uscita (F1, F2, F3).",
+  "Richiedere e verificare i cinque requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3).",
+  "Motivare perché lo sviluppo ex novo non è stato preferito all'acquisto di licenze (E2)."
  ],
  "_meta": {
   "sha256": "2d160ff1edd30f8b3d41b65d0b502b95d1f38958a8be04cddd359047410c999d",
   "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2022/02/Determina_Gara_SDAPA_5_lotti_def_signed_1762_22.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:28:11+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:41:41+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.33693039999999996
+  "costo_usd": 0.228077
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -277,7 +278,19 @@
    "scelta"
   ],
   "conformita_formale": "non_conforme",
-  "merito": "basso"
+  "merito": "basso",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 0.0,
+    "scelta": 0.12
+   },
+   "passi_merito": [
+    "indice 0.18 → basso"
+   ],
+   "requisiti_applicabili": 17,
+   "somma_qualita": 9
+  }
  },
  "_controlli": []
 }

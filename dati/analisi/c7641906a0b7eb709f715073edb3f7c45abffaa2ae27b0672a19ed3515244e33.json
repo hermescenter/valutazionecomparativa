@@ -1,8 +1,8 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
- "percorso": "semplificato",
+ "percorso": "completo",
  "completezza": "documento_parziale",
  "atto_richiamato": null,
  "requisiti": [
@@ -11,8 +11,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Roma, 03/06/2021",
-   "nota": "Il documento indica l'ente, l'oggetto e la data. Non indica il CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
+   "citazione": "Consultazione preliminare di mercato, ai sensi dell’art. 66 comma 1 del D. Lgs 50/2016, per l’affidamento del servizio di manutenzione delle licenze sw del prodotto di Managed File Transfer (MFT)",
+   "nota": "Il documento indica ente, oggetto e data (Roma, 03/06/2021). Non indica CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento annuncia l'intenzione di acquisire elementi per una valutazione comparativa, ma non confronta soluzioni e non motiva l'assenza di alternative."
+   "nota": "Il documento è una consultazione preliminare: annuncia l'intenzione di raccogliere elementi per una valutazione comparativa ma non contiene confronti né motivazioni."
   },
   {
    "id": "A5",
@@ -28,31 +28,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sarà pubblicata la valutazione (requisito del progetto)."
+   "nota": "Non indica dove sarà pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Eventuali soluzioni alternative dovranno essere installate presso il data center di Agenzia e garantire le medesime caratteristiche e perseguire i medesimi obiettivi.",
-   "nota": "Il documento descrive fabbisogno, volumi, piattaforme, protocolli, durata (36 mesi) e importo stimato. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "Si registrano ogni anno milioni di trasferimenti e lo scambio file avviene sia tra sistemi e piattaforme diversi all’interno dell’Ente, incluso il mainframe, sia verso enti o partner esterni all’Ente.",
+   "nota": "Descrive fabbisogno, piattaforme, protocolli, funzioni, durata (36 mesi), importo (circa 195.000 €) e vincolo di installazione nel data center. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Descrizione delle specifiche del prodotto in uso",
-   "nota": "Le esigenze sono ricavate dalle caratteristiche del prodotto Primeur in uso e le alternative devono garantire «le medesime caratteristiche»; l'elenco delle funzioni è presente ma non separato dal prodotto (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "verificare l’esistenza sul mercato di eventuali soluzioni alternative a quello attualmente in uso, aventi caratteristiche e funzionalità analoghe, con la preferenza per sistemi aperti e licenze open",
+   "nota": "Il prodotto in uso è nominato come oggetto della manutenzione, ma le esigenze sono descritte anche in termini funzionali e il documento ammette soluzioni alternative con funzionalità analoghe."
   },
   {
    "id": "B5",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "range di costo stimato per il progetto di sostituzione del sistema esistente",
-   "nota": "Il documento richiama la forte integrazione con le applicazioni dell'ente e chiede agli operatori una stima del costo di sostituzione, ma non stima il costo per tutte le soluzioni (requisito del progetto)."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento descrive l'integrazione esistente ma non invoca la continuità come motivo di una scelta, che non è ancora fatta."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia; la consultazione è rivolta agli operatori di mercato."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non individua candidati a riuso od open source."
+   "nota": "Nessun candidato a riuso od open source è nominato."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Nessuna soluzione o categoria è scartata nel documento."
   },
   {
    "id": "D1",
@@ -84,15 +84,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento esprime una preferenza per sistemi aperti e licenze open source nella consultazione di mercato, ma non indica una ricerca open source su Developers Italia."
+   "nota": "Il documento dichiara una preferenza per sistemi aperti e licenze open source nella consultazione di mercato, ma non indica una ricerca open source su Developers Italia."
   },
   {
    "id": "D3",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Percorso semplificato (manutenzione di software in uso)."
+   "nota": "Nessuna ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source individuato."
+   "nota": "Nessun candidato open source è nominato."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; la decisione è rinviata all'esito della consultazione."
+   "nota": "Il documento riguarda la manutenzione di un software proprietario e non contiene una motivazione dell'impossibilità di soluzioni a riuso od open source; la scelta è rinviata all'esito della consultazione."
   },
   {
    "id": "E2",
@@ -124,15 +124,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta la soluzione proprietaria con lo sviluppo ex novo."
+   "nota": "Nessun confronto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "consente una gestione sicura in conformità alle normative vigenti",
-   "nota": "Il documento dichiara sicurezza e operatività multi-protocollo del prodotto in uso; non tratta protezione dei dati, accessibilità né esportazione dei dati in formato aperto."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Non sono verificati i cinque requisiti di ammissione; l'esportazione dei dati in formato aperto non è menzionata."
   },
   {
    "id": "F1",
@@ -140,23 +140,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis."
+   "nota": "Le soluzioni non sono confrontate con i criteri del c. 1-bis; il questionario chiede prezzi e caratteristiche agli operatori."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Euro 195.000, IVA esclusa",
-   "nota": "Il documento indica solo l'importo stimato della manutenzione e chiede agli operatori i costi delle alternative; non presenta un TCO sul ciclo di vita con perimetro comune."
+   "citazione": "L’importo stimato per l’acquisizione del servizio di manutenzione ed aggiornamento delle licenze, per la durata richiesta, è pari a circa Euro 195.000, IVA esclusa.",
+   "nota": "C'è solo la stima del costo di manutenzione della soluzione in uso, senza voci né fonte; per le alternative si chiedono range di costo agli operatori."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non stima il costo di uscita dalla soluzione proprietaria."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "fornendo un range di costo stimato per il progetto di sostituzione del sistema esistente",
+   "nota": "Il costo di sostituzione è chiesto agli operatori ma non è stimato nel documento."
   },
   {
    "id": "F6",
@@ -164,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024; soluzione installata nel data center dell'ente."
   },
   {
    "id": "G1",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Percorso semplificato."
+   "nota": "Nessuna decisione né criteri o pesi dichiarati (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non prevede sviluppo o modifica di software."
+   "nota": "Non si sviluppa né si modifica software."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -196,13 +196,13 @@
   "C2",
   "D1",
   "E1",
-  "F3"
+  "E3"
  ],
- "indice_qualita": 0.18,
+ "indice_qualita": 0.17,
  "fasi": {
   "esigenze": {
    "presente": true,
-   "sforzo": "sommario"
+   "sforzo": "descritto"
   },
   "riuso_open_source": {
    "presente": false,
@@ -220,7 +220,6 @@
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
-  "I1",
   "I2",
   "I4"
  ],
@@ -229,23 +228,23 @@
  "motivi_revisione": [
   "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è un avviso di consultazione preliminare di mercato per la manutenzione triennale (circa 195.000 €) delle licenze Primeur in uso, con richiesta di alternative e preferenza dichiarata per l'open source. Descrive esigenze e funzioni a partire dal prodotto in uso. Non documenta ricerche su Developers Italia per riuso od open source. Non contiene confronto, TCO né costo di uscita: la valutazione è rinviata all'esito della consultazione, quindi conformità e merito non sono determinabili.",
+ "sintesi": "Il documento è un avviso di consultazione preliminare di mercato del 2021 per la manutenzione triennale (circa 195.000 €) del software proprietario MFT in uso, aperto ad alternative con preferenza per l'open source. Descrive le esigenze in termini funzionali. Non indica ricerche su Developers Italia né contiene confronti, motivazioni o una scelta: la valutazione è rinviata all'esito della consultazione. Conformità e merito non si determinano su questo documento.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Riformulare le esigenze come funzioni e protocolli richiesti, separando gli indispensabili dalle caratteristiche del prodotto in uso (B4, B1)",
-  "Pubblicare l'esito della consultazione con il confronto fra le soluzioni emerse e la motivazione della scelta (A3, E1)",
-  "Stimare il TCO sul ciclo di vita per tutte le soluzioni, compreso il costo di uscita da Primeur (F2, F3)",
-  "Verificare i 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3)"
+  "Documentare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Nell'atto di affidamento, motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione a riuso od open source è adeguata (E1, A3)",
+  "Stimare il costo complessivo sul ciclo di vita per la soluzione in uso e per le alternative, con il costo di uscita (F2, F3)",
+  "Verificare per la soluzione scelta i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3)",
+  "Distinguere i requisiti indispensabili da quelli non indispensabili (B1)"
  ],
  "_meta": {
   "sha256": "c7641906a0b7eb709f715073edb3f7c45abffaa2ae27b0672a19ed3515244e33",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/bandi-avvisi/Doc_cons_mercato_manut_MFT_20210603.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:14:47+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:47:53+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.21277439999999997
+  "costo_usd": 0.21569300000000002
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -254,13 +253,13 @@
    "C2",
    "D1",
    "E1",
-   "F3"
+   "E3"
   ],
-  "indice_qualita": 0.18,
+  "indice_qualita": 0.17,
   "fasi": {
    "esigenze": {
     "presente": true,
-    "sforzo": "sommario"
+    "sforzo": "descritto"
    },
    "riuso_open_source": {
     "presente": false,
@@ -279,12 +278,12 @@
   "merito": "non_determinabile",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 1.33,
+    "esigenze": 2.0,
     "riuso_open_source": 0.0,
-    "scelta": 0.29
+    "scelta": 0.25
    },
    "passi_merito": [],
-   "requisiti_applicabili": 15,
+   "requisiti_applicabili": 16,
    "somma_qualita": 8
   }
  },

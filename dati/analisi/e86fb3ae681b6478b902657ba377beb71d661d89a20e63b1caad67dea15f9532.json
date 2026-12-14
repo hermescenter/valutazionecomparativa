@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "relazione_parziale",
  "categoria_scelta": "sviluppo_ex_novo",
  "percorso": "completo",
@@ -12,15 +12,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "In rappresentanza del gruppo ICT",
-   "nota": "Il testo indica il gruppo redattore, ma non riporta data, procedimento, CIG né l'organo che approva. Requisito del progetto."
+   "nota": "Il documento indica l'oggetto e il gruppo che lo firma. Non indica il nome dell'ente, la data, il procedimento né chi lo approva (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "ha prodotto 12 risultati tutti non attinenti al problema di effettuare la valutazione di prodotti della ricerca in accordo alle indicazioni ANVUR",
-   "nota": "Il documento spiega l'assenza di soluzioni a riuso con l'esito della ricerca, ma non nomina né confronta alternative."
+   "citazione": "“valutazione” ha prodotto 12 risultati tutti non attinenti al problema di effettuare la valutazione di prodotti",
+   "nota": "Il documento motiva con un fatto del caso perché non procede con il riuso. Non nomina e non confronta alternative."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sarà pubblicato. Requisito del progetto."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il sistema Universitario nazionale ha necessità di disporre di una piattaforma capace di valutare i prodotti della ricerca in accordo agli indicatori definiti da ANVUR",
-   "nota": "Il fabbisogno è descritto in modo generale; mancano requisiti indispensabili e non, vincoli di budget e di tempo."
+   "citazione": "Il sistema Universitario nazionale ha necessità di disporre di una piattaforma capace di valutare i prodotti […] in accordo agli indicatori definiti da ANVUR",
+   "nota": "Il documento descrive il fabbisogno generale. Non elenca i requisiti indispensabili e non indica vincoli di budget e di tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "piattaforma capace di valutare i prodotti della ricerca in accordo agli indicatori definiti da ANVUR",
-   "nota": "L'esigenza è espressa in termini funzionali, senza marchi; non è misurabile. Requisito del progetto."
+   "citazione": "una piattaforma capace di valutare i prodotti",
+   "nota": "L'esigenza è espressa in termini funzionali, senza marchi né prodotti."
   },
   {
    "id": "B5",
@@ -59,8 +59,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "La ricerca nel catalogo per il riuso del software nella PA https://developers.italia.it/ per software di “valutazione” ha prodotto 12 risultati",
-   "nota": "Sono indicati catalogo, parola chiave e numero di risultati; mancano la data della ricerca e l'elenco dei risultati con link."
+   "citazione": "La ricerca nel catalogo per il riuso del software nella PA https://developers.italia.it/ per software di […] “valutazione” ha prodotto 12 risultati tutti non attinenti",
+   "nota": "Il documento indica il catalogo, la parola chiave e il numero di risultati con l'esito. Non indica la data della ricerca né l'elenco dei risultati con i link."
   },
   {
    "id": "C3",
@@ -68,15 +68,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun risultato è trattato come candidato: tutti sono dichiarati non attinenti."
+   "nota": "Il documento non individua alcun candidato a riuso o open source."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "12 risultati tutti non attinenti al problema di effettuare la valutazione di prodotti della ricerca",
-   "nota": "I 12 risultati sono scartati in blocco senza nominarli né indicare per ciascuno il requisito non coperto. Requisito del progetto."
+   "citazione": "“valutazione” ha prodotto 12 risultati tutti non attinenti al problema di effettuare la valutazione di prodotti",
+   "nota": "I 12 risultati sono scartati insieme, senza nominarli e senza indicare per ciascuno il requisito non coperto (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento descrive solo la ricerca per il riuso; non indica una ricerca di soluzioni open source né ne riporta l'esito."
+   "nota": "Il riuso non è scelto. Il documento non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo EU OSS. Requisito del progetto."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source."
+   "nota": "Il documento non individua candidati open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto con i criteri dell'art. 68 c. 1-bis."
+   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis."
   },
   {
    "id": "F2",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita; non essenziale perché la scelta non è proprietaria."
+   "nota": "Il documento non indica il costo di uscita; non essenziale perché la scelta non è proprietaria."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento anteriore all'1/8/2024 e nessun servizio cloud indicato."
+   "nota": "Documento del 2022, anteriore all'1/8/2024; non si parla di servizi cloud."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto da cui discenda una decisione. Requisito del progetto."
+   "nota": "Il documento non contiene un confronto da cui derivi la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si prevede lo sviluppo della soluzione, ma il documento non tratta titolarità del codice, licenza aperta e publiccode.yml. Requisito del progetto."
+   "nota": "Il documento prevede lo sviluppo della soluzione ma non indica titolarità del codice, licenza aperta e publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non indica quando rifare la valutazione. Requisito del progetto."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -218,26 +218,25 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "data_incerta",
   "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è una relazione del gruppo ICT della CRUI sulla sola ricerca nel catalogo del riuso. Conclude che non ci sono le condizioni per il riuso e prevede di sviluppare la soluzione. Esigenze: descrive il fabbisogno in termini funzionali. Riuso: indica il catalogo, la parola chiave e il numero di risultati, ma non la data né l'elenco dei risultati. Non risulta una ricerca open source. Mancano costi, criteri del c. 1-bis e indicazioni sul rilascio del codice.",
+ "sintesi": "Il documento è una relazione del gruppo ICT sulla ricerca nel catalogo per il riuso e orienta verso lo sviluppo di una nuova soluzione. Descrive il fabbisogno in termini funzionali, senza marchi. Riporta la ricerca su Developers Italia con la parola chiave e 12 risultati giudicati non attinenti. Non indica una ricerca open source, costi, criteri di confronto né obblighi sul codice da sviluppare. Essendo un documento parziale, conformità e merito non sono determinabili.",
  "miglioramenti": [
-  "Documentare la ricerca di soluzioni open source su Developers Italia, con data, parole chiave ed esito (D1)",
-  "Riportare la data della ricerca e l'elenco dei 12 risultati con link (C2)",
-  "Per ciascun risultato scartato indicare il requisito indispensabile non coperto (C4)",
-  "Elencare requisiti indispensabili, vincoli di budget e di tempo (B1)",
-  "Indicare titolarità del codice, licenza aperta e publiccode.yml per lo sviluppo previsto (G3)"
+  "Indicare la ricerca di soluzioni open source su Developers Italia con data, parole chiave e risultati (D1).",
+  "Indicare la data della ricerca ed elencare i 12 risultati con link (C2).",
+  "Per ciascun risultato scartato indicare il requisito indispensabile non coperto (C4).",
+  "Elencare i requisiti indispensabili e i vincoli di budget e di tempo (B1).",
+  "Stimare il costo complessivo dello sviluppo e prevedere titolarità del codice, licenza aperta e publiccode.yml (F2, G3)."
  ],
  "_meta": {
   "sha256": "e86fb3ae681b6478b902657ba377beb71d661d89a20e63b1caad67dea15f9532",
   "url": "https://www.crui.it/documenti/54/New-category/976/gdd001-00000119235-001_Relazione-sulla-ricerca-di-software-relativo-alla-valutazione-Universitaria-nel-catalogo-per-il-riuso-del-software.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:53:44+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:06:54+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2236654
+  "costo_usd": 0.133817
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -263,7 +262,17 @@
    "riuso_open_source"
   ],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.5,
+    "riuso_open_source": 0.75,
+    "scelta": 0.2
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 15,
+   "somma_qualita": 8
+  }
  },
  "_controlli": []
 }

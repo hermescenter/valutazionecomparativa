@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Roma, 05/03/2020",
-   "nota": "Il documento indica l'ente, l'oggetto (rinnovo di Easy Telematico Enti per il PCT), la data e la PEC dell'ufficio acquisti. Non indica il CIG né il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
+   "nota": "Il documento indica amministrazione, oggetto e data; non indica CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene una valutazione: dice che sarà svolta dopo la consultazione («All'esito della consultazione l'Agenzia effettuerà la valutazione comparativa»). Nessuna alternativa è nominata o confrontata."
+   "nota": "Il documento annuncia che la valutazione comparativa sarà svolta all'esito della consultazione; non contiene un confronto fra soluzioni né una motivazione."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento parla di «data di pubblicazione» ma non indica dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento cita la data di pubblicazione ma non dice dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’applicazione viene utilizzata da circa 600 utenti su tutto il territorio",
-   "nota": "Il documento descrive fabbisogno, numero di utenti (600, di cui 200 contemporanei), funzioni richieste, quadro normativo, durata (36 mesi) e importo stimato (200.000 euro IVA esclusa). Non distingue i requisiti indispensabili da quelli desiderabili."
+   "citazione": "Il fabbisogno è quindi rappresentato dalle licenze software per l’utilizzo di una soluzione, utilizzabile per almeno 600 utenti dislocati sull’intero territorio nazionale di cui 200 contemporanei, per un triennio […]",
+   "nota": "Il documento descrive utenti, funzioni, norme di riferimento, durata e importo stimato; non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "eseguire depositi di atti legali presso gli Uffici Giudiziari abilitati al",
-   "nota": "Il paragrafo 1 descrive le esigenze in termini di funzioni; il prodotto in uso è descritto a parte nel paragrafo 2 e le domande chiedono alternative con le stesse funzionalità. Le funzioni non sono misurabili (requisito del progetto)."
+   "citazione": "In particolare, la soluzione deve consentire alle apposite strutture organizzative di:",
+   "nota": "Le esigenze del paragrafo 1 sono funzionali; il prodotto in uso compare nella descrizione dell'esistente e nelle domande sul rinnovo, con apertura a soluzioni con funzionalità analoghe."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con il sistema in uso come motivo di scelta."
+   "nota": "Il documento non invoca la continuità come motivo di scelta."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia; la ricerca di alternative è affidata alla consultazione degli operatori economici."
+   "nota": "Il documento non indica una ricerca sul catalogo Developers Italia; la consultazione di mercato non sostituisce la ricerca di soluzioni a riuso."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso o open source."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento dichiara la «preferenza per sistemi aperti e licenze open source» ma non indica una ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento esprime una preferenza per sistemi aperti e licenze open source nella consultazione, ma non indica una ricerca su Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Nessuna ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Non ci sono candidati open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento prevede il rinnovo del prodotto in uso senza motivare l'impossibilità di soluzioni a riuso od open source; la motivazione è rinviata all'esito della consultazione."
+   "nota": "Il documento prepara il rinnovo del prodotto proprietario in uso senza motivare l'impossibilità di soluzioni a riuso od open source; la scelta non è ancora fatta."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta l'acquisto delle licenze con uno sviluppo ex novo."
+   "nota": "Il documento non confronta acquisto e sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,23 +132,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica per il prodotto in uso interoperabilità, protezione dei dati, sicurezza, accessibilità né l'esportazione dei dati in formato aperto. La domanda 7 parla di importazione dei dati in formato aperto nelle soluzioni alternative, non di esportazione dal prodotto in uso."
+   "nota": "Il documento non verifica i cinque requisiti di ammissione per il prodotto in uso, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "valutazione comparativa di tipo tecnico ed economico delle",
-   "nota": "Il documento annuncia una valutazione tecnica ed economica con preferenza per sistemi aperti, ma non confronta soluzioni sui criteri del c. 1-bis."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis; rinvia la valutazione tecnica ed economica a dopo la consultazione."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "fornendo un range di costo stimato per",
-   "nota": "Il documento stima solo l'importo del rinnovo (200.000 euro su 36 mesi) e chiede agli operatori costi triennali delle alternative, comprese le attività di sostituzione. Il TCO non è ancora calcolato."
+   "citazione": "Si stima un importo complessivo per l’acquisizione delle licenze e relativo servizio di manutenzione correttiva e evolutiva, per la durata di 36 mesi, pari ad euro 200.000 (duecentomila/00) IVA esclusa.",
+   "nota": "C'è una stima complessiva per la soluzione in uso, senza voci separate né fonte; per le alternative i costi sono chiesti agli operatori ma non riportati."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita dal prodotto in uso; chiede solo agli operatori il costo di sostituzione delle alternative."
+   "nota": "Il documento chiede agli operatori i costi di sostituzione e importazione dei dati, ma non stima un costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, anteriore al Regolamento ACN 21007/2024."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene una decisione né criteri o pesi dichiarati (requisito del progetto)."
+   "nota": "Nessuna decisione né criteri o pesi dichiarati (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non prevede lo sviluppo di software di titolarità dell'ente."
+   "nota": "Non si sviluppa né si modifica software di titolarità della PA."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica una durata triennale ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata triennale ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -199,7 +199,7 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.17,
+ "indice_qualita": 0.15,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -221,30 +221,31 @@
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
-  "I2"
+  "I2",
+  "I4"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è l'avviso di consultazione preliminare di mercato (art. 66 d.lgs. 50/2016) per il rinnovo delle licenze Easy Telematico Enti, prodotto in uso con licenza d'uso. Descrive il fabbisogno: utenti, funzioni, durata e importo (200.000 euro). Non documenta una ricerca su Developers Italia per riuso e open source. Rinvia la valutazione comparativa all'esito della consultazione, quindi non contiene la scelta. Non indica il costo di uscita né i requisiti di ammissione del prodotto in uso.",
+ "sintesi": "Il documento è un avviso di consultazione preliminare di mercato per il rinnovo delle licenze del software proprietario in uso per il Processo Civile Telematico (200.000 euro per 36 mesi). Descrive le esigenze con funzioni, utenti, durata e importo, e chiede agli operatori informazioni su soluzioni alternative, con preferenza per l'open source. Non contiene la ricerca nei cataloghi di riuso e open source. Non contiene la valutazione comparativa, che è annunciata per dopo la consultazione.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia, fatta prima della consultazione (C2)",
-  "Documentare allo stesso modo la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo (D1, D3)",
-  "Pubblicare la valutazione comparativa svolta dopo la consultazione, con le alternative confrontate e la motivazione della scelta (A3, E1)",
-  "Indicare per il prodotto in uso interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita dal prodotto in uso nel TCO triennale (F3)"
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Pubblicare la valutazione comparativa svolta all'esito della consultazione, con il confronto fra il prodotto in uso e le alternative emerse (A3, F1)",
+  "Motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione a riuso od open source è adeguata, se si conferma il rinnovo (E1)",
+  "Stimare il costo di uscita dal prodotto in uso e i costi delle alternative con voci separate e fonte (F3, F2)",
+  "Verificare per il prodotto in uso i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "85969c004231421594e56bf4ea29d98e164178d8f0f37f7a9ed274bff3308d35",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/bandi-avvisi/Doc_cons_mercato_sw_pct20200305.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:51:26+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:23:08+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.22001440000000003
+  "costo_usd": 0.216233
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -256,7 +257,7 @@
    "E3",
    "F3"
   ],
-  "indice_qualita": 0.17,
+  "indice_qualita": 0.15,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -281,11 +282,11 @@
    "medie_fasi": {
     "esigenze": 2.0,
     "riuso_open_source": 0.0,
-    "scelta": 0.25
+    "scelta": 0.12
    },
    "passi_merito": [],
    "requisiti_applicabili": 16,
-   "somma_qualita": 8
+   "somma_qualita": 7
   }
  },
  "_controlli": []

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "ordinativo_convenzione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "DIREZIONE CENTRALE AMMINISTRAZIONE E PATRIMONIO -DCAP-",
-   "nota": "Il documento indica ente, ufficio, numero di procedura, CIG, data e firma del Punto Ordinante. Non indica chi ha redatto e approvato una valutazione (requisito del progetto)."
+   "nota": "Il modulo identifica ente, ufficio, numero di procedura, CIG, data e Punto Ordinante. Non indica chi ha redatto o approvato una valutazione (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "C'è solo la dichiarazione prestampata del modulo Consip di aver svolto la valutazione comparativa «in conformità» all'art. 68: è un'autodichiarazione e vale 0. Il documento non confronta soluzioni e non indica l'atto che contiene la valutazione."
+   "nota": "C'è solo la dichiarazione prestampata di aver scelto il software «all'esito della valutazione comparativa» svolta secondo l'art. 68. È un'autodichiarazione, senza confronto né atto identificato."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non dice dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,7 +36,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le note sugli articoli descrivono i servizi SAP offerti dal listino, non il fabbisogno dell'ente né i requisiti indispensabili, il budget o i tempi."
+   "nota": "Le esigenze dell'ente non sono descritte. Le note degli articoli sono le descrizioni di catalogo dei servizi SAP."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'oggetto dell'acquisto è definito dal marchio SAP (Lotto 6 «prodotti SAP»), senza esigenze funzionali indipendenti dal prodotto (requisito del progetto)."
+   "nota": "L'oggetto è definito dal marchio SAP (Lotto 6 «Fornitura di prodotti SAP»). Non c'è nessuna motivazione: c'è solo il richiamo generico alla «verifica in merito all'infungibilità», che è un'autodichiarazione."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca esplicitamente la continuità con l'esistente come motivo."
+   "nota": "Il documento non invoca la continuità con l'esistente."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non contiene nessuna ricerca di soluzioni a riuso su Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso o open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta né candidati né categorie in modo esplicito."
+   "nota": "Il documento non scarta candidati né categorie in modo esplicito."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source."
+   "nota": "Il documento non contiene nessuna ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Non ci sono candidati open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze; il richiamo all'«infungibilità» è parte della dichiarazione prestampata, senza fatti del caso."
+   "nota": "Manca la motivazione dell'impossibilità di usare soluzioni a riuso od open source. La formula prestampata non basta."
   },
   {
    "id": "E2",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
+   "nota": "Nessuno dei 5 requisiti di ammissione è indicato, export dei dati compreso."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis."
+   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Prezzo: 31183,075 - Unità di vendita: attività",
-   "nota": "Il documento riporta prezzi unitari e totale (349.905,29 € IVA esclusa) solo per i servizi SAP ordinati, senza costo sul ciclo di vita né confronto con altre soluzioni."
+   "citazione": "Totale ordine(IVA esclusa)",
+   "nota": "Ci sono solo i prezzi di listino della soluzione scelta, per 24 mesi. Mancano il ciclo di vita e il confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita."
+   "nota": "Nessun costo di uscita. È essenziale perché la scelta è proprietaria."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'ordine riguarda servizi professionali SAP; il documento non indica l'acquisto di un servizio cloud."
+   "nota": "L'ordine non acquista un servizio cloud: sono servizi professionali SAP."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene un confronto da cui discenda la decisione (requisito del progetto)."
+   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "I servizi ordinati sono di consulenza e configurazione; il documento non indica sviluppo o modifica di software."
+   "nota": "Il documento non indica sviluppo o modifica di software per l'ente: ordina servizi di consulenza e workshop."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata contrattuale (12 o 24 mesi) ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata contrattuale, ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -230,23 +230,23 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "Il documento è un ordinativo ISTAT sulla convenzione Consip Licenze software multibrand 6 (lotto SAP), per 349.905,29 € IVA esclusa di servizi SAP. Non descrive esigenze e non documenta ricerche di riuso od open source. Contiene la dichiarazione prestampata di aver svolto la valutazione comparativa ex art. 68, senza estremi dell'atto. È un modulo d'ordine: conformità e merito non sono determinabili. Salvo adesione obbligatoria, la scelta del prodotto va motivata in un atto da individuare.",
+ "sintesi": "Il documento è un ordinativo sulla Convenzione Consip Licenze software multibrand, Lotto 6 SAP: servizi SAP per 349.905,29 € IVA esclusa. Non descrive le esigenze dell'ente e non indica ricerche di soluzioni a riuso od open source. Per la scelta contiene solo la dichiarazione prestampata di aver svolto la valutazione comparativa ai sensi dell'art. 68, senza estremi di un atto. La convenzione è un canale di acquisto: la scelta del prodotto va motivata, salvo adesione obbligatoria.",
  "miglioramenti": [
-  "Indicare gli estremi (numero, data, ufficio) dell'atto che contiene la valutazione comparativa richiamata nella dichiarazione (A3).",
-  "Descrivere le esigenze in termini funzionali, senza riferimento al marchio SAP, con requisiti indispensabili, budget e tempi (B1, B4).",
-  "Documentare la ricerca su Developers Italia di soluzioni a riuso e open source con data, parole chiave e risultati (C2, D1).",
-  "Motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione a riuso od open source è adeguata (E1).",
-  "Riportare il costo complessivo sul ciclo di vita, compreso il costo di uscita, per tutte le soluzioni considerate (F2, F3)."
+  "Pubblicare o indicare con numero e data l'atto che contiene la valutazione comparativa della scelta di SAP (A3).",
+  "Descrivere le esigenze in termini funzionali e motivare il richiamo al marchio SAP e la sua infungibilità con fatti del caso (B1, B4).",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia, per il riuso e per l'open source (C2, D1).",
+  "Motivare perché nessuna soluzione a riuso od open source soddisfa le esigenze e verificare i 5 requisiti di ammissione, export dei dati compreso (E1, E3).",
+  "Stimare il costo complessivo sul ciclo di vita, costo di uscita compreso, per tutte le soluzioni (F2, F3)."
  ],
  "_meta": {
   "sha256": "4c902381c859453bfb85595baecaa17403a64cde8a610351d56f2940cc5774d6",
   "url": "https://www.istat.it/wp-content/uploads/2024/07/74-del-07-05-024.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:30:41+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:44:16+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1934984
+  "costo_usd": 0.19338099999999997
  },
  "_calcolato": {
   "completezza": "modulo_d_ordine",
@@ -280,7 +280,17 @@
    "scelta"
   ],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 0.0,
+    "riuso_open_source": 0.0,
+    "scelta": 0.12
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 16,
+   "somma_qualita": 3
+  }
  },
  "_controlli": []
 }

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Roma, 17/11/2025",
-   "nota": "Il documento indica ente, oggetto e data; mancano CIG e ruolo di chi lo ha redatto e approvato (requisito del progetto)."
+   "nota": "Il documento indica l'ente, l'oggetto (rinnovo Lansweeper con manutenzione) e la data. Non indica il CIG né il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene un confronto fra soluzioni: annuncia che la valutazione comparativa sarà svolta all'esito della consultazione."
+   "nota": "Il documento non contiene un confronto fra soluzioni. Dice che la valutazione comparativa sarà fatta all'esito della consultazione."
   },
   {
    "id": "A5",
@@ -35,24 +35,24 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "La soluzione deve essere dimensionata per la gestione minima di",
-   "nota": "Il fabbisogno è descritto con funzionalità, dimensionamento (40.000 oggetti, 230 sedi, 25 utenti), budget stimato e scadenza; non distingue requisiti indispensabili e non indispensabili."
+   "citazione": "La soluzione deve essere dimensionata per la gestione minima di 40.000 oggetti presenti fisicamente in circa 230 sedi",
+   "nota": "Il documento descrive funzioni, dimensionamento, numero di utenti, budget (135.000 euro) e durata. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "La soluzione deve essere essere fruibile dagli utenti con browser",
-   "nota": "Le funzionalità sono descritte in termini funzionali, ma i vincoli indicano prodotti specifici (Microsoft Edge, Windows Server 2019, SQL Server 2019) e le domande 1-4 riguardano il prodotto in uso, senza motivazione (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "necessità di acquisire l’utilizzo di licenze della stessa soluzione sw, ovvero di altra soluzione sw equivalente",
+   "nota": "Il fabbisogno è descritto per funzioni e si ammette una soluzione equivalente. I vincoli tecnici citano però prodotti Microsoft (Windows Server 2019, SQL Server 2019, Edge), e le domande 1-4 riguardano il prodotto Lansweeper."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’Agenzia, al fine di garantire la continuità operativa, ha la",
-   "nota": "La continuità operativa è invocata; il costo di migrazione è richiesto agli operatori (domanda 8) ma non è stimato per le soluzioni (requisito del progetto)."
+   "citazione": "L’Agenzia, al fine di garantire la continuità operativa, ha la necessità di acquisire",
+   "nota": "Il documento invoca la continuità operativa. Il costo di migrazione viene chiesto agli operatori (domanda 8) ma non è stimato per le soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è indicato alcun candidato a riuso od open source."
+   "nota": "Il documento non indica candidati a riuso o open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Il documento non scarta candidati o categorie."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento esprime una preferenza per sistemi aperti e licenze open source, ma non indica una ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento esprime una preferenza per sistemi aperti e chiede agli operatori se propongono soluzioni open source, ma non indica una ricerca sul catalogo Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca nel catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è indicato alcun candidato open source."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca la mancanza di competenze."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento prepara il rinnovo di un prodotto proprietario senza motivare l'impossibilità di soluzioni a riuso od open source; la motivazione è rinviata alla valutazione successiva."
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze; la scelta non è ancora fatta."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta acquisto e sviluppo ex novo."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non verifica per la soluzione in uso interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto."
+   "nota": "Il documento non verifica per il prodotto in uso i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -140,23 +140,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni sui criteri dell'art. 68 c. 1-bis; raccoglie solo informazioni per un confronto futuro."
+   "nota": "Il documento non confronta soluzioni sui criteri dell'art. 68 c. 1-bis; prevede di farlo dopo la consultazione."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Si stima un importo complessivo per l’acquisizione delle licenze e",
-   "nota": "È indicato un importo complessivo di 135.000 euro per 36 mesi, senza voci separate, fonte dei prezzi né confronto con altre soluzioni."
+   "citazione": "Si stima un importo complessivo per l’acquisizione delle licenze e relativo servizio di manutenzione, per la durata di 36 mesi, e servizi professionali pari ad Euro 135.000",
+   "nota": "Il documento dà un importo complessivo per il triennio, senza voci separate, senza fonte dei prezzi e senza confronto con altre soluzioni."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "di tutte le attività necessarie alla sostituzione (progetto “chiavi in",
-   "nota": "Il costo di sostituzione e importazione dei dati è richiesto agli operatori, ma non è stimato né inserito nel costo complessivo."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non stima il costo di uscita dal prodotto in uso; la domanda 8 chiede agli operatori il costo di adozione di alternative."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La soluzione descritta è installata su macchine virtuali dell'ente; non è previsto un servizio cloud."
+   "nota": "La soluzione è installata su macchine virtuali dell'ente; non è indicato un servizio cloud."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non ci sono decisione né pesi dichiarati (requisito del progetto)."
+   "nota": "Il documento non contiene una decisione né criteri o pesi dichiarati (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software."
+   "nota": "Il documento non prevede lo sviluppo o la modifica di software."
   },
   {
    "id": "G5",
@@ -196,13 +196,14 @@
   "C2",
   "D1",
   "E1",
-  "E3"
+  "E3",
+  "F3"
  ],
  "indice_qualita": 0.16,
  "fasi": {
   "esigenze": {
    "presente": true,
-   "sforzo": "sommario"
+   "sforzo": "descritto"
   },
   "riuso_open_source": {
    "presente": false,
@@ -220,31 +221,31 @@
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
-  "I1",
   "I2",
-  "I4",
-  "I5"
+  "I4"
  ],
- "confidenza": "alta",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è l'avviso di consultazione preliminare di mercato per il rinnovo triennale delle licenze Lansweeper (135.000 euro IVA esclusa). Descrive il fabbisogno con funzionalità e dimensionamento e pone vincoli su prodotti Microsoft. Non indica ricerche su Developers Italia né soluzioni open source o a riuso. Rinvia la valutazione comparativa all'esito della consultazione: è un atto preparatorio, quindi conformità e merito non sono determinabili.",
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto"
+ ],
+ "sintesi": "Il documento è un avviso di consultazione preliminare di mercato (art. 77 d.lgs. 36/2023) per il rinnovo triennale di Lansweeper (135.000 euro). Le esigenze sono descritte per funzioni e dimensioni e ammettono una soluzione equivalente. Il documento non indica ricerche sui cataloghi di riuso e open source. La valutazione comparativa è annunciata per dopo la consultazione: il documento è parziale, quindi conformità formale e merito non sono determinabili.",
  "miglioramenti": [
-  "Documentare la ricerca di soluzioni a riuso e open source su Developers Italia con data, parole chiave e risultati con link (C2, D1)",
-  "Pubblicare la valutazione comparativa successiva alla consultazione, con il confronto fra le soluzioni emerse e la motivazione della scelta (A3, E1)",
-  "Motivare i vincoli su Microsoft Edge, Windows Server e SQL Server o riformularli in termini funzionali (B4)",
-  "Stimare il costo complessivo per ciascuna soluzione, compresi il costo di uscita e la migrazione dei dati (F2, F3)",
-  "Verificare per la soluzione proprietaria i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)"
+  "Nella valutazione successiva, indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Per ogni soluzione emersa dalla consultazione o dai cataloghi, indicare quale requisito indispensabile copre o non copre e motivare la scelta finale (A3, E1)",
+  "Stimare il costo complessivo a tre anni per tutte le soluzioni, con voci separate e con il costo di uscita dal prodotto in uso (F2, F3)",
+  "Verificare per il prodotto scelto i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
+  "Distinguere nel fabbisogno i requisiti indispensabili da quelli desiderabili (B1)"
  ],
  "_meta": {
   "sha256": "b7a3052a15b5ddb95eb66d04ddcbda2d345304cf7bd8ef243f3e3326dcbdd67d",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/gruppo/Doc_cons_mercato_hw_sw_inventory_20251117.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:08:59+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:41:35+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.21078239999999998
+  "costo_usd": 0.21774100000000002
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -253,13 +254,14 @@
    "C2",
    "D1",
    "E1",
-   "E3"
+   "E3",
+   "F3"
   ],
   "indice_qualita": 0.16,
   "fasi": {
    "esigenze": {
     "presente": true,
-    "sforzo": "sommario"
+    "sforzo": "descritto"
    },
    "riuso_open_source": {
     "presente": false,
@@ -278,9 +280,9 @@
   "merito": "non_determinabile",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 1.33,
+    "esigenze": 1.67,
     "riuso_open_source": 0.0,
-    "scelta": 0.25
+    "scelta": 0.12
    },
    "passi_merito": [],
    "requisiti_applicabili": 17,

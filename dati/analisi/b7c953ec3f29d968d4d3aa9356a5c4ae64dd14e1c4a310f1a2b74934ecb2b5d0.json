@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "SEDUTA DEL 22 MAGGIO 2020",
-   "nota": "Sono indicati ente, organo, data, oggetto, CUI, importo e ruoli dei firmatari (RUP, funzioni organizzative). Il CIG non è indicato (requisito del progetto)."
+   "nota": "Il documento indica ente, organo, oggetto, data, importo, CUI e i ruoli di chi firma (Presidente, Segretario, RUP, funzioni organizzative). Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "I prodotti presenti in comunità open source (es. pinpoint, inpectIT, elasticAPM) si",
-   "nota": "Il documento nomina alternative open source e un concorrente proprietario (Dynatrace) e li confronta con motivazioni del caso. Il confronto dettagliato è rinviato al Business Case (Allegato A.1), non incluso nel testo."
+   "nota": "L'Allegato A nomina alternative open source e una proprietaria (Dynatrace) e le confronta con motivi del caso. Il confronto di dettaglio è rinviato al Business Case (Allegato A.1), che non è nel testo."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,23 +36,23 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "L’utilizzo di tale servizio è determinante per controllare il corretto funzionamento di",
-   "nota": "Sono descritti il fabbisogno (monitoraggio delle applicazioni critiche), le quantità, la durata, l'importo e, indirettamente, le funzioni richieste. Non c'è una distinzione esplicita fra requisiti indispensabili e non."
+   "nota": "Il fabbisogno (monitoraggio delle applicazioni critiche), budget, durata e alcune funzioni richieste (copertura degli stack, monitoraggio DBMS, alerting, end-to-end) sono descritti. Non c'è una distinzione esplicita fra requisiti indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "num. 100 AppDynamics Java microservices agents (heap <= 1GB),",
-   "nota": "L'oggetto della gara e il fabbisogno sono definiti con il nome del prodotto AppDynamics; le funzioni compaiono solo come motivazione. Requisito del progetto."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "servizio di Application Performance Management AppDynamics, mediante",
+   "nota": "L'oggetto della gara europea è il prodotto AppDynamics, senza la clausola «o equivalente». Il documento motiva la continuità con il prodotto in uso, ma l'ancora prevede qualità 0 per un marchio senza «o equivalente» in una gara aperta a più operatori."
   },
   {
    "id": "B5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Essendo utilizzato in azienda da almeno 50 risorse, l’onere del re-training",
-   "nota": "La continuità è usata come motivo; il costo di formazione non è quantificato e i costi di migrazione non sono stimati per tutte le soluzioni (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "(almeno 300 gg/uomo complessivi);",
+   "nota": "La continuità è invocata e il costo di migrazione è stimato in giornate; il costo del re-training di 50 risorse è citato ma non quantificato (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso di altre PA né la consultazione del catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,23 +68,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Una limitata copertura degli stack e dei linguaggi di programmazione per le",
-   "nota": "I candidati open source sono valutati sulla copertura funzionale in modo cumulativo; mancano manutentore, vitalità, PA utilizzatrici e conformità dichiarata."
+   "nota": "I candidati open source sono valutati solo sulla copertura funzionale, in forma comune a tutti. Mancano conformità dichiarata, manutentore, vitalità, PA che li usano."
   },
   {
    "id": "C4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Il gap tecnico è molto significativo e azioni da parte di CSI volte ad estendere il",
-   "nota": "Lo scarto elenca lacune funzionali e un costo di adattamento indicativo, ma riferiti alla categoria nel suo insieme e non a ciascuna soluzione nominata (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "anche superiori a decine di anni uomo di sviluppo.",
+   "nota": "Lo scarto nomina tre soluzioni ed elenca i requisiti non coperti e il costo di adattamento, ma i limiti non sono attribuiti a ciascuna soluzione e la stima non ha fonte (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "In particolare, a seguito dell’indagine svolta nel 2018, nell’ambito delle iniziative di",
-   "nota": "È citata un'indagine del 2018 con alcuni prodotti nominati, senza indicare cataloghi consultati (Developers Italia), parole chiave o elenco dei risultati."
+   "citazione": "disponibilità di soluzioni open source da poter utilizzare in alternativa alla soluzione",
+   "nota": "Il documento richiama un'indagine del 2018 sulle soluzioni open source, senza indicare cataloghi consultati, parole chiave o risultati; Developers Italia non è citato."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo non è citato (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le licenze dei candidati open source (Pinpoint, inspectIT, Elastic APM) non sono verificate."
+   "nota": "Per i candidati open source non è indicata la verifica della licenza."
   },
   {
    "id": "D6",
@@ -108,23 +108,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le competenze specialistiche sono invocate contro l'estensione dell'open source; non si considera l'erogazione come servizio o da un fornitore (requisito del progetto)."
+   "nota": "Le competenze specializzate sono invocate contro l'estensione dell'open source; non si considera l'erogazione come servizio o da un fornitore (requisito del progetto)."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’impossibilità di monitoraggio delle componenti DBMS;",
-   "nota": "L'impossibilità è motivata con lacune funzionali (DBMS, end-to-end, autodiscovery) e candidati nominati, con un costo di estensione indicato in modo generico. Il riuso non è considerato e i dettagli sono nell'Allegato A.1 non disponibile."
+   "citazione": "1. Impossibilità di utilizzo di alternative open source",
+   "nota": "L'impossibilità è motivata con requisiti funzionali e candidati nominati e la decisione la richiama; la stima di adattamento è generica e senza fonte."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "anche superiori a decine di anni uomo di sviluppo.",
-   "nota": "Lo sviluppo è considerato solo come estensione dell'open source, con una stima indicativa; manca un confronto esplicito make or buy."
+   "citazione": "Il gap tecnico è molto significativo e azioni da parte di CSI volte ad estendere il",
+   "nota": "Lo sviluppo è considerato solo come estensione dell'open source; manca un confronto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dichiara interoperabilità, sicurezza, accessibilità né esportazione dei dati in formato aperto; per i dati personali dice solo che la disciplina si applica."
+   "nota": "Il documento non dichiara interoperabilità, sicurezza, accessibilità né esportazione dei dati in formato aperto; per la protezione dei dati dice solo che l'acquisto rientra nell'ambito della normativa."
   },
   {
    "id": "F1",
@@ -140,23 +140,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Rispetto ad alternative il costo annuo di licenza è significativamente",
-   "nota": "Il confronto riguarda costo e funzionalità; formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio non sono trattati."
+   "nota": "Il confronto riguarda solo il costo, dichiarato senza cifre per l'alternativa; gli altri criteri del c. 1-bis non sono trattati."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Si riporta di seguito il riepilogo dei costi sostenuti nell’ultimo triennio per la",
-   "nota": "Sono riportati i costi storici della soluzione scelta; per le alternative non ci sono cifre né un perimetro comune."
+   "citazione": "importo annuale pari ad euro 125.000,00",
+   "nota": "Ci sono base d'asta e costi storici della sola soluzione scelta; mancano TCO sul ciclo di vita con lo stesso perimetro per le alternative."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "(almeno 300 gg/uomo complessivi);",
-   "nota": "Il costo di passaggio ad altro strumento è stimato in giornate; non sono indicati metodo e fonte, ed è usato come argomento per restare sul prodotto."
+   "citazione": "eventuale passaggio ad altro strumento sarebbe molto significativo",
+   "nota": "Il costo di passaggio ad altro strumento è stimato in almeno 300 giornate, senza metodo né fonte; è usato come argomento per restare sul prodotto in uso."
   },
   {
    "id": "F6",
@@ -171,8 +171,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Le motivazioni della proposta di acquisizione del servizio AppDynamics si",
-   "nota": "La decisione richiama il confronto in forma sintetica, senza criteri o pesi dichiarati (requisito del progetto)."
+   "citazione": "Tali considerazioni, portano ad evidenziare un significativo vantaggio economico",
+   "nota": "La decisione è collegata alle considerazioni esposte, ma senza criteri o pesi dichiarati (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software."
+   "nota": "Si acquista un servizio SaaS, senza sviluppo o modifica di software."
   },
   {
    "id": "G5",
@@ -188,18 +188,19 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicata la durata di 36 mesi, ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata di 36 mesi ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
+  "B4",
   "C2",
   "E3"
  ],
- "indice_qualita": 0.3,
+ "indice_qualita": 0.32,
  "fasi": {
   "esigenze": {
-   "presente": true,
-   "sforzo": "sommario"
+   "presente": false,
+   "sforzo": "assente"
   },
   "riuso_open_source": {
    "presente": false,
@@ -211,6 +212,7 @@
   }
  },
  "fasi_mancanti": [
+  "esigenze",
   "riuso_open_source"
  ],
  "conformita_formale": "non_conforme",
@@ -229,35 +231,36 @@
   "esito_vicino_alla_soglia",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è il provvedimento del CdA che autorizza la gara per il servizio SaaS AppDynamics (375.000 €, 36 mesi), con le motivazioni nell'Allegato A. Le esigenze sono descritte attorno al prodotto. Per l'open source nomina tre candidati e ne elenca le lacune in modo cumulativo, ma non indica una ricerca di soluzioni a riuso su Developers Italia. Confronta il costo con Dynatrace senza cifre e stima il costo di uscita. Mancano i requisiti di ammissione del proprietario. Il Business Case (Allegato A.1) non è nel testo.",
+ "sintesi": "Il documento è un provvedimento del CdA di CSI-Piemonte del 22/05/2020, con le motivazioni allegate, che autorizza una gara europea per il servizio SaaS AppDynamics (375.000 €). Le esigenze sono descritte, ma l'oggetto della gara è il prodotto, senza «o equivalente». Tre soluzioni open source sono nominate e scartate con limiti funzionali. Il documento non mostra la ricerca di soluzioni a riuso, né i cinque requisiti di ammissione. Il Business Case (Allegato A.1) non è nel testo.",
  "miglioramenti": [
   "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Dichiarare per AppDynamics interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Descrivere le esigenze come funzioni misurabili, senza il nome del prodotto nell'oggetto della gara (B4)",
-  "Per Pinpoint, inspectIT ed Elastic APM indicare licenza e requisito indispensabile non coperto da ciascuno (C4, D4)",
-  "Riportare il TCO con lo stesso perimetro per AppDynamics, Dynatrace e open source, con voci e fonti dei prezzi (F2)"
+  "Descrivere l'oggetto della gara in termini funzionali o motivare l'indicazione del marchio con la clausola «o equivalente» (B4)",
+  "Dichiarare per AppDynamics interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto, con riscontro contrattuale (E3)",
+  "Attribuire a ciascuna soluzione open source nominata il requisito indispensabile non coperto e verificarne licenza e parametri di qualità (C4, C3, D4)",
+  "Riportare un TCO con lo stesso perimetro per AppDynamics e le alternative, con cifre e fonti dei prezzi (F2)"
  ],
  "_meta": {
   "sha256": "b7c953ec3f29d968d4d3aa9356a5c4ae64dd14e1c4a310f1a2b74934ecb2b5d0",
   "url": "https://trasparenza.csi.it/media/3932/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:54:46+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:09:13+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3068584
+  "costo_usd": 0.312601
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
+   "B4",
    "C2",
    "E3"
   ],
-  "indice_qualita": 0.3,
+  "indice_qualita": 0.32,
   "fasi": {
    "esigenze": {
-    "presente": true,
-    "sforzo": "sommario"
+    "presente": false,
+    "sforzo": "assente"
    },
    "riuso_open_source": {
     "presente": false,
@@ -269,10 +272,23 @@
    }
   },
   "fasi_mancanti": [
+   "esigenze",
    "riuso_open_source"
   ],
   "conformita_formale": "non_conforme",
-  "merito": "basso"
+  "merito": "basso",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.33,
+    "riuso_open_source": 0.57,
+    "scelta": 1.25
+   },
+   "passi_merito": [
+    "indice 0.32 → basso"
+   ],
+   "requisiti_applicabili": 21,
+   "somma_qualita": 20
+  }
  },
  "_controlli": []
 }

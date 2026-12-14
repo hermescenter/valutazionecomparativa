@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "ordinativo_convenzione",
  "categoria_scelta": "open_source",
  "percorso": "semplificato",
@@ -11,16 +11,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "AZIENDA SANITARIA PROVINCIALE DI TRENTO",
-   "nota": "Il modulo indica ente, ufficio, oggetto, CIG, data di creazione e punto ordinante. Non indica chi ha redatto o approvato una valutazione."
+   "citazione": "Manutenzione Red Hat 2021-2023 Linux e 2021",
+   "nota": "Il modulo indica ente, ufficio, oggetto, CIG, data di creazione, punto ordinante e chi ha istruito l'ordine. Non indica chi ha redatto o approvato una valutazione (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "di aver operato la scelta del software: 1) all’esito della valutazione comparativa di tipo tecnico ed economico tra le diverse soluzioni",
-   "nota": "Il modulo contiene solo la dichiarazione prestampata della convenzione, senza confronto né motivazione del caso. Vale come formula di rito."
+   "citazione": "",
+   "nota": "Il modulo contiene solo la dichiarazione prestampata di aver operato la scelta all'esito della valutazione comparativa ai sensi dell'art. 68 CAD: è un'autodichiarazione, senza confronto né motivazione del caso."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sia pubblicata una valutazione (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,7 +36,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non descrive fabbisogno, requisiti indispensabili né vincoli."
+   "nota": "Il documento non descrive fabbisogno, requisiti indispensabili o vincoli; elenca solo i codici articolo ordinati."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non ci sono esigenze funzionali: il documento indica solo i codici di prodotto Red Hat ordinati (requisito del progetto)."
+   "nota": "L'oggetto è definito dal marchio Red Hat e dai codici articolo; trattandosi di manutenzione dello stesso prodotto, il documento non spiega perché non si cambia."
   },
   {
    "id": "B5",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso su Developers Italia."
+   "nota": "Nessuna traccia di ricerca di soluzioni a riuso su Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per la soluzione open source ordinata non sono riportati conformità né parametri di qualità."
+   "nota": "La soluzione open source ordinata non è valutata secondo i parametri delle LG (conformità, manutentore, vitalità, PA che la usano)."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati o categorie."
+   "nota": "Il documento non scarta candidati o categorie a riuso od open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source sul catalogo; il prodotto è indicato direttamente."
+   "nota": "Il riuso non è scelto e il documento non indica una ricerca open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (importo inferiore a 40.000 € e rinnovo di manutenzione)."
+   "nota": "Percorso semplificato (manutenzione dello stesso prodotto, importo sotto 40.000 euro)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica la licenza del software né la verifica di compatibilità con l'uso previsto."
+   "nota": "Il lotto è indicato come open source, ma il documento non verifica la licenza del software né la compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria (sottoscrizioni open source Red Hat)."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E2",
@@ -147,8 +147,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "RH00004F3 - Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) - Sottoscrizione triennale",
-   "nota": "Sono riportati prezzi unitari, quantità e totale per la sola soluzione ordinata, senza ciclo di vita né altre soluzioni."
+   "citazione": "Prezzo: 1075,43 - Unità di misura: Sottoscrizione",
+   "nota": "Sono indicati prezzi unitari e totale della sola soluzione ordinata, con fonte nel listino della convenzione; non c'è un costo sul ciclo di vita confrontato con altre soluzioni."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima un costo di uscita (non essenziale per una scelta open source)."
+   "nota": "Nessun costo di uscita (non essenziale, la scelta non è proprietaria)."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, anteriore al Regolamento ACN; non c'è un servizio cloud."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN; non riguarda un servizio cloud."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato."
+   "nota": "Si applica solo al percorso completo."
   },
   {
    "id": "G3",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono indicate le durate delle sottoscrizioni, ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata delle sottoscrizioni ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -220,6 +220,7 @@
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
+  "I1",
   "I2",
   "I4",
   "I6"
@@ -227,23 +228,23 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "Il documento è un ordine diretto sulla convenzione Consip Licenze Software Multibrand 2, lotto 4. Riguarda il rinnovo per il 2021-2023 delle sottoscrizioni Red Hat Enterprise Linux e Resilient Storage, software open source, per 22.352,08 € IVA esclusa. Non descrive esigenze, non documenta ricerche di riuso o open source e non contiene un confronto. Contiene solo la dichiarazione prestampata di aver svolto la valutazione. La scelta del prodotto va motivata anche negli acquisti in convenzione, salvo adesione obbligatoria.",
+ "sintesi": "Il documento è un ordinativo diretto sulla convenzione Consip Licenze Software Multibrand 2, lotto 4, per la manutenzione 2021-2023 di sottoscrizioni Red Hat Enterprise Linux e Resilient Storage, software open source (22.352,08 euro IVA esclusa). Non descrive le esigenze e non documenta ricerche di riuso od open source. Per la scelta contiene solo la dichiarazione prestampata di conformità all'art. 68 CAD. Non rinvia a una valutazione identificata. La scelta del prodotto va motivata anche in adesione a convenzione, salvo adesione obbligatoria.",
  "miglioramenti": [
-  "Allegare o richiamare con numero e data l'atto che contiene la valutazione comparativa (A3)",
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia, per il riuso e per l'open source (C2, D1)",
-  "Descrivere il fabbisogno in termini funzionali (sistema operativo server, alta affidabilità dello storage), senza codici di prodotto (B1, B4)",
-  "Indicare la licenza del software e il confronto dei costi sul triennio con le alternative, compreso il costo di cambio (D4, F2)",
-  "Indicare la scadenza alla quale rifare la valutazione (G5)"
+  "Allegare o richiamare con numero e data l'atto che contiene la valutazione comparativa per il rinnovo delle sottoscrizioni Red Hat (A3).",
+  "Descrivere le esigenze in termini funzionali e spiegare perché si mantiene lo stesso prodotto invece di cambiarlo (B1, B4).",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia di soluzioni a riuso e open source (C2, D1).",
+  "Riportare la licenza del software e i parametri di qualità della soluzione scelta (D4, C3).",
+  "Stimare il costo sul ciclo di vita, compreso il costo di passare a un'altra distribuzione, e indicare quando rifare la valutazione (F2, F3, G5)."
  ],
  "_meta": {
   "sha256": "13cc34a4b4ad7bf5638b5997207442463d206f4420923f90e5a08fe301a4f6db",
   "url": "https://servizi.apss.tn.it/trasparenza/acquisti//CONCLUSE/2020/CIGZD12F2410F_adesioneMultibrand2L4RedHat/ORDINE_5837830.PDF",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:22:30+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:36:31+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.14442239999999998
+  "costo_usd": 0.152905
  },
  "_calcolato": {
   "completezza": "modulo_d_ordine",
@@ -274,7 +275,17 @@
    "scelta"
   ],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 0.0,
+    "riuso_open_source": 0.0,
+    "scelta": 0.25
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 13,
+   "somma_qualita": 3
+  }
  },
  "_controlli": []
 }

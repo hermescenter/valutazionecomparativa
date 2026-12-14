@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Roma, 19/12/2019",
-   "nota": "Il documento indica l'amministrazione, l'oggetto (rinnovo delle licenze Elastic Platinum Subscription) e la data. Non indica il CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
+   "nota": "Il documento indica l'amministrazione, l'oggetto (rinnovo delle licenze Elastic) e la data. Non indica CIG né il ruolo di chi lo ha redatto o approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene una valutazione: annuncia che sarà fatta all'esito della consultazione di mercato."
+   "nota": "Il documento non contiene un confronto fra soluzioni: rinvia la valutazione comparativa all'esito della consultazione («All'esito della consultazione l'Agenzia effettuerà la valutazione comparativa»)."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è o sarà pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica dove sarà pubblicata la valutazione comparativa (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,15 +36,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "La soluzione deve essere dimensionata per 600 end-point (sistemi che producono log) per un volume di dati grezzi da gestire pari a 400 GB al giorno.",
-   "nota": "Il documento descrive il fabbisogno (log degli amministratori di sistema, SIEM, NIDS), il dimensionamento, il budget e la durata. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "nota": "Il fabbisogno è descritto per funzioni (log degli amministratori di sistema, SIEM, NIDS), con dimensionamento, durata e importo stimato. I requisiti indispensabili non sono distinti da quelli desiderabili."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Log degli Amministratori di Sistema: Ai fini della normativa è necessario mettere in atto una infrastruttura atta alla conservazione in compliance dei log degli accessi degli amministratori di sistema.",
-   "nota": "Il fabbisogno è descritto in termini di funzioni; il prodotto Elastic è l'oggetto del rinnovo e le alternative sono richieste con «le stesse funzionalità» della soluzione in uso (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "conoscere se le licenze “Elastic – Platinum Subscription” (per le funzionalità soggette a licenze) ed il relativo servizio di manutenzione, attualmente in uso, abbiano un mercato di riferimento",
+   "nota": "L'oggetto è il rinnovo di un prodotto con marchio, motivato dalla continuità con il prodotto in uso. Il documento chiede anche soluzioni alternative con funzionalità analoghe, ma non spiega perché non si cambia prodotto."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con l'esistente come motivo della scelta."
+   "nota": "Il documento non invoca la continuità come motivo di scelta; la scelta non è ancora fatta."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non esamina candidati a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso od open source da valutare."
   },
   {
    "id": "C4",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento chiede al mercato alternative «con la preferenza per sistemi aperti e licenze open», ma non indica una ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento esprime una preferenza per sistemi aperti e licenze open nella consultazione di mercato, ma non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo europeo (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo EU OSS Catalogue (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non esamina candidati open source."
+   "nota": "Il documento non valuta candidati open source; le componenti open source in uso (Elasticsearch, Wazuh) sono descritte ma non oggetto di confronto."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; rinvia la valutazione all'esito della consultazione."
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze; la valutazione è rinviata."
   },
   {
    "id": "E2",
@@ -132,15 +132,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non verifica per le licenze Elastic i cinque requisiti di ammissione, esportazione dei dati in formato aperto compresa."
+   "nota": "Il documento non verifica per la soluzione da rinnovare i cinque requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis; chiede agli operatori gli elementi per farlo."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "verificare l’esistenza sul mercato di eventuali soluzioni alternative a quella attualmente in uso, aventi caratteristiche e funzionalità analoghe, con la preferenza per sistemi aperti e licenze open, nonché le relative condizioni di prezzo mediamente praticate",
+   "nota": "Il documento dichiara alcuni criteri (prezzo, sistemi aperti) per il confronto futuro, senza applicarli a soluzioni concrete."
   },
   {
    "id": "F2",
@@ -148,15 +148,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Si stima un importo complessivo per l’acquisizione delle licenze e relativo servizio di manutenzione, per la durata di 36 mesi, pari ad Euro 214.000 (duecentoquattordicimila/00) IVA esclusa.",
-   "nota": "Il documento stima il costo della sola soluzione in uso, senza voci separate né fonte; per le alternative chiede agli operatori un range di costo triennale comprensivo della sostituzione."
+   "nota": "C'è una stima triennale solo per la soluzione in uso, senza voci separate né fonte; i costi delle alternative sono chiesti agli operatori."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non stima il costo di uscita dalla soluzione in uso."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "comprensivo di tutte le attività necessarie alla sostituzione (progetto “chiavi in mano”) ed importazione delle informazioni esistenti in formato aperto",
+   "nota": "Il documento chiede agli operatori il costo di sostituzione e di migrazione dei dati, ma non stima il costo di uscita."
   },
   {
    "id": "F6",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento riguarda il rinnovo di licenze e manutenzione, senza sviluppo o modifica di software."
+   "nota": "Il documento non prevede sviluppo o modifica di software."
   },
   {
    "id": "G5",
@@ -196,10 +196,9 @@
   "C2",
   "D1",
   "E1",
-  "E3",
-  "F3"
+  "E3"
  ],
- "indice_qualita": 0.15,
+ "indice_qualita": 0.17,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -221,29 +220,32 @@
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
+  "I1",
   "I2",
   "I4"
  ],
- "confidenza": "alta",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è una consultazione preliminare di mercato per il rinnovo delle licenze Elastic Platinum Subscription (214.000 € in 36 mesi). Contiene le esigenze, con funzioni e dimensionamento, e chiede al mercato alternative, preferendo i sistemi aperti. Non contiene una ricerca su Developers Italia né un confronto o una scelta motivata: rinvia la valutazione comparativa all'esito della consultazione. Per questo conformità formale e merito non sono determinabili.",
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto"
+ ],
+ "sintesi": "Il documento è un avviso di consultazione preliminare di mercato (art. 66 d.lgs. 50/2016) per il rinnovo delle licenze Elastic Platinum Subscription (214.000 € su 36 mesi). Descrive le esigenze per funzioni e con dimensionamento e chiede agli operatori soluzioni alternative, con preferenza per sistemi aperti e open source. Non contiene ricerche su Developers Italia né un confronto fra soluzioni. La valutazione comparativa è rinviata all'esito della consultazione, in un atto non identificato.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Pubblicare la valutazione comparativa svolta all'esito della consultazione, con il confronto fra le soluzioni (A3, F1)",
-  "Motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione open source o a riuso è adeguata, se si rinnova Elastic (E1)",
-  "Stimare il costo complessivo con lo stesso perimetro per tutte le soluzioni, compreso il costo di uscita da Elastic (F2, F3)",
-  "Verificare per le licenze Elastic i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)"
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo, con esito (D1, D3)",
+  "Pubblicare la valutazione comparativa successiva alla consultazione, con il confronto fra rinnovo e alternative e la motivazione della scelta (A3, E1)",
+  "Verificare per la soluzione da rinnovare i cinque requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il TCO di tutte le soluzioni con lo stesso perimetro, compreso il costo di uscita (F2, F3)"
  ],
  "_meta": {
   "sha256": "9cd74d1de15ccf5b7ae03d1b204643ead121ee1c4e760365390efbf45d7965b7",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/bandi-avvisi/Doc_cons_mercato_sw_Elastic_20191219.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:03:17+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:35:48+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2201624
+  "costo_usd": 0.24932100000000001
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -252,10 +254,9 @@
    "C2",
    "D1",
    "E1",
-   "E3",
-   "F3"
+   "E3"
   ],
-  "indice_qualita": 0.15,
+  "indice_qualita": 0.17,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -278,13 +279,13 @@
   "merito": "non_determinabile",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 2.0,
+    "esigenze": 1.5,
     "riuso_open_source": 0.0,
-    "scelta": 0.12
+    "scelta": 0.38
    },
    "passi_merito": [],
    "requisiti_applicabili": 16,
-   "somma_qualita": 7
+   "somma_qualita": 8
   }
  },
  "_controlli": []

@@ -1,8 +1,8 @@
 {
- "versione_requisiti": "0.5",
- "tipo_documento": "altro",
+ "versione_requisiti": "0.6",
+ "tipo_documento": "relazione_parziale",
  "categoria_scelta": "proprietario",
- "percorso": "completo",
+ "percorso": "semplificato",
  "completezza": "documento_parziale",
  "atto_richiamato": null,
  "requisiti": [
@@ -11,8 +11,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Roma, 30/09/2024",
-   "nota": "Indica ente, oggetto e data; non indica CIG né il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
+   "citazione": "Consultazione preliminare di mercato, ai sensi dell’art. 77 comma 1 del D. Lgs 36/2023, per l’affidamento del servizio di manutenzione e assistenza specialistica del sistema di gestione delle code per Agenzia delle entrate - Riscossione",
+   "nota": "Il documento indica l'ente, l'oggetto, la data (Roma, 30/09/2024) e la PEC dell'ufficio acquisti. Non indica il CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "verificare l’esistenza sul mercato di eventuali soluzioni alternative a quella attualmente in uso, aventi caratteristiche e funzionalità analoghe, con la preferenza per sistemi aperti e licenze open",
-   "nota": "Il documento annuncia una futura valutazione comparativa e raccoglie informazioni; non contiene ancora un confronto fra soluzioni."
+   "nota": "Il documento raccoglie elementi per una valutazione futura e motiva la continuità del servizio, ma non contiene un confronto fra soluzioni."
   },
   {
    "id": "A5",
@@ -28,15 +28,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si parla di data di pubblicazione ma non del luogo di pubblicazione (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’importo stimato per l’acquisizione del servizio di manutenzione, per la durata triennale richiesta, è pari a circa € 415.000,00 IVA esclusa.",
-   "nota": "Il fabbisogno è descritto con servizi, orari, durata, importo e funzionalità del sistema in uso; non distingue requisiti indispensabili e non indispensabili."
+   "citazione": "Il servizio richiesto dovrà includere la manutenzione correttiva e consistere nel ripristino delle funzionalità a seguito di malfunzionamenti di qualsiasi componente del software applicativo",
+   "nota": "Il documento descrive servizi, orari, architettura, funzionalità, durata triennale e importo stimato (415.000 € IVA esclusa). Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
@@ -44,15 +44,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "conoscere se il servizio di manutenzione hardware e software sulla soluzione di Solari di Udine Spa attualmente in uso abbia un mercato di riferimento",
-   "nota": "Il fabbisogno è riferito alla manutenzione del prodotto Solari in uso; le funzionalità software sono descritte e si chiedono alternative con funzioni analoghe (requisito del progetto)."
+   "nota": "Il fabbisogno riguarda il prodotto Solari in uso. La motivazione è la continuità e le personalizzazioni fatte; il documento chiede però anche soluzioni alternative con funzionalità analoghe."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "per garantire continuità di servizio ad un rilevante sistema per il funzionamento degli sportelli",
-   "nota": "Si invoca la continuità e si citano le personalizzazioni; il costo di migrazione è chiesto agli operatori ma non è stimato (requisito del progetto)."
+   "citazione": "per garantire continuità di servizio ad un rilevante sistema per il funzionamento degli sportelli, AdeR ritiene necessario garantirsi il servizio di manutenzione per un ulteriore triennio",
+   "nota": "Il documento invoca la continuità. Il costo di migrazione non è stimato; viene chiesto agli operatori nel questionario (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso od open source è indicato."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato o categoria viene scartato."
+   "nota": "Il documento non scarta candidati né categorie."
   },
   {
    "id": "D1",
@@ -84,15 +84,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si dichiara una preferenza per sistemi aperti e licenze open nella consultazione di mercato, ma non è indicata una ricerca open source su Developers Italia."
+   "nota": "Il documento esprime una preferenza per sistemi aperti e licenze open da verificare con la consultazione di mercato, ma non indica una ricerca open source su Developers Italia."
   },
   {
    "id": "D3",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Nessuna ricerca sul catalogo europeo (requisito del progetto)."
+   "nota": "Percorso semplificato (manutenzione del sistema in uso)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source indicato."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca la mancanza di competenze."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; la scelta non è ancora fatta."
+   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; rinvia la valutazione all'esito della consultazione."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è confronto con lo sviluppo ex novo."
+   "nota": "Il documento non confronta la manutenzione del prodotto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,15 +132,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "I cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto, non sono trattati."
+   "nota": "Il documento non verifica i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "nonché le relative condizioni di prezzo mediamente praticate, al fine di valutarne l’eventuale convenienza rispetto al sistema in uso",
-   "nota": "Si prevede un confronto economico; gli altri criteri del c. 1-bis non sono indicati."
+   "citazione": "acquisire ogni ulteriore elemento utile ad effettuare una valutazione comparativa di tipo tecnico ed economico delle diverse soluzioni disponibili sul mercato",
+   "nota": "Il documento prevede un confronto tecnico ed economico, ma non applica i criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’importo stimato per l’acquisizione del servizio di manutenzione, per la durata triennale richiesta, è pari a circa € 415.000,00 IVA esclusa.",
-   "nota": "C'è solo la stima della manutenzione triennale del sistema in uso, senza voci separate, fonte né ciclo di vita delle alternative."
+   "nota": "Il documento dà la stima per la sola soluzione in uso, senza voci separate né fonte; i costi delle alternative sono chiesti agli operatori."
   },
   {
    "id": "F3",
@@ -164,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il sistema in uso è installato nel data center Sogei; il cloud compare solo come possibile variante delle offerte."
+   "nota": "Nessun servizio cloud scelto; il cloud compare solo come possibile variabile d'offerta."
   },
   {
    "id": "G1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Non c'è ancora una decisione né sono dichiarati pesi (requisito del progetto)."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -180,15 +180,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'oggetto è la manutenzione di un prodotto esistente, non lo sviluppo o la modifica di software per l'ente."
+   "nota": "L'oggetto è la manutenzione del prodotto del fornitore, non lo sviluppo di software per la PA."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non indica quando rifare la valutazione (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Il contratto di manutenzione hardware, software e assistenza specialistica in essere è in scadenza nel prossimo mese di Aprile 2024",
+   "nota": "Il documento indica scadenza e durata triennale, non quando rifare la valutazione (requisito del progetto). La scadenza di aprile 2024 precede la data del documento."
   }
  ],
  "essenziali_mancanti": [
@@ -197,7 +197,7 @@
   "E1",
   "E3"
  ],
- "indice_qualita": 0.2,
+ "indice_qualita": 0.24,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -221,7 +221,6 @@
  "segnali": [
   "I1",
   "I2",
-  "I4",
   "I5"
  ],
  "confidenza": "media",
@@ -230,23 +229,23 @@
   "tipo_documento_incerto",
   "data_incerta"
  ],
- "sintesi": "Il documento è una consultazione preliminare di mercato per la manutenzione triennale (circa 415.000 €) del sistema di gestione code Solari in uso. Descrive in dettaglio fabbisogno e sistema e chiede agli operatori alternative, con preferenza per sistemi aperti e licenze open. Non indica ricerche su Developers Italia né un confronto fra soluzioni. Una valutazione comparativa è annunciata ma non contenuta. Il documento è datato 30/09/2024 ma indica il contratto in scadenza ad aprile 2024.",
+ "sintesi": "Il documento è una consultazione preliminare di mercato (art. 77 d.lgs. 36/2023) per la manutenzione triennale del sistema di gestione code Solari in uso, stimata in 415.000 €. Descrive il fabbisogno e il sistema in dettaglio e chiede agli operatori alternative, preferendo sistemi aperti e licenze open, con i relativi costi di sostituzione. Non indica una ricerca su Developers Italia né contiene il confronto o la scelta motivata, rinviati all'esito della consultazione.",
  "miglioramenti": [
-  "Documentare la ricerca di soluzioni a riuso su Developers Italia con data, parole chiave e risultati (C2)",
-  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo (D1, D3)",
-  "Nell'atto di scelta motivare con requisiti indispensabili e candidati nominati perché riuso e open source non soddisfano le esigenze (E1)",
-  "Verificare i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
-  "Descrivere le esigenze in termini funzionali, separandole dal prodotto in uso, e stimare il costo di migrazione per tutte le soluzioni (B4, B5)"
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca open source su Developers Italia, con link ai risultati (D1)",
+  "Se si conferma il prodotto in uso, motivare perché le alternative a riuso od open source non soddisfano i requisiti indispensabili, con costi e tempi di adattamento (E1)",
+  "Verificare i cinque requisiti di ammissione del sistema in uso, compresa l'esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e il TCO con lo stesso perimetro per il sistema in uso e le alternative (F2, F3)"
  ],
  "_meta": {
   "sha256": "15026c3fae74bdba585f7bab8180ec69d6429d43b06460de1da54e0a2f0db582",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/gruppo/Doc_cons_mercato_Man_Codometri_20240930.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:11:12+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:40:52+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.26023440000000003
+  "costo_usd": 0.27205300000000004
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -256,7 +255,7 @@
    "E1",
    "E3"
   ],
-  "indice_qualita": 0.2,
+  "indice_qualita": 0.24,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -281,11 +280,11 @@
    "medie_fasi": {
     "esigenze": 1.33,
     "riuso_open_source": 0.0,
-    "scelta": 0.5
+    "scelta": 0.57
    },
    "passi_merito": [],
-   "requisiti_applicabili": 17,
-   "somma_qualita": 10
+   "requisiti_applicabili": 15,
+   "somma_qualita": 11
   }
  },
  "_controlli": []

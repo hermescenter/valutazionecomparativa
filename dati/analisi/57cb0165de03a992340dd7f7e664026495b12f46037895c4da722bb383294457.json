@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "open_source",
  "percorso": "semplificato",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "Determinazione dirigenziale n. 1391 del 04/11/2019",
-   "nota": "Il documento indica ente, oggetto, CIG, data, settore, servizio e il ruolo del responsabile del procedimento (Dirigente del Settore Servizi Finanziari)."
+   "nota": "Il documento indica amministrazione, oggetto, CIG, data e ruolo del responsabile del procedimento (Dirigente del Settore Servizi Finanziari)."
   },
   {
    "id": "A3",
@@ -26,25 +26,25 @@
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Sezione Amministrazione trasparente, sottosezioni Provvedimenti, Provvedimenti dirigenti",
-   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente, anche nella sottosezione Bandi gare e contratti (requisito del progetto)."
+   "qualita": 3,
+   "citazione": "dovranno formare oggetto di pubblicazione sul sito istituzionale dell'Ente nella",
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente, sottosezioni indicate."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "alcune funzionalità ritenute essenziali per le necessità del Comune, quali le funzioni di collaboration suite",
-   "nota": "Il documento descrive il fabbisogno (330 caselle da 2 GB, backup, collaboration suite, editing collaborativo, dimensionamento flessibile) e il vincolo di tempo della scadenza al 31/12/2019. Non distingue requisiti indispensabili e non e non indica il budget prima della trattativa."
+   "citazione": "il Comune di Imperia dispone attualmente di 330 caselle mail, utilizzate dagli utenti interni, ciascuna con",
+   "nota": "Il documento indica numero di caselle, capacità, backup, funzioni di collaborazione ritenute essenziali, flessibilità e scadenza del 31/12/2019. Non distingue in modo esplicito requisiti indispensabili e non, né indica un vincolo di budget prima della trattativa."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "(agenda, contatti, sincronizzazione con dispositivi mobile)",
-   "nota": "Le esigenze sono descritte come funzioni; il prodotto compare nella parte sulla scelta (requisito del progetto)."
+   "citazione": "alcune funzionalità ritenute essenziali per le necessità del Comune, quali le funzioni di collaboration suite",
+   "nota": "Le esigenze sono descritte come funzioni; il prodotto Zimbra compare nella scelta. Le funzioni non sono misurabili per tutte le voci."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "viene mantenuta la soluzione software open source Zimbra in uso fin dal 2013 che gli utenti sono già",
-   "nota": "Il documento invoca la continuità e le abitudini degli utenti senza stimare i costi di migrazione e formazione per le diverse soluzioni (requisito del progetto)."
+   "nota": "La continuità e le abitudini degli utenti sono citate fra i motivi, senza una stima del costo di migrazione o formazione per le soluzioni alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica una consultazione del 30/10/2019 dell'elenco dei fornitori SaaS qualificati su cloud.italia.it, ma non una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia. La consultazione del 30/10/2019 su cloud.italia.it riguarda i fornitori SaaS qualificati, non il riuso."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Studio Storti srl è attivamente coinvolta nello sviluppo dei software proposti con conseguenti ovvie garanzie",
-   "nota": "Il documento valuta il candidato soprattutto attraverso il fornitore (sviluppo, assistenza, qualificazione). Non esamina dipendenze, competenze, PA utilizzatrici, vitalità del progetto né accessibilità e protezione dei dati."
+   "nota": "Per il candidato scelto il documento cita manutentore, copertura delle funzioni e qualificazione cloud, senza i parametri delle LG (dipendenze, PA che lo usano, vitalità) né la conformità su interoperabilità, dati e accessibilità."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta soluzioni a riuso od open source: scarta la convenzione Consip PEL, che è un canale di acquisto."
+   "nota": "Il documento non scarta candidati a riuso od open source; l'alternativa scartata è la convenzione Consip."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia; la soluzione open source deriva da quella già in uso."
+   "nota": "Il riuso non è scelto e il documento non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si applica nel percorso semplificato (importo di 6.000 euro IVA esclusa)."
+   "nota": "Percorso semplificato (importo 6.000 € IVA esclusa)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Zimbra Open Source è un prodotto a codice sorgente aperto e pertanto rientra nelle logiche del riuso del",
-   "nota": "Il documento dichiara che il codice è aperto, ma non indica la licenza né la sua compatibilità con l'uso previsto. Non indica la licenza dell'estensione Zextras Suite."
+   "nota": "Il documento dichiara il codice aperto senza indicare la licenza né la sua approvazione OSI; non tratta la licenza della componente Zextras Suite."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "La scelta dichiarata non è proprietaria."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "La scelta dichiarata non è proprietaria."
   },
   {
    "id": "E3",
@@ -132,23 +132,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "La scelta dichiarata non è proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "alle condizioni economiche in quanto il costo annuo del servizio proposto in Convenzione risulterebbe",
-   "nota": "Il documento confronta costi, funzionalità, sicurezza (qualificazione, antivirus) e livelli di assistenza. Non tratta formati aperti, interoperabilità e protezione dei dati come criteri di confronto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "complessivamente più oneroso, a parità di mailbox con funzionalità complete, a causa dei costi di enabling,",
+   "nota": "Il confronto con Consip riguarda costo e funzionalità senza cifre per Consip; formati aperti, interoperabilità e protezione dei dati non sono confrontati."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "complessivamente più oneroso, a parità di mailbox con funzionalità complete, a causa dei costi di enabling",
-   "nota": "Il documento indica il costo triennale della soluzione scelta (6.000 euro IVA esclusa), mentre il costo della convenzione Consip è descritto come più alto senza cifre né fonte."
+   "citazione": "per un valore complessivo euro 6.000,00=IVA 22%",
+   "nota": "Il costo è indicato solo per la soluzione scelta (triennio 2020-2022); per la convenzione Consip non ci sono importi."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita; il lock-in compare solo nella descrizione della strategia cloud. Non essenziale perché la scelta non è proprietaria."
+   "nota": "Il documento non stima il costo di uscita; il lock-in compare solo nella citazione della strategia AgID. Non essenziale perché la scelta non è proprietaria."
   },
   {
    "id": "F6",
@@ -172,7 +172,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si applica nel percorso semplificato."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata del contratto fino al 31/12/2022, ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata fino al 31/12/2022 ma non dice quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -218,7 +218,6 @@
  "segnali": [
   "I2",
   "I4",
-  "I5",
   "I9"
  ],
  "confidenza": "media",
@@ -226,23 +225,23 @@
  "motivi_revisione": [
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina del 2019 che affida per il triennio 2020-2022 un servizio SaaS di posta e collaborazione basato su Zimbra Open Source, per 6.000 euro IVA esclusa. Descrive le esigenze funzionali e confronta l'offerta con la convenzione Consip PEL su funzionalità, tempi e costi. Indica una consultazione del marketplace cloud, ma non una ricerca di riuso od open source su Developers Italia. Mancano la licenza, il costo di uscita e le cifre della convenzione Consip.",
+ "sintesi": "Determina del 2019 che affida per 6.000 € un servizio SaaS basato su Zimbra open source e Zextras Suite. Il documento descrive le esigenze in termini di funzioni (caselle, collaborazione, flessibilità, tempi). Non indica ricerche di riuso od open source su Developers Italia: la fase 2 manca. La scelta è motivata con un confronto con la convenzione Consip, senza cifre per l'alternativa e senza costo di uscita. La natura open source di Zextras Suite e la qualificazione cloud sono dichiarate senza fonte.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2).",
-  "Documentare la ricerca open source su Developers Italia, con le soluzioni trovate e l'esito (D1).",
-  "Indicare la licenza di Zimbra e dell'estensione Zextras Suite e verificarne la compatibilità con l'uso previsto (D4).",
-  "Riportare in cifre il costo della convenzione Consip con lo stesso perimetro della soluzione scelta, e stimare il costo di uscita (F2, F3).",
-  "Indicare quando rifare la valutazione, per esempio prima della scadenza del 31/12/2022 (G5)."
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso sul catalogo Developers Italia (C2)",
+  "Documentare la ricerca di soluzioni open source su Developers Italia con i risultati e il link (D1)",
+  "Indicare la licenza di Zimbra e di Zextras Suite e la sua approvazione OSI (D4)",
+  "Riportare gli importi della convenzione Consip e il costo di uscita, a parità di perimetro (F2, F3)",
+  "Indicare quando rifare la valutazione, ad esempio prima della scadenza del 31/12/2022 (G5)"
  ],
  "_meta": {
   "sha256": "57cb0165de03a992340dd7f7e664026495b12f46037895c4da722bb383294457",
   "url": "https://trasparenza.comune.imperia.it/download/210990.html",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:31:05+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:01:03+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.25935840000000004
+  "costo_usd": 0.240757
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -274,7 +273,7 @@
    "medie_fasi": {
     "esigenze": 1.67,
     "riuso_open_source": 0.5,
-    "scelta": 1.25
+    "scelta": 1.0
    },
    "passi_merito": [
     "indice 0.4 → medio",

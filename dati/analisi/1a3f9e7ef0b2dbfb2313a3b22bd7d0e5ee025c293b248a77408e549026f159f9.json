@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -10,17 +10,17 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
+   "qualita": 3,
    "citazione": "REGISTRO GENERALE N. 932 DEL 28-04-2025",
-   "nota": "Il documento indica ente, direzione, oggetto, CIG, data, responsabile del procedimento e dirigente. Requisito del progetto."
+   "nota": "Indica ente, oggetto, CIG, data, il Responsabile del procedimento e il Responsabile della Direzione che adotta l'atto."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "a seguito di una valutazione comparativa di tipo tecnico",
-   "nota": "Il documento dichiara di aver svolto una valutazione comparativa senza nominare alternative né riportare il confronto: è una formula di rito."
+   "citazione": "",
+   "nota": "Il documento afferma che una valutazione comparativa tecnico-economica ha dato preferenza al proprietario, ma non nomina alternative e non riporta alcun confronto: è un'autodichiarazione."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica la pubblicazione della valutazione in Amministrazione trasparente. Requisito del progetto."
+   "nota": "Non indica la pubblicazione della valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,15 +36,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "garantire ai cittadini, attraverso il sistema pubblico di identità digitale (SPID), l’accesso alle",
-   "nota": "Il fine è indicato in termini generali e le funzioni compaiono solo nel preventivo del fornitore; mancano requisiti indispensabili, vincoli e norme tecniche."
+   "nota": "Il fabbisogno è indicato in modo generale; mancano requisiti indispensabili e non, vincoli e norme tecniche."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "CONSIDERATO che si rende necessario mantenere attivo il servizio anzidetto;",
-   "nota": "L'esigenza coincide con il mantenimento della piattaforma MyCity del fornitore attuale, non con funzioni descritte in modo neutro. Requisito del progetto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "garantire il mantenimento del servizio senza risoluzione di continuità",
+   "nota": "L'oggetto è la piattaforma MyCity del fornitore attuale; l'unica motivazione per non cambiare prodotto è la continuità del servizio."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento richiama la continuità del servizio come motivo dell'affidamento al fornitore attuale, senza stimare i costi di migrazione delle alternative. Requisito del progetto."
+   "nota": "La continuità con il fornitore attuale è invocata, ma non è stimato il costo di cambio per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Nessuna traccia di ricerca sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,15 +68,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Nessun candidato a riuso o open source è nominato."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "ed economico, che allo stato attuale la soluzione di acquisto di software a licenza d’uso di tipo",
-   "nota": "Riuso e open source sono scartati come categorie con una parafrasi della norma, senza nominare soluzioni né requisiti non coperti. Requisito del progetto."
+   "citazione": "",
+   "nota": "Le categorie riuso e open source sono scartate con una formula che riprende la norma, senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
+   "nota": "Nessuna traccia di ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto, 2.400 € imponibile)."
+   "nota": "Percorso semplificato (rinnovo dello stesso servizio, importo 2.400 € IVA esclusa)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Nessun candidato open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La scelta proprietaria è sostenuta da una parafrasi del c. 1-ter, senza motivare l'impossibilità con requisiti o candidati."
+   "nota": "La motivazione della scelta proprietaria riprende il c. 1-ter senza fatti del caso né candidati nominati."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo né spiega perché non sia proporzionato."
+   "nota": "Non c'è confronto con lo sviluppo ex novo né spiegazione della sua non proporzionalità."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati in formato aperto."
+   "nota": "Nessuno dei 5 requisiti di ammissione (compresa l'esportazione dei dati in formato aperto) è indicato."
   },
   {
    "id": "F1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni sui criteri del c. 1-bis."
+   "nota": "Le soluzioni non sono confrontate con i criteri del c. 1-bis; si afferma solo che i servizi sono competitivi."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "al costo totale di € 2.928,00 IVA inclusa (di cui € 2.400,00 quale base imponibile ed € 528,00 per",
-   "nota": "È indicato solo il canone annuale della soluzione scelta, con fonte nel preventivo; non c'è un costo sul ciclo di vita né per altre soluzioni."
+   "nota": "Il costo annuale con voci separate è riportato solo per la soluzione scelta; mancano ciclo di vita e confronto."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita dalla piattaforma."
+   "nota": "Nessun costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La piattaforma è gestita dal fornitore come servizio online; il documento non indica classe dei dati né qualifica ACN. Requisito del progetto."
+   "nota": "Il servizio è una piattaforma gestita dal fornitore con app multicomune; non sono indicate classe dei dati né qualifica ACN (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sviluppa né si modifica software."
+   "nota": "Non si sviluppa né si modifica software per l'ente."
   },
   {
    "id": "G5",
@@ -188,12 +188,11 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata annuale ma non quando rifare la valutazione. Requisito del progetto."
+   "nota": "Indica la durata annuale ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
   "A3",
-  "B4",
   "C2",
   "C4",
   "D1",
@@ -201,7 +200,7 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.08,
+ "indice_qualita": 0.12,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -227,35 +226,33 @@
   "I2",
   "I3",
   "I4",
-  "I5",
-  "I6"
+  "I5"
  ],
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "Il documento è una determina del Comune di Castelvetrano. Rinnova per un anno al fornitore attuale la piattaforma proprietaria MyCity con integrazione App IO, per 2.400 € più IVA. Per le esigenze indica solo il fine generale e il mantenimento del servizio. Non indica ricerche di riuso od open source. La scelta si regge su una dichiarazione di rito di avvenuta valutazione comparativa. Mancano il confronto, i requisiti di ammissione, il costo di uscita e la motivazione dell'impossibilità.",
+ "sintesi": "La determina rinnova per un anno al fornitore attuale la piattaforma proprietaria MyCity con integrazione App IO (2.400 € IVA esclusa). Le esigenze sono indicate in modo generale e legate al prodotto in uso, motivate con la continuità del servizio. Il documento non mostra ricerche di riuso od open source. La scelta si basa su una dichiarazione di valutazione comparativa senza alternative né confronto. Mancano i requisiti di ammissione, il costo di uscita e il confronto dei costi.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per soluzioni a riuso e open source di modulistica online e segnalazioni (C2, D1)",
-  "Sostituire la formula di rito con il confronto fra le soluzioni trovate e la piattaforma in uso, indicando per ciascuna il requisito indispensabile non coperto (A3, C4, E1)",
-  "Descrivere le esigenze come funzioni (istanze online, segnalazioni, integrazione App IO e SPID) senza riferirle al prodotto del fornitore attuale (B1, B4)",
-  "Verificare e riportare i cinque requisiti di ammissione della piattaforma, compresa l'esportazione completa dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita e il costo di migrazione verso un'alternativa, se la continuità pesa nella scelta (F3, B5)"
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Nominare le soluzioni esaminate e indicare per ciascuna il requisito indispensabile non coperto (C4, E1)",
+  "Dichiarare i 5 requisiti di ammissione della soluzione proprietaria, compresa l'esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e il costo di cambio verso un'alternativa (F3, B5)",
+  "Elencare le esigenze come funzioni e requisiti indispensabili, senza riferimento al prodotto in uso (B1, B4)"
  ],
  "_meta": {
   "sha256": "1a3f9e7ef0b2dbfb2313a3b22bd7d0e5ee025c293b248a77408e549026f159f9",
   "url": "https://www.amministrazione-trasparente-comune-castelvetrano.it/wp-content/uploads/2025/01/Affidamento-Gestione-piattaforma-MYCITY-ditta-Grafiche-e-Gaspari-det.-I-dir._932-2025.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:24:42+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:38:45+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1999544
+  "costo_usd": 0.20741700000000002
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
    "A3",
-   "B4",
    "C2",
    "C4",
    "D1",
@@ -263,7 +260,7 @@
    "E3",
    "F3"
   ],
-  "indice_qualita": 0.08,
+  "indice_qualita": 0.12,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -283,7 +280,19 @@
    "scelta"
   ],
   "conformita_formale": "non_conforme",
-  "merito": "basso"
+  "merito": "basso",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 0.67,
+    "riuso_open_source": 0.0,
+    "scelta": 0.12
+   },
+   "passi_merito": [
+    "indice 0.12 → basso"
+   ],
+   "requisiti_applicabili": 17,
+   "somma_qualita": 6
+  }
  },
  "_controlli": []
 }

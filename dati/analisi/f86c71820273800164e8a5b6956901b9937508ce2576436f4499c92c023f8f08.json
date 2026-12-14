@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -11,16 +11,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l’approvvigionamento in oggetto (rif. CUI S01995120019202000137) non era prevedibile",
-   "nota": "Il documento indica l'ente, l'oggetto, la data della seduta, il CUI, il RUP e le funzioni firmatarie. Non indica il CIG. Requisito del progetto."
+   "citazione": "dai quali si evince che - alla data odierna, 30 settembre 2020 - per",
+   "nota": "Il documento indica ente, oggetto, data, CUI, RUP e uffici firmatari; il CIG non è indicato. Requisito del progetto."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "La valutazione comparativa ha evidenziato quindi che, rispetto ai suddetti vincoli, lo scenario di massima valorizzazione rispetto ai requisiti ed obiettivi richiesti da Città di Torino pare potersi raggiungere mediante l’adozione di una soluzione di mercato (BUY).",
-   "nota": "Il documento nomina e confronta tre scenari: la soluzione EUPL del Comune di Salerno, il make e il buy, oltre a una possibile collaborazione con la Città di Milano. Il dettaglio è rinviato al Business Case (Allegato A.1), che non è nel testo."
+   "citazione": "Rispetto al primo scenario (soluzione EUPL), si è valutata […] pubblicata sul repository del Comune di Salerno.",
+   "nota": "Il documento confronta quattro scenari (soluzione EUPL a riuso, collaborazione con altra città, make, buy) con motivi del caso; il dettaglio è nel Business Case (Allegato A.1), non incluso nel testo."
   },
   {
    "id": "A5",
@@ -35,16 +35,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "garantire l’univocità dei soggetti e la storia degli eventi incorsi, riducendo al minimo il rischio di generare doppie posizioni a parità di soggetto.",
-   "nota": "Il documento descrive il fabbisogno, i volumi, le integrazioni, il vincolo di costo (circa 1 milione di euro all'anno) e il vincolo di tempo. Non elenca i requisiti indispensabili distinti da quelli non indispensabili."
+   "citazione": "La soluzione software dovrà essere nativamente e primariamente integrata con",
+   "nota": "Sono descritti fabbisogno, volumi, integrazioni, vincoli di costo e tempo; la distinzione fra requisiti indispensabili e non è richiamata («necessari») ma non elencata."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "integrarsi con altri sistemi esterni, fruitori/fornitori, sia tramite servizi esposti con protocollo T3 e/o https, sia in modalità batch",
-   "nota": "Le esigenze descrivono funzioni e integrazioni, non un prodotto o un marchio. Requisito del progetto."
+   "citazione": "consentire l’accesso ai dati anagrafici dei cittadini da parte di:",
+   "nota": "Le esigenze sono descritte per funzioni, senza marchi."
   },
   {
    "id": "B5",
@@ -52,39 +52,39 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con l'esistente: ha come obiettivo sostituire il sistema in uso."
+   "nota": "Il documento non invoca la continuità con il sistema attuale, che viene sostituito."
   },
   {
    "id": "C2",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "adozione della soluzione in EUPL pubblicata sul sito Developers Italia, con acquisizione di servizi correlati",
-   "nota": "Il documento cita una soluzione presente su Developers Italia. Non indica la data della ricerca, le parole chiave né i link ai risultati."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "adozione della soluzione in EUPL pubblicata sul sito […] Developers Italia, con acquisizione di servizi correlati;",
+   "nota": "Il documento indica il catalogo e l'esito (una soluzione del Comune di Salerno); mancano data, parole chiave e link ai risultati."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si è valutata l’adozione di tale soluzione dichiarata open (e rispetto a cui peraltro viene dichiarato un maintainer",
-   "nota": "Per il candidato sono indicati il manutentore e le competenze interne. Non sono indicate la conformità (interoperabilità, dati, sicurezza, accessibilità) né la copertura dei requisiti."
+   "citazione": "peraltro viene dichiarato un maintainer, che ha anche risposto",
+   "nota": "Per il candidato sono citati manutentore e necessità di adattamento; non sono indicati copertura dei requisiti, conformità (interoperabilità, dati, sicurezza, accessibilità) né PA che lo usano."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Tale scenario, in tale forma è emerso non essere lo strumento più adeguato a massimizzare la concorrenza",
-   "nota": "Il candidato scartato è nominato, ma il motivo non indica un requisito indispensabile non coperto né il costo dell'adattamento. Requisito del progetto."
+   "citazione": "Detto scenario – data l’assenza di competenze interne al […] essere lo strumento più adeguato a massimizzare la",
+   "nota": "Lo scarto si fonda su competenze, concorrenza e tempi, senza indicare quale requisito indispensabile la soluzione non copre né i costi di adattamento. Requisito del progetto."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "pubblicata sul repository del Comune di Salerno.",
-   "nota": "La ricerca open source coincide con la citazione della stessa soluzione. Non è documentata in modo separato: mancano data, parole chiave e risultati."
+   "citazione": "soluzione più vantaggiosa tra “riuso”, “open source”, “buy” e “make”, che",
+   "nota": "Il documento dichiara che l'open source è stato considerato, ma non documenta una ricerca specifica (catalogo, parole chiave, risultati) oltre alla soluzione EUPL."
   },
   {
    "id": "D3",
@@ -92,71 +92,71 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non cita il catalogo europeo. Requisito del progetto."
+   "nota": "Nessuna ricerca nel catalogo europeo. Requisito del progetto."
   },
   {
    "id": "D4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Rispetto al primo scenario (soluzione EUPL), si è valutata",
-   "nota": "Il documento nomina la licenza EUPL ma non verifica la compatibilità della licenza con l'uso previsto."
+   "citazione": "l’adozione di tale soluzione dichiarata open (e rispetto a cui",
+   "nota": "La licenza EUPL è nominata; non è verificata la compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "data l’assenza di competenze interne al Consorzio rispetto ad un prodotto comunque da adattare, integrare, personalizzare e manutenere",
-   "nota": "Il documento considera l'acquisto di servizi da un fornitore, ma lo scarta con una motivazione generica (concorrenza, tempi). Requisito del progetto."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "richiederà necessariamente l’acquisizione, mediante procedura aperta,",
+   "nota": "Di fronte alla mancanza di competenze interne il documento considera l'acquisizione di servizi da fornitori, scartata per motivi di concorrenza e tempi non quantificati. Requisito del progetto."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "La scelta verso uno scenario buy, e quindi verso una soluzione di mercato, è emersa quale unica soluzione in grado di minimizzare, nel più breve tempo possibile, gli oneri di gestione",
-   "nota": "La motivazione si basa su costi e tempi in generale, senza legarla a requisiti indispensabili non coperti dalla soluzione EUPL. La gara prevede una premialità per soluzioni open."
+   "citazione": "Infatti gran parte dei requisiti sono coperti nativamente dalle",
+   "nota": "La motivazione riguarda risparmi e tempi in termini generali; non lega l'impossibilità del riuso a requisiti indispensabili non coperti dal candidato."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Valutato inoltre lo scenario MAKE è apparso percorribile ma tuttavia non compatibile con i vincoli economici-temporali espressi dalla Città di Torino.",
-   "nota": "Lo scenario make è considerato, ma il testo non riporta né costi né tempi."
+   "citazione": "Valutato inoltre lo scenario MAKE è apparso percorribile ma […] tuttavia non compatibile con i vincoli economici-temporali",
+   "nota": "Il confronto con lo sviluppo ex novo è dichiarato senza costi o tempi."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "La soluzione software dovrà essere nativamente e primariamente integrata con l’Anagrafe Nazionale della Popolazione Residente (ANPR)",
-   "nota": "Il documento richiede l'interoperabilità. Non indica come requisiti di ammissione sicurezza, accessibilità, protezione dei dati né l'esportazione completa e gratuita dei dati in formato aperto."
+   "citazione": "integrarsi con altri sistemi esterni, fruitori/fornitori, sia tramite servizi esposti",
+   "nota": "È richiesta l'interoperabilità; protezione dei dati è solo indicata come ambito applicabile; sicurezza, accessibilità ed esportazione dei dati in formato aperto non sono indicate."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "nell’ambito della quale sono state effettuate le analisi tecnico economiche volte ad individuare le diverse opzioni",
-   "nota": "Il confronto riportato riguarda costi e tempi. Gli altri criteri del c. 1-bis non sono trattati."
+   "citazione": "sostenere nel tempo i costi di gestione annua del sistema (oggi stimabili",
+   "nota": "Il confronto considera soprattutto costo e tempi; formati aperti, sicurezza, protezione dei dati e livelli di servizio non sono confrontati fra le soluzioni."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "nell’analisi si ipotizzano 2-3 anni per raggiungere il “break even” tra i costi per il mantenimento della soluzione attuale ed i costi per l’avvio e la gestione della nuova soluzione",
-   "nota": "Sono dettagliati i costi della soluzione scelta e il costo annuo attuale. I costi degli scenari EUPL e make non sono riportati nel testo."
+   "citazione": "2-3 anni per raggiungere il “break even” tra i costi per il mantenimento della",
+   "nota": "Sono indicati il costo attuale e il quadro economico della gara; i costi delle altre soluzioni non sono riportati nel testo (rinvio al Business Case)."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "presenta comunque un maggior rischio di potenziale lock- in tecnologico",
-   "nota": "Il rischio di lock-in è citato, ma il costo di uscita non è stimato."
+   "citazione": "rischio di potenziale lock- in tecnologico e potrebbe richiedere",
+   "nota": "Il rischio di lock-in è citato senza stima del costo di uscita."
   },
   {
    "id": "F6",
@@ -164,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2020, quindi anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "la Città ha deciso di procedere con lo scenario “Buy” (prot. CSI n. 12642 del 3 agosto 2020)",
-   "nota": "La decisione richiama l'esito del Business Case. Il documento non dichiara un metodo o dei pesi per il confronto. Requisito del progetto."
+   "citazione": "La valutazione comparativa ha evidenziato quindi che, rispetto",
+   "nota": "La decisione è ricondotta al confronto in forma qualitativa, senza criteri o pesi dichiarati. Requisito del progetto."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previsti sviluppi e personalizzazioni, ma il documento non tratta la titolarità del codice, il rilascio con licenza aperta né publiccode.yml. Requisito del progetto."
+   "nota": "Sono previsti sviluppi e personalizzazioni, ma il documento non indica titolarità del codice, rilascio con licenza aperta o publiccode.yml. Requisito del progetto."
   },
   {
    "id": "G5",
@@ -188,11 +188,11 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione. Requisito del progetto."
+   "nota": "Non è indicato quando rifare la valutazione (per esempio prima del rinnovo di 24 mesi). Requisito del progetto."
   }
  ],
  "essenziali_mancanti": [],
- "indice_qualita": 0.33,
+ "indice_qualita": 0.37,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -209,41 +209,40 @@
  },
  "fasi_mancanti": [],
  "conformita_formale": "conforme",
- "merito": "basso",
+ "merito": "medio",
  "segnali": [
-  "I2",
   "I3",
-  "I4"
+  "I4",
+  "I7"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "esito_vicino_alla_soglia",
-  "tipo_documento_incerto"
+  "esito_vicino_alla_soglia"
  ],
- "sintesi": "È il provvedimento del CdA di CSI Piemonte, con le motivazioni allegate, per una gara europea per un'anagrafe di mercato (buy). Descrive le esigenze e i vincoli di costo e di tempo. Cita una soluzione EUPL del Comune di Salerno presente su Developers Italia e la scarta per competenze, concorrenza e tempi. Lo scenario make è scartato senza cifre. Mancano la documentazione della ricerca, i requisiti di ammissione, il costo di uscita e i costi delle alternative. Il Business Case (A.1) non è allegato.",
+ "sintesi": "Il documento è il provvedimento del CdA di CSI Piemonte, ente in house, che autorizza una gara europea per un software anagrafico di mercato (scenario buy) per la Città di Torino, con premialità per l'open source. Le esigenze sono descritte per funzioni. La soluzione EUPL presente su Developers Italia viene scartata per competenze, concorrenza e tempi. Mancano i costi delle alternative, il costo di uscita e i 5 requisiti di ammissione. Il Business Case (Allegato A.1) non è nel testo.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source (C2, D1)",
-  "Motivare lo scarto della soluzione EUPL con i requisiti indispensabili non coperti e il costo dell'adattamento (C4, E1)",
-  "Riportare per tutti gli scenari (EUPL, make, buy) costi sul ciclo di vita con lo stesso perimetro, compreso il costo di uscita (F2, F3)",
-  "Richiedere come requisiti di ammissione interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita e completa dei dati in formato aperto (E3)",
-  "Prevedere la titolarità e il rilascio con licenza aperta degli sviluppi commissionati (G3)"
+  "Per la soluzione EUPL indicare quali requisiti indispensabili non copre e il costo e i tempi stimati per adattarla (C4, E1)",
+  "Riportare il confronto dei costi sul ciclo di vita di tutti gli scenari (riuso, make, buy), con le stesse voci e la stima del costo di uscita (F2, F3)",
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia e sul catalogo europeo (C2, D1, D3)",
+  "Richiedere nella gara e verificare interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Prevedere titolarità e rilascio del codice degli sviluppi evolutivi e quando rifare la valutazione, per esempio prima del rinnovo (G3, G5)"
  ],
  "_meta": {
   "sha256": "f86c71820273800164e8a5b6956901b9937508ce2576436f4499c92c023f8f08",
   "url": "https://trasparenza.csi.it/media/3951/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T17:05:54+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:20:03+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.4036784
+  "costo_usd": 0.391681
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [],
-  "indice_qualita": 0.33,
+  "indice_qualita": 0.37,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -260,7 +259,19 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "basso"
+  "merito": "medio",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.14,
+    "scelta": 1.12
+   },
+   "passi_merito": [
+    "indice 0.37 → medio"
+   ],
+   "requisiti_applicabili": 21,
+   "somma_qualita": 23
+  }
  },
  "_controlli": []
 }

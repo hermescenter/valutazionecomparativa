@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "relazione_parziale",
  "categoria_scelta": "riuso",
  "percorso": "completo",
@@ -11,24 +11,24 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Servizio Stazione Unica Appaltante Marche",
-   "nota": "Indica l'amministrazione e il servizio. La data e le versioni sono nella tabella delle revisioni. Non indica il ruolo di chi ha redatto e approvato il documento né un CIG (requisito del progetto)."
+   "citazione": "Allegato A - Relazione tecnica illustrativa ed estimativa sulla piattaforma",
+   "nota": "Il documento identifica l'amministrazione cedente (Servizio Stazione Unica Appaltante della Regione Marche), l'oggetto (riuso della piattaforma GT SUAM) e le date delle revisioni. Non indica il ruolo di chi lo ha redatto né l'atto di approvazione (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Per le altre modalità di riuso, ciascuna Stazione Appaltante dovrà determinare in autonomia la",
-   "nota": "Il documento descrive una sola soluzione e ne mette a confronto tre modalità di riuso. Non la confronta con soluzioni alternative: il confronto lo lascia agli enti che riusano."
+   "citazione": "Si precisa che i costi di seguito indicati sono il risultato di un’attività di benchmarking svolta",
+   "nota": "Il documento è redatto dall'ente cedente e fornisce elementi per la valutazione degli enti riusanti: confronta tre modalità di riuso della stessa piattaforma, ma non confronta GT SUAM con altre soluzioni. Dichiara che l'acquisizione originaria è seguita a una valutazione comparativa, senza riportarla."
   },
   {
    "id": "A5",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "La fonte (AG 476) è successiva al documento del 2018."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,15 +36,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si fonda solo sulle LG AgID del 2019, successive al documento."
+   "nota": "Il requisito si fonda sulle LG AgID del 2019, successive al documento (28/06/2018)."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il suo ente intende personalizzare la piattaforma in base alle proprie necessità ?",
-   "nota": "Il documento non descrive le esigenze dell'ente che riusa. Il questionario allegato formula domande funzionali, che servono però solo a scegliere la modalità di riuso (requisito del progetto)."
+   "citazione": "si impegna ad affidare gli stessi al medesimo fornitore della",
+   "nota": "Il documento non descrive le esigenze in termini funzionali: l'oggetto è la piattaforma GT SUAM, con componenti di un fornitore indicato per nome. L'obbligo di affidare l'help desk di secondo livello allo stesso fornitore è motivato con generiche ragioni tecniche di gestione centralizzata."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità. La fonte (LG) è comunque successiva."
+   "nota": "Il documento non invoca la continuità con l'esistente o le abitudini degli utenti come motivo della scelta."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si fonda sulle LG del 2019, successive al documento. Il documento è dell'amministrazione che cede il software."
+   "nota": "La ricerca su Developers Italia si fonda sulle LG AgID del 2019, successive al documento."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si fonda solo sulle LG del 2019, successive al documento."
+   "nota": "Il requisito si fonda sulle LG AgID del 2019, successive al documento."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta né candidati né categorie."
+   "nota": "Il documento non scarta candidati a riuso o open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso; la fonte (LG) è comunque successiva."
+   "nota": "La scelta proposta è il riuso; inoltre il requisito si fonda sulle LG del 2019."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso."
+   "nota": "La scelta proposta è il riuso."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source."
+   "nota": "Nessun candidato open source valutato; requisito fondato sulle LG del 2019."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze per scartare l'open source."
+   "nota": "Il documento non invoca le competenze interne per scartare l'open source."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "La scelta proposta è il riuso, non il proprietario."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "La scelta proposta è il riuso, non il proprietario."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "La scelta proposta è il riuso, non il proprietario."
   },
   {
    "id": "F1",
@@ -140,7 +140,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "La soluzione GT-SUAM prevede l’utilizzo di documenti in formato aperto e tutte le interfacce di",
-   "nota": "Il capitolo 4 tratta per la sola GT SUAM costo complessivo, formati e interoperabilità, sicurezza e SLA, con dati specifici. La protezione dei dati è appena accennata e manca il confronto con altre soluzioni."
+   "nota": "Il capitolo 4 tratta costo complessivo, formati aperti e interoperabilità, sicurezza e livelli di servizio con dati specifici. I criteri sono applicati alla sola GT SUAM e non a soluzioni alternative; la protezione dei dati è citata solo per la gestione degli accessi."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La fonte (LG § 2.7-2.8) è successiva al documento. Il documento contiene comunque un listino e due esempi di TCO su 10 anni."
+   "nota": "Il requisito si fonda sulle LG AgID del 2019, successive al documento. Il documento contiene comunque un TCO su 10 anni per due configurazioni, con listino di riferimento."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La fonte (LG § 2.3.2) è successiva al documento. Il documento non indica un costo di uscita."
+   "nota": "Il requisito si fonda sulle LG AgID del 2019, successive al documento."
   },
   {
    "id": "F6",
@@ -164,23 +164,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è anteriore all'1/8/2024."
+   "nota": "Documento anteriore all'1/8/2024."
   },
   {
    "id": "G1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Gli elementi illustrati in questo capitolo fanno esplicito riferimento alla modalità di riuso in",
-   "nota": "Il documento consiglia la modalità partenariato e poi la descrive, ma non la ricava da un confronto con criteri o pesi dichiarati (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "Se si risponde si alle domande 4 e 5 si è orientati alla soluzione 1 – riuso “libero”",
+   "nota": "Il questionario dichiara in anticipo le regole con cui si sceglie fra le tre modalità di riuso. Le regole riguardano solo le modalità di riuso della stessa piattaforma (requisito del progetto)."
   },
   {
    "id": "G3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "La Regione Marche rimane quindi “titolare” della",
-   "nota": "Indica che la Regione è titolare del codice sviluppato ad hoc. Non indica una licenza aperta, il publiccode.yml né il trattamento delle modifiche fatte dagli enti che riusano (requisito del progetto)."
+   "citazione": "La Regione Marche, essendo titolare della soluzione “GT_SUAM” ha l’obbligo di rendere",
+   "nota": "Il documento indica la titolarità dei componenti sviluppati e la disponibilità dei sorgenti a riuso, ma non indica una licenza aperta né dove è pubblicato il codice (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,15 +188,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "avranno una scadenza unica e fissata al",
-   "nota": "Fissa la scadenza delle convenzioni (30/06/2022), ma non dice quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento fissa la scadenza delle convenzioni al 30/06/2022, ma non dice che a quella data si rifà la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [],
- "indice_qualita": 0.43,
+ "indice_qualita": 0.42,
  "fasi": {
   "esigenze": {
-   "presente": null,
-   "sforzo": "non_applicabile"
+   "presente": true,
+   "sforzo": "sommario"
   },
   "riuso_open_source": {
    "presente": null,
@@ -204,14 +204,13 @@
   },
   "scelta": {
    "presente": true,
-   "sforzo": "sommario"
+   "sforzo": "descritto"
   }
  },
  "fasi_mancanti": [],
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
-  "I4",
   "I5",
   "I9"
  ],
@@ -219,34 +218,35 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "tipo_documento_incerto",
-  "affermazioni_da_verificare"
+  "affermazioni_da_verificare",
+  "testo_incompleto_o_ocr"
  ],
- "sintesi": "Il documento, del 2018, è della Regione Marche, che cede in riuso la piattaforma GT SUAM: tre modalità di riuso, costi, TCO su 10 anni, formati, sicurezza e SLA. Fornisce elementi per la valutazione comparativa che spetta agli enti che riusano, ma non la contiene. Non descrive le esigenze di un ente e non confronta alternative. Non indica il costo di uscita. Gli altri servizi vanno affidati al fornitore attuale. Requisiti fondati sulle LG del 2019 non applicati.",
+ "sintesi": "Il documento è dell'ente cedente (Regione Marche, SUAM, 2018). Illustra le modalità di riuso della piattaforma GT SUAM e fornisce elementi per la valutazione comparativa degli enti riusanti. Non contiene la valutazione di un ente acquirente. Le esigenze non sono descritte in termini funzionali. Requisiti fondati sulle LG del 2019 non si applicano. La relazione documenta costi e un TCO su 10 anni, formati, sicurezza e SLA della sola GT SUAM, senza confronto con altre soluzioni.",
  "miglioramenti": [
-  "Indicare per gli enti che riusano come confrontare GT SUAM con altre piattaforme a riuso od open source, con criteri dichiarati (G1, A3)",
-  "Stimare il costo di uscita e le modalità di esportazione dei dati alla scadenza della convenzione (F1)",
-  "Indicare la licenza aperta e la pubblicazione dei sorgenti sviluppati ad hoc, con il trattamento delle modifiche degli enti che riusano (G3)",
-  "Indicare il ruolo di chi ha redatto e approvato la relazione (A1)",
-  "Indicare quando aggiornare la valutazione, per esempio alla scadenza del 30/06/2022 (G5)"
+  "Nella valutazione dell'ente riusante, confrontare GT SUAM con almeno altre soluzioni di e-procurement a riuso od open source, usando gli stessi criteri (A3).",
+  "Descrivere le esigenze dell'ente riusante in termini funzionali e motivare l'obbligo di affidare l'assistenza allo stesso fornitore (B4).",
+  "Indicare licenza aperta e collocazione pubblica dei sorgenti di titolarità regionale (G3).",
+  "Indicare dove il documento è pubblicato (A5).",
+  "Prevedere esplicitamente che la valutazione si rifà alla scadenza delle convenzioni del 30/06/2022 (G5)."
  ],
  "_meta": {
   "sha256": "c9f61bcf8955bb90d07d6b4689dc5d59247e907c1c17c1561684fcd75cbaa996",
   "url": "https://static.regione.marche.it/Portals/0/Enti_Locali_Pa/riuso_Gt_suam.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T17:14:33+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:29:12+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3541864
+  "costo_usd": 0.38422900000000004
  },
  "_calcolato": {
   "completezza": "documento_parziale",
   "essenziali_mancanti": [],
-  "indice_qualita": 0.43,
+  "indice_qualita": 0.42,
   "fasi": {
    "esigenze": {
-    "presente": null,
-    "sforzo": "non_applicabile"
+    "presente": true,
+    "sforzo": "sommario"
    },
    "riuso_open_source": {
     "presente": null,
@@ -254,12 +254,22 @@
    },
    "scelta": {
     "presente": true,
-    "sforzo": "sommario"
+    "sforzo": "descritto"
    }
   },
   "fasi_mancanti": [],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.0,
+    "riuso_open_source": null,
+    "scelta": 1.67
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 8,
+   "somma_qualita": 10
+  }
  },
  "_controlli": []
 }

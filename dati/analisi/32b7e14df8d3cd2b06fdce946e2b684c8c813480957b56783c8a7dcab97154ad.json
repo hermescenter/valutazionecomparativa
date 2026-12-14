@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "riuso",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Determinazione n° 49 del 24/12/2021",
-   "nota": "Il documento indica ente, settore, oggetto, CIG master e derivato, CUP, data e responsabile del procedimento. Il ruolo di chi redige e approva c'è; manca un riferimento al RTD (requisito del progetto)."
+   "nota": "Il documento indica ente, settore, oggetto, CIG master e derivato, CUP, data e il Responsabile della P.O. che firma. Il numero di Registro Generale è rinviato a un altro documento (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,14 +20,14 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "all’acquisizione dei codici sorgenti, mediante l’adesione al modello nazionale di “Riuso di",
-   "nota": "Il documento motiva l'oggetto con la scelta di riuso di SIMEL 2 fatta con la Delibera di G.M. n. 16/2021, ma non confronta soluzioni e non richiama una valutazione comparativa."
+   "nota": "Il documento riporta la scelta del riuso di SIMEL 2, fatta con una delibera di Giunta del 2021, ma non confronta soluzioni e non spiega perché il riuso di SIMEL 2 soddisfa le esigenze."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "avverrà automaticamente, mentre la pubblicazione nella sezione “Amministrazione Trasparente”",
+   "citazione": "la pubblicazione nella sezione “Amministrazione Trasparente”",
    "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
@@ -35,16 +35,16 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "funzionale agli scopi di manutenzione ed evoluzione della suite applicativa in uso presso questa",
-   "nota": "Il fabbisogno è indicato in termini generali (digitalizzazione, manutenzione ed evoluzione della suite); budget e tempi ci sono, ma non i requisiti indispensabili."
+   "citazione": "Specifico, per il servizio di manutenzione correttiva, adeguativa ed evolutiva della suite software",
+   "nota": "Il documento elenca le tipologie di servizi e il budget, ma non descrive il fabbisogno funzionale né distingue requisiti indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Specifico, per il servizio di manutenzione correttiva, adeguativa ed evolutiva della suite software",
-   "nota": "L'esigenza è descritta attorno alla suite SIMEL 2, con una motivazione funzionale generica (requisito del progetto)."
+   "citazione": "manutenzione ed evoluzione della suite applicativa in uso presso questa",
+   "nota": "L'oggetto è definito attorno alla suite SIMEL 2, motivato con il fatto che è già in uso presso l'ente; non c'è una descrizione funzionale indipendente dal prodotto."
   },
   {
    "id": "B5",
@@ -52,15 +52,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non è invocata come motivo contro alternative."
+   "nota": "La continuità con la suite in uso non è usata come motivo per preferirla ad alternative confrontate."
   },
   {
    "id": "C2",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "software per le pubbliche amministrazioni” di AgID, secondo la modalità “Riuso di software",
-   "nota": "Il documento dichiara l'adesione al modello AgID di riuso, ma non indica la ricerca nel catalogo Developers Italia (data, parole chiave, risultati)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia; la sola verifica documentata riguarda la presenza dell'accordo quadro su Acquisti in rete PA."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per SIMEL 2 il documento non riporta la conformità (interoperabilità, dati, sicurezza, accessibilità) né i parametri di qualità delle LG."
+   "nota": "Per SIMEL 2 il documento non riporta la conformità (interoperabilità, dati, sicurezza, accessibilità) né i parametri di qualità delle LG (manutentore, PA che lo usano, vitalità, copertura dei requisiti)."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato o categoria viene scartato."
+   "nota": "Il documento non scarta candidati né categorie."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è di riuso."
+   "nota": "La scelta è il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è di riuso."
+   "nota": "La scelta è il riuso."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Riuso scelto: per i casi frequenti D4 non si applica."
+   "nota": "Non ci sono candidati open source distinti dal riuso; la scelta è il riuso."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze non sono invocate e la scelta è di riuso."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento elenca i benefici dell'Accordo Quadro, non i criteri del c. 1-bis applicati alla soluzione."
+   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis (costo complessivo, formati aperti, interoperabilità, sicurezza, dati, livelli di servizio)."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il valore a base d’asta per 12 mesi + 12 mesi della fornitura è pari ad € 354.613,00 I.V.A. Esclusa,",
-   "nota": "I costi sono suddivisi per voce e ne è indicata la fonte (strumento Consip), ma solo per 24 mesi di servizi e non per l'intero ciclo di vita."
+   "citazione": "l’importo a base di gara scaturisce dallo strumento di ausulio e sviluppo dei",
+   "nota": "Il documento riporta voci di costo per 24 mesi con fonte lo strumento Consip, solo per la soluzione scelta e senza ciclo di vita complessivo."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita (non essenziale perché la scelta è di riuso)."
+   "nota": "Il documento non indica un costo di uscita; non essenziale perché la scelta è il riuso."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2021, prima dell'1/8/2024."
+   "nota": "Documento del 2021, anteriore all'1/8/2024; non è indicato un servizio cloud."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
+   "nota": "La decisione non discende da un confronto documentato (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previsti sviluppo e personalizzazioni, ma il documento non indica titolarità del codice, licenza aperta, publiccode.yml o allegati LG nella RdO (requisito del progetto)."
+   "nota": "Si acquistano sviluppo, personalizzazione e manutenzione evolutiva di SIMEL 2, ma il documento non indica titolarità del codice, licenza di rilascio, publiccode.yml o allegati delle LG (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -191,86 +191,92 @@
    "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "essenziali_mancanti": [],
- "indice_qualita": 0.23,
+ "essenziali_mancanti": [
+  "C2"
+ ],
+ "indice_qualita": 0.21,
  "fasi": {
   "esigenze": {
    "presente": true,
    "sforzo": "sommario"
   },
   "riuso_open_source": {
-   "presente": true,
-   "sforzo": "sommario"
+   "presente": false,
+   "sforzo": "assente"
   },
   "scelta": {
    "presente": true,
    "sforzo": "sommario"
   }
  },
- "fasi_mancanti": [],
- "conformita_formale": "conforme",
+ "fasi_mancanti": [
+  "riuso_open_source"
+ ],
+ "conformita_formale": "non_conforme",
  "merito": "medio",
  "segnali": [
-  "I2",
-  "I4"
+  "I2"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "tipo_documento_incerto",
-  "affermazioni_da_verificare"
+  "tipo_documento_incerto"
  ],
- "sintesi": "La determina avvia un appalto specifico sull'Accordo Quadro Consip Servizi Applicativi 2 per personalizzare e manutenere SIMEL 2, software a riuso acquisito con la Delibera di G.M. n. 16/2021. Le esigenze sono indicate in termini generali. Il riuso è dichiarato, ma senza traccia della ricerca nel catalogo né della valutazione del candidato. I costi coprono 24 mesi e solo la soluzione scelta. Mancano criteri del c. 1-bis, costo di uscita e obblighi dell'art. 69; G1, G3 e G5 sono requisiti del progetto.",
+ "sintesi": "Il documento è una determina di prenotazione di spesa e di avvio di un appalto specifico sull'Accordo quadro Consip Servizi Applicativi 2 per servizi sul software a riuso SIMEL 2 (354.613 € IVA esclusa). Sceglie il riuso. Per le esigenze elenca i servizi da acquistare e il budget. Non documenta alcuna ricerca su Developers Italia né la valutazione di SIMEL 2 con i parametri delle LG. La scelta è richiamata da una delibera di Giunta del 2021 senza confronto. Mancano anche TCO completo, costo di uscita e obblighi di rilascio del codice.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia che ha portato a SIMEL 2 (C2)",
-  "Riportare per SIMEL 2 la conformità e i parametri di qualità previsti dalla LG Fase 2.2 (C3)",
-  "Descrivere i requisiti indispensabili e non del progetto Marsala Digitale in termini funzionali (B1)",
-  "Prevedere nella RdO titolarità del codice, rilascio con licenza aperta e publiccode.yml delle modifiche (G3)",
-  "Stimare il costo complessivo sul ciclo di vita, incluso il costo di uscita (F2, F3)"
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia che ha portato a SIMEL 2 (C2)",
+  "Riportare per SIMEL 2 la conformità e i parametri di qualità delle LG: manutentore, PA che lo usano, vitalità, copertura dei requisiti (C3)",
+  "Descrivere il fabbisogno funzionale con i requisiti indispensabili, distinti dal prodotto (B1)",
+  "Indicare titolarità del codice sviluppato, licenza aperta di rilascio e publiccode.yml (G3)",
+  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita (F2)"
  ],
  "_meta": {
   "sha256": "32b7e14df8d3cd2b06fdce946e2b684c8c813480957b56783c8a7dcab97154ad",
   "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&p_p_col_id=column-1&p_p_col_count=1&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3942637&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:23:31+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:53:36+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2492264
+  "costo_usd": 0.236245
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
-  "essenziali_mancanti": [],
-  "indice_qualita": 0.23,
+  "essenziali_mancanti": [
+   "C2"
+  ],
+  "indice_qualita": 0.21,
   "fasi": {
    "esigenze": {
     "presente": true,
     "sforzo": "sommario"
    },
    "riuso_open_source": {
-    "presente": true,
-    "sforzo": "sommario"
+    "presente": false,
+    "sforzo": "assente"
    },
    "scelta": {
     "presente": true,
     "sforzo": "sommario"
    }
   },
-  "fasi_mancanti": [],
-  "conformita_formale": "conforme",
+  "fasi_mancanti": [
+   "riuso_open_source"
+  ],
+  "conformita_formale": "non_conforme",
   "merito": "medio",
   "spiegazione": {
    "medie_fasi": {
     "esigenze": 1.0,
-    "riuso_open_source": 0.5,
+    "riuso_open_source": 0.0,
     "scelta": 0.4
    },
    "passi_merito": [
-    "indice 0.23 → basso",
+    "indice 0.21 → basso",
     "scelta riuso: +1 → medio"
    ],
    "requisiti_applicabili": 13,
-   "somma_qualita": 9
+   "somma_qualita": 8
   }
  },
  "_controlli": []

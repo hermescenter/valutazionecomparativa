@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Roma, 17/04/2023",
-   "nota": "Il documento indica ente, oggetto e data; non indica CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
+   "nota": "Il documento indica l'amministrazione, l'oggetto e la data. Non indica il CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento annuncia che la valutazione comparativa sarà fatta all'esito della consultazione; non contiene un confronto fra soluzioni."
+   "nota": "Il documento è una consultazione preliminare di mercato e rinvia la valutazione comparativa a dopo la consultazione, senza identificare un atto. Non contiene un confronto fra soluzioni."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sarà pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica la pubblicazione della valutazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Per quanto riguarda i volumi di riferimento sulla base delle serie storiche si stimano mediamente circa 500 documenti giorno.",
-   "nota": "Il documento descrive volumi, funzioni di scansione e riconoscimento, servizi di assistenza, importo stimato e scadenza del contratto al 30 settembre 2023; non distingue requisiti indispensabili e non."
+   "citazione": "si stimano mediamente circa 500 documenti giorno",
+   "nota": "Il documento indica volumi, funzioni del sistema, servizi richiesti, livelli di servizio, importo stimato, durata e scadenza del contratto (30 settembre 2023). Non distingue i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "conoscere se il servizio di manutenzione del sistema Opex DS 2200, per la digitalizzazione dei documenti in ingresso alla sede centrale di Agenzia delle entrate - Riscossione attualmente in uso, abbia un mercato di riferimento",
-   "nota": "Il fabbisogno è descritto a partire dal prodotto in uso e dalle sue specifiche; le alternative sono chieste con le «stesse funzionalità» del sistema in uso (requisito del progetto)."
+   "citazione": "conoscere se il servizio di manutenzione del sistema Opex DS 2200,",
+   "nota": "L'esigenza è la manutenzione di un prodotto indicato per marchio, motivata dalla continuità del sistema in uso; il documento chiede anche soluzioni alternative con funzionalità analoghe. Non spiega perché non si cambia prodotto."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità non è invocata come motivo di una scelta, che il documento non contiene."
+   "nota": "Il documento non usa la continuità come motivo di scelta: la scelta non è ancora fatta."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia; la ricerca avviene solo presso operatori economici."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso nel catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso od open source è nominato."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato o categoria è scartato."
+   "nota": "Il documento non scarta candidati né categorie."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source; l'open source compare solo come possibile punto di forza nella domanda 5 agli operatori."
+   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia; nella domanda 5 l'uso di software open source è citato solo come possibile punto di forza delle offerte."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (manutenzione da 15.000 € senza cambio di prodotto)."
+   "nota": "Percorso semplificato (manutenzione di sistema in uso, importo stimato 15.000 euro)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source."
+   "nota": "Non c'è un candidato open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source."
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta la soluzione proprietaria con lo sviluppo ex novo e non spiega perché non sia proporzionato."
+   "nota": "Il documento non confronta la soluzione proprietaria con lo sviluppo ex novo né spiega perché lo sviluppo non è proporzionato."
   },
   {
    "id": "E3",
@@ -137,26 +137,26 @@
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento raccoglie elementi per un confronto futuro ma non applica i criteri del c. 1-bis."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "acquisire ogni ulteriore elemento utile ad effettuare una",
+   "nota": "Il documento dichiara l'intento di raccogliere elementi tecnici ed economici per il confronto, ma non applica ancora i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "per la durata di 36 mesi – incluso dei costi per la licenza software – si stima un importo complessivo pari ad euro 15.000,00",
-   "nota": "Il costo è stimato solo per la manutenzione del sistema in uso, senza voci separate né fonte; i costi delle alternative sono chiesti agli operatori."
+   "citazione": "durata di 36 mesi – incluso dei costi per la licenza software – si stima un",
+   "nota": "Il documento stima solo il costo della manutenzione del sistema in uso (15.000 euro in 36 mesi) e chiede agli operatori i costi triennali delle alternative; il confronto non c'è ancora."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "comprensivo di tutte le attività necessarie alla sostituzione (progetto “chiavi in mano”) ed importazione delle informazioni esistenti in formato aperto",
-   "nota": "Il documento chiede agli operatori il costo di sostituzione e di importazione dei dati in formato aperto; non stima il costo di uscita."
+   "citazione": "sostituzione (progetto “chiavi in mano”) ed importazione delle",
+   "nota": "Il documento chiede agli operatori il costo di sostituzione e di importazione dei dati in formato aperto, ma non stima un costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2023, anteriore all'1/8/2024; nessun servizio cloud."
+   "nota": "Nessun servizio cloud; documento anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -198,7 +198,7 @@
   "E1",
   "E3"
  ],
- "indice_qualita": 0.17,
+ "indice_qualita": 0.19,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -221,31 +221,28 @@
  "merito": "non_determinabile",
  "segnali": [
   "I1",
-  "I2",
-  "I4"
+  "I2"
  ],
- "confidenza": "media",
- "revisione_umana_consigliata": true,
- "motivi_revisione": [
-  "tipo_documento_incerto"
- ],
- "sintesi": "Il documento è un avviso di consultazione preliminare di mercato per la manutenzione triennale (15.000 €) del sistema di scansione proprietario Opex DS2200, o per un sistema alternativo. Descrive il fabbisogno con volumi, funzioni e servizi. Non indica ricerche su Developers Italia per riuso od open source. Annuncia che la valutazione comparativa sarà fatta dopo la consultazione: il documento è preparatorio e non contiene il confronto né la scelta motivata.",
+ "confidenza": "alta",
+ "revisione_umana_consigliata": false,
+ "motivi_revisione": [],
+ "sintesi": "Il documento è una consultazione preliminare di mercato per la manutenzione triennale del sistema di scansione Opex DS2200 in uso (15.000 euro stimati) o per una soluzione alternativa. Descrive le esigenze (volumi, funzioni, livelli di servizio) e chiede agli operatori alternative e costi di sostituzione. Non contiene la ricerca di riuso od open source su Developers Italia né la scelta motivata, che rinvia a dopo la consultazione senza identificare un atto.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso sul catalogo Developers Italia (C2)",
-  "Documentare la ricerca di software open source per la cattura e il riconoscimento dei documenti, con link ai risultati (D1)",
-  "Pubblicare la valutazione comparativa svolta all'esito della consultazione, con il confronto fra le soluzioni e la motivazione della scelta (A3, E1)",
-  "Descrivere il fabbisogno in termini funzionali e misurabili, senza partire dal prodotto in uso (B4)",
-  "Verificare per la soluzione scelta i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3)"
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca di software open source di acquisizione e riconoscimento documenti su Developers Italia (D1)",
+  "Redigere la valutazione comparativa all'esito della consultazione, confrontando le risposte ricevute, e citarne gli estremi nella determina (A3, E1)",
+  "Verificare per il sistema scelto i 5 requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)",
+  "Descrivere le esigenze come funzioni separate dal marchio Opex, distinguendo requisiti indispensabili e non (B4, B1)"
  ],
  "_meta": {
   "sha256": "6e735ef2c53b79d38247e86a096d164a5d034b27d5eb2f9512d89e46f13fe073",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/gruppo/Doc_cons_mercato__OPEX_20230417-digitalizzazione-documenti.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:42:51+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:13:51+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.19771840000000002
+  "costo_usd": 0.217337
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -256,7 +253,7 @@
    "E1",
    "E3"
   ],
-  "indice_qualita": 0.17,
+  "indice_qualita": 0.19,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -281,11 +278,11 @@
    "medie_fasi": {
     "esigenze": 1.5,
     "riuso_open_source": 0.0,
-    "scelta": 0.29
+    "scelta": 0.43
    },
    "passi_merito": [],
    "requisiti_applicabili": 14,
-   "somma_qualita": 7
+   "somma_qualita": 8
   }
  },
  "_controlli": []

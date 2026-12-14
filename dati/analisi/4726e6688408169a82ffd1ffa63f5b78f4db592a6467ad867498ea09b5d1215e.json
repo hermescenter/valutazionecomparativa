@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -11,8 +11,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Comune di Pordenone - Determinazione n. 3480 del 12/12/2023",
-   "nota": "Il documento indica ente, oggetto, CIG, data e il responsabile che lo adotta (titolare di posizione organizzativa e RTD). Non distingue chi ha redatto il documento da chi lo approva."
+   "citazione": "Rinnovo canone per il servizio di assistenza e manutenzione ordinaria dei software",
+   "nota": "Il documento indica ente, oggetto, CIG, numero, data e ruolo del responsabile (RUP e RTD). Non distingue chi ha redatto la valutazione, che il documento non contiene (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,31 +20,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento afferma che i software sono stati acquistati «a seguito di una valutazione comparativa di tipo tecnico ed economico», senza confronto né rinvio identificato: è un'autodichiarazione. Il richiamo ai «diritti di esclusiva» riguarda il fornitore della manutenzione, non la scelta del software."
+   "nota": "Il documento afferma in termini generali che i software sono stati acquistati «a seguito di una valutazione comparativa di tipo tecnico ed economico», senza confronto né rinvio identificato: è un'autodichiarazione."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "online e nella sezione del sito web del Comune dedicata ad “Amministrazione trasparente”",
-   "nota": "Il documento prevede la pubblicazione nell'albo pretorio e in Amministrazione trasparente (requisito del progetto)."
+   "citazione": "di disporre la pubblicazione del presente atto, ai sensi delle normative vigenti, all’albo pretorio",
+   "nota": "Il documento dispone la pubblicazione all'albo e in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "moduli software gestionali per le attività di ragioneria e tributari, sviluppata e fornita dall’azienda ditta",
-   "nota": "Il fabbisogno è indicato solo come ambito d'uso (ragioneria e tributi) e come utilità di continuare il servizio; mancano requisiti indispensabili, vincoli e norme tecniche."
+   "citazione": "Considerata l’utilità di continuare a disporre del servizio di assistenza e manutenzione ordinaria dei",
+   "nota": "Il fabbisogno è la continuità dell'assistenza sulla piattaforma in uso per ragioneria e tributi; non sono indicati requisiti indispensabili, vincoli o norme tecniche."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "L'esigenza coincide con il prodotto in uso (piattaforma CiviliaNEXT) e con il suo fornitore; non sono descritte funzioni indipendenti dal prodotto (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "esclusivamente dalla ditta individuata per caratteristiche proprie e diritti di esclusiva del servizio",
+   "nota": "L'oggetto è il prodotto in uso; il documento motiva il mancato cambio solo con l'esclusiva del fornitore, in modo generico. Per un rinnovo dello stesso prodotto non spiega perché non si valuta un cambio."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il rinnovo è motivato con l'utilità di continuare a disporre del servizio; il documento non stima i costi di migrazione o formazione per altre soluzioni (requisito del progetto)."
+   "nota": "La continuità con la piattaforma in uso è il motivo del rinnovo; non c'è stima dei costi di migrazione o formazione per alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non è indicato alcun candidato a riuso o open source."
+   "nota": "Nessun candidato a riuso od open source è nominato."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie: non li menziona."
+   "nota": "Non si scarta esplicitamente alcun candidato o categoria."
   },
   {
    "id": "D1",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto, importo inferiore a 40.000 €)."
+   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto, importo sotto 40.000 €)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non c'è alcun candidato open source."
+   "nota": "Nessun candidato open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta la soluzione proprietaria con lo sviluppo ex novo né spiega perché questo non sia proporzionato."
+   "nota": "Il documento non confronta il proprietario con lo sviluppo ex novo né spiega perché non sia proporzionato."
   },
   {
    "id": "E3",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è confronto fra soluzioni secondo i criteri dell'art. 68 c. 1-bis."
+   "nota": "Non c'è confronto fra soluzioni sui criteri dell'art. 68 c. 1-bis."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "a fronte di un corrispettivo pari ad € 35.467,00 (I.V.A. esclusa) ritenuto congruo",
-   "nota": "È indicato solo il canone annuo della soluzione scelta, dichiarato congruo senza termini di confronto; manca il costo sul ciclo di vita."
+   "nota": "È indicato solo il canone annuo della soluzione scelta, senza ciclo di vita né confronto."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita né cita il rischio di lock-in."
+   "nota": "Il documento non stima il costo di uscita dalla piattaforma."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il servizio è SaaS, ma il documento è del 12/12/2023, anteriore all'applicazione del Regolamento ACN 2024."
+   "nota": "Il servizio è SaaS, ma il documento è del 12/12/2023, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si rinnova assistenza e manutenzione ordinaria; non si sviluppa né si modifica software."
+   "nota": "Non si sviluppa né si modifica software."
   },
   {
    "id": "G5",
@@ -188,19 +188,18 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata del rinnovo ma non quando rifare la valutazione comparativa (requisito del progetto)."
+   "nota": "Il rinnovo ha durata annuale, ma il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
   "A3",
-  "B4",
   "C2",
   "D1",
   "E1",
   "E3",
   "F3"
  ],
- "indice_qualita": 0.13,
+ "indice_qualita": 0.16,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -234,36 +233,35 @@
  "motivi_revisione": [
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina del Comune di Pordenone. Rinnova per il 2024 assistenza e manutenzione della piattaforma proprietaria SaaS CiviliaNEXT per 35.467 € IVA esclusa. Le esigenze sono indicate solo come ambito d'uso (ragioneria e tributi). Il documento non indica ricerche di soluzioni a riuso od open source. La scelta si regge su un'autodichiarazione di valutazione comparativa precedente, senza estremi, e sull'esclusiva del fornitore, senza fonte. Non contiene confronto, requisiti di ammissione né costo di uscita.",
+ "sintesi": "Il documento è una determina di affidamento diretto per il rinnovo 2024 del canone di assistenza della piattaforma SaaS proprietaria CiviliaNEXT (35.467 € IVA esclusa). Le esigenze si limitano alla continuità del servizio in uso, motivata con un'esclusiva del fornitore senza fonte. Il documento non contiene ricerca di riuso od open source né confronto fra soluzioni, e non tratta il costo di uscita né i requisiti di ammissione. La valutazione comparativa è solo richiamata in termini generali.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione a riuso od open source è adeguata, oppure richiamare con numero e data la valutazione comparativa precedente (E1, A3)",
-  "Descrivere le esigenze come funzioni dei moduli di ragioneria e tributi, indipendenti dal prodotto in uso (B1, B4)",
-  "Verificare e documentare interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione completa dei dati in formato aperto della piattaforma (E3)",
-  "Stimare il costo di uscita dalla piattaforma e indicare quando rifare la valutazione (F3, G5)"
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per soluzioni a riuso e open source di contabilità e tributi (C2, D1)",
+  "Motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione a riuso od open source è adeguata, richiamandolo nella decisione (E1, A3)",
+  "Stimare il costo di uscita dalla piattaforma e di migrazione dei dati, oltre al canone annuo (F3, F2, B5)",
+  "Dichiarare interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto della piattaforma (E3)",
+  "Indicare la fonte dell'esclusiva del fornitore e la scadenza per una nuova valutazione (B4, G5)"
  ],
  "_meta": {
   "sha256": "4726e6688408169a82ffd1ffa63f5b78f4db592a6467ad867498ea09b5d1215e",
   "url": "https://www.comune.pordenone.it/it/comune/albo/bandi-avvisi/bandi-e-appalti/appalti-di-lavori-servizi-e-forniture/affidamenti-diretti/servizi/scaduti/rinnovo-canone-per-il-servizio-di-assistenza-e-manutenzione/determina-di-affidamento/@@download/file/DETERMINA.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:25:55+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:56:03+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2021184
+  "costo_usd": 0.19465700000000002
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
    "A3",
-   "B4",
    "C2",
    "D1",
    "E1",
    "E3",
    "F3"
   ],
-  "indice_qualita": 0.13,
+  "indice_qualita": 0.16,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -286,15 +284,15 @@
   "merito": "basso",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 0.33,
+    "esigenze": 0.67,
     "riuso_open_source": 0.0,
     "scelta": 0.14
    },
    "passi_merito": [
-    "indice 0.13 → basso"
+    "indice 0.16 → basso"
    ],
    "requisiti_applicabili": 15,
-   "somma_qualita": 6
+   "somma_qualita": 7
   }
  },
  "_controlli": []

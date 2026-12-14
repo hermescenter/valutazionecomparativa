@@ -1,26 +1,26 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
  "completezza": "valutazione_in_altro_atto",
- "atto_richiamato": "documento conclusivo “NUE 112 Servizio unificato di emergenza urgenza – Valutazione comparativa di tipo tecnico-economico” (CSI-Piemonte, restituito a Regione Piemonte); lettera Regione Piemonte prot. n. 10375/A1410A del 12 maggio 2016",
+ "atto_richiamato": "documento conclusivo “NUE 112 Servizio unificato di emergenza urgenza – Valutazione comparativa di tipo tecnico-economico” del CSI-Piemonte, restituito a Regione Piemonte (presa d'atto con lettera prot. n. 10375/A1410A del 12 maggio 2016)",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "PROVVEDIMENTO PER L’AFFIDAMENTO DIRETTO PER L’ACQUISIZIONE DI UNA SOLUZIONE SOFTWARE PER LA GESTIONE DEL SERVIZIO NUMERO UNICO DI EMERGENZA 112",
-   "nota": "Il documento indica ente, oggetto, data (21 giugno 2016), RUP e direzioni firmatarie; non indica il CIG. Requisito del progetto."
+   "citazione": "Torino, 21 giugno 2016",
+   "nota": "Il documento identifica ente, oggetto, importo, data, RUP e uffici firmatari; non indica il CIG. Requisito del progetto."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Le risultanze della procedura hanno consentito il confronto di due diverse possibili soluzioni, rispettivamente proposte dalle società Beta80 S.p.A. e Regola S.r.l.",
-   "nota": "Il documento nomina le alternative (riuso, mercato, sviluppo ad hoc; due offerte) e i criteri, ma riporta solo l'esito: il confronto è nel documento conclusivo richiamato."
+   "citazione": "consentito il confronto di due diverse possibili soluzioni, rispettivamente proposte dalle società Beta80 S.p.A. e Regola S.r.l.",
+   "nota": "Il documento nomina le tre categorie esaminate (riuso, mercato, sviluppo ad hoc) e due offerte, e riassume l'esito; il confronto con i punteggi è in un documento separato non allegato."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicato né la pubblicazione della valutazione. Requisito del progetto."
+   "nota": "Il documento non dice dove è pubblicato. Requisito del progetto."
   },
   {
    "id": "B1",
@@ -36,7 +36,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulle LG AgID 2019, successive al documento del 2016."
+   "nota": "Il requisito si fonda solo sulle LG AgID del 2019, successive al documento (giugno 2016)."
   },
   {
    "id": "B4",
@@ -44,15 +44,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "la funzione di localizzazione e l’identificazione del chiamante, la risposta in diverse lingue e l’accesso ai diversamente abili.",
-   "nota": "Le esigenze sono descritte in termini funzionali; il prodotto compare solo nella scelta. Requisito del progetto."
+   "nota": "Le esigenze sono descritte come funzioni del servizio 112; il prodotto compare solo nella scelta, motivata con l'integrazione nel sistema in uso per il 118."
   },
   {
    "id": "B5",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
-   "citazione": "",
-   "nota": "La continuità con il sistema 118 è invocata, ma il requisito si fonda sulle LG 2019, successive al documento."
+   "applicabile": true,
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sfruttando le funzionalità applicative del sistema SaveOnLine e l’architettura infrastrutturale esistente",
+   "nota": "La continuità con il sistema 118 è un motivo della scelta, ma il documento non stima i costi di migrazione o integrazione per le altre soluzioni. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La ricerca su Developers Italia è prevista dalle LG 2019; il catalogo non esisteva alla data del documento."
+   "nota": "La ricerca sul catalogo Developers Italia è prevista dalle LG del 2019, successive al documento."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulle LG 2019, successive al documento."
+   "nota": "Il requisito si fonda solo sulle LG del 2019, successive al documento."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "stante peraltro l’assenza di soluzioni complete integralmente a riuso o – limitatamente a quanto emerso - liberamente disponibili in termini di open source",
-   "nota": "Riuso e open source sono esclusi come categorie, senza nominare soluzioni esaminate né i requisiti non coperti. Requisito del progetto."
+   "nota": "Riuso e open source sono scartati come categorie, senza nominare soluzioni né requisiti non coperti. Requisito del progetto."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulle LG 2019 (Fase 2.4), successive al documento."
+   "nota": "La ricerca open source su Developers Italia è prevista dalle LG del 2019, successive al documento."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato su LG 2019 e guida successiva al documento."
+   "nota": "Il requisito si fonda su LG 2019 e su cataloghi successivi al documento."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato; requisito fondato sulle LG 2019."
+   "nota": "Nessun candidato open source nominato; fonte successiva al documento."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate; requisito fondato sulle LG 2019."
+   "nota": "Il documento non invoca la mancanza di competenze."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Questa soluzione, infine, risulta l’unica compatibile, nei tempi di istallazione, con le tempistiche concordate da Regione Piemonte con il Ministero degli Interni",
-   "nota": "La motivazione richiama tempi e integrazione con il sistema 118 esistente, senza collegare l'esclusione di riuso e open source a requisiti indispensabili e a candidati nominati."
+   "nota": "La motivazione richiama i tempi di avvio e l'assenza di soluzioni a riuso o open source complete, senza indicare candidati esaminati né requisiti non coperti."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulle LG 2019; il documento comunque elenca lo sviluppo ad hoc fra le alternative."
+   "nota": "Il requisito si fonda solo sulle LG del 2019; il documento comunque elenca lo sviluppo ad hoc fra le opzioni considerate."
   },
   {
    "id": "E3",
@@ -132,15 +132,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisiti di ammissione introdotti dalle LG 2019 (Fase 3.1), successive al documento."
+   "nota": "I 5 requisiti di ammissione sono previsti dalle LG del 2019, successive al documento."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si è basata sui macro-criteri, pesati rispetto al grado di importanza attribuito a ciascuno di essi quali: costi di impianto, costi di gestione, requisiti funzionali, caratteristiche non funzionali, modalità e tempi di messa a disposizione del software.",
-   "nota": "I criteri includono i costi; formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio non sono indicati, e i risultati del confronto non sono riportati."
+   "citazione": "costi di impianto, costi di gestione, requisiti funzionali, caratteristiche non funzionali, modalità e tempi di messa a disposizione del software",
+   "nota": "I criteri dichiarati coprono i costi ma non nominano formati aperti, interoperabilità, sicurezza e protezione dei dati; i risultati del confronto non sono riportati."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulle LG 2019; il documento riporta solo i costi della soluzione scelta."
+   "nota": "Il requisito si fonda solo sulle LG del 2019; il documento riporta i costi della sola soluzione scelta."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Requisito fondato sulle LG 2019 (§ 2.3.2), successive al documento."
+   "nota": "Il costo di uscita è previsto dalle LG del 2019, successive al documento."
   },
   {
    "id": "F6",
@@ -164,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento anteriore all'1/8/2024."
+   "nota": "Documento anteriore all'1/8/2024 e nessun servizio cloud indicato."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si è basata sui macro-criteri, pesati rispetto al grado di importanza attribuito a ciascuno di essi",
-   "nota": "Il documento dice che i criteri sono pesati ma non riporta i pesi né i punteggi. Requisito del progetto."
+   "citazione": "pesati rispetto al grado di importanza attribuito a ciascuno di essi",
+   "nota": "Il documento dice che i criteri erano pesati ma non riporta i pesi né i punteggi. Requisito del progetto."
   },
   {
    "id": "G3",
@@ -180,23 +180,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si acquisisce in licenza un software proprietario esistente, non si sviluppa software per la PA."
+   "nota": "L'affidamento riguarda l'acquisizione di software proprietario e la sua manutenzione, non uno sviluppo per la PA."
   },
   {
    "id": "G5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "In tal modo, alla scadenza dei due suddetti contratti sarà possibile, a seguito di una o più procedure di gara individuare una soluzione complessiva unitaria per la gestione del sistema Emergenza",
-   "nota": "Il documento allinea la scadenza al 31/12/2019 e prevede una nuova scelta a quella data. Requisito del progetto."
+   "citazione": "alla scadenza dei due suddetti contratti sarà possibile, a seguito di una o più procedure di gara individuare una soluzione complessiva unitaria",
+   "nota": "Il documento fissa la scadenza al 31/12/2019 e prevede allora una nuova scelta, senza parlare espressamente di nuova valutazione comparativa. Requisito del progetto."
   }
  ],
  "essenziali_mancanti": [],
- "indice_qualita": 0.44,
+ "indice_qualita": 0.43,
  "fasi": {
   "esigenze": {
-   "presente": null,
-   "sforzo": "non_applicabile"
+   "presente": true,
+   "sforzo": "descritto"
   },
   "riuso_open_source": {
    "presente": null,
@@ -221,34 +221,35 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "data_incerta"
+  "data_incerta",
+  "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è la delibera del CdA del CSI-Piemonte del 21 giugno 2016 (i metadati indicano il 21/03/2016), con nota di motivazione. Affida direttamente a Regola S.r.l. un software proprietario per il NUE 112. Le esigenze sono descritte in termini funzionali. Riuso e open source sono esclusi come categorie, senza soluzioni nominate. La valutazione comparativa è in un documento conclusivo richiamato, non allegato. Molti requisiti non si applicano perché derivano dalle LG del 2019.",
+ "sintesi": "Il documento è una delibera del CdA del CSI-Piemonte del 21/6/2016 che affida direttamente a Regola S.r.l. un software proprietario per il NUE 112 (365.000 €). Descrive le esigenze come funzioni del servizio. Scarta riuso e open source come categorie, senza indicare quali soluzioni ha esaminato. Riassume un confronto fra due offerte, ma la valutazione è in un documento a parte che non è allegato. L'atto precede le LG del 2019: molti requisiti non si applicano.",
  "miglioramenti": [
-  "Allegare o pubblicare il documento “Valutazione comparativa di tipo tecnico-economico” con pesi e punteggi di ciascuna soluzione (A3, G1)",
-  "Indicare le soluzioni a riuso e open source esaminate e, per ciascuna, il requisito indispensabile non coperto (C4)",
-  "Collegare la scelta proprietaria a requisiti indispensabili e a candidati nominati, con costi o tempi di adattamento (E1)",
-  "Riportare per tutte le alternative i criteri del c. 1-bis: costi, formati aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio (F1)",
-  "Indicare la pubblicazione della valutazione in Amministrazione trasparente (A5)"
+  "Allegare o pubblicare il documento “NUE 112 – Valutazione comparativa di tipo tecnico-economico” con punteggi e pesi (A3, G1)",
+  "Indicare le soluzioni a riuso e open source esaminate e, per ciascuna, il requisito indispensabile non coperto (C4, E1)",
+  "Confrontare le soluzioni anche su formati aperti, interoperabilità, sicurezza e protezione dei dati, come chiede l'art. 68 c. 1-bis (F1)",
+  "Stimare per tutte le soluzioni i costi di integrazione e migrazione legati alla continuità con il sistema 118 (B5)",
+  "Indicare dove è pubblicato il documento in Amministrazione trasparente (A5)"
  ],
  "_meta": {
   "sha256": "cd20a1358fcb29e3f911fa9bf1cb0f3d3a678ccb07918ff4f33abf3a194f95ef",
   "url": "https://trasparenza.csi.it/media/1768/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:57:11+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:11:57+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2689304
+  "costo_usd": 0.315493
  },
  "_calcolato": {
   "completezza": "valutazione_in_altro_atto",
   "essenziali_mancanti": [],
-  "indice_qualita": 0.44,
+  "indice_qualita": 0.43,
   "fasi": {
    "esigenze": {
-    "presente": null,
-    "sforzo": "non_applicabile"
+    "presente": true,
+    "sforzo": "descritto"
    },
    "riuso_open_source": {
     "presente": null,
@@ -261,7 +262,17 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.5,
+    "riuso_open_source": 1.0,
+    "scelta": 1.25
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 10,
+   "somma_qualita": 13
+  }
  },
  "_controlli": []
 }

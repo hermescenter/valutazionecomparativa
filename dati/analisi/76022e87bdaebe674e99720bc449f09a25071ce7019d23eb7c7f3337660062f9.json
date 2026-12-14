@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "non_indicata",
  "percorso": "completo",
@@ -10,9 +10,9 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
-   "citazione": "CUP: F21C23000920006 CIG AQ A02590F330 – CIG derivato B65A6247FC",
-   "nota": "Il documento indica ente, oggetto, CIG, CUP, data e i ruoli di Responsabile del procedimento e Dirigente. Non identifica un documento di valutazione comparativa distinto."
+   "qualita": 3,
+   "citazione": "Il sottoscritto dott. Yuri Lettica, Responsabile del Procedimento anche per le fasi di",
+   "nota": "Il documento indica ente, oggetto, CUP, CIG dell'AQ e CIG derivato, data, responsabile del procedimento (anche RTD) e dirigente che adotta l'atto."
   },
   {
    "id": "A3",
@@ -20,15 +20,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni software e non spiega perché non ci sono alternative. Motiva la scelta del fornitore con la graduatoria dell'Accordo Quadro, non la scelta del software."
+   "nota": "Il documento non confronta soluzioni software e non spiega perché non ci siano alternative. Il fornitore discende dal meccanismo a quote dell'Accordo Quadro, che non riguarda la scelta del software."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Pubblicare il presente atto sull'Albo Pretorio online e sul sito internet dell’Ente",
-   "nota": "È prevista la pubblicazione in Amministrazione trasparente della determina; non esiste una valutazione distinta da pubblicare. Requisito del progetto."
+   "citazione": "Pubblicare il presente atto sull'Albo Pretorio online e sul sito internet dell’Ente, sezione",
+   "nota": "È prevista la pubblicazione in Amministrazione trasparente, sottosezione Provvedimenti; requisito del progetto."
   },
   {
    "id": "B1",
@@ -36,15 +36,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "per l'implementazione di un Piano di migrazione al Cloud (comprensivo delle",
-   "nota": "Il fabbisogno è descritto in termini generali (migrazione al cloud, scadenza 31/03/2026, importo). I requisiti indispensabili non sono indicati nel testo; il Piano dei Fabbisogni è citato come allegato ma non è disponibile."
+   "nota": "Il fabbisogno è descritto come servizi di migrazione, con quantità, importi e scadenza (31/03/2026). Non sono indicati requisiti indispensabili né le applicazioni coinvolte; il Piano dei Fabbisogni è citato come allegato ma non è nel testo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "2) MI-Migrazione Applicativa al Cloud",
-   "nota": "Le esigenze sono descritte come servizi (migrazione, configurazione, manutenzione) senza indicare un prodotto o un marchio. Requisito del progetto."
+   "citazione": "terze parti/open source/riuso",
+   "nota": "Le esigenze sono espresse come servizi e non nominano prodotti o marchi."
   },
   {
    "id": "B5",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca su Developers Italia. Il servizio di configurazione di soluzioni «open source/riuso» compare solo come voce di costo, senza soluzioni individuate."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso nel catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Nessun candidato o categoria è scartato nel testo."
   },
   {
    "id": "D1",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca sul catalogo europeo. Requisito del progetto."
+   "nota": "Nessuna ricerca nel catalogo europeo; requisito del progetto."
   },
   {
    "id": "D4",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non indica la scelta di una soluzione proprietaria: acquista servizi di migrazione, sviluppo e manutenzione senza nominare il software."
+   "nota": "Il documento non sceglie esplicitamente una soluzione proprietaria."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Scelta proprietaria non indicata nel documento."
+   "nota": "Non si applica: la scelta non è proprietaria."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Scelta proprietaria non indicata nel documento."
+   "nota": "Non si applica: la scelta non è proprietaria."
   },
   {
    "id": "F1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni sui criteri dell'art. 68 c. 1-bis (formati aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio)."
+   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis (costo complessivo, formati aperti, interoperabilità, sicurezza, protezione dati, livelli di servizio)."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "IMPORTO TOTALE QUADRO ECONOMICO (A+B1+B2+C)",
-   "nota": "È riportato il quadro economico del solo affidamento scelto, senza ciclo di vita né confronto con altre soluzioni."
+   "nota": "Sono indicati i costi dei servizi affidati e il quadro economico, solo per la soluzione scelta e senza ciclo di vita."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita."
+   "nota": "Nessun costo di uscita; non essenziale perché la scelta non è proprietaria."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento riguarda la migrazione verso ambienti cloud ma non indica la classe dei dati né la qualifica ACN dei servizi di destinazione. Requisito del progetto."
+   "nota": "La migrazione riguarda ambienti cloud, ma il documento non indica classe dei dati né qualifica ACN dei servizi di destinazione; requisito del progetto."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La decisione non discende da un confronto fra soluzioni. Requisito del progetto."
+   "nota": "La decisione non discende da un confronto fra soluzioni; requisito del progetto."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento prevede sviluppo ex novo, configurazione e personalizzazione di software ma non indica titolarità del codice, licenza aperta, publiccode.yml o allegati delle LG. Requisito del progetto."
+   "nota": "Sono previsti migrazione, configurazione e manutenzione di software, ma il documento non indica titolarità del codice, licenza aperta o publiccode.yml; requisito del progetto."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione. Requisito del progetto."
+   "nota": "Non è indicato quando rifare la valutazione; requisito del progetto."
   }
  ],
  "essenziali_mancanti": [
@@ -196,7 +196,7 @@
   "C2",
   "D1"
  ],
- "indice_qualita": 0.18,
+ "indice_qualita": 0.2,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -224,25 +224,26 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante"
+  "allegato_mancante",
+  "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è una determina a contrarre che aderisce all'Accordo Quadro Consip SAC 3 (Lotto 1) per servizi di migrazione al cloud, sviluppo e manutenzione, per 265.985,10 € IVA esclusa. Descrive il fabbisogno in termini generali e non nomina prodotti. Non indica ricerche di soluzioni a riuso od open source. Non confronta alternative: la motivazione riguarda solo l'individuazione del fornitore secondo la graduatoria dell'Accordo Quadro. Mancano TCO, costo di uscita e indicazioni sul codice sviluppato.",
+ "sintesi": "Il documento è una determina a contrarre per l'adesione all'AQ Consip SAC 3 (migrazione al cloud PNRR 1.2, 265.985,10 € IVA esclusa). Non indica quale software sarà usato. Le esigenze sono descritte come servizi, senza marchi. Mancano la ricerca su Developers Italia, quella sull'open source e un confronto fra soluzioni. I costi riguardano solo i servizi affidati. L'accordo quadro è un canale di acquisto: la scelta delle soluzioni va motivata sull'appalto specifico. Piano dei Fabbisogni e Piano Operativo non sono nel testo.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia di soluzioni a riuso e open source per i servizi da migrare (C2, D1)",
-  "Elencare le soluzioni considerate e confrontarle, motivando la scelta del software e non solo del fornitore (A3, F1)",
-  "Riportare nel testo i requisiti indispensabili del Piano dei Fabbisogni, con vincoli di tempo e di budget (B1)",
-  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita, per tutte le soluzioni (F2, F3)",
-  "Indicare titolarità del codice sviluppato, rilascio con licenza aperta e publiccode.yml (G3)"
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia per le applicazioni da migrare (C2)",
+  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo (D1, D3)",
+  "Elencare le applicazioni da migrare e le soluzioni considerate, confrontandole con i criteri dell'art. 68 c. 1-bis (A3, F1)",
+  "Indicare per il software sviluppato o modificato titolarità del codice, licenza aperta e publiccode.yml (G3)",
+  "Indicare classe dei dati e qualifica ACN dei servizi cloud di destinazione e stimare il costo complessivo con il costo di uscita (F6, F2, F3)"
  ],
  "_meta": {
   "sha256": "76022e87bdaebe674e99720bc449f09a25071ce7019d23eb7c7f3337660062f9",
   "url": "https://ragusa.trasparenza-valutazione-merito.it/web/trasparenza/storico-atti?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&p_p_col_id=column-1&p_p_col_count=1&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=17796242&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:45:56+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:16:59+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2088144
+  "costo_usd": 0.199193
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -251,7 +252,7 @@
    "C2",
    "D1"
   ],
-  "indice_qualita": 0.18,
+  "indice_qualita": 0.2,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -279,10 +280,10 @@
     "scelta": 0.17
    },
    "passi_merito": [
-    "indice 0.18 → basso"
+    "indice 0.2 → basso"
    ],
    "requisiti_applicabili": 15,
-   "somma_qualita": 8
+   "somma_qualita": 9
   }
  },
  "_controlli": []

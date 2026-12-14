@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -11,16 +11,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "si ritiene vantaggiosa e congrua l’offerta n. 19094401 del 2 dicembre 2019",
-   "nota": "Il documento indica l'ufficio (Centro interdipartimentale Sistemi Informativi e Comunicazione), l'oggetto, il periodo 2020-2024, l'offerta e la data della firma digitale. Non indica il CIG né il ruolo di chi redige e approva (requisito del progetto)."
+   "citazione": "Affidamento alla società in house CINECA dei servizi per l'utilizzo delle soluzioni CINECA",
+   "nota": "Indica ufficio, oggetto, periodo, numero e data dell'offerta e firma digitale datata. Non indica il CIG né il ruolo di chi firma (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "I due investimenti alternativi considerati nel modello sono:",
-   "nota": "Il documento confronta il mantenimento dei prodotti CINECA con la sostituzione tramite un prodotto alternativo, con un modello TCO e analisi di sensitività, ma solo per U-GOV Contabilità e senza nominare prodotti alternativi."
+   "citazione": "servizio al CINECA è di € 93.786,00. La soluzione del CINECA in offerta è, di conseguenza, meno onerosa",
+   "nota": "Il documento confronta il mantenimento dei prodotti CINECA con un prodotto alternativo generico solo per U-GOV Contabilità. Gli altri moduli non sono confrontati e l'alternativa non è nominata."
   },
   {
    "id": "A5",
@@ -35,16 +35,16 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "finalizzata a realizzare un Sistema Integrato di Ateneo con l’obiettivo primario del miglioramento dei servizi",
-   "nota": "Le esigenze sono descritte in termini generali (sistema integrato, processi prioritari, integrazione con le banche dati MIUR). Non sono elencati requisiti indispensabili e non indispensabili né vincoli di budget e tempo."
+   "citazione": "Si tratta di prodotti appartenenti ad una suite i cui sistemi verticali specializzati (Esse3, UGov, IRIS, Titulus, …)",
+   "nota": "Le esigenze sono descritte come integrazione dei processi di ateneo e con le banche dati MIUR. Non sono distinti requisiti indispensabili e non, né vincoli di budget e tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Al fine di effettuare una valutazione comparativa dei servizi proposti da Cineca con quelli presenti sul mercato serve innanzitutto caratterizzare il software proposto dal Cineca.",
-   "nota": "Il fabbisogno è descritto tramite l'elenco dei prodotti CINECA in uso, con motivazioni funzionali generiche (ERP integrato, flussi MIUR). Requisito del progetto."
+   "citazione": "Sebbene alcuni prodotti del CINECA abbiano caratteristiche di unicità che li rendono infungibili",
+   "nota": "L'oggetto è l'elenco dei prodotti CINECA in uso. La continuità è motivata con l'integrazione e, per un solo modulo, con il costo di sostituzione."
   },
   {
    "id": "B5",
@@ -52,15 +52,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Funzione dello specialista IT assumendo prudenzialmente 40gg fissi per la",
-   "nota": "La continuità (personalizzazione decennale, integrazioni) è invocata; il costo di migrazione e formazione è stimato per l'alternativa di sostituzione, solo per il modulo di contabilità (requisito del progetto)."
+   "nota": "Il costo di migrazione e di formazione è stimato per l'alternativa a U-GOV Contabilità. Per gli altri moduli manca una stima (requisito del progetto)."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "consultando il motore di ricerca di Developers Italia",
-   "nota": "Il documento dichiara la consultazione del catalogo senza data, parole chiave né risultati. Per migliorare: documentare la ricerca (requisito del progetto per la documentazione)."
+   "citazione": "consultando il motore di ricerca di Developers Italia334",
+   "nota": "Il documento dichiara di aver consultato Developers Italia senza data, parole chiave né risultati."
   },
   {
    "id": "C3",
@@ -68,15 +68,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina alcun candidato a riuso od open source come alternativa; Drupal, Moodle e OBI sono componenti della soluzione CINECA."
+   "nota": "Nessun candidato a riuso o open source alternativo è nominato; Drupal e Moodle compaiono come componenti dell'offerta CINECA."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Ad oggi non esiste una piattaforma a riuso o Open Source accreditata AgID in grado di soddisfare il fabbisogno di Ateneo.",
-   "nota": "Si scartano le categorie riuso e open source senza nominare soluzioni né il requisito non coperto (requisito del progetto)."
+   "citazione": "Ad oggi non esiste una piattaforma a riuso o\n    Open Source accreditata AgID in grado di soddisfare il fabbisogno di Ateneo.",
+   "nota": "Lo scarto riguarda l'intera categoria senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "è stata condotta un’indagine su sistemi ERP rivolti ad enti di alta formazione",
-   "nota": "L'indagine open source è dichiarata senza fonti, data, criteri né risultati."
+   "nota": "L'indagine sui sistemi ERP open source è dichiarata senza fonti, parole chiave né risultati."
   },
   {
    "id": "D3",
@@ -92,71 +92,63 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca nel catalogo europeo EU OSS (requisito del progetto)."
-  },
-  {
-   "id": "D4",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
-   "citazione": "",
-   "nota": "Nessun candidato open source alternativo è esaminato."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D6",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Le competenze interne sono invocate contro lo sviluppo interno (make), non per scartare l'open source."
+   "nota": "Il documento invoca la scarsità di risorse e competenze interne ma non considera l'open source erogato come servizio o da un fornitore (requisito del progetto)."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Ad oggi non esiste una piattaforma a riuso o Open Source accreditata AgID in grado di soddisfare il fabbisogno di Ateneo.",
-   "nota": "La motivazione dell'impossibilità è generica: non richiama requisiti indispensabili né candidati nominati."
+   "citazione": "Ad oggi non esiste una piattaforma a riuso o\n    Open Source accreditata AgID in grado di soddisfare il fabbisogno di Ateneo.",
+   "nota": "Il motivo è generico, senza candidati nominati né requisiti indispensabili; le conclusioni non lo richiamano."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Viene stimato in circa 17.000 mesi/uomo lo sforzo per implementare da zero il sistema ERP",
-   "nota": "Il documento discute make or buy e stima lo sforzo di sviluppo ex novo sulla base di un'analisi esterna (Allegato n. 1, non presente nel testo)."
+   "citazione": "17.000 mesi/uomo lo sforzo per implementare da zero il sistema ERP, ovvero un team di 150/200 risorse per",
+   "nota": "Il make or buy è discusso con una stima dello sforzo di sviluppo ex novo, tratta da un'analisi commissionata da CINECA (Allegato n. 1, non presente nel testo)."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il nostro Ateneo ha accesso ai dati contenuti nei vari applicativi mediante l’accesso diretto ai database contenenti i dati",
-   "nota": "Sono dichiarati alcuni elementi (integrazione con MIUR, accesso diretto ai database, accessibilità per i portali, nomina a responsabile del trattamento, DR). Non è indicata l'esportazione gratuita e completa in formato aperto; l'hosting esclude le «estrazioni selettive dei dati»."
+   "citazione": "dati contenuti nei vari applicativi mediante l’accesso diretto ai database contenenti i dati e a cui si sono",
+   "nota": "Sono dichiarati integrazione, accesso ai dati, disaster recovery, qualificazione cloud e ruolo di responsabile del trattamento. Non è indicata l'esportazione gratuita e completa dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Nel calcolare il costo di sostituzione si adotterà una metodologia basata sul concetto di Total Cost of Ownership (TCO)",
-   "nota": "Sono trattati costo complessivo, interoperabilità, sicurezza e in parte livelli di servizio; formati aperti e protezione dei dati non sono usati come criteri di confronto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "servizio al CINECA è di € 93.786,00. La soluzione del CINECA in offerta è, di conseguenza, meno onerosa",
+   "nota": "Il confronto usa solo il costo e per un solo modulo. Interoperabilità, sicurezza e livelli di servizio sono descritti solo per CINECA."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il costo annuale che l’Ateneo sopporterebbe affidando il servizio al CINECA è di € 93.786,00.",
-   "nota": "TCO a 5 anni con voci separate, parametri e analisi Monte Carlo, ma solo per U-GOV Contabilità; le fonti dei prezzi sono «stime prudenziali di mercato» senza riferimenti."
+   "citazione": "Il modello per Ugov Contabilità utilizza 16 parametri di base:",
+   "nota": "TCO a 5 anni con voci, parametri e analisi di sensitività per U-GOV Contabilità. Gli altri moduli (su circa 4,3 milioni di euro) non sono stimati; il prezzo delle licenze alternative è una stima senza fonte."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Nella valutazione della congruità è necessario prendere in considerazione il costo di migrazione verso una o più piattaforme acquisite sul mercato mediante gara.",
-   "nota": "Il costo di migrazione verso un'alternativa è stimato (40 giorni di specialista IT, integrazioni), solo per un modulo e senza fonte."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "I software di natura gestionale si prestano naturalmente a creare fenomeni di lock-in e si potrebbe quindi pensare",
+   "nota": "Il rischio di lock-in è citato e mitigato con l'accesso ai database. Il costo di uscita dalla soluzione scelta non è stimato."
   },
   {
    "id": "F6",
@@ -171,8 +163,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si ritiene vantaggiosa e congrua l’offerta n. 19094401 del 2 dicembre 2019",
-   "nota": "La conclusione riguarda l'intera offerta, mentre il confronto quantitativo copre un solo modulo; nessun peso dichiarato (requisito del progetto)."
+   "citazione": "vantaggiosa e congrua l’offerta n. 19094401 del 2 dicembre 2019 per l’affidamento in house al Consorzio dei",
+   "nota": "La decisione su tutti i moduli si basa sul confronto di un solo modulo (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,19 +172,19 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'affidamento riguarda canoni e servizi su prodotti CINECA esistenti; il documento non indica sviluppi commissionati dall'Ateneo."
+   "nota": "Il documento riguarda l'uso di software CINECA esistente e la sua manutenzione; non commissiona sviluppo specifico."
   },
   {
    "id": "G5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "questa Amministrazione verifica periodicamente lo stato degli strumenti disponibili sul mercato",
-   "nota": "È indicata la durata 2020-2024 e una verifica periodica generica, senza scadenza per una nuova valutazione (requisito del progetto)."
+   "citazione": "Amministrazione verifica periodicamente lo stato degli strumenti disponibili sul mercato, sarebbe necessario",
+   "nota": "È indicato il periodo 2020-2024 e una verifica periodica generica, senza una data per rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [],
- "indice_qualita": 0.43,
+ "indice_qualita": 0.37,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -204,7 +196,7 @@
   },
   "scelta": {
    "presente": true,
-   "sforzo": "descritto"
+   "sforzo": "sommario"
   }
  },
  "fasi_mancanti": [],
@@ -214,6 +206,7 @@
   "I1",
   "I2",
   "I3",
+  "I4",
   "I5",
   "I8",
   "I9"
@@ -221,32 +214,32 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
+  "esito_vicino_alla_soglia",
   "allegato_mancante",
-  "testo_incompleto_o_ocr",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una relazione istruttoria (art. 192 d.lgs. 50/2016) per l'affidamento in house a CINECA dei servizi software 2020-2024 (4,3 milioni € IVA esclusa). Descrive le esigenze in modo generale, attraverso i prodotti in uso. Dichiara una consultazione di Developers Italia e un'indagine sugli ERP open source, senza riportare i risultati. Contiene un TCO con analisi di sensitività e costo di migrazione, limitato a U-GOV Contabilità, e una stima dello sviluppo ex novo. Mancano l'esportazione dei dati in formato aperto e la ricerca documentata.",
+ "sintesi": "Il documento è la relazione istruttoria (art. 192 d.lgs. 50/2016) per affidare in house a CINECA le sue soluzioni nel periodo 2020-2024. Esigenze: descrive la suite in uso e le integrazioni. Riuso e open source: dichiara una consultazione di Developers Italia e un'indagine sugli ERP, senza risultati. Scelta: TCO con analisi di sensitività solo per U-GOV Contabilità, stima del make. Mancano un confronto per gli altri moduli, il costo di uscita e l'export in formato aperto.",
  "miglioramenti": [
   "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia e dell'indagine sugli ERP open source (C2, D1)",
-  "Nominare le soluzioni a riuso od open source esaminate e, per ciascuna, il requisito indispensabile non coperto e il costo di adattamento (C4, E1)",
-  "Descrivere le esigenze come requisiti funzionali indispensabili e non, separati dai prodotti CINECA (B1, B4)",
-  "Estendere il confronto TCO agli altri moduli non infungibili, con fonti dei prezzi (F2, G1)",
-  "Indicare per la soluzione scelta l'esportazione gratuita e completa dei dati in formato aperto e gli altri requisiti di ammissione (E3)"
+  "Nominare le soluzioni a riuso od open source esaminate e per ciascuna il requisito indispensabile non coperto (C4, E1)",
+  "Estendere il confronto TCO agli altri moduli con lo stesso perimetro e la fonte dei prezzi (F2)",
+  "Stimare il costo di uscita dalle soluzioni CINECA (F3)",
+  "Indicare l'esportazione gratuita e completa dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "93f13ba3095097b41133ec1193260e89a00eb2956fed0b512568be6670ef5a2f",
   "url": "https://archivio.uninsubria.it/sites/default/files/Bandi_gara/Servizi/Relazione_istruttoria_CINECA_servizi_utilizzo_assistenza.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T17:13:37+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:28:04+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.4506944
+  "costo_usd": 0.46503700000000003
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [],
-  "indice_qualita": 0.43,
+  "indice_qualita": 0.37,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -258,12 +251,26 @@
    },
    "scelta": {
     "presente": true,
-    "sforzo": "descritto"
+    "sforzo": "sommario"
    }
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "medio"
+  "merito": "medio",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.33,
+    "riuso_open_source": 0.6,
+    "scelta": 1.38
+   },
+   "passi_merito": [
+    "indice 0.37 → medio"
+   ],
+   "requisiti_applicabili": 19,
+   "somma_qualita": 21
+  }
  },
- "_controlli": []
+ "_controlli": [
+  "requisiti mancanti: D4"
+ ]
 }

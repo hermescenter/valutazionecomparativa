@@ -1,10 +1,10 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "riuso",
  "percorso": "completo",
  "completezza": "valutazione_in_altro_atto",
- "atto_richiamato": "Business Case “Componenti core S.I. Finpiemonte” (Allegato A.1), elaborato nel corso del 2019 dal CSI-Piemonte (OMISSIS)",
+ "atto_richiamato": "Business Case “Componenti core S.I. Finpiemonte” (Allegato A.1), elaborato nel corso del 2019 dalle Funzioni Organizzative del CSI-Piemonte, allegato al provvedimento del CdA del 22 gennaio 2021 (OMISSIS)",
  "requisiti": [
   {
    "id": "A1",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "il Responsabile Unico del Procedimento (RUP)",
-   "nota": "Il documento indica ente, organo, data della seduta, oggetto, CUI, RdA, il RUP e le funzioni che hanno firmato l'allegato. Non indica un CIG (requisito del progetto)."
+   "nota": "Indica ente, oggetto, data della seduta, CUI, RUP e funzioni firmatarie. Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "basati sull'opzione “buy” presentano comunque situazioni di lock-in suscettibili",
-   "nota": "Il documento riassume il confronto fra il «make» basato sul riuso della piattaforma bandi regionale e gli scenari «buy», con motivi e una cifra sulle personalizzazioni. Le soluzioni «buy» non sono nominate; il confronto completo è nel Business Case omesso."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "La sintesi dei risultati elaborati nel Business Case è rappresentata, come opzione più vantaggiosa, dal “make” basato sul riuso del software della piattaforma bandi di Regione Piemonte.",
+   "nota": "Il documento riporta la sintesi del confronto make/buy con motivi del caso; le soluzioni «buy» non sono nominate e il confronto è nel Business Case omesso."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "gestione bandi, contabilità e bilancio, tesoreria,",
-   "nota": "Il documento descrive i processi core da coprire, l'obsolescenza dell'AS400, il lock-in, la durata di 60 mesi e l'importo. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "S.p.A. ovvero gestione bandi, contabilità e bilancio, tesoreria, reportistica e controllo di gestione, anagrafe generale soggetti",
+   "nota": "Sono indicati i processi da coprire, i limiti dell'esistente, l'importo e i tempi di presa in carico; non sono distinti requisiti indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "dell’obsolescenza degli applicativi software utilizzati da",
-   "nota": "Le esigenze sono espresse in termini di processi e di superamento dell'obsolescenza, non di un prodotto; la piattaforma regionale compare solo nella scelta."
+   "citazione": "dell’obsolescenza degli applicativi software utilizzati da Finpiemonte S.p.A. e del cd. lock-in",
+   "nota": "Le esigenze sono espresse per processi e funzioni; AS400 compare solo come tecnologia attuale da superare."
   },
   {
    "id": "B5",
@@ -52,23 +52,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con l'esistente non è invocata come motivo della scelta: il documento prevede la sostituzione di FINPIS."
+   "nota": "La continuità con l'esistente non è invocata come motivo della scelta."
   },
   {
    "id": "C2",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo Developers Italia; il catalogo è citato solo per la futura pubblicazione del software. La soluzione a riuso è quella regionale già nella disponibilità del CSI."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "dal “make” basato sul riuso del software della piattaforma bandi di Regione Piemonte",
+   "nota": "Viene individuata una soluzione a riuso di un'altra PA, ma il documento non indica una ricerca su Developers Italia (data, parole chiave, risultati)."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "soluzione regionale di cui CSI dispone in termini di competenze, codici sorgenti e",
-   "nota": "Per la piattaforma regionale il documento cita competenze, codici sorgenti, documentazione e integrazione con il sistema regionale. Non indica interoperabilità, protezione dei dati, sicurezza, accessibilità né copertura dei requisiti."
+   "citazione": "partendo dalla soluzione regionale di cui CSI dispone in termini di competenze, codici sorgenti e documentazione",
+   "nota": "Del candidato sono citati competenze, sorgenti, documentazione e integrazione; mancano la copertura dei requisiti e la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità)."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta soluzioni a riuso od open source: sono scartati solo gli scenari «buy»."
+   "nota": "Nessuna soluzione a riuso od open source risulta scartata."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso."
+   "nota": "È scelto il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso."
+   "nota": "È scelto il riuso."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso; non ci sono candidati open source."
+   "nota": "Nessun candidato open source esaminato; è scelto il riuso."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso; le competenze non sono usate per scartare l'open source."
+   "nota": "Le competenze non sono invocate per scartare l'open source."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "Non si sceglie il proprietario."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "Non si sceglie il proprietario."
   },
   {
    "id": "E3",
@@ -132,31 +132,31 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "Non si sceglie il proprietario."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "nativamente integrata con il sistema informativo regionale e a tendere funzionante",
-   "nota": "Il documento usa integrazione, lock-in e costi delle licenze. Non tratta sicurezza, protezione dei dati e livelli di servizio come criteri del confronto."
+   "citazione": "una soluzione nativamente integrata con il sistema informativo regionale",
+   "nota": "Sono citati integrazione, lock-in e costi; sicurezza, protezione dei dati e livelli di servizio non sono confrontati nel documento."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "anche sulla base di quanto emerso dall’indagine di mercato si assestano ad un",
-   "nota": "Il costo dei servizi per la soluzione scelta è dettagliato (tariffe e 60 mesi); per gli scenari «buy» è riportato solo il costo delle personalizzazioni. Il perimetro dei costi non è lo stesso per le soluzioni."
+   "citazione": "Tale importo è stato determinato considerando la tariffa giornaliera più elevata tra quelle offerte dagli aggiudicatari",
+   "nota": "È stimato il costo dei servizi per la soluzione scelta (60 mesi, tariffe Consip); manca un TCO con lo stesso perimetro per le alternative."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "che le personalizzazioni comunque necessarie non potranno essere ri-utilizzate",
-   "nota": "Il documento stima in circa 600.000 € le personalizzazioni da rifare in caso di cambio per gli scenari «buy». Non indica metodo né fonte oltre l'«indagine di mercato»."
+   "citazione": "dette personalizzazioni anche sulla base di quanto emerso dall’indagine di mercato si assestano ad un costo di circa 600.000,00 €",
+   "nota": "Per gli scenari «buy» è stimato il costo delle personalizzazioni da rifare in caso di cambio; il metodo è nel Business Case omesso."
   },
   {
    "id": "F6",
@@ -164,23 +164,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2021, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "In definitiva lo scenario “make” è quello che complessivamente assicura la",
-   "nota": "La decisione richiama gli esiti del Business Case; criteri e pesi del confronto non sono indicati nel documento (requisito del progetto)."
+   "citazione": "gli scenari alternativi analizzati nel Business Case basati sull'opzione “buy” presentano comunque situazioni di lock-in",
+   "nota": "La decisione è riferita al Business Case; il documento non riporta criteri o pesi del confronto (requisito del progetto)."
   },
   {
    "id": "G3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "a disposizione del software realizzato in riuso e in open source sul catalogo",
-   "nota": "Il documento prevede la pubblicazione su Developers Italia ai sensi dell'art. 69. Non indica titolarità del codice, licenza, publiccode.yml né gli allegati delle LG nei documenti di gara (requisito del progetto)."
+   "citazione": "messa a disposizione del software realizzato in riuso e in open source sul catalogo nazionale Developers Italia",
+   "nota": "È dichiarata l'intenzione di rilascio; mancano titolarità del codice, licenza, publiccode.yml e allegati LG nei documenti di gara (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -191,9 +191,7 @@
    "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "essenziali_mancanti": [
-  "C2"
- ],
+ "essenziali_mancanti": [],
  "indice_qualita": 0.38,
  "fasi": {
   "esigenze": {
@@ -201,17 +199,15 @@
    "sforzo": "descritto"
   },
   "riuso_open_source": {
-   "presente": false,
-   "sforzo": "assente"
+   "presente": true,
+   "sforzo": "sommario"
   },
   "scelta": {
    "presente": true,
    "sforzo": "sommario"
   }
  },
- "fasi_mancanti": [
-  "riuso_open_source"
- ],
+ "fasi_mancanti": [],
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
@@ -224,29 +220,27 @@
   "allegato_mancante",
   "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è un provvedimento del CdA del CSI-Piemonte, con le motivazioni allegate, per servizi applicativi via AQ Consip. La scelta è il riuso della piattaforma bandi regionale. Il documento descrive le esigenze di Finpiemonte e riassume il confronto fra «make» su riuso e scenari «buy», con il lock-in e una stima delle personalizzazioni. Non documenta una ricerca su Developers Italia. La valutazione completa è nel Business Case (Allegato A.1), omesso. La valutazione è redatta dal CSI, che riceve l'affidamento.",
+ "sintesi": "Il documento è un provvedimento del CdA del CSI-Piemonte che autorizza un appalto specifico Consip per sviluppare la piattaforma bandi di Finpiemonte riusando il software della Regione Piemonte. Descrive esigenze e processi da coprire e riassume il confronto make/buy (lock-in, personalizzazioni da circa 600.000 €). La valutazione comparativa è nel Business Case (Allegato A.1), omesso. Il documento non mostra una ricerca su Developers Italia né un TCO comparato. La scelta del riuso è motivata con fatti del caso.",
  "miglioramenti": [
-  "Pubblicare il Business Case (Allegato A.1) o indicarne gli estremi completi e dove consultarlo (A3)",
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia svolta prima della scelta (C2)",
-  "Riportare per la piattaforma regionale la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità) e la copertura dei requisiti (C3)",
-  "Confrontare i costi complessivi di tutte le soluzioni con lo stesso perimetro e la fonte dei prezzi (F2)",
-  "Indicare titolarità del codice, licenza aperta e publiccode.yml per il software sviluppato (G3)"
+  "Pubblicare il Business Case (Allegato A.1) o riportarne il confronto fra le soluzioni nominate (A3)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia (C2)",
+  "Valutare la soluzione regionale su copertura dei requisiti e conformità dichiarata: interoperabilità, dati, sicurezza, accessibilità (C3)",
+  "Riportare un TCO con lo stesso perimetro per make e buy (F2)",
+  "Indicare titolarità del codice, licenza aperta e publiccode.yml nei documenti di gara (G3)"
  ],
  "_meta": {
   "sha256": "e35a83e617f3cd425d22a332c40e35c35a3c502db794e290d51f497aee34db72",
   "url": "https://trasparenza.csi.it/media/4446/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T17:02:10+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:16:29+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3438464
+  "costo_usd": 0.334469
  },
  "_calcolato": {
   "completezza": "valutazione_in_altro_atto",
-  "essenziali_mancanti": [
-   "C2"
-  ],
+  "essenziali_mancanti": [],
   "indice_qualita": 0.38,
   "fasi": {
    "esigenze": {
@@ -254,19 +248,27 @@
     "sforzo": "descritto"
    },
    "riuso_open_source": {
-    "presente": false,
-    "sforzo": "assente"
+    "presente": true,
+    "sforzo": "sommario"
    },
    "scelta": {
     "presente": true,
     "sforzo": "sommario"
    }
   },
-  "fasi_mancanti": [
-   "riuso_open_source"
-  ],
+  "fasi_mancanti": [],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.0,
+    "scelta": 1.2
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 13,
+   "somma_qualita": 15
+  }
  },
  "_controlli": []
 }

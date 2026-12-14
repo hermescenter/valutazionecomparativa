@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0288470/24 del 16/10/2024",
-   "nota": "Il documento indica amministrazione, ufficio, protocollo, data, oggetto e il ruolo di chi firma (Direttore Generale) e del RUP. Non indica il CIG."
+   "nota": "Indica l'amministrazione, l'oggetto, il protocollo, la data, il firmatario (Direttore Generale) e il RUP. Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,39 +20,39 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento contiene solo la formula «VERIFICATO ai sensi dell'articolo 68 [...]», che riprende il testo della norma senza confrontare soluzioni né riportare fatti del caso."
+   "nota": "Il documento contiene solo la formula che richiama l'art. 68 («risulta l'impossibilità di accedere a soluzioni già disponibili»). Non nomina alternative e non riporta fatti del caso."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il presente provvedimento verrà pubblicato sul sito internet del Ministero del Turismo, nella sezione “Amministrazione Trasparente”",
-   "nota": "La pubblicazione in Amministrazione trasparente è prevista nel dispositivo (requisito del progetto)."
+   "citazione": "Il presente provvedimento verrà pubblicato sul sito internet del Ministero del Turismo,",
+   "nota": "Prevede la pubblicazione in Amministrazione Trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "è stato individuato un elenco di prodotti Adobe pienamente corrispondenti ai fabbisogni dell’Hub del Turismo Digitale",
-   "nota": "Il fabbisogno è richiamato in modo generico tramite un'analisi tecnica non riportata. Non sono indicati requisiti indispensabili, vincoli o norme tecniche."
+   "citazione": "anche al rinnovo del servizio di supporto all’utilizzo dei prodotti Adobe, in particolare",
+   "nota": "Il fabbisogno è indicato come rinnovo del supporto ai prodotti Adobe per l'Hub del Turismo Digitale. Il documento non indica requisiti indispensabili, vincoli o norme tecniche."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le esigenze sono espresse come elenco di prodotti Adobe e come servizio «Ultimate Support 11», senza descrizione delle funzioni (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "TDH è stato individuato un elenco di prodotti Adobe pienamente corrispondenti ai",
+   "nota": "L'esigenza è espressa con il marchio Adobe, motivata in modo generico da un'«analisi tecnica» non allegata e dalla continuità della fornitura. Il documento non spiega perché non si cambia prodotto."
   },
   {
    "id": "B5",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Il documento parla di rinnovo ma non invoca esplicitamente la continuità o le abitudini degli utenti come motivazione."
+   "nota": "Il rinnovo della fornitura in scadenza è il motivo dell'acquisto; il costo di un cambio di prodotto non è stimato (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca nel catalogo Developers Italia di soluzioni a riuso."
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia; c'è solo la formula di rito."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso o open source."
+   "nota": "Non è nominato alcun candidato a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le categorie riuso e software libero sono escluse solo con la parafrasi dell'art. 68 c. 1-ter, senza soluzioni nominate né requisiti non coperti (requisito del progetto)."
+   "nota": "Riuso e open source sono esclusi con la sola formula di rito, senza motivazione specifica (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo del supporto a prodotti già in uso): il requisito non si applica."
+   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Nessun candidato open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La motivazione dell'impossibilità è una parafrasi del c. 1-ter («risulta l'impossibilità di accedere a soluzioni già disponibili [...]»), senza fatti del caso."
+   "nota": "La motivazione dell'impossibilità è una parafrasi dell'art. 68 c. 1-ter, senza requisiti o candidati."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta la soluzione proprietaria con lo sviluppo ex novo né spiega perché non sia proporzionato."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo e non spiega perché non sia proporzionato."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati in formato aperto."
+   "nota": "Nessuno dei 5 requisiti di ammissione (interoperabilità, dati, sicurezza, accessibilità, export) è indicato."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è confronto fra soluzioni secondo i criteri del c. 1-bis; la «valutazione comparativa di tipo tecnico ed economico» è solo dichiarata."
+   "nota": "Le soluzioni non sono confrontate con i criteri dell'art. 68 c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il costo di tale prodotto, come presente nel listino della citata Convenzione Consip",
-   "nota": "È indicato solo il prezzo di listino della soluzione scelta per 12 mesi, senza ciclo di vita né confronto con altre soluzioni."
+   "citazione": "VERIFICATO che il costo di tale prodotto, come presente nel listino della citata Convenzione",
+   "nota": "È indicato solo il prezzo di listino della soluzione scelta per 12 mesi, senza ciclo di vita né confronto."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica costi di uscita o di migrazione."
+   "nota": "Il costo di uscita non è indicato."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non dice che si tratta di un servizio cloud."
+   "nota": "Il documento non indica un servizio cloud."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato: il requisito non si applica."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -188,12 +188,11 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata di 12 mesi ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "È indicata la durata di 12 mesi ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
   "A3",
-  "B4",
   "C2",
   "C4",
   "D1",
@@ -201,7 +200,7 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.13,
+ "indice_qualita": 0.15,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -227,34 +226,37 @@
   "I2",
   "I3",
   "I4",
+  "I5",
   "I6"
  ],
- "confidenza": "alta",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è una determina di adesione alla Convenzione Consip Licenze software multibrand 6, Lotto 7, per il rinnovo del supporto ai prodotti Adobe (Ultimate Support 11). Le esigenze sono richiamate come elenco di prodotti Adobe. Non indica ricerche di soluzioni a riuso od open source. Per la scelta riporta una formula che riprende l'art. 68. Non contiene confronto fra soluzioni, requisiti di ammissione né costo di uscita. Il merito è basso per requisiti sia di legge sia del progetto.",
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
+ ],
+ "sintesi": "Il documento è una determina di adesione alla Convenzione Consip Licenze software multibrand 6, Lotto 7, per il rinnovo del supporto Adobe (Ultimate Support) per l'Hub del Turismo Digitale, per 532.068,02 € IVA esclusa. Le esigenze sono indicate attraverso il marchio Adobe e un'analisi tecnica non allegata. Per riuso e open source c'è solo la formula dell'art. 68. Mancano la ricerca nei cataloghi, il confronto, i requisiti di ammissione e il costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia di soluzioni a riuso e open source (C2, D1)",
-  "Sostituire la formula dell'art. 68 con la motivazione dell'impossibilità legata a requisiti indispensabili e a candidati nominati (E1, A3, C4)",
-  "Descrivere le esigenze dell'Hub del Turismo Digitale in termini di funzioni, non di prodotti Adobe (B1, B4)",
-  "Verificare e riportare i 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
-  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita, per la soluzione scelta e per le alternative (F2, F3)"
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Motivare l'impossibilità con i requisiti indispensabili non coperti dalle soluzioni nominate (E1, C4, A3)",
+  "Descrivere le esigenze in termini funzionali e spiegare perché non si cambia prodotto, allegando l'analisi tecnica richiamata (B1, B4)",
+  "Verificare e riportare i 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e il costo di un cambio di prodotto nel TCO (F3, F2, B5)"
  ],
  "_meta": {
   "sha256": "a187d05db40a44bffe00818a3f6836c0dcb8a0677af877fdfee9fd48103aaa59",
   "url": "https://ministeroturismo.gov.it/wp-content/uploads/2024/12/2.Determina_Licenzesoftwaremultibrand6-Lotto-7_signed.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:04:10+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:36:35+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.20923039999999998
+  "costo_usd": 0.20064900000000002
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
    "A3",
-   "B4",
    "C2",
    "C4",
    "D1",
@@ -262,7 +264,7 @@
    "E3",
    "F3"
   ],
-  "indice_qualita": 0.13,
+  "indice_qualita": 0.15,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -285,15 +287,15 @@
   "merito": "basso",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 0.5,
+    "esigenze": 0.67,
     "riuso_open_source": 0.0,
     "scelta": 0.14
    },
    "passi_merito": [
-    "indice 0.13 → basso"
+    "indice 0.15 → basso"
    ],
-   "requisiti_applicabili": 15,
-   "somma_qualita": 6
+   "requisiti_applicabili": 16,
+   "somma_qualita": 7
   }
  },
  "_controlli": []

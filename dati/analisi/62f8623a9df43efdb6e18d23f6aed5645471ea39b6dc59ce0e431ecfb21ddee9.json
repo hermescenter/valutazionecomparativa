@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "open_source",
  "percorso": "semplificato",
@@ -10,41 +10,41 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
+   "qualita": 2,
    "citazione": "N. 2277 del 01/07/2022",
-   "nota": "Il documento indica l'ente, il servizio, l'oggetto con il CIG Z3637019AF, la data, il dirigente che firma e il RUP con il suo ruolo."
+   "nota": "Indica ente, servizio, oggetto, CIG, data, dirigente firmatario e RUP (ruolo). Non indica chi ha redatto la valutazione comparativa (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si è proceduto ad una valutazione comparativa delle soluzioni proposte dal mercato, riconfermando, allo stato attuale, la soluzione “Zimbra Open Source”",
-   "nota": "Il documento dichiara di aver svolto la valutazione e riporta fatti del caso (uso di Zimbra dal 2013, 510 licenze, vantaggi del SaaS), ma non nomina né confronta alternative."
+   "citazione": "comparativa delle soluzioni proposte dal mercato, riconfermando, allo stato attuale, la soluzione",
+   "nota": "La valutazione comparativa è dichiarata ma non riportata; ci sono elementi del caso (uso di Zimbra dal 2013, 510 licenze, vantaggi del SaaS) ma nessuna alternativa nominata o confrontata."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "tutti gli atti relativi alla procedura in oggetto saranno pubblicati nella sezione “Amministrazione trasparente”",
-   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
+   "citazione": "oggetto saranno pubblicati nella sezione “Amministrazione trasparente”.",
+   "nota": "Prevede la pubblicazione degli atti della procedura in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "si rende necessario oggi, prevedere anche modalità di comunicazione sincrona attraverso chat, teams per riunioni on line e videoconferenze",
-   "nota": "Sono indicati il fabbisogno (posta, chat, videoconferenze, condivisione documenti), le 510 licenze, la base d'asta e la scadenza del 31 luglio 2022. Non distingue i requisiti indispensabili da quelli non indispensabili; il dettaglio è rinviato alla relazione tecnica, che non è allegata al testo."
+   "citazione": "si rende necessario oggi, prevedere anche modalità di comunicazione sincrona attraverso chat,",
+   "nota": "Descrive fabbisogno (posta, chat, videoconferenze, condivisione documenti), 510 utenze, durata triennale e base d'asta. Non distingue requisiti indispensabili e non; il dettaglio è rinviato alla relazione tecnica, non allegata al testo."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "fornitori di servizi di posta elettronica Zimbra in Cloud con Software as a Service (SaaS) qualificati sul Marketplace di AGID",
-   "nota": "Il prodotto Zimbra-Zextras compare già nell'oggetto e nei requisiti di gara. Le esigenze funzionali sono descritte in modo generico e non spiegano perché solo quel prodotto le soddisfi (requisito del progetto)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Oggetto e requisiti di partecipazione sono definiti attorno al prodotto Zimbra-Zextras Suite in una RDO aperta a più operatori, senza la clausola «o equivalente» e senza motivare perché l'oggetto non si possa descrivere per funzioni. Per un atto del 2022 la fonte è il d.lgs. 50/2016, art. 68 c. 6 [da verificare]."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La scelta conferma la piattaforma in uso dal 2013, ma il documento non stima i costi di migrazione o di formazione per le alternative (requisito del progetto)."
+   "nota": "Il documento richiama l'uso di Zimbra dal 2013 e la riconferma della soluzione, senza stimare costi di migrazione o formazione per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -65,10 +65,10 @@
   {
    "id": "C3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "garantire privacy e sicurezza, in aderenza alla normativa vigente",
-   "nota": "Per la soluzione scelta si dichiarano in modo generico sicurezza e protezione dei dati. Mancano interoperabilità, accessibilità e i parametri di qualità (manutentore, PA che la usano, vitalità)."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Per il candidato open source scelto non sono riportati i parametri delle LG (manutentore, dipendenze, PA che lo usano, vitalità) né la conformità dichiarata su interoperabilità, accessibilità e sicurezza del software."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta né candidati né categorie."
+   "nota": "Il documento non scarta esplicitamente candidati o categorie a riuso o open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni open source su Developers Italia, anche se la scelta è open source."
+   "nota": "Il riuso non è scelto e il documento non indica una ricerca open source su Developers Italia; la scelta di Zimbra non è accompagnata da una ricerca documentata."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si applica al percorso semplificato (base d'asta di 39.556,80 € IVA esclusa)."
+   "nota": "Percorso semplificato (base d'asta 39.556,80 € IVA esclusa)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento qualifica Zimbra come open source, ma non indica la licenza né verifica la sua compatibilità con l'uso previsto."
+   "nota": "Il documento definisce Zimbra «open source» ma non indica la licenza né la verifica della sua compatibilità con l'uso previsto, anche per la componente Zextras Suite."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne per scartare l'open source."
+   "nota": "Le competenze interne non sono invocate per scartare l'open source."
   },
   {
    "id": "E1",
@@ -139,16 +139,16 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "consente di ottimizzare le attività di backup, Disastater Recovery e Business Continuity, scongiurando perdite di dati",
-   "nota": "Sicurezza, continuità e protezione dei dati sono richiamate solo per la modalità SaaS. Non c'è un confronto fra soluzioni sui criteri del c. 1-bis."
+   "citazione": "garantire privacy e sicurezza",
+   "nota": "Cita sicurezza, protezione dei dati, backup e continuità del servizio SaaS in modo generico, senza confrontare soluzioni sui criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’importo massimo triennale dei servizi oggetto dell’appalto, individuato come base d’asta, sia pari ad € 39.556,80 esclusa IVA",
-   "nota": "Il documento riporta il costo triennale della sola soluzione scelta, ripartito per annualità, senza voci del ciclo di vita e senza confronto."
+   "citazione": "d’asta, sia pari ad € 39.556,80 esclusa IVA",
+   "nota": "Riporta solo la base d'asta triennale della soluzione scelta, senza voci di costo, ciclo di vita né confronto con altre soluzioni o con l'installazione propria."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita. Non è essenziale, perché la scelta è open source."
+   "nota": "Il documento non stima il costo di uscita (non essenziale per una scelta open source)."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2022, prima dell'1/8/2024."
+   "nota": "Documento del 2022, anteriore al Regolamento ACN 21007/2024."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si applica al percorso semplificato."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non prevede di sviluppare o modificare software."
+   "nota": "Non si sviluppa né si modifica software."
   },
   {
    "id": "G5",
@@ -188,18 +188,19 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento fissa la durata triennale, ma non dice quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata triennale con proroga tecnica, ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
+  "B4",
   "C2",
   "D1"
  ],
- "indice_qualita": 0.29,
+ "indice_qualita": 0.24,
  "fasi": {
   "esigenze": {
-   "presente": true,
-   "sforzo": "sommario"
+   "presente": false,
+   "sforzo": "assente"
   },
   "riuso_open_source": {
    "presente": false,
@@ -211,6 +212,7 @@
   }
  },
  "fasi_mancanti": [
+  "esigenze",
   "riuso_open_source"
  ],
  "conformita_formale": "non_conforme",
@@ -225,37 +227,39 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
+  "tipo_documento_incerto",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina a contrarre del 2022 per il servizio SaaS di posta basato su Zimbra-Zextras, open source e già in uso dal 2013. Descrive il fabbisogno, le 510 licenze, l'importo e la scadenza. Dichiara di aver svolto una valutazione comparativa, ma non mostra ricerche su Developers Italia, non nomina alternative e non dà il costo di uscita. La relazione istruttoria e la relazione tecnica sono citate ma non allegate al testo.",
+ "sintesi": "Determina a contrattare del 2022 per il servizio SaaS di posta basato su Zimbra-Zextras Suite, soluzione open source già in uso dal 2013. Le esigenze sono descritte, ma l'oggetto della RDO aperta è definito sul prodotto, senza «o equivalente». Non c'è traccia di ricerca su Developers Italia per riuso od open source né verifica della licenza. La valutazione comparativa è dichiarata e non riportata; i costi riguardano solo la base d'asta. Il merito sale a medio per la scelta open source.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Documentare la ricerca open source su Developers Italia con i risultati e i link (D1)",
-  "Nominare le alternative esaminate e confrontarle con la soluzione confermata (A3)",
-  "Descrivere le esigenze in termini funzionali, senza indicare il prodotto nell'oggetto di gara, o spiegare perché solo Zimbra-Zextras le soddisfa (B4)",
-  "Indicare la licenza della soluzione e stimare il costo di uscita nel costo complessivo (D4, F3)"
+  "Descrivere le esigenze per funzioni e, se si indica Zimbra-Zextras, motivarlo e aggiungere «o equivalente» (B4)",
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca open source su Developers Italia e verificare la licenza di Zimbra e di Zextras Suite (D1, D4)",
+  "Riportare nel documento la valutazione comparativa dichiarata, con le alternative esaminate (A3)",
+  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita, per le soluzioni confrontate (F2, F3)"
  ],
  "_meta": {
   "sha256": "62f8623a9df43efdb6e18d23f6aed5645471ea39b6dc59ce0e431ecfb21ddee9",
   "url": "https://civitavecchia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&p_p_col_id=column-1&p_p_col_count=1&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4445309&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:37:38+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:07:52+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2287864
+  "costo_usd": 0.221325
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
+   "B4",
    "C2",
    "D1"
   ],
-  "indice_qualita": 0.29,
+  "indice_qualita": 0.21,
   "fasi": {
    "esigenze": {
-    "presente": true,
-    "sforzo": "sommario"
+    "presente": false,
+    "sforzo": "assente"
    },
    "riuso_open_source": {
     "presente": false,
@@ -267,23 +271,26 @@
    }
   },
   "fasi_mancanti": [
+   "esigenze",
    "riuso_open_source"
   ],
   "conformita_formale": "non_conforme",
   "merito": "medio",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 1.0,
-    "riuso_open_source": 0.25,
+    "esigenze": 0.67,
+    "riuso_open_source": 0.0,
     "scelta": 0.75
    },
    "passi_merito": [
-    "indice 0.29 → basso",
+    "indice 0.21 → basso",
     "scelta open source: +1 → medio"
    ],
    "requisiti_applicabili": 14,
-   "somma_qualita": 12
+   "somma_qualita": 9
   }
  },
- "_controlli": []
+ "_controlli": [
+  "indice_qualita: il modello dice 0.24, le regole danno 0.21"
+ ]
 }

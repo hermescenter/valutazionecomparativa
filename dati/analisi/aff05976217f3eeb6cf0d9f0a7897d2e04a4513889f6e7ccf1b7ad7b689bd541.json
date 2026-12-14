@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -11,16 +11,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "N. SETTORIALE 156 del 10/10/2025",
-   "nota": "Il documento indica ente, settore, numero, data, oggetto, CIG e CUP, e il ruolo di chi lo adotta (Responsabile del Settore). Non indica chi ha redatto un'eventuale valutazione comparativa."
+   "citazione": "Preso atto che al presente ordine di acquisto è stato assegnato il Codice CIG: B898FE76A0",
+   "nota": "Il documento indica ente, oggetto, CIG, CUP, data, il responsabile di settore e il RUP. Nella parte sull'art. 192 TUEL la finalità indicata riguarda un servizio di refezione scolastica e non questo affidamento (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "EFFETTIVA ASSENZA DI ALTERNATIVE: L’affidamento ad un operatore diverso comporterebbe",
-   "nota": "La motivazione riguarda la deroga al principio di rotazione. Cita costi di migrazione e formazione, ma non nomina né confronta soluzioni alternative."
+   "citazione": "L’affidamento ad un operatore diverso comporterebbe l’acquisto di un nuovo software gestionale, con un notevole incremento dei costi dovuto all’investimento di spesa per l’acquisizione, alle spese di migrazione delle banche dati attuali, ai costi per la formazione del personale",
+   "nota": "Il documento spiega con elementi del caso perché non cambia fornitore, ma non nomina né confronta soluzioni alternative. La motivazione serve a derogare alla rotazione, non alla valutazione dell'art. 68."
   },
   {
    "id": "A5",
@@ -28,31 +28,31 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "va pubblicata sul sito istituzionale dell'Ente, sez. Amministrazione trasparente",
-   "nota": "La pubblicazione in Amministrazione trasparente è prevista per la determina (requisito del progetto)."
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "tale integrazione deve avvenire tramite l’utilizzo dell’API specifica ANNCSU – Aggiornamento coordinate",
-   "nota": "Il documento descrive il fabbisogno (conferimento dei civici georeferenziati tramite API PDND), il budget forfettario e la scadenza del 31 marzo 2026. Non distingue requisiti indispensabili da quelli desiderabili."
+   "citazione": "tale integrazione deve avvenire tramite l’utilizzo dell’API specifica ANNCSU – Aggiornamento coordinate pubblicata sul catalogo PDND, sviluppando il software client necessario e integrandolo nel Gestionale territoriale del Comune",
+   "nota": "Il documento indica il fabbisogno, la scadenza del 31 marzo 2026 e l'importo finanziato. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "(piattaforma Simel2 Evo). Tale integrazione è strettamente legata al sistema gestionale esistente e proprietario,",
-   "nota": "L'esigenza è formulata come integrazione nel prodotto già in uso, con una motivazione funzionale generica (requisito del progetto)."
+   "citazione": "Tale integrazione è strettamente legata al sistema gestionale esistente e proprietario, fornito e mantenuto in via esclusiva dalla Maggioli S.p.A.",
+   "nota": "L'esigenza è legata al prodotto in uso, con una motivazione basata sulla continuità e sui costi di un eventuale cambio, che non sono quantificati."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "alle spese di migrazione delle banche dati attuali, ai costi per la formazione del",
-   "nota": "Il documento invoca la continuità e cita costi di migrazione e formazione senza stimarli (requisito del progetto)."
+   "citazione": "Tali costi e rischi rendono le alternative non convenienti e giustificano l’affidamento all’operatore uscente",
+   "nota": "Il documento invoca la continuità. Elenca i costi di migrazione e di formazione senza stimarli per nessuna soluzione (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso nel catalogo Developers Italia. La qualifica di Simel2 EVO come «software a riuso» non ha una fonte."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Il documento non esamina nessun candidato a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta soluzioni o categorie di riuso od open source: le alternative scartate sono generiche (altro operatore, nuovo gestionale)."
+   "nota": "Il documento non scarta candidati o categorie riuso od open source: scarta in modo generico il cambio di operatore."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
+   "nota": "Il documento non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato: importo inferiore a 40.000 euro."
+   "nota": "Percorso semplificato (importo inferiore a 40.000 €)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non c'è un candidato open source."
+   "nota": "Non ci sono candidati open source."
   },
   {
    "id": "D6",
@@ -115,8 +115,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Tali costi e rischi rendono le alternative non convenienti e giustificano l’affidamento all’operatore uscente;",
-   "nota": "La motivazione si fonda sulla continuità con il fornitore uscente, senza riferimento a soluzioni a riuso od open source né a requisiti indispensabili non coperti."
+   "citazione": "si ritiene che l’affidamento diretto a Maggioli S.p.A. sia l’unica opzione tecnicamente e economicamente valida per garantire la piena attuazione del progetto PNRR nei tempi previsti",
+   "nota": "La motivazione si basa sulla continuità e sui tempi del PNRR. Non riguarda soluzioni a riuso od open source né requisiti indispensabili che queste non coprirebbero."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo né spiega perché questo non sia proporzionato."
+   "nota": "Il documento non confronta l'integrazione nel prodotto in uso con lo sviluppo di un client autonomo."
   },
   {
    "id": "E3",
@@ -132,31 +132,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati in formato aperto della soluzione."
+   "nota": "Il documento non indica i cinque requisiti di ammissione, fra cui l'esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’acquisto di un nuovo software gestionale, con un notevole incremento dei costi",
-   "nota": "L'unico criterio richiamato è il costo, in forma qualitativa; mancano formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio."
+   "citazione": "rappresenterebbe un possibile rischio di interruzione del servizio durante il passaggio tra i sistemi",
+   "nota": "Il documento cita costi e continuità del servizio. Non considera formati aperti, interoperabilità, sicurezza e protezione dei dati come criteri di confronto."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "indicato per un importo di € 10.000,00 oltre IVA",
-   "nota": "Il documento indica solo il prezzo della soluzione scelta, con importi non coerenti fra premessa (15.566,02 euro) e dispositivo (10.000 euro); manca un costo sul ciclo di vita."
+   "citazione": "quantifica l’importo necessario per l’integrazione delle banche dati dell’Ente con l’ANNCSU mediante API PDND in € 15.566,02 (oltre IVA al 22%)",
+   "nota": "Il documento riporta il costo solo per la soluzione scelta, con importi diversi in punti diversi (15.566,02 €, 10.000 € su una base di 15.000,02 €, 18.990,54 € IVA inclusa)."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "alle spese di migrazione delle banche dati attuali, ai costi per la formazione del",
-   "nota": "Il costo di uscita dal sistema attuale è citato come ostacolo, senza stima."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non stima il costo di uscita dalla soluzione proprietaria."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento definisce Simel2 EVO una piattaforma cloud ma non indica la classe dei dati né la qualifica ACN (requisito del progetto)."
+   "nota": "Simel2 EVO è definita «piattaforma cloud», ma il documento non indica la classe dei dati né la qualifica ACN (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si sviluppa un software client: il documento non indica titolarità del codice, licenza aperta, publiccode.yml o allegati delle LG (requisito del progetto)."
+   "nota": "L'affidamento comprende lo sviluppo del client. Il documento non indica la titolarità del codice né il rilascio con licenza aperta (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -194,9 +194,10 @@
  "essenziali_mancanti": [
   "C2",
   "D1",
-  "E3"
+  "E3",
+  "F3"
  ],
- "indice_qualita": 0.25,
+ "indice_qualita": 0.24,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -217,7 +218,6 @@
  "conformita_formale": "non_conforme",
  "merito": "basso",
  "segnali": [
-  "I1",
   "I2",
   "I4",
   "I5",
@@ -226,35 +226,36 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "affermazioni_da_verificare",
-  "tipo_documento_incerto"
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina di affidamento diretto a Maggioli per integrare le API ANNCSU nel gestionale Simel2 EVO già in uso. Descrive fabbisogno, budget e scadenza PNRR. Non documenta ricerche di soluzioni a riuso od open source. Motiva la scelta con la continuità e con i costi di migrazione, senza stimarli. Non tratta i requisiti di ammissione, lo sviluppo ex novo, il TCO e la qualifica cloud. Definisce Simel2 sia «a riuso» sia «proprietario».",
+ "sintesi": "Determina di affidamento diretto a Maggioli dell'integrazione delle API ANNCSU (PNRR 1.3.1) nel gestionale Simel2 EVO, che il documento definisce sia «a riuso» sia «proprietario». Le esigenze sono descritte, legate al prodotto in uso. Il documento non indica ricerche di soluzioni a riuso od open source. La scelta si motiva con la continuità e con i costi di migrazione, che non sono stimati. Mancano i requisiti di ammissione, il costo di uscita e il confronto fra le soluzioni.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Documentare la ricerca di soluzioni open source su Developers Italia, con link ai risultati (D1)",
-  "Motivare l'impossibilità di riuso od open source con requisiti indispensabili e candidati nominati, stimando i costi di migrazione (E1, F3)",
-  "Indicare per la soluzione i cinque requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)",
-  "Prevedere titolarità del codice client sviluppato e suo rilascio con licenza aperta e publiccode.yml (G3)"
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia, per esempio client ANNCSU/PDND riusabili (C2, D1)",
+  "Dichiarare per Simel2 EVO interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e i costi di migrazione e formazione richiamati nella motivazione (F3, B5)",
+  "Confrontare l'integrazione nel gestionale con lo sviluppo di un client autonomo e indicare la titolarità e la licenza del codice sviluppato (E2, G3)",
+  "Chiarire se Simel2 EVO è software a riuso o proprietario e riportare un solo importo coerente (F2)"
  ],
  "_meta": {
   "sha256": "aff05976217f3eeb6cf0d9f0a7897d2e04a4513889f6e7ccf1b7ad7b689bd541",
   "url": "https://belpasso.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24454032&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:06:48+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:39:46+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.22864639999999997
+  "costo_usd": 0.4080164
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
    "C2",
    "D1",
-   "E3"
+   "E3",
+   "F3"
   ],
-  "indice_qualita": 0.25,
+  "indice_qualita": 0.24,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -278,13 +279,13 @@
    "medie_fasi": {
     "esigenze": 1.33,
     "riuso_open_source": 0.0,
-    "scelta": 0.62
+    "scelta": 0.5
    },
    "passi_merito": [
-    "indice 0.25 → basso"
+    "indice 0.24 → basso"
    ],
    "requisiti_applicabili": 17,
-   "somma_qualita": 13
+   "somma_qualita": 12
   }
  },
  "_controlli": []

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -10,9 +10,9 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Affidamento tramite richiesta di offerta sul MEPA e impegno di spesa – CIG ZAF356DAB1",
-   "nota": "Il documento indica l'ente, l'oggetto, il CIG, il numero e la data (193 del 22/03/2022) e il ruolo del firmatario (Responsabile del Settore). Non indica chi ha redatto la valutazione in quanto tale. Requisito del progetto."
+   "qualita": 3,
+   "citazione": "Numero Generale 193 del 22/03/2022",
+   "nota": "Il documento indica ente, oggetto, CIG ZAF356DAB1, data e i ruoli di chi istruisce e firma (Istruttore Amministrativo, Responsabile del Settore)."
   },
   {
    "id": "A3",
@@ -20,39 +20,39 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "tenuto conto delle necessità di disporre di licenze Microsoft non reperibili con modalità differente dall’acquisizione di licenza d’uso del software e considerato che l’utilizzo di applicativi alternativi comporterebbe la necessaria re-impostazione degli applicativi gestionali dell’Ente",
-   "nota": "Il documento riporta un motivo legato al caso (reimpostazione dei gestionali, formazione) ma non nomina né confronta soluzioni alternative."
+   "nota": "C'è una motivazione legata al caso (continuità con gli applicativi e formazione), ma nessuna alternativa è nominata né confrontata."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "il presente provvedimento è soggetto a pubblicazione ai sensi del D. Lgs. n. 33/2013",
-   "nota": "La determina, che contiene la motivazione, prevede la pubblicazione in Amministrazione trasparente. Requisito del progetto."
+   "citazione": "il presente provvedimento è soggetto a pubblicazione ai sensi del D. Lgs. n. 33/2013 (Amministrazione Trasparente)",
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "in grado di gestire, in modalità unificata e condivisa, la produttività personale, un sistema di posta elettronica, la gestione delle videoconferenze e un file server",
-   "nota": "Il documento descrive il fabbisogno funzionale (produttività, posta, videoconferenze, file server, lavoro agile, GDPR) e la quantità (90 account). Non distingue i requisiti indispensabili dagli altri e non indica vincoli di budget o di tempo."
+   "citazione": "richiede l’acquisizione di una piattaforma basata su cloud in grado di gestire, in modalità unificata e condivisa, la produttività personale, un sistema di posta elettronica, la gestione delle videoconferenze e un file server strutturato secondo il nuovo organigramma funzionale",
+   "nota": "Il fabbisogno è descritto per funzioni, con 90 postazioni; mancano la distinzione fra requisiti indispensabili e non, e i vincoli di budget e di tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "uniformare tutte le licenze relative a Microsoft Office ha individuato il pacchetto Microsoft 365 Business Standard quale quello più idoneo",
-   "nota": "Le esigenze iniziali sono funzionali, ma l'obiettivo di uniformare le licenze Microsoft Office e la «necessità di disporre di licenze Microsoft» legano l'esigenza a un marchio. Requisito del progetto."
+   "citazione": "uniformare tutte le licenze relative a Microsoft Office ha individuato il pacchetto Microsoft 365 Business Standard quale quello più idoneo a rispondere alle esigenze dell’Ente",
+   "nota": "Il prodotto è indicato già nelle premesse, con una motivazione generica di uniformità con le licenze Microsoft Office; la RDO riguarda il prodotto a marchio senza «o equivalente»."
   },
   {
    "id": "B5",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento invoca la reimpostazione dei gestionali e la formazione del personale come motivo, senza stimarne il costo né confrontarlo con quello delle altre soluzioni. Requisito del progetto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "l’utilizzo di applicativi alternativi comporterebbe la necessaria re-impostazione degli applicativi gestionali dell’Ente e la formazione del personale addetto",
+   "nota": "La continuità e la formazione sono invocate senza stimarne il costo per le diverse soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia; il richiamo all'art. 68 elenca le modalità senza descrivere ricerche."
   },
   {
    "id": "C3",
@@ -68,15 +68,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Non è indicato alcun candidato a riuso o open source."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’utilizzo di applicativi alternativi comporterebbe la necessaria re-impostazione degli applicativi gestionali dell’Ente",
-   "nota": "Le alternative sono scartate come categoria, senza nominare soluzioni né il requisito indispensabile non coperto. Requisito del progetto."
+   "citazione": "considerato che l’utilizzo di applicativi alternativi comporterebbe la necessaria re-impostazione degli applicativi gestionali dell’Ente",
+   "nota": "Si scartano in blocco gli «applicativi alternativi» senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (importo 9.702 € IVA esclusa)."
+   "nota": "Percorso semplificato (importo 9.702 € oltre IVA)."
   },
   {
    "id": "D4",
@@ -100,23 +100,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Nessun candidato open source indicato."
   },
   {
    "id": "D6",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il documento invoca la formazione del personale senza considerare l'erogazione dell'open source come servizio o da un fornitore. Requisito del progetto."
+   "nota": "La mancanza di competenze interne per l'open source non è invocata; è citata solo la formazione del personale."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "necessità di disporre di licenze Microsoft non reperibili con modalità differente dall’acquisizione di licenza d’uso del software",
-   "nota": "La motivazione è generica (continuità con i gestionali, formazione) e non è legata a requisiti indispensabili né a candidati nominati."
+   "citazione": "tenuto conto delle necessità di disporre di licenze Microsoft non reperibili con modalità differente dall’acquisizione di licenza d’uso del software",
+   "nota": "La motivazione è generica (continuità con Microsoft, riconfigurazione, formazione) e non è legata a requisiti indispensabili né a candidati nominati."
   },
   {
    "id": "E2",
@@ -124,23 +124,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Lo sviluppo ex novo compare solo nell'elenco delle modalità dell'art. 68 c. 1; il documento non spiega perché non è proporzionato."
+   "nota": "Il confronto con lo sviluppo ex novo compare solo nell'elenco di rito delle modalità dell'art. 68."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "rispettando pienamente i requisiti del GDPR",
-   "nota": "Sono dichiarate protezione dei dati e sicurezza; non sono indicati interoperabilità, accessibilità ed esportazione gratuita dei dati in formato aperto."
+   "citazione": "il tutto in ambiente sicuro e conforme rispetto alla problematica sulla sicurezza del trattamento dei dati, così come previsto dal Regolamento Generale sulla Protezione dei Dati (GDPR)",
+   "nota": "Sono dichiarate sicurezza e protezione dei dati e la qualificazione AgID; mancano interoperabilità, accessibilità ed esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il tutto in ambiente sicuro e conforme rispetto alla problematica sulla sicurezza del trattamento dei dati",
-   "nota": "Sicurezza e protezione dei dati sono richiamate solo per la soluzione scelta; il confronto sul prezzo riguarda le offerte dei rivenditori dello stesso prodotto, non soluzioni diverse."
+   "citazione": "rispettando pienamente i requisiti del GDPR",
+   "nota": "Alcuni criteri (sicurezza, protezione dei dati) sono richiamati solo per la soluzione scelta; il confronto riguarda il prezzo fra fornitori dello stesso prodotto."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "per un costo totale di €.9.702,00 oltre IVA",
-   "nota": "È indicato solo il costo annuale delle licenze della soluzione scelta; non sono stimati migrazione della posta, sincronizzazione di Active Directory e ciclo di vita."
+   "nota": "È indicato solo il costo annuale delle licenze scelte; mancano ciclo di vita, costi di migrazione già previsti e confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita dalla soluzione scelta."
+   "nota": "Nessun costo di uscita indicato."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 22/03/2022, anteriore all'1/8/2024."
+   "nota": "Documento del 2022, anteriore al Regolamento ACN 21007/2024."
   },
   {
    "id": "G1",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le licenze sono annuali ma il documento non indica quando rifare la valutazione. Requisito del progetto."
+   "nota": "Il documento non indica quando rifare la valutazione, pur trattandosi di licenze annuali (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -196,7 +196,7 @@
   "D1",
   "F3"
  ],
- "indice_qualita": 0.25,
+ "indice_qualita": 0.31,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -219,7 +219,6 @@
  "segnali": [
   "I1",
   "I2",
-  "I3",
   "I4",
   "I5",
   "I9"
@@ -227,25 +226,26 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
+  "esito_vicino_alla_soglia",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è la determina con cui il Comune di Sinnai affida tramite RDO MEPA 90 licenze SaaS annuali di Microsoft 365 Business Standard (9.702 € IVA esclusa). Descrive le esigenze funzionali, ma le lega anche all'uniformità delle licenze Microsoft. Non indica ricerche di riuso né di open source. Scarta le alternative come categoria per la continuità con i gestionali e la formazione. Non contiene un confronto dei costi né il costo di uscita.",
+ "sintesi": "Il documento è una determina del 2022 che affida 90 licenze annuali Microsoft 365 Business Standard (9.702 € oltre IVA) tramite RDO MEPA. Descrive le esigenze per funzioni, ma indica il prodotto fin dalle premesse per uniformità con Microsoft Office. Non indica ricerche di soluzioni a riuso o open source. Motiva la scelta con la continuità e la formazione del personale, senza confronto fra soluzioni, costo complessivo né costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Indicare la ricerca di soluzioni open source su Developers Italia, con i candidati trovati (D1)",
-  "Motivare lo scarto di ciascuna soluzione nominata con il requisito indispensabile non coperto e il costo di adattamento (C4, E1)",
-  "Stimare il costo di uscita e i costi di migrazione e formazione per tutte le soluzioni (F3, B5)",
-  "Verificare e riportare i cinque requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)"
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Nominare le soluzioni alternative esaminate e per ciascuna il requisito indispensabile non coperto (C4, E1)",
+  "Descrivere le esigenze come funzioni senza indicare il marchio, o motivare l'eccezione e prevedere «o equivalente» (B4)",
+  "Stimare il costo complessivo su più anni per le soluzioni considerate, compresi migrazione, formazione e costo di uscita (F2, F3, B5)",
+  "Dichiarare interoperabilità, accessibilità ed esportazione gratuita dei dati in formato aperto della soluzione scelta (E3)"
  ],
  "_meta": {
   "sha256": "1687ef0e2bc5534cf3ee24117919397e3e55ae98bc860f127f2b527d074406c9",
   "url": "https://www.comune.sinnai.ca.it/download/e7aad98dd83448f78fb97a80c5541688/determinazione%20affidamento%20M365%20a%20DPS%20INFORMATICA.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:23:55+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:37:57+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.356792
+  "costo_usd": 0.3614478
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -254,7 +254,7 @@
    "D1",
    "F3"
   ],
-  "indice_qualita": 0.25,
+  "indice_qualita": 0.31,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -273,7 +273,19 @@
    "riuso_open_source"
   ],
   "conformita_formale": "non_conforme",
-  "merito": "basso"
+  "merito": "basso",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.33,
+    "riuso_open_source": 0.33,
+    "scelta": 0.71
+   },
+   "passi_merito": [
+    "indice 0.31 → basso"
+   ],
+   "requisiti_applicabili": 16,
+   "somma_qualita": 15
+  }
  },
  "_controlli": []
 }

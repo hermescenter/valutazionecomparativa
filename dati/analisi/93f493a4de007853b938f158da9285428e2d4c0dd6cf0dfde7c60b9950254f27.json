@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "riuso",
  "percorso": "semplificato",
@@ -10,9 +10,9 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
+   "qualita": 3,
    "citazione": "DETERMINAZIONE DIRIGENZIALE N. 630 DEL 15/03/2025",
-   "nota": "Il documento indica ente, settore, oggetto, CIG, CUP, data e il dirigente che firma. Non distingue chi ha redatto e chi ha approvato la valutazione."
+   "nota": "Il documento indica ente, settore, oggetto, CIG, CUP, data e ruolo del dirigente che firma ed è RUP. Requisito del progetto."
   },
   {
    "id": "A3",
@@ -20,15 +20,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "l’impresa P.A. A.B.S. srl ha accettato di adeguare l’applicativo VBG alle condizioni tecniche ed economiche definite nel bando",
-   "nota": "Il documento motiva con fatti del caso la scelta di adeguare il software a riuso già in uso, senza confrontare alternative."
+   "nota": "La motivazione è legata al caso: adeguamento del back-office a riuso già in uso, previsto dalla misura PNRR. Non c'è un confronto fra soluzioni."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il presente atto sarà pubblicato su Amministrazione Trasparente",
-   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
+   "citazione": "Il presente atto sarà pubblicato su Amministrazione Trasparente ai sensi degli artt. 23 e 37, DLGS 33/2013",
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente. Requisito del progetto."
   },
   {
    "id": "B1",
@@ -36,39 +36,39 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "il motivo dell’affidamento è l’adeguamento tecnologico delle procedure SUAP per creare un catalogo unico nazionale ed integrare le stesse con il sistema degli sportelli unici attraverso la Piattaforma Digitale Nazionale Dati (PDND)",
-   "nota": "Il fabbisogno e il budget del finanziamento sono indicati; i requisiti indispensabili e non indispensabili non sono distinti nel testo e sono rinviati al bando."
+   "nota": "Il documento descrive il fabbisogno, il riferimento alla misura PNRR e l'importo riconoscibile. Non elenca i requisiti indispensabili, che rinvia al bando e al capitolato."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "l’oggetto del contratto è l’implementazione dell’adeguamento dei servizi di back-office in conformità alla misura PNRR M1C1",
-   "nota": "L'esigenza è descritta in termini funzionali (adeguamento del back-office alla misura); il prodotto compare come software già in uso (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "per quanto riguarda il servizio di back-office in uso presso l’ufficio SUAP",
+   "nota": "L'oggetto è l'adeguamento del prodotto VBG in uso; la motivazione è la candidatura PNRR presentata per il back-office in uso. Non si spiega perché non si valuta un cambio."
   },
   {
    "id": "B5",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "La continuità con il fornitore è invocata per la deroga alla rotazione, non per scegliere il software rispetto ad alternative."
+   "nota": "La continuità con il software e con il fornitore in uso è alla base dell'affidamento, senza stima dei costi di un eventuale cambio. Requisito del progetto."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’Ente utilizza il software VBG di Regione Umbria a riuso, presente nel relativo catalogo di Developers Italia",
-   "nota": "Il documento dichiara che il software in uso è nel catalogo Developers Italia, senza data, link o ricerca di altre soluzioni a riuso."
+   "citazione": "presente nel relativo catalogo di Developers Italia",
+   "nota": "Il documento dice che il software in uso è nel catalogo Developers Italia, senza data, link o descrizione di una ricerca."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "integrato con l’applicativo di front-office",
-   "nota": "Del candidato VBG il documento indica solo l'integrazione con il front-office; mancano gli altri parametri delle LG (manutentore, PA che lo usano, vitalità, conformità)."
+   "citazione": "l’aggiornamento e manutenzione del software sono affidati all’impresa P.A. A.B.S. srl di Milano",
+   "nota": "Per VBG il documento indica il manutentore e l'integrazione con il front-office regionale; mancano gli altri parametri delle LG (conformità, dipendenze, PA che lo usano, vitalità)."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuna soluzione a riuso od open source viene scartata."
+   "nota": "Nessun candidato o categoria a riuso od open source è scartato."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso."
+   "nota": "Si sceglie una soluzione a riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è il riuso e il percorso è semplificato."
+   "nota": "Riuso scelto e percorso semplificato."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source."
+   "nota": "Nessun candidato open source distinto dal riuso."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze non sono invocate; la scelta è il riuso."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni sui criteri dell'art. 68 c. 1-bis."
+   "nota": "Il documento non tratta i criteri dell'art. 68 c. 1-bis (formati, interoperabilità, sicurezza, protezione dei dati, livelli di servizio)."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il listino di riferimento è quello definito nel bando (Allegato 2 pag. 10)",
-   "nota": "Sono indicati importo dell'offerta e fonte del prezzo per il solo intervento affidato; non c'è un costo sul ciclo di vita."
+   "citazione": "ha presentato un offerta di € 22664,00 con un ribasso di € 462,67 rispetto alla base d’asta fissata di € 23.126,67",
+   "nota": "Il documento indica il costo dell'adeguamento e il listino del bando come riferimento; non c'è un costo sul ciclo di vita."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita indicato; non essenziale perché la scelta è il riuso."
+   "nota": "Il documento non indica un costo di uscita (non essenziale perché la scelta è il riuso)."
   },
   {
    "id": "F6",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si modifica il software a riuso VBG, ma il documento non indica titolarità delle modifiche, rilascio con licenza aperta o publiccode.yml (requisito del progetto)."
+   "nota": "Si modifica il software VBG, ma il documento non indica titolarità delle modifiche, rilascio con licenza aperta o publiccode.yml. Requisito del progetto."
   },
   {
    "id": "G5",
@@ -188,15 +188,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione. Requisito del progetto."
   }
  ],
  "essenziali_mancanti": [],
- "indice_qualita": 0.33,
+ "indice_qualita": 0.31,
  "fasi": {
   "esigenze": {
    "presente": true,
-   "sforzo": "descritto"
+   "sforzo": "sommario"
   },
   "riuso_open_source": {
    "presente": true,
@@ -222,32 +222,32 @@
   "esito_vicino_alla_soglia",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina di affidamento diretto, di 22.664 € (PNRR SUAP), per adeguare il software a riuso VBG di Regione Umbria già in uso. Descrive il fabbisogno e il budget. Dichiara che VBG è nel catalogo Developers Italia, senza link né ricerca documentata. La scelta è motivata con il software in uso e il manutentore attuale. Mancano il confronto sui criteri del c. 1-bis, il costo sul ciclo di vita, il costo di uscita e gli obblighi di rilascio delle modifiche (requisiti del progetto).",
+ "sintesi": "Il documento è una determina di affidamento diretto per adeguare alla misura PNRR 2.2.3 il back-office SUAP VBG, software a riuso già in uso (22.664 € IVA esclusa). Le esigenze sono descritte in rapporto alla misura e alla PDND. Per il riuso si dichiara che VBG è nel catalogo Developers Italia, senza documentare una ricerca. La scelta segue il software e il fornitore in uso. Mancano i criteri dell'art. 68 c. 1-bis, il costo sul ciclo di vita e gli obblighi sul codice modificato, in parte requisiti del progetto.",
  "miglioramenti": [
-  "Indicare data, link alla scheda di VBG su Developers Italia ed esito di una verifica di altre soluzioni a riuso (C2)",
-  "Indicare per VBG manutentore, PA che lo usano, vitalità e conformità dichiarata (C3)",
-  "Prevedere titolarità delle modifiche, rilascio con licenza aperta e aggiornamento del publiccode.yml (G3)",
-  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita (F2, F3)",
-  "Indicare quando rifare la valutazione (G5)"
+  "Indicare il link alla scheda di VBG su Developers Italia, la data della consultazione e l'eventuale verifica di altre soluzioni a riuso (C2)",
+  "Indicare per VBG i parametri delle LG: conformità dichiarata, PA che lo usano, vitalità, dipendenze (C3)",
+  "Specificare titolarità delle modifiche, rilascio con licenza aperta e aggiornamento del publiccode.yml (G3)",
+  "Riportare in poche righe interoperabilità, sicurezza, protezione dei dati e livelli di servizio previsti (F1)",
+  "Stimare il costo complessivo sul ciclo di vita, compreso un eventuale cambio di soluzione (F2, F3)"
  ],
  "_meta": {
   "sha256": "93f493a4de007853b938f158da9285428e2d4c0dd6cf0dfde7c60b9950254f27",
   "url": "https://www.comune.viareggio.lu.it/dam/jcr:f3df2cf5-f2a1-4737-80c4-26a5c696f6b7/det-2025-630.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:00:44+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:32:39+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2113584
+  "costo_usd": 0.22147700000000003
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [],
-  "indice_qualita": 0.33,
+  "indice_qualita": 0.31,
   "fasi": {
    "esigenze": {
     "presente": true,
-    "sforzo": "descritto"
+    "sforzo": "sommario"
    },
    "riuso_open_source": {
     "presente": true,
@@ -263,15 +263,15 @@
   "merito": "medio",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 2.0,
+    "esigenze": 1.0,
     "riuso_open_source": 1.0,
     "scelta": 0.5
    },
    "passi_merito": [
-    "indice 0.33 → basso",
+    "indice 0.31 → basso",
     "scelta riuso: +1 → medio"
    ],
-   "requisiti_applicabili": 12,
+   "requisiti_applicabili": 13,
    "somma_qualita": 12
   }
  },

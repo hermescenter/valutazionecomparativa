@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -10,17 +10,17 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
-   "citazione": "(RUP) di riferimento per la presente iniziativa (rif. CUI S01995120019202200044)",
-   "nota": "Il documento indica ente, oggetto, codice DB22_006_MEPA, CUI, date (20 e 27 gennaio 2022) e le funzioni che redigono e approvano."
+   "qualita": 2,
+   "citazione": "il Responsabile Unico del Procedimento (RUP) di riferimento per la presente iniziativa (rif. CUI S01995120019202200044)",
+   "nota": "Il documento indica l'ente, l'oggetto (DB22_006_MEPA), il CUI, le date e i ruoli del RUP e della Funzione Acquisti. Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l’unica alternativa di interesse rispetto alla soluzione attualmente in esercizio è rappresentata dal software Talend che si è dimostrata non conveniente da un punto di vista economico, né da un punto di vista delle funzionalità offerte",
-   "nota": "Il documento nomina alternative (GeoKettle, Talend) e riporta l'esito del confronto in poche righe; il dettaglio è rinviato al «Business Case FME - Versione 3» (Allegato A), omesso nella pubblicazione."
+   "citazione": "l’unica alternativa di interesse rispetto alla soluzione attualmente in esercizio è rappresentata dal software Talend che si è dimostrata non conveniente da un punto di vista economico, né da un punto di vista delle funzionalità offerte.",
+   "nota": "Il documento nomina alternative (GeoKettle, Talend) e la ricerca nei cataloghi. Il confronto è descritto in poche righe e il Business Case (Allegato A) è omesso."
   },
   {
    "id": "A5",
@@ -36,15 +36,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Queste attività, spesso ripetitive, sono automatizzate e controllate attraverso processi che rientrano sotto l’acronimo di ETL-GIS (Extract, Transform and Load - GIS).",
-   "nota": "Il fabbisogno (ETL su dati geografici, ambito Agricoltura, INSPIRE, L.R. 21/2017) e il budget sono descritti; non sono distinti i requisiti indispensabili da quelli non indispensabili."
+   "nota": "Il documento descrive il fabbisogno ETL-GIS, il contesto normativo (INSPIRE, L.R. 21/2017), l'importo e la durata. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
+   "presenza": "presente",
+   "qualita": 2,
    "citazione": "A fronte di un esame delle possibili alternative, il CSI-Piemonte scelse nel 2010, per implementare le elaborazioni sui dati geografici, il software FME",
-   "nota": "L'oggetto è la manutenzione delle licenze FME; l'esigenza funzionale (ETL geospaziale) è descritta in termini generali, senza requisiti misurabili (requisito del progetto)."
+   "nota": "Le esigenze sono descritte come funzioni (elaborazioni ETL su dati geografici). Il prodotto compare come esito della scelta e il mantenimento è motivato con la nuova indagine di mercato."
   },
   {
    "id": "B5",
@@ -52,15 +52,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità è citata per l'urgenza del servizio, non come motivo della scelta del prodotto."
+   "nota": "La scelta è motivata con l'indagine di mercato e non con la continuità o le abitudini degli utenti."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’analisi esplorativa del mercato condotta ad aprile 2021 ha evidenziato che, rispetto al 2017 - anno della precedente indagine -, non sono emerse soluzioni software dedicate a ETL geospaziali all’interno del catalogo nazionale Developers Italia",
-   "nota": "Il documento indica data, catalogo, categoria cercata ed esito; mancano parole chiave e link ai risultati."
+   "citazione": "non sono emerse soluzioni software dedicate a ETL geospaziali all’interno del catalogo nazionale Developers Italia e del Cloud Marketplace, né tra i software a riuso",
+   "nota": "Il documento indica il mese della ricerca (aprile 2021), il catalogo, la categoria e l'esito. Non riporta parole chiave né link ai risultati (documentazione: requisito del progetto)."
   },
   {
    "id": "C3",
@@ -68,23 +68,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "soluzione individuata nella precedente analisi, non è più supportato dalla Community dal 2017.",
-   "nota": "Per GeoKettle è considerata solo la vitalità del progetto; non sono indicati gli altri parametri né la conformità (interoperabilità, dati, sicurezza, accessibilità)."
+   "nota": "Per il candidato open source GeoKettle è indicata solo la vitalità del progetto; gli altri parametri e la conformità dichiarata non sono esaminati."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’indagine più generale condotta via web sui software open-source ha evidenziato che non solo non sono nate nuove soluzioni, ma che il prodotto GeoKattle,",
-   "nota": "Lo scarto di GeoKettle è motivato con un fatto specifico (assenza di supporto); non si valuta il costo o il tempo di un adattamento (requisito del progetto)."
+   "citazione": "soluzione individuata nella precedente analisi, non è più supportato dalla Community dal 2017.",
+   "nota": "Lo scarto di GeoKettle ha un motivo specifico e verificabile. Non è valutata la sostenibilità di un adattamento o di una manutenzione alternativa (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "né tra i software a riuso, né tra quelli open-source di terze parti o su piattaforme.",
-   "nota": "La ricerca open source su Developers Italia e via web è indicata con data ed esito, senza parole chiave né link."
+   "citazione": "L’indagine più generale condotta via web sui software open-source ha evidenziato che non solo non sono nate nuove soluzioni",
+   "nota": "La ricerca open source è indicata su Developers Italia e sul web, con data ed esito, senza parole chiave né link ai risultati."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo della manutenzione senza cambio di prodotto)."
+   "nota": "Percorso semplificato (manutenzione del software in uso senza cambio di prodotto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per il candidato open source GeoKettle non è indicata la licenza."
+   "nota": "Per il candidato open source GeoKettle il documento non indica la licenza né la sua compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
@@ -115,8 +115,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Per questi motivi la scelta del prodotto FME si rivela ancora oggi valida.",
-   "nota": "La conferma del proprietario richiama l'assenza di soluzioni nei cataloghi e il mancato supporto di GeoKettle; non è collegata a requisiti indispensabili né a costi di adattamento."
+   "citazione": "Per questi motivi la scelta del prodotto FME si rivela ancora oggi valida. Nel documento “Business Case FME - Versione 3” (vd. Allegato A) si confermano quindi le conclusioni presentate a marzo del 2021.",
+   "nota": "La motivazione si basa sull'assenza di soluzioni a riuso o open source nei cataloghi e sul candidato nominato non più supportato. Non sono indicati costi o tempi di adattamento."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta il proprietario con lo sviluppo ex novo."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo né spiega perché lo sviluppo non sia proporzionato."
   },
   {
    "id": "E3",
@@ -132,15 +132,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non verifica i cinque requisiti di ammissione per FME, esportazione dei dati compresa."
+   "nota": "Il documento non indica per FME interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si è dimostrata non conveniente da un punto di vista economico, né da un punto di vista delle funzionalità offerte",
-   "nota": "Il confronto con Talend cita costo e funzionalità senza dati; gli altri criteri del c. 1-bis non sono considerati."
+   "citazione": "si è dimostrata non conveniente da un punto di vista economico, né da un punto di vista delle funzionalità offerte.",
+   "nota": "Sono citati solo costo e funzionalità, senza elementi verificabili; gli altri criteri del c. 1-bis non sono esaminati."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’importo è stato calcolato in base a preventivo informale richiesto al fornitore, basato sul perimetro del presente affidamento.",
-   "nota": "È indicato il costo della sola soluzione scelta; la tabella dei costi storici è oscurata; manca il costo delle alternative."
+   "nota": "I costi riguardano solo la soluzione scelta; la tabella dei costi storici ha le cifre oscurate. Nessun confronto di costo complessivo con le alternative."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita."
+   "nota": "Il documento non indica il costo di uscita verso un'altra soluzione."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2022, anteriore al Regolamento ACN 2024; nessun servizio cloud acquistato."
+   "nota": "Documento del 2022, anteriore al Regolamento ACN 2024; non si tratta di un servizio cloud."
   },
   {
    "id": "G1",
@@ -188,7 +188,7 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "Rimane valida la necessità di riattualizzare la valutazione comparativa ed il rispettivo “Business Case” nel corso del 2025.",
-   "nota": "Il documento indica quando rifare la valutazione, in coincidenza con la scadenza del contratto."
+   "nota": "Il documento indica l'anno in cui rifare la valutazione, coerente con la scadenza del contratto."
   }
  ],
  "essenziali_mancanti": [
@@ -221,25 +221,26 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
+  "data_incerta",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è il provvedimento del 27/01/2022 di CSI Piemonte che rinnova per 110.000 € la manutenzione delle licenze proprietarie FME, con allegate le motivazioni. Descrive le esigenze di ETL geospaziale. Riporta una ricerca di aprile 2021 su Developers Italia senza risultati e lo scarto di GeoKettle per mancato supporto. Talend è scartato senza dati. Non contiene i requisiti di ammissione, il costo di uscita né il confronto con lo sviluppo. Il Business Case allegato è omesso.",
+ "sintesi": "Provvedimento di CSI Piemonte, con allegate le motivazioni, per affidare la manutenzione delle licenze proprietarie FME (2022-2025, 110.000 €). Le esigenze sono descritte come funzioni (ETL su dati geografici). Il documento indica la ricerca dell'aprile 2021 su Developers Italia e sul web e lo scarto di GeoKettle e di Talend. Mancano i requisiti di ammissione del proprietario, il costo di uscita, il confronto con lo sviluppo ex novo e un costo complessivo comparato. Il Business Case allegato è omesso.",
  "miglioramenti": [
-  "Verificare e documentare per FME interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita verso un'altra soluzione ETL e includerlo nel costo complessivo (F3)",
-  "Pubblicare o riassumere il «Business Case FME - Versione 3» con i costi delle alternative sullo stesso perimetro (F2)",
-  "Indicare parole chiave e link ai risultati della ricerca su Developers Italia (C2)",
-  "Spiegare brevemente perché lo sviluppo ex novo non è proporzionato (E2)"
+  "Dichiarare per FME i cinque requisiti di ammissione, compresa l'esportazione gratuita e completa dei dati in formato aperto, con riscontro contrattuale (E3)",
+  "Stimare il costo di uscita verso un'altra soluzione ETL e inserirlo nel costo complessivo (F3)",
+  "Riportare il costo complessivo di FME, Talend e delle alternative open source con lo stesso perimetro e la fonte dei prezzi, e pubblicare il Business Case (F2)",
+  "Indicare parole chiave e link ai risultati della ricerca su Developers Italia e del catalogo open source (C2, D1)",
+  "Spiegare in poche righe perché lo sviluppo ex novo non è proporzionato (E2)"
  ],
  "_meta": {
   "sha256": "4024b9415f2270a7e8430ec5eebf071b76bfeec59c8cdd02720b3f43dd25d79f",
   "url": "https://trasparenza.csi.it/media/4498/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:32:39+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:46:24+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.24712640000000002
+  "costo_usd": 0.261649
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -264,7 +265,19 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "medio"
+  "merito": "medio",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.4,
+    "scelta": 0.86
+   },
+   "passi_merito": [
+    "indice 0.43 → medio"
+   ],
+   "requisiti_applicabili": 17,
+   "somma_qualita": 22
+  }
  },
  "_controlli": []
 }

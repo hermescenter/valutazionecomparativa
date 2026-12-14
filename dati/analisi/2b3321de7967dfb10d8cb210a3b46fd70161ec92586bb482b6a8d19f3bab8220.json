@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "non_indicata",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Comune di Milano, Direzione Innovazione Tecnologica e Digitale, Area Strategie, Demand e Governo ICT,",
-   "nota": "Il documento identifica ente, ufficio, oggetto e ruolo del firmatario. Non riporta una data esplicita (rinvia alla firma digitale) né un CIG."
+   "nota": "Il documento indica l'amministrazione, l'ufficio, l'oggetto e il ruolo di chi firma. Mancano una data esplicita (solo «data della firma digitale») e il CIG (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'avviso raccoglie manifestazioni di interesse anche per riuso, software libero e proprietario, ma non confronta soluzioni e non contiene una scelta."
+   "nota": "È un avviso di consultazione preliminare: elenca le categorie di soluzioni ammesse (riuso, open source, proprietario, misto) ma non contiene un confronto né una scelta."
   },
   {
    "id": "A5",
@@ -35,16 +35,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "40.000 asset IT (notebook, desktop, monitor, etc)",
-   "nota": "Il documento descrive fabbisogno, volumi, utenze, ambienti e norme da rispettare; i requisiti di dettaglio sono negli Allegati 3 e 4, non inclusi. Non indica vincoli di budget e di tempo né distingue in modo sistematico i requisiti indispensabili."
+   "citazione": "50.000 richieste per servizi IT all’anno",
+   "nota": "Il documento descrive il fabbisogno con funzioni e volumi (utenti, sedi, asset, richieste, incident) e le norme tecniche da rispettare. Non distingue i requisiti indispensabili dagli altri e non indica budget né tempi; i dettagli sono negli allegati 3 e 4, non presenti nel testo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
-   "citazione": "la gestione delle tipologie di richiesta per Servizi IT indicate nell’Allegato 3, con la possibilità",
-   "nota": "Le esigenze sono espresse in termini funzionali e di volumi, con riferimento al framework ITIL e senza nomi di prodotti o marchi."
+   "qualita": 3,
+   "citazione": "40.000 asset IT (notebook, desktop, monitor, etc)",
+   "nota": "Le esigenze sono espresse in termini funzionali e misurabili, senza marchi o prodotti; ITIL è citato come framework di processo."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento cita la migrazione dall'applicativo attuale ma non invoca la continuità come motivo di scelta."
+   "nota": "Il documento non invoca la continuità con l'applicativo in uso; cita solo la migrazione dei dati."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La consultazione di mercato include la categoria del riuso, ma il documento non indica una ricerca sul catalogo Developers Italia."
+   "nota": "Il documento include il riuso fra le categorie che gli operatori possono proporre, ma non riporta alcuna ricerca sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Nessun candidato a riuso od open source è nominato."
   },
   {
    "id": "C4",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica ricerche di soluzioni open source su Developers Italia; l'open source compare solo come categoria ammessa alla consultazione."
+   "nota": "Il documento ammette soluzioni open source nella consultazione, ma non riporta una ricerca su Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Nessuna ricerca sul catalogo europeo EU OSS Catalogue (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source nominati."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non sceglie una soluzione proprietaria."
+   "nota": "Non è stata fatta una scelta proprietaria."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non sceglie una soluzione proprietaria."
+   "nota": "Non è stata fatta una scelta proprietaria."
   },
   {
    "id": "E3",
@@ -132,23 +132,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non sceglie una soluzione proprietaria."
+   "nota": "Non è stata fatta una scelta proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "le vulnerabilità di sicurezza informatica sono considerate anomalie di funzionamento ai fini della",
-   "nota": "Il documento richiede interoperabilità tramite API, sicurezza, accessibilità e gestione documentale, ma non confronta soluzioni sui criteri dell'art. 68 c. 1-bis."
+   "citazione": "il sistema deve rispettare le norme di accessibilità così come stabilite dalla Legge n 9/2004 e dal",
+   "nota": "Il documento fissa vincoli su accessibilità, interoperabilità (API) e cifratura e chiede informazioni economiche, ma non confronta soluzioni secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "quadro di massima dal punto di vista dei tempi e dell’impegno economico per l’acquisizione della",
-   "nota": "Il documento chiede agli operatori elementi di costo (licenze, subscription, personalizzazione, migrazione, formazione, manutenzione) ma non contiene un TCO."
+   "citazione": "Si richiede che vengano fornite informazioni dettagliate relative alla modalità economica di fornitura del",
+   "nota": "Il documento elenca le voci del ciclo di vita (acquisizione, personalizzazione, migrazione, formazione, manutenzione, integrazione) e chiede listini agli operatori, ma non contiene stime di costo."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento considera la migrazione dall'applicativo attuale, non il costo di uscita dalla nuova soluzione."
+   "nota": "Il documento cita la migrazione dall'applicativo attuale, non il costo di uscita dalla nuova soluzione. Non essenziale perché non c'è una scelta proprietaria."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento prevede la possibile modalità SaaS ma non indica la classe dei dati né la qualifica ACN richiesta (requisito del progetto)."
+   "nota": "Il documento ammette soluzioni SaaS ma non indica la classe dei dati né la qualifica ACN richiesta (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene una decisione né pesi dichiarati (requisito del progetto)."
+   "nota": "Non c'è una decisione né un metodo di confronto con pesi; il documento precisa che le relazioni non riceveranno punteggio (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previste personalizzazione e manutenzione evolutiva, ma il documento non indica titolarità del codice, licenza aperta o publiccode.yml (requisito del progetto)."
+   "nota": "Sono previste personalizzazione e manutenzione evolutiva, ma il documento non indica titolarità del codice, licenza aperta né publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -196,11 +196,11 @@
   "C2",
   "D1"
  ],
- "indice_qualita": 0.18,
+ "indice_qualita": 0.2,
  "fasi": {
   "esigenze": {
    "presente": true,
-   "sforzo": "descritto"
+   "sforzo": "documentato"
   },
   "riuso_open_source": {
    "presente": false,
@@ -217,29 +217,32 @@
  ],
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
- "segnali": [],
+ "segnali": [
+  "I2"
+ ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "allegato_mancante"
+  "allegato_mancante",
+  "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è un avviso di consultazione preliminare di mercato (art. 77 d.lgs. 36/2023) per una soluzione di IT Service Management e non contiene ancora una scelta. Descrive le esigenze in termini funzionali e di volumi, con rinvio agli Allegati 3 e 4, non inclusi. Ammette riuso, open source e proprietario, ma non documenta ricerche su Developers Italia. Non contiene confronto, TCO né costo di uscita. La valutazione comparativa andrà cercata negli atti successivi.",
+ "sintesi": "Il documento è un avviso di consultazione preliminare di mercato (art. 77 d.lgs. 36/2023) per una soluzione di IT Service Management. Non fa una scelta. Descrive le esigenze con funzioni e volumi misurabili, senza marchi, e ammette riuso, open source, proprietario e soluzioni miste. Non riporta ricerche su Developers Italia né sul catalogo europeo, non contiene un confronto né stime di costo. Per sua natura è un atto preparatorio: conformità formale e merito non sono determinabili.",
  "miglioramenti": [
-  "Negli atti successivi, documentare la ricerca su Developers Italia con data, parole chiave e risultati con link (C2).",
-  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo EU OSS (D1, D3).",
-  "Confrontare le soluzioni raccolte con la consultazione sui criteri dell'art. 68 c. 1-bis e motivare la scelta (A3, F1).",
-  "Costruire un TCO con lo stesso perimetro per tutte le soluzioni, compreso il costo di uscita (F2, F3).",
-  "Indicare budget, tempi e quali requisiti degli Allegati 3 e 4 sono indispensabili (B1)."
+  "Nella valutazione successiva, indicare data, parole chiave e risultati con link della ricerca su Developers Italia per il riuso (C2)",
+  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo EU OSS Catalogue (D1, D3)",
+  "Confrontare le soluzioni emerse dalla consultazione con i criteri dell'art. 68 c. 1-bis, motivando la scelta (A3, F1)",
+  "Stimare il TCO di ciascuna soluzione, compreso il costo di uscita (F2, F3)",
+  "Distinguere negli allegati i requisiti indispensabili da quelli desiderabili e indicare budget e tempi (B1)"
  ],
  "_meta": {
   "sha256": "2b3321de7967dfb10d8cb210a3b46fd70161ec92586bb482b6a8d19f3bab8220",
   "url": "https://servizi.comune.milano.it/documents/20121/840968/Avviso+consultazione+di+mercato.pdf/dc4c4f7e-8e7d-a762-3038-f8b84c3c72ca?t=1763020231781",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:21:35+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:51:50+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1908664
+  "costo_usd": 0.189965
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -248,11 +251,11 @@
    "C2",
    "D1"
   ],
-  "indice_qualita": 0.18,
+  "indice_qualita": 0.2,
   "fasi": {
    "esigenze": {
     "presente": true,
-    "sforzo": "descritto"
+    "sforzo": "documentato"
    },
    "riuso_open_source": {
     "presente": false,
@@ -271,13 +274,13 @@
   "merito": "non_determinabile",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 2.0,
+    "esigenze": 2.5,
     "riuso_open_source": 0.0,
     "scelta": 0.33
    },
    "passi_merito": [],
    "requisiti_applicabili": 15,
-   "somma_qualita": 8
+   "somma_qualita": 9
   }
  },
  "_controlli": []

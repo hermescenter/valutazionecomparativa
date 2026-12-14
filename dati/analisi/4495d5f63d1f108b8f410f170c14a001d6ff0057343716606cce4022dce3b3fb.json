@@ -1,8 +1,8 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "open_source",
- "percorso": "completo",
+ "percorso": "semplificato",
  "completezza": "valutazione_nel_documento",
  "atto_richiamato": null,
  "requisiti": [
@@ -11,8 +11,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 3,
-   "citazione": "DETERMINA N. 1059 DEL 31/07/2014",
-   "nota": "Il documento indica ente, oggetto, CIG 5639543A19, data, numero di protocollo, ruolo di chi ha redatto l'atto e del dirigente che lo firma."
+   "citazione": "DI IMPLEMENTAZIONE, MIGRAZIONE E MANUTENZIONE DEL WEBSIT COMUNALE – CIG 5639543A19",
+   "nota": "Il documento indica ente, oggetto, CIG, numero e data della determina, settore, incaricato della redazione e dirigente responsabile (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "si è effettuata una valutazione comparativa tra sole soluzioni con codice sorgente aperto ritenute",
-   "nota": "Le quattro offerte sono indicate per ditta e confrontate con punteggi tecnici ed economici. Non sono nominati i prodotti, né le soluzioni open source considerate."
+   "nota": "Le offerte di quattro operatori, tutte a codice sorgente aperto, sono confrontate con punteggi tecnici ed economici. Non sono nominati i prodotti software proposti né i punteggi per singolo criterio."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si fonda solo sull'AG 476, fonte successiva all'atto del 2014."
+   "nota": "Si fonda solo sull'AG 476, successivo alla data del documento (2014)."
   },
   {
    "id": "B1",
@@ -36,15 +36,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si fonda sulle LG AgID del 2019, successive all'atto. Il documento non descrive comunque le esigenze."
+   "nota": "Si fonda solo sulle Linee guida AgID del 2019, successive al documento del 2014."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non descrive esigenze funzionali né requisiti del WebSIT: la neutralità non si può verificare (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "implementazione, migrazione e manutenzione del websit comunale.",
+   "nota": "L'oggetto è descritto come servizio, senza marchi, ma il documento non descrive esigenze né requisiti funzionali; il capitolato non è nel testo."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità; la fonte (LG 2019) è successiva all'atto."
+   "nota": "Il documento non invoca la continuità con l'esistente."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La ricerca sul catalogo Developers Italia è richiesta dalle LG 2019, successive all'atto."
+   "nota": "La ricerca su Developers Italia si fonda sulle Linee guida del 2019, successive al documento."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Fonte (LG 2019) successiva all'atto."
+   "nota": "Si fonda solo sulle Linee guida del 2019, successive al documento."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta soluzioni a riuso od open source: le offerte, tutte open source secondo il testo, sono graduate con punteggio."
+   "nota": "Il documento non scarta candidati o categorie a riuso od open source: il confronto è limitato a soluzioni open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Fonte (LG 2019, Fase 2.4) successiva all'atto."
+   "nota": "Si fonda sulle Linee guida del 2019, successive al documento."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Fonte successiva all'atto."
+   "nota": "Percorso semplificato; fonte successiva al documento."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Fonte (LG 2019) successiva all'atto."
+   "nota": "Si fonda sulle Linee guida del 2019, successive al documento."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze non sono invocate; fonte successiva all'atto."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -140,7 +140,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "costo complessivo della soluzione, intesa come somma del costo di attivazione, di",
-   "nota": "Il documento elenca i criteri del c. 1-bis riprendendo il testo della norma e riporta solo punteggi aggregati, senza mostrare come ciascuna offerta si colloca sui singoli criteri."
+   "nota": "I criteri del c. 1-bis sono elencati riprendendo il testo della norma; i punteggi riportati sono complessivi e non mostrano come ciascun criterio è stato applicato."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "I requisiti sul TCO si fondano sulle LG 2019, successive all'atto."
+   "nota": "Si fonda sulle Linee guida del 2019, successive al documento."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Fonte (LG 2019) successiva all'atto; la scelta non è proprietaria."
+   "nota": "Si fonda sulle Linee guida del 2019, successive al documento."
   },
   {
    "id": "F6",
@@ -168,11 +168,11 @@
   },
   {
    "id": "G1",
-   "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "presentato l'offerta con il punteggio complessivo più alto pari a 93,63 per un importo di Euro",
-   "nota": "L'aggiudicazione discende dalla graduatoria. I pesi dei punteggi tecnico ed economico non sono dichiarati nel documento (requisito del progetto)."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il servizio comprende implementazione e migrazione del WebSIT; il documento non tratta titolarità del codice né rilascio ai sensi dell'art. 69 (requisito del progetto)."
+   "nota": "Il servizio comprende implementazione e migrazione del WebSIT; il documento non indica titolarità del codice né rilascio o riuso ai sensi dell'art. 69 (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -191,14 +191,12 @@
    "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "essenziali_mancanti": [
-  "B4"
- ],
- "indice_qualita": 0.38,
+ "essenziali_mancanti": [],
+ "indice_qualita": 0.39,
  "fasi": {
   "esigenze": {
-   "presente": null,
-   "sforzo": "non_applicabile"
+   "presente": true,
+   "sforzo": "sommario"
   },
   "riuso_open_source": {
    "presente": null,
@@ -211,44 +209,39 @@
  },
  "fasi_mancanti": [],
  "conformita_formale": "conforme",
- "merito": "medio",
- "segnali": [
-  "I9"
- ],
+ "merito": "alto",
+ "segnali": [],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "affermazioni_da_verificare",
-  "esito_vicino_alla_soglia"
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina del 2014 che aggiudica con RDO MePA un servizio di implementazione, migrazione e manutenzione del WebSIT comunale. Le esigenze non sono descritte. Per la fase di riuso e open source non si applicano i requisiti chiave, perché si fondano sulle LG del 2019. Il documento afferma un confronto fra sole soluzioni open source, senza nominarle. Riporta i punteggi delle quattro offerte. Mancano esigenze funzionali, pesi e valutazioni per singolo criterio.",
+ "sintesi": "Il documento è la determina del 2014 con cui il Comune aggiudica, tramite RDO sul MePA, l'implementazione, la migrazione e la manutenzione del WebSIT a un operatore che propone una soluzione open source. Il documento descrive l'oggetto senza marchi ma non riporta le esigenze. Il confronto è limitato a soluzioni a codice aperto, con punteggi complessivi per quattro offerte e i criteri del c. 1-bis ripresi dalla norma. Non indica i prodotti, la titolarità del codice né quando rifare la valutazione. Molti requisiti non si applicano per la data.",
  "miglioramenti": [
-  "Descrivere le esigenze funzionali del WebSIT e i requisiti indispensabili, senza riferimenti a prodotti (B4)",
-  "Nominare le soluzioni open source offerte e riportare i punteggi per ciascun criterio del c. 1-bis (F1)",
-  "Dichiarare i pesi dei punteggi tecnico ed economico e i sottocriteri (G1)",
-  "Indicare titolarità del codice sviluppato e modalità di rilascio ai sensi dell'art. 69 (G3)",
-  "Indicare quando rifare la valutazione, per esempio alla scadenza della manutenzione triennale (G5)"
+  "Descrivere le esigenze funzionali e i requisiti indispensabili del WebSIT, senza riferimenti a prodotti (B4)",
+  "Nominare i prodotti software proposti da ciascun operatore e riportare i punteggi per singolo criterio (A3)",
+  "Mostrare come ciascun criterio del c. 1-bis (costo complessivo, formati aperti, sicurezza, livelli di servizio) è stato applicato alle offerte (F1)",
+  "Indicare titolarità del codice sviluppato o modificato e il suo rilascio per il riuso (G3)",
+  "Indicare quando rifare la valutazione, ad esempio alla scadenza della manutenzione triennale (G5)"
  ],
  "_meta": {
   "sha256": "4495d5f63d1f108b8f410f170c14a001d6ff0057343716606cce4022dce3b3fb",
   "url": "https://servizi2.comune.vicenza.it/docalbo/106900-113502-Aggiudicazione_Websit.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:30:02+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:43:38+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.22174239999999998
+  "costo_usd": 0.24116500000000002
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
-  "essenziali_mancanti": [
-   "B4"
-  ],
-  "indice_qualita": 0.38,
+  "essenziali_mancanti": [],
+  "indice_qualita": 0.39,
   "fasi": {
    "esigenze": {
-    "presente": null,
-    "sforzo": "non_applicabile"
+    "presente": true,
+    "sforzo": "sommario"
    },
    "riuso_open_source": {
     "presente": null,
@@ -261,7 +254,20 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "medio"
+  "merito": "alto",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.0,
+    "riuso_open_source": null,
+    "scelta": 1.5
+   },
+   "passi_merito": [
+    "indice 0.39 → medio",
+    "scelta open source: +1 → alto"
+   ],
+   "requisiti_applicabili": 6,
+   "somma_qualita": 7
+  }
  },
  "_controlli": []
 }

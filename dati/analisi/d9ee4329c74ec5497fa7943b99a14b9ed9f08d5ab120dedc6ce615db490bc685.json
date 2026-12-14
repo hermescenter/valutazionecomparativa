@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -11,8 +11,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "per l’affidamento dei servizi di manutenzione evolutiva e correttiva, supporto specialistico per i sistemi software di rilevazione presenze ed il controllo accessi",
-   "nota": "Il documento indica amministrazione, oggetto e data (Roma, 23/02/2021). Non indica il CIG né l'ufficio o il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
+   "citazione": "Roma, 23/02/2021",
+   "nota": "Il documento indica amministrazione, oggetto e data. Non indica CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene un confronto fra soluzioni: rinvia la valutazione comparativa a dopo la consultazione."
+   "nota": "Il documento non contiene una valutazione: annuncia che la valutazione comparativa sarà svolta all'esito della consultazione."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sarà pubblicata la valutazione comparativa (requisito del progetto)."
+   "nota": "Il documento non indica dove sarà pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’Agenzia ha acquistato le licenze per l’utilizzo di entrambi i software ed intende procedere all’acquisto dei servizi di manutenzione evolutiva e correttiva per entrambi i già menzionati software ed anche acquisire servizi di supporto specialistico per adeguamenti degli attuali sistemi",
-   "nota": "Il fabbisogno è descritto con interventi, funzionalità, apparati gestiti, disponibilità 24/7 e costo stimato. Non distingue requisiti indispensabili e non indispensabili, né vincoli di tempo."
+   "citazione": "reinstallare le attuali tre istanze presenti su differenti server su un unico server in versione Windows 2019",
+   "nota": "Il fabbisogno è descritto con interventi tecnici, funzioni dei prodotti, numero di terminali, giornate/uomo e importo. Non distingue requisiti indispensabili e non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si avvale di due software denominati “Vanweb” e “Term Talk” installato su tre differenti Windows server",
-   "nota": "Il fabbisogno è formulato come manutenzione di due prodotti nominati; le funzionalità sono descritte come specifiche dei prodotti in uso, non come requisiti funzionali indipendenti (requisito del progetto)."
+   "citazione": "si avvale dell’utilizzo di due software denominati “Vanweb”, prodotto dalla società Selesta Ingegneria SpA, e “Term Talk”, prodotto dalla società Solari di Udine SpA, di cui detiene le licenze d’uso permanente",
+   "nota": "Il fabbisogno è formulato attorno a due prodotti, con la motivazione del possesso delle licenze; il documento chiede però anche soluzioni alternative con funzionalità analoghe. Non spiega perché non si cambia prodotto."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità come motivo della scelta; la chiede solo come informazione agli operatori (domanda 6)."
+   "nota": "La continuità non è invocata come motivo della scelta; compare solo come domanda agli operatori."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso nel catalogo Developers Italia."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non individua candidati a riuso o open source."
+   "nota": "Nessun candidato a riuso od open source è nominato."
   },
   {
    "id": "C4",
@@ -76,15 +76,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Nessun candidato o categoria è scartato nel documento."
   },
   {
    "id": "D1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento dichiara la preferenza per sistemi aperti e licenze open source nella consultazione di mercato, ma non indica una ricerca di soluzioni open source su Developers Italia."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "con la preferenza per sistemi aperti e licenze open source",
+   "nota": "La consultazione di mercato dichiara la preferenza per l'open source, ma il documento non indica una ricerca su Developers Italia né risultati."
   },
   {
    "id": "D3",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source individuato."
+   "nota": "Nessun candidato open source è nominato."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; la valutazione è rinviata all'esito della consultazione."
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze; rinvia la valutazione a dopo la consultazione."
   },
   {
    "id": "E2",
@@ -124,15 +124,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta il proprietario con lo sviluppo ex novo."
+   "nota": "Il documento non confronta la soluzione proprietaria con lo sviluppo ex novo."
   },
   {
    "id": "E3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento descrive alcune caratteristiche di sicurezza dei prodotti ma non verifica i cinque requisiti di ammissione, in particolare l'esportazione dei dati in formato aperto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "Crittografazione delle password utente su DB.",
+   "nota": "Sono descritte alcune caratteristiche di sicurezza dei prodotti in uso; non sono indicate interoperabilità, accessibilità ed esportazione gratuita dei dati in formato aperto. Il protocollo di comunicazione è dichiarato proprietario."
   },
   {
    "id": "F1",
@@ -140,23 +140,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis."
+   "nota": "Il documento non confronta soluzioni secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il costo stimato, al meglio delle possibilità e conoscenze attuali, per soddisfare il fabbisogno annuale descritto e per un massimo di 20 gg/uomo complessivi servizi di supporto specialistico è pari a circa € 54.000,00",
-   "nota": "C'è una stima annuale per la sola manutenzione dei prodotti in uso, senza ciclo di vita, voci separate né fonte; per le alternative si chiedono costi agli operatori."
+   "citazione": "Il costo stimato, al meglio delle possibilità e conoscenze attuali, per soddisfare il fabbisogno annuale descritto e per un massimo di 20 gg/uomo complessivi servizi di supporto specialistico è pari a circa €",
+   "nota": "È indicato solo il costo annuo dei servizi sui prodotti in uso, senza ciclo di vita né voci separate; i costi delle alternative sono chiesti agli operatori."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non stima un costo di uscita dalla soluzione in uso."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "descrivere la compatibilità e la continuità con la gestione dei dati già presenti nell’attuale soluzione?",
+   "nota": "Il tema della migrazione dei dati è posto come domanda agli operatori; non c'è una stima del costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2021, anteriore al Regolamento ACN; nessun servizio cloud."
+   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Gli interventi descritti sono aggiornamenti di componenti di sistema e reinstallazioni, non sviluppo di codice per la PA."
+   "nota": "Gli interventi descritti sono aggiornamenti di sistema e reinstallazioni di prodotti di terzi, non sviluppo di software per l'ente."
   },
   {
    "id": "G5",
@@ -194,12 +194,9 @@
  "essenziali_mancanti": [
   "A3",
   "C2",
-  "D1",
-  "E1",
-  "E3",
-  "F3"
+  "E1"
  ],
- "indice_qualita": 0.14,
+ "indice_qualita": 0.21,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -225,38 +222,37 @@
   "I2",
   "I4"
  ],
- "confidenza": "alta",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è l'avviso di consultazione preliminare di mercato per la manutenzione di due software proprietari in uso (Vanweb, Term Talk), stimata in 54.000 euro annui. Descrive le esigenze, i prodotti e gli apparati e chiede agli operatori alternative, con preferenza per l'open source. Non indica ricerche nel catalogo Developers Italia. Rinvia la valutazione comparativa all'esito della consultazione. Si tratta quindi di un atto preparatorio e la valutazione va cercata in un atto successivo.",
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto"
+ ],
+ "sintesi": "Il documento è un avviso di consultazione preliminare di mercato del 2021 per la manutenzione di due software proprietari di rilevazione presenze e controllo accessi (circa 54.000 € annui). Descrive il fabbisogno e i prodotti in uso e chiede agli operatori alternative, preferibilmente open source. Non indica ricerche su Developers Italia e non contiene un confronto: dice che la valutazione comparativa sarà svolta all'esito della consultazione. Mancano il riuso, la motivazione della scelta proprietaria e il costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Documentare la ricerca di soluzioni open source su Developers Italia con lo stesso dettaglio (D1)",
-  "Pubblicare la valutazione comparativa redatta dopo la consultazione, con il confronto fra le soluzioni e la motivazione della scelta (A3, E1)",
-  "Verificare per i prodotti in uso i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
-  "Stimare il costo complessivo sul ciclo di vita per tutte le soluzioni, compreso il costo di uscita (F2, F3)"
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia di soluzioni a riuso e open source per rilevazione presenze e controllo accessi (C2, D1)",
+  "Pubblicare la valutazione comparativa svolta dopo la consultazione, con le alternative raccolte confrontate fra loro (A3)",
+  "Motivare la scelta di mantenere i prodotti proprietari con i requisiti indispensabili che le alternative non coprono (E1)",
+  "Stimare il costo complessivo sul ciclo di vita per tutte le soluzioni, compreso il costo di migrazione dei dati e dei terminali (F2, F3)",
+  "Descrivere le esigenze come funzioni misurabili, indipendenti dai prodotti in uso (B4)"
  ],
  "_meta": {
   "sha256": "d9ee4329c74ec5497fa7943b99a14b9ed9f08d5ab120dedc6ce615db490bc685",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/gruppo/Doc_cons_mercato_manut_sw_ca_20210223.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:23:25+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:56:15+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.340308
+  "costo_usd": 0.228637
  },
  "_calcolato": {
   "completezza": "documento_parziale",
   "essenziali_mancanti": [
    "A3",
    "C2",
-   "D1",
-   "E1",
-   "E3",
-   "F3"
+   "E1"
   ],
-  "indice_qualita": 0.14,
+  "indice_qualita": 0.21,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -280,12 +276,12 @@
   "spiegazione": {
    "medie_fasi": {
     "esigenze": 1.5,
-    "riuso_open_source": 0.0,
-    "scelta": 0.14
+    "riuso_open_source": 0.5,
+    "scelta": 0.43
    },
    "passi_merito": [],
    "requisiti_applicabili": 14,
-   "somma_qualita": 6
+   "somma_qualita": 9
   }
  },
  "_controlli": []

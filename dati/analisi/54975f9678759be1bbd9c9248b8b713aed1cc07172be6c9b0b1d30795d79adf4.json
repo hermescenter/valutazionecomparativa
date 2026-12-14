@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "atto_successivo",
  "categoria_scelta": "riuso",
  "percorso": "semplificato",
@@ -11,8 +11,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "CONVENZIONE PER IL RIUSO IN FACILITY MANAGEMENT DELL’APPLICATIVO",
-   "nota": "Sono indicati le parti, i ruoli dei firmatari, l'oggetto e il CIG del contratto di manutenzione. Data e numero del decreto di approvazione sono lasciati in bianco («n….del….»)."
+   "citazione": "Con la presente Convenzione elenco le Parti concordano di instaurare un rapporto di collaborazione,",
+   "nota": "Il documento identifica le parti con i ruoli dei rappresentanti, l'oggetto, il periodo e il CIG del contratto di manutenzione. Mancano la data e il numero del decreto di approvazione («decreto n….del….») e i responsabili delle parti diverse da ARPA Lombardia (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "l'applicativo O.R.SO. rappresenta oggi un sistema omogeneo con cui vengo raccolti ed elaborati i",
-   "nota": "Il documento motiva l'uso di O.R.SO. con la sua funzione per i dati richiesti da ISPRA, ma non confronta alternative."
+   "nota": "Il documento motiva l'uso dell'applicativo con l'omogeneità dei dati raccolti per ISPRA e con la storia delle convenzioni, ma non confronta alternative e non spiega perché non ce ne siano."
   },
   {
    "id": "A5",
@@ -28,15 +28,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo non indica dove sarà pubblicato; il timbro BURC a piè di pagina non fa parte del contenuto. Requisito del progetto."
+   "nota": "Il documento non indica la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "sistema informatizzato per la trasmissione dei dati di cui al comma 3-quater dell’art. 205 del",
-   "nota": "Il documento indica il fabbisogno (raccolta dei dati sui rifiuti per ISPRA), la norma di riferimento, il budget e il periodo. Non distingue i requisiti indispensabili dagli altri."
+   "citazione": "dati relativi alla produzione e alla gestione dei rifiuti urbani e speciali ad ISPRA che, in attuazione",
+   "nota": "Il documento descrive il fabbisogno (raccolta dei dati sui rifiuti per ISPRA e per la pianificazione regionale), le norme di riferimento e il budget. Non distingue i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "l’applicativo WEB service denominato O.R.So. (Osservatorio Rifiuti Sovraregionale) quale",
-   "nota": "Il fabbisogno è espresso attraverso l'applicativo già in uso, con una motivazione funzionale generica. Requisito del progetto."
+   "nota": "Le esigenze sono descritte a partire dall'applicativo già in uso, con una motivazione di continuità e omogeneità del sistema. Il documento non spiega perché non si valuta un cambio di prodotto."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità è richiamata solo per la ripartizione dei costi, non come motivo della scelta."
+   "nota": "La continuità richiamata riguarda la ripartizione dei costi, non la motivazione della scelta."
   },
   {
    "id": "C2",
@@ -60,15 +60,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca nel catalogo Developers Italia. La ricerca è un obbligo; documentarla è un requisito del progetto."
+   "nota": "Il documento non indica alcuna ricerca nel catalogo Developers Italia. L'applicativo è un riuso, ma la ricerca di altre soluzioni a riuso non è documentata."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l'applicativo O.R.SO., di proprietà di ARPA Lombardia e ARPA Veneto, realizzato con l’adozione",
-   "nota": "Per il candidato a riuso sono indicati interoperabilità (cooperazione applicativa), manutentore, continuità operativa, protezione dei dati e PA che lo usano. L'accessibilità non è trattata."
+   "citazione": "di soluzioni tecniche compatibili con la cooperazione applicativa, è installato sui server di ARPA",
+   "nota": "Per l'applicativo il documento indica interoperabilità, manutentore e contratto di manutenzione, business continuity e disaster recovery, PA che lo usano e trattamento dei dati. Accessibilità e sicurezza non sono trattate in modo esplicito."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato o categoria viene scartato."
+   "nota": "Il documento non scarta nessun candidato né categoria."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Si sceglie il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso; percorso semplificato."
+   "nota": "Si sceglie il riuso; percorso semplificato."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source."
+   "nota": "Non c'è un candidato open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze non sono invocate; è scelto il riuso."
+   "nota": "Le competenze non sono invocate e si sceglie il riuso."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "Non si sceglie il proprietario."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "Non si sceglie il proprietario."
   },
   {
    "id": "E3",
@@ -132,15 +132,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie software proprietario."
+   "nota": "Non si sceglie il proprietario."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "che garantisce i servizi di manutenzione dell’applicativo compresa business continuity",
-   "nota": "Sono indicati costi, interoperabilità, continuità operativa e protezione dei dati, ma solo per la soluzione scelta e senza un confronto."
+   "citazione": "l’interoperabilità e la collaborazione applicativa tra le Agenzie ambientali costituisce uno dei mezzi",
+   "nota": "Il documento richiama costi, interoperabilità e protezione dei dati per la sola soluzione adottata, senza un confronto con i criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Information and Communication Technology di ARPA Lombardia in € 230.513,93 € per l’intero",
-   "nota": "Il documento riporta il costo sul quinquennio, la quota annua per ente e chi ha fatto la stima; la nota di riferimento non è numerata e la manutenzione evolutiva è rinviata a un atto integrativo."
+   "nota": "Il documento indica il costo complessivo 2023-2027, la quota annua per ciascuna parte e la fonte della stima (nota ICT senza numero e data). La manutenzione evolutiva è rinviata ad atti integrativi; c'è solo la soluzione scelta."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "In caso di risoluzione della Convenzione ARPA Lombardia, se richiesto, provvederà a fornire copia",
-   "nota": "È prevista la consegna dell'applicativo e dei dati in caso di recesso, ma non c'è una stima del costo di uscita. Non è essenziale, perché la scelta è il riuso."
+   "nota": "Il documento prevede la consegna dell'applicativo e dei dati in caso di risoluzione, ma non stima un costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2022, prima dell'1/8/2024."
+   "nota": "Documento del 2022, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -179,22 +179,22 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "archiviati, ferma restando la paternità intellettuale in capo ad ARPA Lombardia ed ARPA Veneto, ed",
-   "nota": "La titolarità resta pubblica, ma il documento vieta la cessione a terzi e non prevede né una licenza aperta né publiccode.yml. Requisito del progetto."
+   "citazione": "l'applicativo O.R.SO., di proprietà di ARPA Lombardia e ARPA Veneto, realizzato con l’adozione",
+   "nota": "La titolarità è pubblica, ma il documento prevede il divieto di cedere l'applicativo a terzi senza autorizzazione e non indica licenza aperta né publiccode.yml per gli sviluppi evolutivi (requisito del progetto)."
   },
   {
    "id": "G5",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
+   "presenza": "presente",
+   "qualita": 2,
    "citazione": "È escluso il rinnovo tacito e l’eventuale prosecuzione o modifica del rapporto dovrà essere",
-   "nota": "Il documento fissa la scadenza al 2027 ed esclude il rinnovo tacito, ma non prevede una nuova valutazione. Requisito del progetto."
+   "nota": "La convenzione scade il 31/12/2027 senza rinnovo tacito; non dice in modo esplicito che a quella data si rifarà la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
   "C2"
  ],
- "indice_qualita": 0.39,
+ "indice_qualita": 0.42,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -222,32 +222,33 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "tipo_documento_incerto",
-  "data_incerta"
+  "testo_incompleto_o_ocr",
+  "allegato_mancante"
  ],
- "sintesi": "Il documento è lo schema di convenzione per riusare O.R.SO., applicativo di ARPA Lombardia e ARPA Veneto, nel 2023-2027. Sceglie il riuso di software di una PA. Esigenze: indica il fabbisogno di dati per ISPRA, la norma e il budget. Riuso: descrive il candidato, ma non documenta una ricerca nel catalogo. Scelta: costi stimati solo per O.R.SO., senza confronto. La convenzione non è di per sé l'atto di valutazione. Estremi e date sono lasciati in bianco.",
+ "sintesi": "Il documento è lo schema della convenzione ex art. 15 l. 241/1990 per il riuso in facility management dell'applicativo pubblico O.R.SO. nel periodo 2023-2027. Descrive il fabbisogno (dati sui rifiuti per ISPRA), il manutentore, le PA che lo usano e i costi (230.513,93 € in cinque anni, 2.881 € annui per parte). Non contiene una ricerca nel catalogo né un confronto con altre soluzioni. È un rinnovo e non rinvia a una valutazione precedente. Alcuni estremi sono in bianco.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia, anche solo per confermare O.R.SO. (C2)",
-  "Nell'atto di adesione dell'ente, riportare o richiamare con gli estremi la valutazione comparativa che motiva la scelta del riuso (A3)",
-  "Valutare la pubblicazione di O.R.SO. con licenza aperta e publiccode.yml sul catalogo Developers Italia (G3)",
-  "Stimare il costo di uscita (migrazione dei dati e dell'applicativo) nel quadro dei costi (F3)",
-  "Prevedere una nuova valutazione alla scadenza del 2027 o se le esigenze cambiano (G5)"
+  "Nell'atto di adesione indicare data, parole chiave ed esito della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Rinviare con estremi completi (numero, data, ufficio) alla valutazione comparativa che motiva il rinnovo del riuso, o allegarla (A3)",
+  "Prevedere per gli sviluppi evolutivi il rilascio con licenza aperta e publiccode.yml (G3)",
+  "Stimare il costo di uscita, oltre alla consegna di applicativo e dati prevista in caso di risoluzione (F3)",
+  "Indicare dove l'atto è pubblicato in Amministrazione trasparente e completare numero e data del decreto di approvazione (A5, A1)"
  ],
  "_meta": {
   "sha256": "54975f9678759be1bbd9c9248b8b713aed1cc07172be6c9b0b1d30795d79adf4",
   "url": "https://burc.regione.campania.it/eBurcWeb/directServlet?DOCUMENT_ID=00136005&ATTACH_ID=203960",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:04:08+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:17:14+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2862064
+  "costo_usd": 0.28264900000000004
  },
  "_calcolato": {
   "completezza": "documento_parziale",
   "essenziali_mancanti": [
    "C2"
   ],
-  "indice_qualita": 0.39,
+  "indice_qualita": 0.42,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -266,7 +267,17 @@
    "riuso_open_source"
   ],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.5,
+    "riuso_open_source": 1.0,
+    "scelta": 1.25
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 12,
+   "somma_qualita": 15
+  }
  },
  "_controlli": []
 }

@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "ordinativo_convenzione",
  "categoria_scelta": "open_source",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Stato Maggiore della Difesa - Area Procurement dello Stato Maggiore della Difesa",
-   "nota": "Il modulo indica ente, ufficio, numero di procedura, CIG, CUP, data di creazione e il ruolo di Punto Ordinante. Non indica chi ha redatto un'eventuale valutazione (requisito del progetto)."
+   "nota": "Il documento indica ente, ufficio, CIG, numero di procedura, data di creazione e punto ordinante. Non indica chi ha redatto e approvato una valutazione (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "C'è solo la dichiarazione standard del modulo Consip («all'esito della valutazione comparativa [...] svolta in conformità a quanto disposto dall'art. 68»). È un'autodichiarazione: non nomina alternative e non confronta soluzioni."
+   "nota": "Il documento contiene solo la dichiarazione standard di aver svolto la valutazione comparativa ai sensi dell'art. 68 CAD, senza alternative né motivazioni del caso. È un'autodichiarazione e vale 0."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove è pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicata una valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,7 +36,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento elenca solo articoli, quantità e prezzi. Non descrive il fabbisogno né i requisiti indispensabili."
+   "nota": "Il documento elenca codici articolo e quantità, ma non descrive fabbisogno, requisiti indispensabili o vincoli."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il fabbisogno coincide con prodotti di un solo marchio (Red Hat). La verifica dell'infungibilità è dichiarata nella formula del modulo, senza motivazione (requisito del progetto)."
+   "nota": "L'oggetto è definito solo come prodotti Red Hat. La «verifica in merito all'infungibilità» compare solo nella dichiarazione standard, senza motivazione del caso."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con l'esistente, salvo la formula generica «tutela degli investimenti»."
+   "nota": "Il documento non invoca la continuità con l'esistente."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di ricerca su Developers Italia di soluzioni a riuso."
+   "nota": "Il documento non indica nessuna ricerca nel catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il prodotto scelto non è valutato con i parametri delle LG (copertura dei requisiti, manutentore, vitalità, conformità)."
+   "nota": "Per la soluzione acquistata, che la convenzione qualifica come sottoscrizioni open source, il documento non riporta conformità né parametri di qualità."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Il documento non scarta né candidati né categorie."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è traccia di ricerca di soluzioni open source sul catalogo. L'acquisto riguarda sottoscrizioni open source, ma non risulta un confronto con altre soluzioni."
+   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo europeo (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il lotto è definito «sottoscrizioni software Open Source», ma il documento non indica le licenze dei componenti né la loro compatibilità con l'uso previsto."
+   "nota": "Il documento non indica la licenza dei componenti né la sua compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è proprietaria: sono sottoscrizioni di software open source."
+   "nota": "La scelta non è proprietaria: la convenzione qualifica il lotto come sottoscrizioni software open source."
   },
   {
    "id": "E2",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le soluzioni non sono confrontate con i criteri dell'art. 68 c. 1-bis."
+   "nota": "Il documento non confronta soluzioni sui criteri dell'art. 68 c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Durata della sottoscrizione: 12 mesi",
-   "nota": "Ci sono i prezzi annuali della sola soluzione scelta (totale 647.481,08 € IVA esclusa). Mancano il ciclo di vita e il confronto con le altre soluzioni sullo stesso perimetro."
+   "citazione": "Descrizione tecnica: Software Red Hat - Prezzo: 4981,19 - Unità di vendita:",
+   "nota": "Il documento riporta i prezzi delle sottoscrizioni annuali della sola soluzione scelta, senza ciclo di vita né confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita è indicato. Non è essenziale perché la scelta è open source."
+   "nota": "Il documento non stima il costo di uscita. Non è essenziale perché la scelta non è proprietaria."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si tratta di sottoscrizioni per nodi fisici o virtuali dell'ente. Il documento non indica un servizio cloud."
+   "nota": "L'ordine riguarda sottoscrizioni per nodi fisici o virtuali, non un servizio cloud."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La decisione non discende da un confronto documentato (requisito del progetto)."
+   "nota": "Il documento non contiene un confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non prevede sviluppo né modifica di software."
+   "nota": "Il documento non prevede lo sviluppo o la modifica di software."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento riporta solo la durata massima dei contratti della convenzione. Non dice quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento riporta la durata massima dei contratti della convenzione, ma non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -227,23 +227,23 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "Il documento è un ordinativo Consip (Licenze software multibrand 6, Lotto 4) per sottoscrizioni open source Red Hat, per 647.481,08 € IVA esclusa. Non descrive le esigenze e non documenta ricerche di riuso od open source. Per la scelta riporta solo la dichiarazione standard di aver svolto la valutazione comparativa. I costi riguardano solo il prodotto scelto. La convenzione è un canale di acquisto: la scelta del prodotto va motivata, salvo adesione obbligatoria, in un atto da cercare a parte.",
+ "sintesi": "Il documento è un ordinativo di 647.481,08 euro sulla convenzione Consip Licenze software multibrand 6, lotto 4. Ordina sottoscrizioni annuali Red Hat, che la convenzione qualifica come software open source. Riporta soltanto la dichiarazione standard di aver svolto la valutazione ai sensi dell'art. 68 CAD. Non contiene esigenze, ricerca nei cataloghi né confronto, e non rinvia a un atto identificato. La convenzione è un canale di acquisto: la scelta del prodotto va motivata, salvo adesione obbligatoria.",
  "miglioramenti": [
-  "Allegare o citare con numero e data l'atto che contiene la valutazione comparativa, al posto della sola dichiarazione del modulo (A3)",
-  "Descrivere il fabbisogno in termini funzionali (piattaforma container, sistema operativo server, supporto) e motivare perché serve il marchio Red Hat rispetto ad altre distribuzioni o piattaforme (B4)",
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia, prima per il riuso e poi per l'open source (C2, D1)",
-  "Riportare il costo complessivo sui 36 mesi per la soluzione scelta e per le alternative, compreso il costo di uscita (F2, F3)",
-  "Indicare le licenze dei componenti e la loro compatibilità con l'uso previsto (D4)"
+  "Allegare la valutazione comparativa oppure indicarne gli estremi (numero, data, ufficio) (A3)",
+  "Descrivere le esigenze in termini di funzioni e motivare il riferimento ai prodotti Red Hat (B1, B4)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia, per il riuso e per l'open source (C2, D1)",
+  "Indicare la licenza dei componenti e i parametri di qualità della soluzione scelta (D4, C3)",
+  "Stimare il costo complessivo sulla durata del contratto, compreso il costo di uscita, e confrontarlo con le alternative (F2, F3)"
  ],
  "_meta": {
   "sha256": "8b1bc34bd2bff870aaee90d14780cc7879efa7f9ca07b807a849b35ff3af53ef",
   "url": "https://www.difesa.it/assets/allegati/62052/1_riepilogo_fase_8290477.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:55:50+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:27:37+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1808704
+  "costo_usd": 0.177669
  },
  "_calcolato": {
   "completezza": "modulo_d_ordine",

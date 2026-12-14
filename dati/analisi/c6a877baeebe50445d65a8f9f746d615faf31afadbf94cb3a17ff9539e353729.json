@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Roma, 15/10/2020",
-   "nota": "Il documento indica l'ente, l'oggetto e la data. Non indica il CIG né il ruolo di chi lo ha redatto o approvato (requisito del progetto)."
+   "nota": "Il documento indica l'ente, l'oggetto e la data. Non indica il CIG né il ruolo di chi l'ha redatto e approvato (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "All’esito della consultazione l’Agenzia effettuerà la valutazione",
-   "nota": "Il documento descrive il contesto d'uso della soluzione e rinvia la valutazione comparativa a dopo la consultazione. Non confronta soluzioni."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non contiene una valutazione: dice che sarà svolta all'esito della consultazione. Nessuna alternativa è nominata o confrontata."
   },
   {
    "id": "A5",
@@ -28,15 +28,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sarà pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento parla di una «data di pubblicazione» ma non dice dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Si stima un importo complessivo, per la durata di 36 mesi, pari ad",
-   "nota": "Il documento descrive il fabbisogno, le funzioni in uso, l'importo, la durata e le giornate di supporto. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "Funzione di ricerca della impresa utilizzando tre diversi criteri",
+   "nota": "Il documento descrive il fabbisogno, le funzioni e le caratteristiche tecniche in uso, l'importo (17.000 euro in 36 mesi) e le giornate di supporto. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Il fabbisogno è rappresentato quindi dal rinnovo dei servizi di",
-   "nota": "Il fabbisogno è formulato come rinnovo della manutenzione del prodotto Spyglass; le funzioni sono descritte come caratteristiche del prodotto in uso (requisito del progetto)."
+   "nota": "Il fabbisogno è definito come la manutenzione del prodotto in uso. La motivazione è la continuità del prodotto, e la consultazione è aperta a soluzioni con funzionalità analoghe."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità come motivo della scelta."
+   "nota": "Il documento non usa la continuità come motivo della scelta: chiede sul mercato anche soluzioni alternative."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia."
+   "nota": "Il documento non indica nessuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non individua candidati a riuso od open source."
+   "nota": "Il documento non nomina candidati a riuso o open source."
   },
   {
    "id": "C4",
@@ -76,15 +76,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Il documento non scarta né candidati né categorie."
   },
   {
    "id": "D1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento esprime una preferenza per sistemi aperti e licenze open source e la affida alla consultazione di mercato, ma non indica una ricerca sul catalogo Developers Italia né un esito."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "con la preferenza per sistemi aperti e licenze open",
+   "nota": "Il documento chiede al mercato soluzioni, preferibilmente open source, ma non indica nessuna ricerca su Developers Italia. Si tratta di una ricerca annunciata, non documentata."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo da 17.000 euro)."
+   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto, 17.000 euro)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; la valutazione è rinviata a dopo la consultazione."
+   "nota": "Il documento non spiega perché nessuna soluzione a riuso od open source soddisfa le esigenze: rinvia la valutazione all'esito della consultazione."
   },
   {
    "id": "E2",
@@ -124,15 +124,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta il rinnovo con lo sviluppo ex novo né spiega perché non sarebbe proporzionato."
+   "nota": "Il documento non confronta il rinnovo con lo sviluppo ex novo."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L'interazione con la porta di dominio avviene attraverso buste di",
-   "nota": "Il documento descrive l'interoperabilità (SPCoop, buste e-gov) e l'esportazione della visura in html. Non tratta protezione dei dati, sicurezza, accessibilità ed esportazione completa dei dati in formato aperto."
+   "citazione": "e-gov standard e quindi può essere utilizzata qualsiasi PDD aderente",
+   "nota": "Il documento descrive l'interoperabilità (buste e-gov, SPCoop). Non tratta protezione dei dati, sicurezza, accessibilità né l'esportazione gratuita e completa dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis."
+   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis: raccoglie informazioni per farlo in seguito."
   },
   {
    "id": "F2",
@@ -148,15 +148,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "euro 17.000 (diciassettemila/00) IVA esclusa, di cui euro 9.000 per il",
-   "nota": "Il documento stima il costo della sola soluzione in uso, senza fonte dei prezzi; i costi delle alternative sono chiesti agli operatori."
+   "nota": "Il documento indica il costo solo per il rinnovo della soluzione in uso. Per le alternative chiede al mercato un costo su un triennio."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "tutte le attività necessarie alla sostituzione (progetto “chiavi in mano”),",
-   "nota": "Il documento chiede agli operatori i costi di sostituzione delle alternative, ma non stima il costo di uscita dalla soluzione in uso."
+   "citazione": "tutte le attività necessarie alla sostituzione",
+   "nota": "Il documento chiede ai fornitori il costo della sostituzione, ma non stima il costo di uscita dalla soluzione proprietaria in uso."
   },
   {
    "id": "F6",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il supporto comprende lo sviluppo di personalizzazioni, ma il documento non tratta titolarità del codice, licenza aperta o publiccode.yml (requisito del progetto)."
+   "nota": "Il supporto specialistico comprende lo sviluppo di personalizzazioni, ma il documento non tratta la titolarità del codice né il suo rilascio (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -192,8 +192,8 @@
   }
  ],
  "essenziali_mancanti": [
+  "A3",
   "C2",
-  "D1",
   "E1"
  ],
  "indice_qualita": 0.2,
@@ -227,29 +227,29 @@
  "motivi_revisione": [
   "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è una consultazione preliminare di mercato per il rinnovo triennale (17.000 euro) della manutenzione del software proprietario Spyglass. Descrive il fabbisogno, le funzioni e le caratteristiche tecniche del prodotto in uso. Esprime una preferenza per sistemi aperti e open source e la affida alle risposte degli operatori. Non contiene una ricerca su Developers Italia né un confronto: la valutazione comparativa è rinviata a dopo la consultazione. Conformità e merito non sono determinabili.",
+ "sintesi": "Il documento è un avviso di consultazione preliminare di mercato (2020) per il rinnovo della manutenzione del software proprietario in uso. Descrive il fabbisogno, le funzioni, i dati tecnici e l'importo. Chiede al mercato soluzioni alternative, preferibilmente open source. Non documenta ricerche su Developers Italia né contiene la valutazione comparativa, che rinvia all'esito della consultazione. Il costo è indicato solo per il rinnovo e manca il costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave ed esito della ricerca di soluzioni a riuso e open source sul catalogo Developers Italia (C2, D1)",
-  "Nell'atto di affidamento, motivare con requisiti indispensabili e candidati nominati perché nessuna soluzione a riuso od open source è adeguata (E1)",
-  "Descrivere le esigenze come funzioni da soddisfare, separando quelle indispensabili, senza partire dal prodotto in uso (B4)",
-  "Stimare il costo di uscita da Spyglass e confrontare i costi sul triennio con lo stesso perimetro per tutte le soluzioni (F3, F2)",
-  "Indicare per Spyglass protezione dei dati, sicurezza, accessibilità ed esportazione completa dei dati in formato aperto (E3)"
+  "Documentare la ricerca su Developers Italia di soluzioni a riuso e open source, con data, parole chiave e risultati con link (C2, D1)",
+  "Pubblicare la valutazione comparativa redatta dopo la consultazione, con le alternative nominate e confrontate (A3)",
+  "Motivare il rinnovo indicando, per ciascuna alternativa emersa, il requisito indispensabile non coperto (E1)",
+  "Stimare il costo di uscita dalla soluzione in uso e confrontare i costi su tre anni di tutte le soluzioni (F2, F3)",
+  "Indicare titolarità e licenza delle personalizzazioni sviluppate nel supporto specialistico (G3)"
  ],
  "_meta": {
   "sha256": "c6a877baeebe50445d65a8f9f746d615faf31afadbf94cb3a17ff9539e353729",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/bandi-avvisi/Doc_cons_mercato_Spyglass_20201015.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:13:56+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:47:01+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2228744
+  "costo_usd": 0.251053
  },
  "_calcolato": {
   "completezza": "documento_parziale",
   "essenziali_mancanti": [
+   "A3",
    "C2",
-   "D1",
    "E1"
   ],
   "indice_qualita": 0.2,
@@ -276,8 +276,8 @@
   "spiegazione": {
    "medie_fasi": {
     "esigenze": 1.5,
-    "riuso_open_source": 0.0,
-    "scelta": 0.57
+    "riuso_open_source": 0.5,
+    "scelta": 0.43
    },
    "passi_merito": [],
    "requisiti_applicabili": 15,

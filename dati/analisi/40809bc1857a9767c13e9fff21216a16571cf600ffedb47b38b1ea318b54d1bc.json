@@ -1,10 +1,10 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "riuso",
  "percorso": "completo",
  "completezza": "valutazione_in_altro_atto",
- "atto_richiamato": "“Valutazione comparativa per l'acquisizione di un software per la gestione del sistema informativo comunale”, redatto dal Settore Trasformazione Digitale e Rapporti con la Cittadinanza, allegato alla Det. RG 853 del 06/05/2026",
+ "atto_richiamato": "documento \"Valutazione comparativa per l'acquisizione di un software per la gestione del sistema informativo comunale\", redatto dal Settore Trasformazione Digitale e Rapporti con la Cittadinanza, allegato alla Det. RG 853 del 06/05/2026",
  "requisiti": [
   {
    "id": "A1",
@@ -12,63 +12,63 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Numero del Registro generale delle determinazioni: 853 del 06/05/2026",
-   "nota": "Indica ente, oggetto, data, settore e ruolo del dirigente firmatario; non c'è CIG perché l'affidamento dei servizi è rinviato ad atti successivi."
+   "nota": "Sono indicati ente, oggetto, numero, data, settore proponente e dirigente responsabile; non c'è un CIG, perché l'atto non prevede spesa. Requisito del progetto."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "questa scelta garantisce continuità operativa, favorendo l'evoluzione dei sistemi gestionali",
-   "nota": "Il testo della determina riporta l'esito e una motivazione del caso (continuità), senza confronto fra soluzioni; il confronto dovrebbe trovarsi nell'allegato, che non è nel testo."
+   "citazione": "è emerso che il prodotto più idoneo a soddisfare le esigenze dell’Ente è la soluzione SIMEL2EVO",
+   "nota": "Nel testo della determina c'è solo l'esito, con la continuità operativa come motivo. Il confronto fra soluzioni è rinviato all'allegato, che non è disponibile."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "6) di dare atto che il presente provvedimento sarà pubblicato all’Albo Pretorio informatico",
-   "nota": "Prevede la pubblicazione all'Albo e in Amministrazione trasparente del provvedimento, di cui la valutazione è allegato."
+   "citazione": "il presente provvedimento sarà pubblicato all’Albo Pretorio informatico dell’Ente e, ai sensi dell’art. 28 del D.Lgs. 36/2023, nella sezione “Amministrazione Trasparente”",
+   "nota": "È prevista la pubblicazione in Amministrazione trasparente dell'atto, di cui l'allegato è parte integrante. Requisito del progetto."
   },
   {
    "id": "B1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "l’esigenza primaria dell’Ente è quella di adottare un Sistema Informativo unico che sia",
-   "nota": "Elenca principi architetturali e norme tecniche; non distingue requisiti indispensabili e non, e non indica budget né tempi."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "l’esigenza primaria dell’Ente è quella di adottare un Sistema Informativo unico che sia fruibile da tutti i dispositivi interni ed esterni nonché di facile utilizzo da parte di tutti i dipendenti",
+   "nota": "Il documento descrive il fabbisogno, elenca alcuni principi architetturali (interoperabilità, DB unico, SaaS) e le norme tecniche. Non distingue i requisiti indispensabili dagli altri e non indica vincoli di budget e di tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Indipendenza da software di proprietà;",
-   "nota": "Le esigenze sono espresse in termini funzionali e architetturali; il prodotto compare solo nella scelta. Requisito del progetto."
+   "citazione": "Ritenuto che lo strumento migliore per porre in essere l’ammodernamento delle procedure software istituzionali, passi attraverso l’approvvigionamento di una architettura software che rispetti i seguenti principi:",
+   "nota": "Le esigenze sono espresse come principi funzionali e architetturali. Il prodotto compare solo nella scelta."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "servizi più efficienti ai cittadini, evitando i costi e i rischi tecnici legati alla migrazione dei",
-   "nota": "La continuità con l'esistente è invocata come motivo, senza stima dei costi di migrazione e formazione per le diverse soluzioni. Requisito del progetto."
+   "citazione": "questa scelta garantisce continuità operativa, favorendo l'evoluzione dei sistemi gestionali in uso a tutti gli uffici",
+   "nota": "Il documento invoca la continuità e i costi di migrazione e di formazione evitati, ma non li stima per le diverse soluzioni. Requisito del progetto."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Software a riuso disponibili al link https://developers.italia.it/it/software, è emerso che il",
-   "nota": "Dichiara la consultazione del catalogo Developers Italia con link generico; non indica data, parole chiave né elenco dei risultati."
+   "citazione": "in cui sono state prese in esame le soluzioni di Software a riuso disponibili al link https://developers.italia.it/it/software",
+   "nota": "Il documento indica il catalogo Developers Italia e l'esito. Non indica data, parole chiave e risultati della ricerca, che potrebbero trovarsi nell'allegato."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Comune di Salerno, in quanto soddisfa appieno le necessità dell’Ente;",
-   "nota": "Del candidato scelto indica solo l'amministrazione per cui è stato realizzato; mancano conformità dichiarata e parametri di qualità (manutentore, dipendenze, vitalità, copertura dei requisiti)."
+   "citazione": "di procedere all’acquisizione in riuso del software SIMEL2EVO, realizzato per il Comune di Salerno, in quanto soddisfa appieno le necessità dell’Ente",
+   "nota": "Il documento indica la PA cedente e dichiara che il candidato copre le necessità. Non riporta la conformità (interoperabilità, dati, sicurezza, accessibilità) né i parametri di qualità delle LG."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il testo dice che sono state esaminate più soluzioni a riuso, ma non le nomina né motiva lo scarto delle altre; potrebbe trovarsi nell'allegato. Requisito del progetto."
+   "nota": "Il documento dice che sono state esaminate più soluzioni a riuso, ma non nomina quelle scartate né i motivi dello scarto. Requisito del progetto."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso."
+   "nota": "Il documento sceglie il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso."
+   "nota": "Il documento sceglie il riuso."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source indicato; si sceglie il riuso."
+   "nota": "Nessun candidato open source nel testo; il documento sceglie il riuso."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate; si sceglie il riuso."
+   "nota": "Il documento sceglie il riuso e non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Il documento non sceglie il proprietario."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Il documento non sceglie il proprietario."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Il documento non sceglie il proprietario."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "I criteri del c. 1-bis sono riportati solo come copia della norma; il testo non mostra un confronto su di essi."
+   "nota": "I criteri del c. 1-bis sono riportati come copia della norma. Il testo non li applica alle soluzioni."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "gli unici costi che l’Amministrazione dovrà sostenere saranno quelli relativi alla",
-   "nota": "Elenca le voci di costo (configurazione, installazione, manutenzione, assistenza) senza importi, durata né fonti."
+   "citazione": "gli unici costi che l’Amministrazione dovrà sostenere saranno quelli relativi alla configurazione, all’installazione ed ai costi dei servizi di manutenzione",
+   "nota": "Il documento elenca le voci di costo della soluzione scelta senza importi, senza durata e senza confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non è indicato un costo di uscita; non essenziale perché la scelta è il riuso."
+   "nota": "Il documento non indica un costo di uscita. Per il riuso il requisito non è essenziale."
   },
   {
    "id": "F6",
@@ -164,15 +164,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento richiede un'architettura SaaS/cloud ma non indica classe dei dati né qualifica ACN del servizio. Requisito del progetto."
+   "nota": "Fra i principi ci sono cloud e SaaS, ma il documento non indica la classe dei dati né la qualifica ACN. Requisito del progetto."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "prodotto più idoneo a soddisfare le esigenze dell’Ente è la soluzione SIMEL2EVO;",
-   "nota": "La decisione richiama l'esito della valutazione, ma il confronto e gli eventuali pesi non sono nel testo. Requisito del progetto."
+   "citazione": "dalla valutazione comparativa di cui sopra, in cui sono state prese in esame le soluzioni di Software a riuso",
+   "nota": "La decisione è presentata come esito della valutazione allegata, ma il testo non mostra il confronto né i criteri o i pesi. Requisito del progetto."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È prevista manutenzione evolutiva; il testo riporta l'art. 69 solo come copia della norma, senza indicare titolarità, licenza o publiccode.yml per le modifiche. Requisito del progetto."
+   "nota": "Sono previste configurazione e manutenzione evolutiva. Il testo riporta solo la copia dell'art. 69, senza indicare titolarità, licenza e publiccode.yml per le modifiche. Requisito del progetto."
   },
   {
    "id": "G5",
@@ -188,17 +188,17 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non indica quando rifare la valutazione. Requisito del progetto."
+   "nota": "Il documento non indica quando rifare la valutazione. Requisito del progetto."
   }
  ],
  "essenziali_mancanti": [
   "C4"
  ],
- "indice_qualita": 0.27,
+ "indice_qualita": 0.29,
  "fasi": {
   "esigenze": {
    "presente": true,
-   "sforzo": "sommario"
+   "sforzo": "descritto"
   },
   "riuso_open_source": {
    "presente": true,
@@ -223,34 +223,34 @@
  "motivi_revisione": [
   "allegato_mancante"
  ],
- "sintesi": "Determina del Comune di Pescara che approva un documento di valutazione comparativa allegato, non presente nel testo, e sceglie il riuso di SIMEL2EVO, realizzato per il Comune di Salerno. Il documento sceglie il riuso e cita il catalogo Developers Italia. Le esigenze sono indicate come principi architetturali. La ricerca nel catalogo è dichiarata senza parole chiave né risultati. La scelta è motivata con la continuità operativa. Mancano lo scarto motivato delle altre soluzioni, gli importi e il costo di uscita.",
+ "sintesi": "Il documento è una determina del Comune di Pescara che approva una valutazione comparativa allegata e sceglie il riuso di SIMEL2EVO, realizzato per il Comune di Salerno. Il testo descrive le esigenze in forma funzionale. Indica il catalogo Developers Italia e l'esito della ricerca. Motiva la scelta con la continuità operativa. La valutazione vera e propria è nell'allegato, che non è disponibile: conformità formale e merito non si possono determinare.",
  "miglioramenti": [
   "Pubblicare insieme alla determina l'allegato «Valutazione comparativa per l'acquisizione di un software per la gestione del sistema informativo comunale» (A3)",
-  "Indicare data, parole chiave e elenco con link dei risultati della ricerca su Developers Italia (C2)",
-  "Nominare le soluzioni a riuso esaminate e, per ciascuna scartata, il requisito indispensabile non coperto (C4)",
-  "Stimare importi e durata di configurazione, installazione e manutenzione, con il costo di uscita (F2, F3)",
-  "Valutare SIMEL2EVO con i parametri delle LG: manutentore, dipendenze, PA che lo usano, vitalità, conformità dichiarata (C3)"
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia (C2)",
+  "Nominare le soluzioni a riuso esaminate e scartate e, per ciascuna, il requisito indispensabile non coperto (C4)",
+  "Stimare i costi di configurazione, manutenzione e uscita sulla durata prevista e confrontarli con quelli delle alternative (F2)",
+  "Indicare la classe dei dati e la qualifica ACN del servizio cloud o SaaS previsto (F6)"
  ],
  "_meta": {
   "sha256": "40809bc1857a9767c13e9fff21216a16571cf600ffedb47b38b1ea318b54d1bc",
   "url": "https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-p?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8222951&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:29:11+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:42:38+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.22786240000000002
+  "costo_usd": 0.21980500000000003
  },
  "_calcolato": {
   "completezza": "valutazione_in_altro_atto",
   "essenziali_mancanti": [
    "C4"
   ],
-  "indice_qualita": 0.27,
+  "indice_qualita": 0.29,
   "fasi": {
    "esigenze": {
     "presente": true,
-    "sforzo": "sommario"
+    "sforzo": "descritto"
    },
    "riuso_open_source": {
     "presente": true,
@@ -263,7 +263,17 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.67,
+    "riuso_open_source": 0.67,
+    "scelta": 0.5
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 16,
+   "somma_qualita": 14
+  }
  },
  "_controlli": []
 }

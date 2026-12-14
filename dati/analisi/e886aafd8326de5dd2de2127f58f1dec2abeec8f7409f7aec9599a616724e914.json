@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -10,9 +10,9 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
+   "qualita": 3,
    "citazione": "PNRR 1.4.1. CIG: B96A6F5758",
-   "nota": "Il documento indica ente, oggetto, CIG, data e il responsabile dell'Area Tecnica come firmatario. Requisito del progetto."
+   "nota": "Il documento indica ente, numero e data della determina, oggetto, CIG, importo e ruolo del responsabile che firma."
   },
   {
    "id": "A3",
@@ -20,31 +20,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni e non spiega perché non ci sono alternative. La delibera richiamata prevede una valutazione comparativa futura, non la contiene."
+   "nota": "Il documento non confronta soluzioni e non spiega perché non ci sono alternative. Richiama una delibera di Giunta che prevede una valutazione comparativa ancora da svolgere."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "il presente atto sarà pubblicato sull’Albo Pretorio online di questo Ente, al fine di",
-   "nota": "Il documento indica la pubblicazione all'Albo e il richiamo ad Amministrazione trasparente. Requisito del progetto."
+   "citazione": "il presente atto sarà pubblicato sull’Albo Pretorio online di questo Ente",
+   "nota": "Il documento prevede la pubblicazione all'Albo e richiama gli obblighi di Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "attivare una nuova casella e-mail di tipo “no-reply”, al fine di garantire la",
-   "nota": "Il fabbisogno è indicato con lo scopo (servizi della misura PNRR 1.4.1), senza requisiti indispensabili, vincoli di tempo o norme tecniche."
+   "citazione": "prosecuzione delle attività connesse alla misura PNRR 1.4.1 “Esperienza del cittadino”",
+   "nota": "Il documento descrive il fabbisogno (casella no-reply per il portale dei servizi), ma non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "rende necessaria per rendere più efficiente e interattivo il processo a supporto dei cittadini nella fase di",
-   "nota": "L'esigenza è descritta in termini funzionali; il fornitore compare solo nella scelta. Requisito del progetto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "è già fornitrice del servizio di assistenza software utilizzato da questo Comune",
+   "nota": "L'esigenza è espressa in termini funzionali. Il fornitore è scelto in continuità con il servizio in uso, motivazione generica che non spiega perché non si cambia."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento richiama che il fornitore è già fornitore dell'assistenza software, senza stimare costi di migrazione o formazione per altre soluzioni. Requisito del progetto."
+   "nota": "Il documento invoca la continuità con il fornitore attuale senza stimare i costi di un cambio (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso su Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso nel catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso od open source è nominato."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati o categorie: non li considera."
+   "nota": "Il documento non scarta candidati o categorie."
   },
   {
    "id": "D1",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source."
+   "nota": "Il documento non motiva l'impossibilità di ricorrere a soluzioni a riuso od open source."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto con lo sviluppo ex novo, né spiegazione della sua non proporzionalità."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo e non spiega perché lo sviluppo non è proporzionato."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati."
+   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati."
   },
   {
    "id": "F1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto con i criteri dell'art. 68 c. 1-bis."
+   "nota": "Il documento non confronta soluzioni secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "DI IMPEGNARE la somma complessiva di euro 200,08 (iva incl.) al capitolo 1042",
-   "nota": "È indicato solo il prezzo dell'offerta del fornitore scelto, senza ciclo di vita né altre soluzioni."
+   "nota": "Il documento indica il solo prezzo dell'offerta del fornitore scelto, senza ciclo di vita né confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -156,15 +156,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita."
+   "nota": "Il documento non indica un costo di uscita."
   },
   {
    "id": "F6",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non descrive il servizio come servizio cloud."
+   "nota": "La casella di posta è presumibilmente un servizio erogato in remoto dal fornitore; il documento non indica classe dei dati né qualifica ACN (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -187,8 +187,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "affidamento, l’impegno e l’affidamento dei servizi informatici in oggetto con Halley informatica s.r.l. fino a",
-   "nota": "La delibera richiamata lega l'affidamento alla conclusione di una valutazione futura, senza scadenza. Requisito del progetto."
+   "citazione": "Di autorizzare, nelle more delle suddette valutazioni e della conseguente procedura finalizzata al nuovo",
+   "nota": "Il documento lega l'affidamento alla conclusione di una valutazione futura, senza indicare una scadenza (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -199,7 +199,7 @@
   "E3",
   "F3"
  ],
- "indice_qualita": 0.2,
+ "indice_qualita": 0.19,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -227,25 +227,27 @@
   "I6"
  ],
  "confidenza": "media",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è una determina di affidamento diretto al fornitore già in uso: attivazione di una casella di posta no-reply per 200,08 euro, nell'ambito della misura PNRR 1.4.1. Descrive l'esigenza in modo funzionale e sommario. Non indica ricerche di riuso od open source. Non motiva la scelta proprietaria, non confronta alternative e non indica i requisiti di ammissione né il costo di uscita. La delibera richiamata rinvia la valutazione comparativa a una fase successiva.",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto"
+ ],
+ "sintesi": "Il documento è una determina di affidamento diretto a Halley Informatica, per 200,08 euro, dell'attivazione di una casella di posta no-reply. Il servizio estende quello già fornito da Halley. Le esigenze sono descritte in modo sommario e in termini funzionali. Il documento non indica ricerche di soluzioni a riuso od open source. Non contiene un confronto, una motivazione della scelta proprietaria, i requisiti di ammissione né il costo di uscita. Richiama una valutazione comparativa prevista dalla Giunta e non ancora svolta.",
  "miglioramenti": [
-  "Indicare data, parole chiave ed esito della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Motivare con riferimento a requisiti indispensabili perché nessuna soluzione a riuso od open source è adeguata (E1, A3)",
-  "Dichiarare interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati del servizio scelto (E3)",
-  "Stimare il costo complessivo, compreso il costo di uscita verso un altro fornitore (F2, F3)",
-  "Fissare una scadenza per concludere la valutazione comparativa prevista dalla delibera di Giunta (G5)"
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Motivare con i requisiti indispensabili perché nessuna soluzione a riuso od open source è adatta (E1)",
+  "Dichiarare il rispetto dei cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e di migrazione verso un altro fornitore (F3)",
+  "Indicare gli estremi e la scadenza della valutazione comparativa prevista dalla delibera di Giunta n. 76/2024 (A3, G5)"
  ],
  "_meta": {
   "sha256": "e886aafd8326de5dd2de2127f58f1dec2abeec8f7409f7aec9599a616724e914",
   "url": "https://www.halleyweb.com/spinete/de/attachment.php?serialDocumento=00C5WF02025C5&mosdoc=0",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:28:58+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T14:02:29+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1618944
+  "costo_usd": 0.177553
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -257,7 +259,7 @@
    "E3",
    "F3"
   ],
-  "indice_qualita": 0.2,
+  "indice_qualita": 0.19,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -280,14 +282,14 @@
   "merito": "basso",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 1.0,
+    "esigenze": 0.67,
     "riuso_open_source": 0.0,
-    "scelta": 0.14
+    "scelta": 0.12
    },
    "passi_merito": [
-    "indice 0.2 → basso"
+    "indice 0.19 → basso"
    ],
-   "requisiti_applicabili": 15,
+   "requisiti_applicabili": 16,
    "somma_qualita": 9
   }
  },

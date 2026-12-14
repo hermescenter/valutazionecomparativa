@@ -1,34 +1,34 @@
 {
- "versione_requisiti": "0.5",
- "tipo_documento": "determina_con_rinvio",
+ "versione_requisiti": "0.6",
+ "tipo_documento": "affidamento_in_house",
  "categoria_scelta": "riuso",
  "percorso": "completo",
  "completezza": "valutazione_in_altro_atto",
- "atto_richiamato": "\"Relazione di valutazione dello Studio di Fattibilità PROSA7 e individuazione dello scenario di riferimento\" della Direzione regionale Trasformazione digitale e Procurement (nota prot. n. 0648763 del 24 giugno 2026); \"Studio di Fattibilità del progetto PROSA7\" elaborato da LAZIOcrea S.p.A. (note prot. n. 0416005/2026 del 20 aprile 2026 e prot. n. 0620016/2026 del 16 giugno 2026)",
+ "atto_richiamato": "«Relazione di valutazione dello Studio di Fattibilità PROSA7 e individuazione dello scenario di riferimento», Direzione regionale Trasformazione digitale e Procurement, nota prot. n. 0648763 del 24 giugno 2026; Studio di Fattibilità PROSA7 (scheda POA 2026 codice P.RU.PROSA7.25) di LAZIOcrea S.p.A., note prot. n. 0416005/2026 e prot. n. 0620016/2026",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 3,
-   "citazione": "in relazione all’affidamento di cui al presente atto è stata utilizzata la piattaforma regionale S.Tel.La. ed è stato attribuito dall’ANAC il seguente codice identificativo di gara CIG: BC4D71394F",
-   "nota": "Il documento indica amministrazione, direzione e area, numero e data dell'atto, oggetto, CIG e ruoli di estensore, RUP e direttore."
+   "citazione": "Atto n. G09602 del 10/07/2026",
+   "nota": "Indica amministrazione, direzione e area, oggetto, CIG, data e ruoli di estensore, responsabile del procedimento e direttore. Requisito del progetto."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "viene effettuata un’analisi comparativa tecnico-economica tra la soluzione SEP già in uso presso la Città Metropolitana di Roma Capitale e la soluzione applicativa proposta dall’attuale fornitore del sistema Prosa",
-   "nota": "Il documento riporta un confronto fra tre scenari e i motivi della scelta di SEP; le due alternative non sono nominate come prodotti e il confronto completo è nello studio di fattibilità richiamato."
+   "citazione": "dal confronto degli scenari di sostituzione del sistema attualmente in esercizio (Pro.SA per il protocollo e la gestione documentale), è stata individuata nel riuso della piattaforma SEP già in uso presso la Città Metropolitana di Roma Capitale",
+   "nota": "Il documento riporta gli esiti di un confronto fra tre scenari (SEP, soluzione dell'attuale fornitore, una terza soluzione non nominata). Il confronto dettagliato è nello studio di fattibilità e nella relazione richiamati."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
+   "qualita": 2,
    "citazione": "La presente determinazione è pubblicata sul Bollettino Ufficiale della Regione Lazio e sul sito Internet istituzionale della Regione Lazio www.regione.lazio.it, Sezione Amministrazione trasparente.",
-   "nota": "Indica la pubblicazione in Amministrazione trasparente (requisito del progetto)."
+   "nota": "È prevista la pubblicazione della determina; non si dice se sono pubblicati lo studio di fattibilità e la relazione di valutazione. Requisito del progetto."
   },
   {
    "id": "B1",
@@ -36,7 +36,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "è stata prevista l'acquisizione e messa in esercizio di un nuovo Sistema che comprenda, tra le altre, le macrofunzioni di: protocollazione, gestione delle caselle PEC e-mail, assegnazione e presa in carico delle attività",
-   "nota": "Il documento elenca macrofunzioni, budget e il vincolo di tempo della scadenza del contratto; non distingue i requisiti indispensabili dagli altri."
+   "nota": "Sono indicati fabbisogno, macrofunzioni, budget pluriennale e vincolo di tempo (scadenza del contratto in essere); non sono distinti i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "la sostituzione del Sistema Pro.SA con una piattaforma di nuova generazione che soddisfi le necessità degli Enti regionali (Giunta, Consiglio, Parchi naturali)",
-   "nota": "Le esigenze sono descritte in termini funzionali; il prodotto SEP compare solo nella scelta (requisito del progetto)."
+   "nota": "Le esigenze sono descritte per funzioni; il prodotto SEP compare solo nella scelta."
   },
   {
    "id": "B5",
@@ -52,23 +52,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La continuità con il sistema attuale non è usata come motivo della scelta: il prodotto cambia."
+   "nota": "La continuità con il sistema in uso non è invocata come motivo della scelta: si sostituisce il sistema esistente."
   },
   {
    "id": "C2",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo Developers Italia (data, parole chiave, risultati); la soluzione SEP è individuata senza riferimento al catalogo."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "viene effettuata un’analisi comparativa tecnico-economica tra la soluzione SEP già in uso presso la Città Metropolitana di Roma Capitale e la soluzione applicativa proposta dall’attuale fornitore del sistema Prosa",
+   "nota": "Il documento indica che una soluzione a riuso di un'altra PA è stata esaminata, ma non menziona una ricerca sul catalogo Developers Italia né data, parole chiave o risultati."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "risulta nativamente conforme alle specifiche tecnologiche to-be (database PostgreSQL e Modello di Interoperabilità AgID",
-   "nota": "Per SEP il documento riporta copertura dei requisiti, interoperabilità, integrazione con ParER, PA che lo usa e maturità; non tratta protezione dei dati, sicurezza, accessibilità, manutentore e licenza."
+   "citazione": "dispone di un’integrazione nativa con il sistema di conservazione a norma ParER, già in uso in Regione",
+   "nota": "Per SEP sono riportati copertura dei requisiti, interoperabilità (Modello AgID), database, integrazione con ParER, PA che lo usa, maturità e rischio; protezione dei dati, sicurezza e accessibilità sono richiamate solo come quadro normativo."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non indica candidati a riuso o open source scartati: le alternative escluse sono la proposta del fornitore attuale e una terza soluzione non descritta."
+   "nota": "Il documento non indica lo scarto di candidati a riuso od open source: le alternative citate sono la soluzione dell'attuale fornitore e una terza soluzione non descritta."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso."
+   "nota": "È scelto il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso."
+   "nota": "È scelto il riuso."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso; nessun candidato open source distinto."
+   "nota": "È scelto il riuso (caso frequente «riuso scelto»)."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso; le competenze non sono invocate."
+   "nota": "È scelto il riuso e non si invocano le competenze."
   },
   {
    "id": "E1",
@@ -137,18 +137,18 @@
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "dispone di un’integrazione nativa con il sistema di conservazione a norma ParER, già in uso in Regione, azzera i rischi di interoperabilità per la conservazione digitale",
-   "nota": "Il confronto richiama costo complessivo, interoperabilità e autonomia di governance; sicurezza, protezione dei dati e livelli di servizio sono citati solo come quadro normativo."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "presenta il minore costo complessivo tra gli scenari esaminati",
+   "nota": "Costo complessivo e interoperabilità sono richiamati per la soluzione scelta, senza dati sulle alternative; livelli di servizio, sicurezza e protezione dei dati non sono confrontati nel documento."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "presenta il minore costo complessivo tra gli scenari esaminati",
-   "nota": "Il documento riporta gli importi della sola soluzione scelta; per gli scenari alternativi afferma il minor costo senza cifre, voci o perimetro."
+   "citazione": "la previsione economica complessiva per la realizzazione delle suddette attività di supporto tecnico-specialistico di adeguamento e di mantenimento è stata stimata nell’importo complessivo di euro 2.877.059,80",
+   "nota": "Sono riportati i costi per anno della sola soluzione scelta; non ci sono cifre per le alternative né il confronto fra installazione nel CED regionale e cloud."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima un costo di uscita; i costi di migrazione riguardano l'ingresso da Prosa."
+   "nota": "Il documento non indica un costo di uscita; non essenziale perché la scelta è il riuso."
   },
   {
    "id": "F6",
@@ -164,23 +164,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento prevede l'installazione presso il CED regionale o in cloud senza indicare classe dei dati né qualifica ACN (requisito del progetto)."
+   "nota": "È prevista l'installazione presso il CED regionale o in cloud, ma non sono indicate classe dei dati e qualifica ACN. Requisito del progetto."
   },
   {
    "id": "G1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "dal confronto degli scenari di sostituzione del sistema attualmente in esercizio (Pro.SA per il protocollo e la gestione documentale), è stata individuata nel riuso della piattaforma SEP",
-   "nota": "La decisione è collegata al confronto, ma il documento non dichiara criteri né pesi (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "con la quale viene valutata positivamente la soluzione SEP già in uso presso la Città Metropolitana di Roma Capitale",
+   "nota": "La decisione richiama la relazione di valutazione e lo studio di fattibilità; non sono indicati pesi o metodo. Requisito del progetto."
   },
   {
    "id": "G3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "è in corso di perfezionamento l’accordo con Città Metropolitana di Roma Capitale per disciplinare l’attività di Co-sviluppo e Manutenzione Evolutiva del software Open Source",
-   "nota": "Il documento prevede un accordo di co-sviluppo ma non indica titolarità del codice, licenza di rilascio delle modifiche né publiccode.yml (requisito del progetto)."
+   "citazione": "disciplinare l’attività di Co-sviluppo e Manutenzione Evolutiva del software Open Source relativo al sistema documentale e di protocollo",
+   "nota": "È previsto un accordo di co-sviluppo con l'ente cedente, ma non sono indicati titolarità del codice, licenza, publiccode.yml o allegati delle LG. Requisito del progetto."
   },
   {
    "id": "G5",
@@ -188,12 +188,10 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione. Requisito del progetto."
   }
  ],
- "essenziali_mancanti": [
-  "C2"
- ],
+ "essenziali_mancanti": [],
  "indice_qualita": 0.45,
  "fasi": {
   "esigenze": {
@@ -201,17 +199,15 @@
    "sforzo": "descritto"
   },
   "riuso_open_source": {
-   "presente": false,
-   "sforzo": "assente"
+   "presente": true,
+   "sforzo": "descritto"
   },
   "scelta": {
    "presente": true,
    "sforzo": "sommario"
   }
  },
- "fasi_mancanti": [
-  "riuso_open_source"
- ],
+ "fasi_mancanti": [],
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
@@ -224,31 +220,30 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "tipo_documento_incerto"
+  "tipo_documento_incerto",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina della Regione Lazio che recepisce lo studio di fattibilità di LAZIOcrea e affida in house il riuso del sistema documentale SEP della Città Metropolitana di Roma Capitale. Descrive le macrofunzioni richieste. Riporta le conclusioni di un confronto fra tre scenari. Per SEP indica copertura dei requisiti e interoperabilità. Non documenta la ricerca su Developers Italia e non riporta i costi delle alternative. La valutazione completa è nello studio di fattibilità e nella relazione richiamati, scritti in parte dall'affidatario.",
+ "sintesi": "La determina affida in house a LAZIOcrea l'acquisizione in riuso del sistema documentale SEP della Città Metropolitana di Roma Capitale. Rinvia allo studio di fattibilità di LAZIOcrea e alla relazione di valutazione del 24/06/2026, di cui riporta gli esiti. Descrive le esigenze per funzioni. Cita il confronto fra tre scenari e le caratteristiche di SEP. Non documenta la ricerca su Developers Italia, i costi delle alternative, il costo di uscita né la qualifica cloud. Lo studio è redatto dall'affidatario.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia svolta prima della scelta di SEP (C2)",
-  "Allegare o pubblicare lo studio di fattibilità e la relazione di valutazione richiamati, con il confronto completo fra i tre scenari (A3)",
-  "Riportare per ogni scenario i costi sul ciclo di vita con le stesse voci e la fonte dei prezzi, compreso il costo di uscita (F2, F3)",
-  "Indicare titolarità del codice, licenza di rilascio delle modifiche e publiccode.yml nell'accordo di co-sviluppo (G3)",
-  "Per l'opzione cloud indicare classe dei dati e qualifica ACN del servizio (F6)"
+  "Allegare o pubblicare lo studio di fattibilità e la relazione di valutazione richiamati, con il confronto fra i tre scenari (A3, A5)",
+  "Indicare data, parole chiave e risultati con link della ricerca sul catalogo Developers Italia (C2)",
+  "Riportare i costi complessivi di ciascuno scenario su un perimetro uguale, compresi installazione nel CED o in cloud e costo di uscita (F2, F3)",
+  "Indicare titolarità del codice, licenza e publiccode.yml per gli adeguamenti sviluppati in co-sviluppo (G3)",
+  "Indicare classe dei dati e qualifica ACN se si sceglie il cloud, e quando rifare la valutazione (F6, G5)"
  ],
  "_meta": {
   "sha256": "bd193466996a9faf29e5f3b882554282f2a871815845e8715190b85db486b8cb",
   "url": "https://www.regione.lazio.it/sites/default/files/amministrazione-trasparente/atti-procedure-affidamento/G09602-10072026.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:07:31+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:20:49+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.33522640000000004
+  "costo_usd": 0.374289
  },
  "_calcolato": {
   "completezza": "valutazione_in_altro_atto",
-  "essenziali_mancanti": [
-   "C2"
-  ],
+  "essenziali_mancanti": [],
   "indice_qualita": 0.45,
   "fasi": {
    "esigenze": {
@@ -256,19 +251,27 @@
     "sforzo": "descritto"
    },
    "riuso_open_source": {
-    "presente": false,
-    "sforzo": "assente"
+    "presente": true,
+    "sforzo": "descritto"
    },
    "scelta": {
     "presente": true,
     "sforzo": "sommario"
    }
   },
-  "fasi_mancanti": [
-   "riuso_open_source"
-  ],
+  "fasi_mancanti": [],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.5,
+    "scelta": 1.0
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 14,
+   "somma_qualita": 19
+  }
  },
  "_controlli": []
 }

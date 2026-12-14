@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,9 +10,9 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
+   "qualita": 3,
    "citazione": "CIG 994508823E - Affidamento per la fornitura delle licenze e la",
-   "nota": "Il documento indica ente, servizio, oggetto, CIG, numero e data, con i ruoli di dirigente, responsabile del procedimento e dell'istruttoria. Non indica chi ha redatto la valutazione comparativa (requisito del progetto)."
+   "nota": "Il documento indica ente, ufficio, oggetto, CIG, numero e data, e i ruoli di dirigente del servizio, responsabile del procedimento e responsabile dell'istruttoria."
   },
   {
    "id": "A3",
@@ -20,31 +20,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "si è proceduto ad una valutazione comparativa di tipo tecnico ed economico tra le",
-   "nota": "Il documento dichiara che la valutazione è stata svolta, senza nominare alternative né riportare il confronto. La dichiarazione non rinvia a un atto identificato."
+   "nota": "Il documento dichiara che la valutazione comparativa è stata svolta, ma non nomina alternative e non spiega perché non ce ne siano. È un'autodichiarazione, che vale 0. L'esclusiva del fornitore riguarda chi può vendere il prodotto, non la scelta del prodotto."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "dall'ultimo giorno di avvenuta pubblicazione all'Albo Pretorio della Città",
-   "nota": "È citata la pubblicazione all'Albo Pretorio della determina, non la pubblicazione della valutazione in Amministrazione trasparente (requisito del progetto)."
+   "citazione": "previste, ovvero dall'ultimo giorno di avvenuta pubblicazione all'Albo Pretorio della Città",
+   "nota": "Il documento cita la pubblicazione all'Albo Pretorio, non in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "licenza del modulo gestionale che possa essere l’interfaccia tra le imprese e l’Ente per la",
-   "nota": "Il documento elenca le funzioni richieste (domande di concessione, segnalazione di pronto intervento, coordinamento delle autorizzazioni) e le integrazioni con GIS, protocollo, PagoPA e SPID. Non distingue requisiti indispensabili e non, né indica vincoli di budget e tempo come esigenze."
+   "citazione": "di segnalare, a tutti i concessionari di pubblici servizi, i lavori di pronto intervento nel",
+   "nota": "Il documento descrive il fabbisogno con funzioni specifiche (domande di concessione, pronto intervento, coordinamento delle autorizzazioni). Non distingue i requisiti indispensabili da quelli non indispensabili e non indica vincoli di budget o di tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "prodotto software denominato: “GEO.WORKS”, per la gestione ed il controllo delle",
-   "nota": "Il prodotto è indicato già nell'oggetto e nella descrizione del fabbisogno; le funzioni sono presentate come caratteristiche di GEO.WORKS (requisito del progetto)."
+   "citazione": "licenza del modulo gestionale che possa essere l’interfaccia tra le imprese e l’Ente per la",
+   "nota": "Le esigenze sono scritte in termini funzionali. Però l'oggetto e le premesse indicano fin dall'inizio il prodotto GEO.WORKS, indicato come «in uso», e il documento non spiega perché non si cambia prodotto."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca esplicitamente la continuità con l'esistente come motivo della scelta; il motivo indicato è l'esclusiva del fornitore."
+   "nota": "Il documento non usa la continuità con l'esistente come motivo esplicito della scelta."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia; riporta solo la consultazione delle convenzioni Consip e del MePA."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso su Developers Italia. Indica soltanto la consultazione delle convenzioni Consip e del MePA."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso od open source è nominato."
+   "nota": "Il documento non nomina candidati a riuso o open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La scelta del proprietario esclude implicitamente riuso e open source senza alcuna motivazione specifica (requisito del progetto)."
+   "nota": "Scegliendo il proprietario, il documento scarta implicitamente le categorie riuso e open source, ma non dà alcuna motivazione (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica ricerche di soluzioni open source."
+   "nota": "Il documento non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -115,8 +115,8 @@
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "riscontrando che, allo stato attuale, la soluzione di",
-   "nota": "La scelta del proprietario è motivata con la formula «la più rispondente alle specifiche esigenze», senza indicare perché riuso od open source non soddisfano le esigenze. L'esclusiva del fornitore riguarda la scelta del contraente, non quella del prodotto."
+   "citazione": "soluzioni disponibili sul mercato, riscontrando che, allo stato attuale, la soluzione di",
+   "nota": "Il documento afferma che il proprietario è la soluzione più rispondente alle esigenze, ma non spiega perché il riuso e l'open source non le soddisfano. La frase riprende la norma."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto con lo sviluppo ex novo."
+   "nota": "Il documento non confronta la soluzione proprietaria con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,23 +132,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "interoperabilità con i software già in uso presso la Città metropolitana di Roma",
-   "nota": "È dichiarata solo l'interoperabilità con GIS, protocollo, PagoPA e SPID. Non sono indicati protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto."
+   "nota": "Dei 5 requisiti di ammissione è dichiarata solo l'interoperabilità (GIS, protocollo, PagoPA, SPID). Mancano protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Non c'è confronto fra soluzioni secondo i criteri del c. 1-bis; costo e interoperabilità sono riportati solo per la soluzione scelta."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "CONSIDERATO che il prezzo praticato è congruo, in relazione alla tipologia del servizio e",
+   "nota": "Il documento considera prezzo e interoperabilità della sola soluzione scelta, senza confrontarla con altre secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "03506780281, al prezzo di € 95.500,00 + IVA al 22% = € 116.510,00, fornendo un servizio",
-   "nota": "Il costo è dettagliato per voci (licenza, installazione, manutenzione, personalizzazione) con fonte MePA, ma solo per la soluzione scelta e per 12 mesi, senza ciclo di vita."
+   "citazione": "al prezzo di € 95.500,00 + IVA al 22% = € 116.510,00",
+   "nota": "Il documento riporta il costo di 12 mesi per voci separate, ricavato dall'offerta sul MePA, ma solo per la soluzione scelta e senza considerare il ciclo di vita."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita. Riporta che solo il fornitore può accedere e modificare i sorgenti, senza valutarne le conseguenze."
+   "nota": "Il documento non indica un costo di uscita, anche se riporta che soltanto il fornitore può accedere al codice sorgente."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 16/08/2023, anteriore all'applicazione del Regolamento ACN (1/8/2024)."
+   "nota": "Il documento è del 2023, prima dell'1/8/2024, e non indica un servizio cloud."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La decisione discende dall'esclusiva del fornitore e non da un confronto documentato (requisito del progetto)."
+   "nota": "La decisione non discende da un confronto riportato nel documento (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono acquistate 250 ore di personalizzazione; il documento non indica titolarità del codice, licenza aperta o publiccode.yml (requisito del progetto)."
+   "nota": "Sono acquistate 250 ore di personalizzazione, ma il documento non indica a chi appartiene il codice modificato né il suo rilascio (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicata la durata di 12 mesi, ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica una durata di 12 mesi e la possibilità di recesso in caso di nuove convenzioni Consip, ma non dice quando rifare la valutazione comparativa (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -199,7 +199,7 @@
   "E1",
   "F3"
  ],
- "indice_qualita": 0.15,
+ "indice_qualita": 0.19,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -228,23 +228,23 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "Determina di affidamento diretto in esclusiva di licenze, installazione, manutenzione e personalizzazione del software proprietario GEO.WORKS (95.500 € + IVA). Il documento descrive le funzioni richieste e le integrazioni. Non indica ricerche su Developers Italia né di soluzioni open source. La scelta del proprietario è motivata solo con una dichiarazione di valutazione svolta, senza alternative nominate. I costi riguardano solo la soluzione scelta, per 12 mesi, senza costo di uscita.",
+ "sintesi": "Il documento è una determina del 2023 che affida in esclusiva licenze, installazione, manutenzione e personalizzazione del software proprietario GEO.WORKS (95.500 € IVA esclusa). Descrive le esigenze funzionali per le autorizzazioni sul suolo pubblico. Non indica ricerche di riuso od open source. Per la scelta riporta solo la dichiarazione che la valutazione comparativa è stata svolta, senza alternative né motivazione. Mancano l'impossibilità motivata, il confronto con lo sviluppo ex novo, quattro requisiti di ammissione su cinque e il costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Indicare la ricerca di soluzioni open source su Developers Italia con i risultati e, per ogni soluzione scartata, il requisito indispensabile non coperto (D1, C4)",
-  "Motivare l'impossibilità di riuso e open source con riferimento a requisiti indispensabili e candidati nominati, e richiamarla nel dispositivo (E1, A3)",
-  "Stimare il costo complessivo sul ciclo di vita per tutte le soluzioni, compreso il costo di uscita (F2, F3)",
-  "Verificare e riportare i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)"
+  "Indicare data, parole chiave e risultati, con i link, della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Per ogni soluzione a riuso od open source trovata, indicare il requisito indispensabile non coperto e il costo o i tempi dell'adattamento (C4, E1)",
+  "Confrontare le soluzioni secondo i criteri dell'art. 68 c. 1-bis, con il costo complessivo sul ciclo di vita e il costo di uscita (F1, F2, F3)",
+  "Indicare per GEO.WORKS protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Indicare a chi appartiene il codice prodotto con le 250 ore di personalizzazione e come viene rilasciato (G3)"
  ],
  "_meta": {
   "sha256": "8cbae2b1406635339210d31acdaf958297f9ffb04c687ed235ac0d80e1c5da8a",
   "url": "https://web.archive.org/web/20240517231407id_/https://static.cittametropolitanaroma.it/uploads/DD_2820_16_08_2023.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:56:53+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:28:41+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.27183840000000004
+  "costo_usd": 0.273237
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -256,7 +256,7 @@
    "E1",
    "F3"
   ],
-  "indice_qualita": 0.15,
+  "indice_qualita": 0.19,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -281,13 +281,13 @@
    "medie_fasi": {
     "esigenze": 1.5,
     "riuso_open_source": 0.0,
-    "scelta": 0.25
+    "scelta": 0.38
    },
    "passi_merito": [
-    "indice 0.15 → basso"
+    "indice 0.19 → basso"
    ],
    "requisiti_applicabili": 18,
-   "somma_qualita": 8
+   "somma_qualita": 10
   }
  },
  "_controlli": []

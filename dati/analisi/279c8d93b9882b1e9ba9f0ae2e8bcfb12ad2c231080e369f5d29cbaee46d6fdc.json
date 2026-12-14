@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "riuso",
  "percorso": "semplificato",
@@ -11,24 +11,24 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l'implementazione del software \"ICARO EVO\". Impresa Maggioli spa - Spesa Euro 29.951,00",
-   "nota": "Il documento indica l'ente, il servizio, l'oggetto, il CUP, il numero e la data dell'atto e il ruolo di chi firma (dirigente di servizio, RUP). Non riporta il CIG e non dice chi ha redatto la valutazione sul riuso (requisito del progetto)."
+   "citazione": "REG. DET. DIR. N. 2490 / 2025",
+   "nota": "Il documento indica l'ente, il servizio, l'oggetto, il CUP, la data e i ruoli (dirigente, RUP). Il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "piattaforma SIMEL2 è stata individuata come la soluzione che risponde in modo più",
-   "nota": "Il documento richiama un'analisi comparativa nel catalogo, ma non nomina le alternative esaminate e non le confronta. La «Relazione sul Riuso» è citata solo per titolo, senza data né numero, quindi non è un rinvio identificato."
+   "citazione": "a seguito di un'analisi comparativa nel Catalogo dei Software a Riuso per la PA, la",
+   "nota": "Il documento richiama un'analisi comparativa nel catalogo, ma non nomina altre soluzioni e non le confronta."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "5. di dare atto che il presente atto viene pubblicato all'Albo Pretorio online del",
-   "nota": "Il documento prevede la pubblicazione all'Albo pretorio, non nella sezione Amministrazione trasparente (requisito del progetto)."
+   "citazione": "di dare atto che il presente atto viene pubblicato all'Albo Pretorio online del",
+   "nota": "È prevista la pubblicazione all'Albo Pretorio, non in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,7 +36,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "ha evidenziato la stringente necessità di sostituire l'attuale software di gestione del",
-   "nota": "Il fabbisogno è descritto con elementi del caso: gestione del personale, servizi sociali e sociosanitari, contabilità, gestione documentale, interoperabilità con GEPI, LEPS. Non distingue fra requisiti indispensabili e non indispensabili e non indica vincoli di budget e di tempo per l'intera piattaforma."
+   "nota": "Il documento descrive i fabbisogni per area (personale, servizi sociali, contabilità, documentale, interoperabilità, cybersicurezza). Non separa i requisiti indispensabili dagli altri e non indica vincoli di budget o di tempo."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "personale, dotarsi di un sistema integrato per i servizi sociali e sociosanitari,",
-   "nota": "Le esigenze descrivono funzioni. I nomi dei prodotti (SIMEL2, ICARO EVO) compaiono solo nella scelta. Requisito del progetto."
+   "nota": "Le esigenze sono descritte come funzioni. Il prodotto compare solo nella scelta."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con l'esistente per scegliere il software. Motiva con la manutenzione solo l'affidamento al fornitore."
+   "nota": "La continuità con l'esistente non è invocata per scegliere il prodotto."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "a seguito di un'analisi comparativa nel Catalogo dei Software a Riuso per la PA, la",
-   "nota": "Il documento dichiara una ricerca nel catalogo del riuso, ma non ne indica la data, le parole chiave e i risultati con i link."
+   "nota": "Il documento dichiara la consultazione del catalogo. Non indica data, parole chiave, risultati né link."
   },
   {
    "id": "C3",
@@ -68,15 +68,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "requisiti di interoperabilità, sicurezza informatica e conformità normativa, in",
-   "nota": "Per SIMEL2 il documento dichiara interoperabilità e sicurezza rinviando alla Relazione sul Riuso, che non è allegata. Non tratta protezione dei dati, accessibilità, dipendenze, competenze, PA che lo usano e vitalità. Indica il manutentore (Maggioli)."
+   "nota": "Per SIMEL2 dichiara interoperabilità e sicurezza, rinviando alla Relazione sul Riuso, che non è allegata. Mancano protezione dei dati, accessibilità e i parametri di qualità (PA che lo usano, vitalità, dipendenze)."
   },
   {
    "id": "C4",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non scarta candidati o categorie in modo esplicito."
+   "nota": "Il documento presenta SIMEL2 come la soluzione «più completa» rispetto ad altre, ma non nomina le soluzioni scartate e non motiva lo scarto (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso."
+   "nota": "La scelta è il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso; percorso semplificato."
+   "nota": "La scelta è il riuso e il percorso è semplificato."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Si sceglie il riuso: non ci sono candidati open source distinti."
+   "nota": "Non è indicato nessun candidato open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta dichiarata non è proprietaria."
+   "nota": "La scelta è il riuso."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta dichiarata non è proprietaria."
+   "nota": "La scelta è il riuso."
   },
   {
    "id": "E3",
@@ -132,23 +132,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta dichiarata non è proprietaria."
+   "nota": "La scelta è il riuso."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "soluzione è conforme al principio \"Do No Significant Harm\" (DNSH) e ai requisiti di",
-   "nota": "Il documento dichiara per la sola soluzione scelta interoperabilità e cybersicurezza. Non confronta soluzioni su costo complessivo, formati aperti, protezione dei dati e livelli di servizio."
+   "citazione": "interoperabilità e il rispetto dei requisiti di cybersicurezza;",
+   "nota": "Interoperabilità e sicurezza sono citate come esigenze e dichiarate per la soluzione scelta, senza confronto con altre soluzioni e senza gli altri criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "pari a € 24.550,00 + IVA (22%). La fatturazione avverrà in un'unica soluzione alla",
-   "nota": "Il documento indica solo il costo della fase di assessment. Non stima il costo delle fasi successive (installazione, migrazione, formazione) né il canone SaaS sul ciclo di vita."
+   "citazione": "il costo per le prestazioni professionali relative a questo servizio di assessment è",
+   "nota": "È indicato solo il costo dell'assessment. Mancano i costi del ciclo di vita (canone SaaS, implementazione, migrazione) e il confronto."
   },
   {
    "id": "F3",
@@ -156,15 +156,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita. La migrazione citata riguarda l'ingresso nella nuova piattaforma. Non essenziale perché la scelta non è proprietaria."
+   "nota": "Il documento non indica un costo di uscita. Per il riuso il requisito non è essenziale."
   },
   {
    "id": "F6",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Service\" (SaaS) ed è qualificata da AGID e pubblicata sul Cloud Marketplace6. La",
-   "nota": "Il documento dichiara una qualifica AgID del servizio SaaS senza estremi. Non indica la classe dei dati né la qualifica ACN (requisito del progetto)."
+   "citazione": "(SaaS) ed è qualificata da AGID e pubblicata sul Cloud Marketplace6",
+   "nota": "Il documento dichiara una qualifica AgID ma non indica la classe dei dati né la qualifica ACN, e non cita una fonte (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'atto riguarda l'analisi preliminare e la parametrizzazione. Non risulta lo sviluppo o la modifica del codice."
+   "nota": "Il documento non prevede lo sviluppo o la modifica del software, solo l'analisi preliminare e la parametrizzazione."
   },
   {
    "id": "G5",
@@ -191,8 +191,10 @@
    "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
- "essenziali_mancanti": [],
- "indice_qualita": 0.36,
+ "essenziali_mancanti": [
+  "C4"
+ ],
+ "indice_qualita": 0.33,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -209,7 +211,7 @@
  },
  "fasi_mancanti": [],
  "conformita_formale": "conforme",
- "merito": "alto",
+ "merito": "medio",
  "segnali": [
   "I2",
   "I4",
@@ -218,33 +220,34 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "tipo_documento_incerto",
-  "allegato_mancante",
   "esito_vicino_alla_soglia",
+  "allegato_mancante",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Determina di affidamento diretto a Maggioli dell'analisi preliminare per ICARO EVO, modulo di SIMEL2, dichiarato software a riuso. Il documento descrive le esigenze di più servizi. Richiama una ricerca nel catalogo del riuso e una Relazione sul Riuso, che non è allegata né identificata. Non riporta la data, le parole chiave e le alternative della ricerca. Non contiene il costo complessivo sul ciclo di vita, il costo di uscita e la classe dei dati per il servizio SaaS.",
+ "sintesi": "Il documento è una determina a contrarre per l'assessment di ICARO EVO, modulo di SIMEL2, scelto a riuso. Descrive le esigenze in termini funzionali. Dichiara un'analisi comparativa nel catalogo del riuso senza data, parole chiave né soluzioni scartate. Rinvia a una Relazione sul Riuso non allegata. Manca un costo complessivo con il costo di uscita. La scelta del riuso è dichiarata. Il merito resta medio soprattutto per requisiti del progetto (C4, G5).",
  "miglioramenti": [
   "Indicare data, parole chiave e risultati con link della ricerca sul catalogo Developers Italia (C2)",
-  "Identificare la Relazione sul Riuso con numero, data e ufficio, oppure allegarla, e nominare le alternative confrontate (A3)",
-  "Valutare SIMEL2/ICARO EVO anche su protezione dei dati, accessibilità, PA che lo usano e vitalità (C3)",
-  "Stimare il costo complessivo di tutte le fasi e del canone SaaS sul ciclo di vita, con il costo di uscita (F2, F3)",
-  "Indicare la classe dei dati trattati e gli estremi della qualifica ACN del servizio cloud (F6)"
+  "Nominare le soluzioni a riuso scartate e per ciascuna il requisito indispensabile non coperto (C4)",
+  "Allegare o identificare con numero e data la Relazione sul Riuso, con protezione dei dati, accessibilità e parametri di qualità di SIMEL2 (C3)",
+  "Stimare il costo complessivo sul ciclo di vita (canone SaaS, implementazione, migrazione) e il costo di uscita (F2, F3)",
+  "Indicare la classe dei dati e la qualifica ACN del servizio SaaS, con la fonte (F6)"
  ],
  "_meta": {
   "sha256": "279c8d93b9882b1e9ba9f0ae2e8bcfb12ad2c231080e369f5d29cbaee46d6fdc",
   "url": "https://bandieconcorsi.comune.trieste.it/contenuti/allegati/dim_2490_2025.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:17:05+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:47:08+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.24127839999999998
+  "costo_usd": 0.227837
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
-  "essenziali_mancanti": [],
-  "indice_qualita": 0.36,
+  "essenziali_mancanti": [
+   "C4"
+  ],
+  "indice_qualita": 0.33,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -261,18 +264,18 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "alto",
+  "merito": "medio",
   "spiegazione": {
    "medie_fasi": {
     "esigenze": 2.0,
-    "riuso_open_source": 1.0,
+    "riuso_open_source": 0.67,
     "scelta": 0.8
    },
    "passi_merito": [
-    "indice 0.36 → medio",
-    "scelta riuso: +1 → alto"
+    "indice 0.33 → basso",
+    "scelta riuso: +1 → medio"
    ],
-   "requisiti_applicabili": 12,
+   "requisiti_applicabili": 13,
    "somma_qualita": 13
   }
  },

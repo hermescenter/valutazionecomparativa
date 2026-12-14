@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -10,9 +10,9 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 3,
-   "citazione": "il Responsabile della Funzione Organizzativa “Acquisti a Affari Corporate”:",
-   "nota": "Il documento indica ente, oggetto, riferimento DB20_176, CUI, date (16 e 18 dicembre 2020) e i ruoli di chi redige e approva. Il CIG non c'è, coerente con un atto di indizione."
+   "qualita": 2,
+   "citazione": "Torino, 18 dicembre 2020",
+   "nota": "Il documento identifica ente, oggetto, codice di procedura DB20_176, CUI, data e funzioni che firmano. Non indica il CIG (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "La Tabella 1 sintetizza i risultati della software selection finale.",
-   "nota": "Il documento nomina tre soluzioni, le confronta su requisiti funzionali, compatibilità tecnologica e canoni, e motiva la scelta. Il Business Case di dettaglio (Allegato A) è omesso."
+   "nota": "Il documento confronta tre soluzioni nominate con una tabella su requisiti funzionali, compatibilità tecnologica e prezzi. Il Business Case con l'analisi completa è omesso."
   },
   {
    "id": "A5",
@@ -28,63 +28,63 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicato. Requisito del progetto."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "1.200 Utenti che effettuano regolarmente la rendicontazione delle ore lavorate",
-   "nota": "Il documento descrive il fabbisogno, i volumi, le funzioni richieste, il vincolo on-premise, la durata e il budget. Non separa in modo esplicito i requisiti indispensabili da quelli desiderabili."
+   "citazione": "pianificazione a risorse infinite, l’assenza di viste dettagliate e facilmente",
+   "nota": "Il documento descrive fabbisogno, volumi di utenti e piani, funzioni richieste, vincolo on-premise e budget. Non distingue in modo esplicito i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Portfolio Management\n    •   Enterprise Resource Planning",
-   "nota": "Le esigenze sono espresse come funzioni (portfolio, risorse, progetti, time tracking) e il prodotto compare solo nella fase di scelta."
+   "citazione": "si ritiene ora che l’acquisizione di una singola soluzione software di Project Portfolio e Resource Management consenta di svolgere a livello aziendale le seguenti funzioni",
+   "nota": "Le esigenze sono descritte per funzioni; il prodotto compare solo nella fase di scelta."
   },
   {
    "id": "B5",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "il software è realizzato con linguaggi e architetture note e diffuse, nonché già utilizzate e conosciute all’interno del Consorzio stesso",
-   "nota": "Il documento usa come criterio la compatibilità con le tecnologie già in uso, ma non stima il costo di formazione o di migrazione per le diverse soluzioni. Requisito del progetto."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la continuità con il prodotto in uso, che anzi intende sostituire."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "la non sussistenza di una piattaforma, un prodotto o una soluzione a riuso nei cataloghi messi a disposizione nell’ambito della P.A.;",
-   "nota": "Il documento dichiara l'esito della ricerca a riuso ma non nomina Developers Italia e non riporta data, parole chiave o risultati."
+   "citazione": "la non sussistenza di una piattaforma, un prodotto o una soluzione a riuso nei cataloghi messi a disposizione nell’ambito della P.A.",
+   "nota": "Il documento dichiara l'esito della ricerca di soluzioni a riuso senza indicare catalogo, data, parole chiave o risultati."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "sottoposto a un’analisi più approfondita al fine di verificare la effettiva capacità di rispondere alle esigenze",
-   "nota": "I candidati open source sono valutati su copertura dei requisiti, tecnologie, installazione, documentazione e prezzi. Non sono dichiarate interoperabilità, protezione dei dati, sicurezza e accessibilità, né le PA che li usano."
+   "citazione": "che sono stati testati nelle loro versioni trial.",
+   "nota": "I tre candidati sono valutati su copertura dei requisiti, compatibilità con le tecnologie in uso e prezzi. Mancano la conformità dichiarata (interoperabilità, dati, sicurezza, accessibilità), il manutentore, le PA che li usano e la vitalità."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "anche la versione\n“Corporate” non soddisfa pienamente le funzionalità di Portfolio Management per\nle quali, non essendo previste in add-on già disponibili, si richiederebbero sviluppi\nappositi.",
-   "nota": "Ogni candidato scartato ha un motivo specifico (Portfolio Management per OrangeScrum, tecnologie e costi per Project-Open). Il documento non stima il costo o i tempi dell'adattamento, e non spiega quale requisito manca alla versione community di OpenPPM. Requisito del progetto."
+   "citazione": "anche la versione “Corporate” non soddisfa pienamente le funzionalità di Portfolio Management",
+   "nota": "Ogni soluzione scartata ha un motivo specifico (Portfolio Management per OrangeScrum; installazione, tecnologie e prezzo per Project-Open). Il costo degli sviluppi di adattamento non è stimato (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "tramite motori di software selection dedicati al Project Management1",
-   "nota": "La ricerca open source usa portali commerciali (Capterra, G2 e altri) e nomina tre risultati, ma il documento non indica una ricerca su Developers Italia, né date o parole chiave."
+   "citazione": "tramite motori di software selection dedicati al Project Management",
+   "nota": "La ricerca open source è fatta su motori commerciali (Capterra, G2 e altri), con tre risultati nominati; il documento non indica Developers Italia, né date o parole chiave."
   },
   {
    "id": "D3",
@@ -92,39 +92,39 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non menziona il catalogo europeo EU OSS. Requisito del progetto."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo EU OSS Catalogue (requisito del progetto)."
   },
   {
    "id": "D4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Orange Scrum è un software open-source con licenza di tipo GNU General Public License version 3.0 (GPLv3).",
-   "nota": "Per ciascun candidato è indicata la licenza GPLv3. Il documento non analizza la compatibilità della licenza con l'uso previsto."
+   "citazione": "Orange Scrum è un software open-source con licenza di tipo GNU General Public License version 3.0 (GPLv3)",
+   "nota": "La licenza GPLv3 è indicata per ciascun candidato; non è discussa la compatibilità della licenza con l'uso previsto."
   },
   {
    "id": "D6",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
-   "citazione": "è stato evidenziato che il software è stato sviluppato utilizzando tecnologie a prima vista poco diffuse e mai utilizzate in CSI.",
-   "nota": "L'argomento delle tecnologie non note è usato per Project-Open insieme a difficoltà di installazione e costi. Sono state considerate le versioni fornite dal produttore. Requisito del progetto."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "sviluppato utilizzando tecnologie a prima vista poco diffuse e mai utilizzate in CSI.",
+   "nota": "La mancanza di esperienza interna sulle tecnologie concorre allo scarto di Project-Open; il documento considera le edizioni del produttore ma non l'erogazione come servizio come alternativa alle competenze interne (requisito del progetto)."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "non è stato possibile individuare valide alternative\nequivalenti a Talaia Open PPM che presentassero tutte le caratteristiche ricercate\ndal Consorzio",
-   "nota": "La motivazione si lega a requisiti (portfolio, allocazione risorse, tracciamento costi) e a candidati nominati. Non sono stimati costi o tempi per adattare le alternative open source, inclusa la versione community di OpenPPM."
+   "citazione": "per questa ragione il sw OrangeScrum scaricabile liberamente non possiede tutti i requisiti necessari individuati come fondamentali in fase di analisi",
+   "nota": "La scelta della versione a subscription è motivata con requisiti non coperti dalle versioni a licenza aperta dei candidati nominati; mancano costi o tempi di adattamento."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "la non percorribilità dello sviluppo in proprio del prodotto per considerazioni di tipo economico (vista la complessità di progettazione e le risorse necessarie)",
-   "nota": "Lo sviluppo ex novo è escluso con un motivo generico, senza stima di costi o tempi."
+   "citazione": "la non percorribilità dello sviluppo in proprio del prodotto per considerazioni di tipo economico",
+   "nota": "Lo sviluppo ex novo è escluso per costi e tempi, senza stime."
   },
   {
    "id": "E3",
@@ -132,23 +132,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "unitamente alla disponibilità dei dati generati in formati accessibili e correntemente in uso dal CSI",
-   "nota": "Sono indicati la disponibilità dei dati, il database aperto e le API. Il documento non dichiara sicurezza e accessibilità; sulla protezione dei dati dice solo che la normativa si applica."
+   "nota": "Il documento cita disponibilità dei dati, database aperto e API; non dichiara sicurezza e accessibilità, e per la protezione dei dati indica solo che l'acquisto rientra nell'ambito della normativa."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Compatibilità\n                                                  Project       con pile",
-   "nota": "Il confronto copre requisiti funzionali, compatibilità tecnologica, prezzi e attenzione al lock-in. Non copre sicurezza, protezione dei dati e livelli di servizio."
+   "citazione": "avere a disposizione un database aperto ed eventuali API per facilitare la costruzione di report",
+   "nota": "Il confronto considera costo, interfacce aperte e lock-in; sicurezza, protezione dei dati e livelli di servizio non sono confrontati."
   },
   {
    "id": "F2",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Prezzi canone\n  Prodotto                                       Portfolio   tecnologiche\n                 Manag.           Manag.                                      per supporto2",
-   "nota": "Per i candidati sono riportati solo canoni di supporto indicativi, su periodi diversi (3 anni contro 1 anno). Mancano costi del ciclo di vita, integrazione e perimetro comune; l'importo scelto deriva da una quotazione informale del fornitore."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "L’importo a base d’asta per i servizi di implementazione e manutenzione è stato determinato sulla base di una quotazione informale del Fornitore.",
+   "nota": "I costi della soluzione scelta sono ripartiti in voci con fonte; per i candidati i prezzi sono indicativi e con perimetro diverso (3 anni contro 1 anno), senza ciclo di vita completo."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "è stata posta particolare attenzione sul ridurre al minimo la potenziale situazione di lock-in finale",
-   "nota": "Il rischio di lock-in è citato e mitigato con il codice sorgente e i dati, ma il costo di uscita non è stimato."
+   "nota": "Il rischio di lock-in è citato con misure di riduzione (codice sorgente, formati dei dati), ma il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -164,23 +164,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, anteriore all'1/8/2024; la soluzione è inoltre on-premise."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024; la soluzione è on-premise."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il processo di ricerca e selezione dello strumento oggetto di acquisizione ha quindi\nidentificato il software Talaia Open PPM come la soluzione più adatta",
-   "nota": "La scelta discende dalla tabella di confronto; non sono usati pesi. Requisito del progetto."
+   "citazione": "identificato il software Talaia Open PPM come la soluzione più adatta per i seguenti motivi",
+   "nota": "La scelta discende dalla tabella di confronto; non sono usati pesi."
   },
   {
    "id": "G3",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "è possibile acquisire codice sorgente funzionante e aggiornato",
-   "nota": "È previsto un servizio di supporto alle integrazioni (120 giorni). Il documento cita l'acquisizione del codice sorgente ma non la titolarità del codice sviluppato, il rilascio con licenza aperta o publiccode.yml. Requisito del progetto."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento descrive implementazione, manutenzione e supporto alle integrazioni, senza indicare sviluppo o modifica del software; da verificare se il supporto alle integrazioni comporta sviluppo."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione alla scadenza dei 36 mesi. Requisito del progetto."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [],
@@ -219,25 +219,26 @@
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
+  "tipo_documento_incerto",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Provvedimento di indizione del CSI-Piemonte (dicembre 2020), con le motivazioni allegate, per l'affidamento diretto di Talaia OpenPPM. È la versione a subscription, non a licenza aperta, di un prodotto GPLv3. Le esigenze sono descritte con funzioni e volumi. Il riuso è escluso con una sola frase, senza indicare la ricerca su Developers Italia. Tre candidati open source, trovati su portali commerciali, sono confrontati in tabella. Mancano un TCO con perimetro comune e il costo di uscita. Il Business Case allegato è omesso.",
+ "sintesi": "Il documento è un provvedimento di affidamento diretto del 2020. Contiene in allegato le motivazioni e sceglie Talaia OpenPPM, cioè la versione a subscription di un prodotto open source. Le esigenze sono descritte per funzioni e volumi. Per la ricerca a riuso il documento riporta solo l'esito. Tre candidati GPLv3 sono provati e messi a confronto in una tabella. Mancano la ricerca su Developers Italia, la stima del costo di uscita e un TCO con lo stesso perimetro per tutti. Il Business Case allegato è omesso.",
  "miglioramenti": [
   "Indicare data, parole chiave e risultati con link della ricerca a riuso e open source su Developers Italia (C2, D1)",
-  "Calcolare per ciascun candidato il costo complessivo su 36 mesi con lo stesso perimetro, includendo integrazioni e costo di uscita (F2, F3)",
-  "Spiegare quale requisito indispensabile non copre la versione community di OpenPPM e stimare costi e tempi per adattarla (E1, C4)",
-  "Dichiarare per la soluzione scelta sicurezza, accessibilità e protezione dei dati, con riscontro contrattuale (E3)",
-  "Indicare la titolarità del codice sviluppato con il supporto alle integrazioni e il suo rilascio con licenza aperta (G3)"
+  "Stimare il costo di uscita e confrontare il costo sul ciclo di vita con lo stesso perimetro per tutti i candidati (F3, F2)",
+  "Dichiarare per la soluzione scelta sicurezza, accessibilità, protezione dei dati ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare costi e tempi degli sviluppi necessari ad adattare le versioni open source scartate (C4, E1)",
+  "Indicare quando rifare la valutazione, per esempio alla scadenza dei 36 mesi (G5)"
  ],
  "_meta": {
   "sha256": "1e5d754ff7c10290c94460a782b361b9544d9a657615bc167188e3ea59dc29c6",
   "url": "https://trasparenza.csi.it/media/3629/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:23:55+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:38:02+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2923744
+  "costo_usd": 0.29451700000000003
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -259,7 +260,19 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "medio"
+  "merito": "medio",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.29,
+    "scelta": 1.62
+   },
+   "passi_merito": [
+    "indice 0.47 → medio"
+   ],
+   "requisiti_applicabili": 20,
+   "somma_qualita": 28
+  }
  },
  "_controlli": []
 }

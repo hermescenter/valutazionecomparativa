@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "ordinativo_convenzione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "n. 150 licenze software Office professional",
-   "nota": "Il modulo indica ente, ufficio, oggetto, CIG, data di creazione e punto ordinante. Non indica chi ha redatto o approvato una valutazione comparativa (requisito del progetto)."
+   "nota": "Il modulo indica ente, ufficio, oggetto, CIG, data dell'ordine, punto ordinante e chi ha istruito l'ordine. Non c'è un documento di valutazione con redattore e approvazione (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "aver operato la scelta del software: 1) all’esito della valutazione comparativa di tipo tecnico ed",
-   "nota": "È una dichiarazione standard del modulo Consip: non nomina soluzioni alternative né riporta un confronto. Vale come autodichiarazione."
+   "citazione": "",
+   "nota": "C'è solo la dichiarazione prestampata di aver operato la scelta all'esito della valutazione comparativa ex art. 68 CAD. È un'autodichiarazione: non nomina alternative e non dà motivazioni del caso."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicata una valutazione comparativa (requisito del progetto)."
+   "nota": "Il documento non dice dove sia pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -43,8 +43,8 @@
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "",
-   "nota": "L'oggetto è definito direttamente come prodotto di marca (Office Professional Plus 2019) senza esigenze funzionali (requisito del progetto)."
+   "citazione": "Marca: Microsoft",
+   "nota": "L'oggetto è un prodotto con marchio (Office Professional Plus 2019) senza esigenze funzionali né motivazione del riferimento al marchio."
   },
   {
    "id": "B5",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca su Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Nessun candidato a riuso od open source è nominato."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta esplicitamente candidati o categorie."
+   "nota": "Il documento non scarta candidati né categorie in modo esplicito."
   },
   {
    "id": "D1",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source."
+   "nota": "Nessun candidato open source è nominato."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source."
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta acquisto e sviluppo ex novo."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non tratta i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
+   "nota": "Il documento non tratta i 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis."
+   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicato solo il prezzo di acquisto del prodotto scelto (65.017,50 € IVA esclusa), senza costo sul ciclo di vita né confronto."
+   "nota": "Il documento riporta solo il prezzo della soluzione ordinata (65.017,50 euro IVA esclusa), senza costo sul ciclo di vita né confronto."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima un costo di uscita."
+   "nota": "Il documento non stima il costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, anteriore al Regolamento ACN; non riguarda un servizio cloud."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024; non si tratta di un servizio cloud."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
+   "nota": "Il documento non riporta un confronto da cui discenda la decisione (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Acquisto di licenze, senza sviluppo o modifica di software."
+   "nota": "L'ordine riguarda licenze, senza sviluppo né modifica di software."
   },
   {
    "id": "G5",
@@ -230,23 +230,23 @@
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "Il documento è un ordine diretto sulla convenzione Consip Licenze Software Multibrand 2, Lotto 2: 150 licenze Microsoft Office Professional Plus 2019, per 65.017,50 € IVA esclusa. Non descrive esigenze e non indica ricerche di soluzioni a riuso od open source. Per la scelta contiene solo la dichiarazione standard del modulo sulla valutazione svolta. Il documento non richiama una valutazione identificata. L'adesione alla convenzione è un canale di acquisto: la scelta del prodotto va motivata, salvo adesione obbligatoria.",
+ "sintesi": "Il documento è un ordine diretto in convenzione Consip (Licenze Software Multibrand 2, lotto Microsoft) per 150 licenze Office Professional Plus 2019, per 65.017,50 euro IVA esclusa. Non descrive esigenze, non indica ricerche di riuso od open source e non confronta soluzioni. Contiene solo la dichiarazione prestampata di aver svolto la valutazione comparativa ex art. 68 CAD, senza indicarne gli estremi. Per la convenzione, la scelta del prodotto va motivata, salvo adesione obbligatoria.",
  "miglioramenti": [
-  "Allegare o richiamare con numero, data e ufficio la valutazione comparativa che ha portato alla scelta del prodotto (A3).",
-  "Descrivere le esigenze in termini di funzioni (produttività d'ufficio, formati, integrazioni) senza indicare il marchio (B1, B4).",
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per il riuso e per l'open source (C2, D1).",
-  "Motivare perché nessuna soluzione open source o a riuso soddisfa i requisiti indispensabili, nominando i candidati esaminati (E1).",
-  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita, per tutte le soluzioni (F2, F3)."
+  "Pubblicare o richiamare con numero, data e ufficio l'atto che contiene la valutazione comparativa (A3)",
+  "Descrivere le esigenze in termini di funzioni e requisiti indispensabili, senza riferimento al marchio, o motivare il riferimento al prodotto (B4, B1)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Motivare perché nessuna soluzione a riuso od open source soddisfa le esigenze, con riferimento a candidati nominati (E1)",
+  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita, e verificare l'esportazione dei dati in formato aperto (F2, F3, E3)"
  ],
  "_meta": {
   "sha256": "6eab274b44c2156a7e567136cd7175ac6d687365491d59c72d3928c99547b601",
   "url": "https://presidenza.governo.it/AmministrazioneTrasparente/BandiContratti/ANAC_ALLEGATI_PUB/cntr_168588_168591_Contratto_13659.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:36:59+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:50:34+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1259504
+  "costo_usd": 0.12423299999999998
  },
  "_calcolato": {
   "completezza": "modulo_d_ordine",
@@ -280,7 +280,17 @@
    "scelta"
   ],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 0.0,
+    "riuso_open_source": 0.0,
+    "scelta": 0.0
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 16,
+   "somma_qualita": 2
+  }
  },
  "_controlli": []
 }

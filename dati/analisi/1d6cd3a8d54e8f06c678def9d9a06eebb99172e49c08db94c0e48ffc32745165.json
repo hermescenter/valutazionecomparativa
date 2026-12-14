@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "open_source",
  "percorso": "completo",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "per l’approvvigionamento in oggetto, il Responsabile Unico del Procedimento",
-   "nota": "Sono indicati ente, oggetto, data della seduta, CUI, RUP e funzioni firmatarie per ruolo. Il CIG non è indicato."
+   "nota": "Il documento indica l'ente, l'oggetto, la data (CdA del 30/09/2020), il CUI, il RUP per ruolo e le funzioni che firmano l'Allegato A. Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Lo scenario di mantenimento delle subscription Red Hat è stato dunque",
-   "nota": "Il mantenimento di Red Hat è confrontato con tre alternative open source nominate (CentOS, WildFly, 389 Directory Server), con stime dei costi. Il Business Case (Allegato A.1) è omesso."
+   "citazione": "Lo scenario di mantenimento delle subscription Red Hat è stato dunque confrontato rispetto ad uno scenario alternativo di migrazione verso analoghi prodotti software open source, senza il supporto di un vendor.",
+   "nota": "Il documento nomina le alternative (CentOS, WildFly, 389 Directory Server) e le confronta con costi stimati. Non segue tutto il percorso delle LG: manca la ricerca nei cataloghi."
   },
   {
    "id": "A5",
@@ -35,56 +35,56 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "i prodotti open source utilizzati siano corredati di un supporto in grado di garantire,",
-   "nota": "Sono descritti il fabbisogno (quantità per prodotto, nuove esigenze di Nivola e SAP), il vincolo del supporto con livelli di servizio e le certificazioni ISO da mantenere. I requisiti indispensabili non sono distinti formalmente da quelli non indispensabili."
+   "citazione": "è necessario che i prodotti open source utilizzati siano corredati di un supporto in grado di garantire, secondo livelli di servizio ben precisi, un elevato livello di affidabilità, sicurezza e mantenimento evolutivo",
+   "nota": "Il documento descrive componenti, livelli di servizio, certificazioni ISO da mantenere, quantità, scadenza e fabbisogni nuovi. I requisiti indispensabili non sono distinti in modo esplicito da quelli secondari."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "presenti offerte sul mercato di assistenza e manutenzione di livello enterprise",
-   "nota": "L'esigenza funzionale (supporto enterprise, patch di sicurezza) è indicata, ma l'oggetto è definito fin dall'inizio come sottoscrizioni Red Hat; l'unicità del fornitore è affermata senza fonte (requisito del progetto)."
+   "presenza": "presente",
+   "qualita": 2,
+   "citazione": "sono state intraprese nei mesi scorsi delle analisi volte a valutare l’eventuale mantenimento o sostituzione di tali tecnologie",
+   "nota": "L'oggetto è indicato con i prodotti Red Hat, ma il documento descrive le esigenze funzionali (supporto enterprise, patch di sicurezza, livelli di servizio) e spiega con costi stimati perché non cambia prodotto alla scadenza."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Nel confronto complessivo, oltre al costo delle attività professionali correlato alla",
-   "nota": "La continuità è motivata con il costo stimato della migrazione per ciascuno dei tre livelli (con giorni/uomo e tariffa), oltre a hardware e competenze. I costi di formazione non sono stimati separatamente."
+   "citazione": "con costi diretti stimati in almeno Euro 856.930,001 per la sola migrazione della componente di sistema operativo",
+   "nota": "La continuità è sostenuta con costi di migrazione stimati per ciascuna alternativa, con metodo in nota (giorni/uomo per tariffa). Il Business Case di dettaglio è omesso (requisito del progetto)."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Per valutare la convenienza del mantenimento delle subscription Red Hat, è stata",
-   "nota": "Il documento dichiara un'indagine che comprende il riuso, con l'elenco delle categorie dell'art. 68, ma non indica ricerche sul catalogo Developers Italia, né parole chiave o risultati."
+   "citazione": "è stata svolta un’indagine comparativa di tipo tecnico ed economico tra le diverse soluzioni eventualmente disponibili sul mercato: riuso di software sviluppato per conto della Pubblica Amministrazione",
+   "nota": "Il riuso è citato con le categorie dell'art. 68, senza catalogo, data, parole chiave né esito. Per migliorare: documentare la ricerca su Developers Italia."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "tecnico e aggiornamento è pertanto dipendente dall’attività non garantita",
-   "nota": "Per i candidati sono considerati il manutentore (community), la diffusione interna (1830 installazioni CentOS), le competenze e i costi di adattamento. Non è indicata la conformità dichiarata su interoperabilità, protezione dei dati e accessibilità."
+   "citazione": "Tale sistema ha raggiunto tuttavia un certo grado di maturità che ne consente di l’utilizzo anche in contesti produttivi non particolarmente critici",
+   "nota": "I candidati open source sono valutati per manutenzione (community senza garanzia), maturità, uso interno, competenze e costi di adattamento. Non è dichiarata la conformità su interoperabilità, protezione dei dati, sicurezza e accessibilità."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 3,
-   "citazione": "tale change, si può definire antieconomica un’ipotesi di sostituzione dell'attuale",
-   "nota": "Per ciascuna alternativa nominata sono indicati il requisito non coperto (supporto enterprise garantito) e il costo stimato della migrazione, con il metodo di calcolo nelle note."
+   "citazione": "si può definire antieconomica un’ipotesi di sostituzione dell'attuale prodotto con la soluzione open source “389 Directory Server”",
+   "nota": "Ciascuna alternativa nominata è scartata per l'assenza di supporto enterprise e per costi di migrazione stimati con metodo in nota (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "In particolare, le alternative alle tecnologie Red Hat prese in esame sono le",
-   "nota": "Le alternative open source sono nominate, ma il documento non indica una ricerca su Developers Italia né come le soluzioni sono state individuate."
+   "citazione": "le alternative alle tecnologie Red Hat prese in esame sono le seguenti",
+   "nota": "Il documento nomina alternative open source già in uso nel Consorzio, ma non indica una ricerca su Developers Italia né come le alternative sono state individuate."
   },
   {
    "id": "D3",
@@ -92,23 +92,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il catalogo europeo non è citato (requisito del progetto)."
+   "nota": "Il documento non cita il catalogo europeo EU OSS Catalogue (requisito del progetto)."
   },
   {
    "id": "D4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "source con licenza free come il suddetto CentOS, Ubuntu, Debian e FreeBSD.",
-   "nota": "Le licenze sono richiamate in modo generico; non sono indicate le licenze dei prodotti né la verifica dell'approvazione OSI."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica la licenza dei candidati open source né la sua compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Euro 480.000,00 per dotarsi di competenze tecniche altamente",
-   "nota": "Il costo delle competenze interne è stimato e la scelta ricade su open source con supporto di un fornitore; non sono valutati altri fornitori di supporto per le alternative community (requisito del progetto)."
+   "citazione": "i costi annui di attivazione di un tale servizio altamente specializzato",
+   "nota": "Il documento stima il costo di un servizio esterno di supporto e di personale specializzato per le alternative. L'affermazione che non esistono offerte di mercato analoghe non ha fonte (requisito del progetto)."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è open source, non proprietaria."
+   "nota": "La scelta è open source (sottoscrizioni Red Hat), non proprietaria."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è open source, non proprietaria."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E3",
@@ -132,31 +132,31 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è open source, non proprietaria."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "secondo livelli di servizio ben precisi, un elevato livello di affidabilità, sicurezza e",
-   "nota": "Il confronto considera costo, sicurezza e livelli di servizio; formati aperti, interoperabilità e protezione dei dati non sono trattati nel confronto."
+   "citazione": "In Consorzio, al fine di contrastare i vendor lock-in (di fatto presenti anche se riferiti ad un prodotto aperto)",
+   "nota": "Il documento considera costo, livelli di servizio, sicurezza (patch), indipendenza tecnologica e lock-in. Interoperabilità e formati aperti non sono confrontati in modo esplicito."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Tale importo è stato determinato sulla base dei prezzi di listino esposti nel",
-   "nota": "Costi triennali per voce con fonte (listino Consip) per Red Hat; per le alternative sono stimati migrazione, hardware e competenze. Il perimetro non è del tutto omogeneo e il Business Case con il confronto completo è omesso."
+   "citazione": "Nel confronto complessivo, oltre al costo delle attività professionali correlato alla migrazione dei 3 layer coinvolti, che ammonterebbe già di per sé ad una cifra pari a Euro 1.661.265,00",
+   "nota": "Il TCO triennale ha voci separate e fonti dei prezzi (listino Consip, tariffe giornaliere). Il perimetro non è identico fra le soluzioni (costi interni per Red Hat non indicati) e il Business Case è omesso."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "pianificati, con costi diretti stimati in almeno Euro 856.930,001 per la sola",
-   "nota": "Il costo di migrazione da Red Hat verso altre distribuzioni è stimato con giorni/uomo e tariffa; equivale a una stima del costo di uscita."
+   "citazione": "Stimando prudenzialmente che la migrazione completa, comprensiva di test, corrisponda a 3 - 4 gg/uomo/server",
+   "nota": "Il costo di migrazione verso un'altra distribuzione è stimato con metodo; la fonte della tariffa non è indicata."
   },
   {
    "id": "F6",
@@ -164,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2020, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "allegato (Allegato A.1) dalle cui risultanze è emersa la convenienza sia tecnica che",
-   "nota": "La decisione è ricondotta al confronto tecnico ed economico; non sono usati pesi (requisito del progetto)."
+   "citazione": "dalle cui risultanze è emersa la convenienza sia tecnica che economica nel procedere in continuità con le subscriptions Red Hat di durata triennale",
+   "nota": "La decisione richiama il confronto; il Business Case che lo contiene è omesso (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -187,8 +187,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "- la durata prevista delle subscriptions (36 mesi, triennio 2021-2023);",
-   "nota": "È indicata la durata triennale, ma non quando rifare la valutazione (requisito del progetto)."
+   "citazione": "la durata prevista delle subscriptions (36 mesi, triennio 2021-2023)",
+   "nota": "Il documento indica la durata, non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [],
@@ -212,7 +212,6 @@
  "merito": "alto",
  "segnali": [
   "I2",
-  "I5",
   "I9"
  ],
  "confidenza": "media",
@@ -220,25 +219,25 @@
  "motivi_revisione": [
   "allegato_mancante",
   "affermazioni_da_verificare",
-  "esito_vicino_alla_soglia"
+  "testo_incompleto_o_ocr"
  ],
- "sintesi": "Il documento è il provvedimento del CdA del CSI Piemonte, con allegato di motivazioni, per l'adesione Consip alle sottoscrizioni open source Red Hat 2021-2023. Le esigenze (supporto enterprise, certificazioni ISO, quantità) sono descritte. Le alternative open source CentOS, WildFly e 389 Directory Server sono confrontate con costi di migrazione stimati. Il documento non indica ricerche su Developers Italia o sul catalogo europeo, né la verifica delle licenze. Il Business Case è omesso.",
+ "sintesi": "Il documento è un provvedimento del CdA di CSI Piemonte con l'allegato delle motivazioni. Autorizza l'acquisto triennale di sottoscrizioni open source Red Hat tramite convenzione Consip. Esigenze: descrive supporto enterprise, livelli di servizio e fabbisogni. Riuso e open source: confronta CentOS, WildFly e 389 Directory Server con costi di migrazione stimati con metodo. Il riuso è citato solo con le categorie della norma. Non risultano la ricerca nei cataloghi né la verifica delle licenze. Il Business Case è omesso.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2).",
-  "Documentare la ricerca open source su Developers Italia con lo stesso dettaglio, includendo il catalogo europeo EU OSS Catalogue (D1, D3).",
-  "Indicare la licenza di ciascun prodotto confrontato e la verifica dell'approvazione OSI (D4).",
-  "Indicare la fonte dell'affermazione che non esistono offerte di supporto enterprise alternative, citando le offerte di mercato esaminate (B4).",
-  "Indicare la pubblicazione in Amministrazione trasparente e la scadenza a cui rifare la valutazione (A5, G5)."
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo, con link ai risultati (D1, D3)",
+  "Indicare la licenza di ciascun candidato open source e la sua compatibilità con l'uso previsto (D4)",
+  "Pubblicare il Business Case o riportarne le cifre, con lo stesso perimetro di costo per tutte le soluzioni (F2, G1)",
+  "Indicare quando rifare la valutazione, per esempio prima della scadenza del 2023 (G5)"
  ],
  "_meta": {
   "sha256": "1d6cd3a8d54e8f06c678def9d9a06eebb99172e49c08db94c0e48ffc32745165",
   "url": "https://trasparenza.csi.it/media/3587/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:21:48+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:35:52+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.37014640000000004
+  "costo_usd": 0.437269
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -260,7 +259,20 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "alto"
+  "merito": "alto",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.29,
+    "scelta": 2.0
+   },
+   "passi_merito": [
+    "indice 0.52 → medio",
+    "scelta open source: +1 → alto"
+   ],
+   "requisiti_applicabili": 18,
+   "somma_qualita": 28
+  }
  },
  "_controlli": []
 }

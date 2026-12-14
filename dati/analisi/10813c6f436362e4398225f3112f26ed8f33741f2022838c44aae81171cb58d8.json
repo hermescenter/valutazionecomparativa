@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "valutazione_autonoma",
  "categoria_scelta": "riuso",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Il Comune di Trani presenta un contesto applicativo integrato",
-   "nota": "Il documento indica l'ente ma non riporta data, CIG, né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
+   "nota": "Il documento indica l'ente e l'oggetto. Non indica data, CIG, né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Dall’analisi delle caratteristiche della soluzione è possibile evincere che sono previsti i moduli di cui",
-   "nota": "Il documento segue il percorso del riuso con fatti del caso (copertura dei moduli, migrazione, connettività, competenze del CED); la copertura dei requisiti è affermata senza una tabella di riscontro."
+   "nota": "Il documento esamina una soluzione a riuso con elementi del caso (copertura dei moduli, migrazione dei dati, connettività, competenze interne). Con la scelta del riuso la valutazione si chiude alla Fase 2.3 delle LG; non ci sono altri candidati confrontati."
   },
   {
    "id": "A5",
@@ -35,8 +35,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Disponibilità di bilancio prevista per il triennio 2026-2028:",
-   "nota": "Fabbisogno, processi, funzioni per ciascun applicativo, budget, tempi (sei mesi) e norme tecniche sono descritti; il documento non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "I principali vincoli che condizionano l'approvvigionamento della soluzione software sono di ordine",
+   "nota": "Il documento descrive fabbisogno, processi, funzioni per applicativo, budget triennale, tempi (sei mesi) e norme tecniche. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "La procedura software deve consentire l'espletamento delle seguenti funzioni di base:",
-   "nota": "Le esigenze sono espresse come funzioni; il prodotto compare solo nella fase di ricerca e scelta. Le funzioni non sono misurabili."
+   "nota": "Le esigenze sono descritte come funzioni; il prodotto compare nella fase di ricerca. L'unico marchio citato riguarda i terminali di rilevazione presenze già in dotazione, come vincolo di integrazione."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Alla luce di quanto esposto, e in continuità con la scelta già operata da questa Amministrazione, si è valutato,",
-   "nota": "La continuità con SIMEL2 e il costo di migrazione nullo pesano nella scelta; i costi di migrazione e formazione non sono stimati per altre soluzioni (requisito del progetto)."
+   "nota": "Il documento invoca la continuità e afferma che l'impatto della migrazione è nullo, senza stimare i costi di migrazione e formazione per altre soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "https://developers.italia.it/it/software/9c07d69d-f66e-44b7-93ff-f19509e47dcf.html e pubblicato dal Comune",
-   "nota": "La ricerca su Developers Italia è indicata con il link alla soluzione trovata; mancano data, parole chiave e l'elenco degli altri risultati."
+   "nota": "Il documento indica il catalogo Developers Italia e il link alla soluzione trovata. Non indica data, parole chiave né l'elenco degli altri risultati."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Internamente al Comune di Trani è presente un Ufficio Centro Elaborazione Dati nel sono presenti capacità e",
-   "nota": "Sono trattati copertura dei requisiti, titolare (Comune di Salerno), competenze interne, interoperabilità con le piattaforme nazionali e protezione dei dati; le PA che la usano non sono nominate («molteplici») e accessibilità, sicurezza e vitalità del progetto non sono verificate."
+   "nota": "Il candidato è descritto per copertura dei requisiti, titolare (Comune di Salerno), competenze interne, integrazione con le piattaforme nazionali e protezione dei dati. Mancano sicurezza, accessibilità, vitalità del progetto e i nomi delle PA che lo usano («molteplici»)."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Il documento non scarta candidati né categorie a riuso od open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Si sceglie il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Si sceglie il riuso."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso; non sono esaminati candidati open source."
+   "nota": "Si sceglie il riuso; non ci sono candidati open source distinti."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Si sceglie il riuso."
   },
   {
    "id": "E1",
@@ -139,16 +139,16 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Rispetto del D.L. 82/2021 sull'obbligo di qualificazione ACN per i servizi cloud forniti alla PA,",
-   "nota": "Sicurezza, interoperabilità, protezione dei dati e lock-in sono richiamati come caratteristiche della soluzione, senza un confronto sui criteri del c. 1-bis e senza livelli di servizio."
+   "citazione": "la protezione dei dati personali garantendo, al contempo, la disponibilità di informazioni strutturate e",
+   "nota": "Il documento richiama interoperabilità e protezione dei dati per la soluzione scelta, senza un esame ordinato dei criteri del c. 1-bis (costo complessivo, sicurezza, livelli di servizio)."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Tali somme sono state previste per assicurare la disponibilità e la messa in produzione della soluzione da",
-   "nota": "Il documento indica lo stanziamento (200.000 euro l'anno per tre anni) e le attività incluse, senza voci di costo separate, fonte dei prezzi né confronto fra installazione propria e cloud."
+   "citazione": "o Capitolo 1139 bilancio 2026: euro 200.000,00",
+   "nota": "Il documento indica lo stanziamento triennale e le attività comprese, senza voci di costo separate, ciclo di vita completo né fonte dei prezzi."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "la forte riduzione del rischio di lock-in nei propri servizi, attraverso l’utilizzo di software a codice",
-   "nota": "Il rischio di lock-in è citato; il costo di uscita non è stimato."
+   "nota": "Il rischio di lock-in è citato fra le caratteristiche della soluzione; il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "nonché l’individuazione di una piattaforma Cloud adeguata (modello IaaS o SaaS) qualificata sul",
-   "nota": "La qualifica ACN è richiesta in termini generali; la classe dei dati e il servizio qualificato non sono indicati (requisito del progetto)."
+   "nota": "Il documento richiede un servizio cloud qualificato ACN, senza indicare la classe dei dati né il servizio qualificato (requisito del progetto)."
   },
   {
    "id": "G1",
@@ -172,15 +172,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pertanto l'Ente ha avviato la FASE 1 e successivamente la FASE 2, individuando una soluzione idonea sulla",
-   "nota": "La scelta discende dall'esame di un solo candidato, senza criteri o pesi dichiarati (requisito del progetto)."
+   "nota": "La decisione segue l'esame della soluzione trovata, ma la premessa presenta la scelta come già operata in continuità prima dell'analisi (requisito del progetto)."
   },
   {
    "id": "G3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Una siffatta soluzione, di proprietà",
-   "nota": "Sono previste manutenzione adattativa e personalizzazioni; il documento accenna alla proprietà della soluzione ma non indica licenza aperta, publiccode.yml né allegati delle LG per i documenti di gara (requisito del progetto)."
+   "citazione": "dell'Ente, potrà essere oggetto di manutenzione ed adeguamento indipendentemente da chi svolge il servizio,",
+   "nota": "Il documento prevede manutenzione adattativa e personalizzazioni; non indica titolarità delle modifiche, rilascio con licenza aperta, publiccode.yml né gli allegati delle LG (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -211,31 +211,34 @@
  "conformita_formale": "conforme",
  "merito": "alto",
  "segnali": [
-  "I4",
+  "I5",
+  "I8",
   "I9"
  ],
- "confidenza": "alta",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
+  "testo_incompleto_o_ocr",
+  "data_incerta",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Relazione del Comune di Trani che sceglie a riuso SIMEL2 EVO del Comune di Salerno. Il documento descrive in dettaglio esigenze, funzioni, budget e tempi. La ricerca su Developers Italia indica il link alla soluzione e la valuta su copertura, migrazione, competenze e interoperabilità. La scelta è motivata in modo sommario. Mancano data, parole chiave della ricerca, voci di costo, costo di uscita, PA utilizzatrici nominate e scadenza della valutazione, in gran parte requisiti del progetto.",
+ "sintesi": "Relazione del Comune di Trani che sceglie a riuso SIMEL2 EVO del Comune di Salerno. Il documento descrive in dettaglio esigenze, budget, tempi e vincoli. Riporta la ricerca su Developers Italia con il link alla soluzione e ne esamina copertura, migrazione e competenze interne. La scelta richiama continuità con il sistema in uso. Mancano data e parole chiave della ricerca, TCO per voci, costo di uscita, data di rivalutazione e pubblicazione; queste lacune riguardano soprattutto requisiti del progetto.",
  "miglioramenti": [
-  "Indicare data, parole chiave e l'elenco dei risultati della ricerca su Developers Italia (C2)",
-  "Riportare per ciascun requisito indispensabile il riscontro della copertura in SIMEL2 EVO e nominare le PA che lo usano (C3)",
-  "Separare le voci di costo sul ciclo di vita con la fonte dei prezzi e stimare il costo di uscita (F2, F3)",
-  "Indicare licenza, rilascio con publiccode.yml e titolarità delle modifiche previste negli atti di gara (G3)",
-  "Indicare la scadenza o gli eventi che richiedono una nuova valutazione (G5)"
+  "Indicare data, parole chiave ed elenco dei risultati della ricerca su Developers Italia (C2)",
+  "Completare la scheda del candidato con sicurezza, accessibilità, vitalità del progetto e nomi delle PA che lo usano (C3)",
+  "Ripartire il costo complessivo per voci sull'intero ciclo di vita, con fonte dei prezzi e stima del costo di uscita (F2, F3)",
+  "Indicare titolarità delle modifiche, licenza di rilascio e publiccode.yml per gli sviluppi affidati (G3)",
+  "Indicare data, ruolo del redattore, pubblicazione e scadenza della valutazione (A1, A5, G5)"
  ],
  "_meta": {
   "sha256": "10813c6f436362e4398225f3112f26ed8f33741f2022838c44aae81171cb58d8",
   "url": "https://trani.trasparenza-valutazione-merito.it/web/trasparenza/papca-p?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=false&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5203433&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:20:34+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:35:48+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.478972
+  "costo_usd": 0.49924480000000004
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -257,7 +260,20 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "alto"
+  "merito": "alto",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.67,
+    "riuso_open_source": 2.0,
+    "scelta": 1.17
+   },
+   "passi_merito": [
+    "indice 0.4 → medio",
+    "scelta riuso: +1 → alto"
+   ],
+   "requisiti_applicabili": 15,
+   "somma_qualita": 18
+  }
  },
  "_controlli": []
 }

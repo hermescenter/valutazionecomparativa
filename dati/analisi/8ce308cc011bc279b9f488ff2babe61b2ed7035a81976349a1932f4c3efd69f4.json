@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0003825/22 del 16/03/2022",
-   "nota": "Il documento indica amministrazione, direzione generale, protocollo, data, oggetto, firmatario (Direttore Generale) e RUP. Non indica il CIG né chi ha redatto la software selection."
+   "nota": "Il documento indica amministrazione, direzione generale, oggetto, protocollo, data, firmatario (Direttore Generale) e RUP. Non indica il CIG né chi ha redatto la software selection (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "ha effettuato apposita software selection, raffrontando, rispetto alle specifiche esigenze, le migliori soluzioni tecnologiche disponibili sul mercato",
-   "nota": "Il documento dichiara un confronto e ne descrive i criteri, ma non nomina le soluzioni confrontate né riporta i risultati. Il confronto non è allegato né identificato."
+   "citazione": "ha effettuato apposita software selection, raffrontando, rispetto alle specifiche esigenze, le",
+   "nota": "Il documento descrive il metodo del confronto (criteri e pesi) ma non nomina le soluzioni confrontate né riporta gli esiti. La clausola «VERIFICATO ai sensi dell'articolo 68» riprende il testo della norma."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove la valutazione è pubblicata (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "il Ministero del Turismo ha rilevato l’esigenza di dotarsi di una soluzione software in grado di fornire dati geografici e servizi basati sulla localizzazione",
-   "nota": "Le esigenze sono elencate come funzioni (mappe, POI, geocodifica, routing, traffico) con requisiti di manutenibilità e sicurezza. Non distingue requisiti indispensabili e non, né indica vincoli di budget e tempo nella fase delle esigenze."
+   "citazione": "Ricerca di attività o POI - Point Of Interest (es. ristoranti, supermercati);",
+   "nota": "Il documento elenca le funzioni richieste (mappe, POI, geocodifica, routing, traffico), manutenibilità e sicurezza, la durata e la base d'asta. Non distingue i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Geocodifica diretta e inversa (conversione dei nomi delle strade o POI in coordinate e viceversa)",
-   "nota": "Le esigenze sono funzionali e il prodotto compare solo nella scelta. Le funzioni non sono misurabili (requisito del progetto)."
+   "citazione": "Routing ottimizzato per il traffico (indicazione dei percorsi più brevi o più veloci disponibili);",
+   "nota": "Le esigenze sono descritte in termini funzionali e il prodotto compare nella scelta. La procedura SDAPA è poi avviata sul prodotto indicato per marchio, senza «o equivalente»."
   },
   {
    "id": "B5",
@@ -59,8 +59,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "non risultano supportate dalle diverse tecnologie open source e/o da software in riuso da altre Amministrazioni/Enti",
-   "nota": "Il documento dichiara l'esito senza indicare catalogo, data, parole chiave o risultati della ricerca di soluzioni a riuso. Il passo non menziona Developers Italia."
+   "citazione": "tecnologie open source e/o da software in riuso da altre Amministrazioni/Enti, portando",
+   "nota": "Il documento dichiara che le soluzioni a riuso non coprono le caratteristiche richieste, ma non indica il catalogo Developers Italia, la data, le parole chiave né i risultati."
   },
   {
    "id": "C3",
@@ -68,23 +68,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina alcun candidato a riuso o open source."
+   "nota": "Il documento non nomina alcun candidato a riuso od open source."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "non risultano supportate dalle diverse tecnologie open source e/o da software in riuso da altre Amministrazioni/Enti",
-   "nota": "Si scartano le categorie riuso e open source senza nominare soluzioni né il requisito indispensabile non coperto (requisito del progetto)."
+   "citazione": "PRESO ATTO che le caratteristiche necessarie individuate non risultano supportate dalle diverse",
+   "nota": "Il documento scarta le intere categorie riuso e open source senza nominare soluzioni né il requisito non coperto (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "non risultano supportate dalle diverse tecnologie open source e/o da software in riuso da altre Amministrazioni/Enti",
-   "nota": "Il documento dichiara l'esito per l'open source senza documentare la ricerca (catalogo, data, parole chiave, risultati)."
+   "citazione": "tecnologie open source e/o da software in riuso da altre Amministrazioni/Enti, portando",
+   "nota": "Il documento afferma che le tecnologie open source non supportano le caratteristiche richieste, senza indicare dove e come è stata fatta la ricerca."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca nel catalogo europeo EU OSS (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -115,8 +115,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "portando inevitabilmente alla scelta di una soluzione commerciale strutturata e consolidata, in grado di mettere a disposizione una piattaforma completa",
-   "nota": "La motivazione richiama le caratteristiche necessarie in modo generico, senza indicare quali requisiti indispensabili non sono coperti né da quali candidati."
+   "citazione": "PRESO ATTO che le caratteristiche necessarie individuate non risultano supportate dalle diverse",
+   "nota": "La motivazione dell'impossibilità è generica: non lega lo scarto a requisiti indispensabili né a candidati nominati."
   },
   {
    "id": "E2",
@@ -131,24 +131,24 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’aderenza agli standard di sicurezza informatica per l’accesso ai dati in conformità con il GDPR",
-   "nota": "Sicurezza e protezione dei dati compaiono come requisiti; interoperabilità solo come tipologie di integrazione. Accessibilità ed esportazione gratuita dei dati in formato aperto non sono indicate."
+   "citazione": "L’aderenza agli standard di sicurezza informatica per l’accesso ai dati in conformità con il",
+   "nota": "Sicurezza e protezione dei dati sono richieste; il documento non tratta interoperabilità, accessibilità né esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Funzionalità offerte: la valutazione dei software viene effettuata mediante l’analisi delle caratteristiche della piattaforma, le funzionalità offerte, le tipologie di integrazione supportate",
-   "nota": "I criteri dichiarati sono funzionalità, servizi e presenza sul mercato. Costo complessivo, formati aperti e livelli di servizio non compaiono fra i criteri del confronto."
+   "citazione": "Presenza sul mercato: la valutazione terrà conto delle referenze dei vendor, sia rispetto a",
+   "nota": "I criteri usati sono funzionalità, servizi e presenza sul mercato; costo complessivo, formati aperti e interoperabilità del c. 1-bis non compaiono fra i criteri."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "corrispettivo massimo di competenza dei fornitori = € 1.500.000,00",
-   "nota": "Il documento riporta solo la base d'asta della soluzione scelta per 36 mesi, senza voci di ciclo di vita né costi delle alternative."
+   "citazione": "a. corrispettivo massimo di competenza dei fornitori = € 1.500.000,00",
+   "nota": "Il documento riporta il quadro economico della sola soluzione scelta, senza TCO sul ciclo di vita né confronto dei costi."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita né il rischio di lock-in."
+   "nota": "Il documento non stima il costo di uscita dalla soluzione proprietaria."
   },
   {
    "id": "F6",
@@ -171,8 +171,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "declinazione di specifici driver di valutazione, ai quali è stato assegnato un peso specifico",
-   "nota": "Il documento dice che i driver hanno pesi, ma non riporta pesi né punteggi (requisito del progetto)."
+   "citazione": "la declinazione di specifici driver di valutazione, ai quali è stato assegnato un peso specifico",
+   "nota": "Il documento dice che sono stati usati pesi ma non li riporta né riporta i punteggi (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento acquisisce licenze e servizi di setup e assistenza; non dichiara sviluppo o modifica di software."
+   "nota": "Il documento prevede setup e integrazioni di un prodotto in licenza, non lo sviluppo di software di titolarità dell'ente."
   },
   {
    "id": "G5",
@@ -188,13 +188,13 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il contratto dura 36 mesi ma il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
   "F3"
  ],
- "indice_qualita": 0.29,
+ "indice_qualita": 0.31,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -215,31 +215,32 @@
  "segnali": [
   "I2",
   "I3",
-  "I4"
+  "I4",
+  "I9"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "esito_vicino_alla_soglia",
-  "allegato_mancante"
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina di avvio procedura per una licenza Google Maps Platform di 36 mesi (base d'asta 1,5 milioni €), scelta proprietaria. Le esigenze sono descritte come funzioni. Per riuso e open source dichiara solo che le caratteristiche non risultano supportate, senza ricerca documentata. La scelta richiama una software selection con criteri e pesi non riportati. Mancano make or buy, costo di uscita, esportazione dei dati e costi delle alternative.",
+ "sintesi": "Il documento è la determina di avvio di una procedura SDAPA da 1,5 milioni di euro per Google Maps Platform (proprietario). Le esigenze sono descritte in modo funzionale. Per riuso e open source dichiara che non coprono le caratteristiche richieste, senza indicare il catalogo, la ricerca o i candidati. Il documento descrive i criteri della software selection ma non le soluzioni confrontate. Mancano il TCO comparato, il costo di uscita, l'export dei dati e il confronto con lo sviluppo ex novo.",
  "miglioramenti": [
   "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source (C2, D1)",
-  "Nominare le soluzioni open source esaminate e per ciascuna il requisito indispensabile non coperto e il costo di adattamento (C4, E1)",
-  "Stimare il costo di uscita e verificare l'esportazione gratuita e completa dei dati in formato aperto (F3, E3)",
-  "Allegare la software selection con soluzioni confrontate, pesi e punteggi (A3, G1)",
-  "Confrontare il costo complessivo sul ciclo di vita delle alternative, compreso lo sviluppo ex novo (F2, E2)"
+  "Nominare le soluzioni esaminate nella software selection e, per ciascuna scartata, il requisito indispensabile non coperto e il costo di adattamento (C4, E1)",
+  "Stimare il costo di uscita e il TCO su 36 mesi per tutte le soluzioni confrontate (F3, F2)",
+  "Verificare e riportare i cinque requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)",
+  "Riportare pesi e punteggi dei driver di valutazione e il confronto con lo sviluppo ex novo (G1, E2)"
  ],
  "_meta": {
   "sha256": "8ce308cc011bc279b9f488ff2babe61b2ed7035a81976349a1932f4c3efd69f4",
   "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2022/03/Determina_Gara_GMaps_def_signed_3825_22.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:41:58+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:55:16+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2768944
+  "costo_usd": 0.266677
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -263,7 +264,21 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "basso"
+  "merito": "basso",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 0.75,
+    "scelta": 0.75
+   },
+   "passi_merito": [
+    "indice 0.29 → basso"
+   ],
+   "requisiti_applicabili": 17,
+   "somma_qualita": 15
+  }
  },
- "_controlli": []
+ "_controlli": [
+  "indice_qualita: il modello dice 0.31, le regole danno 0.29"
+ ]
 }

@@ -1,26 +1,26 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
  "completezza": "valutazione_in_altro_atto",
- "atto_richiamato": "Business Case “Soluzione per la gestione integrata delle Opere Pubbliche” (Allegato A.1), valutazione comparativa rif. APIM19_009, condotta dal CSI Piemonte dal mese di luglio 2019",
+ "atto_richiamato": "Business Case “Soluzione per la gestione integrata delle Opere Pubbliche” (Allegato A.1), valutazione comparativa rif. APIM19_009 condotta dal CSI Piemonte dal mese di luglio 2019",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Funzione Organizzativa Attività Produttive, Ambiente e FPL",
-   "nota": "Il documento indica ente, oggetto, data della seduta, CUI, RUP e uffici firmatari. Non indica il CIG."
+   "citazione": "Costituisce oggetto del presente approvvigionamento l’acquisizione di servizi",
+   "nota": "Il documento indica ente, oggetto, data della seduta, CUI e ruoli di chi firma e vista; non indica il CIG (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’assenza di alternative a riuso e/o open source in grado di rispondere alle esigenze complessive in tempi ridotti e a perimetro economico compatibile con le attuali disponibilità di spesa degli enti",
-   "nota": "Il documento riporta l'esito della valutazione APIM19_009 senza nominare né confrontare soluzioni; il confronto è rinviato al Business Case (Allegato A.1), che non è nel testo."
+   "citazione": "l’assenza di alternative a riuso e/o open source in grado di rispondere alle",
+   "nota": "Il documento riporta l'esito della valutazione contenuta nel Business Case, senza nominare né confrontare le soluzioni esaminate."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sarà pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Per l’erogazione di detti servizi, si richiede l’installazione del relativo software presso il Data Center del CSI in quanto gli stessi dovranno essere integrati con gli applicativi già ospitati presso il Data Center del CSI",
-   "nota": "Sono descritti i problemi degli applicativi attuali (interoperabilità, obsolescenza, flussi verso le autorità), il vincolo di installazione, l'elenco delle funzionalità a listino e il budget. Non sono distinti i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "difficoltà di interazione/interoperabilità con altri sistemi con i quali è",
+   "nota": "Sono descritti fabbisogno, problemi degli applicativi in uso, vincolo di installazione nel Data Center e importi; non sono distinti i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "parziale obsolescenza funzionale e tecnico/architetturale;",
-   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto attuale è nominato solo come situazione da superare (lock-in)."
+   "citazione": "acquisire un servizio software che risponda alle esigenze di COTO e",
+   "nota": "Le esigenze sono funzionali; il prodotto in uso è citato solo come situazione da superare, non come esigenza."
   },
   {
    "id": "B5",
@@ -52,30 +52,30 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con il prodotto in uso: dichiara l'obiettivo di superarlo."
+   "nota": "La continuità con il prodotto in uso non è invocata come motivo della scelta."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "una indirizzata a prodotti open source eventualmente resi disponibili da altre amministrazioni ai sensi dell’attuale normativa sul riuso e/o di terzi",
-   "nota": "È dichiarata un'indagine su soluzioni a riuso senza catalogo, data, parole chiave o risultati nel testo. La documentazione è un requisito del progetto."
+   "citazione": "indagini: una indirizzata a prodotti open source eventualmente resi disponibili da",
+   "nota": "Si dichiara un'indagine sulle soluzioni di altre amministrazioni, senza indicare catalogo, data, parole chiave o risultati."
   },
   {
    "id": "C3",
-   "applicabile": false,
-   "presenza": "non_applicabile",
-   "qualita": null,
+   "applicabile": true,
+   "presenza": "assente",
+   "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source; potrebbero essere nel Business Case non incluso."
+   "nota": "Il documento non nomina candidati a riuso od open source né li valuta con i parametri delle LG; il dettaglio sarebbe nell'Allegato A.1, non presente."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "l’assenza di alternative a riuso e/o open source in grado di rispondere alle esigenze complessive in tempi ridotti e a perimetro economico compatibile",
+   "citazione": "esigenze complessive in tempi ridotti e a perimetro economico compatibile",
    "nota": "Si scarta l'intera categoria riuso/open source per tempi e costi, senza nominare soluzioni né requisiti non coperti (requisito del progetto)."
   },
   {
@@ -83,8 +83,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "sono state condotte in particolare due indagini: una indirizzata a prodotti open source",
-   "nota": "È dichiarata un'indagine sull'open source senza indicare catalogo, data, parole chiave o risultati."
+   "citazione": "altre amministrazioni ai sensi dell’attuale normativa sul riuso e/o di terzi e l’altra",
+   "nota": "Si dichiara un'indagine su prodotti open source di terzi, senza catalogo, data né risultati."
   },
   {
    "id": "D3",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source è nominato nel documento."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -108,15 +108,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "La mancanza di competenze interne non è invocata."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "la presenza sul mercato di soluzioni modulari, proprietarie, che possono rispondere alle esigenze",
-   "nota": "La motivazione dell'impossibilità è generica (tempi e costi complessivi), senza candidati nominati né requisiti indispensabili non coperti; il provvedimento richiama la valutazione APIM19_009."
+   "citazione": "la presenza sul mercato di soluzioni modulari, proprietarie, che possono",
+   "nota": "La motivazione si limita a tempi e budget in termini generali, senza requisiti indispensabili né candidati nominati."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta l'acquisizione sul mercato con lo sviluppo ex novo."
+   "nota": "Il documento non confronta l'acquisizione con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,23 +132,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "facilitare l’interoperabilità con altri sistemi interni agli Enti,",
-   "nota": "È indicata l'interoperabilità come obiettivo; non sono dichiarati sicurezza, accessibilità, protezione dei dati come requisito di ammissione, né l'esportazione gratuita dei dati in formato aperto."
+   "nota": "Sono richiamate interoperabilità e protezione dei dati; non sono indicati sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "tale scelta permetterà infatti la migliore interoperabilità con gli altri sistemi interni agli enti ed in gestione al Consorzio",
-   "nota": "Il confronto riguarda le modalità di acquisizione (servizio contro licenza), con riferimento a interoperabilità e lock-in; non confronta soluzioni sui criteri del c. 1-bis."
+   "citazione": "Il metodo di approvvigionamento che emerge come più vantaggioso sotto il profilo",
+   "nota": "Si richiamano costo, interoperabilità e lock-in come motivi, senza un confronto fra soluzioni sui criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "delle stime di elementi di costo rilevate dal mercato in sede di valutazione comparativa tecnico-economica (rif. APIM19_009);",
-   "nota": "Sono riportati gli importi a base di gara con le fonti dei prezzi solo per la soluzione da acquisire; manca un costo complessivo con lo stesso perimetro per le alternative."
+   "citazione": "delle stime di elementi di costo rilevate dal mercato in sede di valutazione",
+   "nota": "I costi sono dettagliati solo per la soluzione messa a gara; non c'è un TCO confrontato fra le alternative."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "massimizzare la fungibilità del servizio e minimizzare il cd. lock-in,",
-   "nota": "Il rischio di lock-in è citato; il costo di uscita non è stimato."
+   "nota": "Il rischio di lock-in è citato, ma il costo di uscita non è stimato."
   },
   {
    "id": "F6",
@@ -164,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024; inoltre il software è installato nel Data Center del CSI."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN; inoltre il software è installato nel Data Center del CSI."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il metodo di approvvigionamento che emerge come più vantaggioso sotto il profilo tecnico-economico",
-   "nota": "La decisione è presentata come esito della valutazione, ma il confronto non è nel testo e non sono dichiarati pesi (requisito del progetto)."
+   "citazione": "Le risultanze della valutazione comparativa riportate nel Business Case allegato",
+   "nota": "La decisione è collegata agli esiti della valutazione, ma il confronto e i criteri non sono nel documento (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,19 +180,19 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previsti servizi professionali per ampliamento ed evoluzione, ma il documento non indica titolarità del codice né rilascio con licenza aperta (requisito del progetto)."
+   "nota": "Sono previsti servizi professionali di ampliamento ed evoluzione, ma il documento non dice nulla su titolarità del codice e licenze (requisito del progetto)."
   },
   {
    "id": "G5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Contestualmente si continuerà a monitorare nel corso del tempo il mercato per eventualmente cogliere eventuali spunti di innovazione e miglioramento anche sotto il profilo di soluzioni disponibili a riuso e in open source.",
-   "nota": "È previsto un monitoraggio senza scadenza; non è indicato quando rifare la valutazione, ad esempio prima del rinnovo di 24 mesi (requisito del progetto)."
+   "citazione": "Contestualmente si continuerà a monitorare nel corso del tempo il mercato per",
+   "nota": "Si prevede un monitoraggio del mercato, senza una data o un evento per rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [],
- "indice_qualita": 0.31,
+ "indice_qualita": 0.3,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -216,35 +216,35 @@
   "I4",
   "I7"
  ],
- "confidenza": "bassa",
+ "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
-  "esito_vicino_alla_soglia",
-  "testo_incompleto_o_ocr"
+  "testo_incompleto_o_ocr",
+  "esito_vicino_alla_soglia"
  ],
- "sintesi": "Il documento è un provvedimento del CdA del CSI Piemonte del 30/09/2020, con le motivazioni allegate. Autorizza una gara europea per un servizio basato su software proprietario per le opere pubbliche. Le esigenze sono descritte. Per riuso e open source il documento dichiara un'indagine, ma non ne riporta i risultati. La scelta è motivata in modo generico con tempi e costi. Il confronto è nel Business Case APIM19_009 (Allegato A.1), che non è nel testo.",
+ "sintesi": "Il documento è il provvedimento del CdA del CSI Piemonte che autorizza una gara europea per servizi software proprietari per le opere pubbliche, con la relazione sulle motivazioni. Le esigenze sono descritte in termini funzionali. Il documento richiama la valutazione comparativa APIM19_009 (Business Case, Allegato A.1), che non è allegata, e ne riporta solo l'esito: nessuna alternativa a riuso od open source adeguata per tempi e costi. Non nomina candidati, cataloghi né costi di uscita. Le tabelle dei costi non sono leggibili.",
  "miglioramenti": [
-  "Pubblicare insieme all'atto il Business Case APIM19_009, con data, cataloghi consultati, parole chiave e risultati della ricerca di riuso e open source (C2, D1)",
-  "Nominare le soluzioni a riuso e open source esaminate e indicare per ciascuna il requisito indispensabile non coperto e il costo o il tempo di adattamento (C4, E1)",
-  "Dichiarare per la soluzione proprietaria i cinque requisiti di ammissione, compresa l'esportazione gratuita e completa dei dati in formato aperto (E3)",
-  "Stimare il costo di uscita e il costo complessivo con lo stesso perimetro per tutte le alternative, compreso lo sviluppo ex novo (F2, F3, E2)",
-  "Indicare titolarità e licenza del codice prodotto con i servizi di evoluzione e la data in cui rifare la valutazione prima del rinnovo (G3, G5)"
+  "Pubblicare insieme all'atto il Business Case APIM19_009 (Allegato A.1) con le soluzioni esaminate (A3)",
+  "Indicare catalogo Developers Italia, data, parole chiave e risultati delle ricerche per il riuso e per l'open source (C2, D1)",
+  "Nominare le soluzioni a riuso od open source scartate e, per ciascuna, il requisito indispensabile non coperto e il costo dell'adattamento (C4, E1)",
+  "Verificare e riportare per la soluzione proprietaria sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Stimare il costo di uscita e un TCO confrontato fra le alternative (F3, F2)"
  ],
  "_meta": {
   "sha256": "065a72d59f4a9972ab7156f38fd3fa9a8f71a26b9309e8a276b0a9ab77768d36",
   "url": "https://trasparenza.csi.it/media/3957/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:15:48+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:29:19+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.36833040000000006
+  "costo_usd": 0.320413
  },
  "_calcolato": {
   "completezza": "valutazione_in_altro_atto",
   "essenziali_mancanti": [],
-  "indice_qualita": 0.31,
+  "indice_qualita": 0.3,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -261,7 +261,17 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 0.6,
+    "scelta": 0.88
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 19,
+   "somma_qualita": 17
+  }
  },
  "_controlli": []
 }

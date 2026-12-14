@@ -1,26 +1,26 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "riuso",
  "percorso": "semplificato",
  "completezza": "valutazione_in_altro_atto",
- "atto_richiamato": "“Business Case – Soluzione per la gestione delle Concessioni Stradali” (Allegato A alle Motivazioni dell’approvvigionamento del 28 febbraio 2020, CSI-Piemonte)",
+ "atto_richiamato": "“Business Case – Soluzione per la gestione delle Concessioni Stradali” (Allegato A all'Allegato 1 “Motivazioni dell'approvvigionamento” del 28 febbraio 2020, Funzione Organizzativa “Attività Produttive, Ambiente e FPL”, CSI-Piemonte)",
  "requisiti": [
   {
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "(DC20_038_MEPA)",
-   "nota": "Il documento indica ente, oggetto, codice di procedura, date (28 febbraio e 3 aprile 2020) e i ruoli di RUP e Responsabile Acquisti; non indica il CIG. Requisito del progetto."
+   "citazione": "Torino, 3 aprile 2020",
+   "nota": "Il documento indica ente, oggetto, codice di procedura DC20_038_MEPA, date e ruoli di RUP e Responsabile Acquisti. Il CIG non è indicato (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "ha svolto un’analisi comparativa e specifica indagine di mercato di cui al suddetto “Business Case”, individuando nel riuso del software open “VBG” la modalità ottimale",
-   "nota": "Il documento motiva la scelta con fatti del caso (obsolescenza della soluzione in uso, interoperabilità) ma il confronto fra alternative è rinviato al Business Case, non allegato al testo."
+   "citazione": "La soluzione attualmente in uso risulta ormai piuttosto obsoleta sotto",
+   "nota": "Il documento dà motivi del caso per sostituire la soluzione esistente e per scegliere VBG, ma il confronto fra alternative è rinviato al Business Case (Allegato A), non presente nel testo."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicato. Requisito del progetto."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Le pratiche censite sono circa 100.000, per circa 35.000 richiedenti",
-   "nota": "Il documento descrive contesto, volumi ed esigenze (interoperabilità, pagoPA, web services, dematerializzazione); non distingue requisiti indispensabili e non, né vincoli di tempo."
+   "citazione": "Le pratiche censite sono circa 100.000, per circa 35.000",
+   "nota": "Il documento descrive contesto, volumi, interoperabilità (pagoPA, web services SOAP o RESTful), copertura dei processi, budget e durata. Non distingue requisiti indispensabili e non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "La Città Metropolitana di Torino ha manifestato quindi l’esigenza di dotarsi di una soluzione più moderna e completa dell’attuale",
-   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto compare solo nella scelta. Requisito del progetto."
+   "citazione": "La Città Metropolitana di Torino ha manifestato quindi l’esigenza di dotarsi di una",
+   "nota": "Le esigenze sono descritte in termini funzionali; il prodotto VBG compare solo come soluzione scelta."
   },
   {
    "id": "B5",
@@ -52,23 +52,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità: sostituisce la soluzione in uso."
+   "nota": "Il documento non invoca la continuità con l'esistente: sceglie di sostituirlo."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "messo a disposizione in riuso gratuito dalla Regione Umbria sul portale del catalogo nazionale del riuso (developers.italia.it)",
-   "nota": "Il documento indica che la soluzione scelta è nel catalogo Developers Italia, ma non documenta la ricerca (data, parole chiave, altri risultati)."
+   "citazione": "Regione Umbria sul portale del catalogo nazionale del riuso (developers.italia.it),",
+   "nota": "Il documento indica che VBG è sul catalogo Developers Italia, ma non documenta la ricerca (data, parole chiave, risultati)."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’operatore economico che ha realizzato la soluzione open source con licenza EUPL-1.2 “VBG - Virtual Business Gate” per la Regione Umbria",
-   "nota": "Il documento indica licenza, PA cedente e realizzatore; non riporta copertura dei requisiti, conformità (interoperabilità, dati, sicurezza, accessibilità) né vitalità del progetto."
+   "citazione": "EUPL-1.2 “VBG - Virtual Business Gate” per la Regione Umbria, è la società PA",
+   "nota": "Per VBG sono indicati licenza, ente titolare e manutentore; mancano la verifica di conformità (interoperabilità, dati, sicurezza, accessibilità) e gli altri parametri di qualità."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non riporta scarti di candidati a riuso od open source."
+   "nota": "Il documento non scarta candidati a riuso od open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il riuso è scelto."
+   "nota": "È scelto il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il riuso è scelto e il percorso è semplificato."
+   "nota": "È scelto il riuso; percorso semplificato."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il riuso è scelto; il documento indica comunque la licenza EUPL-1.2."
+   "nota": "È scelto il riuso (Casi frequenti); la licenza EUPL-1.2 è comunque indicata."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il riuso è scelto."
+   "nota": "È scelto il riuso e non si invocano le competenze per scartare l'open source."
   },
   {
    "id": "E1",
@@ -139,16 +139,16 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si è considerato diseconomico procedere con un’evoluzione che la portasse all’integrazione ed interoperabilità",
-   "nota": "Il documento confronta solo in modo generico la soluzione scelta con l'evoluzione dell'esistente; i criteri del c. 1-bis non sono applicati alle alternative."
+   "citazione": "il profilo tecnologico. Per tale motivo si è considerato diseconomico procedere con",
+   "nota": "Il documento confronta solo l'evoluzione della soluzione esistente, dichiarata diseconomica senza cifre; non applica i criteri del c. 1-bis alle alternative."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’importo deriva da un preventivo informale del fornitore proposto sulla base delle attività richieste.",
-   "nota": "Il documento indica solo il costo dei servizi di personalizzazione (38.000 €); non stima il ciclo di vita né i costi delle alternative."
+   "citazione": "L’importo deriva da un preventivo informale del fornitore proposto sulla base delle",
+   "nota": "È indicato solo il costo dei servizi (38.000 € su 12 mesi), senza ciclo di vita né confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si personalizza il software, ma il documento non indica titolarità delle modifiche, rilascio con licenza aperta o publiccode.yml. Requisito del progetto."
+   "nota": "Si personalizza il software, ma il documento non indica titolarità delle modifiche né rilascio con licenza aperta e publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione. Requisito del progetto."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [],
@@ -223,23 +223,23 @@
   "esito_vicino_alla_soglia",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è il provvedimento di CSI-Piemonte per i servizi di personalizzazione di VBG, software open source a riuso dalla Regione Umbria (38.000 €). La scelta del riuso è chiara. Il documento descrive le esigenze con volumi e requisiti di interoperabilità. Indica che VBG è nel catalogo Developers Italia, ma non documenta la ricerca. Rinvia l'analisi comparativa al Business Case (Allegato A), che non è nel testo. Costi solo per la soluzione scelta. La valutazione è stata redatta dall'ente in house.",
+ "sintesi": "Il documento è il provvedimento con cui CSI-Piemonte avvia l'affidamento diretto dei servizi di personalizzazione di VBG, software open source a riuso della Regione Umbria, per 38.000 €. Descrive le esigenze con volumi e requisiti di interoperabilità e indica che VBG è sul catalogo Developers Italia. Rinvia al «Business Case» (Allegato A) per l'analisi comparativa, ma questo allegato non è nel testo. Non documenta la ricerca né i costi oltre i servizi, e non dice nulla sul rilascio delle modifiche.",
  "miglioramenti": [
-  "Allegare o pubblicare il Business Case con il confronto fra le alternative esaminate (A3)",
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia, con link (C2)",
-  "Riportare per VBG copertura dei requisiti, conformità dichiarata e vitalità del progetto (C3)",
-  "Stimare il costo complessivo sul ciclo di vita delle alternative, con le fonti dei prezzi (F2)",
-  "Indicare titolarità delle personalizzazioni e loro rilascio con licenza aperta e publiccode.yml (G3)"
+  "Allegare o pubblicare il Business Case con il confronto fra le soluzioni esaminate (A3)",
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia (C2)",
+  "Riportare per VBG la verifica di interoperabilità, protezione dei dati, sicurezza e accessibilità e i parametri di qualità (C3)",
+  "Stimare il costo complessivo sul ciclo di vita, compresi gestione, evoluzione e uscita (F2, F3)",
+  "Indicare titolarità e rilascio delle personalizzazioni con licenza aperta e publiccode.yml (G3)"
  ],
  "_meta": {
   "sha256": "77ecd59d4be0d441888af498e55667f45538dffe2159e58d0e3ea39d76befd7f",
   "url": "https://trasparenza.csi.it/media/3671/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:43:55+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:57:57+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.19846240000000004
+  "costo_usd": 0.205625
  },
  "_calcolato": {
   "completezza": "valutazione_in_altro_atto",
@@ -261,7 +261,17 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.0,
+    "scelta": 0.75
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 12,
+   "somma_qualita": 11
+  }
  },
  "_controlli": []
 }

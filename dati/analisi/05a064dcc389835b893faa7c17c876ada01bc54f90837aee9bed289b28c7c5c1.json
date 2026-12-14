@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -11,8 +11,8 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "intende procedere all’affidamento del servizio di manutenzione conservativa ed evolutiva del software GEMMS per la gestione integrata da remoto degli impianti di sicurezza",
-   "nota": "Sono indicati l'ente, l'oggetto e la data (Roma, 24/02/2021). Non ci sono il CIG né il ruolo di chi redige e approva il documento (requisito del progetto)."
+   "citazione": "Roma, 24/02/2021",
+   "nota": "Indica ente, oggetto e data. Non indica CIG né il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento annuncia che la valutazione comparativa sarà fatta all'esito della consultazione. Non confronta soluzioni e non motiva l'assenza di alternative."
+   "nota": "Il documento non contiene un confronto: rinvia la valutazione comparativa all'esito della consultazione («All'esito della consultazione, l'Agenzia effettuerà la valutazione comparativa»)."
   },
   {
    "id": "A5",
@@ -28,31 +28,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non indica dove sarà pubblicata la valutazione (requisito del progetto)."
+   "nota": "Si parla di «data di pubblicazione» ma non è indicato dove il documento è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Da alcuni anni è emersa l’esigenza di adottare una piattaforma software per la gestione integrata da remoto degli impianti di sicurezza istallati presso le sedi dell’Ente",
-   "nota": "Descrive fabbisogno, numero di siti (da circa 50 a oltre 100), utenze, funzioni, durata e importi. Non distingue i requisiti indispensabili dagli altri."
+   "citazione": "porterà oltre a 100 i siti (sedi e sportelli) gestiti da tale software.",
+   "nota": "Fabbisogno, funzioni, numero di siti e utenze, scadenza della manutenzione (marzo 2021) e importi sono descritti. Non distingue requisiti indispensabili e non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il fabbisogno dell’Ente è quello quindi di mantenere in esercizio ed assicurare la corretta manutenzione di detto software per il prossimo triennio",
-   "nota": "Il fabbisogno è formulato come manutenzione di un prodotto specifico, anche se le funzioni sono descritte. Requisito del progetto."
+   "citazione": "Il fabbisogno dell’Ente è quello quindi di mantenere in esercizio ed",
+   "nota": "L'esigenza è la manutenzione del prodotto GEMMS, motivata con la continuità del sistema in uso; le funzioni sono descritte e si chiedono al mercato soluzioni alternative con funzioni analoghe."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "la soluzione software GEMMS, di cui l’Agenzia è proprietaria di Licenza perpetua, sviluppato da SAET s.r.l., consente la continuità di gestione degli impianti di allarme",
-   "nota": "La continuità con il sistema in uso è invocata. I costi di migrazione delle alternative sono chiesti agli operatori (domanda 8) ma non sono stimati (requisito del progetto)."
+   "citazione": "sviluppato da SAET s.r.l., consente la continuità di gestione degli impianti di",
+   "nota": "La continuità è richiamata; il costo di migrazione è chiesto al mercato (domanda 8) ma non è stimato per le soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso su Developers Italia."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia; prevede solo una consultazione di operatori economici."
   },
   {
    "id": "C3",
@@ -76,15 +76,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato o categoria viene scartato nel documento."
+   "nota": "Nessun candidato o categoria è scartato."
   },
   {
    "id": "D1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "La consultazione chiede agli operatori soluzioni alternative, con preferenza per sistemi aperti, ma il documento non indica una ricerca open source su Developers Italia."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "analoghe, con la preferenza per sistemi aperti e licenze open,",
+   "nota": "La consultazione dichiara la preferenza per sistemi aperti e chiede agli operatori se offrono open source (domanda 6), ma non c'è una ricerca su Developers Italia né un esito."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (manutenzione del prodotto in uso, circa 21.000 € IVA esclusa)."
+   "nota": "Percorso semplificato (rinnovo della manutenzione, circa 21.000 euro IVA esclusa)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source è nominato."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; rinvia la valutazione a dopo la consultazione."
+   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze; la decisione è rinviata all'esito della consultazione."
   },
   {
    "id": "E2",
@@ -124,39 +124,39 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è confronto con lo sviluppo ex novo né una spiegazione della sua non proporzionalità."
+   "nota": "Non c'è confronto con lo sviluppo ex novo né la spiegazione del perché non sia proporzionato."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "è basata su un’architettura Client/Server ed utilizza protocolli standard CEI/ABI",
-   "nota": "Per il prodotto in uso è indicato solo l'uso di protocolli standard. Mancano protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto."
+   "citazione": "protocolli standard CEI/ABI.",
+   "nota": "È indicato l'uso di protocolli standard (interoperabilità). Non sono trattati protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto per il prodotto in uso."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Le soluzioni non sono confrontate con i criteri del c. 1-bis; il confronto è rinviato."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "l’assistenza su guasto deve essere fornita in tutti i giorni e orari",
+   "nota": "Sono indicati costi e livelli di servizio della manutenzione del prodotto in uso; non c'è confronto fra soluzioni secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "pari ad euro 15.600,00 (quindicimilaseicento/00) IVA esclusa e un importo complessivo stimato per i servizi di supporto specialistico per manutenzione evolutiva (per 10 giornate uomo complessive per il triennio) pari a euro 5.400,00",
-   "nota": "I costi sono stimati in due voci solo per la soluzione in uso, senza fonte dei prezzi. I costi delle alternative sono chiesti agli operatori."
+   "citazione": "manutenzione correttiva, per la durata di 36 mesi, pari ad euro 15.600,00",
+   "nota": "Costi triennali in due voci solo per la soluzione in uso, senza fonte dei prezzi; i costi delle alternative sono chiesti al mercato."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non stima il costo di uscita dal prodotto in uso."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "importazione delle informazioni esistenti in formato aperto, per la durata",
+   "nota": "Il costo di sostituzione e importazione dei dati è chiesto agli operatori (domanda 8) ma non è stimato."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024; nessun servizio cloud scelto."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È prevista manutenzione evolutiva (modifiche dell'ambiente grafico, plug-in) senza indicazioni su titolarità e rilascio del codice (requisito del progetto)."
+   "nota": "La manutenzione evolutiva prevede modifiche dell'ambiente grafico e plug-in; il documento non tratta titolarità del codice né rilascio (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,17 +188,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Indica una durata triennale ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
   "A3",
   "C2",
-  "D1",
-  "E1",
-  "F3"
+  "E1"
  ],
- "indice_qualita": 0.17,
+ "indice_qualita": 0.23,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -230,34 +228,32 @@
  "motivi_revisione": [
   "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è un avviso di consultazione preliminare di mercato per la manutenzione triennale del software proprietario GEMMS (circa 21.000 € IVA esclusa). Descrive il fabbisogno, le funzioni e gli importi. Chiede agli operatori se esistono alternative, con preferenza per i sistemi aperti. Non contiene la ricerca su Developers Italia né la scelta motivata: la valutazione comparativa è rinviata all'esito della consultazione. Per questo conformità e merito non sono determinabili.",
+ "sintesi": "Il documento è l'avviso di consultazione preliminare di mercato (2021) per la manutenzione triennale del software proprietario GEMMS in uso. Descrive fabbisogno, funzioni, livelli di servizio e importi (21.000 euro IVA esclusa). Chiede agli operatori le alternative, con preferenza per l'open source, e i relativi costi di sostituzione. Non indica una ricerca su Developers Italia. La valutazione comparativa è rinviata all'esito della consultazione e non è contenuta nel documento.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
-  "Nell'atto di affidamento, confrontare GEMMS con le alternative raccolte e motivare con requisiti indispensabili perché non sono adottabili (A3, E1)",
-  "Stimare il costo di uscita da GEMMS, compresa l'esportazione dei dati in formato aperto (F3, E3)",
-  "Riformulare il fabbisogno in termini funzionali, distinguendo i requisiti indispensabili dagli altri (B4, B1)",
-  "Indicare titolarità e rilascio del codice prodotto con la manutenzione evolutiva (G3)"
+  "Documentare data, parole chiave e risultati con link della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Redigere la valutazione comparativa con gli esiti della consultazione, confrontando GEMMS con le alternative ricevute (A3)",
+  "Motivare la scelta di mantenere il prodotto proprietario con i requisiti indispensabili non coperti dalle alternative (E1)",
+  "Stimare il costo di uscita e la verifica dei 5 requisiti di ammissione, esportazione dei dati compresa, per il prodotto in uso (F3, E3)",
+  "Esprimere le esigenze in termini funzionali, distinguendo requisiti indispensabili e non indispensabili (B1, B4)"
  ],
  "_meta": {
   "sha256": "05a064dcc389835b893faa7c17c876ada01bc54f90837aee9bed289b28c7c5c1",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/bandi-avvisi/Doc_cons_mercato_mnutenzione_sw_GEMMS_20210224.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:08:24+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:37:45+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2302344
+  "costo_usd": 0.22269300000000003
  },
  "_calcolato": {
   "completezza": "documento_parziale",
   "essenziali_mancanti": [
    "A3",
    "C2",
-   "D1",
-   "E1",
-   "F3"
+   "E1"
   ],
-  "indice_qualita": 0.17,
+  "indice_qualita": 0.23,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -281,12 +277,12 @@
   "spiegazione": {
    "medie_fasi": {
     "esigenze": 1.33,
-    "riuso_open_source": 0.0,
-    "scelta": 0.29
+    "riuso_open_source": 0.5,
+    "scelta": 0.57
    },
    "passi_merito": [],
    "requisiti_applicabili": 16,
-   "somma_qualita": 8
+   "somma_qualita": 11
   }
  },
  "_controlli": []

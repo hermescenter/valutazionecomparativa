@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Oggetto del presente approvvigionamento è l’acquisizione di sottoscrizioni per la",
-   "nota": "Il documento indica ente, oggetto, codice di procedura, CPV, data dell'Allegato 1 e i ruoli di chi redige e approva. Non c'è il CIG (requisito del progetto)."
+   "nota": "Il documento indica ente, oggetto, codici interni (esigenza, RdA, WBS), data dell'allegato e ruoli di RUP e Funzione Acquisti. Non riporta il CIG (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "L’esito dell’analisi comparativa ha portato quindi ad individuare nella soluzione",
-   "nota": "Il documento riassume gli esiti degli scenari make, open source, riuso e buy dell'analisi del 2023 (APIM23_002) e motiva la continuità con fatti del caso. Non nomina né confronta soluzioni alternative."
+   "citazione": "è stata fatta una analisi comparativa per l’individuazione di una soluzione software",
+   "nota": "Il documento riassume una analisi del 2023 per scenari (make, open source, riuso, buy) con motivi legati al caso (HSM, BYOK). Non nomina soluzioni alternative e non le confronta."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 16 dicembre 2025",
-   "nota": "Il documento indica la data di pubblicazione ma non dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento riporta la data di pubblicazione ma non la sezione o il sito (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,31 +36,31 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Il sistema di Enterprise Key Management deve pertanto essere progettato in modo",
-   "nota": "Le esigenze derivano dai requisiti ACN (BYOK, root key generata con HSM, root of trust) e il budget è indicato. Il documento non distingue requisiti indispensabili e non."
+   "nota": "Le esigenze sono descritte in termini funzionali (BYOK, root key generata tramite HSM, requisiti ACN per dati critici), con durata e budget. Non distingue requisiti indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "adottare un meccanismo di cifratura di tipo BYOK (Bring Your Own Key) e",
-   "nota": "Le esigenze sono descritte come funzioni. Il prodotto compare solo nella scelta."
+   "citazione": "Alla luce di questo avanzamento, un eventuale cambio di soluzione in questa fase",
+   "nota": "Le esigenze sono funzionali e il prodotto compare nella scelta. Per il rinnovo il documento spiega perché non si cambia (configurazione in corso, servizio avviato per i primi enti, requisiti ACN)."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "comporterebbe rischi concreti per la continuità del servizio e per il rispetto dei",
-   "nota": "La continuità è un motivo principale del rinnovo. I costi di formazione e riconfigurazione sono citati ma non stimati per le alternative (requisito del progetto)."
+   "citazione": "impatti rilevanti in termini di formazione del personale, riconfigurazione dei flussi,",
+   "nota": "Il documento invoca la continuità e cita i costi di cambio in modo qualitativo, senza stimarli né confrontarli fra soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Management sul catalogo “Developers Italia”, inoltre il riuso sarebbe limitato",
-   "nota": "Il documento dichiara l'esito della consultazione del catalogo nel 2023, senza data, parole chiave o risultati."
+   "citazione": "né si è rinvenuta alcuna soluzione per il Key",
+   "nota": "Il documento dichiara l'esito della ricerca su Developers Italia, svolta nel 2023, senza data, parole chiave né risultati. Non indica una ricerca aggiornata al rinnovo."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso o open source."
+   "nota": "Il documento non indica candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,15 +76,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "l’impossibilità di indirizzare, con analoghi criteri, la scelta dell’hardware HSM di cui",
-   "nota": "Riuso e open source sono scartati come categorie, con il motivo dell'hardware HSM, senza nominare soluzioni (requisito del progetto)."
+   "nota": "Riuso e open source sono scartati come categorie, con il motivo dell'integrazione con l'HSM, senza nominare soluzioni né il costo dell'adattamento (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "scenario “Open Source”: non sono presenti soluzioni per il Key",
-   "nota": "Il documento afferma che non esistono soluzioni open source, senza indicare cataloghi consultati, data o criteri di ricerca."
+   "citazione": "non sono presenti soluzioni per il Key",
+   "nota": "Il documento afferma che non esistono soluzioni open source per il key management, senza indicare cataloghi consultati, data o parole chiave."
   },
   {
    "id": "D3",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Nessun candidato open source indicato."
   },
   {
    "id": "D6",
@@ -108,23 +108,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze sono invocate solo per lo scenario make, non per scartare l'open source."
+   "nota": "Le competenze sono invocate solo per lo sviluppo ex novo, non per scartare l'open source."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Nel caso in esame gli scenari Make, Open Source e Riuso hanno evidenziato",
-   "nota": "La motivazione dell'impossibilità richiama l'hardware HSM in modo generico, senza requisiti indispensabili collegati a candidati nominati."
+   "citazione": "orientando quindi le valutazioni verso soluzioni interamente",
+   "nota": "La motivazione dell'impossibilità richiama l'integrazione con l'hardware HSM in termini generali, senza candidati nominati né requisiti indispensabili non coperti."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "applicabile in quanto il livello di specializzazione (sia di merito sia di",
-   "nota": "Il documento spiega perché lo sviluppo ex novo non è sostenibile, sufficiente nel percorso semplificato; mancano stime di costo."
+   "citazione": "soluzione equivalente realizzata ex-novo dal Consorzio",
+   "nota": "Lo scenario make è considerato e scartato per specializzazione, competenze e sostenibilità economica; nel percorso semplificato la spiegazione sintetica è accettata."
   },
   {
    "id": "E3",
@@ -132,15 +132,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica interoperabilità, sicurezza, accessibilità, protezione dei dati ed esportazione dei dati in formato aperto per la soluzione scelta."
+   "nota": "Il documento non dichiara per la soluzione scelta i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Euro 79.500,00: importo a base d’asta per le subscription della soluzione",
-   "nota": "Il confronto con i criteri del c. 1-bis non c'è; sono indicati solo costi e requisiti di sicurezza della soluzione scelta."
+   "citazione": "requisiti di sicurezza imposti da ACN, che non sarebbero garantibili almeno fino al",
+   "nota": "Il documento richiama la sicurezza ma non confronta le soluzioni sui criteri del c. 1-bis (costo complessivo, formati aperti, interoperabilità, livelli di servizio)."
   },
   {
    "id": "F2",
@@ -148,15 +148,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’importo è stato determinato sulla base della quotazione informale del produttore",
-   "nota": "I costi riguardano solo la soluzione scelta per 12 mesi; non c'è un costo sul ciclo di vita né un confronto."
+   "nota": "Il documento riporta il costo annuale della sola soluzione scelta, con fonte del prezzo, senza ciclo di vita né confronto."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "impatti rilevanti in termini di formazione del personale, riconfigurazione dei flussi,",
-   "nota": "Il costo di cambio è citato come rischio, senza stima."
+   "citazione": "comporterebbe rischi concreti per la continuità del servizio e per il rispetto dei",
+   "nota": "Il costo di un cambio di soluzione è citato come rischio, senza stima."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "L'acquisto riguarda sottoscrizioni software, non un servizio cloud acquistato dall'ente."
+   "nota": "L'acquisto riguarda sottoscrizioni software, non un servizio cloud acquisito dall'ente."
   },
   {
    "id": "G1",
@@ -186,15 +186,15 @@
    "id": "G5",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
-   "citazione": "Si precisa inoltre che si ritiene opportuno e strategico rivalutare tale scelta a",
-   "nota": "Il documento prevede di rivalutare la scelta dopo 12 mesi con un business case."
+   "qualita": 3,
+   "citazione": "distanza di 12 mesi, attualizzando le comparazioni tecniche ed economiche,",
+   "nota": "Il documento indica quando e come rifare la valutazione (dopo 12 mesi, con un business case)."
   }
  ],
  "essenziali_mancanti": [
   "E3"
  ],
- "indice_qualita": 0.42,
+ "indice_qualita": 0.44,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -226,30 +226,30 @@
   "allegato_mancante",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Provvedimento del CSI Piemonte con l'Allegato «Motivazioni»: rinnovo per 12 mesi delle sottoscrizioni Thales CDSP (proprietario), per 118.500 €. Le esigenze derivano dai requisiti ACN (BYOK, HSM). Per riuso e open source il documento riporta in sintesi gli esiti dell'analisi del 2023 (APIM23_002), che non è allegata, senza indicare ricerche verificabili. La scelta si basa sulla continuità. Mancano i requisiti di ammissione della soluzione proprietaria, il confronto dei costi e la stima del costo di uscita.",
+ "sintesi": "Il documento è il provvedimento di rinnovo per 12 mesi delle sottoscrizioni Thales CDSP (118.500 €), con l'allegato sulle motivazioni. Le esigenze sono descritte in termini funzionali (BYOK, HSM, requisiti ACN). Il documento riassume un'analisi del 2023 (APIM23_002): riuso e open source sono scartati come categorie, senza documentare la ricerca. Non contiene i requisiti di ammissione della soluzione proprietaria, il costo complessivo né il costo di uscita stimato. Indica la rivalutazione dopo 12 mesi.",
  "miglioramenti": [
-  "Indicare per la soluzione scelta interoperabilità, sicurezza, protezione dei dati, accessibilità ed esportazione gratuita dei dati in formato aperto, con riscontri (E3)",
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia e nei cataloghi open source, con link (C2, D1)",
-  "Nominare le soluzioni open source o a riuso esaminate e per ciascuna il requisito indispensabile non coperto (C4, E1)",
-  "Stimare il costo di uscita e i costi di migrazione e formazione delle alternative (F3, B5)",
-  "Allegare o pubblicare l'analisi comparativa APIM23_002 e il business case previsto a 12 mesi (A3, G5)"
+  "Dichiarare per Thales CDSP interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto, con riscontro contrattuale (E3)",
+  "Ripetere e documentare la ricerca su Developers Italia per riuso e open source, con data, parole chiave e risultati con link (C2, D1)",
+  "Nominare le soluzioni open source esaminate e indicare per ciascuna il requisito indispensabile non coperto, per esempio l'integrazione con l'HSM (C4, E1)",
+  "Stimare il costo complessivo sul ciclo di vita e il costo di uscita, con lo stesso perimetro per le alternative (F2, F3)",
+  "Allegare o rendere consultabile l'analisi comparativa APIM23_002 richiamata (A3)"
  ],
  "_meta": {
   "sha256": "05f003bfdfaee447962a09560775eae9a79eed2a183bbc4d6bbaeb23e1965694",
   "url": "https://trasparenza.csi.it/media/9707/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:14:33+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:28:23+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.27379440000000005
+  "costo_usd": 0.270637
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
    "E3"
   ],
-  "indice_qualita": 0.42,
+  "indice_qualita": 0.44,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -266,7 +266,19 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "medio"
+  "merito": "medio",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.67,
+    "riuso_open_source": 1.0,
+    "scelta": 1.0
+   },
+   "passi_merito": [
+    "indice 0.44 → medio"
+   ],
+   "requisiti_applicabili": 16,
+   "somma_qualita": 21
+  }
  },
  "_controlli": []
 }

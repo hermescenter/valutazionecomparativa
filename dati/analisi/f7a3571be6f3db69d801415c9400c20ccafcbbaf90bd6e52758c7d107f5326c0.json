@@ -1,8 +1,8 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "riuso",
- "percorso": "completo",
+ "percorso": "semplificato",
  "completezza": "documento_parziale",
  "atto_richiamato": null,
  "requisiti": [
@@ -11,16 +11,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "l'adozione al riuso del VBG (CIG: ZC135F0500)",
-   "nota": "Il documento indica ente, oggetto, CIG, data, servizio proponente e ruoli (Dirigente, RUP). Non indica chi ha redatto la valutazione delle soluzioni software (requisito del progetto)."
+   "citazione": "l'adozione al riuso del VBG (CIG: ZC135F0500), impegnando la relativa spesa,",
+   "nota": "Il documento indica ente, oggetto, CIG, data, servizio proponente e dirigente firmatario. Non indica chi ha redatto la valutazione delle soluzioni citata nelle premesse."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "individuata la soluzione a riuso della Regione Umbria denominata \"VBG\"",
-   "nota": "Il documento motiva l'esigenza con fatti del caso e indica la soluzione a riuso individuata, ma non riporta un confronto con altre soluzioni."
+   "citazione": "individuata la soluzione a riuso della Regione Umbria denominata \"VBG\". Per tale soluzione",
+   "nota": "Il documento motiva con fatti del caso la sostituzione del gestionale e individua una soluzione a riuso, ma non confronta alternative: la valutazione è descritta come in corso."
   },
   {
    "id": "A5",
@@ -35,16 +35,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "comunicato che a partire dal 2023 sarà fuori assistenza. L'esigenza di cambiare l'applicativo […] di migrazione a database PostgreSQL",
-   "nota": "Il documento descrive fabbisogno, procedimenti gestiti, volumi, integrazioni e vincolo temporale. I requisiti sono nel documento di Analisi dei Fabbisogni, che non è allegato."
+   "citazione": "comunicato che a partire dal 2023 sarà fuori assistenza. L'esigenza di cambiare l'applicativo",
+   "nota": "Il documento descrive procedimenti gestiti, volumi (oltre 500.000 pratiche, oltre 10.000 l'anno online), integrazioni, scadenza dell'assistenza e migrazione a PostgreSQL. I requisiti indispensabili sono nell'Analisi dei Fabbisogni, che non è allegata; budget e tempi non sono indicati."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "costituito da una suite di moduli basati su un motore di workflow che permette di disegnare i",
-   "nota": "Le esigenze sono descritte in termini funzionali; il prodotto attuale compare come sistema da sostituire, non come requisito."
+   "citazione": "Civilia riguardano SUEAP (edilizia, impiantistica, ambiente, abusi, toponomastica, attività",
+   "nota": "Le esigenze sono descritte per funzioni e procedimenti; il nome della soluzione compare solo nella scelta."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con l'esistente: il prodotto in uso viene sostituito."
+   "nota": "Il documento non invoca la continuità con l'esistente: il gestionale in uso viene sostituito."
   },
   {
    "id": "C2",
@@ -60,15 +60,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "licenza EUPL 1.2, resa disponibile attraverso il Catalogo Developers Italia da cui è possibile",
-   "nota": "Il documento cita il catalogo Developers Italia e la soluzione trovata, senza data, parole chiave, link o altri risultati della ricerca."
+   "nota": "Il documento cita il catalogo Developers Italia e la soluzione trovata, ma non indica data, parole chiave, altri risultati o link della ricerca."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "stato dato mandato di Animatore e di maintainer dello stesso a PuntoZero scarl, società in […] la verifica di qualificazione per",
-   "nota": "Per VBG il documento indica licenza, manutentore, comunità di PA e richiesta di verifica di qualificazione. Non dichiara interoperabilità, protezione dei dati, sicurezza e accessibilità."
+   "citazione": "stato dato mandato di Animatore e di maintainer dello stesso a PuntoZero scarl, società in",
+   "nota": "Per VBG il documento indica licenza, maintainer, comunità di riuso, kit di riuso, richiesta di verifica di qualificazione e voci di adattamento e migrazione. Non dichiara la conformità su interoperabilità, protezione dei dati, sicurezza e accessibilità."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati o categorie a riuso od open source."
+   "nota": "Il documento non scarta candidati a riuso od open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Scelta di riuso."
+   "nota": "Si sceglie il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Scelta di riuso."
+   "nota": "Si sceglie il riuso; percorso semplificato."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Scelta di riuso."
+   "nota": "Si sceglie il riuso (Casi frequenti); la licenza EUPL 1.2 è comunque indicata."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Scelta di riuso."
+   "nota": "Si sceglie il riuso e non si invocano le competenze per scartare l'open source."
   },
   {
    "id": "E1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis."
+   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis (costo complessivo, formati aperti, interoperabilità, sicurezza, protezione dei dati, livelli di servizio)."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "riuso. Tra le attività da analizzare per l'individuazione dei costi ricadono l'adeguamento alle",
-   "nota": "L'atto avvia la stima dei costi di adeguamento e migrazione dei dati; il TCO sul ciclo di vita non è ancora presente."
+   "nota": "Il documento individua due voci di costo del riuso (adeguamento CAP04, migrazione dati CAP08) e affida la loro stima; non riporta cifre né il ciclo di vita."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima un costo di uscita dalla nuova soluzione (non essenziale per il riuso)."
+   "nota": "Il documento non considera il costo di uscita; non essenziale perché la scelta è il riuso."
   },
   {
    "id": "F6",
@@ -168,11 +168,11 @@
   },
   {
    "id": "G1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il documento non riporta un confronto da cui discende la decisione (requisito del progetto)."
+   "nota": "Percorso semplificato."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previste implementazioni specifiche per il Comune; il documento non indica titolarità del codice né rilascio con licenza aperta (requisito del progetto)."
+   "nota": "Il documento prevede implementazioni di componenti specifici per l'ente ma non indica titolarità del codice, licenza di rilascio né publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -192,7 +192,7 @@
   }
  ],
  "essenziali_mancanti": [],
- "indice_qualita": 0.28,
+ "indice_qualita": 0.31,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -211,38 +211,37 @@
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
-  "I2",
-  "I9"
+  "I2"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "tipo_documento_incerto",
   "allegato_mancante",
-  "affermazioni_da_verificare"
+  "esito_vicino_alla_soglia"
  ],
- "sintesi": "Il documento è una determina che affida un servizio da 1.750 € oltre IVA per stimare i costi di adozione a riuso di VBG (Regione Umbria), in sostituzione di Civilia Open. È un passo intermedio di una valutazione ancora in corso. Descrive esigenze, volumi e integrazioni. Indica la soluzione a riuso con licenza EUPL 1.2, il manutentore e il catalogo Developers Italia, senza documentare la ricerca. Mancano il confronto con altre soluzioni e il TCO.",
+ "sintesi": "Determina che affida, per 1.750 € più IVA, la stima delle giornate necessarie per adottare a riuso VBG della Regione Umbria. È un passo intermedio di una valutazione descritta come in corso. Le esigenze sono descritte per funzioni, volumi e integrazioni. Per il riuso, VBG è indicato con licenza, maintainer e catalogo Developers Italia. Il documento non riporta però come è stata fatta la ricerca, né un confronto fra alternative, né costi stimati. L'Analisi dei Fabbisogni non è allegata.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia (C2)",
-  "Allegare o pubblicare l'Analisi dei Fabbisogni con i requisiti indispensabili (B1)",
-  "Riportare la conformità di VBG su interoperabilità, protezione dei dati, sicurezza e accessibilità (C3)",
-  "Esporre il TCO sul ciclo di vita con adeguamento, migrazione, manutenzione e fonti dei costi (F2)",
-  "Prevedere titolarità e rilascio con licenza aperta delle personalizzazioni sviluppate per il Comune (G3)"
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia, compresi i candidati diversi da VBG (C2)",
+  "Allegare o pubblicare l'Analisi dei Fabbisogni con i requisiti indispensabili, il budget e i tempi (B1)",
+  "Riportare nella decisione finale il confronto fra le soluzioni con i criteri dell'art. 68 c. 1-bis (F1, A3)",
+  "Stimare il costo complessivo del riuso sul ciclo di vita, con adeguamento, migrazione, gestione e uscita (F2, F3)",
+  "Indicare titolarità e licenza di rilascio delle componenti sviluppate per l'ente e il publiccode.yml (G3)"
  ],
  "_meta": {
   "sha256": "f7a3571be6f3db69d801415c9400c20ccafcbbaf90bd6e52758c7d107f5326c0",
   "url": "https://pubblicazioneatti.comune.prato.it/doc/prato/DD_2022_0000813_3.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:31:39+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T14:05:04+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.19407839999999998
+  "costo_usd": 0.19753700000000002
  },
  "_calcolato": {
   "completezza": "documento_parziale",
   "essenziali_mancanti": [],
-  "indice_qualita": 0.28,
+  "indice_qualita": 0.31,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -264,10 +263,10 @@
    "medie_fasi": {
     "esigenze": 2.0,
     "riuso_open_source": 1.5,
-    "scelta": 0.4
+    "scelta": 0.5
    },
    "passi_merito": [],
-   "requisiti_applicabili": 13,
+   "requisiti_applicabili": 12,
    "somma_qualita": 11
   }
  },

@@ -1,10 +1,10 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_rinvio",
  "categoria_scelta": "riuso",
  "percorso": "completo",
  "completezza": "valutazione_in_altro_atto",
- "atto_richiamato": "Determinazione Dirigenziale n. 2019-126.9.0.-22 del 20/03/2019 (documento della valutazione comparativa condotta da PricewaterhouseCoopers Advisory SpA), Direzione Sistemi Informativi",
+ "atto_richiamato": "Determinazione Dirigenziale n. 2019-126.9.0.-22 del 20/03/2019 (Direzione Sistemi Informativi), che adotta il documento della valutazione comparativa condotta da PricewaterhouseCoopers Advisory SpA",
  "requisiti": [
   {
    "id": "A1",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "CUP: B39B17000130007 – CIG 7905327237",
-   "nota": "Il documento indica ente, oggetto, CUP, CIG, data di adozione, dirigenti che adottano l'atto e RUP con i loro ruoli."
+   "nota": "Il documento indica amministrazione, oggetto, CUP, CIG, data di adozione e ruoli dei dirigenti che lo adottano (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il risultato di tale valutazione ha portato all’adozione, in modalità di riuso, del software Virtual Business Gate (VBG).",
-   "nota": "Il documento riporta l'esito della valutazione svolta in un atto precedente e una sperimentazione con esito positivo, senza nominare né confrontare alternative."
+   "citazione": "comprensivo della sperimentazione e valutazione tecnica della",
+   "nota": "Il documento riporta l'esito positivo della sperimentazione di VBG, ma il confronto fra soluzioni è nell'atto richiamato (DD 2019-126.9.0.-22), non in questo testo."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove la valutazione è pubblicata (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "si è reso necessario acquisire un nuovo sistema di back-office per la gestione, in formato digitale, delle istanze ricevute tramite lo sportello telematico",
-   "nota": "Fabbisogno, ambiti, integrazioni, tempi (140 giorni) e importo sono descritti nell'Allegato 1; non distingue requisiti indispensabili e non, e le esigenze sono scritte per la personalizzazione della soluzione già scelta."
+   "citazione": "Il sistema dovrà consentire la gestione tramite workflow di tutte le pratiche di sviluppo economico,",
+   "nota": "L'Allegato 1 descrive funzioni, ambiti, integrazioni, budget e tempi (140 giorni); non distingue in modo esplicito i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Il sistema dovrà consentire la gestione tramite workflow di tutte le pratiche di sviluppo economico",
-   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto VBG compare come soluzione già scelta (requisito del progetto)."
+   "citazione": "Il servizio back-office dovrà integrarsi con il sistema front-office in modo tale che possa gestire l’Iter",
+   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto VBG compare come soluzione già scelta a riuso."
   },
   {
    "id": "B5",
@@ -52,23 +52,23 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con l'esistente come motivo della scelta."
+   "nota": "Il documento non invoca la continuità con l'esistente: il sistema in uso è dichiarato obsoleto."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "messa a disposizione in riuso dalle Regione Umbria attraverso il portale di code hosting “GitHub”",
-   "nota": "Il documento indica la provenienza della soluzione a riuso ma non documenta una ricerca su Developers Italia (data, parole chiave, risultati)."
+   "citazione": "messa a disposizione in riuso dalle Regione Umbria attraverso il portale di code",
+   "nota": "Il documento indica la fonte della soluzione a riuso (GitHub, Regione Umbria) ma non documenta una ricerca nel catalogo Developers Italia (data, parole chiave, risultati)."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "tale processo di sperimentazione e valutazione tecnica della piattaforma, scaricata ed installata presso il Comune di Genova […] ha evidenziato esito positivo",
-   "nota": "La sperimentazione è dichiarata con esito positivo, senza i parametri delle LG (manutentore, PA che lo usano, vitalità, conformità); i costi di adattamento sono quantificati nella base d'asta."
+   "citazione": "comprensivo della sperimentazione e valutazione tecnica della",
+   "nota": "Il documento dichiara l'esito positivo della valutazione tecnica di VBG e le personalizzazioni necessarie, senza i parametri di qualità delle LG (manutentore, PA che lo usano, vitalità, conformità)."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati o categorie."
+   "nota": "Il documento non scarta candidati a riuso od open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Il riuso è scelto."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Il riuso è scelto."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Il riuso è scelto; la verifica della licenza come candidato open source non si applica in questo percorso."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Il riuso è scelto e non si invocano competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "E3",
@@ -132,31 +132,31 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Non si sceglie software proprietario."
   },
   {
    "id": "F1",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "Le interfacce applicative (API) dovranno essere progettate e realizzate in conformità agli standard",
-   "nota": "Interoperabilità, sicurezza e livelli di servizio sono richiesti per la soluzione scelta, senza confronto con altre soluzioni."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non confronta soluzioni sui criteri del c. 1-bis; interoperabilità, sicurezza e livelli di servizio compaiono solo come requisiti di gara."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "quantificando in Euro 114.210,00 oltre IVA al 22% l’importo da porre a base di gara",
-   "nota": "Il costo riguarda solo personalizzazione e 12 mesi di manutenzione della soluzione scelta; il calcolo è rinviato all'Allegato 11, non presente nel testo letto."
+   "citazione": "servizio in oggetto, quantificando in Euro 114.210,00 oltre IVA al 22% l’importo da porre a base",
+   "nota": "Il documento stima solo il costo della personalizzazione e di 12 mesi di manutenzione della soluzione scelta (dettaglio nell'Allegato 11, non nel testo); non c'è un costo sul ciclo di vita."
   },
   {
    "id": "F3",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "Il documento non stima un costo di uscita (non essenziale per il riuso)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "PASSAGGIO DI CONSEGNA: alla conclusione del contratto di fornitura e solo nel caso",
+   "nota": "Il documento prevede un passaggio di consegne di 15 giorni ma non stima un costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun servizio cloud; documento anteriore all'1/8/2024."
+   "nota": "Documento del 2019, anteriore al Regolamento ACN 2024; installazione on premise."
   },
   {
    "id": "G1",
@@ -172,15 +172,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non mostra il confronto da cui discende la scelta; i pesi dell'Allegato 6 riguardano la gara, non la scelta del software (requisito del progetto)."
+   "nota": "Il confronto da cui discende la decisione non è in questo documento (requisito del progetto)."
   },
   {
    "id": "G3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "In particolare la documentazione potrà essere utilizzata per favorire l’eventuale riuso dei programmi da parte di altre amministrazioni o enti esterni.",
-   "nota": "È prevista la proprietà della documentazione; non sono indicati titolarità del codice, licenza aperta, publiccode.yml o rilascio delle modifiche (requisito del progetto)."
+   "citazione": "In particolare la documentazione potrà essere utilizzata per favorire l’eventuale riuso dei programmi",
+   "nota": "Il documento attribuisce all'ente la proprietà della documentazione e ne prevede il riuso, ma non indica titolarità del codice, licenza aperta, publiccode.yml o allegati LG (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -211,7 +211,6 @@
  "conformita_formale": "non_determinabile",
  "merito": "non_determinabile",
  "segnali": [
-  "I2",
   "I4"
  ],
  "confidenza": "media",
@@ -221,23 +220,23 @@
   "allegato_mancante",
   "esito_vicino_alla_soglia"
  ],
- "sintesi": "Il documento è una determina che indice una procedura negoziata per personalizzare e avviare VBG, soluzione a riuso della Regione Umbria. La valutazione comparativa è richiamata nella DD 2019-126.9.0.-22 del 20/03/2019, che non è nel testo. Le esigenze sono descritte in dettaglio nell'Allegato 1. Per il riuso il documento indica la provenienza da GitHub e una sperimentazione con esito positivo. Non documenta la ricerca nel catalogo, il confronto fra alternative né il costo di uscita.",
+ "sintesi": "Il documento è una determina che indice la gara MePA per personalizzare la piattaforma VBG, acquisita a riuso dalla Regione Umbria. Rinvia alla valutazione comparativa di PwC adottata con la DD 2019-126.9.0.-22 del 20/03/2019. Le esigenze sono descritte in modo funzionale nell'Allegato 1. Riuso: il documento indica la fonte (GitHub) e l'esito positivo della sperimentazione, ma non riporta una ricerca nel catalogo. Il costo riguarda solo la personalizzazione. Il testo è tagliato e l'atto richiamato non è allegato.",
  "miglioramenti": [
-  "Allegare o pubblicare la valutazione comparativa della DD 2019-126.9.0.-22 del 20/03/2019 e riportarne gli esiti principali (A3)",
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia prima della scelta di VBG (C2)",
-  "Riportare per VBG i parametri delle LG: manutentore, PA che lo usano, vitalità del progetto, conformità dichiarata (C3)",
-  "Prevedere titolarità del codice delle personalizzazioni, rilascio con licenza aperta e publiccode.yml (G3)",
-  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita (F2, F3)"
+  "Allegare o pubblicare la valutazione comparativa adottata con la DD 2019-126.9.0.-22 e indicarne il collegamento (A3, A5)",
+  "Riportare data, parole chiave e risultati della ricerca su Developers Italia che ha portato a VBG (C2)",
+  "Indicare per VBG i parametri delle LG: manutentore, PA che lo usano, vitalità, conformità dichiarata (C3)",
+  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita (F2, F3)",
+  "Indicare licenza, titolarità e rilascio con publiccode.yml delle personalizzazioni sviluppate (G3)"
  ],
  "_meta": {
   "sha256": "bb987f24421cd6b02374e179c92fba0e2338254eb9604669293c2af20d5018bc",
   "url": "https://www2.comune.genova.it/sites/default/files/2019_126.9.0._0000043_proposta_determina_ge.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:50:14+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:03:26+01:00",
   "testo_tagliato": true,
-  "costo_usd": 0.5338224
+  "costo_usd": 0.5279050000000001
  },
  "_calcolato": {
   "completezza": "valutazione_in_altro_atto",
@@ -259,7 +258,17 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "non_determinabile",
-  "merito": "non_determinabile"
+  "merito": "non_determinabile",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 1.0,
+    "scelta": 0.6
+   },
+   "passi_merito": [],
+   "requisiti_applicabili": 13,
+   "somma_qualita": 13
+  }
  },
  "_controlli": []
 }

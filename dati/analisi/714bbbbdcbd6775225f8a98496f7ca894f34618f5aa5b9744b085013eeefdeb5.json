@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "non_indicata",
  "percorso": "completo",
@@ -9,10 +9,10 @@
   {
    "id": "A1",
    "applicabile": true,
-   "presenza": "presente",
-   "qualita": 2,
+   "presenza": "parziale",
+   "qualita": 1,
    "citazione": "Roma, 27/05/2020",
-   "nota": "Il documento indica l'ente, l'oggetto e la data. Non indica CIG, ufficio o ruolo di chi lo ha redatto e approvato (requisito del progetto)."
+   "nota": "Il documento indica ente, oggetto e data, ma non il CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene una valutazione: rinvia la valutazione comparativa a dopo la consultazione («All'esito della consultazione, l'Agenzia effettuerà la valutazione comparativa»). Non confronta soluzioni."
+   "nota": "Il documento è una consultazione preliminare di mercato e non contiene confronti fra soluzioni; rinvia la valutazione comparativa a dopo la consultazione."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove sarà pubblicata la valutazione (requisito del progetto)."
+   "nota": "Non indica dove sarà pubblicata la valutazione (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "In estrema sintesi, le nuove funzionalità richieste devono consentire",
-   "nota": "Il fabbisogno, i volumi, le funzioni richieste, l'importo stimato (500.000 euro in 3 anni) e i vincoli di continuità sono descritti in dettaglio. Non è separato in modo sistematico ciò che è indispensabile da ciò che è facoltativo."
+   "citazione": "Gli obiettivi generali cui la nuova piattafroma deve tendere sono",
+   "nota": "Il fabbisogno, i volumi, l'architettura in uso e un elenco dettagliato di funzioni richieste sono descritti, con importo stimato e durata triennale; la distinzione fra requisiti indispensabili e non è indicata solo in pochi punti («opzionale»)."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "piena compatibilità dei trasferimenti di file con protocollo PR4, dato che",
-   "nota": "Il fabbisogno parte dall'ampliamento del prodotto Primeur in uso e richiede la compatibilità con il protocollo proprietario PR4. Ammette però la sostituzione con un protocollo analogo. Le specifiche sono in gran parte funzionali (requisito del progetto)."
+   "citazione": "ampliamento della soluzione di Managed File Transfer di Primeur",
+   "nota": "L'oggetto è definito come ampliamento del prodotto Primeur in uso, con motivazione di continuità operativa e compatibilità con il protocollo PR4; le specifiche sono in gran parte funzionali e ammettono un protocollo sostitutivo con caratteristiche analoghe."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "L’Agenzia, al fine di garantire la continuità operativa, ha la",
-   "nota": "La continuità con la soluzione in uso è invocata come necessità. Il costo di migrazione è richiesto agli operatori (domanda 7) ma non è stimato per le soluzioni (requisito del progetto)."
+   "nota": "La continuità con la soluzione in uso è invocata; il costo di migrazione è chiesto agli operatori (domanda 7) ma non è stimato per tutte le soluzioni (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia. La consultazione è rivolta agli operatori di mercato."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso nel catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta né candidati né categorie."
+   "nota": "Non viene scartato alcun candidato o categoria."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica una preferenza per «sistemi aperti e licenze open» e la chiede agli operatori. Non indica una ricerca open source su Developers Italia."
+   "nota": "Il documento dichiara una preferenza per licenze open ma non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Non ci sono candidati open source nominati."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze."
+   "nota": "Le competenze interne non sono invocate."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta non è ancora fatta: il documento lascia aperti l'ampliamento del prodotto in uso e le alternative."
+   "nota": "Il documento non contiene ancora una scelta."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuna scelta proprietaria nel documento."
+   "nota": "Il documento non contiene ancora una scelta."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessuna scelta proprietaria nel documento."
+   "nota": "Il documento non contiene ancora una scelta."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni secondo i criteri del c. 1-bis. Annuncia solo che raccoglierà elementi per farlo."
+   "nota": "Il documento raccoglie informazioni su prezzi e caratteristiche ma non confronta soluzioni secondo i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "a circa Euro 500.000,00 (cinquecentomiladuecentomila/00) IVA",
-   "nota": "C'è una stima complessiva su 3 anni per la soluzione, senza voci separate né fonte. Agli operatori si chiede un range di costo per le alternative (domanda 7)."
+   "citazione": "Per l’intera soluzione proposta, si stima un importo complessivo pari",
+   "nota": "È indicata una stima complessiva triennale di circa 500.000 euro per la soluzione, senza voci separate, fonte dei prezzi né confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "comprensivo di tutte le attività necessarie alla sostituzione",
-   "nota": "Agli operatori si chiede il costo della sostituzione e dell'importazione dei dati in formato aperto. Il documento non stima il costo di uscita."
+   "nota": "Il costo di sostituzione e importazione dei dati in formato aperto è chiesto agli operatori, ma non è stimato nel documento."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2020, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna decisione e nessun criterio di peso dichiarato (requisito del progetto)."
+   "nota": "Non c'è decisione né metodo di confronto con pesi (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento riguarda l'acquisizione di prodotti e servizi, non lo sviluppo di software."
+   "nota": "Il documento riguarda l'acquisizione o l'ampliamento di un prodotto, non lo sviluppo di software."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
+   "nota": "Non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -196,7 +196,7 @@
   "C2",
   "D1"
  ],
- "indice_qualita": 0.19,
+ "indice_qualita": 0.17,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -220,28 +220,31 @@
  "segnali": [
   "I1",
   "I2",
+  "I4",
   "I5"
  ],
  "confidenza": "alta",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è una consultazione preliminare di mercato del 2020 per ampliare la soluzione MFT Primeur in uso o sostituirla. Non contiene ancora una scelta. Descrive in dettaglio fabbisogno, architettura e requisiti, con una stima di 500.000 euro su tre anni. Esprime una preferenza per licenze open e cloud, ma non documenta ricerche su Developers Italia. Rinvia la valutazione comparativa all'esito della consultazione: per sua natura il documento è parziale.",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "esito_vicino_alla_soglia"
+ ],
+ "sintesi": "Il documento è una consultazione preliminare di mercato del 2020 per ampliare la soluzione Primeur in uso o acquisirne una nuova di Managed File Transfer (circa 500.000 euro per tre anni). Descrive in dettaglio fabbisogno e funzioni richieste, con riferimento al prodotto in uso e alla continuità. Non indica ricerche su Developers Italia per riuso od open source. La valutazione comparativa è rinviata a dopo la consultazione, quindi conformità e merito non sono determinabili.",
  "miglioramenti": [
-  "Nella valutazione successiva, indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2).",
-  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo, con link ai risultati (D1, D3).",
-  "Confrontare le soluzioni raccolte con i criteri dell'art. 68 c. 1-bis e motivare la scelta (A3, F1).",
-  "Distinguere i requisiti indispensabili dai facoltativi e motivare il vincolo del protocollo PR4 in termini funzionali (B4).",
-  "Stimare per tutte le soluzioni il TCO a voci separate, con il costo di migrazione e di uscita (F2, F3)."
+  "Documentare la ricerca di soluzioni a riuso su Developers Italia con data, parole chiave e risultati con link (C2).",
+  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo (D1, D3).",
+  "Redigere la valutazione comparativa con gli esiti della consultazione, confrontando le soluzioni nominate (A3, F1).",
+  "Descrivere l'oggetto in termini funzionali, motivando il riferimento a Primeur e al protocollo PR4 (B4).",
+  "Stimare per tutte le soluzioni il costo complessivo triennale, con migrazione e uscita (F2, F3)."
  ],
  "_meta": {
   "sha256": "714bbbbdcbd6775225f8a98496f7ca894f34618f5aa5b9744b085013eeefdeb5",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/bandi-avvisi/Doc_cons_mercato_soluzione_MFT_20200527.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:43:43+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:14:40+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2676064
+  "costo_usd": 0.261285
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -250,7 +253,7 @@
    "C2",
    "D1"
   ],
-  "indice_qualita": 0.19,
+  "indice_qualita": 0.17,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -279,7 +282,7 @@
    },
    "passi_merito": [],
    "requisiti_applicabili": 14,
-   "somma_qualita": 8
+   "somma_qualita": 7
   }
  },
  "_controlli": []

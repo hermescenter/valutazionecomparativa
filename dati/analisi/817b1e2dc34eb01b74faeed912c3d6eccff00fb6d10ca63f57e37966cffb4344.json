@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Roma, 06/03/2023",
-   "nota": "Il documento indica l'ente, l'oggetto e la data. Non riporta il CIG né il ruolo di chi lo ha redatto e approvato (requisito del progetto)."
+   "nota": "Il documento indica l'ente, l'oggetto e la data. Non indica il CIG né il ruolo di chi lo ha redatto o approvato (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento annuncia che raccoglierà elementi per una futura valutazione comparativa ai sensi dell'art. 68. Non contiene ancora un confronto fra soluzioni."
+   "nota": "Il documento è una consultazione di mercato che raccoglie elementi per una valutazione futura. Non confronta soluzioni e non motiva l'assenza di alternative."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non dice dove sarà pubblicata la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 3,
-   "citazione": "Il sistema deve essere in grado di processare picchi fino a 600.000 documenti multipagina al giorno",
-   "nota": "Il fabbisogno è descritto in dettaglio: specifiche funzionali obbligatorie e opzionali, volumi, norme tecniche (ISO/IEC 18004, PDF/A), evoluzioni per il biennio, durata di 24 mesi e importo stimato."
+   "citazione": "Nel prossimo biennio le attività necessarie alle esigenze di AdER",
+   "nota": "Il fabbisogno è descritto in dettaglio: specifiche funzionali, volumi (600.000 documenti al giorno), norme tecniche (ISO/IEC 18004, PDF/A), durata di 24 mesi e importo stimato."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "il sistema deve essere in grado di convertire un flusso AFP di decine di migliaia di documenti in un insieme di file PDF-A, uno per ogni documento contenuto nel flusso AFP",
-   "nota": "Le specifiche sono espresse come funzioni. Il prodotto in uso è nominato come soluzione attuale e come oggetto della manutenzione, non come esigenza (requisito del progetto)."
+   "citazione": "Il sistema deve essere in grado di processare picchi",
+   "nota": "Le specifiche sono formulate come funzioni; il prodotto in uso è nominato come sistema attuale e il documento ammette sistemi alternativi analoghi. Le domande del questionario sono però in larga parte riferite al prodotto in uso."
   },
   {
    "id": "B5",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni a riuso sul catalogo Developers Italia. La consultazione di mercato si rivolge agli operatori economici."
+   "nota": "Il documento non indica una ricerca di soluzioni a riuso nel catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie."
+   "nota": "Non si scarta alcun candidato né alcuna categoria."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento dichiara una preferenza per sistemi aperti e licenze open source, ma non indica una ricerca open source su Developers Italia."
+   "nota": "Il documento dichiara una preferenza per sistemi aperti e licenze open source nella consultazione di mercato, ma non indica una ricerca su Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non menziona il catalogo europeo (requisito del progetto)."
+   "nota": "Nessuna ricerca nel catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati open source."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca la mancanza di competenze."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non motiva perché nessuna soluzione a riuso od open source soddisfi le esigenze; la scelta non è ancora fatta."
+   "nota": "Il documento non motiva l'impossibilità di soluzioni a riuso od open source; la scelta non è ancora fatta."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta la soluzione proprietaria con lo sviluppo ex novo."
+   "nota": "Nessun confronto con lo sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non verifica per il prodotto i 5 requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
+   "nota": "Il documento non verifica i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis; chiede agli operatori prezzi e caratteristiche."
+   "nota": "Il documento annuncia una valutazione di convenienza ma non confronta soluzioni con i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Si stima un impegno economico complessivo pari a circa € 210.000,00 (IVA esclusa).",
-   "nota": "Il documento riporta una stima complessiva su 24 mesi, senza voci separate, fonte dei prezzi né ciclo di vita."
+   "citazione": "Si stima un impegno economico complessivo",
+   "nota": "È indicato un importo complessivo di circa 210.000 euro per 24 mesi, senza voci, fonti e ciclo di vita, e solo per la soluzione in uso."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita; la domanda 6 chiede le modalità di sostituzione ma non ne valuta il costo."
+   "nota": "Nessun costo di uscita."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 06/03/2023, anteriore all'1/8/2024."
+   "nota": "Documento del 2023, anteriore al Regolamento ACN 2024; soluzione installata on premise."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non contiene ancora una decisione né pesi dichiarati (requisito del progetto)."
+   "nota": "Il documento non contiene una decisione né pesi (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previste nuove funzionalità e adeguamenti del software; il documento non indica titolarità del codice né rilascio con licenza aperta (requisito del progetto)."
+   "nota": "Sono previste nuove funzionalità sul prodotto, ma il documento non tratta titolarità del codice, licenza o publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica una durata di 24 mesi ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "È indicata una durata di 24 mesi, ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -229,23 +229,23 @@
  "motivi_revisione": [
   "tipo_documento_incerto"
  ],
- "sintesi": "Il documento è un avviso di consultazione preliminare di mercato per la manutenzione di un software proprietario di conversione AFP/PDF-A in uso, oppure per una soluzione alternativa. Descrive le esigenze in dettaglio: funzioni, volumi, norme tecniche, importo e durata. Non indica ricerche di riuso od open source sui cataloghi. Non contiene ancora un confronto né una scelta. È un documento preparatorio: la valutazione comparativa dovrebbe trovarsi in un atto successivo.",
+ "sintesi": "Il documento è una consultazione preliminare di mercato per il rinnovo della manutenzione di un convertitore AFP/PDF-A proprietario in uso, o per una soluzione alternativa. Descrive le esigenze in dettaglio, con specifiche funzionali, volumi, durata e importo. Non indica ricerche su Developers Italia per riuso od open source. Non contiene ancora il confronto né la scelta motivata, che dipenderanno dagli esiti della consultazione. Per questo la conformità formale e il merito non sono determinabili.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo, con i risultati (D1, D3)",
-  "Nell'atto di scelta, motivare con i requisiti indispensabili perché le soluzioni a riuso od open source non bastano (E1, A3)",
-  "Verificare per la soluzione scelta i 5 requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
-  "Stimare il costo complessivo per voci, compreso il costo di uscita, per tutte le soluzioni considerate (F2, F3)"
+  "Documentare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca di soluzioni open source su Developers Italia e sul catalogo europeo, con link ai risultati (D1)",
+  "Nella valutazione successiva, confrontare le soluzioni emerse e motivare con requisiti indispensabili l'eventuale scelta del prodotto proprietario (E1)",
+  "Stimare il costo complessivo sul ciclo di vita per tutte le soluzioni, incluso il costo di uscita dal prodotto in uso (F3)",
+  "Verificare i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "817b1e2dc34eb01b74faeed912c3d6eccff00fb6d10ca63f57e37966cffb4344",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/gruppo/Doc_cons_mercato_Licenza_e_Servizi_AFP_20230306.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:50:31+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:22:15+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2307864
+  "costo_usd": 0.3535404
  },
  "_calcolato": {
   "completezza": "documento_parziale",

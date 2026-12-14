@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Prot. n.0022983/24 del 25/06/2024",
-   "nota": "Il documento indica ente, protocollo, data, oggetto, Segretario generale come firmatario e RUP. Il CIG non è indicato."
+   "nota": "Il documento indica l'amministrazione, l'oggetto, la data, il protocollo, il Segretario generale che firma e il RUP. Non indica il CIG (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "definiti dall'AgID, risulta l’impossibilità di accedere a soluzioni già disponibili all'interno",
-   "nota": "La valutazione è richiamata solo con la formula dell'art. 68 c. 1-ter, senza soluzioni nominate né confronto."
+   "citazione": "",
+   "nota": "Il documento contiene solo la formula «VERIFICATO ai sensi dell'articolo 68 […]», che riprende il c. 1-ter, senza confronto fra soluzioni né fatti del caso. La formula non identifica la valutazione richiamata."
   },
   {
    "id": "A5",
@@ -28,15 +28,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Il presente provvedimento verrà pubblicato sul sito internet del Ministero del Turismo,",
-   "nota": "Prevista la pubblicazione in Amministrazione Trasparente (requisito del progetto)."
+   "nota": "Il documento prevede la pubblicazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "risorse visive di marketing e merchandising, di un sistema di firma elettronica per",
-   "nota": "Le esigenze sono elencate in poche righe; mancano requisiti indispensabili e non, vincoli di tempo e norme tecniche."
+   "citazione": "ha individuato l’esigenza di fruire di servizi per la distribuzione di",
+   "nota": "Il documento elenca tre esigenze in una frase, senza distinguere i requisiti indispensabili e senza vincoli di budget o norme tecniche; richiama un'analisi tecnica che non è allegata."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "piattaforma che consenta di unire i database di Adobe Analytics e di Adobe Experience",
-   "nota": "Accanto a esigenze funzionali, un'esigenza è descritta in termini di prodotti Adobe (requisito del progetto)."
+   "nota": "Una delle esigenze è formulata attorno a prodotti Adobe. L'unica motivazione è implicita: il rinnovo della fornitura individuata con la determina del 2021. Il documento non spiega perché non si cambia prodotto."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il rinnovo si fonda sulla fornitura già in essere; il documento non stima i costi di migrazione o formazione per altre soluzioni (requisito del progetto)."
+   "nota": "La scelta poggia sul rinnovo della fornitura in uso, ma il documento non stima i costi di migrazione o di formazione per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia."
+   "nota": "Il documento non contiene traccia di una ricerca su Developers Italia: c'è solo la formula sull'impossibilità di accedere a soluzioni già disponibili nella PA."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso od open source è nominato."
+   "nota": "Il documento non nomina candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Le categorie riuso e open source sono escluse solo con la parafrasi del c. 1-ter, senza motivazione specifica (requisito del progetto)."
+   "nota": "Il documento esclude le categorie riuso e software libero solo con la formula di rito, senza motivazione specifica (requisito del progetto)."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source."
+   "nota": "Il documento non contiene traccia di una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (rinnovo dello stesso prodotto)."
+   "nota": "Percorso semplificato (rinnovo senza cambio di prodotto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source."
+   "nota": "Nessun candidato open source nominato."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Le competenze interne non sono invocate."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La motivazione dell'impossibilità è una parafrasi del c. 1-ter, senza requisiti né candidati."
+   "nota": "La motivazione dell'impossibilità è una parafrasi del c. 1-ter, senza requisiti indispensabili né candidati nominati."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun confronto con lo sviluppo ex novo né spiegazione della sua non proporzionalità."
+   "nota": "Il documento non confronta l'acquisto con lo sviluppo ex novo e non spiega perché lo sviluppo non è proporzionato."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non tratta interoperabilità, protezione dei dati, sicurezza, accessibilità né esportazione dei dati."
+   "nota": "Il documento non tratta i cinque requisiti di ammissione, compresa l'esportazione dei dati in formato aperto; la verifica DNSH richiesta all'operatore riguarda altro."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "I criteri del c. 1-bis non sono applicati a un confronto."
+   "nota": "Il documento non confronta soluzioni con i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "sede in Roma, Via della Maglianella n.65/e, per un importo di spesa pari a € 2.262.092,16",
-   "nota": "Sono indicati solo i prezzi annuali dei prodotti scelti, dal listino della convenzione; nessun costo sul ciclo di vita né per altre soluzioni."
+   "citazione": "per un importo di spesa pari a € 2.262.092,16",
+   "nota": "Il documento riporta i prezzi di listino della convenzione per 12 mesi e per la sola soluzione scelta, senza ciclo di vita né confronto."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita."
+   "nota": "Il documento non indica un costo di uscita né il rischio di lock-in."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 25/06/2024, anteriore all'applicazione del Regolamento ACN (1/8/2024)."
+   "nota": "Documento del 25/06/2024, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non prevede sviluppo o modifica di software."
+   "nota": "Acquisto di licenze, senza sviluppo o modifica di software."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicata la durata di 12 mesi ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata di 12 mesi ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -225,31 +225,31 @@
   "I1",
   "I2",
   "I4",
-  "I6",
-  "I9"
+  "I6"
  ],
  "confidenza": "alta",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
+  "esito_vicino_alla_soglia",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina del Segretariato generale che rinnova licenze Adobe (AEM, Journey Optimizer, Target, Analytics) per l'Hub del Turismo Digitale tramite convenzione Consip, per 2.262.092,16 € IVA esclusa. Le esigenze sono descritte in poche righe, in parte con nomi di prodotti Adobe. Non è indicata nessuna ricerca di riuso od open source. La valutazione dell'art. 68 è richiamata solo con la formula di legge, senza confronto, requisiti di ammissione né costo di uscita. La convenzione Consip è il canale di acquisto e non sostituisce la motivazione della scelta del prodotto.",
+ "sintesi": "Il documento è una determina di rinnovo di licenze Adobe per l'Hub del Turismo Digitale, in adesione alla convenzione Consip Licenze software multibrand (2.262.092,16 euro IVA esclusa). Le esigenze sono elencate in una frase e una è formulata attorno a prodotti Adobe. Non c'è traccia della ricerca di soluzioni a riuso od open source. La scelta si motiva con la formula dell'art. 68, senza confronto, requisiti di ammissione o costo di uscita. B4 a qualità 1 decide la presenza della fase esigenze.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia di soluzioni a riuso e open source (C2, D1)",
-  "Per ogni soluzione scartata indicare il requisito indispensabile non coperto e il costo o i tempi dell'adattamento, e richiamarli nella decisione (C4, E1)",
-  "Descrivere le esigenze in termini funzionali, distinguendo requisiti indispensabili e non, senza nomi di prodotto (B1, B4)",
-  "Verificare e documentare per i prodotti scelti interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione completa dei dati in formato aperto (E3)",
-  "Stimare il costo complessivo sul ciclo di vita, compreso il costo di uscita, per la soluzione scelta e le alternative (F2, F3)"
+  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
+  "Motivare l'esclusione di ogni soluzione trovata con il requisito indispensabile non coperto e il costo dell'adattamento (C4, E1)",
+  "Descrivere le esigenze in termini funzionali e spiegare perché si rinnova lo stesso prodotto invece di cambiarlo (B1, B4)",
+  "Verificare e riportare i cinque requisiti di ammissione, compresa l'esportazione completa dei dati in formato aperto (E3)",
+  "Stimare il costo complessivo sul ciclo di vita con il costo di uscita verso un'altra soluzione (F2, F3)"
  ],
  "_meta": {
   "sha256": "dc34aedbd1cf0dff84a13ed90f9ab5e11a1377fe59d8a38332b6350c08fc1f28",
   "url": "https://ministeroturismo.gov.it/wp-content/uploads/2024/07/Determina-licenze-Adobe-2024_v0.1_signed-1.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T11:25:16+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:58:21+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.22241840000000002
+  "costo_usd": 0.22701700000000002
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",

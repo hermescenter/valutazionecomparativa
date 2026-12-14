@@ -1,6 +1,6 @@
 {
- "versione_requisiti": "0.5",
- "tipo_documento": "determina_senza_valutazione",
+ "versione_requisiti": "0.6",
+ "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
  "completezza": "valutazione_nel_documento",
@@ -12,15 +12,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "N. 859 del 10/10/2024",
-   "nota": "Il documento indica l'ente, l'oggetto, la data, l'ufficio, il responsabile del procedimento e l'estensore. Non riporta il CIG."
+   "nota": "Il documento indica ente, ufficio, numero e data, oggetto, estensore e responsabile del procedimento per ruolo. Il CIG non è indicato."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il ricorso ad altro servizio comporterebbe ripercussioni negative sia in termini di",
-   "nota": "Accanto alla formula sulla valutazione comparativa «tra le soluzioni disponibili sul mercato» il documento motiva con la continuità rispetto al sistema già in uso. Non nomina alternative e non le confronta."
+   "citazione": "il ricorso ad altro servizio comporterebbe ripercussioni negative sia in termini di costi per l’Azienda",
+   "nota": "La «valutazione comparativa di tipo tecnico ed economico» è solo dichiarata (autodichiarazione, qualità 0). L'unico motivo legato al caso è la continuità con il sistema in uso; nessuna alternativa è nominata né confrontata."
   },
   {
    "id": "A5",
@@ -28,31 +28,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove sarà pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica la pubblicazione della valutazione in Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "per esigenze organizzative e logistiche degli IFO è necessario procedere",
-   "nota": "Il fabbisogno è descritto: due nuovi terminali presso due sedi distaccate, integrati con il gestionale delle presenze. Non distingue i requisiti indispensabili dagli altri e non indica vincoli di tempo."
+   "citazione": "due nuovi terminali per la rilevazione delle presenze di prossimità",
+   "nota": "Il fabbisogno è descritto (due terminali in due sedi, integrazione con il gestionale presenze). Non sono distinti requisiti indispensabili e non, né vincoli di tempo."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "che per consentire un’adeguata interoperabilità con il gestionale delle presenze",
-   "nota": "Le esigenze sono espresse in termini funzionali (rilevazione presenze, interoperabilità). Il modello dei terminali compare solo nell'offerta allegata."
+   "citazione": "così da consentire la puntuale e […] corretta gestione informatica delle timbrature",
+   "nota": "Le esigenze sono espresse in termini funzionali; il prodotto del fornitore compare solo nella scelta e nell'offerta. L'estensione dello stesso sistema è motivata con la continuità."
   },
   {
    "id": "B5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "che in considerazione della sua recente, compiuta implementazione nell’ambito degli",
-   "nota": "Il documento si fonda sulla continuità con il sistema in uso e cita costi e ritardi del cambio senza stimarli (requisito del progetto)."
+   "citazione": "in considerazione della sua recente, compiuta implementazione nell’ambito degli IFO",
+   "nota": "La continuità è il motivo principale; il costo del cambio è affermato ma non stimato per le alternative (requisito del progetto)."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca su Developers Italia; la sola ricerca descritta è quella sul MePA."
+   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia; la ricerca riportata riguarda solo il MePA."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non individua candidati a riuso od open source."
+   "nota": "Nessun candidato a riuso od open source è individuato."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati o categorie scartati; la mancanza è considerata in C2, D1 ed E1."
+   "nota": "Il documento non nomina né scarta esplicitamente soluzioni o categorie a riuso od open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni open source."
+   "nota": "Il riuso non è scelto e il documento non indica una ricerca di soluzioni open source."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (importo di 2.350 euro IVA esclusa)."
+   "nota": "Percorso semplificato (importo 2.350 € IVA esclusa)."
   },
   {
    "id": "D4",
@@ -108,15 +108,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze."
+   "nota": "Il documento non invoca la mancanza di competenze interne."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "il ricorso ad altro servizio comporterebbe ripercussioni negative",
-   "nota": "La scelta proprietaria è motivata con la continuità e con costi e ritardi non quantificati, senza riferimento a requisiti indispensabili o a soluzioni a riuso od open source."
+   "citazione": "il ricorso ad altro servizio comporterebbe ripercussioni negative sia in termini di costi per l’Azienda, sia in termini di ritardi nelle tempistiche dei procedimenti",
+   "nota": "La scelta proprietaria è motivata con un argomento generico di continuità, non legato a requisiti indispensabili non coperti da soluzioni a riuso od open source nominate."
   },
   {
    "id": "E2",
@@ -124,31 +124,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta l'acquisto con lo sviluppo e non spiega perché lo sviluppo non sia proporzionato."
+   "nota": "Il documento non confronta acquisto e sviluppo ex novo né spiega perché lo sviluppo non sia proporzionato."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "un’adeguata interoperabilità con il gestionale delle presenze",
-   "nota": "Si cita solo l'interoperabilità. Protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto non sono indicate."
+   "citazione": "per consentire un’adeguata interoperabilità con il gestionale delle presenze",
+   "nota": "È citata solo l'interoperabilità; protezione dei dati, sicurezza, accessibilità ed esportazione dei dati in formato aperto non sono trattate."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "economicamente conveniente e tecnicamente",
-   "nota": "Il documento dichiara la convenienza e la congruità del prodotto senza confrontarlo con altre soluzioni sui criteri del c. 1-bis."
+   "citazione": "economicamente conveniente e tecnicamente congruo e utile rispetto alle esigenze dell'amministrazione",
+   "nota": "Convenienza e congruità sono dichiarate per la sola soluzione scelta, senza confronto sui criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "COSTO INTEGRAZIONE CONTRATTO DI ASSISTENZA FULL RISK",
-   "nota": "L'offerta allegata separa terminali, installazione e canone annuo, ma solo per la soluzione scelta e senza ciclo di vita."
+   "citazione": "la complessiva spesa di € 2.350,00 oltre Iva al 22% (€ 2.867,00 Iva inclusa)",
+   "nota": "L'offerta allegata separa terminali, installazione e canone annuo, ma solo per la soluzione scelta e senza stima sul ciclo di vita."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica il costo di uscita."
+   "nota": "Il documento non stima il costo di uscita verso un'altra soluzione."
   },
   {
    "id": "F6",
@@ -180,7 +180,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non prevede lo sviluppo o la modifica di software."
+   "nota": "L'affidamento riguarda fornitura, installazione e assistenza di terminali, non sviluppo o modifica di software."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica quando rifare la valutazione; cita la scadenza del contratto di assistenza solo come dato contrattuale (requisito del progetto)."
+   "nota": "Il documento richiama la scadenza del contratto di manutenzione al 31/07/2026 ma non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -224,25 +224,26 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "tipo_documento_incerto"
+  "esito_vicino_alla_soglia",
+  "affermazioni_da_verificare"
  ],
- "sintesi": "Determina di affidamento diretto su MePA (2.350 euro IVA esclusa) per l'estensione del sistema proprietario di rilevazione presenze già in uso. Il documento descrive le esigenze: due terminali in due sedi, integrati con il gestionale. Non indica ricerche di riuso od open source. La scelta si fonda su una formula sulla valutazione comparativa e sulla continuità, senza alternative nominate né costo di uscita. Il merito è basso: mancano requisiti di legge, non soltanto requisiti del progetto.",
+ "sintesi": "Il documento è una determina di ordine diretto su MePA (2.350 € IVA esclusa) per estendere un sistema proprietario di rilevazione presenze già in uso. Descrive le esigenze in termini funzionali. Non indica ricerche di soluzioni a riuso od open source. La scelta si basa sulla continuità e su una valutazione comparativa dichiarata ma non riportata. Mancano il confronto fra alternative, lo sviluppo ex novo, i requisiti di ammissione oltre all'interoperabilità e il costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2).",
-  "Documentare la ricerca di soluzioni open source per la gestione delle presenze, con i risultati e il loro esito (D1).",
-  "Stimare il costo di uscita e i costi di migrazione e formazione invocati per la continuità (F3, B5).",
-  "Motivare la scelta proprietaria con i requisiti indispensabili non coperti dalle alternative (E1).",
-  "Dichiarare i cinque requisiti di ammissione, esportazione dei dati compresa (E3)."
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca di soluzioni open source sul catalogo Developers Italia con lo stesso dettaglio (D1)",
+  "Stimare il costo di uscita dal sistema attuale e il costo del cambio per le alternative (F3, B5)",
+  "Motivare la scelta proprietaria con i requisiti indispensabili non coperti dalle alternative nominate (E1, A3)",
+  "Dichiarare i cinque requisiti di ammissione, compresa l'esportazione gratuita dei dati in formato aperto (E3)"
  ],
  "_meta": {
   "sha256": "3caa8da8d9a8a2e2b7d62e625ba086436fd468e1df937e085c870dcd714918e2",
   "url": "https://ifo.portaletrasparenza.net/download/attodigara/778/688345d9e335a5.51902371.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:25:07+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:55:19+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2061864
+  "costo_usd": 0.225725
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",

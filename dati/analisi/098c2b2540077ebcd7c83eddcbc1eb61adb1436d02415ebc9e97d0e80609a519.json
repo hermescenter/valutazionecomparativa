@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "altro",
  "categoria_scelta": "proprietario",
  "percorso": "completo",
@@ -11,16 +11,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "L’Ente Pubblico Economico “Agenzia delle entrate-Riscossione”",
-   "nota": "Indica amministrazione, oggetto e data (Roma, 16/11/2020); non indica CIG né il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
+   "citazione": "intende procedere al rinnovo dei servizi di manutenzione e supporto specialistico",
+   "nota": "Il documento indica l'ente, l'oggetto e la data (Roma, 16/11/2020). Non indica il CIG né il ruolo di chi ha redatto e approvato il documento (requisito del progetto)."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "All’esito della consultazione l’Agenzia effettuerà la valutazione",
-   "nota": "Il documento non contiene una valutazione: annuncia che sarà svolta dopo la consultazione di mercato."
+   "citazione": "",
+   "nota": "Il documento non contiene una valutazione: annuncia che sarà svolta dopo la consultazione («All'esito della consultazione l'Agenzia effettuerà la valutazione comparativa»)."
   },
   {
    "id": "A5",
@@ -28,31 +28,31 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica dove sarà pubblicata la valutazione comparativa (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "personale di operare; i ticket gestiti al mese sono in media 10.000.",
-   "nota": "Descrive fabbisogno, volumi (8000 licenze più 600, 10.000 ticket al mese), processi serviti, durata triennale e costo stimato di circa 168.000 euro. Non distingue i requisiti indispensabili da quelli facoltativi."
+   "citazione": "AdeR detiene 8000 licenze sufficienti a permettere a tutto il personale di operare; i ticket gestiti al mese sono in media 10.000.",
+   "nota": "Il fabbisogno è descritto con volumi, processi coinvolti, funzioni, durata triennale e importo stimato. Non distingue i requisiti indispensabili da quelli non indispensabili."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il sistema è realizzato con tecnologia Java enterprise ed installato",
-   "nota": "Le esigenze sono descritte come specifiche del prodotto in uso (Askme), comprese le tecnologie, e le alternative devono soddisfare «gli stessi requisiti della soluzione già presente» (requisito del progetto)."
+   "citazione": "Descrizione delle specifiche del prodotto in uso",
+   "nota": "Le esigenze sono scritte come descrizione del prodotto in uso ASKME, con vincoli tecnologici (Java, Tomcat, MySQL). Il documento chiede però soluzioni alternative con funzionalità analoghe e motiva il riferimento con la continuità del prodotto in uso."
   },
   {
    "id": "B5",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "presente, descrivere la compatibilità e la continuità con la gestione dei",
-   "nota": "La continuità con i dati esistenti è posta come domanda agli operatori e si chiede il costo di sostituzione, ma il documento non stima il costo di migrazione per le soluzioni (requisito del progetto)."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Il documento non invoca la continuità come motivo della scelta; chiede ai partecipanti informazioni sulla continuità dei dati."
   },
   {
    "id": "C2",
@@ -83,8 +83,8 @@
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "analoghe, con la preferenza per sistemi aperti e licenze open,",
-   "nota": "Il documento dichiara una preferenza per sistemi aperti e chiede alternative agli operatori di mercato, ma non indica una ricerca open source su Developers Italia."
+   "citazione": "",
+   "nota": "Il documento dichiara la preferenza per sistemi aperti e licenze open source e la chiede agli operatori di mercato, ma non indica una ricerca di soluzioni open source su Developers Italia."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo EU OSS Catalogue (requisito del progetto)."
+   "nota": "Il documento non indica una ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Il documento non nomina candidati open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la mancanza di competenze interne."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "L'intenzione è il rinnovo della manutenzione e l'ampliamento delle licenze del prodotto proprietario; il documento non motiva l'impossibilità di soluzioni a riuso od open source."
+   "nota": "Il documento orienta il rinnovo e l'estensione del prodotto proprietario senza motivare l'impossibilità di soluzioni a riuso od open source; la motivazione è rinviata alla valutazione successiva."
   },
   {
    "id": "E2",
@@ -124,15 +124,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta il prodotto proprietario con uno sviluppo ex novo."
+   "nota": "Il documento non confronta il prodotto proprietario con lo sviluppo ex novo."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "servizi REST per permettere l’integrazione con qualunque altra",
-   "nota": "Interoperabilità (REST) e sicurezza (SSO, profilazione) sono descritte come caratteristiche del prodotto; non sono indicate protezione dei dati, accessibilità ed esportazione completa e gratuita dei dati in formato aperto (c'è solo un export CSV degli elementi selezionati)."
+   "citazione": "Espone servizi REST per permettere l’integrazione con qualunque altra applicazione IT aziendale",
+   "nota": "Il documento descrive interoperabilità (REST), integrazione con SSO e profilatura; non dichiara accessibilità né l'esportazione completa e gratuita dei dati in formato aperto (è citato solo l'export CSV di elementi selezionati)."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis; chiede agli operatori elementi per farlo."
+   "nota": "Il documento non confronta soluzioni sui criteri dell'art. 68 c. 1-bis; le domande del questionario raccolgono elementi per un confronto futuro."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "(centosessantottomila/00), IVA esclusa",
-   "nota": "C'è una stima complessiva solo per la soluzione in uso, senza voci separate né fonte; per le alternative si chiede agli operatori un range di costo."
+   "citazione": "Il costo stimato, al meglio delle possibilità e conoscenze attuali, per soddisfare il fabbisogno descritto è pari a circa € 168.000",
+   "nota": "Il documento stima il costo solo per la soluzione in uso, senza voci separate né fonte; per le alternative chiede un range di costo agli operatori."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita dalla soluzione proprietaria."
+   "nota": "Il documento non stima il costo di uscita; chiede solo agli operatori la compatibilità con i dati già presenti."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024; la soluzione è on premises."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 21007/2024."
   },
   {
    "id": "G1",
@@ -172,15 +172,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna decisione né pesi dichiarati (requisito del progetto)."
+   "nota": "Il documento non contiene una decisione né criteri o pesi dichiarati (requisito del progetto)."
   },
   {
    "id": "G3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "supporto specialistico per adeguamenti dell’attuale sistema.",
-   "nota": "Sono previsti adeguamenti del sistema, ma il documento non indica titolarità del codice né rilascio (requisito del progetto)."
+   "citazione": "",
+   "nota": "Il documento prevede servizi di supporto specialistico per adeguamenti del sistema, ma non tratta titolarità del codice né rilascio (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -198,11 +198,11 @@
   "E1",
   "F3"
  ],
- "indice_qualita": 0.15,
+ "indice_qualita": 0.14,
  "fasi": {
   "esigenze": {
    "presente": true,
-   "sforzo": "sommario"
+   "sforzo": "descritto"
   },
   "riuso_open_source": {
    "presente": false,
@@ -224,26 +224,28 @@
   "I2",
   "I4"
  ],
- "confidenza": "alta",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è un avviso di consultazione preliminare di mercato per il rinnovo della manutenzione del software proprietario Askme e l'ampliamento delle licenze. Descrive fabbisogno, volumi e costo stimato, ma con le specifiche del prodotto in uso. Dichiara una preferenza per l'open source e chiede alternative agli operatori. Non contiene ricerca su Developers Italia, confronto né scelta motivata: rinvia a una valutazione comparativa successiva, da cercare presso l'ente.",
+ "confidenza": "media",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "tipo_documento_incerto"
+ ],
+ "sintesi": "Il documento è l'avviso di consultazione preliminare di mercato per rinnovare la manutenzione del prodotto proprietario ASKME ed estenderne le licenze (circa 168.000 €). Descrive le esigenze in dettaglio, ma partendo dal prodotto in uso. Dichiara una preferenza per l'open source e chiede alternative agli operatori. Non indica ricerche su Developers Italia. Rinvia la valutazione comparativa all'esito della consultazione. Per questo conformità formale e merito non sono determinabili.",
  "miglioramenti": [
-  "Pubblicare la valutazione comparativa successiva alla consultazione, con il confronto delle soluzioni e la motivazione della scelta (A3, E1)",
-  "Indicare data, parole chiave e risultati della ricerca su Developers Italia per riuso e open source (C2, D1)",
-  "Descrivere le esigenze come funzioni, separando i requisiti indispensabili da quelli facoltativi e senza riferimento al prodotto in uso (B1, B4)",
-  "Stimare il costo di uscita e un TCO con lo stesso perimetro per tutte le soluzioni (F2, F3)",
-  "Verificare per Askme protezione dei dati, accessibilità ed esportazione completa dei dati in formato aperto (E3)"
+  "Pubblicare la valutazione comparativa fatta all'esito della consultazione, con il confronto fra le alternative ricevute e la soluzione in uso (A3)",
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso e open source su Developers Italia (C2, D1)",
+  "Descrivere le esigenze come funzioni e indicare quali requisiti sono indispensabili, senza vincoli legati al prodotto in uso (B4, B1)",
+  "Motivare, se si conferma il prodotto proprietario, perché nessuna soluzione a riuso od open source soddisfa i requisiti indispensabili (E1)",
+  "Stimare il costo di uscita e il costo complessivo sul ciclo di vita con lo stesso perimetro per tutte le soluzioni (F3, F2)"
  ],
  "_meta": {
   "sha256": "098c2b2540077ebcd7c83eddcbc1eb61adb1436d02415ebc9e97d0e80609a519",
   "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/bandi-avvisi/Doc_cons_mercato_manut_TroubleTicketing_20201116.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:10:15+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:39:50+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.26861440000000003
+  "costo_usd": 0.252173
  },
  "_calcolato": {
   "completezza": "documento_parziale",
@@ -254,11 +256,11 @@
    "E1",
    "F3"
   ],
-  "indice_qualita": 0.15,
+  "indice_qualita": 0.14,
   "fasi": {
    "esigenze": {
     "presente": true,
-    "sforzo": "sommario"
+    "sforzo": "descritto"
    },
    "riuso_open_source": {
     "presente": false,
@@ -277,13 +279,13 @@
   "merito": "non_determinabile",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 1.33,
+    "esigenze": 1.5,
     "riuso_open_source": 0.0,
     "scelta": 0.25
    },
    "passi_merito": [],
-   "requisiti_applicabili": 18,
-   "somma_qualita": 8
+   "requisiti_applicabili": 17,
+   "somma_qualita": 7
   }
  },
  "_controlli": []

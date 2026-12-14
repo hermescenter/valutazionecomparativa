@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "riuso",
  "percorso": "completo",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Deliberazione della Giunta Regionale 15 settembre 2026, n. 14-3039",
-   "nota": "Il documento indica ente, oggetto, data, numero, CUP e settori istruttori. Non indica con un ruolo chi ha redatto l'istruttoria (requisito del progetto)."
+   "nota": "Il documento indica ente, oggetto, data, CUP, spesa e i Settori che hanno svolto l'istruttoria. Non c'è un CIG e il redattore è indicato solo come assessore relatore (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "questa risulta economicamente più vantaggiosa dello sviluppo ex novo (“MAKE”) precedentemente",
-   "nota": "Il documento confronta sviluppo ex novo (378.638,43 €) e riuso della soluzione della Regione Lazio (180.095,85 €). Non segue tutte le fasi delle LG in modo verificabile."
+   "nota": "Il documento confronta due alternative con cifre: lo sviluppo ex novo (PTE da 378.638,43 euro) e il riuso della soluzione della Regione Lazio (180.095,85 euro). Il percorso delle LG non è documentato per intero."
   },
   {
    "id": "A5",
@@ -28,23 +28,23 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "La presente deliberazione sarà pubblicata sul B.U. della Regione Piemonte",
-   "nota": "È prevista la pubblicazione sul Bollettino ufficiale, non in Amministrazione trasparente (requisito del progetto)."
+   "nota": "È prevista la pubblicazione sul Bollettino ufficiale; Amministrazione trasparente non è citata (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "esigenze connesse alla gestione della programmazione e del monitoraggio del Piano Regionale di",
-   "nota": "Il fabbisogno è descritto in termini generali e il budget PNC è indicato; i requisiti funzionali definiti dai gruppi di lavoro (DD 646/2025) non sono riportati, né sono distinti gli indispensabili."
+   "citazione": "finalizzata a supportare la programmazione, il monitoraggio e la gestione delle",
+   "nota": "Il fabbisogno e il budget sono indicati (modulo del Sistema informativo finanziato con fondi PNC). I requisiti funzionali sono rinviati a gruppi di lavoro e non sono elencati, né distinti fra indispensabili e non."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "monitoraggio e la gestione delle attività svolte dagli Enti del Servizio Sanitario Regionale",
-   "nota": "Le esigenze sono espresse come funzioni (programmazione e monitoraggio del PRP); il prodotto compare solo nella scelta. Requisito del progetto."
+   "citazione": "regionale Sanità la definizione delle caratteristiche funzionali e tecniche del Sistema informativo",
+   "nota": "Le esigenze sono descritte in termini di funzioni; la soluzione della Regione Lazio compare solo nella fase di scelta."
   },
   {
    "id": "B5",
@@ -60,15 +60,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "in seguito ad ulteriori ricerche di mercato del CSI Piemonte è emerso che la Regione Lazio, come",
-   "nota": "Il documento riporta una ricerca svolta dall'in house con un esito, senza indicare il catalogo Developers Italia, la data, le parole chiave o gli altri risultati."
+   "nota": "Il documento riporta una ricerca di mercato svolta dall'in house, che ha individuato la soluzione a riuso. Non sono indicati il catalogo Developers Italia, la data, le parole chiave e i risultati; la ricerca segue una prima proposta di sviluppo ex novo."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "rispondenza delle caratteristiche funzionali e architetturali della suddetta soluzione software alle",
-   "nota": "La verifica di rispondenza è dichiarata senza dettagli; non sono indicati interoperabilità, protezione dei dati, sicurezza, accessibilità, dipendenze o vitalità del progetto."
+   "citazione": "hanno verificato la rispondenza delle caratteristiche funzionali e architetturali della suddetta soluzione software alle esigenze",
+   "nota": "La verifica della copertura funzionale è dichiarata senza dettagli. Non sono riportati interoperabilità, protezione dei dati, sicurezza, accessibilità, manutentore, dipendenze o vitalità del progetto."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato a riuso od open source è scartato."
+   "nota": "Non viene scartata nessuna soluzione a riuso od open source; l'alternativa scartata è lo sviluppo ex novo."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Il documento sceglie il riuso."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso."
+   "nota": "Il documento sceglie il riuso."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non ci sono candidati open source nel documento."
+   "nota": "Non c'è un candidato open source distinto dal riuso."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "È scelto il riuso e le competenze non sono invocate."
+   "nota": "Il documento non invoca le competenze interne."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "La scelta non è proprietaria; il documento confronta comunque riuso e sviluppo ex novo."
   },
   {
    "id": "E3",
@@ -132,15 +132,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "La scelta non è proprietaria."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "economici e di velocità di realizzazione",
-   "nota": "Il confronto usa costo e tempi; formati aperti, interoperabilità, sicurezza, protezione dei dati e livelli di servizio non sono confrontati."
+   "citazione": "nel rispetto delle normative vigenti in materia di interoperabilità e riutilizzo delle",
+   "nota": "Il confronto riguarda il costo e i tempi di realizzazione. Interoperabilità, formati aperti, sicurezza, protezione dei dati e livelli di servizio sono citati in modo generico o non sono citati."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "relativa allo sviluppo ex novo del citato modulo, la cui offerta economica era pari ad euro",
-   "nota": "Sono indicati i costi di realizzazione delle due soluzioni; i costi di gestione e manutenzione nel ciclo di vita sono rinviati alle offerte annuali del CSI e non stimati."
+   "nota": "Il documento riporta i costi di realizzazione delle due alternative con i protocolli delle PTE. I costi di gestione e manutenzione negli anni successivi non sono stimati, ma sono rinviati alle offerte annuali dell'in house."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica un costo di uscita (non essenziale per il riuso)."
+   "nota": "Il documento non indica un costo di uscita. Requisito non essenziale per il riuso; la disponibilità del codice sorgente è indicata."
   },
   {
    "id": "F6",
@@ -164,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non menziona un servizio cloud."
+   "nota": "Il documento non indica un servizio cloud."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "Ritenuto, alla luce delle risultanze istruttorie sopra esposte, opportuno:",
-   "nota": "La decisione discende dal confronto economico fra sviluppo ex novo e riuso; non sono usati pesi."
+   "citazione": "Lazio è coerente con il fabbisogno di funzionalità espresso dal Settore regionale competente",
+   "nota": "La decisione discende dal confronto fra copertura funzionale, costi e tempi; non si usano pesi (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "con il diritto della Regione Piemonte di usare, copiare, modificare e",
-   "nota": "È previsto l'adattamento con diritto di modifica e redistribuzione; non sono indicati titolarità delle modifiche, rilascio con licenza aperta e publiccode.yml (requisito del progetto)."
+   "nota": "Sono indicati il diritto di modificare e ridistribuire e la titolarità del software originario alla Regione Lazio. Mancano la titolarità e il rilascio con licenza aperta e publiccode.yml delle modifiche (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -212,31 +212,30 @@
  "merito": "alto",
  "segnali": [
   "I2",
-  "I4",
   "I7"
  ],
- "confidenza": "media",
+ "confidenza": "alta",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
-  "affermazioni_da_verificare"
+  "esito_vicino_alla_soglia"
  ],
- "sintesi": "Il documento è una DGR della Regione Piemonte che autorizza il riuso della piattaforma PRP della Regione Lazio. Le esigenze sono descritte in termini funzionali generali. La ricerca di soluzioni a riuso è attribuita al CSI Piemonte, senza catalogo, date o risultati. Il confronto fra sviluppo ex novo (378.638,43 €) e riuso (180.095,85 €) motiva la scelta. Mancano costi del ciclo di vita, costo di uscita, rilascio delle modifiche e scadenza della valutazione, in gran parte requisiti del progetto.",
+ "sintesi": "Il documento è una DGR che autorizza il riuso della piattaforma PRP della Regione Lazio. Le esigenze sono descritte in termini funzionali e con il budget, ma senza un elenco dei requisiti. La soluzione a riuso è stata individuata con una ricerca di mercato dell'in house, senza indicare il catalogo Developers Italia. Riuso e sviluppo ex novo sono confrontati sui costi (180.095,85 contro 378.638,43 euro). Mancano i costi del ciclo di vita, il costo di uscita e la data della nuova valutazione.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia, prima della scelta (C2)",
-  "Riportare i requisiti funzionali indispensabili definiti dai gruppi di lavoro della DD 646/2025 (B1)",
-  "Documentare per la soluzione PRP interoperabilità, protezione dei dati, sicurezza, accessibilità, dipendenze e manutentore (C3)",
-  "Stimare per entrambe le soluzioni i costi di gestione e manutenzione sul ciclo di vita e il costo di uscita (F2, F3)",
-  "Prevedere la titolarità delle modifiche, il rilascio con licenza aperta e publiccode.yml (G3)"
+  "Indicare data, parole chiave e risultati con link della ricerca nel catalogo Developers Italia, svolta prima della proposta di sviluppo ex novo (C2)",
+  "Riportare per la soluzione PRP l'esito della verifica su interoperabilità, protezione dei dati, sicurezza, accessibilità, manutentore e PA che la usano (C3)",
+  "Elencare i requisiti funzionali, distinguendo quelli indispensabili, definiti dai gruppi di lavoro della DD 646/2025 (B1)",
+  "Stimare per entrambe le alternative i costi di gestione e manutenzione sul ciclo di vita e il costo di uscita (F2, F3)",
+  "Indicare la licenza aperta e il publiccode.yml per il rilascio delle modifiche fatte al software (G3)"
  ],
  "_meta": {
   "sha256": "9d9bf1b9d6f6380aaab4392ac51fb36e618cafca2cb305337c4807a07ede6565",
   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/37/attach/dgr_03039_1050_15092026.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T15:45:40+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T10:58:55+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.2529304
+  "costo_usd": 0.256933
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -258,7 +257,20 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "alto"
+  "merito": "alto",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.5,
+    "riuso_open_source": 1.0,
+    "scelta": 1.4
+   },
+   "passi_merito": [
+    "indice 0.41 → medio",
+    "scelta riuso: +1 → alto"
+   ],
+   "requisiti_applicabili": 13,
+   "somma_qualita": 16
+  }
  },
  "_controlli": []
 }

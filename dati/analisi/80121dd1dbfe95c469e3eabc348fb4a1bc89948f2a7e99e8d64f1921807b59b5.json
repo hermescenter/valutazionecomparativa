@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "open_source",
  "percorso": "completo",
@@ -11,16 +11,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "CIG originario 8219123ADB aggiudicata alla Converge Spa per",
-   "nota": "Sono indicati amministrazione, oggetto, CIG della convenzione, CUP del progetto e firma del Direttore Centrale con data digitale. Non c'è un CIG derivato né un ruolo di chi ha redatto l'istruttoria (requisito del progetto)."
+   "citazione": "è autorizzata l’adesione alla Convenzione Consip “Licenze Software Multibrand 3 - Lotto 4, Sottoscrizioni software Open Source Red Hat e servizi connessi” - CIG originario 8219123ADB",
+   "nota": "Il documento indica l'amministrazione, l'oggetto, il CIG della convenzione, il CUP e il ruolo di chi firma; la data risulta solo dalla firma digitale e il CIG dell'ordinativo è demandato al RUP."
   },
   {
    "id": "A3",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "per garantire l'operatività del Sistema stesso",
-   "nota": "L'unica motivazione legata al caso spiega perché servono le licenze Red Hat, ma non confronta alternative. Il resto è la copia dell'art. 68 c. 1 e 1-bis."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento riporta il testo dell'art. 68 c. 1 e 1-bis ma non confronta soluzioni né spiega con fatti del caso perché non ci sono alternative a Red Hat. La frase sulle licenze necessarie all'operatività del sistema indica il fabbisogno, non motiva la scelta."
   },
   {
    "id": "A5",
@@ -35,16 +35,16 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "attraverso la realizzazione di un sistema informativo per il contrasto […] in grado di effettuare un data fusion",
-   "nota": "Il fabbisogno generale del sistema è descritto; mancano requisiti indispensabili, vincoli di tempo e norme tecniche."
+   "citazione": "realizzazione di un sistema informativo per il contrasto dei patrimoni illeciti in grado di effettuare un data fusion delle informazioni provenienti da tutte le banche dati di interesse investigativo",
+   "nota": "Il documento descrive il fabbisogno generale del progetto, senza requisiti indispensabili, vincoli tecnici o di tempo per le componenti software acquistate."
   },
   {
    "id": "B4",
    "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
-   "citazione": "",
-   "nota": "L'esigenza è espressa come sottoscrizione di licenze Red Hat («necessario procedere alla sottoscrizione di specifiche licenze Red Hat»), cioè un marchio, senza motivazione funzionale (requisito del progetto)."
+   "presenza": "parziale",
+   "qualita": 1,
+   "citazione": "necessario procedere alla sottoscrizione di specifiche licenze Red Hat per garantire l'operatività del Sistema stesso",
+   "nota": "L'esigenza è espressa con il marchio Red Hat, con una motivazione generica legata all'operatività del sistema; non ci sono una descrizione funzionale né la clausola «o equivalente»."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca la continuità con l'esistente."
+   "nota": "Il documento non invoca in modo esplicito la continuità con l'esistente."
   },
   {
    "id": "C2",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso nel catalogo Developers Italia."
+   "nota": "Il documento non indica nessuna ricerca di soluzioni a riuso sul catalogo Developers Italia."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per il prodotto scelto non sono riportati conformità dichiarata né parametri di qualità come chiedono le LG Fase 2.2."
+   "nota": "Il candidato open source scelto (Red Hat) non è valutato secondo i parametri delle LG (copertura dei requisiti, manutentore, conformità, PA che lo usano)."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati o categorie a riuso od open source."
+   "nota": "Il documento non scarta candidati o categorie di riuso od open source."
   },
   {
    "id": "D1",
@@ -84,7 +84,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca di soluzioni open source su Developers Italia; il prodotto è indicato direttamente."
+   "nota": "Il riuso non è scelto e il documento non indica una ricerca di soluzioni open source su Developers Italia; il prodotto è indicato direttamente."
   },
   {
    "id": "D3",
@@ -92,7 +92,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo (requisito del progetto)."
+   "nota": "Nessuna ricerca sul catalogo europeo (requisito del progetto)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il carattere open source compare solo nel nome del lotto Consip; la licenza dei prodotti non è verificata. L'art. 2 definisce Red Hat «titolare della proprietà del software»."
+   "nota": "Il documento definisce le sottoscrizioni «Open Source» ma non indica la licenza dei prodotti né la sua compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta è classificata come open source (sottoscrizioni Red Hat)."
+   "nota": "La scelta, come la descrive il documento, è di software open source, non proprietario."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Si applica solo alla scelta proprietaria."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Non si sceglie il proprietario."
+   "nota": "Si applica solo alla scelta proprietaria."
   },
   {
    "id": "F1",
@@ -140,15 +140,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "I criteri del c. 1-bis compaiono solo come copia della norma nelle premesse; non sono applicati ad alcuna soluzione."
+   "nota": "I criteri del c. 1-bis compaiono solo nella copia della norma nelle premesse; non sono applicati a soluzioni del caso."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Il valore economico dell’acquisto è stimato in € 453.115,62 IVA inclusa, determinato sulla",
-   "nota": "C'è solo il costo della soluzione scelta, basato sulla quotazione di Red Hat, senza ciclo di vita, voci separate o confronto."
+   "citazione": "Il valore economico dell’acquisto è stimato in € 453.115,62 IVA inclusa, determinato sulla base della quotazione del servizio effettuata dalla Società Red Hat, titolare della proprietà del software.",
+   "nota": "C'è solo l'importo della soluzione scelta con la fonte del prezzo; mancano ciclo di vita, voci separate e confronto con altre soluzioni."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il costo di uscita non è indicato (non essenziale per una scelta open source)."
+   "nota": "Il documento non stima un costo di uscita; non essenziale perché la scelta non è proprietaria."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2021, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2021, anteriore al Regolamento ACN 21007/2024."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
+   "nota": "Non c'è un confronto da cui la decisione discenda (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -188,11 +188,11 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È citata la durata dei contratti (12-36 mesi), ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento riporta la durata dei contratti di fornitura (12-36 mesi) ma non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
-  "B4",
+  "A3",
   "C2",
   "D1"
  ],
@@ -207,12 +207,13 @@
    "sforzo": "assente"
   },
   "scelta": {
-   "presente": true,
-   "sforzo": "sommario"
+   "presente": false,
+   "sforzo": "assente"
   }
  },
  "fasi_mancanti": [
-  "riuso_open_source"
+  "riuso_open_source",
+  "scelta"
  ],
  "conformita_formale": "non_conforme",
  "merito": "medio",
@@ -225,30 +226,31 @@
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
+  "esito_vicino_alla_soglia",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è una determina di adesione alla convenzione Consip Multibrand 3, lotto 4, per sottoscrizioni Red Hat (453.115,62 € IVA inclusa). Descrive in sintesi il fabbisogno del sistema investigativo, ma indica l'esigenza con il marchio Red Hat. Non indica ricerche su Developers Italia per riuso od open source. Copia l'art. 68 senza applicarne i criteri e riporta solo il costo della soluzione scelta. Il merito è medio per effetto della scelta open source; l'indice è 0,11.",
+ "sintesi": "Il documento è una determina di adesione alla convenzione Consip Multibrand 3, lotto 4, per sottoscrizioni Red Hat definite open source (453.115,62 € IVA inclusa). Per le esigenze descrive il fabbisogno del progetto e indica il prodotto Red Hat, con una motivazione generica. Non documenta nessuna ricerca nei cataloghi di riuso od open source. Per la scelta riporta il testo dell'art. 68 e non confronta alternative. Il merito risulta medio solo perché la categoria scelta è open source.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
-  "Documentare la ricerca open source su Developers Italia e sul catalogo europeo, con le alternative a Red Hat considerate (D1, D3)",
-  "Descrivere le esigenze in termini funzionali (sistema operativo, orchestrazione container, storage, alta affidabilità) senza indicare il marchio, o motivare perché solo Red Hat le soddisfa (B4)",
-  "Verificare e riportare le licenze dei prodotti Red Hat acquistati e la loro approvazione OSI (D4)",
-  "Stimare il costo complessivo sul ciclo di vita delle soluzioni confrontate, compreso il costo di uscita (F2, F3)"
+  "Spiegare perché sono necessari proprio i prodotti Red Hat, oppure descrivere le esigenze in termini funzionali (piattaforma container, alta affidabilità, storage) con «o equivalente» (A3, B4)",
+  "Indicare data, parole chiave e risultati della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca open source su Developers Italia e confrontare le distribuzioni e le piattaforme individuate, anche senza sottoscrizione commerciale (D1, C3)",
+  "Confrontare le soluzioni con i criteri del c. 1-bis e un TCO sul ciclo di vita, comprensivo del costo di uscita (F1, F2, F3)",
+  "Indicare la licenza dei prodotti e quando rifare la valutazione alla scadenza delle sottoscrizioni (D4, G5)"
  ],
  "_meta": {
   "sha256": "80121dd1dbfe95c469e3eabc348fb4a1bc89948f2a7e99e8d64f1921807b59b5",
   "url": "https://www.poliziadistato.it/statics/14/progetto-sistemi-evoluti---determina-di-adesione-a-convenzione-consip-licenze-software-multibrand-3_lotto-4--003--signed.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:49:41+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:21:00+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.23011840000000006
+  "costo_usd": 0.3645602
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
-   "B4",
+   "A3",
    "C2",
    "D1"
   ],
@@ -263,20 +265,21 @@
     "sforzo": "assente"
    },
    "scelta": {
-    "presente": true,
-    "sforzo": "sommario"
+    "presente": false,
+    "sforzo": "assente"
    }
   },
   "fasi_mancanti": [
-   "riuso_open_source"
+   "riuso_open_source",
+   "scelta"
   ],
   "conformita_formale": "non_conforme",
   "merito": "medio",
   "spiegazione": {
    "medie_fasi": {
-    "esigenze": 0.5,
+    "esigenze": 1.0,
     "riuso_open_source": 0.0,
-    "scelta": 0.4
+    "scelta": 0.2
    },
    "passi_merito": [
     "indice 0.11 → basso",

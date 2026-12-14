@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "misto",
  "percorso": "completo",
@@ -11,16 +11,16 @@
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "PROVVEDIMENTO DI AUTORIZZAZIONE ALL’INDIZIONE DELLA GARA",
-   "nota": "Il documento indica l'ente, l'oggetto, la data della seduta, il CUI, il RUP e le funzioni che hanno redatto e vistato l'allegato. Il CIG non è indicato."
+   "citazione": "SEDUTA DEL 3 DICEMBRE 2020",
+   "nota": "Il documento indica organo, oggetto, data, CUI, RUP e funzioni organizzative firmatarie; non indica il CIG. Requisito del progetto."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "La sintesi dei risultati elaborati nel Business Case è rappresentata, come opzione più vantaggiosa, dal “make” basato su riuso della soluzione regionale per quanto concerne la piattaforma bandi e dall’acquisizione di un software",
-   "nota": "Il documento confronta riuso, sviluppo (anche da open source) e acquisto di servizi COTS e motiva ciascuna strada con fatti del caso. Il confronto dettagliato è nel Business Case (Allegato A.1), che non è allegato."
+   "citazione": "La sintesi dei risultati elaborati nel Business Case è rappresentata, come opzione",
+   "nota": "Il documento confronta per categorie riuso, sviluppo (make), COTS open source e COTS proprietario, con motivazioni del caso; il confronto di dettaglio è nel Business Case (Allegato A.1), non allegato al testo."
   },
   {
    "id": "A5",
@@ -28,63 +28,63 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica dove è pubblicato (requisito del progetto)."
+   "nota": "Il documento non indica la pubblicazione in Amministrazione trasparente. Requisito del progetto."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "I processi presi in considerazione sono: ciclo attivo, ciclo passivo, adempimenti fiscali, controllo di gestione, tesoreria, bilancio e contabilità generale, contabilità fondi.",
-   "nota": "Il documento elenca i processi da informatizzare, le integrazioni richieste, il vincolo di installazione nel Data Center del CSI, i tempi (entro il 2021) e il budget. Non distingue i requisiti indispensabili da quelli non indispensabili."
+   "citazione": "considerazione sono: ciclo attivo, ciclo passivo, adempimenti fiscali, controllo di",
+   "nota": "Sono indicati processi da coprire, integrazioni con piattaforme CSI, budget e scadenza 2021; non sono distinti i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "ciclo attivo, ciclo passivo, adempimenti fiscali, controllo di gestione,",
-   "nota": "Le esigenze sono descritte come aree funzionali, senza indicare un prodotto o un marchio; non sono misurabili."
+   "citazione": "funzionalità agli utenti finali è stato previsto per le seguenti aree funzionali:",
+   "nota": "Le esigenze sono descritte per aree funzionali, senza marchi; il nome di un software di mercato compare solo come applicativo esistente da integrare."
   },
   {
    "id": "B5",
-   "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "le modalità d’uso di questi strumenti da parte degli utenti che si è consolidato nel tempo;",
-   "nota": "Le abitudini degli utenti e l'integrazione con le piattaforme del CSI sono citate. Il costo di migrazione e formazione è stimato solo per la soluzione da acquisire (requisito del progetto)."
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
+   "citazione": "",
+   "nota": "Le abitudini degli utenti sono citate come aspetto da considerare, non come motivo della scelta."
   },
   {
    "id": "C2",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "non risulta alcuna soluzione disponibile in riuso sul catalogo nazionale Developers Italia;",
-   "nota": "Il documento dichiara l'esito della ricerca sul catalogo senza data, parole chiave o link ai risultati."
+   "citazione": "non risulta alcuna soluzione disponibile in riuso sul catalogo nazionale",
+   "nota": "Il documento dichiara l'esito della ricerca su Developers Italia senza data, parole chiave né risultati."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "è emersa la disponibilità di soluzioni rilasciate in modalità open source che soddisfano in larga misura i requisiti di business necessari, ma non la totalità",
-   "nota": "I candidati open source non sono nominati né valutati con i parametri delle LG (conformità, manutentore, dipendenze, PA che li usano, vitalità)."
+   "citazione": "rilasciate in modalità open source che soddisfano in larga misura i requisiti",
+   "nota": "I candidati open source non sono nominati; è indicata solo la copertura dei requisiti, senza gli altri parametri delle LG (manutentore, licenza, comunità, conformità)."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "si ritiene non perseguibile procedere con un “make” (anche partendo da una soluzione open source), trattandosi di un software che deve soddisfare bisogni di un soggetto giuridico di diritto privato",
-   "nota": "Il documento scarta lo sviluppo a partire dall'open source come categoria, senza nominare soluzioni né indicare il requisito non coperto (requisito del progetto)."
+   "citazione": "si ritiene non perseguibile procedere con un “make” (anche partendo da",
+   "nota": "Lo sviluppo a partire da open source è scartato per categoria, con motivi legati alle competenze e alla strategia, senza nominare soluzioni né il requisito non coperto. Requisito del progetto."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "dalle indagini di mercato effettuate, è stato possibile individuare almeno una soluzione in cui un solo modulo, tuttavia essenziale, era rilasciato come software proprietario",
-   "nota": "Il documento richiama un'indagine di mercato sull'open source, senza indicare i cataloghi consultati, la data, le parole chiave o le soluzioni trovate."
+   "citazione": "di mercato effettuate, è stato possibile individuare almeno una soluzione in",
+   "nota": "La ricerca open source è un'indagine di mercato non documentata; il documento non indica la consultazione di Developers Italia per l'open source."
   },
   {
    "id": "D3",
@@ -92,71 +92,71 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica una ricerca sul catalogo europeo EU OSS Catalogue (requisito del progetto)."
+   "nota": "Il catalogo europeo non è citato. Requisito del progetto."
   },
   {
    "id": "D4",
    "applicabile": true,
-   "presenza": "parziale",
-   "qualita": 1,
-   "citazione": "almeno una soluzione in cui un solo modulo, tuttavia essenziale, era rilasciato come software proprietario",
-   "nota": "Il documento osserva che un modulo di una soluzione non è open source, ma non verifica le licenze dei candidati né la loro approvazione OSI."
+   "presenza": "assente",
+   "qualita": 0,
+   "citazione": "",
+   "nota": "Il documento non indica le licenze dei candidati open source né la loro compatibilità con l'uso previsto."
   },
   {
    "id": "D6",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "prevedendo una forte premialità rispetto a eventuali proposte di servizi il cui funzionamento si basa su software reso disponibile in modalità open source",
-   "nota": "Le competenze interne sono invocate per escludere lo sviluppo, ma l'open source erogato come servizio da un fornitore resta in gara con un punteggio premiale."
+   "citazione": "servizi il cui funzionamento si basa su software reso disponibile in modalità",
+   "nota": "Le competenze interne mancanti escludono lo sviluppo, ma l'open source resta in gara come servizio erogato da un fornitore, con premialità. Requisito del progetto."
   },
   {
    "id": "E1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "soddisfano in larga misura i requisiti di business necessari, ma non la totalità",
-   "nota": "La gara ammette anche soluzioni proprietarie. Il documento afferma che le soluzioni open source coprono i requisiti in larga misura, senza indicare quale requisito indispensabile manca né il costo per adattarle."
+   "citazione": "di business necessari, ma non la totalità (a titolo di esempio, dalle indagini",
+   "nota": "La gara ammette anche soluzioni proprietarie; la motivazione è che l'open source copre i requisiti in larga misura ma non del tutto, senza candidati nominati né il requisito mancante. Le LG ammettono il proprietario quando nessuna soluzione copre le esigenze almeno in larga misura."
   },
   {
    "id": "E2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "In questo scenario sarebbe infatti altrimenti necessario creare e acquisire skills in un ambito nel quale il CSI non ha competenze, senza che ciò possa risultare strategicamente giustificabile",
-   "nota": "Il documento confronta lo sviluppo con l'acquisto e motiva lo scarto dello sviluppo con fatti del caso. Non stima i costi e i tempi dello sviluppo."
+   "citazione": "strategicamente giustificabile: ci si è quindi orientati verso una soluzione di",
+   "nota": "Il make è escluso con motivi del caso (soggetto privato unico fra i consorziati, competenze, strategia), senza stima di costi e tempi dello sviluppo."
   },
   {
    "id": "E3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "integrato attraverso modalità standard con le piattaforme del CSI",
-   "nota": "Il documento cita l'integrazione standard e l'applicabilità della normativa sulla protezione dei dati. Non tratta la sicurezza, l'accessibilità né l'esportazione completa dei dati in formato aperto."
+   "citazione": "di tipo COTS (“a scaffale”) integrato attraverso modalità standard con le",
+   "nota": "Sono richiamate integrazione standard e applicabilità della protezione dei dati; non sono indicati sicurezza, accessibilità né l'esportazione gratuita dei dati in formato aperto."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "Questo impianto riduce in modo significativo il rischio in termini di lock-in, data la presumibile maggiore intercambiabilità dei prodotti \"da scaffale\"",
-   "nota": "Il documento considera il lock-in, l'integrazione e il costo, ma non confronta le soluzioni su tutti i criteri del c. 1-bis."
+   "citazione": "proposte dal mercato (latamente inteso), sotto il profilo tecnico-economico.",
+   "nota": "Il documento cita costo, lock-in e integrazione, ma non confronta le soluzioni con tutti i criteri del c. 1-bis."
   },
   {
    "id": "F2",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "i valori economici di cui ai nr. 1, 2, 4, e da 5 a 11 sono stati definiti sulla base di quanto emerso dall’indagine di mercato;",
-   "nota": "Il documento riporta i costi su 72 mesi, divisi per voce e con l'indicazione delle fonti, ma solo per la soluzione da acquisire. Il perimetro non è confrontato con quello delle altre soluzioni."
+   "citazione": "delle tariffe di riferimento dell’Accordo Quadro Consip S.p.A. “Servizi",
+   "nota": "I costi sono per voci, su 72 mesi, con fonti (indagine di mercato, tariffe Consip), ma solo per la soluzione da acquisire; il confronto di costo fra alternative non è nel testo."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "dell’eventuale importo per phase out4 pari a Euro 10.000,00",
-   "nota": "Il documento stima un servizio di phase-out per il passaggio a una nuova soluzione, senza indicare il metodo della stima."
+   "citazione": "il servizio di “phase-out” include le attività di supporto al passaggio ad",
+   "nota": "È stimato un servizio di phase-out di 10.000 euro per il passaggio a una nuova soluzione; il metodo di stima non è indicato."
   },
   {
    "id": "F6",
@@ -164,15 +164,15 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento è del 2020, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 2020, anteriore al Regolamento ACN 2024."
   },
   {
    "id": "G1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "La tipologia di soluzione che, sulla base dell’indagine condotta, è inizialmente emersa come più vantaggiosa sotto il profilo tecnico-economico",
-   "nota": "La decisione si richiama al Business Case, che non è allegato. Non sono dichiarati criteri né pesi del confronto fra le alternative (requisito del progetto)."
+   "citazione": "La sintesi dei risultati elaborati nel Business Case è rappresentata, come opzione",
+   "nota": "La decisione richiama gli esiti del Business Case, ma il documento non mostra criteri né pesi del confronto. Requisito del progetto."
   },
   {
    "id": "G3",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Sono previste integrazioni sviluppate con giornate di programmatori. Il documento non indica la titolarità del codice né il rilascio con licenza aperta (requisito del progetto)."
+   "nota": "Sono previste integrazioni per circa 80.000 euro; il documento non indica titolarità del codice, licenza aperta o publiccode.yml. Requisito del progetto."
   },
   {
    "id": "G5",
@@ -188,11 +188,11 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata e il rinnovo del contratto ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento non indica quando rifare la valutazione, anche in caso di rinnovo di 24 mesi. Requisito del progetto."
   }
  ],
  "essenziali_mancanti": [],
- "indice_qualita": 0.39,
+ "indice_qualita": 0.38,
  "fasi": {
   "esigenze": {
    "presente": true,
@@ -212,37 +212,37 @@
  "merito": "medio",
  "segnali": [
   "I2",
-  "I4",
-  "I7"
+  "I4"
  ],
  "confidenza": "media",
  "revisione_umana_consigliata": true,
  "motivi_revisione": [
   "allegato_mancante",
+  "esito_vicino_alla_soglia",
   "tipo_documento_incerto"
  ],
- "sintesi": "Il provvedimento del CdA del CSI-Piemonte autorizza una gara per servizi software amministrativo-contabili per Finpiemonte, aperta a soluzioni proprietarie e open source, con punteggio premiale per l'open source. Il documento descrive le esigenze per aree funzionali. Sul riuso dichiara che nel catalogo Developers Italia non ci sono soluzioni, senza dettagli. Motiva lo scarto dello sviluppo e stima i costi, compreso il phase-out. Il Business Case (Allegato A.1) che contiene il confronto non è allegato.",
+ "sintesi": "Il documento è un provvedimento del CdA di CSI Piemonte che autorizza una gara per servizi software amministrativo-contabili per Finpiemonte, aperta a soluzioni COTS open source e proprietarie, con premialità per l'open source. Descrive le esigenze per aree funzionali e dichiara che su Developers Italia non c'è riuso. Lo sviluppo è escluso con motivi del caso. Il phase-out è stimato. Mancano la documentazione delle ricerche, i candidati nominati, le licenze e il Business Case A.1.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia (C2) e della ricerca open source (D1).",
-  "Nominare le soluzioni open source esaminate e indicare per ciascuna il requisito indispensabile non coperto e il costo per adattarla (C4, E1).",
-  "Allegare o pubblicare il Business Case (Allegato A.1) con il confronto fra le alternative e i criteri usati (A3, G1).",
-  "Richiedere nella gara l'esportazione completa e gratuita dei dati in formato aperto, la sicurezza e l'accessibilità (E3).",
-  "Prevedere la titolarità e il rilascio con licenza aperta del codice delle integrazioni sviluppate (G3)."
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia, per il riuso e per l'open source (C2, D1)",
+  "Nominare i candidati open source esaminati, con la licenza e per ciascuno il requisito indispensabile non coperto (C3, D4, E1)",
+  "Allegare o pubblicare il Business Case (Allegato A.1) con il confronto dei costi fra le alternative (F2, G1)",
+  "Richiedere nei documenti di gara l'esportazione gratuita e completa dei dati in formato aperto, oltre a sicurezza e accessibilità (E3)",
+  "Indicare titolarità e licenza del codice delle integrazioni sviluppate (G3)"
  ],
  "_meta": {
   "sha256": "d37287830fc5432b031eedf4433d9286c70e87c676943d1a0cb66cc7eee7d43a",
   "url": "https://trasparenza.csi.it/media/3967/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:59:39+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T12:14:13+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.3808024
+  "costo_usd": 0.353525
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [],
-  "indice_qualita": 0.39,
+  "indice_qualita": 0.38,
   "fasi": {
    "esigenze": {
     "presente": true,
@@ -259,7 +259,19 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "medio"
+  "merito": "medio",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.0,
+    "riuso_open_source": 0.86,
+    "scelta": 1.5
+   },
+   "passi_merito": [
+    "indice 0.38 → medio"
+   ],
+   "requisiti_applicabili": 21,
+   "somma_qualita": 24
+  }
  },
  "_controlli": []
 }

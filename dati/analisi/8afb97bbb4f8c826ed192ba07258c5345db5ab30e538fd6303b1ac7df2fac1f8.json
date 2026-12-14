@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
  "categoria_scelta": "non_indicata",
  "percorso": "semplificato",
@@ -12,39 +12,39 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "DETERMINAZIONE N. 57 DEL 21 LUGLIO 2023",
-   "nota": "Il documento indica ente, oggetto, CUP, CIG, data e ruolo del firmatario (Responsabile del Servizio Finanziario); il RUP è indicato. Requisito del progetto."
+   "nota": "Il documento indica ente, oggetto, CUP, CIG, data, il Responsabile del Servizio finanziario che firma e il RUP."
   },
   {
    "id": "A3",
    "applicabile": true,
    "presenza": "assente",
    "qualita": 0,
-   "citazione": "sono ottemperati gli obblighi di cui agli artt. 68 e 69 del CAD in conformità alle Linee Guida AgID",
-   "nota": "Il documento contiene solo un'autodichiarazione di rispetto degli artt. 68 e 69 CAD, senza confronto fra soluzioni né motivazione del caso."
+   "citazione": "",
+   "nota": "Il documento contiene solo l'autodichiarazione che gli obblighi degli artt. 68 e 69 CAD sono ottemperati. Non confronta soluzioni e non spiega perché non ci siano alternative."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "sezione Amministrazione trasparente, sottosezione Bandi di gara e contratti ai sensi e per gli effetti",
-   "nota": "È prevista la pubblicazione della determina in Amministrazione trasparente; non c'è un documento di valutazione autonomo da pubblicare. Requisito del progetto."
+   "citazione": "di pubblicare il presente provvedimento all’albo per la pubblicità degli atti e sul sito istituzionale",
+   "nota": "È prevista la pubblicazione in Amministrazione trasparente, sottosezione Bandi di gara e contratti (requisito del progetto)."
   },
   {
    "id": "B1",
    "applicabile": true,
    "presenza": "presente",
    "qualita": 2,
-   "citazione": "base al modello standard previsto dalla normativa (pacchetto cittadino informato) e mediante la […] realizzazione di uno sportello telematico polifunzionale dell’ente (pacchetto cittadino attivo)",
-   "nota": "Le esigenze sono descritte nella scheda tecnica (sito secondo il modello comunale, quattro servizi digitali, 270 giorni, importo massimo 30.300 €, standard AgID). Non c'è distinzione esplicita fra requisiti indispensabili e non."
+   "citazione": "realizzazione di uno sportello telematico polifunzionale dell’ente (pacchetto cittadino attivo);",
+   "nota": "Il documento descrive fabbisogno, servizi da attivare, budget, tempi (270 giorni) e standard da rispettare nella scheda tecnica. Non distingue i requisiti indispensabili dagli altri."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
-   "citazione": "il sito comunale consente al cittadino di fornire una valutazione",
-   "nota": "Le esigenze sono formulate in termini funzionali e di standard (modello Designers Italia, WCAG 2.1), senza marchi. Requisito del progetto."
+   "qualita": 3,
+   "citazione": "il sito comunale espone la dichiarazione di accessibilità in conformità al modello e alle linee",
+   "nota": "Le esigenze sono espresse come funzioni e criteri misurabili (modello comuni, WCAG 2.1, Lighthouse). L'operatore compare solo nella scelta."
   },
   {
    "id": "B5",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca di soluzioni a riuso sul catalogo Developers Italia; l'indagine di mercato citata riguarda l'operatore economico."
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia. Cita un'indagine di mercato con il supporto della società informatica territoriale, senza descriverla."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non nomina candidati a riuso od open source."
+   "nota": "Non sono indicati candidati a riuso od open source."
   },
   {
    "id": "C4",
@@ -76,7 +76,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non scarta candidati né categorie di soluzioni."
+   "nota": "Il documento non scarta candidati o categorie."
   },
   {
    "id": "D1",
@@ -92,7 +92,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Percorso semplificato (importo 30.300 € IVA esclusa)."
+   "nota": "Percorso semplificato (importo di 30.300 euro IVA esclusa)."
   },
   {
    "id": "D4",
@@ -100,7 +100,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Nessun candidato open source nominato."
+   "nota": "Non ci sono candidati open source."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La mancanza di risorse interne è citata per esternalizzare l'esecuzione, non per scartare l'open source."
+   "nota": "La mancanza di risorse interne è citata per giustificare l'affidamento esterno, non per scartare l'open source."
   },
   {
    "id": "E1",
@@ -116,7 +116,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non indica quale software sarà usato né se sia proprietario."
+   "nota": "Il documento non dice se la soluzione sia proprietaria."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta di una soluzione proprietaria non risulta dal documento."
+   "nota": "Il documento non dice se la soluzione sia proprietaria."
   },
   {
    "id": "E3",
@@ -132,7 +132,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "La scelta di una soluzione proprietaria non risulta dal documento."
+   "nota": "Il documento non dice se la soluzione sia proprietaria."
   },
   {
    "id": "F1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento elenca requisiti (certificazioni ISO, accessibilità, privacy) ma non confronta soluzioni con i criteri del c. 1-bis."
+   "nota": "Il documento pone requisiti di sicurezza e accessibilità per il fornitore, ma non confronta soluzioni con i criteri del c. 1-bis."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "sulla base della medesima indagine di mercato appare congruo porre a base della trattativa l’importo",
-   "nota": "C'è solo l'importo a base di trattativa per l'operatore scelto, senza ciclo di vita, voci separate né fonte dei prezzi."
+   "nota": "È indicato solo l'importo dell'affidamento scelto. Non c'è una stima sul ciclo di vita, anche se il documento cita l'obbligo di mantenere il servizio attivo per cinque anni."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non stima il costo di uscita; l'art. 11 del foglio d'oneri prevede solo la restituzione dei dati personali a fine trattamento."
+   "nota": "Il documento non indica il costo di uscita. Il requisito non è essenziale perché la scelta non è dichiarata proprietaria."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2023, anteriore all'applicazione del Regolamento ACN 21007/2024."
+   "nota": "Il documento è del 2023, precedente all'1/8/2024."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Si realizzano sito e servizi, ma il documento non tratta titolarità del codice, licenza aperta o publiccode.yml. Requisito del progetto."
+   "nota": "L'affidamento comprende progettazione e sviluppo, ma il documento non indica titolarità del codice, licenza aperta o publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento indica la durata del contratto (31/12/2025) ma non quando rifare la valutazione. Requisito del progetto."
+   "nota": "Il documento non indica quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
@@ -196,11 +196,11 @@
   "C2",
   "D1"
  ],
- "indice_qualita": 0.28,
+ "indice_qualita": 0.31,
  "fasi": {
   "esigenze": {
    "presente": true,
-   "sforzo": "descritto"
+   "sforzo": "documentato"
   },
   "riuso_open_source": {
    "presente": false,
@@ -222,25 +222,27 @@
   "I4"
  ],
  "confidenza": "media",
- "revisione_umana_consigliata": false,
- "motivi_revisione": [],
- "sintesi": "Il documento è una determina a contrarre per l'affidamento diretto ad APKAPPA SRL (30.300 € IVA esclusa) del nuovo sito comunale e di quattro servizi digitali (PNRR 1.4.1). Non indica il software adottato. Le esigenze sono descritte nella scheda tecnica. Il documento non indica ricerche di soluzioni a riuso od open source. Per la scelta contiene solo l'autodichiarazione di rispetto degli artt. 68 e 69 CAD e l'importo per l'operatore scelto, senza confronto, costo di uscita né clausole sul codice.",
+ "revisione_umana_consigliata": true,
+ "motivi_revisione": [
+  "esito_vicino_alla_soglia"
+ ],
+ "sintesi": "Il documento è una determina a contrarre PNRR 1.4.1 per un affidamento diretto di 30.300 euro a un operatore individuato tramite un'indagine di mercato. Non dice se la soluzione sia proprietaria. Le esigenze sono descritte in modo funzionale e misurabile nella scheda tecnica. Per riuso e open source non è indicata alcuna ricerca nei cataloghi. La scelta poggia sull'autodichiarazione di conformità agli artt. 68 e 69 CAD, senza confronto. Mancano anche il costo complessivo e il costo di uscita.",
  "miglioramenti": [
-  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia, compresi i kit del modello Comuni (C2).",
-  "Documentare la ricerca di soluzioni open source sul catalogo Developers Italia, con i risultati (D1).",
-  "Sostituire l'autodichiarazione con un confronto fra le soluzioni individuate e la motivazione della scelta (A3).",
-  "Stimare il costo complessivo sulla durata del servizio, compreso il costo di uscita, per ogni soluzione considerata (F2, F3).",
-  "Indicare titolarità del codice sviluppato, licenza aperta e publiccode.yml nel foglio d'oneri (G3)."
+  "Indicare data, parole chiave e risultati con link della ricerca di soluzioni a riuso su Developers Italia (C2)",
+  "Documentare la ricerca di soluzioni open source su Developers Italia con lo stesso dettaglio (D1)",
+  "Sostituire l'autodichiarazione con un confronto motivato fra le soluzioni trovate e quella scelta (A3)",
+  "Stimare il costo sui cinque anni di mantenimento obbligatorio, compreso il costo di uscita, per tutte le soluzioni (F2)",
+  "Prevedere titolarità del codice per l'ente, licenza aperta e publiccode.yml per il software sviluppato (G3)"
  ],
  "_meta": {
   "sha256": "8afb97bbb4f8c826ed192ba07258c5345db5ab30e538fd6303b1ac7df2fac1f8",
   "url": "https://data.cmcs.it/ckfinder/userfiles/comelico_superiore/files/PNRR/MISURA1_4_1/2_determinazione%20a%20contrarre.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:04:59+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:18:02+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.41442239999999997
+  "costo_usd": 0.412545
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -249,11 +251,11 @@
    "C2",
    "D1"
   ],
-  "indice_qualita": 0.28,
+  "indice_qualita": 0.31,
   "fasi": {
    "esigenze": {
     "presente": true,
-    "sforzo": "descritto"
+    "sforzo": "documentato"
    },
    "riuso_open_source": {
     "presente": false,
@@ -269,7 +271,19 @@
    "scelta"
   ],
   "conformita_formale": "non_conforme",
-  "merito": "basso"
+  "merito": "basso",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 2.5,
+    "riuso_open_source": 0.0,
+    "scelta": 0.25
+   },
+   "passi_merito": [
+    "indice 0.31 → basso"
+   ],
+   "requisiti_applicabili": 12,
+   "somma_qualita": 11
+  }
  },
  "_controlli": []
 }

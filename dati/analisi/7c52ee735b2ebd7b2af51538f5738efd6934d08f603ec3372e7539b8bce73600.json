@@ -1,7 +1,7 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_senza_valutazione",
- "categoria_scelta": "open_source",
+ "categoria_scelta": "riuso",
  "percorso": "completo",
  "completezza": "valutazione_nel_documento",
  "atto_richiamato": null,
@@ -10,9 +10,9 @@
    "id": "A1",
    "applicabile": true,
    "presenza": "presente",
-   "qualita": 2,
+   "qualita": 3,
    "citazione": "“Opencity Italia – La Stanza del Cittadino” - CIG 94837226F8. Impegno di spesa.",
-   "nota": "Il documento indica ente, oggetto, CIG, data, RUP e dirigente del settore. Non identifica un documento di valutazione comparativa distinto."
+   "nota": "Il documento indica ente, settore, oggetto, CIG, numero e data dell'atto, RUP e dirigente che lo adotta (requisito del progetto)."
   },
   {
    "id": "A3",
@@ -20,15 +20,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non confronta soluzioni e non spiega perché non ci sono alternative: indica direttamente il prodotto e l'operatore economico."
+   "nota": "Il documento non confronta soluzioni e non spiega perché si sceglie questa soluzione. Le premesse riguardano solo procedura, offerta e impegni di spesa."
   },
   {
    "id": "A5",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "di disporre l’adempimento, da parte del RUP, degli obblighi di pubblicazione previsti dalla normativa",
-   "nota": "Prevede in modo generico gli obblighi di pubblicazione, senza indicare Amministrazione trasparente né una valutazione da pubblicare (requisito del progetto)."
+   "citazione": "sarà pubblicato sul B.U. della Regione Calabria.",
+   "nota": "Indica la pubblicazione sul Bollettino ufficiale e rinvia in modo generico agli obblighi di pubblicazione; non menziona Amministrazione trasparente (requisito del progetto)."
   },
   {
    "id": "B1",
@@ -36,7 +36,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non descrive fabbisogno, requisiti indispensabili né vincoli."
+   "nota": "Il documento non descrive fabbisogno, requisiti indispensabili, vincoli di tempo o norme tecniche."
   },
   {
    "id": "B4",
@@ -44,7 +44,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non ci sono esigenze funzionali: l'oggetto dell'affidamento è definito dal nome del prodotto (requisito del progetto)."
+   "nota": "L'oggetto dell'affidamento è direttamente un prodotto nominato, con trattativa diretta con il suo fornitore, senza esigenze funzionali né motivazione della scelta del prodotto."
   },
   {
    "id": "B5",
@@ -60,7 +60,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non indica alcuna ricerca nel catalogo Developers Italia."
+   "nota": "Il documento non indica alcuna ricerca sul catalogo Developers Italia, né data, parole chiave o risultati."
   },
   {
    "id": "C3",
@@ -68,7 +68,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "La soluzione scelta non è valutata con i criteri delle LG (conformità, copertura dei requisiti, manutentore, PA che la usano, vitalità)."
+   "nota": "La soluzione scelta non è valutata per conformità (interoperabilità, dati, sicurezza, accessibilità) né per parametri di qualità (manutentore, PA che la usano, vitalità)."
   },
   {
    "id": "C4",
@@ -80,27 +80,27 @@
   },
   {
    "id": "D1",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il documento non indica ricerche di soluzioni open source su Developers Italia; la soluzione è nominata senza ricerca documentata."
+   "nota": "Si sceglie una soluzione a riuso open source."
   },
   {
    "id": "D3",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Nessuna ricerca nel catalogo europeo (requisito del progetto)."
+   "nota": "Si sceglie una soluzione a riuso open source."
   },
   {
    "id": "D4",
-   "applicabile": true,
-   "presenza": "assente",
-   "qualita": 0,
+   "applicabile": false,
+   "presenza": "non_applicabile",
+   "qualita": null,
    "citazione": "",
-   "nota": "Il documento definisce la soluzione open source ma non indica la licenza né la sua compatibilità con l'uso previsto."
+   "nota": "Con la scelta del riuso la verifica open source della fase 2.4 non si applica secondo i casi frequenti."
   },
   {
    "id": "D6",
@@ -108,7 +108,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il documento non invoca le competenze interne."
+   "nota": "Si sceglie il riuso e non si invocano le competenze."
   },
   {
    "id": "E1",
@@ -140,7 +140,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Il documento non applica i criteri dell'art. 68 c. 1-bis; c'è solo la valutazione di congruità dell'offerta."
+   "nota": "Il documento non confronta soluzioni con i criteri dell'art. 68 c. 1-bis (costo complessivo, formati aperti, interoperabilità, sicurezza, dati, livelli di servizio)."
   },
   {
    "id": "F2",
@@ -148,7 +148,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "CHE il suddetto operatore economico ha formulato sul MePA un’offerta di importo complessivo pari a euro",
-   "nota": "Sono indicati l'importo dell'offerta e la ripartizione annuale fino al 2025 per la sola soluzione scelta, senza voci del ciclo di vita né confronto."
+   "nota": "Sono indicati l'importo dell'offerta e la ripartizione annuale della spesa fino al 2025, solo per la soluzione scelta, senza voci del ciclo di vita né confronto."
   },
   {
    "id": "F3",
@@ -156,7 +156,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Nessun costo di uscita indicato (non essenziale perché la scelta non è proprietaria)."
+   "nota": "Il documento non indica un costo di uscita (requisito non essenziale per la scelta del riuso)."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Documento del 2022, anteriore al Regolamento ACN 2024."
+   "nota": "Documento del 21/12/2022, anteriore all'1/8/2024."
   },
   {
    "id": "G1",
@@ -172,7 +172,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non c'è un confronto da cui discenda la decisione (requisito del progetto)."
+   "nota": "Non c'è un confronto da cui la decisione discenda (requisito del progetto)."
   },
   {
    "id": "G3",
@@ -188,16 +188,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È indicata la durata dell'impegno fino al 2025, ma non quando rifare la valutazione (requisito del progetto)."
+   "nota": "Il documento indica la durata degli impegni ma non quando rifare la valutazione (requisito del progetto)."
   }
  ],
  "essenziali_mancanti": [
   "A3",
   "B4",
-  "C2",
-  "D1"
+  "C2"
  ],
- "indice_qualita": 0.09,
+ "indice_qualita": 0.14,
  "fasi": {
   "esigenze": {
    "presente": false,
@@ -220,39 +219,39 @@
  "conformita_formale": "non_conforme",
  "merito": "medio",
  "segnali": [
+  "I1",
   "I2",
   "I4"
  ],
  "confidenza": "alta",
  "revisione_umana_consigliata": false,
  "motivi_revisione": [],
- "sintesi": "Il documento è la determina di affidamento diretto, tramite trattativa MePA, del servizio di riuso della soluzione open source «Opencity Italia – La Stanza del Cittadino» (54.700 € IVA inclusa). Indica ente, oggetto, CIG, RUP e impegni di spesa. Non descrive le esigenze, non documenta ricerche su Developers Italia e non confronta soluzioni. La determina di indizione n. 657/2022 non viene citata come valutazione. Il merito medio deriva dalla scelta open source; quasi tutti i requisiti risultano a qualità 0.",
+ "sintesi": "Il documento è la determina di affidamento diretto (21/12/2022) del servizio di riuso della soluzione open source «Opencity Italia – La Stanza del Cittadino», per 54.700 euro IVA inclusa. La scelta va nella direzione preferita dall'art. 68. Il documento non descrive le esigenze, non indica ricerche sul catalogo Developers Italia e non contiene un confronto o una motivazione della scelta. Riporta solo l'importo dell'offerta e la ripartizione della spesa. La determina di indizione n. 657/2022 è richiamata, ma non come sede della valutazione.",
  "miglioramenti": [
-  "Descrivere il fabbisogno e i requisiti indispensabili in termini funzionali, senza indicare il prodotto (B1, B4).",
-  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source (C2, D1).",
-  "Valutare la soluzione scelta con i parametri delle LG Fase 2.2 e indicarne la licenza (C3, D4).",
-  "Confrontare le soluzioni con i criteri dell'art. 68 c. 1-bis e motivare la scelta (A3, F1).",
-  "Riportare il costo complessivo sul ciclo di vita, compreso il costo di uscita, con le fonti dei prezzi (F2, F3)."
+  "Descrivere il fabbisogno e i requisiti indispensabili in termini funzionali, prima di nominare la soluzione (B1, B4)",
+  "Indicare data, parole chiave e risultati con link della ricerca su Developers Italia che ha portato alla soluzione scelta (C2)",
+  "Motivare la scelta con un confronto fra le soluzioni trovate, o spiegare con fatti del caso perché non ci sono alternative (A3)",
+  "Valutare la soluzione con i criteri delle LG: conformità dichiarata, copertura dei requisiti, manutentore, PA che la usano (C3)",
+  "Stimare il costo complessivo sul ciclo di vita, costo di uscita compreso, con i criteri dell'art. 68 c. 1-bis (F1, F2, F3)"
  ],
  "_meta": {
   "sha256": "7c52ee735b2ebd7b2af51538f5738efd6934d08f603ec3372e7539b8bce73600",
   "url": "https://www.consiglioregionale.calabria.it/amministrazione_trasparente/documenti/Gare_Contratti/2023/2023-01-16_DET-RG-761.pdf",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-13T10:46:38+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T13:17:45+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.1561464
+  "costo_usd": 0.158945
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
   "essenziali_mancanti": [
    "A3",
    "B4",
-   "C2",
-   "D1"
+   "C2"
   ],
-  "indice_qualita": 0.09,
+  "indice_qualita": 0.14,
   "fasi": {
    "esigenze": {
     "presente": false,
@@ -281,11 +280,11 @@
     "scelta": 0.2
    },
    "passi_merito": [
-    "indice 0.09 → basso",
-    "scelta open source: +1 → medio"
+    "indice 0.14 → basso",
+    "scelta riuso: +1 → medio"
    ],
-   "requisiti_applicabili": 15,
-   "somma_qualita": 4
+   "requisiti_applicabili": 12,
+   "somma_qualita": 5
   }
  },
  "_controlli": []

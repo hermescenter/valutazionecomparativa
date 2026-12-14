@@ -1,5 +1,5 @@
 {
- "versione_requisiti": "0.5",
+ "versione_requisiti": "0.6",
  "tipo_documento": "determina_con_valutazione",
  "categoria_scelta": "proprietario",
  "percorso": "semplificato",
@@ -12,7 +12,7 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "PROVVEDIMENTO DI ACQUISIZIONE DEI SERVIZI DI MANUTENZIONE",
-   "nota": "Sono indicati ente, organo (CdA), data della seduta, oggetto, CUI, RdA, il RUP con il ruolo e le funzioni che appongono il visto. Il CIG non compare."
+   "nota": "Il documento indica ente, organo (Consiglio di Amministrazione), data della seduta, oggetto, CUI, RUP con il suo ruolo e le funzioni che appongono il visto. Il CIG non compare."
   },
   {
    "id": "A3",
@@ -20,7 +20,7 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "Per quanto riguarda lo scenario TO BE 1 “BUY”, sebbene dall’analisi delle risposte",
-   "nota": "L'allegato A confronta per scenari il mantenimento della soluzione attuale, l'acquisto di una soluzione di mercato (BUY), lo sviluppo (MAKE), l'open source e il riuso. Le soluzioni alternative non sono nominate; il dettaglio è rinviato al Business Case, che non è nel testo."
+   "nota": "L'allegato A riassume il confronto fra mantenimento, open source, riuso, acquisto di altra soluzione (BUY) e sviluppo (MAKE), con motivazioni economiche e funzionali senza cifre. Il dettaglio è rinviato al Business Case, che non è nel testo."
   },
   {
    "id": "A5",
@@ -28,7 +28,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Pubblicato il 09 gennaio 2026",
-   "nota": "È riportata una data di pubblicazione, ma non la sezione o il sito. Requisito del progetto."
+   "nota": "Il documento riporta una data di pubblicazione ma non dove è pubblicato. Requisito del progetto."
   },
   {
    "id": "B1",
@@ -36,15 +36,15 @@
    "presenza": "presente",
    "qualita": 2,
    "citazione": "attraverso la possibilità di gestire dati e informazioni, relativi ai seguenti comparti:",
-   "nota": "Sono elencati i comparti funzionali, le integrazioni esistenti e quelle in valutazione, e si richiamano vincoli economici. I requisiti indispensabili non sono distinti dagli altri e i vincoli di budget non sono quantificati."
+   "nota": "Il documento elenca i comparti gestiti, le integrazioni in uso e quelle richieste, e cita vincoli economici. Non distingue i requisiti indispensabili da quelli non indispensabili e non quantifica il budget disponibile per le alternative."
   },
   {
    "id": "B4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "prodotto “SPreSALWeb” utilizzato per la gestione",
-   "nota": "La finalità è formulata come fruibilità del prodotto in uso; le funzioni sono descritte ma sono quelle del prodotto. Requisito del progetto."
+   "citazione": "Il mantenimento dell’attuale soluzione, che ha consentito l’acquisizione delle",
+   "nota": "La finalità è formulata come fruibilità del prodotto in uso; per la prosecuzione dello stesso prodotto il documento motiva con costi, integrazione e investimento già fatto, senza dati verificabili."
   },
   {
    "id": "B5",
@@ -52,7 +52,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "a salvaguardia dell’investimento a suo tempo fatto.",
-   "nota": "La continuità (investimento iniziale, integrazione con i sistemi regionali) è un motivo della scelta; il costo di migrazione è definito «rilevante» senza cifre per le alternative. Requisito del progetto."
+   "nota": "La continuità e l'investimento pregresso sono fra i motivi della scelta; il costo di migrazione è definito «rilevante» senza stima per le diverse soluzioni. Requisito del progetto."
   },
   {
    "id": "C2",
@@ -60,31 +60,31 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "catalogo AGID dei software a riuso e aperti, così come meglio precisato",
-   "nota": "Si dichiara di aver considerato il catalogo, senza data, parole chiave né risultati con link; il dettaglio è rinviato al Business Case non riportato."
+   "nota": "Il documento dichiara di aver considerato il catalogo, senza data, parole chiave né elenco dei risultati con link; il dettaglio è rinviato al Business Case non incluso."
   },
   {
    "id": "C3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "La ricerca di soluzioni open source ha evidenziato che quelle individuate non",
-   "nota": "Esistono candidati open source e a riuso, ma non sono nominati né valutati sui parametri delle LG (conformità, manutentore, PA che li usano, vitalità)."
+   "citazione": "soluzioni a riuso adeguate secondo detti parametri - o possibilità di collaborazione",
+   "nota": "Si fa riferimento a soluzioni individuate e a «parametri», ma i candidati non sono nominati e non sono riportati i parametri delle LG (conformità, manutentore, vitalità, PA che li usano)."
   },
   {
    "id": "C4",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "con altre Regioni funzionali anche a colmarle - a causa di sistemi datati o specifici",
-   "nota": "Open source e riuso sono scartati come categorie, senza nominare le soluzioni né il requisito indispensabile non coperto da ciascuna. Requisito del progetto."
+   "citazione": "La ricerca di soluzioni open source ha evidenziato che quelle individuate non coprono i requisiti specifici dello SPreSAL.",
+   "nota": "Lo scarto riguarda intere categorie (open source e riuso) senza nominare le soluzioni né il requisito non coperto da ciascuna, né il costo di adattamento (requisito del progetto)."
   },
   {
    "id": "D1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "tenuto in debita considerazione sia le soluzioni commerciali disponibili sia il",
-   "nota": "La ricerca open source è dichiarata senza documentazione (catalogo, data, parole chiave, risultati)."
+   "citazione": "La ricerca di soluzioni open source ha evidenziato che quelle individuate non",
+   "nota": "La ricerca open source è dichiarata con il suo esito, senza catalogo specifico, data, parole chiave o link ai risultati."
   },
   {
    "id": "D3",
@@ -100,7 +100,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Per i candidati open source individuati non è indicata la licenza."
+   "nota": "Il documento menziona soluzioni open source individuate ma non ne indica le licenze né la loro verifica."
   },
   {
    "id": "D6",
@@ -115,8 +115,8 @@
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "coprono i requisiti specifici dello SPreSAL. Non sono state trovate parimenti",
-   "nota": "Il motivo dello scarto di riuso e open source è generico: non sono nominati i candidati né i requisiti indispensabili non coperti, né i costi di adattamento."
+   "citazione": "non giustificabile in quanto la piattaforma in uso è pienamente idonea e fortemente",
+   "nota": "La motivazione richiama idoneità e integrazione della soluzione in uso e requisiti «specifici» non coperti, senza nominare i candidati né i requisiti indispensabili mancanti."
   },
   {
    "id": "E2",
@@ -124,7 +124,7 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "Lo scenario TO BE 2 “MAKE” mostra un’opzione più costosa e che richiede tempi",
-   "nota": "Il confronto con lo sviluppo ex novo è presente, ma senza cifre di costo o tempi nel documento."
+   "nota": "Lo scenario di sviluppo è considerato e scartato per costi e tempi, senza cifre nel documento."
   },
   {
    "id": "E3",
@@ -132,15 +132,15 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "Non sono indicati per il prodotto interoperabilità, sicurezza, accessibilità né l'esportazione gratuita dei dati in formato aperto; la sezione sulla protezione dei dati descrive il trattamento, non i requisiti del prodotto."
+   "nota": "Il documento non indica interoperabilità, sicurezza, accessibilità né esportazione gratuita dei dati in formato aperto del prodotto; la sezione sulla protezione dei dati descrive il trattamento, non i requisiti di ammissione della soluzione."
   },
   {
    "id": "F1",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "giustificabile in quanto la piattaforma in uso è pienamente idonea e fortemente",
-   "nota": "Il confronto richiama costo, integrazione e lock-in in modo dichiarativo; formati aperti, sicurezza e livelli di servizio non sono trattati."
+   "citazione": "che il costo da sostenere non determina un ampliamento funzionale significativo",
+   "nota": "Il confronto usa costo, copertura funzionale e lock-in; non tratta formati aperti, sicurezza, protezione dei dati e livelli di servizio per le alternative."
   },
   {
    "id": "F2",
@@ -148,15 +148,15 @@
    "presenza": "parziale",
    "qualita": 1,
    "citazione": "stato determinato sulla base di un preventivo informale del Fornitore e risulta in",
-   "nota": "I costi sono dettagliati solo per la soluzione scelta; per gli scenari BUY e MAKE non sono riportate cifre né un perimetro comune."
+   "nota": "I costi sono dettagliati solo per la soluzione scelta, con fonte nel preventivo del fornitore; per le alternative il documento non riporta importi."
   },
   {
    "id": "F3",
    "applicabile": true,
    "presenza": "parziale",
    "qualita": 1,
-   "citazione": "specie di mercato che non evita comunque il lock-in avrebbe comportato un costo",
-   "nota": "Il lock-in è citato ma il costo di uscita dalla soluzione attuale non è stimato."
+   "citazione": "rispetto all’attuale Soluzione né vantaggi in termini di svincolo dal lock-in.",
+   "nota": "Il lock-in è citato, ma il costo di uscita dalla soluzione proprietaria non è stimato."
   },
   {
    "id": "F6",
@@ -164,7 +164,7 @@
    "presenza": "non_applicabile",
    "qualita": null,
    "citazione": "",
-   "nota": "Il prodotto è installato in server farm regionale; non risulta un servizio cloud."
+   "nota": "Il prodotto è installato in server farm regionale; il documento non riguarda un servizio cloud."
   },
   {
    "id": "G1",
@@ -180,7 +180,7 @@
    "presenza": "assente",
    "qualita": 0,
    "citazione": "",
-   "nota": "È prevista manutenzione evolutiva del prodotto, ma non si tratta della titolarità del codice delle evoluzioni né del rilascio. Requisito del progetto."
+   "nota": "È prevista manutenzione evolutiva per 70.100 euro, ma il documento non tratta titolarità del codice delle evoluzioni, licenza aperta o publiccode.yml (requisito del progetto)."
   },
   {
    "id": "G5",
@@ -188,7 +188,7 @@
    "presenza": "presente",
    "qualita": 3,
    "citazione": "Alla fine del 2026 si procederà con una nuova analisi secondo l’articolo 68 del",
-   "nota": "È indicato quando rifare la valutazione, prima della scadenza del contratto."
+   "nota": "Il documento fissa la data della nuova valutazione e ne indica lo scopo."
   }
  ],
  "essenziali_mancanti": [
@@ -225,23 +225,23 @@
   "allegato_mancante",
   "affermazioni_da_verificare"
  ],
- "sintesi": "Il documento è il provvedimento del CdA di CSI Piemonte che affida a Dedalus la manutenzione del prodotto proprietario SPreSALWeb, con l'allegato A. Il documento descrive le funzioni e le integrazioni. Dichiara una ricerca di riuso e open source senza risultati documentati. Confronta in sintesi gli scenari BUY e MAKE. Non indica i candidati, le licenze, i cinque requisiti di ammissione né il costo di uscita. Il dettaglio è rinviato al Business Case del 01.09.2025, che non è allegato al testo.",
+ "sintesi": "Il documento è una delibera del CdA del CSI-Piemonte con allegato A che affida a procedura negoziata la manutenzione del prodotto proprietario in uso. Le esigenze sono descritte per comparti funzionali. Riuso e open source sono dichiarati esaminati sul catalogo AGID, senza nomi né risultati. Il documento confronta gli scenari BUY e MAKE senza cifre e fissa una nuova valutazione a fine 2026. Mancano i requisiti di ammissione del prodotto (E3) e il costo di uscita. Il dettaglio è nel Business Case, che non è allegato al testo.",
  "miglioramenti": [
-  "Dichiarare per SPreSALWeb interoperabilità, protezione dei dati, sicurezza, accessibilità ed esportazione gratuita dei dati in formato aperto, con riscontro contrattuale (E3)",
-  "Riportare data, parole chiave e risultati con link della ricerca su Developers Italia per riuso e open source (C2, D1)",
-  "Nominare le soluzioni a riuso e open source esaminate e indicare per ciascuna il requisito indispensabile non coperto e il costo di adattamento (C4, E1)",
-  "Riportare le cifre di costo degli scenari BUY e MAKE con lo stesso perimetro e stimare il costo di uscita dalla soluzione attuale (F2, F3)",
-  "Indicare la titolarità e il regime di rilascio del codice prodotto con la manutenzione evolutiva (G3)"
+  "Pubblicare il Business Case con data, parole chiave ed elenco dei risultati con link della ricerca su Developers Italia, per il riuso e per l'open source (C2, D1)",
+  "Nominare le soluzioni a riuso e open source esaminate e indicare per ciascuna il requisito indispensabile non coperto e il costo dell'adattamento (C4, E1)",
+  "Dichiarare per il prodotto scelto interoperabilità, sicurezza, accessibilità, protezione dei dati ed esportazione gratuita dei dati in formato aperto (E3)",
+  "Riportare i costi sul ciclo di vita di tutte le alternative, compreso il costo di uscita dal prodotto attuale (F2, F3)",
+  "Prevedere nel contratto la titolarità del codice delle evoluzioni e il suo rilascio con licenza aperta (G3)"
  ],
  "_meta": {
   "sha256": "4a1dde7157ac764d68218c4b5124b732799771d88b13bed4783659535fc69ab4",
   "url": "https://trasparenza.csi.it/media/9813/download",
   "modello": "claude-opus-5-5",
-  "skill_versione": "0.5 (12/12/2026)",
-  "impronta_skill": "db91930204c3",
-  "analizzato_il": "2026-12-12T16:33:52+01:00",
+  "skill_versione": "0.6 (14/12/2026)",
+  "impronta_skill": "0a98a2bbb678",
+  "analizzato_il": "2026-12-14T11:47:37+01:00",
   "testo_tagliato": false,
-  "costo_usd": 0.32193039999999995
+  "costo_usd": 0.318773
  },
  "_calcolato": {
   "completezza": "valutazione_nel_documento",
@@ -265,7 +265,19 @@
   },
   "fasi_mancanti": [],
   "conformita_formale": "conforme",
-  "merito": "medio"
+  "merito": "medio",
+  "spiegazione": {
+   "medie_fasi": {
+    "esigenze": 1.33,
+    "riuso_open_source": 0.8,
+    "scelta": 1.0
+   },
+   "passi_merito": [
+    "indice 0.39 → medio"
+   ],
+   "requisiti_applicabili": 19,
+   "somma_qualita": 22
+  }
  },
  "_controlli": []
 }
