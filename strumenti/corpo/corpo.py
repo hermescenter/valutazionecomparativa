@@ -533,8 +533,41 @@ class Crawler:
                     rec["visti"].discard(u)
                     self.scarica_doc(s, cig, u, "pvl-pagina", rec)
 
+    def ricerca_cig(self, s, cig, r):
+        """Modulo pubblico di ricerca con un campo «CIG» (GET o POST, es. ASP.NET di dgegovpa): una richiesta."""
+        for fa, corpo in re.findall(r"<form\b([^>]*)>(.*?)</form>", r.text, re.I | re.S):
+            ins = re.findall(r"<input\b([^>]*)>", corpo, re.I)
+            att = lambda ia, n: (re.search(rf"\b{n}\s*=\s*[\"']([^\"']*)", ia, re.I) or [None, ""])[1]  # noqa: E731
+            campo = next((att(ia, "name") for ia in ins if (att(ia, "type") or "text").lower() in ("text", "search")
+                          and re.search(r"cig", att(ia, "name") + " " + att(ia, "id"), re.I) and att(ia, "name")), None)
+            if not campo:
+                continue
+            m = re.search(r"action\s*=\s*[\"']([^\"']*)", fa, re.I)
+            az = urljoin(r.url, html.unescape(m.group(1)) if m and m.group(1) else r.url)
+            if re.search(r"login", az, re.I) or re.search(r"type\s*=\s*[\"']?password", corpo, re.I) or not stesso_sito(az, r.url):
+                continue
+            dati_f = {att(ia, "name"): html.unescape(att(ia, "value")) for ia in ins
+                      if att(ia, "type").lower() == "hidden" and att(ia, "name")}
+            dati_f[campo] = cig
+            bott = next((ia for ia in ins if att(ia, "type").lower() == "submit" and re.search(r"cerca|filtra|ricerca|search|trova", att(ia, "value") + att(ia, "name"), re.I)), None)
+            if bott and att(bott, "name"):
+                dati_f[att(bott, "name")] = html.unescape(att(bott, "value"))
+            try:
+                attendi(az)
+                if re.search(r"method\s*=\s*[\"']?post", fa, re.I):
+                    p = s.post(az, data=dati_f, timeout=60)
+                else:
+                    p = s.get(az, params=dati_f, timeout=60)
+            except Exception:
+                return None
+            return p if p.status_code == 200 and cig in p.text.upper() else None
+        return None
+
     def ricerca_interna(self, s, cig, r):
         """Modulo GET con un solo campo di testo (ISWEB, Halley, WordPress…): si cerca il CIG, una richiesta."""
+        p = self.ricerca_cig(s, cig, r)
+        if p is not None:
+            return p
         for fa, corpo in re.findall(r"<form\b([^>]*)>(.*?)</form>", r.text, re.I | re.S):
             if re.search(r"method\s*=\s*[\"']?post", fa, re.I):
                 continue
@@ -635,6 +668,10 @@ class Crawler:
                 trovata = self.halley(s, cig, r.url if "/zf/" in r.url or "/hh/" in r.url else link, rec)
             if rec["famiglia"] == "portaleappalti":
                 self.portaleappalti(s, cig, r, rec)
+            if not trovata and not rec["documenti"]:
+                trovata = self.ricerca_cig(s, cig, r)
+                if trovata is not None:
+                    rec["pagine"] += 1
             if not trovata and not rec["documenti"]:
                 visti = 0
                 for u, tx in link_vicino(r, "§§§"):
