@@ -1,0 +1,382 @@
+{
+ "aggiornato": "15/12/2026",
+ "nota_ea": "L'accordo Microsoft Enterprise Agreement (licenze multiple, 703 M€ di acquisti dal 2024) comprende Microsoft 365, Windows, Windows Server e SQL Server: la sua spesa si ripartisce fra i quattro documenti Microsoft quando gli atti dicono la composizione.",
+ "soluzioni": [
+  {
+   "id": "oracle-database",
+   "nome": "Oracle Database (con licenze e supporto Oracle non specificati)",
+   "richiesta": true,
+   "nota": "",
+   "alternative": [
+    "PostgreSQL",
+    "MariaDB",
+    "MySQL Community"
+   ],
+   "euro": 739842063,
+   "cig": 940,
+   "massimali": 334492311,
+   "n": 1,
+   "euro_m": "739,8"
+  },
+  {
+   "id": "ibm-software",
+   "nome": "Software IBM (Db2, WebSphere, Maximo)",
+   "richiesta": false,
+   "nota": "voce eterogenea, anche hardware e mainframe: da scomporre prima del documento",
+   "alternative": [
+    "PostgreSQL",
+    "WildFly",
+    "Apache Tomcat",
+    "Open Liberty"
+   ],
+   "euro": 656490578,
+   "cig": 401,
+   "massimali": 194908463,
+   "n": 2,
+   "euro_m": "656,5"
+  },
+  {
+   "id": "sap-erp",
+   "nome": "SAP ERP (S/4HANA)",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "Odoo Community",
+    "ERPNext",
+    "Apache OFBiz",
+    "iDempiere"
+   ],
+   "euro": 627326697,
+   "cig": 651,
+   "massimali": 158751344,
+   "n": 3,
+   "euro_m": "627,3"
+  },
+  {
+   "id": "vmware",
+   "nome": "VMware vSphere / VCF",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "Proxmox VE",
+    "oVirt",
+    "OpenStack",
+    "XCP-ng",
+    "KubeVirt"
+   ],
+   "euro": 490173489,
+   "cig": 696,
+   "massimali": 235345147,
+   "n": 4,
+   "euro_m": "490,2"
+  },
+  {
+   "id": "salesforce-crm",
+   "nome": "Salesforce CRM",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "SuiteCRM",
+    "EspoCRM",
+    "Odoo CRM",
+    "CiviCRM"
+   ],
+   "euro": 283335546,
+   "cig": 258,
+   "massimali": 139941839,
+   "n": 5,
+   "euro_m": "283,3"
+  },
+  {
+   "id": "microsoft-365",
+   "nome": "Microsoft 365 / Office",
+   "richiesta": true,
+   "nota": "",
+   "alternative": [
+    "LibreOffice",
+    "Collabora Online",
+    "OnlyOffice",
+    "Nextcloud Hub",
+    "openDesk",
+    "La Suite numérique"
+   ],
+   "euro": 243707278,
+   "cig": 2207,
+   "massimali": 2962433,
+   "n": 6,
+   "euro_m": "243,7"
+  },
+  {
+   "id": "gestionali-comuni",
+   "nome": "Gestionali per i Comuni (Maggioli, Halley, PA Digitale, Dedagroup, APKAPPA)",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "soluzioni a riuso del catalogo Developers Italia",
+    "da cercare per modulo"
+   ],
+   "euro": 201518488,
+   "cig": 6616,
+   "massimali": 1123360,
+   "n": 7,
+   "euro_m": "201,5"
+  },
+  {
+   "id": "citrix",
+   "nome": "Citrix (desktop e applicazioni remote)",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "Apache Guacamole",
+    "xrdp",
+    "openQRM",
+    "KASM Community"
+   ],
+   "euro": 133860084,
+   "cig": 235,
+   "massimali": 60039016,
+   "n": 8,
+   "euro_m": "133,9"
+  },
+  {
+   "id": "statistica",
+   "nome": "Software statistico (SAS, Stata, SPSS)",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "R",
+    "Python con pandas e statsmodels",
+    "JASP",
+    "PSPP",
+    "jamovi"
+   ],
+   "euro": 96226756,
+   "cig": 304,
+   "massimali": 6887684,
+   "n": 9,
+   "euro_m": "96,2"
+  },
+  {
+   "id": "esri-arcgis",
+   "nome": "Esri ArcGIS",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "QGIS",
+    "GeoServer",
+    "PostGIS",
+    "MapServer"
+   ],
+   "euro": 85812263,
+   "cig": 348,
+   "massimali": 2202000,
+   "n": 10,
+   "euro_m": "85,8"
+  },
+  {
+   "id": "backup",
+   "nome": "Backup (Commvault, Veeam)",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "Bareos",
+    "Bacula Community",
+    "Proxmox Backup Server",
+    "restic",
+    "Amanda"
+   ],
+   "euro": 81398873,
+   "cig": 718,
+   "massimali": 35605294,
+   "n": 11,
+   "euro_m": "81,4"
+  },
+  {
+   "id": "itsm",
+   "nome": "Gestione dei servizi IT e dei ticket (ServiceNow, Jira)",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "GLPI",
+    "iTop",
+    "Zammad",
+    "Znuny",
+    "Redmine"
+   ],
+   "euro": 62813775,
+   "cig": 153,
+   "massimali": 7669000,
+   "n": 12,
+   "euro_m": "62,8"
+  },
+  {
+   "id": "autodesk",
+   "nome": "Autodesk AutoCAD / Revit",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "FreeCAD",
+    "LibreCAD",
+    "QCAD",
+    "Bonsai (BlenderBIM)"
+   ],
+   "euro": 48152851,
+   "cig": 1294,
+   "massimali": 2228708,
+   "n": 13,
+   "euro_m": "48,2"
+  },
+  {
+   "id": "business-intelligence",
+   "nome": "Business intelligence (Power BI, Qlik, Tableau, MicroStrategy)",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "Apache Superset",
+    "Metabase",
+    "Grafana",
+    "Redash"
+   ],
+   "euro": 44159758,
+   "cig": 412,
+   "massimali": 23847790,
+   "n": 14,
+   "euro_m": "44,2"
+  },
+  {
+   "id": "google-workspace",
+   "nome": "Google Workspace",
+   "richiesta": true,
+   "nota": "",
+   "alternative": [
+    "Nextcloud Hub",
+    "Collabora Online",
+    "OnlyOffice",
+    "openDesk",
+    "La Suite numérique"
+   ],
+   "euro": 42911212,
+   "cig": 500,
+   "massimali": 12283787,
+   "n": 15,
+   "euro_m": "42,9"
+  },
+  {
+   "id": "documentale",
+   "nome": "Gestione documentale proprietaria (OpenText, Documentum, DocuWare, M-Files)",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "Alfresco Community",
+    "Nuxeo",
+    "OpenKM Community"
+   ],
+   "euro": 33527674,
+   "cig": 68,
+   "massimali": 46168800,
+   "n": 16,
+   "euro_m": "33,5"
+  },
+  {
+   "id": "windows-server",
+   "nome": "Windows Server",
+   "richiesta": true,
+   "nota": "",
+   "alternative": [
+    "Debian",
+    "Ubuntu Server",
+    "AlmaLinux",
+    "Rocky Linux",
+    "Samba AD",
+    "FreeIPA"
+   ],
+   "euro": 27984608,
+   "cig": 182,
+   "massimali": 0,
+   "n": 17,
+   "euro_m": "28,0"
+  },
+  {
+   "id": "matlab",
+   "nome": "MathWorks MATLAB",
+   "richiesta": false,
+   "nota": "",
+   "alternative": [
+    "GNU Octave",
+    "Scilab",
+    "Python con NumPy e SciPy",
+    "Julia"
+   ],
+   "euro": 9616224,
+   "cig": 156,
+   "massimali": 21000000,
+   "n": 18,
+   "euro_m": "9,6"
+  },
+  {
+   "id": "windows",
+   "nome": "Windows (client)",
+   "richiesta": true,
+   "nota": "",
+   "alternative": [
+    "Debian",
+    "Ubuntu",
+    "Linux Mint",
+    "Fedora"
+   ],
+   "euro": 8099302,
+   "cig": 164,
+   "massimali": 5900,
+   "n": 19,
+   "euro_m": "8,1"
+  },
+  {
+   "id": "sql-server",
+   "nome": "Microsoft SQL Server",
+   "richiesta": true,
+   "nota": "",
+   "alternative": [
+    "PostgreSQL",
+    "MariaDB"
+   ],
+   "euro": 4272172,
+   "cig": 107,
+   "massimali": 0,
+   "n": 20,
+   "euro_m": "4,3"
+  }
+ ],
+ "fuori": [
+  {
+   "voci": "Microsoft (accordo enterprise, licenze multiple)",
+   "euro_m": "703,1",
+   "motivo": "accordo che raggruppa più prodotti Microsoft: spesa ripartita sui documenti Microsoft (nota_ea)"
+  },
+  {
+   "voci": "Abbonamenti open core (Red Hat, Elastic, MongoDB)",
+   "euro_m": "243,8",
+   "motivo": "già open source o open core"
+  },
+  {
+   "voci": "Microsoft Azure (servizi cloud), Amazon Web Services",
+   "euro_m": "214,7",
+   "motivo": "infrastruttura cloud: la questione è il fornitore e la giurisdizione, trattata dall'Osservatorio sulla spesa ICT"
+  },
+  {
+   "voci": "Antivirus e protezione endpoint (Trend Micro, Sophos, Kaspersky, ESET, Symantec, CrowdStrike)",
+   "euro_m": "91,4",
+   "motivo": "protezione endpoint: alternative open source parziali (Wazuh, ClamAV); candidata a un secondo giro"
+  },
+  {
+   "voci": "Zucchetti (paghe, presenze, gestionali), TeamSystem",
+   "euro_m": "32,9",
+   "motivo": "paghe e presenze: alternative open source poco mature per la PA italiana; secondo giro"
+  },
+  {
+   "voci": "Microsoft Dynamics",
+   "euro_m": "39,4",
+   "motivo": "trattato nei documenti ERP (SAP) e CRM (Salesforce) come soluzione proprietaria di confronto"
+  }
+ ],
+ "totale_m": "3.921"
+}

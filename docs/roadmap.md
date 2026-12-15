@@ -105,3 +105,17 @@ Analisi economiche ed econometriche collegate al costo totale di possesso (TCO) 
 - {:.da} Base dati di valutazioni comparative **pre-fatte, pro open source**, per tutte le soluzioni più usate che hanno alternative open source ([#69](https://github.com/hermescenter/valutazionecomparativa/issues/69)).
 - {:.da} **Stima del risparmio mancato** negli acquisti in convenzione e in affidamento diretto di cui si sa che cosa è stato comprato, con un'incertezza dichiarata. Si fa solo dopo #69 e dopo i modelli econometrici (#63-#65) ([#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)). Serve a due cose: alle comunicazioni agli enti di [Preferiamo Software Libero](https://preferiamosoftwarelibero.it/) (versioni 0.2 e 0.3) e al rendiconto per le Corti dei conti regionali sulle opportunità di risparmio mancate (#66, #67). Ogni invio richiede l'approvazione di Fabio.
 </div>
+
+<div class="vc-fase" markdown="1">
+## Fase 7 · Documenti di riferimento
+<span class="vc-quando">dal 15/12/2026</span> · obiettivo 11 ([#73](https://github.com/hermescenter/valutazionecomparativa/issues/73)) · [roadmap dedicata]({{ '/riferimenti.html' | relative_url }})
+
+Valutazioni comparative di riferimento per le 20 soluzioni proprietarie con più spesa nella PA. Richiesta di Fabio del 15/12/2026; seguito di #69.
+
+- {:.corso} Le 20 soluzioni con più spesa, dai CIG ANAC dal 2024 ([#74](https://github.com/hermescenter/valutazionecomparativa/issues/74)).
+- {:.da} Metodo di costruzione: analisi funzionale, alternative, TCO, costo di uscita, casi studio ([#75](https://github.com/hermescenter/valutazionecomparativa/issues/75)).
+- {:.da} Pilota su Microsoft 365 / Office ([#77](https://github.com/hermescenter/valutazionecomparativa/issues/77)).
+- {:.da} Base di conoscenza e skill LLM che vi si appoggia ([#76](https://github.com/hermescenter/valutazionecomparativa/issues/76)).
+- {:.da} Le altre soluzioni, un ticket ciascuna; revisione di esperti e pubblicazione come dati aperti.
+</div>
+

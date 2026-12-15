@@ -1,0 +1,65 @@
+# Dizionario dei prodotti software proprietari candidati alla classifica (#74), versione 0.2 del 15/12/2026 (SAP e Stata più stretti: «SAP Como», «è stata»).
+# Ogni voce: id, nome, produttore, famiglia (per le alternative open source), regex sull'oggetto (gara + lotto, maiuscolo).
+# `escludi`: regex che, se presente, scarta il CIG per quella voce (falsi positivi noti).
+# Le regex sono Python, applicate a testo maiuscolo senza accenti.
+prodotti:
+  - {id: microsoft-365, nome: "Microsoft 365 / Office", produttore: Microsoft, famiglia: suite-ufficio,
+     re: '\b(MICROSOFT|MS)\s*(OFFICE|365)\b|\bOFFICE\s*365\b|\bM365\b|\bO365\b|\bEXCHANGE\s+ONLINE\b|\bSHAREPOINT\b|\bMICROSOFT\s+TEAMS\b'}
+  - {id: microsoft-enterprise-agreement, nome: "Microsoft (accordo enterprise, licenze multiple)", produttore: Microsoft, famiglia: multiprodotto,
+     re: '\bENTERPRISE\s+AGREEMENT\b|\bLICENZE\s+MICROSOFT\b|\bMICROSOFT\s+(EA|ENTERPRISE)\b|\bSOFTWARE\s+MICROSOFT\b|\bPRODOTTI\s+MICROSOFT\b'}
+  - {id: windows-server, nome: "Windows Server", produttore: Microsoft, famiglia: sistema-operativo-server, re: '\bWINDOWS\s+SERVER\b|\bWIN\s*SRV\b'}
+  - {id: windows, nome: "Windows (client)", produttore: Microsoft, famiglia: sistema-operativo-desktop,
+     re: '\bWINDOWS\s*(10|11|PRO|ENTERPRISE|UPGRADE)\b|\bLICENZ\w*\s+(DI\s+|D\s+)?WINDOWS\b', escludi: '\bPC\b|\bNOTEBOOK|\bPERSONAL\s+COMPUTER|\bDESKTOP\b|\bPORTATIL|\bWORKSTATION|\bTABLET'}
+  - {id: sql-server, nome: "Microsoft SQL Server", produttore: Microsoft, famiglia: database, re: '\bSQL\s*SERVER\b|\bMSSQL\b'}
+  - {id: microsoft-dynamics, nome: "Microsoft Dynamics", produttore: Microsoft, famiglia: erp-crm, re: '\bDYNAMICS\s*(365|NAV|AX|CRM|BUSINESS)\b|\bMICROSOFT\s+DYNAMICS\b'}
+  - {id: power-bi, nome: "Microsoft Power BI", produttore: Microsoft, famiglia: business-intelligence, re: '\bPOWER\s*BI\b'}
+  - {id: google-workspace, nome: "Google Workspace", produttore: Google, famiglia: suite-ufficio, re: '\bGOOGLE\s+(WORKSPACE|G\s*SUITE|APPS)\b|\bG\s*SUITE\b|\bWORKSPACE\s+FOR\s+EDUCATION\b'}
+  - {id: oracle-database, nome: "Oracle Database", produttore: Oracle, famiglia: database,
+     re: '\bORACLE\s+(DATABASE|DB|RDBMS|ENTERPRISE\s+EDITION|STANDARD\s+EDITION|EXADATA|RAC)\b|\bDATABASE\s+ORACLE\b|\bDB\s+ORACLE\b'}
+  - {id: oracle-altro, nome: "Oracle (licenze e supporto non specificati)", produttore: Oracle, famiglia: multiprodotto, re: '\bORACLE\b'}
+  - {id: oracle-java, nome: "Oracle Java SE", produttore: Oracle, famiglia: runtime, re: '\bJAVA\s+SE\b|\bORACLE\s+JAVA\b'}
+  - {id: vmware, nome: "VMware vSphere / VCF", produttore: Broadcom, famiglia: virtualizzazione, re: '\bVMWARE\b|\bVSPHERE\b|\bVCENTER\b|\bESXI\b|\bVSAN\b'}
+  - {id: citrix, nome: "Citrix", produttore: Cloud Software Group, famiglia: desktop-remoto, re: '\bCITRIX\b'}
+  - {id: sap, nome: "SAP (ERP, S/4HANA)", produttore: SAP, famiglia: erp-crm, re: '\bSAP\s+(S/?4|HANA|ERP|ARIBA|SUCCESS\s*FACTORS|BUSINESS|BW|BO|BTP|ECC|R/?3|CONCUR|FIORI|BASIS|NETWEAVER|ISU|IS-U|SOLUTION|CDC|RISE|LICEN\w*|ENTERPRISE)\b|\b(LICENZ\w*|SISTEM[AI]|PIATTAFORMA|AMBIENT[EI]|MODUL[OI]|SOLUZION[EI]|SOFTWARE|MANUTENZIONE|SUPPORTO|PRODOTTI|SERVIZI|GESTIONALE|ERP|APPLICAZIONI)\s+(\w+\s+)?SAP\b|\bSAP\s+(PER|DI)\b(?!\s+COMO)'}
+  - {id: salesforce, nome: "Salesforce", produttore: Salesforce, famiglia: erp-crm, re: '\bSALESFORCE\b'}
+  - {id: servicenow, nome: "ServiceNow", produttore: ServiceNow, famiglia: ticketing-itsm, re: '\bSERVICE\s*NOW\b'}
+  - {id: atlassian, nome: "Atlassian Jira / Confluence", produttore: Atlassian, famiglia: ticketing-itsm, re: '\bATLASSIAN\b|\bJIRA\b|\bCONFLUENCE\b'}
+  - {id: adobe-acrobat, nome: "Adobe Acrobat", produttore: Adobe, famiglia: pdf, re: '\bACROBAT\b|\bADOBE\s+(PRO|SIGN|DOCUMENT\s+CLOUD)\b'}
+  - {id: adobe-creative, nome: "Adobe Creative Cloud", produttore: Adobe, famiglia: grafica, re: '\bCREATIVE\s+CLOUD\b|\bPHOTOSHOP\b|\bILLUSTRATOR\b|\bINDESIGN\b|\bPREMIERE\b'}
+  - {id: autodesk, nome: "Autodesk AutoCAD / Revit", produttore: Autodesk, famiglia: cad-bim, re: '\bAUTODESK\b|\bAUTOCAD\b|\bREVIT\b|\bCIVIL\s*3D\b'}
+  - {id: esri, nome: "Esri ArcGIS", produttore: Esri, famiglia: gis, re: '\bARCGIS\b|\bESRI\b|\bARCVIEW\b|\bARCMAP\b'}
+  - {id: matlab, nome: "MathWorks MATLAB", produttore: MathWorks, famiglia: calcolo-scientifico, re: '\bMATLAB\b|\bMATHWORKS\b|\bSIMULINK\b'}
+  - {id: sas, nome: "SAS", produttore: SAS Institute, famiglia: statistica, re: '\bSAS\s+(INSTITUTE|VIYA|ENTERPRISE|BASE|9|SOFTWARE|ANALYTICS)\b|\bLICENZE\s+SAS\b|\bSOFTWARE\s+SAS\b'}
+  - {id: spss, nome: "IBM SPSS", produttore: IBM, famiglia: statistica, re: '\bSPSS\b'}
+  - {id: stata, nome: "Stata", produttore: StataCorp, famiglia: statistica, re: '\bSTATA\s*(1[0-9]|SE|MP|BE|IC|/SE|/MP|/BE)\b|\b(LICENZ\w*|SOFTWARE|RINNOVO|ABBONAMENTO|ACQUISTO)\s+(\w+\s+){0,3}STATA\b(?!\s+(FATT|ESEG|EFFETT|APPROV|REALIZZ|AGGIUD|RICHIEST|DISPOST|PREVIST|INDETT|ADOTT|AVVIAT|EMESS|PUBBLICAT))'}
+  - {id: ibm-altro, nome: "IBM (Db2, WebSphere, Maximo, licenze)", produttore: IBM, famiglia: multiprodotto, re: '\bIBM\b'}
+  - {id: qlik, nome: "Qlik", produttore: Qlik, famiglia: business-intelligence, re: '\bQLIK\w*\b'}
+  - {id: tableau, nome: "Tableau", produttore: Salesforce, famiglia: business-intelligence, re: '\bTABLEAU\b'}
+  - {id: microstrategy, nome: "MicroStrategy", produttore: MicroStrategy, famiglia: business-intelligence, re: '\bMICROSTRATEGY\b'}
+  - {id: veeam, nome: "Veeam Backup", produttore: Veeam, famiglia: backup, re: '\bVEEAM\b'}
+  - {id: commvault, nome: "Commvault", produttore: Commvault, famiglia: backup, re: '\bCOMMVAULT\b'}
+  - {id: splunk, nome: "Splunk", produttore: Cisco, famiglia: log-siem, re: '\bSPLUNK\b'}
+  - {id: webex, nome: "Cisco Webex", produttore: Cisco, famiglia: videoconferenza, re: '\bWEBEX\b'}
+  - {id: zoom, nome: "Zoom", produttore: Zoom, famiglia: videoconferenza, re: '\bZOOM\s+(MEETING|WORKPLACE|PRO|BUSINESS|LICEN)\w*'}
+  - {id: teamviewer, nome: "TeamViewer", produttore: TeamViewer, famiglia: assistenza-remota, re: '\bTEAM\s*VIEWER\b'}
+  - {id: kaspersky-trend-sophos, nome: "Antivirus e protezione endpoint (Trend Micro, Sophos, Kaspersky, ESET, Symantec, CrowdStrike)", produttore: vari, famiglia: antivirus,
+     re: '\bTREND\s*MICRO\b|\bSOPHOS\b|\bKASPERSKY\b|\bESET\b|\bSYMANTEC\b|\bCROWDSTRIKE\b|\bBITDEFENDER\b|\bMCAFEE\b|\bTRELLIX\b'}
+  - {id: microsoft-azure, nome: "Microsoft Azure (servizi cloud)", produttore: Microsoft, famiglia: cloud-iaas, re: '\bAZURE\b', escludi: 'MEDTRONIC|PACEMAKER|DEFIBRILL|CARDIAC'}
+  - {id: aws, nome: "Amazon Web Services", produttore: Amazon, famiglia: cloud-iaas, re: '\bAMAZON\s+WEB\s+SERVICES\b|\bAWS\b'}
+  - {id: zucchetti, nome: "Zucchetti (paghe, presenze, gestionali)", produttore: Zucchetti, famiglia: gestionale-pa, re: '\bZUCCHETTI\b'}
+  - {id: teamsystem, nome: "TeamSystem", produttore: TeamSystem, famiglia: gestionale-pa, re: '\bTEAM\s*SYSTEM\b'}
+  - {id: maggioli, nome: "Maggioli (Sicraweb, J-Serfin, gestionali PA)", produttore: Maggioli, famiglia: gestionale-pa, re: '\bMAGGIOLI\b|\bSICRAWEB\b|\bJ-?SERFIN\b'}
+  - {id: halley, nome: "Halley (gestionali PA)", produttore: Halley, famiglia: gestionale-pa, re: '\bHALLEY\b'}
+  - {id: dedagroup, nome: "Dedagroup Public Services (Civilia, JIride)", produttore: Dedagroup, famiglia: gestionale-pa, re: '\bCIVILIA\b|\bDEDAGROUP\b|\bJIRIDE\b|\bJ-IRIDE\b'}
+  - {id: apkappa, nome: "APKAPPA (Hypersic, gestionali PA)", produttore: APKAPPA, famiglia: gestionale-pa, re: '\bAPKAPPA\b|\bHYPERSIC\b'}
+  - {id: pa-digitale, nome: "PA Digitale / Urbi", produttore: Gruppo Buffetti, famiglia: gestionale-pa, re: '\bURBI\b|\bPA\s+DIGITALE\b'}
+  - {id: acca, nome: "ACCA (PriMus, Edificius)", produttore: ACCA software, famiglia: cad-bim, re: '\bACCA\s+SOFTWARE\b|\bPRIMUS\b|\bEDIFICIUS\b'}
+  - {id: docuware-opentext, nome: "Gestione documentale proprietaria (OpenText, Documentum, DocuWare, M-Files)", produttore: vari, famiglia: documentale,
+     re: '\bOPENTEXT\b|\bDOCUMENTUM\b|\bDOCUWARE\b|\bM-FILES\b'}
+  - {id: elastic-redhat-mongo, nome: "Abbonamenti open core (Red Hat, Elastic, MongoDB)", produttore: vari, famiglia: open-core, nota: "già open source o open core: fuori classifica",
+     re: '\bRED\s*HAT\b|\bELASTIC\s*SEARCH\b|\bMONGO\s*DB\b'}
+
+# Rettifiche a mano degli importi non plausibili rimasti dopo tetti-cig-v2.csv (euro: valore usato; motivo; [da verificare] sull'atto).
+rettifiche:
+  - {cig: B14DCBD2B6, euro: 0, motivo: "ENPAIA, 702 M€ di cloud IaaS/PaaS per sistemi SAP: non plausibile per l'ente [da verificare]"}
+  - {cig: B16C905102, euro: 0, motivo: "Coninet, adesione EA8 per 260,9 M€ su una convenzione da 430 M€: non plausibile [da verificare]"}
