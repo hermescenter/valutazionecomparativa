@@ -33,8 +33,8 @@ Tutti i file sono liberi (CC BY 4.0) e generati da sorgenti SVG in questa cartel
 | [copertina-linkedin.png](png/copertina-linkedin.png) | 1584×396 | copertina pagina LinkedIn |
 | [copertina-facebook.png](png/copertina-facebook.png) | 1640×624 | copertina Facebook |
 | [copertina-youtube.png](png/copertina-youtube.png) | 2560×1440 | copertina YouTube |
-| [anteprima-social.png](png/anteprima-social.png) | 1200×630 | anteprima dei link (Open Graph) |
-| [anteprima-github.png](png/anteprima-github.png) | 1280×640 | anteprima del repository GitHub (Settings → Social preview) |
+| [anteprima-social.png](png/anteprima-social.png) | 1200×630 | anteprima dei link (Open Graph), in stile rivista: titolo, art. 68 CAD e i 23 requisiti per fase, con gli essenziali cerchiati (#72) |
+| [anteprima-github.png](png/anteprima-github.png) | 1280×640 | anteprima del repository GitHub, stesso disegno (Settings → Social preview) |
 
 <img src="png/avatar-canale-640.png" width="120" alt="Avatar del canale" style="border-radius:50%"> <img src="png/avatar-bot-640.png" width="120" alt="Avatar del bot" style="border-radius:50%">
 

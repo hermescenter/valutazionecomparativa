@@ -104,6 +104,73 @@ def scrivi(nome, contenuto):
     (QUI / nome).write_text(contenuto, encoding="utf-8")
 
 
+
+# ── Anteprima social in stile rivista (#72) ─────────────────────────────────────────────────────────
+# Regola del 15/12/2026 per tutti i progetti: anteprima evocativa e autorevole, nella lingua del sito.
+# Stile ripreso da hermescenter/opensource1st scripts/og/og_langs.py: carta calda, caratteri con grazie, filetti.
+# A destra la «matrice» dei 23 requisiti per fase, con i requisiti essenziali cerchiati: viene da docs/_data/requisiti.json.
+CARTA, INCH, SPENTO, FILETTO = "#F6F2EA", "#22201C", "#5F5A52", "#B9B2A6"
+FASI_OG = (("Esigenze", ("B1", "B4", "B5"), "#B7792A"),
+           ("Riuso e open source", ("C2", "C3", "C4", "D1", "D3", "D4", "D6"), "#1F3A5F"),
+           ("Scelta della soluzione", ("A3", "E1", "E2", "E3", "F1", "F2", "F3", "F6", "G1"), "#5E7F5A"),
+           ("Documento", ("A1", "A5", "G3", "G5"), "#D9D3C7"))
+SERIF = '"C059","Bitstream Charter","Nimbus Roman","DejaVu Serif",serif'
+
+
+def anteprima_rivista(w, h):
+    import html as H
+    import json
+    req = {r["id"]: r for r in json.loads((DOCS / "_data/requisiti.json").read_text(encoding="utf-8"))["requisiti"]}
+    m = re.search(r"\*\*Versione ([\d.]+) del ([\d/]+)", (DOCS / "requisiti.md").read_text(encoding="utf-8"))
+    ver = f"requisiti {m.group(1)} del {m.group(2)}" if m else ""
+    righe = []
+    for nome, ids, col in FASI_OG:
+        testo = INCH if col == "#D9D3C7" else CARTA
+        celle = "".join(
+            f'<i style="background:{col};color:{testo}" class="{"ess" if req.get(i, {}).get("bloccante") else ""}">{i}</i>'
+            for i in ids)
+        righe.append(f'<div class="riga"><b>{H.escape(nome)}</b><div class="celle">{celle}</div></div>')
+    css = f"""*{{box-sizing:border-box;margin:0;padding:0}}html,body{{width:{w}px;height:{h}px;overflow:hidden}}
+body{{background:{CARTA};color:{INCH};font-family:{SERIF};position:relative}}
+.cornice{{position:absolute;inset:22px;border:1.5px solid {INCH}}}.cornice:after{{content:"";position:absolute;inset:5px;border:.8px solid {FILETTO}}}
+.l{{position:absolute;left:66px;top:58px;width:{w*0.50:.0f}px;bottom:84px;display:flex;flex-direction:column}}
+.testata{{font-size:21px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;display:flex;gap:14px;align-items:baseline;white-space:nowrap}}
+.testata span{{font-weight:400;letter-spacing:.06em;color:{SPENTO};font-size:17px;text-transform:none;font-style:italic}}
+.filetto{{border-top:2.2px solid {INCH};border-bottom:.8px solid {INCH};padding-top:3px;margin:16px 0 24px}}
+h1{{font-size:50px;font-weight:700;line-height:1.08;text-wrap:balance}}
+.k{{margin-top:20px;font-style:italic;font-size:23px;color:{SPENTO};line-height:1.3;text-wrap:balance}}
+.tre{{margin-top:auto;border-top:.8px solid {FILETTO};padding-top:12px;font-size:19px;line-height:1.45}}
+.tre em{{color:{SPENTO}}}
+.piede{{position:absolute;left:66px;right:66px;bottom:38px;font-size:16.5px;color:{SPENTO};display:flex;justify-content:space-between;letter-spacing:.03em}}
+.m{{position:absolute;right:62px;top:78px;width:{w*0.37:.0f}px}}
+.m .tit{{font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:{SPENTO};border-bottom:.8px solid {FILETTO};padding-bottom:8px;margin-bottom:14px}}
+.riga{{margin-bottom:14px}}.riga b{{display:block;font-size:17px;font-weight:400;font-style:italic;margin-bottom:6px}}
+.celle{{display:flex;flex-wrap:wrap;gap:9px}}
+.celle i{{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:39px;height:32px;font-size:15.5px}}
+.celle i.ess{{outline:2.4px solid {INCH};outline-offset:2px;font-weight:700}}
+.m .nota{{font-size:14.5px;color:{SPENTO};margin-top:4px;display:flex;align-items:center;gap:8px}}
+.m .nota i{{display:inline-block;width:16px;height:12px;outline:2.2px solid {INCH};outline-offset:1px}}"""
+    return (f'<!doctype html><html lang="it"><head><meta charset="utf-8"><style>{FONTFACE}{css}</style></head><body>'
+            f'<div class="cornice"></div><div class="l"><div class="testata">Valutazione Comparativa<span>{SITO}</span></div>'
+            f'<div class="filetto"></div><h1>La valutazione comparativa del software nella PA</h1>'
+            f'<p class="k">Art. 68 del Codice dell’amministrazione digitale:<br>prima il riuso e il software libero</p>'
+            f'<div class="tre">Per ogni documento tre risposte: <em>completezza</em>,<br><em>conformità formale</em> alle Linee guida AgID, <em>merito</em>.</div></div>'
+            f'<div class="m"><div class="tit">I 23 requisiti, per fase</div>{"".join(righe)}'
+            f'<div class="nota"><i></i>requisito essenziale</div></div>'
+            f'<div class="piede"><span>Base dati aperta · cruscotto · skill per LLM · Hermes Center</span><span>{H.escape(ver)}</span></div>'
+            '</body></html>')
+
+
+def rendi_anteprime():
+    """Scrive png/anteprima-social.png (1200x630) e png/anteprima-github.png (1280x640) nello stile rivista."""
+    with tempfile.TemporaryDirectory() as tmp:
+        for nome, w, h in (("anteprima-social", 1200, 630), ("anteprima-github", 1280, 640)):
+            pagina = Path(tmp) / f"{nome}.html"
+            pagina.write_text(anteprima_rivista(w, h), encoding="utf-8")
+            subprocess.run([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                            "--force-device-scale-factor=1", f"--window-size={w},{h}", f"--screenshot={PNG / (nome + '.png')}",
+                            pagina.as_uri()], check=True, capture_output=True)
+
 def main():
     scrivi("logo.svg", svg(64, 64, f'<rect width="64" height="64" rx="14" fill="{BLU}"/>\n' + simbolo("#fff", VERDE, BLU)))
     scrivi("logo-negativo.svg", svg(64, 64, f'<rect width="64" height="64" rx="14" fill="#fff"/>\n' + simbolo(BLU, VERDE, "#fff")))
@@ -163,6 +230,8 @@ def main():
             chrome(f"{f}.svg", f"{f}.png", 400, 400, True)
         for f, w, h in COPERTINE:
             chrome(f"{f}.svg", f"{f}.png", w, h)
+
+    rendi_anteprime()  # sostituisce le due anteprime piatte con quelle in stile rivista (#72)
 
     # file usati dal sito
     shutil.copy(QUI / "logo.svg", ASSETS / "logo.svg")
