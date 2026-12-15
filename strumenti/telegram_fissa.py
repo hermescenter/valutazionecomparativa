@@ -26,7 +26,8 @@ def api(token, metodo, **p):
 
 
 def trova_canale(token):
-    for u in api(token, "getUpdates", allowed_updates=["my_chat_member", "channel_post"])["result"]:
+    # senza allowed_updates: il filtro è persistente e restringerlo nasconderebbe al bot i messaggi del gruppo
+    for u in api(token, "getUpdates")["result"]:
         for k in ("my_chat_member", "channel_post"):
             c = u.get(k, {}).get("chat", {})
             if c.get("type") in ("channel", "group", "supergroup"):
