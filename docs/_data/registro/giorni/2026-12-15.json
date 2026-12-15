@@ -2,28 +2,58 @@
  "data": "2026-12-15",
  "settimana": "2026-W51",
  "fonte": {
-  "vc": "06dc8a2464cdc583"
+  "vc": "81386c3b3f4dd452"
  },
  "voci": [
   {
    "id": "2026-12-15-vc-1",
    "contesto": "vc",
-   "tipo": "pubblicazione",
+   "tipo": "metodo",
    "rilevante": true,
+   "titolo": {
+    "it": "Documenti di riferimento: programma, roadmap e primi obiettivi Microsoft 365 e Google Workspace",
+    "en": "Reference documents: programme, roadmap and first targets Microsoft 365 and Google Workspace"
+   },
+   "sintesi": {
+    "it": "Sono stati aggiunti ai documenti di riferimento il programma del progetto e una roadmap dedicata. In un primo momento era stata proposta una lista di 20 soluzioni proprietarie, basata su una classifica per spesa ricavata dai CIG ANAC dal 2024; la classifica è stata poi ritirata e come obiettivi iniziali sono stati scelti Microsoft 365 e Google Workspace.",
+    "en": "The project programme and a dedicated roadmap have been added to the reference documents. A list of 20 proprietary solutions was initially proposed, based on a spending ranking drawn from ANAC CIG tender codes since 2024; the ranking was then withdrawn and Microsoft 365 and Google Workspace were chosen as the initial targets."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@2c4bab94ff",
+    "hermescenter/valutazionecomparativa@da5bf6a233"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#73",
+    "hermescenter/valutazionecomparativa#74",
+    "hermescenter/valutazionecomparativa#77",
+    "hermescenter/valutazionecomparativa#78"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/riferimenti.html",
+    "https://valutazionecomparativa.it/roadmap.html"
+   ]
+  },
+  {
+   "id": "2026-12-15-vc-2",
+   "contesto": "vc",
+   "tipo": "pubblicazione",
+   "rilevante": false,
    "titolo": {
     "it": "Nuova anteprima social del sito, scelta insieme al gruppo Telegram",
     "en": "New social preview for the site, chosen together with the Telegram group"
    },
    "sintesi": {
-    "it": "Quando si condivide valutazionecomparativa.it sui social o su GitHub compare ora un'immagine in stile rivista. Riporta il titolo e il riferimento all'art. 68 del CAD, con un testo alternativo per l'accessibilità. La prima versione elencava i 23 requisiti per fase; dopo i commenti nel gruppo Telegram i codici sono diventati nomi brevi. Alla fine il gruppo ha scelto la versione con le cinque domande da porsi sul documento, con una modifica proposta da un partecipante.",
-    "en": "When valutazionecomparativa.it is shared on social media or GitHub, a magazine-style image now appears. It shows the title and the reference to Article 68 of the CAD, with alternative text for accessibility. The first version listed the 23 requirements by phase; after comments in the Telegram group, the codes became short names. In the end the group chose the version with the five questions to ask about the document, including a change proposed by a participant."
+    "it": "L'immagine che accompagna i link al sito sui social e su GitHub è stata ridisegnata in stile rivista, con un testo alternativo per l'accessibilità. Dopo i commenti nel gruppo Telegram, la prima versione con i 23 requisiti per fase è stata semplificata e la versione finale, scelta dal gruppo con una modifica proposta da un partecipante, presenta le cinque domande da porsi sul documento. Per raccogliere questi commenti il bot ora riceve di nuovo i messaggi del gruppo.",
+    "en": "The image shown alongside links to the site on social media and GitHub has been redesigned in a magazine style, with alternative text for accessibility. After comments in the Telegram group, the first version listing the 23 requirements by phase was simplified, and the final version, chosen by the group with a change suggested by a participant, presents the five questions to ask about the document. To collect these comments, the bot now receives the group's messages again."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@94392ade0d",
     "hermescenter/valutazionecomparativa@eba506450d",
-    "hermescenter/valutazionecomparativa@1400ea29d3"
+    "hermescenter/valutazionecomparativa@1400ea29d3",
+    "hermescenter/valutazionecomparativa@32ee2213e7"
    ],
-   "n_commit": 3,
+   "n_commit": 4,
    "issue": [
     "hermescenter/valutazionecomparativa#72"
    ],
@@ -32,24 +62,46 @@
    ]
   },
   {
-   "id": "2026-12-15-vc-2",
+   "id": "2026-12-15-vc-3",
    "contesto": "vc",
-   "tipo": "bugfix",
+   "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Il bot Telegram del progetto riceve di nuovo i messaggi del gruppo",
-    "en": "The project's Telegram bot receives group messages again"
+    "it": "Registro attività: generazione più leggera sul server",
+    "en": "Activity log: lighter generation on the server"
    },
    "sintesi": {
-    "it": "Abbiamo corretto un'impostazione che limitava gli aggiornamenti ricevuti dal bot Telegram. Ora il bot vede di nuovo i messaggi del gruppo della comunità.",
-    "en": "We fixed a setting that limited the updates received by the Telegram bot. The bot can now see messages in the community group again."
+    "it": "La generazione automatica del registro attività ora lavora in una cartella vuota dedicata invece che nella cartella temporanea del sistema, che faceva salire l'uso di memoria fino a 6,6 GB.",
+    "en": "Automatic generation of the activity log now runs in a dedicated empty folder instead of the system temporary folder, which pushed memory use up to 6.6 GB."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@32ee2213e7"
+    "hermescenter/valutazionecomparativa@ee0f7288f8"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/valutazionecomparativa#72"
+    "hermescenter/valutazionecomparativa#79"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-vc-4",
+   "contesto": "vc",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Categorie del corpus: annotata la dipendenza dal catalogo europeo del riuso",
+    "en": "Corpus categories: dependency on the European reuse catalogue noted"
+   },
+   "sintesi": {
+    "it": "È stato annotato che le categorie usate per classificare i documenti dipendono dalla tavola di corrispondenza dell'EU Reuse Software Catalogue, così che eventuali cambiamenti a quella fonte siano tenuti in conto.",
+    "en": "It has been noted that the categories used to classify documents depend on the correspondence table of the EU Reuse Software Catalogue, so that any changes to that source are taken into account."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@65a1ef02dd"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#53"
    ],
    "link": []
   }
