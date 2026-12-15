@@ -117,16 +117,15 @@ FASI_OG = (("Esigenze", ("B1", "B4", "B5"), "#B7792A"),
 SERIF = '"C059","Bitstream Charter","Nimbus Roman","DejaVu Serif",serif'
 
 
-# etichette brevi dei requisiti per l'anteprima: i codici da soli non si capivano (commento di Carlo Piana, #73)
-ETICHETTE_OG = {
-    "B1": "fabbisogno", "B4": "niente marchi", "B5": "costo del cambio",
-    "C2": "prima il riuso", "C3": "qualità dei candidati", "C4": "scarti motivati", "D1": "poi l'open source",
-    "D3": "catalogo europeo", "D4": "licenza", "D6": "anche come servizio",
-    "A3": "confronto vero", "E1": "proprietario solo se serve", "E2": "fare o comprare", "E3": "requisiti di ammissione",
-    "F1": "criteri di legge", "F2": "costo complessivo", "F3": "costo di uscita", "F6": "cloud qualificato",
-    "G1": "decisione coerente",
-    "A1": "chi decide e cosa", "A5": "pubblicazione", "G3": "codice della PA", "G5": "quando rifarla",
-}
+# le domande dell'anteprima: versione B scelta nel gruppo Telegram il 15/12/2026, con la modifica
+# di Giovanni Vallesi («motivazioni circostanziate»); i codici dei requisiti da soli non si capivano (#72)
+DOMANDE_OG = [
+    ("Esigenze", "#B7792A", "Descrive funzioni, senza marchi?"),                                   # B4
+    ("Riuso", "#1F3A5F", "Ha cercato prima soluzioni di altre PA?"),                                # C2
+    ("Open source", "#1F3A5F", "Le scarta solo con motivazioni circostanziate?"),                   # C4, D1
+    ("Proprietario", "#5E7F5A", "Solo se serve, con il costo di uscita?"),                          # E1, F3
+    ("Documento", "#B9B2A6", "Dice chi decide e dove è pubblicato?"),                               # A1, A5
+]
 
 
 def anteprima_rivista(w, h):
@@ -135,13 +134,8 @@ def anteprima_rivista(w, h):
     req = {r["id"]: r for r in json.loads((DOCS / "_data/requisiti.json").read_text(encoding="utf-8"))["requisiti"]}
     m = re.search(r"\*\*Versione ([\d.]+) del ([\d/]+)", (DOCS / "requisiti.md").read_text(encoding="utf-8"))
     ver = f"requisiti {m.group(1)} del {m.group(2)}" if m else ""
-    righe = []
-    for nome, ids, col in FASI_OG:
-        celle = "".join(
-            f'<i class="{"ess" if req.get(i, {}).get("bloccante") else ""}">{H.escape(ETICHETTE_OG[i])}</i>'
-            for i in ids)
-        righe.append(f'<div class="riga" style="border-left:7px solid {col}"><b>{H.escape(nome)}</b>'
-                     f'<div class="celle">{celle}</div></div>')
+    ess = sum(r["bloccante"] for r in req.values())
+    righe = [f'<li style="border-color:{col}"><b>{H.escape(f)}</b>{H.escape(d)}</li>' for f, col, d in DOMANDE_OG]
     css = f"""*{{box-sizing:border-box;margin:0;padding:0}}html,body{{width:{w}px;height:{h}px;overflow:hidden}}
 body{{background:{CARTA};color:{INCH};font-family:{SERIF};position:relative}}
 .cornice{{position:absolute;inset:22px;border:1.5px solid {INCH}}}.cornice:after{{content:"";position:absolute;inset:5px;border:.8px solid {FILETTO}}}
@@ -156,19 +150,16 @@ h1{{font-size:46px;font-weight:700;line-height:1.08;text-wrap:balance}}
 .piede{{position:absolute;left:66px;right:66px;bottom:38px;font-size:16.5px;color:{SPENTO};display:flex;justify-content:space-between;letter-spacing:.03em}}
 .m{{position:absolute;right:58px;top:60px;width:{w*0.43:.0f}px}}
 .m .tit{{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:{SPENTO};border-bottom:.8px solid {FILETTO};padding-bottom:7px;margin-bottom:11px}}
-.riga{{margin-bottom:10px;padding-left:11px}}.riga b{{display:block;font-size:16px;font-weight:700;margin-bottom:5px}}
-.celle{{display:flex;flex-wrap:wrap;gap:5px 6px}}
-.celle i{{font-style:normal;font-size:15.5px;line-height:1;padding:4px 7px;border:.8px solid {FILETTO};background:#FFFDF8}}
-.celle i.ess{{border:2px solid {INCH};font-weight:700}}
-.m .nota{{font-size:14px;color:{SPENTO};margin-top:2px;display:flex;align-items:center;gap:8px}}
-.m .nota i{{display:inline-block;width:18px;height:13px;border:2px solid {INCH}}}"""
+.q{{list-style:none}}.q li{{border-left:7px solid;padding:5px 0 5px 14px;margin-bottom:11px;font-size:23px;line-height:1.2}}
+.q li b{{display:block;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:{SPENTO};font-weight:400;margin-bottom:3px}}
+.m .nota{{font-size:15px;color:{SPENTO};font-style:italic;margin-top:6px}}"""
     return (f'<!doctype html><html lang="it"><head><meta charset="utf-8"><style>{FONTFACE}{css}</style></head><body>'
             f'<div class="cornice"></div><div class="l"><div class="testata">Valutazione Comparativa</div>'
             f'<div class="filetto"></div><h1>La valutazione comparativa del software nella PA</h1>'
             f'<p class="k">Art. 68 del Codice dell’amministrazione digitale:<br>prima il riuso e il software libero</p>'
             f'<div class="tre">Per ogni documento tre risposte: <em>completezza</em>,<br><em>conformità formale</em> alle Linee guida AgID, <em>merito</em>.</div></div>'
-            f'<div class="m"><div class="tit">Che cosa si controlla: 23 requisiti in 4 fasi</div>{"".join(righe)}'
-            f'<div class="nota"><i></i>in grassetto i requisiti essenziali</div></div>'
+            f'<div class="m"><div class="tit">Le domande sul documento</div><ol class="q">{"".join(righe)}</ol>'
+            f'<div class="nota">{len(req)} requisiti dalle Linee guida AgID, {ess} essenziali</div></div>'
             f'<div class="piede"><span>{SITO} · base dati aperta · skill per LLM · Hermes Center</span><span>{H.escape(ver)}</span></div>'
             '</body></html>')
 
