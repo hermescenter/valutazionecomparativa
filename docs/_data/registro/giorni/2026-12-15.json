@@ -2,27 +2,28 @@
  "data": "2026-12-15",
  "settimana": "2026-W51",
  "fonte": {
-  "vc": "f10cf9ba131774c2"
+  "vc": "06dc8a2464cdc583"
  },
  "voci": [
   {
    "id": "2026-12-15-vc-1",
    "contesto": "vc",
    "tipo": "pubblicazione",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "Nuova anteprima social del sito con l'art. 68 CAD e i 23 requisiti per fase",
-    "en": "New social preview for the site with Art. 68 CAD and the 23 requirements by phase"
+    "it": "Nuova anteprima social del sito, scelta insieme al gruppo Telegram",
+    "en": "New social preview for the site, chosen together with the Telegram group"
    },
    "sintesi": {
-    "it": "Quando il sito viene condiviso sui social o su GitHub, l'anteprima ora mostra, in stile rivista, il titolo, il riferimento all'art. 68 del CAD e i 23 requisiti raggruppati per fase; l'immagine ha anche un testo alternativo. Dopo un commento ricevuto nel gruppo Telegram, i codici dei requisiti sono stati sostituiti da nomi brevi, più comprensibili a chi non conosce il progetto.",
-    "en": "When the site is shared on social media or GitHub, the preview now shows, in a magazine style, the title, the reference to Art. 68 of the CAD and the 23 requirements grouped by phase; the image also has alternative text. Following a comment received in the Telegram group, the requirement codes were replaced with short names that are easier to understand for people unfamiliar with the project."
+    "it": "Quando si condivide valutazionecomparativa.it sui social o su GitHub compare ora un'immagine in stile rivista. Riporta il titolo e il riferimento all'art. 68 del CAD, con un testo alternativo per l'accessibilità. La prima versione elencava i 23 requisiti per fase; dopo i commenti nel gruppo Telegram i codici sono diventati nomi brevi. Alla fine il gruppo ha scelto la versione con le cinque domande da porsi sul documento, con una modifica proposta da un partecipante.",
+    "en": "When valutazionecomparativa.it is shared on social media or GitHub, a magazine-style image now appears. It shows the title and the reference to Article 68 of the CAD, with alternative text for accessibility. The first version listed the 23 requirements by phase; after comments in the Telegram group, the codes became short names. In the end the group chose the version with the five questions to ask about the document, including a change proposed by a participant."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@94392ade0d",
-    "hermescenter/valutazionecomparativa@eba506450d"
+    "hermescenter/valutazionecomparativa@eba506450d",
+    "hermescenter/valutazionecomparativa@1400ea29d3"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
     "hermescenter/valutazionecomparativa#72"
    ],
@@ -36,12 +37,12 @@
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Il bot Telegram torna a ricevere i messaggi del gruppo",
-    "en": "The Telegram bot receives group messages again"
+    "it": "Il bot Telegram del progetto riceve di nuovo i messaggi del gruppo",
+    "en": "The project's Telegram bot receives group messages again"
    },
    "sintesi": {
-    "it": "È stata corretta una configurazione che limitava gli aggiornamenti ricevuti dal bot del progetto, impedendogli di leggere i messaggi del gruppo Telegram della comunità.",
-    "en": "A configuration that restricted the updates received by the project's bot has been fixed; it had prevented the bot from reading messages in the community's Telegram group."
+    "it": "Abbiamo corretto un'impostazione che limitava gli aggiornamenti ricevuti dal bot Telegram. Ora il bot vede di nuovo i messaggi del gruppo della comunità.",
+    "en": "We fixed a setting that limited the updates received by the Telegram bot. The bot can now see messages in the community group again."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@32ee2213e7"
