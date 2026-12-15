@@ -1,16 +1,16 @@
 ---
 title: Documenti di riferimento
-description: "Programma e roadmap dei documenti di valutazione comparativa di riferimento per le 20 soluzioni software proprietarie con più spesa nella PA: analisi funzionale, alternative open source, TCO e costo di uscita, casi studio, con le fonti di ogni affermazione."
+description: "Programma e roadmap dei documenti di valutazione comparativa di riferimento per le soluzioni software proprietarie più usate nella PA, a partire da Microsoft 365 e Google Workspace: analisi funzionale, alternative open source, TCO e costo di uscita, casi studio, con le fonti di ogni affermazione."
 last_modified_at: 2026-12-15
 ---
 
 # Documenti di riferimento
 
-Stato al **15/12/2026**: programma avviato ([#73]({{ site.repo }}/issues/73)). Seguito di [#69]({{ site.repo }}/issues/69), dentro l'obiettivo 10 ([#60]({{ site.repo }}/issues/60)).
+Stato al **15/12/2026**: programma avviato, **obiettivi iniziali Microsoft 365 e Google Workspace** ([#73]({{ site.repo }}/issues/73)). Seguito di [#69]({{ site.repo }}/issues/69), dentro l'obiettivo 10 ([#60]({{ site.repo }}/issues/60)).
 
 ## Che cosa sono
 
-Un **documento di riferimento** è una valutazione comparativa già fatta, scritta secondo le [Linee guida AgID]({{ '/ricerca/linee-guida-e-modelli.html' | relative_url }}) e i nostri [requisiti]({{ '/requisiti.html' | relative_url }}), per una soluzione proprietaria molto acquistata dalle PA. Per ciascuna:
+Un **documento di riferimento** è una valutazione comparativa già fatta, scritta secondo le [Linee guida AgID]({{ '/ricerca/linee-guida-e-modelli.html' | relative_url }}) e i nostri [requisiti]({{ '/requisiti.html' | relative_url }}), per una soluzione proprietaria molto acquistata dalle PA. Si comincia da **Microsoft 365** e **Google Workspace**. Per ciascuna:
 
 1. un'**analisi funzionale di dettaglio** della soluzione, da fonti pubbliche citate;
 2. **più alternative open source** (e a riuso, se ci sono) che fanno le stesse cose;
@@ -32,46 +32,23 @@ Un ente non copia il documento: lo **adatta** al suo caso (esigenze, dimensioni,
 
 <div class="vc-fase" markdown="1">
 
-- {:.corso} **A. Le 20 soluzioni** proprietarie con più spesa, dai CIG ANAC dal 2024 ([#74]({{ site.repo }}/issues/74)).
+- {:.fatto} **A. Obiettivi iniziali:** Microsoft 365 e Google Workspace (decisione D-39). Una prima classifica per spesa dai CIG ANAC è stata ritirata perché classificava male i prodotti ([#74]({{ site.repo }}/issues/74)).
 - {:.da} **B. Metodo** di costruzione, versionato: schema del documento, regole delle fonti, analisi funzionale, alternative, TCO e costo di uscita, casi studio ([#75]({{ site.repo }}/issues/75)).
-- {:.da} **C. Pilota** completo su Microsoft 365 / Office, per collaudare il metodo ([#77]({{ site.repo }}/issues/77)).
+- {:.da} **C. I primi due documenti:** Microsoft 365 ([#77]({{ site.repo }}/issues/77)) e Google Workspace ([#78]({{ site.repo }}/issues/78)), per collaudare il metodo. Le alternative sono in gran parte le stesse.
 - {:.da} **D. Base di conoscenza** in `dati/riferimenti/` e **skill LLM** che vi si appoggia ([#76]({{ site.repo }}/issues/76)).
-- {:.da} **E. Le altre soluzioni** della classifica, un ticket ciascuna aperto quando si inizia.
+- {:.da} **E. Le altre soluzioni** più usate, scelte dopo i primi due documenti, un ticket ciascuna.
 - {:.da} **F. Revisione** di esperti per dominio e pubblicazione come dati aperti (CC BY-SA 4.0).
 
 </div>
 
-## Le 20 soluzioni (proposta 0.1)
+## Obiettivi iniziali
 
-Spesa per acquisti dal 2024 al {{ site.data.riferimenti.aggiornato }}, dai dati aperti ANAC dei CIG ([#74]({{ site.repo }}/issues/74)). In tutto **{{ site.data.riferimenti.totale_m }} milioni di euro**. «R» indica le soluzioni chieste da Fabio, nell'elenco a prescindere dalla spesa. Le alternative sono una **prima lista da verificare** nel lavoro su ciascun documento.
+| soluzione | che cosa comprende | alternative open source da valutare (prima lista) | ticket |
+|---|---|---|---|
+| **Microsoft 365** | Office (Word, Excel, PowerPoint), Exchange Online, Teams, SharePoint, OneDrive | LibreOffice, Collabora Online, OnlyOffice, Nextcloud Hub, openDesk, La Suite numérique | [#77]({{ site.repo }}/issues/77) |
+| **Google Workspace** | Gmail, Calendar, Drive, Docs, Sheets, Slides, Meet, Chat | Nextcloud Hub, Collabora Online, OnlyOffice, openDesk, La Suite numérique, Jitsi, Matrix | [#78]({{ site.repo }}/issues/78) |
 
-<div class="table-responsive" markdown="1">
-
-| n. | soluzione | acquisti (M€) | CIG | alternative open source da valutare |
-|---:|---|---:|---:|---|
-{% for s in site.data.riferimenti.soluzioni %}| {{ s.n }} | **{{ s.nome }}**{% if s.richiesta %} · R{% endif %}{% if s.nota != "" %}<br><small>{{ s.nota }}</small>{% endif %} | {{ s.euro_m }} | {{ s.cig }} | {{ s.alternative | join: ", " }} |
-{% endfor %}
-
-</div>
-
-{{ site.data.riferimenti.nota_ea }}
-
-**Fuori dall'elenco, per ora:**
-{% for f in site.data.riferimenti.fuori %}
-- {{ f.voci }} ({{ f.euro_m }} M€): {{ f.motivo }}.{% endfor %}
-
-### Come è fatta la classifica
-
-- **Fonte:** dati aperti ANAC dei CIG pubblicati dal 1/1/2024, dalla copia completa dell'[Osservatorio sulla spesa ICT](https://analisi-spesa-ict.mxmap.it/), usata senza modificarla.
-- **Prodotti:** un dizionario di 48 prodotti proprietari, con le espressioni cercate nell'oggetto della gara e del lotto (`strumenti/riferimenti/prodotti.yaml`).
-- **Acquisti e massimali:** si contano gli acquisti, compresi i contratti derivati da convenzioni e accordi quadro. I CIG di Consip, CRUI e degli altri aggregatori che istituiscono una convenzione o un accordo quadro sono **massimali**, cioè tetti e non spesa, e restano a parte. La formazione è a parte.
-- **Importi corretti** con la tavola dei tetti e degli errori d'importo dell'Osservatorio sulla spesa ICT. Due importi non plausibili sono corretti a mano, con il motivo scritto.
-- **Limiti:** è una ricerca di testo, non una certificazione.
-  - Un oggetto che comprende altro (per esempio un intero datacenter con licenze Esri) conta per intero.
-  - Un CIG che cita più prodotti conta per ciascuno.
-  - L'oggetto spesso non dice il prodotto («licenze Oracle», «accordo Microsoft»).
-  - I CIG oltre 50 M€ sono elencati per un controllo sugli atti.
-- **Dati:** `dati/riferimenti/classifica.csv` e `dati/riferimenti/soluzioni.yaml` (CC BY-SA 4.0); programmi `strumenti/riferimenti/classifica.py` e `soluzioni.py`.
+Le alternative si verificano nel lavoro su ciascun documento.
 
 ## Schema del documento (proposta 0.1)
 

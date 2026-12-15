@@ -110,11 +110,11 @@ Analisi economiche ed econometriche collegate al costo totale di possesso (TCO) 
 ## Fase 7 · Documenti di riferimento
 <span class="vc-quando">dal 15/12/2026</span> · obiettivo 11 ([#73](https://github.com/hermescenter/valutazionecomparativa/issues/73)) · [roadmap dedicata]({{ '/riferimenti.html' | relative_url }})
 
-Valutazioni comparative di riferimento per le 20 soluzioni proprietarie con più spesa nella PA. Richiesta di Fabio del 15/12/2026; seguito di #69.
+Valutazioni comparative di riferimento per le soluzioni proprietarie più usate nella PA, a partire da Microsoft 365 e Google Workspace (D-39). Richiesta di Fabio del 15/12/2026; seguito di #69.
 
-- {:.corso} Le 20 soluzioni con più spesa, dai CIG ANAC dal 2024 ([#74](https://github.com/hermescenter/valutazionecomparativa/issues/74)).
+- {:.fatto} Obiettivi iniziali: Microsoft 365 e Google Workspace; la prima classifica per spesa è ritirata ([#74](https://github.com/hermescenter/valutazionecomparativa/issues/74)).
 - {:.da} Metodo di costruzione: analisi funzionale, alternative, TCO, costo di uscita, casi studio ([#75](https://github.com/hermescenter/valutazionecomparativa/issues/75)).
-- {:.da} Pilota su Microsoft 365 / Office ([#77](https://github.com/hermescenter/valutazionecomparativa/issues/77)).
+- {:.da} Documenti su Microsoft 365 ([#77](https://github.com/hermescenter/valutazionecomparativa/issues/77)) e Google Workspace ([#78](https://github.com/hermescenter/valutazionecomparativa/issues/78)).
 - {:.da} Base di conoscenza e skill LLM che vi si appoggia ([#76](https://github.com/hermescenter/valutazionecomparativa/issues/76)).
 - {:.da} Le altre soluzioni, un ticket ciascuna; revisione di esperti e pubblicazione come dati aperti.
 </div>
