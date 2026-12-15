@@ -309,7 +309,10 @@ def chiama_modello(sistema, testo, schema, motore, max_tokens=16000):
         cmd = ["claude", "-p", "--output-format", "json", "--json-schema", json.dumps(schema),
                "--model", MODELLO, "--tools", ""]
         for tentativo in range(3):
-            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900, cwd="/tmp")
+            # cartella vuota e dedicata: in /tmp (quasi 2 milioni di voci) claude -p arrivava a 6,6 GB di RAM
+            cwd_llm = os.path.expanduser("~/.cache/valutazionecomparativa-claude-cwd")
+            os.makedirs(cwd_llm, exist_ok=True)
+            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900, cwd=cwd_llm)
             try:
                 d = json.loads(r.stdout)
                 if not d.get("is_error") and d.get("structured_output") is not None:
