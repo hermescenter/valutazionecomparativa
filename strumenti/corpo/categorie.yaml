@@ -8,6 +8,9 @@
 #   fornitore    espressione regolare sugli aggiudicatari in MAIUSCOLO
 #   servizio     valori della colonna «servizio» dell'imbuto dell'Osservatorio (marchio riconosciuto)
 #   classe       classi della regola della campagna (cloud, licenza, sviluppo, fornitura, supporto, manutenzione)
+# DIPENDENZA: EU Reuse Software Catalogue legge questi id nella sua tavola di corrispondenza
+# (mapping/taxonomy/crosswalk-valutazionecomparativa.json, hermescenter/eu-reuse-software-catalogue#20) e il suo
+# programma si ferma sugli id sconosciuti: se si cambia, aggiunge o toglie un id, aumentare `versione` e avvisare eu-reuse #20.
 formato: valutazionecomparativa.categorie-software/1
 versione: "0.1"
 data: 2026-12-14
