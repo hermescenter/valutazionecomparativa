@@ -1,28 +1,19 @@
-# Generato da uno script di lavoro il 16/12/2026; citazioni verificate sulle copie locali.
 titolo: 'Catalogo dei requisiti: che cosa fa Microsoft 365 per una pubblica amministrazione, descritto come funzioni neutre'
 versione: '2026-12-16'
 stato: 'bozza di lavoro per #77 (valutazione comparativa ex art. 68 CAD); da rivedere prima dell''uso nel documento'
-scopo: 'Elenco di bisogni descritti senza marchi, come chiedono l''art. 68 del CAD e le Linee guida AgID su acquisizione e riuso del software. Per ogni requisito:
-  come lo fa Microsoft 365 e in quali piani (fonte del fornitore, autorevolezza C), da dove viene il requisito (gare Consip, studi pubblici, autorevolezza A o B)
-  e come misurarlo.'
+scopo: 'Elenco di bisogni descritti senza marchi, come chiedono l''art. 68 del CAD e le Linee guida AgID su acquisizione e riuso del software. Per ogni requisito: come lo fa Microsoft 365 e in quali piani (fonte del fornitore, autorevolezza C), da dove viene il requisito (gare Consip, studi pubblici, autorevolezza A o B) e come misurarlo.'
 metodo:
 - 'Aree: le 8 aree funzionali di DVS/Eraneos 2026 (Tabelle 2, pp. 22–23).'
-- 'Funzioni: documenti di servizio ufficiali Microsoft su learn.microsoft.com e tabelle di confronto dei piani (Enterprise, 25/11/2026; PMI, 29/05/2025), letti il
-  16/12/2026. Copie locali in lavoro/riferimenti/kb/pdf/m365/.'
-- 'Ogni citazione Microsoft è stata verificata in automatico: il testo citato è presente alla lettera nella copia locale della pagina (le righe di tabella sono riportate
-  con le celle separate da «|»). Le righe delle tabelle PDF di confronto dei piani sono state verificate anche a vista sulle pagine.'
-- Requisiti incrociati con i requisiti minimi e le caratteristiche ulteriori di Consip PRINCO 2 (ID 2693) e con le funzionalità di PRINCO 3 (ID 2928), con le tabelle
-  dell'allegato 1 dello studio Zurigo/BFH 2026 e con i 12 scenari della PoC BOSS.
-- 'Priorità per la PA italiana: essenziale = usato ogni giorno dalla maggior parte degli enti o obbligo normativo; importante = usato da molti enti o da uffici chiave;
-  accessoria = uso limitato o solo enti grandi. È una stima di lavoro [da verificare] con dati d''uso reali (es. report di utilizzo degli enti, rilevazioni AgID).'
+- 'Funzioni: documenti di servizio ufficiali Microsoft su learn.microsoft.com e tabelle di confronto dei piani (Enterprise, 25/11/2026; PMI, 29/05/2025), letti il 16/12/2026. Copie locali in lavoro/riferimenti/kb/pdf/m365/.'
+- 'Ogni citazione Microsoft è stata verificata in automatico: il testo citato è presente alla lettera nella copia locale della pagina (le righe di tabella sono riportate con le celle separate da «|»). Le righe delle tabelle PDF di confronto dei piani sono state verificate anche a vista sulle pagine.'
+- Requisiti incrociati con i requisiti minimi e le caratteristiche ulteriori di Consip PRINCO 2 (ID 2693) e con le funzionalità di PRINCO 3 (ID 2928), con le tabelle dell'allegato 1 dello studio Zurigo/BFH 2026 e con i 12 scenari della PoC BOSS.
+- 'Priorità per la PA italiana: essenziale = usato ogni giorno dalla maggior parte degli enti o obbligo normativo; importante = usato da molti enti o da uffici chiave; accessoria = uso limitato o solo enti grandi. È una stima di lavoro [da verificare] con dati d''uso reali (es. report di utilizzo degli enti, rilevazioni AgID).'
 piani_legenda:
   Business Basic/Standard/Premium: piani per organizzazioni fino a 300 utenti (tabella PMI, p. 1)
   Office 365 E1/E3/E5: suite di produttività senza Windows né gestione dei dispositivi
-  Microsoft 365 E3/E5/E7: Office 365 + Windows Enterprise + Enterprise Mobility + Security; nello Spazio economico europeo sono venduti anche senza Teams, che si
-    aggiunge con la licenza Teams Enterprise/EEA (tabella Enterprise, nota 1)
+  Microsoft 365 E3/E5/E7: Office 365 + Windows Enterprise + Enterprise Mobility + Security; nello Spazio economico europeo sono venduti anche senza Teams, che si aggiunge con la licenza Teams Enterprise/EEA (tabella Enterprise, nota 1)
   F1/F3: 'piani per il personale «in prima linea»: F1 senza casella di posta né app; F3 con casella da 2 GB e app web/mobili'
-autorevolezza_legenda: A atto ufficiale o documento di gara; B studio pubblico o universitario con metodo; C documentazione ufficiale del produttore sul proprio prodotto;
-  D stampa e marketing (non usata).
+autorevolezza_legenda: A atto ufficiale o documento di gara; B studio pubblico o universitario con metodo; C documentazione ufficiale del produttore sul proprio prodotto; D stampa e marketing (non usata).
 conteggi:
   totale: 177
   per_area:
@@ -304,15 +295,13 @@ cautele:
 - 'Le pagine Microsoft cambiano spesso («this table may change without notice»): ogni citazione vale alla data di aggiornamento indicata e all''accesso del 16/12/2026.'
 - 'Due fonti Microsoft non concordano su Bookings in E1/E3/E5 (documento della piattaforma: incluso; tabella Enterprise: aggiungibile). Va chiarito [da verificare].'
 - 'Il documento di servizio di Exchange cita ancora la presenza di Skype for Business: la formulazione è datata.'
-- 'La PEC, la firma digitale qualificata, il protocollo informatico e la conservazione a norma non fanno parte di Microsoft 365: sono servizi separati e restano fuori
-  dal catalogo.'
+- 'La PEC, la firma digitale qualificata, il protocollo informatico e la conservazione a norma non fanno parte di Microsoft 365: sono servizi separati e restano fuori dal catalogo.'
 - 'Il listino Consip PRINCO 3 (Appendice 1) è scritto «di concerto con» i produttori (CT § 5.2): è un atto di gara (A) ma descrive l''offerta del produttore.'
 requisiti:
 - id: POSTA-01
   area: comunicazione e collaborazione
   requisito: Casella di posta elettronica personale per ogni dipendente, con l'indirizzo del dominio istituzionale dell'ente.
-  dettaglio: Posta, calendario e contatti ospitati nel cloud del fornitore; si usano i domini dell'ente (fino a 900 domini personalizzati). Microsoft 365 F1 non comprende
-    la casella.
+  dettaglio: Posta, calendario e contatti ospitati nel cloud del fornitore; si usano i domini dell'ente (fino a 900 domini personalizzati). Microsoft 365 F1 non comprende la casella.
   piani: Business Basic, Standard, Premium; Office 365 E1, E3, E5; Microsoft 365 E3, E5, E7; F3 (F3 con casella da 2 GB; F1 senza casella)
   fonte_m365:
   - url: https://learn.microsoft.com/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-service-description
@@ -355,8 +344,16 @@ requisiti:
     url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
     autorevolezza: A
     rif: scenario 4 «E-Mail mit Anhängen», p. 4 (elenco dei 12 scenari)
-  misurabile: Creare una casella su un dominio dell'ente verificato via DNS; inviare e ricevere da e verso un dominio esterno; controllare SPF, DKIM e DMARC con un
-    verificatore pubblico.
+  misurabile: Creare una casella su un dominio dell'ente verificato via DNS; inviare e ricevere da e verso un dominio esterno; controllare SPF, DKIM e DMARC con un verificatore pubblico.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (dominio dell'ente) e funzionalità base obbligatoria «Mail» di PRINCO 3.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 6
+    testo: mantenere gli attuali nomi di dominio delle Amministrazioni
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-02
   area: comunicazione e collaborazione
   requisito: Capienza della casella adeguata a conservare la corrispondenza di lavoro di più anni.
@@ -385,11 +382,19 @@ requisiti:
     rif: § 5.2 «Tipologia e descrizione delle funzionalità», tabella funzionalità base e avanzate, pp. 9–10
     testo: 'Bronze: casella di capacità fino a 5 GB'
   misurabile: Leggere la quota assegnata dalla console; riempire una casella di prova oltre il 90% e verificare avvisi e blocco.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (capienza minima); PRINCO 3 fissa le capienze base Bronze 5 GB e Silver 100 GB.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 1
+    testo: dimensione della casella almeno pari a 1 GB
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-03
   area: comunicazione e collaborazione
   requisito: Archivio della posta in linea, separato dalla casella principale, consultabile dall'utente.
-  dettaglio: Archivio da 50 GB in Business Basic/Standard e Office 365 E1; archivio a espansione automatica fino a 1,5 TB in Business Premium, E3, E5; non disponibile
-    in F3 senza componente aggiuntivo.
+  dettaglio: Archivio da 50 GB in Business Basic/Standard e Office 365 E1; archivio a espansione automatica fino a 1,5 TB in Business Premium, E3, E5; non disponibile in F3 senza componente aggiuntivo.
   piani: Business Basic, Standard, Premium; Office 365 E1, E3, E5; Microsoft 365 E3, E5, E7; F3
   fonte_m365:
   - url: https://learn.microsoft.com/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits
@@ -413,6 +418,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Mail Silver, p. 1
     testo: Archivio fino a 1,5 TB
   misurabile: Spostare 10 GB di posta nell'archivio con una regola di conservazione; cercarli dal client web e dal client desktop.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: L'archivio in linea separato non è un requisito minimo PRINCO 2 né una funzionalità base PRINCO 3; compare solo nei listini dei singoli marchi (funzionalità del prodotto).
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-04
   area: comunicazione e collaborazione
   requisito: Invio e ricezione di messaggi con allegati di grandi dimensioni.
@@ -440,6 +454,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 4 «E-Mail mit Anhängen», p. 4 (elenco dei 12 scenari)
   misurabile: Inviare a un indirizzo esterno un messaggio da 9,9 MB e uno da 30 MB; misurare esito e tempo di recapito.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (messaggi di almeno 10 MB); è anche lo scenario 4 della PoC BOSS.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 2
+    testo: dimensione massima del singolo messaggio inviato/ricevuto pari ad almeno 10 MB
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-05
   area: comunicazione e collaborazione
   requisito: Accesso alla posta con protocolli standard (IMAP, POP, SMTP autenticato) da qualunque client conforme.
@@ -467,8 +490,16 @@ requisiti:
     autorevolezza: A
     rif: § 2.3.1, p. 11
     testo: Thunderbird
-  misurabile: Configurare Thunderbird e Apple Mail con IMAP/SMTP su TLS; scaricare 1.000 messaggi e inviarne 10; verificare che l'autenticazione moderna (OAuth2)
-    funzioni.
+  misurabile: Configurare Thunderbird e Apple Mail con IMAP/SMTP su TLS; scaricare 1.000 messaggi e inviarne 10; verificare che l'autenticazione moderna (OAuth2) funzioni.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: protocolli standard e client conformi.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 7
+    testo: capacità di colloquiare tramite protocolli standard (per esempio POP3, IMAP e SMTP)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-06
   area: comunicazione e collaborazione
   requisito: Accesso alla posta da browser (webmail) e da app mobili, senza installare software sul PC.
@@ -496,6 +527,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.3, Tabelle 23 «Anforderungen Mobile Nutzung», p. 47 del PDF
   misurabile: Usare la webmail da Firefox, Chrome, Safari ed Edge; eseguire le 8 operazioni minime della webmail elencate da PRINCO 2 (§ 2.3.1, lettere a–h).
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: accesso via web e sincronizzazione con i dispositivi mobili (l''app nativa è invece caratteristica ulteriore § 2.4.1).'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 11
+    testo: si richiede la fruizione attraverso un’interfaccia web sicura (conforme allo standard HTTPS
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-07
   area: comunicazione e collaborazione
   requisito: Client di posta desktop completo, integrato con calendario e contatti.
@@ -523,6 +563,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.3, Tabelle 20 «Anforderungen Standardfunktionen», p. 46 del PDF
   misurabile: Installare il client su una postazione standard; misurare il tempo di apertura di una casella da 20 GB e la ricerca su 5 anni di posta.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: accesso garantito dai client desktop di posta (Outlook, Thunderbird, Apple Mail…).'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 11
+    testo: L’accesso dovrà essere garantito almeno sulle seguenti applicazioni client di posta elettronica, sia desktop che mobile
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-08
   area: comunicazione e collaborazione
   requisito: Liste di distribuzione gestite centralmente, anche molto grandi, con restrizioni su chi può scrivere.
@@ -546,6 +595,15 @@ requisiti:
     rif: § 2.3.1, p. 10
     testo: gestione centralizzata di liste di distribuzione
   misurabile: Creare una lista di 2.000 indirizzi riservata ai mittenti interni; verificare che un mittente esterno venga respinto.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 8
+    testo: gestione centralizzata di liste di distribuzione
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-09
   area: comunicazione e collaborazione
   requisito: Liste di distribuzione dinamiche calcolate dagli attributi anagrafici (ufficio, sede, dipartimento).
@@ -569,6 +627,15 @@ requisiti:
     rif: § 2.3.1, p. 10
     testo: generazione di liste dinamiche
   misurabile: Creare la lista «tutti i dipendenti della sede X»; spostare un utente di sede e verificare l'aggiornamento entro 24 ore.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (la stima di lavoro lo dava «importante»).
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 9
+    testo: generazione di liste dinamiche, in funzione di criteri stabiliti dall’Amministrazione
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-10
   area: comunicazione e collaborazione
   requisito: Rubrica globale dell'ente alimentata in automatico dall'anagrafica del personale.
@@ -596,6 +663,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.9, Tabelle 51 «Anforderungen User*innen/Gruppen-Synchronisation», p. 68 del PDF
   misurabile: Aggiungere un dipendente nella fonte anagrafica; misurare dopo quanto compare nella rubrica del client web e dell'app mobile.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 10
+    testo: creazione e aggiornamento della rubrica globale del dominio di posta elettronica con l’anagrafica degli utenti
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-11
   area: comunicazione e collaborazione
   requisito: Caselle condivise di ufficio o funzionali, usate da più persone senza licenza aggiuntiva.
@@ -619,6 +695,15 @@ requisiti:
     rif: § 2.4.1, p. 13
     testo: creazione caselle condivise di posta
   misurabile: Creare la casella «protocollo@…» condivisa fra 5 utenti; inviare «per conto di» e «come»; verificare il registro di chi ha letto o spostato.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 le caselle condivise sono una caratteristica ulteriore (facoltativa), non un requisito minimo.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: creazione caselle condivise di posta [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-12
   area: comunicazione e collaborazione
   requisito: Delega dell'accesso a posta e calendario a un collaboratore.
@@ -645,6 +730,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.4, Tabelle 30 «Anforderungen Freigaben und Delegation», p. 52 del PDF
   misurabile: Delegare la gestione del calendario di un dirigente a una segreteria; la segreteria accetta un invito per conto del dirigente.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: condivisione di agenda e cartelle personali con altri utenti, che è la base della delega.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 11, punto vi
+    testo: condivisione della rubrica, dell’agenda e di cartelle personali con gli utenti del dominio di posta
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-13
   area: comunicazione e collaborazione
   requisito: Regole personali sulla posta in arrivo e risposta automatica di assenza.
@@ -672,6 +766,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.3, Tabelle 20 «Anforderungen Standardfunktionen», p. 46 del PDF
   misurabile: Creare 3 regole (sposta, inoltra interno, etichetta) e un messaggio di assenza; verificarle da client web e desktop.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 filtri, etichette e risposta automatica sono caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: impostazioni di filtri ed etichette (tag) personalizzabili ai messaggi e impostazione di messaggi di risposta automatica [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-14
   area: comunicazione e collaborazione
   requisito: Regole di instradamento lato server (inoltro condizionato, testo legale in calce, blocco di destinatari).
@@ -695,6 +798,15 @@ requisiti:
     rif: § 2.4.1, p. 13
     testo: gestione di regole di instradamento dei messaggi
   misurabile: Creare una regola che aggiunge un testo in calce ai messaggi verso l'esterno e una che blocca l'invio a un dominio; verificare con 2 invii.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 le regole di instradamento sono caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: gestione di regole di instradamento dei messaggi [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-15
   area: comunicazione e collaborazione
   requisito: Filtro antispam e antimalware su posta in entrata, in uscita e interna, con quarantena consultabile dall'utente.
@@ -727,6 +839,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.10, Tabelle 52 «Anforderungen Monitoring und Threat Detection», p. 68 del PDF
   misurabile: Inviare il file di prova EICAR e 20 messaggi di spam campione; misurare quanti vengono bloccati o messi in quarantena e se l'utente li vede.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: antivirus, antispam con quarantena consultabile, antiphishing.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, pp. 11–12, punti i–v
+    testo: gestione della quarantena centralizzata e consultabile dall’utente finale tramite autenticazione
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-16
   area: comunicazione e collaborazione
   requisito: Ricevuta di consegna e di lettura e tracciamento dei messaggi da parte dell'amministratore.
@@ -751,6 +872,15 @@ requisiti:
     testo: DSN (Delivery Status Notification)
   misurabile: Inviare un messaggio con richiesta di ricevuta; ritrovarlo nel tracciamento con data e ora entro 5 minuti.
   nota: 'La posta elettronica certificata (PEC) non fa parte di Microsoft 365: resta un servizio di un gestore iscritto all''elenco AgID.'
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: notifiche DSN/MDN e registrazione delle transazioni.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 12
+    testo: Dovranno essere garantite le funzionalità di notariato quali DSN (Delivery Status Notification) e MDN
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-17
   area: comunicazione e collaborazione
   requisito: Firma e cifratura dei messaggi con certificati personali (S/MIME).
@@ -774,6 +904,15 @@ requisiti:
     rif: § 2.3.1, p. 10
     testo: RFC 1847
   misurabile: Firmare e cifrare un messaggio verso un client terzo (Thunderbird) e verificarne la validità.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'PRINCO 2 chiede come minimo il supporto degli standard S/MIME (RFC 1847 e PKCS #7). Caso limite: è il supporto del formato, non una PKI fornita.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, pp. 9–10, elenco RFC
+    testo: 'RFC 1847: Security Multiparts for MIME: Multipart/Signed and Multipart/Encrypted'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-18
   area: comunicazione e collaborazione
   requisito: Invio di messaggi cifrati e protetti anche a destinatari esterni, con limiti di inoltro.
@@ -797,6 +936,15 @@ requisiti:
     rif: § 2.4.1, p. 14
     testo: Public, Reserved, Confidential
   misurabile: Inviare un messaggio cifrato a un indirizzo di un altro fornitore; il destinatario lo apre con codice monouso; l'inoltro risulta bloccato.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 l'invio protetto con etichette di riservatezza è caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: invio e protezione di messaggi email ed allegati particolarmente confidenziali
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-19
   area: comunicazione e collaborazione
   requisito: Inoltro della posta generata dagli applicativi dell'ente (relay SMTP) e interfacce di programmazione per invii automatici.
@@ -831,6 +979,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.3, Tabelle 24 «Anforderungen E-Mails (API-/SMTP-Schnittstellen)», p. 48 del PDF
   misurabile: Configurare un applicativo che invia 1.000 messaggi/ora via relay autenticato; misurare consegne, rifiuti e limiti di frequenza.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (mail relay applicativi).
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 7
+    testo: servizi di “Mail Relay applicativi” per invii massivi di e-mail generate da applicazioni
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-20
   area: comunicazione e collaborazione
   requisito: Migrazione della posta esistente (da IMAP o da un altro server) senza perdita di messaggi.
@@ -841,8 +998,7 @@ requisiti:
     titolo: Exchange Online service description
     aggiornato: '2026-11-09'
     autorevolezza: C
-    citazione: Hybrid deployment supported (CALs or upgrade to an Enterprise SKU provide access rights for business and F3 plans), IMAP, cutover, and staged migration
-      supported
+    citazione: Hybrid deployment supported (CALs or upgrade to an Enterprise SKU provide access rights for business and F3 plans), IMAP, cutover, and staged migration supported
     rif: tabella «Features available to all plans», riga Planning and deployment
     accesso: '2026-12-16'
   priorita_pa:
@@ -855,6 +1011,15 @@ requisiti:
     rif: § 2.5, p. 16
     testo: servizi di migrazione dei dati
   misurabile: Migrare 5 caselle da un server IMAP con 50.000 messaggi; confrontare numero di messaggi, cartelle e allegati prima e dopo.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: Obbligo di portabilità in ingresso e in uscita per i servizi cloud qualificati (ACN). In PRINCO il servizio di migrazione è solo complementare (§ 2.5), ma la capacità tecnica di importare è un requisito ACN.
+  classe_fonte:
+    documento: ACN, Regolamento cloud per la PA (decreto direttoriale n. 21007/24 del 27/6/2024), Allegato 3
+    rif: requisito IP.PO-01 (portabilità), sez. 2, valido per i dati ordinari (art. 8, c. 2)
+    testo: funzionalità e/o API per consentire l'esportazione ed importazione massiva dei dati, garantendo l'utilizzo di formati aperti non proprietari
+    url: https://www.acn.gov.it/portale/documents/d/guest/regolamentocloud
+    autorevolezza: A
 - id: POSTA-21
   area: comunicazione e collaborazione
   requisito: Cartelle condivise di posta comuni a un ufficio.
@@ -878,6 +1043,15 @@ requisiti:
     rif: § 2.4.1, p. 13
     testo: creazione e condivisione di cartelle condivise
   misurabile: Creare una cartella condivisa con permessi di sola lettura per 10 utenti e verificarla da client web e desktop.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 le cartelle condivise sono caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: creazione e condivisione di cartelle condivise [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-22
   area: comunicazione e collaborazione
   requisito: Sincronizzazione di posta, calendario e contatti con smartphone e tablet, con criteri di sicurezza sul dispositivo.
@@ -905,6 +1079,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.3, Tabelle 23 «Anforderungen Mobile Nutzung», p. 47 del PDF
   misurabile: Collegare un telefono Android e un iPhone con l'app nativa e con un'app terza; imporre PIN e cancellazione remota.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (sincronizzazione con i dispositivi mobili). I criteri di sicurezza sul dispositivo sono invece gestione dei dispositivi (fuori perimetro).
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 11, punto vii
+    testo: sincronizzazione della posta, agenda e contatti verso i più comuni dispositivi mobili (PDA, smartphone e tablet)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: POSTA-23
   area: comunicazione e collaborazione
   requisito: Recupero di messaggi e caselle cancellati per errore.
@@ -927,6 +1110,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.8, Tabelle 43 «Anforderungen Backup und Compliance», p. 64 del PDF
   misurabile: Cancellare definitivamente una cartella e ripristinarla dopo 7 giorni; misurare il tempo e la completezza.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: 'Capacità di ripristino dei dati: misura di sicurezza dell''art. 32 GDPR.'
+  classe_fonte:
+    documento: Regolamento (UE) 2016/679 (GDPR)
+    rif: art. 32, par. 1, lett. c)
+    testo: la capacità di ripristinare tempestivamente la disponibilità e l'accesso dei dati personali in caso di incidente fisico o tecnico
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    autorevolezza: A
 - id: POSTA-24
   area: comunicazione e collaborazione
   requisito: Avvisi all'utente quando la casella si avvicina al limite di spazio.
@@ -950,6 +1142,15 @@ requisiti:
     rif: § 2.4.1, p. 13
     testo: definizione di soglie intermedie
   misurabile: Impostare una soglia di avviso al 90% su una casella di prova e verificarne l'invio.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 gli avvisi di soglia sono caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: definizione di soglie intermedie di occupazione della dimensione della casella
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CAL-01
   area: comunicazione e collaborazione
   requisito: Calendario personale con inviti a riunioni, risposte e promemoria.
@@ -985,6 +1186,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 5 «Sitzung vorbereiten», p. 4 (elenco dei 12 scenari)
   misurabile: Inviare un invito a 10 persone, di cui 2 esterne con altro fornitore; verificare risposte, aggiornamenti e annullamento.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2; scenario 5 della PoC BOSS.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto iii
+    testo: gestione di agende e appuntamenti
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CAL-02
   area: comunicazione e collaborazione
   requisito: Condivisione del calendario e consultazione della disponibilità dei colleghi per fissare riunioni.
@@ -1012,6 +1222,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.4, Tabelle 30 «Anforderungen Freigaben und Delegation», p. 52 del PDF
   misurabile: Pianificare una riunione di 8 persone scegliendo lo spazio libero proposto; condividere un calendario in sola lettura.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto v
+    testo: schedulazione appuntamenti con utenti inclusi nella rubrica del dominio di posta
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CAL-03
   area: comunicazione e collaborazione
   requisito: Prenotazione di sale riunioni e risorse (auto, proiettori) dal calendario.
@@ -1035,6 +1254,15 @@ requisiti:
     rif: § 2.4.1, p. 13
     testo: integrazione per sale riunioni
   misurabile: Creare 3 sale con regole di approvazione; prenotarne una in conflitto e verificare il rifiuto automatico.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 la prenotazione delle sale è caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: integrazione per sale riunioni, ovvero la possibilità di visualizzare la disponibilità di sale riunioni
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CAL-04
   area: comunicazione e collaborazione
   requisito: Calendari di gruppo o di ufficio, condivisi tra i membri.
@@ -1061,6 +1289,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.4, Tabelle 26 «Anforderungen Termine (Einzeltermine)», p. 50 del PDF
   misurabile: Creare un calendario di ufficio; 3 utenti aggiungono eventi; verificare la vista combinata dal client mobile.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: PRINCO 2 chiede almeno 2 calendari per utente e la condivisione dell'agenda personale, non calendari di gruppo condivisi.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 3
+    testo: numerosità Calendari almeno pari a 2
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CAL-05
   area: comunicazione e collaborazione
   requisito: Pubblicazione di un calendario verso l'esterno e scambio di disponibilità con altre organizzazioni.
@@ -1083,11 +1320,19 @@ requisiti:
     autorevolezza: B
     rif: § 8.4, Tabelle 29 «Anforderungen Integration», p. 52 del PDF
   misurabile: Pubblicare un calendario in formato iCalendar e aprirlo da un client di un altro fornitore.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: Non presente in PRINCO 2 né in PRINCO 3 come requisito minimo o funzionalità base.
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CAL-06
   area: comunicazione e collaborazione
   requisito: Pagina web di prenotazione di appuntamenti per cittadini e utenti esterni, con avvisi via email.
-  dettaglio: 'Pagina di prenotazione, appuntamenti di gruppo, avvisi email, API. Il documento di servizio la dà inclusa in Business ed E3/E5; la tabella di confronto
-    Enterprise la indica come «+» (aggiungibile) per E1/E3/E5: [da verificare].'
+  dettaglio: 'Pagina di prenotazione, appuntamenti di gruppo, avvisi email, API. Il documento di servizio la dà inclusa in Business ed E3/E5; la tabella di confronto Enterprise la indica come «+» (aggiungibile) per E1/E3/E5: [da verificare].'
   piani: 'Business Basic, Standard, Premium; F1/F3; per E1/E3/E5 [da verificare] (tabella di confronto: «+»)'
   fonte_m365:
   - url: https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-bookings-service-description
@@ -1109,6 +1354,15 @@ requisiti:
     motivo: sportelli al pubblico su appuntamento
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Pubblicare una pagina per 2 servizi e 3 operatori; un utente esterno prenota da smartphone e riceve conferma e promemoria.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Prenotazione di appuntamenti per il pubblico: funzione di prodotto, non presente in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CAL-07
   area: comunicazione e collaborazione
   requisito: Contatti personali e contatti esterni comuni all'ente.
@@ -1137,6 +1391,15 @@ requisiti:
     rif: § 2.4.1, p. 14
     testo: condivisione della rubrica
   misurabile: Importare 500 contatti da un file vCard e condividerne una cartella con un collega.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (rubrica personale in webmail; rubrica globale).
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 11, punto b
+    testo: rubrica dei contatti personali e creazione di liste di distribuzione personali
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CAL-08
   area: comunicazione e collaborazione
   requisito: Elenco personale delle cose da fare, sincronizzato tra posta, chat e dispositivi.
@@ -1159,6 +1422,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 9 «Aufgaben», p. 4 (elenco dei 12 scenari)
   misurabile: Creare un'attività da un messaggio di posta e ritrovarla sullo smartphone.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Elenco delle cose da fare: scenario 9 della PoC BOSS ma non funzione di base (né PRINCO né norma).'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 9
+    testo: Aufgaben erstellen
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: CHAT-01
   area: comunicazione e collaborazione
   requisito: Messaggistica istantanea uno a uno e di gruppo, con storico persistente.
@@ -1194,6 +1466,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2, Tabelle 2 «Funktionsbereiche M365», area «Kommunikation und Kollaboration», pp. 22–23 (p. 23–24 del PDF)
   misurabile: Due utenti scambiano 50 messaggi con file e menzioni; verificare lo storico dopo 30 giorni e da un secondo dispositivo.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2 (Collaboration: instant messaging e gruppi).'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 12
+    testo: il singolo utente sarà in grado di inviare messaggi istantanei (c.d. chat o instant messaging)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CHAT-02
   area: comunicazione e collaborazione
   requisito: Spazi di lavoro di gruppo (team) con canali tematici, file e conversazioni organizzate.
@@ -1228,6 +1509,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.1, Tabelle 8 «Anforderungen Organisation und Suche», p. 38 del PDF
   misurabile: Creare un team con 3 canali e 30 membri; misurare in quanto tempo un nuovo membro ritrova un file e una conversazione di 2 settimane prima.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 13, punto 1
+    testo: creazione e partecipazione a gruppi (c.d. team, stanze, gruppi)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CHAT-03
   area: comunicazione e collaborazione
   requisito: Canali privati e canali condivisi con persone di altre organizzazioni.
@@ -1250,6 +1540,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 12 «Anforderungen externe Teilnahme», p. 40 del PDF
   misurabile: Condividere un canale con un utente di un altro ente sulla stessa piattaforma e uno su piattaforma diversa; annotare cosa funziona.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Canali privati e condivisi tra organizzazioni: non presenti in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CHAT-04
   area: comunicazione e collaborazione
   requisito: Stato di presenza e disponibilità visibile nella posta e nella chat, impostabile dall'utente.
@@ -1279,6 +1578,15 @@ requisiti:
     testo: rilevazione dello stato di presenza
   misurabile: Impostare «non disturbare» e verificare che le notifiche si fermino; verificare che durante una riunione lo stato diventi «occupato».
   nota: 'Il documento di servizio cita ancora la presenza di Skype for Business (ritirato): la presenza oggi viene da Teams. [da verificare] la formulazione aggiornata.'
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 13, punto 6
+    testo: personalizzazione dello stato di presenza e disponibilità
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CHAT-05
   area: comunicazione e collaborazione
   requisito: Conversazione legata a un documento condiviso, con file allegati in chat e in riunione.
@@ -1310,6 +1618,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 18 «Anforderungen Zusammenarbeitsfunktion», p. 43 del PDF
   misurabile: 'Scenario BOSS 6: discutere in chat un documento aperto in modifica da 3 persone; valutazione 1–6 dagli utenti.'
+  classe: nucleo
+  classe_criterio: c
+  classe_motivo: 'Scenario 6 della PoC BOSS (chat legata a un documento). In PRINCO 2 la condivisione di allegati in chat è caratteristica ulteriore: classe data dal criterio c.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 6
+    testo: Chat mit Dokumentbezug
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: CHAT-06
   area: comunicazione e collaborazione
   requisito: Partecipazione di ospiti esterni a chat e spazi di lavoro, con controllo dell'amministratore.
@@ -1337,6 +1654,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Collaboration Silver, p. 2
     testo: Chat illimitata con colleghi, clienti e utenti esterni
   misurabile: Invitare un ospite con indirizzo di altro fornitore; verificare accesso con codice monouso, limiti e revoca.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: PRINCO 2 chiede come minimo gli esterni nelle conferenze (punto 4), non come ospiti in chat e spazi di lavoro.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 13, punto 4
+    testo: sessione della conferenza con utenti esterni all’organizzazione
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CHAT-07
   area: comunicazione e collaborazione
   requisito: Ricerca nello storico delle conversazioni, dei file e delle persone.
@@ -1363,6 +1689,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 3 «Dokumente wiederfinden», p. 4 (elenco dei 12 scenari)
   misurabile: Cercare una parola presente in un messaggio di 3 mesi prima e in un file allegato; misurare tempo e pertinenza dei primi 5 risultati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Ricerca nello storico della chat: non presente in PRINCO; lo scenario BOSS 3 riguarda i documenti.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CHAT-08
   area: comunicazione e collaborazione
   requisito: Client per browser, desktop e mobile con notifiche push.
@@ -1394,6 +1729,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 13 «Anforderungen Gerätekompatibilität», p. 41 del PDF
   misurabile: Ricevere una menzione su smartphone con app chiusa entro 10 secondi; ripetere su Linux da browser.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: uso da browser o da client PC. Le app mobili sono caratteristica ulteriore (§ 2.4.3).'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 12
+    testo: La fruizione di tali servizi avverrà attraverso un comune browser web oppure una applicazione client PC based
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: CHAT-09
   area: comunicazione e collaborazione
   requisito: Estensione degli spazi di lavoro con app, schede e bot di terze parti o dell'ente.
@@ -1417,6 +1761,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Collaboration Silver, p. 2
     testo: estendibilità con app/connector/bot
   misurabile: Aggiungere a un canale una scheda con un sito interno e un bot di notifica da un sistema dell'ente.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Estensioni, app e bot: funzionalità integrative dei singoli marchi.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-01
   area: comunicazione e collaborazione
   requisito: Videoconferenze programmate e immediate, con link di invito.
@@ -1453,6 +1806,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 17 «Anforderungen Teilnehmendenzahl und Szenarien», p. 42 del PDF
   misurabile: 'Scenario BOSS 7: riunione di 8 persone con condivisione dello schermo; valutazione 1–6; misurare tempo per entrare e qualità audio.'
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2; funzionalità base «Collaboration» di PRINCO 3; scenario 7 BOSS.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 13, punto 7
+    testo: generazione di un instant meeting con un link
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-02
   area: comunicazione e collaborazione
   requisito: Riunioni con molti partecipanti attivi (almeno 300; fino a 1.000).
@@ -1480,6 +1842,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 17 «Anforderungen Teilnehmendenzahl und Szenarien», p. 42 del PDF
   misurabile: 'Prova di carico con 300 partecipanti reali o simulati: misurare ingresso, perdita di pacchetti e qualità percepita.'
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: PRINCO 3 fissa tra le funzionalità base (obbligatorie) il livello Silver fino a 500 partecipanti. La soglia di 1.000 è solo nel livello Platinum (funzionalità avanzata).
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, tabella funzionalità base, p. 11
+    testo: 'ii. Silver: meeting fino a 500 partecipanti'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-03
   area: comunicazione e collaborazione
   requisito: Condivisione dello schermo, di una finestra o di una presentazione in riunione.
@@ -1507,6 +1878,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 7 «Sitzung mit Bildschirmfreigabe», p. 4 (elenco dei 12 scenari)
   misurabile: Condividere una finestra da Windows, macOS e Linux (browser); verificare il passaggio di presentatore.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2; scenario 7 BOSS.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 13, punto 3
+    testo: condivisione dello schermo
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-04
   area: comunicazione e collaborazione
   requisito: Partecipazione di esterni senza account, tramite link e sala d'attesa.
@@ -1534,6 +1914,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 12 «Anforderungen externe Teilnahme», p. 40 del PDF
   misurabile: Un esterno entra da browser senza installare nulla; l'organizzatore lo ammette dalla sala d'attesa.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 13, punto 4
+    testo: sessione della conferenza con utenti esterni all’organizzazione
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-05
   area: comunicazione e collaborazione
   requisito: Registrazione delle riunioni, conservata nello spazio file dell'ente.
@@ -1561,6 +1950,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 10 «Anforderungen Aufzeichnung und Nachbearbeitung», p. 40 del PDF
   misurabile: Registrare 60 minuti; verificare dove viene salvato il file, chi può vederlo e la conservazione.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 13, punto 5
+    testo: registrazione audio/video della conferenza
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-06
   area: comunicazione e collaborazione
   requisito: Trascrizione e sottotitoli in tempo reale in italiano.
@@ -1583,6 +1981,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 11 «Anforderungen Barrierefreiheit», p. 40 del PDF
   misurabile: 'Riunione di 20 minuti in italiano: misurare la percentuale di parole corrette dei sottotitoli su un campione di 200 parole.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Sottotitoli automatici in tempo reale: non in PRINCO. La EN 301 549 chiede di mostrare i sottotitoli disponibili, non di generarli: caso limite (vedi note).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-07
   area: comunicazione e collaborazione
   requisito: Sale secondarie (lavoro a gruppi) dentro una riunione.
@@ -1605,6 +2012,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 18 «Anforderungen Zusammenarbeitsfunktion», p. 43 del PDF
   misurabile: Creare 4 sale secondarie, spostare i partecipanti e riportarli nella sala principale.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Sale secondarie: non presenti in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-08
   area: comunicazione e collaborazione
   requisito: Lavagna digitale condivisa in riunione.
@@ -1632,6 +2048,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 18 «Anforderungen Zusammenarbeitsfunktion», p. 43 del PDF
   misurabile: Tre partecipanti disegnano sulla stessa lavagna; esportare il risultato in un formato immagine aperto.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 la lavagna è caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.3, pp. 14–15 (caratteristiche ulteriori, Bundle Collaboration)
+    testo: condivisione della lavagna [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-09
   area: comunicazione e collaborazione
   requisito: Sondaggi e domande e risposte durante le riunioni.
@@ -1660,6 +2085,15 @@ requisiti:
     rif: § 2.4.5, p. 15
     testo: domande e risposte
   misurabile: Lanciare un sondaggio a 20 partecipanti e scaricare i risultati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 sondaggi e domande sono caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.5, p. 15 (caratteristiche ulteriori, Bundle completo)
+    testo: possibilità di inserire sondaggi durante sessioni di collaboration [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-10
   area: comunicazione e collaborazione
   requisito: Sfondi sfocati o personalizzati per la videocamera.
@@ -1683,6 +2117,15 @@ requisiti:
     rif: § 2.4.3, p. 14
     testo: effetti di sfondo
   misurabile: Attivare la sfocatura su un PC di fascia bassa e misurare l'uso della CPU.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 gli effetti di sfondo sono caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.3, pp. 14–15 (caratteristiche ulteriori, Bundle Collaboration)
+    testo: effetti di sfondo [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-11
   area: comunicazione e collaborazione
   requisito: Partecipazione alle riunioni per telefono (numero e codice).
@@ -1706,6 +2149,15 @@ requisiti:
     rif: § 2.4.3, p. 14
     testo: dial in
   misurabile: Chiamare il numero italiano della riunione da un telefono fisso e verificare l'ingresso con codice.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 l'accesso telefonico (dial-in) è caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.3, pp. 14–15 (caratteristiche ulteriori, Bundle Collaboration)
+    testo: possibilità di collegamento alla conferenza attraverso telefono mobile o fisso, mediante un numero telefonico (c.d. dial in)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-12
   area: comunicazione e collaborazione
   requisito: Webinar con registrazione dei partecipanti e ruoli di relatore.
@@ -1729,6 +2181,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Collaboration Silver, p. 2
     testo: Creare e partecipare a Webinar (fino a 1.000 partecipanti)
   misurabile: Organizzare un webinar con modulo di iscrizione per 200 esterni; esportare l'elenco dei presenti.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Webinar: non tra le funzionalità base o avanzate di PRINCO 3; solo funzionalità integrativa dei marchi.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-13
   area: comunicazione e collaborazione
   requisito: Eventi in diretta per grandi platee (migliaia di spettatori).
@@ -1739,8 +2200,7 @@ requisiti:
     titolo: Limits and specifications for Microsoft Teams
     aggiornato: '2026-12-15'
     autorevolezza: C
-    citazione: Live events are structured meetings that enable your organization to schedule and produce events that stream to large online audiences—up to 10,000
-      people.
+    citazione: Live events are structured meetings that enable your organization to schedule and produce events that stream to large online audiences—up to 10,000 people.
     rif: § Teams live events
     accesso: '2026-12-16'
   priorita_pa:
@@ -1758,6 +2218,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Collaboration Silver, p. 2
     testo: Creare e partecipare a Town hall
   misurabile: Trasmettere un evento a 2.000 spettatori; misurare ritardo, interruzioni e domande moderate.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Eventi per migliaia di spettatori: oltre il livello Platinum di PRINCO 3 (1.000 partecipanti, funzionalità avanzata facoltativa).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, tabella funzionalità avanzate, p. 11
+    testo: 'Platinum: capacità casella fino a 2TB, spazio fino a 5 TB, meeting fino a 1.000 partecipanti'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-14
   area: comunicazione e collaborazione
   requisito: Collegamento con sale riunioni attrezzate e sistemi di videoconferenza esistenti.
@@ -1785,6 +2254,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 14 «Anforderungen Integration», p. 41 del PDF
   misurabile: Collegare una sala esistente (SIP/H.323) a una riunione e verificare audio, video e condivisione.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 l'integrazione con sale attrezzate è caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.3, pp. 14–15 (caratteristiche ulteriori, Bundle Collaboration)
+    testo: Integrazione con sistemi di videoconferenza e sale riunioni fisiche [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-15
   area: comunicazione e collaborazione
   requisito: Controllo dell'organizzatore su chi può creare riunioni ed eventi, entrare, parlare e presentare.
@@ -1807,6 +2285,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 15 «Anforderungen Sicherheitsfunktionen», p. 42 del PDF
   misurabile: Impostare sala d'attesa per gli esterni e solo organizzatori come relatori; verificare che un esterno non possa condividere lo schermo.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Controlli avanzati dell''organizzatore: non presenti in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: VIDEO-16
   area: comunicazione e collaborazione
   requisito: Qualità stabile anche con banda limitata e misura della qualità delle chiamate.
@@ -1829,6 +2316,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 19 «Anforderungen Stabilität und Qualität», p. 43 del PDF
   misurabile: 'Riunione con un partecipante limitato a 1 Mbit/s e 2% di perdita: misurare interruzioni e punteggio di qualità (MOS) dai registri.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Qualità con banda limitata e misura della qualità: requisito non funzionale non presente in PRINCO (PRINCO misura solo la disponibilità, § 2.6).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: TEL-01
   area: comunicazione e collaborazione
   requisito: Chiamate audio e video tra colleghi via internet, avviate dalla chat.
@@ -1851,6 +2347,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.1, Tabelle 6 «Anforderungen Integration», p. 37 del PDF
   misurabile: Avviare una chiamata dalla chat e passare a videochiamata con un terzo partecipante.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: audio o video conferenze «con uno o più utenti», quindi anche chiamate uno a uno.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.3 «Requisiti minimi» di Collaboration, p. 12
+    testo: di poter instaurare audio o video conferenze con uno o più utenti
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: TEL-02
   area: comunicazione e collaborazione
   requisito: Centralino telefonico in cloud collegato alla rete telefonica pubblica (numeri, risponditore, code).
@@ -1861,8 +2366,7 @@ requisiti:
     titolo: Teams Phone (what is Teams Phone)
     aggiornato: n.d.
     autorevolezza: C
-    citazione: Teams Phone allows you to replace your existing PBX system with a set of features delivered from the same platform that provides your enterprise productivity
-      tools.
+    citazione: Teams Phone allows you to replace your existing PBX system with a set of features delivered from the same platform that provides your enterprise productivity tools.
     rif: introduzione
     accesso: '2026-12-16'
   - url: https://learn.microsoft.com/en-us/microsoftteams/what-is-phone-system-in-office-365
@@ -1881,6 +2385,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2, Tabelle 2 «Funktionsbereiche M365», area «Kommunikation und Kollaboration», pp. 22–23 (p. 23–24 del PDF) (la descrizione cita «Telefonie»)
   misurabile: Collegare un numero geografico, configurare un risponditore con 3 scelte e una coda; misurare il tempo di risposta.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Telefonia verso la rete pubblica (PSTN), centralino e numeri: non è oggetto di PRINCO 2 né di PRINCO 3; le PA la comprano con le convenzioni Consip di telefonia [edizione da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: COLL-01
   area: comunicazione e collaborazione
   requisito: Comunità interne e bacheca di comunicazione per tutto il personale.
@@ -1904,6 +2417,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Gold (Office 365 E1), p. 2
     testo: Yammer / Viva Engage
   misurabile: Creare una comunità di 100 persone, pubblicare un annuncio e misurare letture e risposte.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Comunità interne e bacheca: funzionalità integrativa dei marchi, non presente in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-01
   area: produttività
   requisito: Programmi d'ufficio installati sul PC (testi, fogli di calcolo, presentazioni, note, posta) sempre aggiornati.
@@ -1942,6 +2464,15 @@ requisiti:
     autorevolezza: B
     rif: Teil 2, LibreOffice come alternativa a Office (indice, pp. 2–3)
   misurabile: Installare la suite su 3 postazioni; aprire un campione di 100 documenti reali dell'ente e contare quelli con differenze di impaginazione.
+  classe: nucleo
+  classe_criterio: c
+  classe_motivo: 'Scrivere e modificare testi, fogli di calcolo e presentazioni è la funzione su cui si basano gli scenari BOSS 1 e 2. Caso limite: PRINCO tratta l''editing solo come caratteristica ulteriore (web app, § 2.4.2) e la BOSS ha provato solo il browser; il nucleo è la funzione di videoscrittura, non l''installazione sul PC.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 2
+    testo: Gemeinsame Bearbeitung eines Dokuments
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-02
   area: produttività
   requisito: Modifica di testi, fogli di calcolo e presentazioni da browser, senza installare nulla.
@@ -1969,6 +2500,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.8, Tabelle 48 «Anforderungen Integration in openDesk», p. 65 del PDF
   misurabile: Creare e modificare da Firefox su Linux un documento, un foglio e una presentazione; salvarli e riaprirli nella versione desktop senza perdite.
+  classe: nucleo
+  classe_criterio: c
+  classe_motivo: 'Scenario BOSS 2 (svolto nel browser). In PRINCO 2 le web app per l''editing sono caratteristica ulteriore: classe data dal criterio c.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 2
+    testo: Gemeinsame Bearbeitung eines Dokuments
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-03
   area: produttività
   requisito: Scrittura contemporanea dello stesso documento da parte di più persone, con le modifiche visibili in tempo reale.
@@ -2015,6 +2555,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 2 «gemeinsames Schreiben», p. 4 (elenco dei 12 scenari)
   misurabile: 'Scenario BOSS 2: 4 persone modificano lo stesso testo per 20 minuti (2 da web, 2 da desktop); contare conflitti e perdite.'
+  classe: nucleo
+  classe_criterio: c
+  classe_motivo: Scenario BOSS 2, voto più alto (5,72). In PRINCO 2 l'editing collaborativo è caratteristica ulteriore.
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 2
+    testo: Gemeinsame Bearbeitung eines Dokuments
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-04
   area: produttività
   requisito: Lettura e scrittura dei formati aperti ODF (.odt, .ods, .odp) oltre ai formati OOXML.
@@ -2038,6 +2587,15 @@ requisiti:
     rif: § 2.3.2, p. 12
     testo: salvataggio file in formato libero o proprietario
   misurabile: Aprire, modificare e risalvare 50 file ODF prodotti da un'altra suite; misurare le differenze con un confronto automatico.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: 'Formati aperti: art. 68 c. 1-bis lett. b CAD e Linee guida AgID sul documento informatico, Allegato 2 (ODF raccomandato, OOXML solo Strict); PRINCO 2 chiede il salvataggio in formato libero.'
+  classe_fonte:
+    documento: AgID, Linee guida sulla formazione, gestione e conservazione dei documenti informatici, Allegato 2 «Formati di file e riversamento»
+    rif: § 2.1.1 «Raccomandazioni per la produzione di documenti», punto 3, p. 33
+    testo: si raccomanda siano prodotti in formato OpenDocument (.odt), interoperabilmente utilizzabile dai principali applicativi di videoscrittura e, laddove non sia possibile, nel formato OOXML (.docx), ma con profilo Strict
+    url: https://www.agid.gov.it/sites/agid/files/2024-06/allegato_2_formati_di_file_e_riversamento.pdf
+    autorevolezza: A
 - id: OFF-05
   area: produttività
   requisito: Esportazione dei documenti in PDF (anche PDF/A per la conservazione).
@@ -2061,6 +2619,15 @@ requisiti:
     rif: § 2.4.2, p. 14
     testo: opzione per esportazione file in formato pdf
   misurabile: Esportare 10 documenti in PDF/A-1b o PDF/A-2b e validarli con veraPDF.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: Il PDF/A è il formato raccomandato dalle Linee guida AgID per i documenti informatici definitivi (firma PAdES, conservazione). In PRINCO 2 l'export PDF è solo caratteristica ulteriore.
+  classe_fonte:
+    documento: AgID, Linee guida sulla formazione, gestione e conservazione dei documenti informatici, Allegato 2 «Formati di file e riversamento»
+    rif: § 2.1.1, punto 1, p. 33
+    testo: il formato raccomandato è il PDF/A-1 per via della maggiore “superficie di interoperabilità”
+    url: https://www.agid.gov.it/sites/agid/files/2024-06/allegato_2_formati_di_file_e_riversamento.pdf
+    autorevolezza: A
 - id: OFF-06
   area: produttività
   requisito: Revisione dei testi con commenti e tracciamento delle modifiche.
@@ -2087,6 +2654,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.5, Tabelle 35 «Anforderungen gemeinsames Bearbeiten (Co-Authoring)», p. 56 del PDF
   misurabile: Due revisori modificano lo stesso atto con revisioni attive; un terzo accetta o rifiuta; aprire il risultato in un'altra suite e confrontare.
+  classe: nucleo
+  classe_criterio: c
+  classe_motivo: 'Commenti e revisioni sono il modo in cui si svolge lo scenario BOSS 2 (lavoro comune su un documento). Caso limite: nessuna fonte A lo nomina espressamente.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 2
+    testo: Gemeinsame Bearbeitung eines Dokuments
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-07
   area: produttività
   requisito: 'Impaginazione professionale dei testi: sommari, indici, didascalie, note, bibliografia.'
@@ -2109,6 +2685,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.5, Tabelle 31 «Anforderungen Formatierung», p. 54 del PDF
   misurabile: Rifare un regolamento di 40 pagine con sommario, indice analitico e didascalie; contare le differenze aprendolo in un'altra suite.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Impaginazione avanzata (indici, bibliografia): funzione evoluta dell''editor, non in PRINCO né nella BOSS.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-08
   area: produttività
   requisito: Stampa unione da elenchi e banche dati (lettere, avvisi, etichette).
@@ -2131,6 +2716,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.5, Tabelle 32 «Anforderungen Integration mit Behördenprozessen und Dokumenten», p. 55 del PDF
   misurabile: Produrre 500 lettere personalizzate da un foglio di calcolo e da un file CSV.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Stampa unione: funzione evoluta, non in PRINCO né nella BOSS.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-09
   area: produttività
   requisito: Macro e automazioni nei documenti, con compatibilità per quelle esistenti.
@@ -2153,6 +2747,15 @@ requisiti:
     autorevolezza: B
     rif: § 7.5 «Empfehlung für das weitere Vorgehen», p. 34 (migrazione di macro e script tra i 12 punti della PoC)
   misurabile: 'Inventariare i file con macro (.docm, .xlsm) dell''ente; provare le 10 macro più usate e classificarle: funziona / da riscrivere / da abbandonare.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Macro e automazioni: non in PRINCO; pesano sul costo di uscita ma non sono nucleo.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-10
   area: produttività
   requisito: Modelli di documento dell'ente (carta intestata, stili) distribuiti centralmente.
@@ -2175,6 +2778,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.7, Tabelle 42 «Anforderungen Vorlagen», p. 61 del PDF
   misurabile: Pubblicare 5 modelli; verificare che compaiano a tutti gli utenti nella creazione di un nuovo documento da web e da desktop.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Modelli distribuiti centralmente: non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-11
   area: produttività
   requisito: Controllo ortografico e grammaticale in italiano.
@@ -2193,6 +2805,15 @@ requisiti:
     motivo: qualità dei testi
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Passare un testo di prova con 30 errori noti (ortografia e grammatica) e contare quelli segnalati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Correttore in italiano: atteso in ogni editor ma non nominato da PRINCO, da norme o dalla BOSS. Caso limite (vedi note).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-12
   area: produttività
   requisito: Verifica dell'accessibilità dei documenti prodotti (testo alternativo, struttura, contrasto).
@@ -2219,6 +2840,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 11 «Anforderungen Barrierefreiheit», p. 40 del PDF
   misurabile: Su 10 documenti con errori noti di accessibilità, contare quanti errori la verifica trova; esportare in PDF e controllare i tag con PAC.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: Obbligo di accessibilità (L. 4/2004, art. 4) con la norma EN 301 549, che per gli strumenti di creazione chiede di guidare alla produzione di contenuti accessibili.
+  classe_fonte:
+    documento: ETSI EN 301 549 V3.2.1 (2021-03), norma armonizzata richiamata dalle Linee guida AgID sull'accessibilità
+    rif: § 11.8.2 «Accessible content creation»
+    testo: Authoring tools shall enable and guide the production of content that conforms to clauses 9 (Web content) or 10 (Non-web documents) as applicable.
+    url: https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf
+    autorevolezza: A
 - id: OFF-13
   area: produttività
   requisito: 'Foglio di calcolo completo: formule, funzioni, tabelle pivot, convalida e formattazione condizionale.'
@@ -2253,6 +2883,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.6, Tabelle 40 «Anforderungen Grundfunktionen», p. 61 del PDF
   misurabile: Aprire 30 fogli reali dell'ente (con pivot e formule complesse) e confrontare i risultati delle celle con uno script.
+  classe: nucleo
+  classe_criterio: c
+  classe_motivo: 'Il foglio di calcolo è parte della «Dokumentbearbeitung» degli scenari BOSS 1–2 e dei formati ODF (.ods) chiesti da AgID. Caso limite: il nucleo è il foglio di calcolo di base; tabelle pivot e funzioni avanzate da sole sarebbero ancillari.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 1
+    testo: Arbeiten mit Dateien
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-14
   area: produttività
   requisito: Interrogazione e trasformazione di dati esterni dal foglio di calcolo (fonti, connessioni, aggiornamento).
@@ -2275,6 +2914,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.6, Tabelle 36 «Anforderungen Datenmanagement», p. 58 del PDF
   misurabile: Collegare un foglio a un file CSV aperto e a un database; aggiornare i dati e misurare il tempo su 1 milione di righe.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Connessioni a dati esterni: funzione evoluta per uffici specialistici.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-15
   area: produttività
   requisito: Prestazioni del foglio di calcolo su file grandi.
@@ -2301,6 +2949,15 @@ requisiti:
     autorevolezza: B
     rif: § 6.3, pp. 27–28 (Schleswig-Holstein esclude per ora gli utenti «heavy Excel» del fisco)
   misurabile: 'Aprire, ricalcolare e salvare un file da 100 MB con 500.000 righe: misurare i secondi sullo stesso PC con ciascuna suite.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Prestazioni su file molto grandi: requisito di uffici specialistici («heavy Excel»).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-16
   area: produttività
   requisito: Presentazioni con modelli dell'ente, animazioni e modalità relatore.
@@ -2323,6 +2980,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.7, Tabelle 42 «Anforderungen Vorlagen», p. 61 del PDF
   misurabile: Aprire 20 presentazioni reali e contare le diapositive con differenze visibili; presentare in riunione con note del relatore.
+  classe: nucleo
+  classe_criterio: c
+  classe_motivo: 'Le presentazioni sono il terzo editor della «Dokumentbearbeitung» (BOSS 1–2, preparazione delle riunioni nello scenario 5) e uno dei tre formati ODF (.odp). Caso limite come OFF-13: animazioni e modelli non sono nucleo.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 5
+    testo: Sitzung vorbereiten und nachbearbeiten
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-17
   area: produttività
   requisito: Blocco note digitale personale e di gruppo.
@@ -2349,6 +3015,15 @@ requisiti:
     autorevolezza: B
     rif: Teil 2, Joplin come alternativa a OneNote
   misurabile: 'Scenario BOSS 8: prendere note in riunione da PC e telefono; ritrovarle cercando una parola; esportarle in formato aperto.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Blocco note: scenario BOSS 8 (voto più basso), ma non funzione di base né PRINCO né norma. Caso limite (vedi note).'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 8
+    testo: Notizen erstellen und teilen
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-18
   area: produttività
   requisito: Piccole banche dati da scrivania con maschere e report.
@@ -2375,6 +3050,15 @@ requisiti:
     autorevolezza: B
     rif: Teil 2, LibreOffice Base come alternativa ad Access
   misurabile: Inventariare i database Access dell'ente (numero, utenti, dimensione); migrarne 3 in un'alternativa e misurare le giornate di lavoro.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Banche dati da scrivania: non in PRINCO né nella BOSS.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-19
   area: produttività
   requisito: Diagrammi e schemi (organigrammi, flussi di processo).
@@ -2401,6 +3085,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2, Tabelle 2 «Funktionsbereiche M365», area «Produktivitäts- und Geschäftsanwendungen», pp. 22–23 (p. 23–24 del PDF)
   misurabile: Disegnare un flusso di 20 passi e esportarlo in SVG e PDF.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Diagrammi: non in PRINCO né nella BOSS.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-20
   area: produttività
   requisito: Moduli, questionari e sondaggi online con raccolta e analisi delle risposte.
@@ -2424,6 +3117,15 @@ requisiti:
     rif: § 2.4.2, p. 14
     testo: creazione moduli web
   misurabile: Creare un modulo con 10 domande e logica condizionale; raccogliere 100 risposte anonime; esportarle in CSV.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 la creazione di moduli web è caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.2, p. 14 (caratteristiche ulteriori, Bundle Documentale)
+    testo: creazione moduli web [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-21
   area: produttività
   requisito: Gestione delle attività di gruppo su bacheche (assegnazioni, scadenze, avanzamento).
@@ -2446,6 +3148,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 9 «Aufgaben», p. 4 (elenco dei 12 scenari)
   misurabile: 'Scenario BOSS 9: creare un piano con 20 attività per 5 persone; verificare notifiche e vista calendario.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Bacheche di attività: scenario BOSS 9, ma non PRINCO né norma.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 9
+    testo: Aufgaben erstellen
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-22
   area: produttività
   requisito: Pianificazione di progetti (diagrammi di Gantt, dipendenze).
@@ -2472,6 +3183,15 @@ requisiti:
     autorevolezza: B
     rif: Teil 2, OpenProject come alternativa a Project
   misurabile: 'Scenario BOSS 11: pianificare un progetto di 30 attività con dipendenze ed esportarlo.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Pianificazione di progetti: scenario BOSS 11, uso di pochi uffici.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 11
+    testo: Projekt-/Aufgabenplanung
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: OFF-23
   area: produttività
   requisito: App d'ufficio per smartphone e tablet.
@@ -2499,6 +3219,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 13 «Anforderungen Gerätekompatibilität», p. 41 del PDF
   misurabile: Modificare un documento su smartphone Android e iPhone e verificare la sincronizzazione.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 le app mobili sono caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: App mobili native o scaricabili gratuitamente dai marketplace sui dispositivi mobili più comuni
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-24
   area: produttività
   requisito: Installazione della suite su più dispositivi per persona (PC, tablet, smartphone).
@@ -2517,6 +3246,15 @@ requisiti:
     motivo: lavoro agile su più dispositivi
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Attivare la suite su 2 PC e 1 tablet con lo stesso utente; disattivarne uno dalla console.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Installazione su più dispositivi: condizione di licenza, non funzione PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-25
   area: produttività
   requisito: Interfaccia e correttori in più lingue (italiano, tedesco, sloveno, francese per le minoranze).
@@ -2535,6 +3273,15 @@ requisiti:
     motivo: enti con minoranze linguistiche (Alto Adige, Valle d'Aosta, Friuli-Venezia Giulia)
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Passare l'interfaccia in tedesco e usare il correttore sloveno su un documento.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Più lingue: obbligo solo per alcuni enti (minoranze linguistiche); non in PRINCO. Caso limite (vedi note).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-26
   area: produttività
   requisito: Uso della suite su desktop virtuali e postazioni condivise (sportelli, turni).
@@ -2553,6 +3300,15 @@ requisiti:
     motivo: sportelli e postazioni a turni
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Attivare la suite su un desktop virtuale usato da 5 persone e verificare profili e licenze.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Uso su desktop virtuali e postazioni condivise: condizione di licenza e di postazione, non funzione PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OFF-27
   area: produttività
   requisito: Componenti collaborativi «vivi» (tabelle, liste) inseriti in chat, posta e pagine.
@@ -2571,6 +3327,15 @@ requisiti:
     motivo: funzione recente, poco diffusa nelle PA
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Inserire una tabella condivisa in una chat e modificarla dalla posta; esportarla in formato aperto.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Componenti collaborativi «vivi»: funzione specifica di prodotto.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-01
   area: file e informazioni
   requisito: Spazio personale per i file nel cloud, accessibile da ogni dispositivo.
@@ -2607,6 +3372,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 1 «Arbeiten mit Dateien», p. 4 (elenco dei 12 scenari)
   misurabile: Caricare 50 GB in 10.000 file; misurare tempo di caricamento e di elenco della cartella dal web.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (1 TB); funzionalità base «File Storage» di PRINCO 3.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.2 «Requisiti minimi» Documentale, p. 12
+    testo: spazio su disco di capacità almeno pari a 1 TB
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-02
   area: file e informazioni
   requisito: Spazio condiviso per uffici e progetti, con quota per l'ente.
@@ -2637,6 +3411,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2, Tabelle 2 «Funktionsbereiche M365», area «Datei- und Informationsmanagement», pp. 22–23 (p. 23–24 del PDF)
   misurabile: Calcolare lo spazio disponibile per l'ente (n. licenze × 10 GB + 1 TB) e confrontarlo con il volume dei file server attuali.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (cartelle condivise con permessi); scenario BOSS 1.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.2 «Requisiti minimi» Documentale, p. 12
+    testo: condivisione delle cartelle con relativi permessi di lettura/scrittura
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-03
   area: file e informazioni
   requisito: Caricamento di file di grandi dimensioni.
@@ -2660,6 +3443,15 @@ requisiti:
     rif: § 2.3.2, p. 12
     testo: scrittura su disco di file di dimensione fino a 10 GB
   misurabile: Caricare un file da 10 GB da web e da client di sincronizzazione; misurare tempo e ripresa dopo interruzione.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.2 «Requisiti minimi» Documentale, p. 12
+    testo: scrittura su disco di file di dimensione fino a 10 GB
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-04
   area: file e informazioni
   requisito: Sincronizzazione dei file con il PC, file scaricati solo su richiesta e lavoro senza connessione.
@@ -2698,6 +3490,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.8, Tabelle 49 «Anforderungen Offline Sync- und Auto-Update», p. 66 del PDF
   misurabile: Sincronizzare 20.000 file; lavorare offline 1 ora su 10 file; riconnettersi e contare conflitti e perdite.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 la sincronizzazione con il PC è caratteristica ulteriore. Caso limite (vedi note).
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.2, p. 14 (caratteristiche ulteriori, Bundle Documentale)
+    testo: sincronizzazione selettiva delle cartelle dell’utente da salvare in locale [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-05
   area: file e informazioni
   requisito: Condivisione di file e cartelle con colleghi con permessi di lettura o modifica.
@@ -2729,6 +3530,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.8, Tabelle 45 «Anforderungen Freigabe und Berechtigung», p. 64 del PDF
   misurabile: Condividere una cartella in sola lettura a un gruppo e in modifica a una persona; verificare che i permessi vengano rispettati.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2; scenario BOSS 1.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.2 «Requisiti minimi» Documentale, p. 12
+    testo: condivisione delle cartelle con relativi permessi di lettura/scrittura
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-06
   area: file e informazioni
   requisito: Link di condivisione verso esterni con password, scadenza e revoca.
@@ -2759,6 +3569,15 @@ requisiti:
     rif: § 2.3.2, p. 12
     testo: trasferimento di file attraverso un link
   misurabile: Creare un link con password e scadenza a 7 giorni; verificare l'accesso esterno, la scadenza e il registro di chi ha scaricato.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (link). Password e scadenza del link sono un dettaglio non chiesto da PRINCO.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.2 «Requisiti minimi» Documentale, p. 12
+    testo: trasferimento di file attraverso un link
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-07
   area: file e informazioni
   requisito: Versioni precedenti dei file, con autore e data di ogni modifica.
@@ -2787,6 +3606,15 @@ requisiti:
     rif: § 2.4.2, p. 14
     testo: definizione della durata temporale delle revisioni
   misurabile: Modificare un file 20 volte con 3 utenti; ripristinare la versione 5 e verificare autore e data di ogni versione.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.2 «Requisiti minimi» Documentale, p. 12
+    testo: tracciamento della versione del documento (c.d. versioning) con indicazione dell’autore della modifica e della relativa marca temporale
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-08
   area: file e informazioni
   requisito: Cestino e ripristino di file e di intere librerie a una data precedente (es. dopo un ransomware).
@@ -2814,6 +3642,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, File Storage Bronze, p. 1
     testo: Ripristino dei file
   misurabile: Cifrare con uno script di prova 1.000 file sincronizzati; ripristinare la libreria allo stato di 1 ora prima e misurare tempo e completezza.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: 'Capacità di ripristino dopo incidente (es. ransomware): art. 32 GDPR.'
+  classe_fonte:
+    documento: Regolamento (UE) 2016/679 (GDPR)
+    rif: art. 32, par. 1, lett. c)
+    testo: la capacità di ripristinare tempestivamente la disponibilità e l'accesso dei dati personali in caso di incidente fisico o tecnico
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    autorevolezza: A
 - id: FILE-09
   area: file e informazioni
   requisito: Salvataggio automatico nel cloud delle cartelle Documenti, Desktop e Immagini del PC.
@@ -2832,6 +3669,15 @@ requisiti:
     motivo: riduce la perdita di dati in caso di guasto o furto
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Attivare il backup su un PC, cambiare PC e verificare il ripristino delle cartelle in meno di 1 ora.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Salvataggio automatico delle cartelle del PC: funzione legata alla postazione, non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-10
   area: file e informazioni
   requisito: Metadati, vocabolari controllati e classificazione dei documenti.
@@ -2860,6 +3706,15 @@ requisiti:
     rif: § 2.4.2, p. 14
     testo: funzionalità di ricerca anche attraverso i metadati
   misurabile: Creare un vocabolario di 30 voci (titolario semplificato); etichettare 200 file; cercare per voce e per data.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 metadati ed etichette sono caratteristica ulteriore; la classificazione a norma sta nel sistema di gestione documentale.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.2, p. 14 (caratteristiche ulteriori, Bundle Documentale)
+    testo: classificazione dei documenti attraverso etichette (c.d. tag, label) e metadati [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-11
   area: file e informazioni
   requisito: Ricerca a testo pieno nei file, nella posta e nei siti, rispettando i permessi.
@@ -2891,6 +3746,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 3 «Dokumente wiederfinden», p. 4 (elenco dei 12 scenari)
   misurabile: 'Scenario BOSS 3: cercare 20 documenti noti per una parola del contenuto; misurare quanti appaiono tra i primi 5 risultati e i secondi impiegati.'
+  classe: nucleo
+  classe_criterio: c
+  classe_motivo: 'Scenario BOSS 3 (ritrovare documenti). In PRINCO 2 la ricerca per metadati è caratteristica ulteriore: classe data dal criterio c.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 3
+    testo: Dokumente wiederfinden
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: FILE-12
   area: file e informazioni
   requisito: Accesso ai file da smartphone e tablet.
@@ -2913,6 +3777,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.2, Tabelle 13 «Anforderungen Gerätekompatibilität», p. 41 del PDF
   misurabile: Aprire, annotare e condividere un PDF da smartphone.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'App per i file su smartphone: non in PRINCO (resta l''accesso da browser, requisito minimo comune).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-13
   area: file e informazioni
   requisito: Salvataggio diretto degli allegati di posta nello spazio file e invio di link al posto degli allegati.
@@ -2936,6 +3809,15 @@ requisiti:
     rif: § 2.4.2, p. 14
     testo: salvataggio allegati e-mail direttamente sullo spazio documentale
   misurabile: Salvare 5 allegati nello spazio di ufficio dal client web; inviare un file come link con permessi.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 è caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.2, p. 14 (caratteristiche ulteriori, Bundle Documentale)
+    testo: salvataggio allegati e-mail direttamente sullo spazio documentale [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: FILE-14
   area: file e informazioni
   requisito: Migrazione dei file server esistenti con permessi e date.
@@ -2963,6 +3845,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.12 «Erkenntnisse zu Migrationsszenarien», p. 73
   misurabile: Migrare 100 GB di un file server; confrontare numero di file, permessi e date di modifica prima e dopo.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: 'Importazione massiva dei dati: requisito ACN di portabilità per i servizi cloud qualificati. Il servizio di migrazione in PRINCO è complementare (§ 2.5).'
+  classe_fonte:
+    documento: ACN, Regolamento cloud per la PA (decreto direttoriale n. 21007/24 del 27/6/2024), Allegato 3
+    rif: requisito IP.PO-01 (portabilità), sez. 2, valido per i dati ordinari (art. 8, c. 2)
+    testo: funzionalità e/o API per consentire l'esportazione ed importazione massiva dei dati, garantendo l'utilizzo di formati aperti non proprietari
+    url: https://www.acn.gov.it/portale/documents/d/guest/regolamentocloud
+    autorevolezza: A
 - id: INTRA-01
   area: file e informazioni
   requisito: 'Intranet: siti di comunicazione con notizie e pagine pubblicate dagli uffici.'
@@ -2986,6 +3877,15 @@ requisiti:
     rif: § 2.4.2, p. 14
     testo: creazione siti
   misurabile: Creare un sito intranet con 3 sezioni e un flusso di approvazione delle notizie; misurare il tempo di pubblicazione.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 la creazione di siti è caratteristica ulteriore.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.2, p. 14 (caratteristiche ulteriori, Bundle Documentale)
+    testo: creazione siti [qualitativo]
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: INTRA-02
   area: file e informazioni
   requisito: Siti di gruppo collegati a team e gruppi, con biblioteca documenti, calendario e pagine.
@@ -3008,6 +3908,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.8, Tabelle 44 «Anforderungen Dateiablage», p. 64 del PDF
   misurabile: Creare un sito per un ufficio di 15 persone e verificare permessi ereditati dal gruppo.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Siti di gruppo: non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: INTRA-03
   area: file e informazioni
   requisito: Base di conoscenza o wiki interna con pagine collegate e ricerca.
@@ -3030,6 +3939,15 @@ requisiti:
     autorevolezza: A
     rif: scenario 10 «Wiki», p. 4 (elenco dei 12 scenari)
   misurabile: 'Scenario BOSS 10: creare 20 pagine collegate di procedure; cercarle; esportarle in HTML o Markdown.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Wiki: scenario BOSS 10, ma non PRINCO né norma.'
+  classe_fonte:
+    documento: Cancelleria federale svizzera, Beilage 2 «Ergebnisbericht UAT zum PoC BOSS» (30/06/2026)
+    rif: § 1.2, tabella «Durchschnittliche Bewertung der Testszenarien», p. 4, scenario 10
+    testo: Wissensablage / Wiki
+    url: https://www.bk.admin.ch/dam/en/sd-web/At2BhB6IiDyW/Beilage%202_Ergebnisbericht%20User%20Acceptance%20Test%20(UAT)%20zum%20PoC%20BOSS.pdf
+    autorevolezza: B
 - id: INTRA-04
   area: file e informazioni
   requisito: Elenchi strutturati condivisi (registri semplici, inventari, richieste) con viste e regole.
@@ -3053,6 +3971,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Gold (Office 365 E1), p. 2
     testo: Microsoft Lists
   misurabile: Creare un registro delle richieste con 8 campi, 3 viste e una regola di notifica; esportarlo in CSV.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Elenchi strutturati: funzione specifica di prodotto.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: INTRA-05
   area: file e informazioni
   requisito: Portale video interno per registrazioni e formazione.
@@ -3076,11 +4003,19 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Gold (Office 365 E1), p. 2
     testo: Microsoft Stream (versione su SharePoint)
   misurabile: Caricare un video di 1 ora; verificare trascrizione, ricerca nel parlato e permessi.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Portale video: funzione specifica di prodotto.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: EXIT-01
   area: file e informazioni
   requisito: Esportazione completa dei dati dell'ente (posta, file, chat, siti) in formati riutilizzabili, anche a fine contratto.
-  dettaglio: Ricerca ed esportazione dei contenuti con eDiscovery (Standard) e strumenti di migrazione; il contratto Consip PRINCO 2 prevede 30 giorni di periodo
-    di grazia.
+  dettaglio: Ricerca ed esportazione dei contenuti con eDiscovery (Standard) e strumenti di migrazione; il contratto Consip PRINCO 2 prevede 30 giorni di periodo di grazia.
   piani: 'eDiscovery (Standard): Business Premium, E3, E5; ricerca dei contenuti in tutti i piani'
   fonte_m365:
   - url: https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description
@@ -3104,6 +4039,15 @@ requisiti:
     autorevolezza: A
     rif: Capitolato tecnico § 4.2.2, p. 8 (valutazione ex art. 68 per evitare il lock-in)
   misurabile: Esportare 3 caselle, 2 siti e 1 team; reimportarli in un sistema diverso; contare gli elementi persi e le giornate di lavoro (prova di uscita).
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Obbligo contrattuale PRINCO 2 (exit strategy) e obbligo di legge: Data Act art. 25 e 30, ACN IP.PO-01 (criterio b).'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.6, p. 16
+    testo: il Fornitore si obbliga a esportare i dati in un formato che andrà stabilito in accordo con l’Amministrazione
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-01
   area: identità e accessi
   requisito: Directory centrale di utenti e gruppi per tutti i servizi.
@@ -3134,6 +4078,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.9, Tabelle 51 «Anforderungen User*innen/Gruppen-Synchronisation», p. 68 del PDF
   misurabile: Creare 100 utenti e 10 gruppi via file CSV e via API; verificare che compaiano in posta, chat e file.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: rubrica globale con l''anagrafica degli utenti, alimentata via LDAP.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 10
+    testo: utilizzando almeno il protocollo LDAP (Lightweight Directory Access Protocol)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-02
   area: identità e accessi
   requisito: Sincronizzazione con la directory esistente dell'ente (Active Directory o LDAP) come unica fonte.
@@ -3161,6 +4114,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.9, Tabelle 51 «Anforderungen User*innen/Gruppen-Synchronisation», p. 68 del PDF
   misurabile: Collegare la directory di prova; modificare un attributo e disattivare un utente; misurare il ritardo di propagazione.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: alimentazione automatica dai flussi dell''ente via LDAP.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 10
+    testo: da realizzarsi tramite procedure automatiche, partendo da flussi dati resi disponibili dall’Amministrazione
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-03
   area: identità e accessi
   requisito: Accesso unico (single sign-on) a servizi e applicazioni dell'ente con protocolli standard (SAML, OpenID Connect).
@@ -3189,6 +4151,15 @@ requisiti:
     rif: § 2.5, p. 15
     testo: Single-Sign-On
   misurabile: Collegare un'applicazione SAML e una OpenID Connect dell'ente; verificare accesso e uscita unici.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: In PRINCO 2 il single sign-on è caratteristica ulteriore (§ 2.4.1) e servizio complementare (§ 2.5).
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: integrazione della modalità di autenticazione … con il Directory Service in uso presso l’Amministrazione, allo scopo di consentire la funzionalità di Single Sign-On
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-04
   area: identità e accessi
   requisito: Autenticazione a più fattori per tutti gli utenti.
@@ -3212,6 +4183,15 @@ requisiti:
     rif: § 2.5, p. 15
     testo: autenticazione a più fattori
   misurabile: Attivare la MFA per 50 utenti con app, chiave FIDO2 e SMS; misurare richieste di assistenza nella prima settimana.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: 'Misura minima di sicurezza nominata dalla direttiva NIS2 (D.Lgs. 138/2024) per i soggetti NIS. Caso limite: PRINCO la mette tra i servizi complementari (§ 2.5) e la NIS2 dice «se del caso».'
+  classe_fonte:
+    documento: Direttiva (UE) 2022/2555 (NIS2), recepita con D.Lgs. 138/2024
+    rif: art. 21, par. 2, lett. j)
+    testo: uso di soluzioni di autenticazione a più fattori o di autenticazione continua
+    url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+    autorevolezza: A
 - id: ID-05
   area: identità e accessi
   requisito: Accesso condizionato in base a rischio, dispositivo, luogo e applicazione.
@@ -3234,6 +4214,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.10, Tabelle 53 «Anforderungen Funktionalitäten beschränken», p. 70 del PDF
   misurabile: Creare un criterio che richiede dispositivo gestito per i file; verificare il blocco da un PC personale.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Accesso condizionato: funzione di sicurezza avanzata, non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-06
   area: identità e accessi
   requisito: Reimpostazione autonoma della password da parte dell'utente.
@@ -3257,6 +4246,15 @@ requisiti:
     rif: § 2.3.1, p. 10
     testo: procedure automatiche per il recupero delle credenziali
   misurabile: Un utente reimposta la password dallo smartphone; misurare il tempo e verificarne la propagazione alla directory locale.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 10, punto 11
+    testo: procedure automatiche per il recupero delle credenziali di accesso
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-07
   area: identità e accessi
   requisito: Regole sulle password e cambio obbligatorio al primo accesso.
@@ -3285,6 +4283,15 @@ requisiti:
     rif: § 2.3.1, p. 10
     testo: personalizzazione delle policy di sicurezza
   misurabile: Creare un utente con password temporanea; verificare il cambio obbligatorio al primo accesso.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 11
+    testo: dovrà essere previsto che il primo cambio password avvenga al primo accesso del singolo utente
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-08
   area: identità e accessi
   requisito: Federazione con un sistema di identità esterno dell'ente (SAML, WS-Federation).
@@ -3303,6 +4310,15 @@ requisiti:
     motivo: enti con un proprio sistema di identità o con identità regionali
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Federare il dominio con un fornitore di identità open source (es. Keycloak) e verificare l'accesso.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Federazione con un sistema di identità esterno: rientra nei servizi di gestione delle identità complementari di PRINCO 2.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.5, pp. 15–16 (caratteristiche complementari, da Appalto Specifico)
+    testo: Servizi di gestione delle identità, con i quali le Amministrazioni potranno utilizzare funzioni di Single-Sign-On
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-09
   area: identità e accessi
   requisito: Ruoli di amministrazione delegati e limitati.
@@ -3332,6 +4348,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.10, Tabelle 53 «Anforderungen Funktionalitäten beschränken», p. 70 del PDF
   misurabile: Creare un ruolo che gestisce solo le password di un ufficio; verificare che non possa leggere la posta.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Ruoli amministrativi delegati: buona pratica di controllo degli accessi (NIS2 art. 21, par. 2, lett. i) ma senza un obbligo specifico per la suite; non in PRINCO. Caso limite.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-10
   area: identità e accessi
   requisito: Gestione dei privilegi amministrativi «al bisogno», con approvazione e scadenza.
@@ -3350,6 +4375,15 @@ requisiti:
     motivo: riduce i rischi da account amministrativi (NIS2)
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Un amministratore chiede il ruolo per 2 ore; un secondo approva; verificare la revoca automatica nel registro.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Privilegi «al bisogno»: sicurezza avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-11
   area: identità e accessi
   requisito: Revisione periodica degli accessi a gruppi e applicazioni.
@@ -3368,6 +4402,15 @@ requisiti:
     motivo: utile negli enti grandi
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Avviare una revisione trimestrale di un gruppo di 50 persone e verificare la rimozione degli accessi non confermati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Revisione periodica degli accessi: sicurezza avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-12
   area: identità e accessi
   requisito: Creazione e chiusura automatica degli account dal sistema del personale, anche verso applicazioni terze (SCIM).
@@ -3391,6 +4434,15 @@ requisiti:
     rif: § 2.3, p. 9
     testo: attivazione delle funzionalità anche attraverso API
   misurabile: Simulare una cessazione nel sistema del personale; verificare la disattivazione in tutti i servizi entro 1 ora.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo comune a tutti i bundle PRINCO 2: API anche per l''integrazione con i sistemi del personale.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3, p. 9
+    testo: attivazione delle funzionalità anche attraverso API, anche per integrazione con sistemi di gestione del personale
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-13
   area: identità e accessi
   requisito: Gruppi di lavoro creati dagli utenti con regole e scadenza.
@@ -3409,6 +4461,15 @@ requisiti:
     motivo: evita richieste all'informatica per ogni gruppo
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Un utente crea un gruppo con nome conforme alla regola; il gruppo scade dopo 180 giorni senza attività.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Gruppi creati dagli utenti con scadenza: funzione di governo avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-14
   area: identità e accessi
   requisito: Accesso senza password con biometria o chiave di sicurezza.
@@ -3427,6 +4488,15 @@ requisiti:
     motivo: migliora la sicurezza ma richiede hardware adatto
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Configurare l'accesso con chiave FIDO2 su 5 postazioni; misurare gli accessi falliti in una settimana.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Accesso senza password: richiede hardware adatto; sicurezza avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: ID-15
   area: identità e accessi
   requisito: Rilevamento di accessi a rischio (credenziali rubate, viaggi impossibili).
@@ -3445,6 +4515,15 @@ requisiti:
     motivo: richiede personale che segua gli avvisi
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Simulare un accesso da un paese insolito; verificare avviso e blocco.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Rilevamento di accessi a rischio: sicurezza avanzata (servizi di sicurezza complementari in PRINCO 2).'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.5, pp. 15–16 (caratteristiche complementari, da Appalto Specifico)
+    testo: Funzionalità e Servizi di sicurezza (sandboxing, antispam, antimalware, Data Loss Prevention etc)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: AMM-01
   area: identità e accessi
   requisito: Console di amministrazione web unica e gestione da riga di comando.
@@ -3468,6 +4547,15 @@ requisiti:
     rif: § 2.3.1, p. 11
     testo: gestione amministrativa da parte del personale tecnico
   misurabile: Eseguire 10 compiti comuni (nuovo utente, reset, licenza, lista, quota) dalla console e da script; misurare i minuti.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: 'Requisito minimo PRINCO 2: gestione amministrativa via interfaccia web sicura.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.1 «Requisiti minimi» di e-mail, p. 11
+    testo: sia per l’accesso alle caselle sia per la gestione amministrativa da parte del personale tecnico dell’amministrazione
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: AMM-02
   area: identità e accessi
   requisito: Caricamento massivo degli utenti da file.
@@ -3486,6 +4574,15 @@ requisiti:
     motivo: utile all'avvio
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Caricare 500 utenti da CSV e contare gli errori.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Caricamento massivo da file: comodità; l''alimentazione automatica è già in ID-02 e l''API in ID-12.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: IA-01
   area: intelligenza artificiale
   requisito: Assistente conversazionale di IA generativa con protezione dei dati dell'ente.
@@ -3517,6 +4614,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, Gold (Office 365 E1), p. 2
     testo: M365 Copilot Chat - strumenti di Intelligenza artificiale
   misurabile: Porre 20 domande standard (riassunti, bozze, traduzioni); valutare correttezza 1–5 e verificare dove sono trattati i dati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Assistente di IA: funzionalità integrativa o licenza aggiuntiva dei marchi; non in PRINCO né imposta da norme.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: IA-02
   area: intelligenza artificiale
   requisito: 'IA dentro le app d''ufficio e la posta: bozze, riassunti, riscritture.'
@@ -3546,6 +4652,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2, Tabelle 2 «Funktionsbereiche M365», area «Künstliche Intelligenz», pp. 22–23 (p. 23–24 del PDF)
   misurabile: Far riassumere 10 thread di posta e 5 documenti lunghi; valutare errori e omissioni rispetto a un riassunto umano.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Assistente di IA: funzionalità integrativa o licenza aggiuntiva dei marchi; non in PRINCO né imposta da norme.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: IA-03
   area: intelligenza artificiale
   requisito: IA che usa i documenti, la posta e le chat dell'ente per rispondere (rispettando i permessi).
@@ -3564,6 +4679,15 @@ requisiti:
     motivo: richiede prima una pulizia dei permessi per evitare l'esposizione di dati
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Chiedere 10 informazioni presenti in documenti con permessi diversi; verificare che l'IA non mostri contenuti non autorizzati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Assistente di IA: funzionalità integrativa o licenza aggiuntiva dei marchi; non in PRINCO né imposta da norme.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: IA-04
   area: intelligenza artificiale
   requisito: Riassunto, trascrizione e punti di azione delle riunioni con IA.
@@ -3582,6 +4706,15 @@ requisiti:
     motivo: 'verbali: utile ma da verificare sempre'
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Generare il verbale di 3 riunioni in italiano e confrontarlo con il verbale umano (decisioni mancanti o errate).
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Assistente di IA: funzionalità integrativa o licenza aggiuntiva dei marchi; non in PRINCO né imposta da norme.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: IA-05
   area: intelligenza artificiale
   requisito: Agenti e assistenti personalizzati su procedure dell'ente.
@@ -3600,6 +4733,15 @@ requisiti:
     motivo: sperimentale nelle PA
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Creare un assistente sulle FAQ del personale (50 domande); misurare le risposte corrette.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Assistente di IA: funzionalità integrativa o licenza aggiuntiva dei marchi; non in PRINCO né imposta da norme.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità integrative sono specifiche di ciascun prodotto e sono anch’esse da considerarsi facoltative
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: IA-06
   area: intelligenza artificiale
   requisito: Controlli di sicurezza e conformità sull'uso dell'IA (prevenzione perdita dati, registri).
@@ -3618,6 +4760,15 @@ requisiti:
     motivo: condizione per usare l'IA nel rispetto del GDPR e dell'AI Act
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Impostare una regola che impedisce all'IA di usare file con etichetta «riservato»; verificarla con 5 prove.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Controlli sull''uso dell''IA: servono solo se si adotta l''IA (ancillare a sua volta).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-01
   area: sicurezza e conformità
   requisito: 'Protezione avanzata da phishing: analisi di link e allegati al momento del clic, anche in chat e file.'
@@ -3658,6 +4809,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, funzionalità integrative, p. 2
     testo: Safe Attachments (protezione degli allegati)
   misurabile: Inviare 20 messaggi di phishing di prova (link e allegati) da un dominio esterno; contare quelli bloccati o neutralizzati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Protezione avanzata (analisi al clic, sandbox): in PRINCO 2 è servizio complementare. L''antiphishing di base è nel nucleo con POSTA-15.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.5, pp. 15–16 (caratteristiche complementari, da Appalto Specifico)
+    testo: Funzionalità e Servizi di sicurezza (sandboxing, antispam, antimalware, Data Loss Prevention etc)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-02
   area: sicurezza e conformità
   requisito: Simulazioni di phishing e formazione del personale.
@@ -3676,6 +4836,15 @@ requisiti:
     motivo: la formazione si può fare anche con altri strumenti
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Lanciare una campagna simulata a 200 utenti; misurare percentuale di clic e di segnalazioni.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Simulazioni di phishing: formazione, non funzione della suite.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-03
   area: sicurezza e conformità
   requisito: Analisi antivirus dei file caricati e condivisi.
@@ -3698,6 +4867,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.10, Tabelle 52 «Anforderungen Monitoring und Threat Detection», p. 68 del PDF
   misurabile: Caricare il file EICAR e un documento con macro malevola di prova; verificare blocco e avviso.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Antivirus sui file: PRINCO 2 lo chiede come minimo solo per la posta; per i file è servizio complementare. Caso limite (vedi note).'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.5, pp. 15–16 (caratteristiche complementari, da Appalto Specifico)
+    testo: Funzionalità e Servizi di sicurezza (sandboxing, antispam, antimalware, Data Loss Prevention etc)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-04
   area: sicurezza e conformità
   requisito: Protezione delle postazioni con rilevamento e risposta (EDR) su Windows, macOS, Linux, Android, iOS.
@@ -3720,6 +4898,15 @@ requisiti:
     autorevolezza: B
     rif: Tabelle 7 «Analyse Nutzung M365 Untersuchungseinheit 1», area «Sicherheit und Compliance», p. 40 del PDF
   misurabile: Eseguire 10 tecniche di attacco simulate (es. Atomic Red Team) su 3 postazioni; contare quelle rilevate e il tempo di isolamento.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Protezione delle postazioni (EDR): sicurezza dell''endpoint, non oggetto di PRINCO. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-05
   area: sicurezza e conformità
   requisito: Correlazione degli incidenti tra posta, identità, postazioni e applicazioni cloud (XDR).
@@ -3742,6 +4929,15 @@ requisiti:
     autorevolezza: B
     rif: Tabelle 7 «Analyse Nutzung M365 Untersuchungseinheit 1», area «Sicherheit und Compliance», p. 40 del PDF
   misurabile: Simulare un attacco con phishing e movimento laterale; verificare che compaia come un unico incidente.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Correlazione degli incidenti (XDR): si basa sulla telemetria delle postazioni e sul centro operativo di sicurezza, servizi comprati a parte. Caso limite (vedi note).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-06
   area: sicurezza e conformità
   requisito: Scoperta delle applicazioni cloud usate senza autorizzazione.
@@ -3760,6 +4956,15 @@ requisiti:
     motivo: utile per il registro dei trattamenti
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Caricare i registri del proxy di una settimana e verificare l'elenco dei servizi cloud usati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Scoperta di applicazioni cloud non autorizzate (CASB): sicurezza avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-07
   area: sicurezza e conformità
   requisito: Punteggio di sicurezza con raccomandazioni di configurazione.
@@ -3778,6 +4983,15 @@ requisiti:
     motivo: misura e migliora la configurazione; utile per l'autovalutazione ACN
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Misurare il punteggio iniziale e dopo aver applicato 10 raccomandazioni; confrontarlo con le linee guida CCN-STIC-885A o NCSC Irlanda.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Punteggio di sicurezza: sicurezza avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-08
   area: sicurezza e conformità
   requisito: Registro di controllo delle attività di utenti e amministratori, consultabile e esportabile.
@@ -3788,8 +5002,7 @@ requisiti:
     titolo: Microsoft Purview service description
     aggiornato: '2026-11-18'
     autorevolezza: C
-    citazione: Microsoft Purview Audit (Standard) provides you with the ability to log and search for audited activities and power your forensic, IT, compliance,
-      and legal investigations.
+    citazione: Microsoft Purview Audit (Standard) provides you with the ability to log and search for audited activities and power your forensic, IT, compliance, and legal investigations.
     rif: § Microsoft Purview Audit (Standard)
     accesso: '2026-12-16'
   - url: https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-platform-service-description
@@ -3813,6 +5026,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.10, Tabelle 52 «Anforderungen Monitoring und Threat Detection», p. 68 del PDF
   misurabile: Eseguire 10 azioni note (lettura, condivisione, cancellazione, cambio permessi); ritrovarle nel registro e esportarle verso un SIEM.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: Obbligo del Garante di registrare gli accessi degli amministratori di sistema (conservati per almeno 6 mesi); PRINCO 2 chiede anche la registrazione delle transazioni di posta.
+  classe_fonte:
+    documento: Garante privacy, provvedimento 27/11/2008 «Misure e accorgimenti … amministratori di sistema» (doc. web 1577499)
+    rif: punto 4.5 «Registrazione degli accessi»
+    testo: Devono essere adottati sistemi idonei alla registrazione degli accessi logici (autenticazione informatica) ai sistemi di elaborazione e agli archivi elettronici da parte degli amministratori di sistema
+    url: https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/1577499
+    autorevolezza: A
 - id: SIC-09
   area: sicurezza e conformità
   requisito: Conservazione lunga dei registri di controllo (almeno 1 anno).
@@ -3831,6 +5053,15 @@ requisiti:
     motivo: indagini su incidenti scoperti tardi
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Verificare la data più vecchia del registro e il costo per estenderlo a 1 e a 10 anni.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Conservazione dei registri per almeno 1 anno: oltre il minimo del Garante (6 mesi, già in SIC-08).'
+  classe_fonte:
+    documento: Garante privacy, provvedimento 27/11/2008 «Misure e accorgimenti … amministratori di sistema» (doc. web 1577499)
+    rif: punto 4.5 «Registrazione degli accessi»
+    testo: devono essere conservate per un congruo periodo, non inferiore a sei mesi
+    url: https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/1577499
+    autorevolezza: A
 - id: SIC-10
   area: sicurezza e conformità
   requisito: Classificazione dei documenti e della posta con etichette di riservatezza, anche con cifratura.
@@ -3842,8 +5073,7 @@ requisiti:
     aggiornato: '2026-11-25'
     autorevolezza: C
     citazione: Manual, default, and mandatory sensitivity
-    rif: 'p. 8, sezione «Information protection», riga «Manual, default, and mandatory sensitivity labeling in Microsoft 365 apps» (verificata a vista: nel testo
-      estratto la riga va a capo)'
+    rif: 'p. 8, sezione «Information protection», riga «Manual, default, and mandatory sensitivity labeling in Microsoft 365 apps» (verificata a vista: nel testo estratto la riga va a capo)'
     accesso: '2026-12-16'
   - url: https://go.microsoft.com/fwlink/?linkid=2139145
     titolo: Modern Work Plan Comparison – Enterprise (PDF, creato il 25/11/2026)
@@ -3866,6 +5096,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2, Tabelle 2 «Funktionsbereiche M365», area «Sicherheit und Compliance», pp. 22–23 (p. 23–24 del PDF)
   misurabile: Creare 4 etichette (pubblico, interno, riservato, riservato cifrato); applicarle a 20 file; verificare che un esterno non apra il file cifrato.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Etichette di riservatezza: in PRINCO 2 caratteristica ulteriore; conformità avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.4.1, pp. 13–14 (caratteristiche ulteriori, Bundle Posta)
+    testo: per esempio, Public, Reserved, Confidential
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-11
   area: sicurezza e conformità
   requisito: 'Prevenzione della perdita di dati (DLP) su posta e file: blocco o avviso per dati sensibili (codici fiscali, IBAN, dati sanitari).'
@@ -3900,6 +5139,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2, Tabelle 2 «Funktionsbereiche M365», area «Sicherheit und Compliance», pp. 22–23 (p. 23–24 del PDF)
   misurabile: Inviare all'esterno 10 messaggi con codici fiscali e IBAN di prova; contare blocchi e avvisi; ripetere con file condivisi.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'DLP: in PRINCO 2 servizio complementare; conformità avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.5, pp. 15–16 (caratteristiche complementari, da Appalto Specifico)
+    testo: Funzionalità e Servizi di sicurezza (sandboxing, antispam, antimalware, Data Loss Prevention etc)
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-12
   area: sicurezza e conformità
   requisito: Regole di conservazione e cancellazione automatica di posta, file e chat.
@@ -3936,6 +5184,15 @@ requisiti:
     testo: Funzionalità avanzate di conservazione dei dati e supporto agli obblighi normativi
   misurabile: 'Creare un criterio «posta: 10 anni, chat: 2 anni»; verificare che un messaggio cancellato dall''utente resti recuperabile.'
   nota: La conservazione a norma dei documenti amministrativi (CAD art. 44) è un servizio diverso, affidato a conservatori qualificati.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Regole di conservazione: la conservazione a norma dei documenti amministrativi sta nel protocollo e nella gestione documentale; nessuna norma la impone alla suite. Caso limite (vedi note).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-13
   area: sicurezza e conformità
   requisito: Blocco legale dei contenuti di una persona o di un procedimento.
@@ -3959,6 +5216,15 @@ requisiti:
     rif: Appendice 1 al CT, Listino Microsoft, File Storage Silver, p. 1
     testo: Conservazione legale (Legal Hold)
   misurabile: Mettere in blocco la casella di un utente; l'utente cancella 50 messaggi; verificare che restino ricercabili.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Blocco legale: conformità avanzata (eDiscovery).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-14
   area: sicurezza e conformità
   requisito: Ricerca ed esportazione dei contenuti per indagini, accesso agli atti e richieste dell'autorità.
@@ -3977,6 +5243,15 @@ requisiti:
     motivo: accesso agli atti (L. 241/1990), accesso civico, indagini
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Cercare tutti i messaggi e file con una parola in un periodo per 5 utenti; esportarli in PST/EML e file originali; misurare il tempo.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Ricerca ed esportazione per indagini (eDiscovery): conformità avanzata; l''accesso agli atti si serve dalla gestione documentale.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-15
   area: sicurezza e conformità
   requisito: Archiviazione immodificabile di documenti dichiarati «record».
@@ -4003,6 +5278,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.8, Tabelle 43 «Anforderungen Backup und Compliance», p. 64 del PDF
   misurabile: Dichiarare record 10 file; verificare che non si possano modificare né cancellare.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Archiviazione immodificabile («record»): la conservazione a norma è un sistema separato.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-16
   area: sicurezza e conformità
   requisito: Cifratura dei dati a riposo e in transito.
@@ -4031,6 +5315,15 @@ requisiti:
     rif: § 2.3, p. 9
     testo: TLS e IPSEC VPN
   misurabile: Verificare TLS 1.2+ su tutti gli endpoint con un analizzatore; chiedere la documentazione della cifratura a riposo (gestione delle chiavi).
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (cifratura a riposo per posta e file; TLS per tutti i bundle) e misura dell'art. 32 GDPR.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3.2 «Requisiti minimi» Documentale, p. 12
+    testo: cifratura at-rest
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-17
   area: sicurezza e conformità
   requisito: Chiavi di cifratura gestite dall'ente.
@@ -4053,6 +5346,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2 e trasversale «Souveränität» (la sovranità attraversa i quattro punti di vista, § 1.2, p. 3)
   misurabile: Configurare le chiavi in un modulo hardware dell'ente; revocarle in prova e verificare che i dati diventino illeggibili.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Chiavi gestite dall''ente: obbligatorie solo per i dati critici (ACN, Allegato 3, req. 9_C e 11_C); PRINCO tratta dati ordinari. Caso limite (vedi note).'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 4 «Qualificazione del dato – ACN», p. 17
+    testo: La tipologia di dato trattato è quello Ordinario.
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-18
   area: sicurezza e conformità
   requisito: Approvazione esplicita dell'ente prima che il fornitore acceda ai dati per assistenza.
@@ -4071,6 +5373,15 @@ requisiti:
     motivo: controllo degli accessi del fornitore (sovranità, GDPR art. 28)
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Aprire un caso di assistenza che richiede accesso ai dati e verificare che arrivi la richiesta di approvazione.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Approvazione dell''accesso del fornitore: garanzia di sovranità, non obbligo per i dati ordinari.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-19
   area: sicurezza e conformità
   requisito: Barriere che impediscono la comunicazione tra gruppi separati (es. uffici con conflitto di interessi).
@@ -4089,6 +5400,15 @@ requisiti:
     motivo: casi particolari (es. uffici ispettivi)
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Impostare una barriera tra due gruppi; verificare che non possano chattare né condividere file.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Barriere informative: casi particolari.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-20
   area: sicurezza e conformità
   requisito: Strumenti di valutazione della conformità normativa (checklist, punteggio).
@@ -4107,6 +5427,15 @@ requisiti:
     motivo: le PA usano le checklist di AgID, ACN e del Garante
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Verificare se esiste un modello di valutazione per NIS2 o per le misure minime AgID.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Strumenti di valutazione della conformità: conformità avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-21
   area: sicurezza e conformità
   requisito: Dati conservati e trattati nell'Unione europea.
@@ -4129,21 +5458,27 @@ requisiti:
     autorevolezza: A
     rif: § 3 (Strategia Cloud Italia), p. 5
     testo: Strategia Cloud Italia
-  misurabile: Leggere nel contratto e nella documentazione l'elenco delle eccezioni al confine UE e dei sub-responsabili extra-UE; verificare la regione del tenant
-    nella console.
+  misurabile: Leggere nel contratto e nella documentazione l'elenco delle eccezioni al confine UE e dei sub-responsabili extra-UE; verificare la regione del tenant nella console.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Dati nell''UE: il GDPR permette trasferimenti con garanzie, quindi non è un obbligo assoluto; l''ACN chiede l''UE per i metadati salvo motivazione (Allegato 3, 2_O). Caso limite (vedi note).'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-22
   area: sicurezza e conformità
   requisito: Dati conservati in Italia.
-  dettaglio: 'Residenza in una regione locale con il componente a pagamento Advanced Data Residency (o Multi-Geo). Elenco delle regioni locali e presenza dell''Italia:
-    [da verificare].'
+  dettaglio: 'Residenza in una regione locale con il componente a pagamento Advanced Data Residency (o Multi-Geo). Elenco delle regioni locali e presenza dell''Italia: [da verificare].'
   piani: componente aggiuntivo
   fonte_m365:
   - url: https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-what-is-data-residency
     titolo: What is data residency for Microsoft 365
     aggiornato: '2026-12-15'
     autorevolezza: C
-    citazione: 'Advanced Data Residency subscription: provides Data Residency commitments for certain Microsoft 365 Core Services and Microsoft 365 Expanded Services
-      in Local Region Geographies.'
+    citazione: 'Advanced Data Residency subscription: provides Data Residency commitments for certain Microsoft 365 Core Services and Microsoft 365 Expanded Services in Local Region Geographies.'
     rif: § Microsoft 365 Durable Commitments on Data Location
     accesso: '2026-12-16'
   priorita_pa:
@@ -4151,6 +5486,15 @@ requisiti:
     motivo: richiesto da alcuni enti per dati strategici o critici (Strategia Cloud Italia)
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Chiedere al fornitore l'impegno scritto sulla localizzazione in Italia di posta, file e chat e il costo dell'aggiunta.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Dati in Italia: nessun obbligo per i dati ordinari.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-23
   area: sicurezza e conformità
   requisito: Disponibilità garantita del servizio di almeno il 99,9% al mese, con crediti in caso di disservizio.
@@ -4178,6 +5522,15 @@ requisiti:
     autorevolezza: A
     rif: § 5.3.1 «Crediti di servizio», p. 11
   misurabile: Raccogliere per 12 mesi i dati del pannello di stato e confrontarli con lo SLA; calcolare i crediti dovuti.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Livello di servizio minimo PRINCO 2; crediti di servizio PRINCO 3.
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.6, p. 16
+    testo: Per tutti e cinque i bundle funzionali è richiesta una disponibilità del servizio pari al 99,9%
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-24
   area: sicurezza e conformità
   requisito: Certificazioni di sicurezza del fornitore (ISO/IEC 27001, CSA STAR) e qualificazione ACN dei servizi cloud.
@@ -4201,6 +5554,15 @@ requisiti:
     rif: § 2.3, p. 9
     testo: certificazioni ISO 27001 e CSA Star
   misurabile: Verificare nel catalogo ACN livello e data della qualificazione e scaricare i certificati ISO in corso di validità.
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo PRINCO 2 (ISO 27001, CSA STAR) e obbligo di qualificazione ACN (criterio b).
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3, p. 9
+    testo: certificazioni ISO 27001 e CSA Star (almeno Self Assessment) riferibili al cloud provider erogatore dei servizi
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-25
   area: sicurezza e conformità
   requisito: Stato del servizio, avvisi di disservizio e preavviso delle modifiche.
@@ -4219,6 +5581,15 @@ requisiti:
     motivo: pianificare formazione e assistenza
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Contare per 3 mesi le modifiche annunciate e il preavviso medio in giorni.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Stato del servizio: utile al controllo dei livelli di servizio, ma non requisito minimo. Caso limite.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.3.1, p. 12
+    testo: apposite dashboard messe a disposizione da parte del CSP in ragione delle proprie politiche commerciali
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-26
   area: sicurezza e conformità
   requisito: Rapporti di utilizzo dei servizi per ufficio e per utente.
@@ -4242,6 +5613,15 @@ requisiti:
     rif: § 2.5, p. 16
     testo: servizi di reportistica
   misurabile: Estrarre l'uso di posta, file e riunioni degli ultimi 90 giorni; individuare le licenze inutilizzate.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Rapporti di utilizzo: in PRINCO 2 servizio complementare.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.5, pp. 15–16 (caratteristiche complementari, da Appalto Specifico)
+    testo: servizi di reportistica
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-27
   area: sicurezza e conformità
   requisito: Accesso limitato (solo browser, senza download) da dispositivi non gestiti.
@@ -4264,11 +5644,19 @@ requisiti:
     autorevolezza: B
     rif: § 8.10, Tabelle 53 «Anforderungen Funktionalitäten beschränken», p. 70 del PDF
   misurabile: 'Da un PC personale aprire un file: verificare che si possa leggere nel browser ma non scaricare né stampare.'
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Accesso limitato da dispositivi non gestiti: accesso condizionato, sicurezza avanzata.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: SIC-28
   area: sicurezza e conformità
   requisito: Conformità delle interfacce ai requisiti di accessibilità (EN 301 549, WCAG 2.1 AA).
-  dettaglio: Il fornitore dichiara l'impegno all'accessibilità e rimanda all'Office Accessibility Center; le dichiarazioni di conformità (ACR/VPAT) sono pubblicate
-    a parte [da verificare].
+  dettaglio: Il fornitore dichiara l'impegno all'accessibilità e rimanda all'Office Accessibility Center; le dichiarazioni di conformità (ACR/VPAT) sono pubblicate a parte [da verificare].
   piani: Business Basic, Standard, Premium; Office 365 E1, E3, E5; Microsoft 365 E3, E5, E7; F3
   fonte_m365:
   - url: https://learn.microsoft.com/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-service-description
@@ -4291,6 +5679,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.5, Tabelle 33 «Anforderungen Barrierefreiheit», p. 55 del PDF
   misurabile: Prova con lettore di schermo (NVDA) su 10 compiti comuni (leggere posta, entrare in riunione, modificare un documento); contare i compiti completati.
+  classe: nucleo
+  classe_criterio: b
+  classe_motivo: Obbligo di accessibilità degli strumenti informatici acquistati dalla PA e messi a disposizione dei dipendenti (L. 4/2004, art. 4, cc. 1 e 4; EN 301 549 tramite le Linee guida AgID).
+  classe_fonte:
+    documento: Legge 9 gennaio 2004, n. 4
+    rif: art. 4, c. 4 (testo vigente dal 16/07/2022)
+    testo: I datori di lavoro pubblici e privati pongono a disposizione del dipendente con disabilità la strumentazione [hardware e software e la tecnologia assistiva adeguata]
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2004-01-09;4~art4
+    autorevolezza: A
 - id: APP-01
   area: low-code, BI e automazione
   requisito: Creazione di piccole applicazioni senza programmare, collegate ai dati dell'ente.
@@ -4317,6 +5714,15 @@ requisiti:
     autorevolezza: B
     rif: Tabelle 7 «Analyse Nutzung M365 Untersuchungseinheit 1», area «Low Code Entwicklung, Business Intelligence und Automatisierung», p. 40 del PDF
   misurabile: Costruire un'app di richiesta ferie con approvazione; misurare le ore di sviluppo e verificare se serve una licenza premium.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Low-code: funzione specifica di prodotto, non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: APP-02
   area: low-code, BI e automazione
   requisito: Automazione dei flussi di lavoro tra servizi (approvazioni, notifiche, copie di file).
@@ -4343,6 +5749,15 @@ requisiti:
     autorevolezza: B
     rif: Tabelle 7 «Analyse Nutzung M365 Untersuchungseinheit 1», area «Low Code Entwicklung, Business Intelligence und Automatisierung», p. 40 del PDF
   misurabile: Creare un flusso «allegato ricevuto → salva nella cartella di ufficio → notifica in chat»; contare le esecuzioni fallite in un mese.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Automazione dei flussi: low-code, non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: APP-03
   area: low-code, BI e automazione
   requisito: Cruscotti e report di analisi dei dati condivisi con i colleghi.
@@ -4369,6 +5784,15 @@ requisiti:
     autorevolezza: B
     rif: Tabelle 7 «Analyse Nutzung M365 Untersuchungseinheit 1», area «Low Code Entwicklung, Business Intelligence und Automatisierung», p. 40 del PDF
   misurabile: Pubblicare un cruscotto da un CSV di 1 milione di righe; condividerlo con 10 persone; esportare i dati in formato aperto.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Cruscotti e BI: non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: APP-04
   area: low-code, BI e automazione
   requisito: Interfaccia di programmazione unica (API REST) per leggere e scrivere posta, calendari, file, utenti e chat.
@@ -4392,6 +5816,15 @@ requisiti:
     rif: § 2.3, p. 9
     testo: attivazione delle funzionalità anche attraverso API
   misurabile: 'Con uno script: creare un utente, inviare un messaggio, caricare un file, leggere un calendario; misurare limiti di frequenza.'
+  classe: nucleo
+  classe_criterio: a
+  classe_motivo: Requisito minimo comune a tutti i bundle PRINCO 2 (API); è anche la base tecnica della portabilità (ACN IP.PO-01).
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.3, p. 9
+    testo: attivazione delle funzionalità anche attraverso API
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: APP-05
   area: low-code, BI e automazione
   requisito: Integrazione con il protocollo informatico, la gestione documentale e i gestionali dell'ente.
@@ -4418,6 +5851,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2.2, Tabelle 2 «Funktionsbereiche M365», area «Low Code Entwicklung, Business Intelligence und Automatisierung», pp. 22–23 (p. 23–24 del PDF)
   misurabile: Elencare le integrazioni attive (protocollo, contabilità, personale); per ognuna verificare API usate e tempo per rifarla.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Integrazione con protocollo e gestionali: in PRINCO 2 è servizio complementare da Appalto Specifico. Caso limite: criterio di successo mancato nella BOSS.'
+  classe_fonte:
+    documento: Consip PRINCO 2 (ID 2693), Capitolato tecnico speciale
+    rif: § 2.5, pp. 15–16 (caratteristiche complementari, da Appalto Specifico)
+    testo: interfacciamento verso i sistemi dell’amministrazioni
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202693%20-%20PRINCO%202%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: APP-06
   area: low-code, BI e automazione
   requisito: Chatbot e assistenti nelle chat di lavoro costruiti dall'ente.
@@ -4436,6 +5878,15 @@ requisiti:
     motivo: sperimentale
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Creare un bot che risponde a 20 domande sul regolamento interno; misurare risposte corrette.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Chatbot dell''ente: sperimentale, non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: APP-07
   area: low-code, BI e automazione
   requisito: Componenti aggiuntivi nelle app d'ufficio (firma digitale, protocollo, modelli).
@@ -4458,6 +5909,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.5, Tabelle 32 «Integration mit Behördenprozessen und Dokumenten», p. 55 del PDF
   misurabile: Elencare i componenti aggiuntivi installati sulle postazioni dell'ente e verificare se esistono per le alternative.
+  classe: ancillare
+  classe_criterio: ancillare
+  classe_motivo: 'Componenti aggiuntivi nelle app d''ufficio: utili per firma e protocollo ma non in PRINCO.'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.2, p. 10
+    testo: le funzionalità base, che rappresentano le funzionalità core comuni a tutti i prodotti e sono da considerarsi obbligatorie
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-01
   area: sistema operativo e postazione
   requisito: Sistema operativo della postazione in edizione gestibile centralmente (Enterprise o Business).
@@ -4488,6 +5948,15 @@ requisiti:
     autorevolezza: B
     rif: § 3.2 «Abgrenzung der Analyse», p. 10 (il client resta Windows)
   misurabile: Inventariare edizioni e licenze di Windows installate; verificare quali funzioni Enterprise sono davvero usate.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Sistema operativo della postazione. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-02
   area: sistema operativo e postazione
   requisito: Gestione centralizzata di PC e dispositivi mobili (configurazione, app, conformità, cancellazione remota).
@@ -4521,6 +5990,15 @@ requisiti:
     autorevolezza: B
     rif: Tabelle 7 «Analyse Nutzung M365 Untersuchungseinheit 1», area «Sicherheit und Compliance», p. 40 del PDF
   misurabile: Registrare 20 dispositivi (Windows, Android, iOS); imporre cifratura e PIN; cancellare da remoto un dispositivo smarrito.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Gestione dei dispositivi (MDM). Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-03
   area: sistema operativo e postazione
   requisito: Protezione dei dati nelle app su dispositivi personali, senza gestire tutto il dispositivo.
@@ -4539,6 +6017,15 @@ requisiti:
     motivo: smartphone personali usati per lavoro
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Su un telefono personale impedire il copia-incolla dalla posta aziendale verso app private.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Protezione delle app sui dispositivi (MAM): gestione dei dispositivi. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-04
   area: sistema operativo e postazione
   requisito: Preparazione automatica dei nuovi PC consegnati direttamente all'utente.
@@ -4557,6 +6044,15 @@ requisiti:
     motivo: utile negli enti grandi
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Consegnare un PC nuovo a un utente e misurare i minuti fino alla postazione pronta.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Preparazione dei PC: gestione dei dispositivi. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-05
   area: sistema operativo e postazione
   requisito: Criteri di configurazione centralizzati per sistema operativo e app d'ufficio.
@@ -4579,6 +6075,15 @@ requisiti:
     autorevolezza: B
     rif: § 8.10, Tabelle 53 «Anforderungen Funktionalitäten beschränken», p. 70 del PDF
   misurabile: Applicare 20 criteri (blocco macro da internet, salvataggio predefinito in ODF, aggiornamenti) e verificarli su 5 PC.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Criteri di configurazione delle postazioni: gestione dei dispositivi. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-06
   area: sistema operativo e postazione
   requisito: Aggiornamenti automatici e controllati di sistema operativo e app.
@@ -4604,6 +6109,15 @@ requisiti:
     motivo: le vulnerabilità non corrette sono una causa principale degli incidenti
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Misurare la percentuale di postazioni aggiornate 7 e 30 giorni dopo un rilascio di sicurezza.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Aggiornamenti del sistema operativo e delle app sulla postazione: gestione dei dispositivi. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-07
   area: sistema operativo e postazione
   requisito: Cifratura del disco delle postazioni con chiavi custodite dall'ente.
@@ -4622,6 +6136,15 @@ requisiti:
     motivo: furto o smarrimento dei portatili
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Verificare su 20 portatili che il disco sia cifrato e che le chiavi di ripristino siano recuperabili dalla console.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Cifratura del disco: sicurezza della postazione (obbligo GDPR art. 32 soddisfatto con strumenti della postazione). Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-08
   area: sistema operativo e postazione
   requisito: Antivirus e firewall della postazione gestiti centralmente.
@@ -4640,6 +6163,15 @@ requisiti:
     motivo: protezione di base delle postazioni
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Verificare dalla console lo stato dell'antivirus su tutte le postazioni e la data delle firme.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Antivirus e firewall della postazione: sicurezza dell''endpoint. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-09
   area: sistema operativo e postazione
   requisito: Desktop virtuali o PC nel cloud per postazioni remote o temporanee.
@@ -4658,6 +6190,15 @@ requisiti:
     motivo: utile per lavoro remoto e continuità
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Pubblicare un desktop virtuale per 10 utenti e misurare latenza e costo mensile.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Desktop virtuali e PC nel cloud: infrastruttura di postazione. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-10
   area: sistema operativo e postazione
   requisito: Stampa gestita dal cloud senza server di stampa locali.
@@ -4680,6 +6221,15 @@ requisiti:
     autorevolezza: B
     rif: Teil 2, § 2.2 (stampa sicura fuori perimetro)
   misurabile: Collegare 3 stampanti e stampare da PC non nel dominio; contare i lavori disponibili al mese.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Stampa gestita: infrastruttura e hardware di stampa. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-11
   area: sistema operativo e postazione
   requisito: Assistenza remota agli utenti dalla console di gestione.
@@ -4698,6 +6248,15 @@ requisiti:
     motivo: molti enti usano già strumenti di assistenza remota
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Collegarsi a 5 postazioni con consenso dell'utente e registrare le sessioni.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Assistenza remota alle postazioni: gestione dei dispositivi. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
 - id: OS-12
   area: sistema operativo e postazione
   requisito: Analisi delle prestazioni e dei problemi delle postazioni.
@@ -4716,3 +6275,16 @@ requisiti:
     motivo: ottimizzazione del parco macchine
   fonte_requisito: 'nessuna fonte esterna: requisito ricavato dalla sola documentazione del fornitore'
   misurabile: Raccogliere per 30 giorni tempi di avvio e arresti anomali di 50 PC.
+  classe: fuori_perimetro
+  classe_criterio: fuori
+  classe_motivo: 'Analisi delle prestazioni delle postazioni: gestione dei dispositivi. Non è oggetto di PRINCO 2 né di PRINCO 3: l''oggetto è limitato a posta, file e collaborazione in SaaS. Si compra a parte (licenze Windows o gestione dei dispositivi tramite le convenzioni Consip di licenze Microsoft/EA, servizi di sicurezza delle postazioni, telefonia) [nome ed edizione della convenzione: da verificare].'
+  classe_fonte:
+    documento: Consip PRINCO 3 (ID 2928), Capitolato tecnico
+    rif: § 5.1, p. 10
+    testo: '1. Mail: per fornire alle amministrazioni caselle di posta elettronica; 2. File Storage: per consentire alle amministrazioni di conservare e condividere documenti; 3. Collaboration: per garantire alle amministrazioni di realizzare riunioni audio/video.'
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202928%20-%20DOC%20NON%20UFF.zip
+    autorevolezza: A
+classi_legenda:
+  nucleo: requisito minimo Consip PRINCO 2/3, obbligo di legge o funzione quotidiana degli scenari PoC BOSS 1-7 (D-42)
+  ancillare: funzione aggiuntiva o premium
+  fuori_perimetro: 'sistema operativo, postazione, telefonia, protezione delle postazioni: si compra a parte'

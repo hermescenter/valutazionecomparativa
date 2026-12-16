@@ -23,7 +23,7 @@ errori = []
 
 righe = []
 for r in req["requisiti"]:
-    riga = {"id": r["id"], "area": r["area"], "requisito": r["requisito"], "priorita": r["priorita_pa"] if isinstance(r["priorita_pa"], str) else r["priorita_pa"].get("livello"),
+    riga = {"id": r["id"], "area": r["area"], "requisito": r["requisito"], "priorita": r["priorita_pa"] if isinstance(r["priorita_pa"], str) else r["priorita_pa"].get("livello"), "classe": r.get("classe", ""),
             "m365": r.get("dettaglio", ""), "fonte_m365": (r.get("fonte_m365") or [{}])[0].get("url", ""), "prova": r.get("misurabile", ""), "soluzioni": {}}
     for s in alt:
         sid = s["soluzione"]["id"]
@@ -50,14 +50,18 @@ sintesi = []
 for s in alt:
     sid = s["soluzione"]["id"]
     sintesi.append({"id": sid, "nome": s["soluzione"]["nome"], "tutti": conta(sid), "essenziali": conta(sid, lambda r: r["priorita"] == "essenziale"),
+                    "nucleo": conta(sid, lambda r: r["classe"] == "nucleo"), "ancillari": conta(sid, lambda r: r["classe"] == "ancillare"),
                     "per_area": {a: conta(sid, lambda r, a=a: r["area"] == a) for a in aree}})
 if errori:
     sys.exit("\n".join(errori[:60]) + f"\n… {len(errori)} errori")
-out = {"titolo": req.get("titolo"), "n_requisiti": len(righe), "n_essenziali": sum(r["priorita"] == "essenziale" for r in righe),
+out = {"titolo": req.get("titolo"), "n_requisiti": len(righe), "n_essenziali": sum(r["priorita"] == "essenziale" for r in righe), "n_nucleo": sum(r["classe"] == "nucleo" for r in righe),
+       "n_ancillari": sum(r["classe"] == "ancillare" for r in righe), "n_fuori": sum(r["classe"] == "fuori_perimetro" for r in righe),
        "aree": aree, "stati": STATI, "sintesi": sintesi, "requisiti": righe,
        "schede": [{"id": s["soluzione"]["id"], "nome": s["soluzione"]["nome"], "versione": s["soluzione"].get("versione_valutata", ""),
                    "componenti": s["soluzione"].get("componenti", []), "scheda": s.get("scheda", {})} for s in alt]}
 (R / f"docs/_data/doc_{doc}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 for x in sintesi:
     t, e = x["tutti"], x["essenziali"]
+    n = x["nucleo"]
+    print(f"NUCLEO {n['coperti']:2}/{out['n_nucleo']} parziali {n['parziale']:2} non disp. {n['non_disponibile']:2} non verif. {n['non_verificato']:2} | ", end="")
     print(f"{x['nome'][:40]:40} coperti {t['coperti']:3}/{len(righe)}  parziali {t['parziale']:3}  no {t['non_disponibile']:3}  ?{t['non_verificato']:3} | essenziali coperti {e['coperti']:2}/{out['n_essenziali']} parziali {e['parziale']}")
