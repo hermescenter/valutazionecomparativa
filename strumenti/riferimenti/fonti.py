@@ -16,7 +16,9 @@ AMBITI = {a["id"]: a for a in base["ambiti"]}
 METODO = base["metodo"]  # componenti del metodo: sigla -> nome
 INDIPENDENZA = set(base["indipendenza"])
 COPRE = {"m365", "gw"}
-OBBLIGATORI = ["id", "titolo", "ente", "paese", "data", "url", "tipo", "indipendenza", "ambito", "copre", "metodo", "verificato", "sintesi", "uso"]
+TIPI_CIFRA = {"misurata", "dichiarata", "stimata", "preventivo", "listino", "base d'asta", "offerta", "aggiudicata"}
+AUTOREVOLEZZA = {"A": "norma, decisione, atto ufficiale, organo di controllo", "B": "studio pubblico o accademico con metodo esplicito", "C": "documentazione del produttore sul proprio prodotto", "D": "stampa, associazioni, studi pagati da un produttore"}
+OBBLIGATORI = ["autorevolezza", "id", "titolo", "ente", "paese", "data", "url", "tipo", "indipendenza", "ambito", "copre", "metodo", "verificato", "sintesi", "uso"]
 
 errori, ids = [], Counter()
 for f in base["fonti"]:
@@ -36,6 +38,16 @@ for f in base["fonti"]:
     for u in [f.get("url", "")] + [a["url"] for a in f.get("altri_url", [])]:
         if not re.match(r"https://", u or ""):
             errori.append(f"{fid}: url non https: {u}")
+    for c in f.get("dati_costo", []) or []:
+        for k in ("voce", "valore", "unita", "tipo_cifra"):
+            if c.get(k) in (None, ""):
+                errori.append(f"{fid}: dati_costo senza {k}: {c}")
+        if c.get("tipo_cifra") and c["tipo_cifra"] not in TIPI_CIFRA:
+            errori.append(f"{fid}: tipo_cifra sconosciuto {c['tipo_cifra']}")
+    if f.get("autorevolezza") not in AUTOREVOLEZZA:
+        errori.append(f"{fid}: autorevolezza deve essere A, B, C o D")
+    if f.get("verificato") is False and f.get("autorevolezza") != "D":
+        errori.append(f"{fid}: una fonte non verificata sull'originale è al massimo D")
     v = f.get("verificato")
     if v is not False and not re.match(r"\d{4}-\d{2}-\d{2}$", str(v)):
         errori.append(f"{fid}: verificato deve essere una data AAAA-MM-GG oppure false")
@@ -57,10 +69,11 @@ for f in base["fonti"]:
 
 uscita = {
     "versione": base["versione"], "aggiornato": gg(base["aggiornato"]),
-    "metodo": METODO, "ambiti": base["ambiti"],
+    "metodo": METODO, "ambiti": base["ambiti"], "autorevolezza": AUTOREVOLEZZA,
     "fonti": fonti,
     "conteggi": {"fonti": len(fonti), "verificate": sum(1 for f in fonti if f["verificato"]),
-                 "paesi": len({f["paese"] for f in fonti})},
+                 "paesi": len({f["paese"] for f in fonti}),
+                 "per_autorevolezza": {k: sum(1 for f in fonti if f["autorevolezza"] == k) for k in AUTOREVOLEZZA}},
 }
 (R / "docs/_data/fonti.json").write_text(json.dumps(uscita, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 c = uscita["conteggi"]

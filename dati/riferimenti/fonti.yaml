@@ -32,6 +32,7 @@ ambiti:
 fonti:
   # ---------- Confronti funzionali e prove d'uso ----------
   - id: CH-ZURIGO
+    autorevolezza: B
     titolo: "Evaluierung von «openDesk» als Second-Source-Lösung für Microsoft 365"
     ente: "Città di Zurigo (OIZ) e Berner Fachhochschule (IPST)"
     paese: CH
@@ -50,6 +51,7 @@ fonti:
     uso: "Le aree e i requisiti delle tabelle 4–56 sono l'ossatura delle righe della nostra matrice funzionale (riformulati, la licenza non è indicata). La scala a più stati («nella suite», «con componente open source di terzi», «con componente della comunità», «non disponibile») sostituisce il sì/no. L'elenco delle voci escluse dal prezzo (p. 25) è la lista di controllo del TCO."
     cautele: "Solo openDesk, solo versione web; licenze di confronto frontline (F3/F5), non E3/E5; prezzi da offerte non negoziate."
   - id: CH-BOSS
+    autorevolezza: A
     titolo: "Machbarkeitsstudie PoC BOSS; Beilage 1 Technischer Abschlussbericht; Beilage 2 Ergebnisbericht User Acceptance Test"
     ente: "Cancelleria federale svizzera (BK-DTI) e Ufficio federale dell'informatica (UFIT)"
     paese: CH
@@ -71,6 +73,7 @@ fonti:
     uso: "I 12 scenari e la scala 1–6 sono il nostro protocollo di prova d'uso, uguale per Microsoft 365, Google Workspace e le alternative, con soglie dichiarate prima. Le due opzioni (riserva d'emergenza, seconda piattaforma affiancata) diventano scenari intermedi tra «restare» e «uscire»."
     cautele: "Solo versione browser; partecipanti volontari; nessun confronto diretto con Microsoft 365 nella stessa prova; le schede degli scenari sono immagini."
   - id: CH-BFH-2024
+    autorevolezza: B
     titolo: "Studie zu Open-Source-Alternativen von Microsoft Services und Produkten in der Schweizerischen Bundesverwaltung (Teil 1 Backend, Teil 2 Frontend)"
     ente: "Berner Fachhochschule (R. Standtke, M. Tiede) per la Cancelleria federale"
     paese: CH
@@ -92,6 +95,7 @@ fonti:
     uso: "Elenco prodotto per prodotto riusabile anche nel testo, con attribuzione (CC BY 4.0). Lo schema di costo per taglia di ente e il metodo WSJF per ordinare le sostituzioni nel tempo entrano nel TCO e nel piano di uscita."
     cautele: "Febbraio 2024; riguarda il parco Microsoft in locale, non Microsoft 365 in cloud; incoerenza interna su Office online (Nextcloud Office o OnlyOffice)."
   - id: CH-DVS-ERANEOS
+    autorevolezza: B
     titolo: "Alternativen zu M365 und Konsequenzen bei einem Wechsel – Anschlussstudie zur Studie «Second Source»"
     ente: "Digitale Verwaltung Schweiz, redatto da Eraneos, con i Cantoni AG, BE, GE, SO, BL e il Liechtenstein"
     paese: CH
@@ -110,6 +114,7 @@ fonti:
     uso: "Le 4 dimensioni finanziarie e i principi del § 3.2.5 (completezza, neutralità tra investimento e spesa corrente, personale interno esplicito, effetti indiretti) sono la struttura del nostro TCO. Le 8 aree funzionali (comprese IA, sicurezza e sistema operativo) sono le colonne della matrice. Il rapporto 7–8 volte è citato come stima ex ante."
     cautele: "Stima ex ante su due amministrazioni tipo; esclusi calo di produttività e doppio esercizio; dettaglio delle pp. 37–89 non ancora letto."
   - id: FR-COUR-COMPTES
+    autorevolezza: A
     titolo: "Les outils bureautiques et collaboratifs au sein de l'État"
     ente: "Cour des comptes"
     paese: FR
@@ -133,6 +138,7 @@ fonti:
     uso: "Metodo del costo per postazione (licenze + prestazioni + personale, media su 5 anni) applicabile alle PA italiane con i dati di spesa; confronti tra ministeri come casi; il vincolo di cloud qualificato come esempio di requisito."
     cautele: "Dati dichiarati dai ministeri; la stima 100 € contro 250 € è della DINUM e la Corte chiede di affinarla."
   - id: NL-DIALOGIC-SCUOLA
+    autorevolezza: B
     titolo: "Afhankelijkheid en autonomie ten opzichte van bigtech-dienstverlening in het funderend onderwijs"
     ente: "Dialogic per il Ministero dell'Istruzione, Cultura e Scienza (OCW)"
     paese: NL
@@ -150,6 +156,7 @@ fonti:
     uso: "Le tre prospettive (valori pubblici, mercato, dipendenze strategiche) come griglia qualitativa; i prezzi educativi come esempio di prezzo che falsa il confronto."
     cautele: "Riguarda la scuola; prezzi da fonti di settore."
   - id: SE-SKATTEVERKET
+    autorevolezza: A
     titolo: "Inledande utredning avseende Microsoft 365"
     ente: "Skatteverket e Kronofogdemyndigheten"
     paese: SE
@@ -166,6 +173,7 @@ fonti:
     cautele: "Valutazione preliminare, diritto svedese, perimetro minimo."
   # ---------- Costo di uscita, sovranità ----------
   - id: NO-DIGDIR-EXIT
+    autorevolezza: A
     titolo: "Skiftende skydekke – En Skate-rapport om endringsevne i bruken av skytjenester (capitolo «Exit-kostnader»)"
     ente: "Digitaliseringsdirektoratet (Digdir) e consiglio Skate"
     paese: NO
@@ -186,6 +194,7 @@ fonti:
     uso: "Le 8 categorie sono le voci della nostra tabella del costo di uscita; le 7 opzioni gli scenari di decisione; gli 11 requisiti la lista di controllo «strategia di uscita» per le PA italiane. Il principio guida: non basta confrontare il prezzo della licenza attuale con il costo d'acquisto della nuova."
     cautele: "Modello qualitativo, senza numeri; riguarda il cloud in generale."
   - id: EU-CSF
+    autorevolezza: A
     titolo: "Cloud Sovereignty Framework (v1.2.1) e Implementation guidance, con il calcolatore"
     ente: "Commissione europea, DG DIGIT"
     paese: UE
@@ -207,6 +216,7 @@ fonti:
     uso: "Schema unico di sovranità per Microsoft 365, Google Workspace e le alternative in cloud, con la regola del minimo: un obiettivo debole non si compensa con gli altri."
     cautele: "Pensato per il cloud infrastrutturale; si basa su autodichiarazioni; i conteggi dei criteri non coincidono tra i documenti (39, 43, 48)."
   - id: DE-MUC-SOUVERAENITAETSCHECK
+    autorevolezza: B
     titolo: "Der Souveränitätscheck: Digitale Souveränität messbar machen"
     ente: "Città di Monaco di Baviera (IT-Referat) con la TU München"
     paese: DE
@@ -223,6 +233,7 @@ fonti:
     uso: "La scala 1–5 come sintesi leggibile per servizio, accanto allo schema europeo."
     cautele: "Il questionario non è pubblicato: il punteggio non è ancora riproducibile."
   - id: CH-GE-SOVRANITA
+    autorevolezza: A
     titolo: "Stratégie de souveraineté numérique de l'État de Genève – Synthèse"
     ente: "Repubblica e Cantone di Ginevra (DIN, OCSIN)"
     paese: CH
@@ -238,6 +249,7 @@ fonti:
     uso: "Il principio di proporzionalità: requisiti di sovranità diversi per criticità e dati, non un unico verdetto per tutta la PA."
     cautele: "Documento di indirizzo, senza criteri operativi pubblicati."
   - id: DK-PA-SOVRANITA
+    autorevolezza: B
     titolo: "Digital suverænitet i den offentlige sektor – Sammenfattende analyse"
     ente: "PA Consulting per il Ministero danese del Digitale, KL e Danske Regioner"
     paese: DK
@@ -256,6 +268,7 @@ fonti:
     cautele: "Taglio strategico, senza dati di costo; catalogo dei casi con incoerenze interne (Aarhus)."
   # ---------- Protezione dei dati e sicurezza ----------
   - id: NL-SLM-DPIA
+    autorevolezza: B
     titolo: "Strategisch Leveranciersmanagement Cloud: DPIA e verifiche su Microsoft 365 e Google Workspace (tra cui «Updated verification report Google Workspace Enterprise», 15/05/2024)"
     ente: "Governo olandese, Ministero della Giustizia e Sicurezza (SLM Rijk), con Privacy Company"
     paese: NL
@@ -276,6 +289,7 @@ fonti:
     uso: "Gli stessi titoli di rischio diventano la griglia comune di protezione dei dati per Microsoft 365 e Google Workspace; la guida alle impostazioni è un costo di configurazione da mettere nel TCO."
     cautele: "Le misure valgono per i contratti negoziati dal governo olandese; non si trasferiscono da sole a un ente italiano."
   - id: DK-DATATILSYNET-CHROMEBOOK
+    autorevolezza: A
     titolo: "Datatilsynet giver påbud i Chromebook-sag (2023-431-0001)"
     ente: "Datatilsynet, autorità danese di protezione dei dati"
     paese: DK
@@ -291,6 +305,7 @@ fonti:
     uso: "Il test tra finalità «originarie» e «derivate» si applica a Google Workspace e a Microsoft 365; l'invito a DPIA condivise tra enti è un modello per le PA italiane."
     cautele: "Riguarda la scuola e il diritto scolastico danese; l'esito successivo non è stato verificato."
   - id: CH-EFK-M365
+    autorevolezza: A
     titolo: "Prüfung der Sicherheit und Nutzbarkeit von Microsoft 365 (EFK-25121)"
     ente: "Controllo federale delle finanze (EFK/CDF)"
     paese: CH
@@ -309,6 +324,7 @@ fonti:
     uso: "Le domande dell'audit (accessi del fornitore, chiavi, backup fuori dal fornitore, cadenza dei controlli) sono la lista di controllo tecnica; il passaggio a E5 per la sicurezza è un costo da mettere nel TCO di Microsoft 365."
     cautele: "Audit di sicurezza e conformità, non di costi né di alternative."
   - id: IE-NCSC-O365
+    autorevolezza: A
     titolo: "Office 365 Secure Configuration Framework"
     ente: "National Cyber Security Centre (Irlanda)"
     paese: IE
@@ -325,6 +341,7 @@ fonti:
     cautele: "Del 2023, nomi di prodotto superati; non tratta Google Workspace."
   # ---------- Contesto ----------
   - id: EU-EP-ITRE-DIPENDENZE
+    autorevolezza: B
     titolo: "European Software and Cyber Dependencies (PE 778.576)"
     ente: "Parlamento europeo, commissione ITRE (studio di Visionary Analytics)"
     paese: UE
@@ -342,6 +359,7 @@ fonti:
     uso: "Solo contesto di mercato."
     cautele: "Il 90% riguarda le imprese, non la PA, e viene da elaborazioni commerciali."
   - id: EU-JRC-SOVRANITA
+    autorevolezza: B
     titolo: "Strengthening Digital Sovereignty in EU Public Governance – A strategic imperative (JRC147599)"
     ente: "Commissione europea, Centro comune di ricerca (JRC)"
     paese: UE
@@ -360,6 +378,7 @@ fonti:
     cautele: "Le cifre sono di seconda mano e di parte."
   # ---------- Casi di migrazione ----------
   - id: DE-SH-LANDTAG
+    autorevolezza: A
     titolo: "Risposta del governo all'interrogazione sulle licenze Microsoft (Drucksache 20/3911) e lettera alla commissione bilancio (Umdruck 20/5672)"
     ente: "Land Schleswig-Holstein, governo e Landtag"
     paese: DE
@@ -383,6 +402,7 @@ fonti:
     uso: "Ordini di grandezza dichiarati in atti parlamentari per le voci di costo di un'uscita reale (licenze residue, posta, file, directory) e per la sua durata."
     cautele: "Cifre del governo, non revisionate; il sito del Landtag oggi risponde 404 e gli atti si leggono dal Web Archive. La stampa che scrive «15 M€ l'anno» sbaglia."
   - id: FR-LYON
+    autorevolezza: A
     titolo: "Délibération 2022/1802 – Espace Numérique de l'Agent 2022-2026"
     ente: "Ville de Lyon, Conseil municipal"
     paese: FR
@@ -400,6 +420,7 @@ fonti:
     uso: "Le voci di preventivo (diritti d'uso, ospitalità, integrazione, pilotaggio, supporto, accompagnamento) come esempio di TCO di una migrazione."
     cautele: "Preventivo, non consuntivo."
   - id: NL-BELASTINGDIENST
+    autorevolezza: A
     titolo: "Kamerbrief «Overstap kantoorautomatisering» (2025-0000472024)"
     ente: "Paesi Bassi, Sottosegretario alle Finanze (amministrazione fiscale)"
     paese: NL
@@ -418,6 +439,7 @@ fonti:
     uso: "Esempio di clausola e di costo di uscita scritti prima di scegliere Microsoft 365: da confrontare con i 30 giorni di PRINCO 2."
     cautele: "Stima ex ante; il numero di postazioni non è nelle parti lette."
   - id: DE-BUND-OPENDESK
+    autorevolezza: A
     titolo: "Risposte del governo federale sulle licenze Microsoft e su openDesk (Drucksachen 21/5413 e 21/5502)"
     ente: "Bundestag, risposte del governo federale tedesco"
     paese: DE
@@ -438,6 +460,7 @@ fonti:
     uso: "Dato reale sull'adozione di openDesk e sugli aumenti di prezzo dichiarati dagli enti, da usare nel TCO come rischio di prezzo."
     cautele: "Le cifre della spesa federale per Microsoft stanno nella premessa delle interroganti, da fonti di stampa."
   - id: AT-BUNDESHEER
+    autorevolezza: A
     titolo: "Risposte parlamentari del Ministero della Difesa austriaco (637/AB del 2025; 11407/AB del 2022; 15009/AB del 2023)"
     ente: "Austria, Ministero federale della Difesa"
     paese: AT
@@ -457,6 +480,7 @@ fonti:
     uso: "Caso in cui la motivazione è la sovranità, non il costo: utile per la parte non monetaria della valutazione."
     cautele: "Numero di postazioni migrate solo da stampa; nessuna stima dei costi di migrazione."
   - id: DE-MUENCHEN-LIMUX
+    autorevolezza: A
     titolo: "Rathaus Umschau del 24/11/2017 (ritorno a Windows) e risposta dell'IT-Referat del 06/10/2025"
     ente: "Città di Monaco di Baviera"
     paese: DE
@@ -476,6 +500,7 @@ fonti:
     uso: "Caso di ritorno al proprietario: mostra che anche il rientro ha un costo di uscita, e che le cifre di stampa (49,3 M€) vanno distinte da quelle ufficiali."
     cautele: "La delibera del consiglio non è stata letta per intero."
   - id: DK-AARHUS
+    autorevolezza: B
     titolo: "Cases på digital suverænitet, caso 10: Aarhus Kommune"
     ente: "PA Consulting per il Ministero danese del Digitale, KL e Danske Regioner"
     paese: DK
@@ -493,6 +518,7 @@ fonti:
     uso: "Esempio di obiettivo graduale e di piano di uscita obbligatorio negli acquisti."
     cautele: "Il catalogo è incoerente sul budget (3 M DKK l'anno contro 9 M DKK totali); l'atto del consiglio non è stato letto."
   - id: DK-DIGMIN-PILOTA
+    autorevolezza: D
     titolo: "Pilota con Collabora nel Ministero danese del Digitale (fermato)"
     ente: "Stampa (Ingeniøren, heise, The Register)"
     paese: DK
@@ -509,6 +535,7 @@ fonti:
     cautele: "Solo stampa; nessuna fonte ufficiale trovata."
   # ---------- Italia ----------
   - id: IT-CONSIP-PRINCO3
+    autorevolezza: A
     titolo: "Public Cloud SaaS – Produttività individuale e collaboration (PRINCO 3, ID 2928): capitolato tecnico e appendici 1–3"
     ente: "Consip"
     paese: IT
@@ -527,6 +554,7 @@ fonti:
     uso: "Il riferimento italiano migliore per confrontare i prezzi per funzione delle tre famiglie; il § 4.2.2 del capitolato è la base per chiedere la valutazione art. 68 prima di ogni ordine di un marchio."
     cautele: "Prezzi a base d'asta, non aggiudicati; i listini aggiudicati non si leggono senza login."
   - id: IT-CONSIP-PRINCO2
+    autorevolezza: A
     titolo: "PRINCO 2 (ID 2693), Capitolato tecnico speciale, § 2.6 «Grace period – Exit strategy»"
     ente: "Consip"
     paese: IT
@@ -542,6 +570,7 @@ fonti:
     uso: "Base minima italiana per la clausola di uscita, da confrontare con i 9 mesi del fisco olandese; i requisiti senza marchi sono la prima stesura delle esigenze per funzione."
     cautele: "PRINCO 3 non ha una clausola di uscita esplicita."
   - id: IT-AGID-260-2020
+    autorevolezza: A
     titolo: "Determinazione AgID n. 260/2020 (segnalazioni 9/2020 e 230/2021), Provincia autonoma di Bolzano"
     ente: "AgID, Ufficio del Difensore civico per il digitale"
     paese: IT
@@ -557,6 +586,7 @@ fonti:
     uso: "Unica decisione italiana che applica l'art. 68 a un acquisto Microsoft: mostra quali documenti AgID chiede e quali motivi non bastano."
     cautele: "Il seguito non risulta."
   - id: IT-ROMA-DD574-2019
+    autorevolezza: A
     titolo: "Roma Capitale, determinazione dirigenziale GU/574/2019: adesione a Consip Microsoft EA5"
     ente: "Roma Capitale, Dipartimento Trasformazione Digitale"
     paese: IT
@@ -574,6 +604,7 @@ fonti:
     uso: "Prezzi pagati da una grande PA italiana e un elenco concreto delle esigenze residue (formati richiesti da altre PA, macro), che il documento di riferimento deve affrontare."
     cautele: "Prezzi di fine 2019, convenzione EA5; l'originale non è più sul sito del Comune."
   - id: IT-CARUGATE-2019
+    autorevolezza: A
     titolo: "Comune di Carugate, determinazione RG 1036/2019 con le relazioni del consulente: posta Zimbra in cloud"
     ente: "Comune di Carugate (MI)"
     paese: IT
@@ -591,6 +622,7 @@ fonti:
     uso: "Esempio di valutazione comparativa vera in un piccolo ente, con il costo della migrazione della posta."
     cautele: "Solo posta; il confronto conta un solo anno di manutenzione."
   - id: IT-BOLZANO-388-2016
+    autorevolezza: B
     titolo: "Provincia autonoma di Bolzano, delibera della Giunta n. 388 del 12/04/2016 (Office 365) e studio Alpin"
     ente: "Provincia autonoma di Bolzano"
     paese: IT
@@ -606,6 +638,7 @@ fonti:
     uso: "Esempio da correggere: mostra gli errori tipici (costi di transizione contati solo per l'alternativa, studi dei produttori usati come prova)."
     cautele: "Copia pubblicata da un'associazione (LUGBZ); l'originale va cercato sul sito della Provincia."
   - id: IT-LEPIDA-GW-2025
+    autorevolezza: A
     titolo: "Lepida, manifestazione di interesse «Google 2025»"
     ente: "Lepida S.c.p.A. (Emilia-Romagna)"
     paese: IT
@@ -624,6 +657,7 @@ fonti:
     cautele: "Tetto massimo, non prezzo aggiudicato; esito non trovato."
   # ---------- Prezzi e studi dei produttori ----------
   - id: MS-PREZZI-2026
+    autorevolezza: C
     titolo: "Microsoft 365 pricing and packaging updates (effective July 2026) e FAQ"
     ente: "Microsoft"
     paese: US
@@ -641,6 +675,7 @@ fonti:
     uso: "Rischio di prezzo da mettere nel TCO di Microsoft 365 sul ciclo di vita."
     cautele: "Prezzi in USD; la PA italiana compra tramite i listini Consip."
   - id: GW-PREZZI-IT
+    autorevolezza: C
     titolo: "Google Workspace: prezzi (Italia) e prezzi Education"
     ente: "Google"
     paese: US
@@ -661,6 +696,7 @@ fonti:
     uso: "Prezzi di listino di riferimento; per la PA si usano i prezzi Consip e gli atti degli enti."
     cautele: "Business fino a 300 utenti; Enterprise solo su richiesta."
   - id: OSS-PREZZI-SUPPORTO
+    autorevolezza: C
     titolo: "Prezzi pubblici del supporto: Nextcloud Enterprise, Collabora Online, ONLYOFFICE Docs Enterprise, openDesk"
     ente: "Nextcloud GmbH, Collabora Productivity, Ascensio System, ZenDiS"
     paese: UE
@@ -683,6 +719,7 @@ fonti:
     uso: "Voci di supporto del TCO delle alternative; ospitalità, gestione e personale vanno aggiunti."
     cautele: "Per enti medio-grandi i prezzi sono su preventivo."
   - id: FORRESTER-TEI
+    autorevolezza: D
     titolo: "The Total Economic Impact of Google Workspace (2023) e of Microsoft 365 for Business (2025)"
     ente: "Forrester Consulting, su incarico di Google e di Microsoft"
     paese: US
@@ -701,6 +738,7 @@ fonti:
     cautele: "Pagati dal fornitore; nello studio Google le voci di costo (15,4 + 4,6 M$) non tornano con il totale (17,1 M$)."
   # ---------- Autorità di protezione dei dati ----------
   - id: EU-EDPS-M365
+    autorevolezza: A
     titolo: "EDPS investigation into use of Microsoft 365 by the European Commission (Case 2021-0518) – Decision; Closure of enforcement proceedings"
     ente: "Garante europeo della protezione dei dati (GEPD/EDPS)"
     paese: UE
@@ -718,6 +756,7 @@ fonti:
     uso: "La conformità dipende dal contratto che l'ente sa negoziare, non dal prodotto: la valutazione confronta il contratto effettivo dell'ente italiano (finalità, tipi di dati, paesi, ordini di divulgazione), non quello della Commissione."
     cautele: "Riguarda le istituzioni UE (Reg. 2018/1725); i ricorsi di Commissione e Microsoft sono stati cancellati dal ruolo il 5/9/2025."
   - id: DE-DSK-M365
+    autorevolezza: A
     titolo: "Festlegung der DSK zu Microsoft 365 (24/11/2022) e rapporto del garante dell'Assia (HBDI, 15/11/2025)"
     ente: "Conferenza dei garanti tedeschi (DSK); garante dell'Assia (HBDI)"
     paese: DE
@@ -735,6 +774,7 @@ fonti:
     uso: "I 7 punti della DSK sono la griglia di controllo sul contratto di qualunque SaaS; gli obblighi del cliente indicati dall'HBDI sono un costo interno da mettere nel TCO."
     cautele: "Il rapporto HBDI vale per gli enti dell'Assia; il rapporto finale DSK non è stato letto."
   - id: DE-BW-SCUOLE
+    autorevolezza: A
     titolo: "LfDI erwartet von Schulen … Alternativen zum Cloud-Dienst MS 365"
     ente: "Garante del Baden-Württemberg"
     paese: DE
@@ -750,6 +790,7 @@ fonti:
     uso: "Precedente per la scuola: anche una configurazione minima concordata con il fornitore non è bastata."
     cautele: "Posizione del 2022; sviluppi successivi non verificati."
   - id: NL-AP-GW-2021
+    autorevolezza: A
     titolo: "Kamerstuk 26 643 nr. 762: parere dell'Autoriteit Persoonsgegevens su Google Workspace"
     ente: "Paesi Bassi, Ministro della Giustizia, con il parere dell'Autoriteit Persoonsgegevens"
     paese: NL
@@ -765,6 +806,7 @@ fonti:
     uso: "Il percorso DPIA → consultazione preventiva → negoziazione centrale è il modello per un acquirente centrale italiano."
     cautele: "Superato dalla verifica del 2024 (fonte NL-SLM-DPIA)."
   - id: NL-COPILOT-DPIA
+    autorevolezza: B
     titolo: "2nd Update DPIA on Microsoft 365 Copilot e «Stand van zaken SLM Cloud juli 2026»"
     ente: "Paesi Bassi, Ministero della Giustizia (SLM Cloud), con Privacy Company"
     paese: NL
@@ -782,6 +824,7 @@ fonti:
     uso: "Le funzioni di IA si valutano a parte; le configurazioni obbligatorie (blocchi) sono costi interni; la clausola di «change of control» entra tra i requisiti di uscita."
     cautele: "Contratto dello Stato olandese."
   - id: AT-DSB-M365-EDU
+    autorevolezza: B
     titolo: "Bescheid D135.027 (Microsoft 365 Education)"
     ente: "Datenschutzbehörde (Austria)"
     paese: AT
@@ -797,6 +840,7 @@ fonti:
     uso: "Conferma il nodo comune a DSK e Datatilsynet: i trattamenti del fornitore a fini propri."
     cautele: "Copia pubblicata dalla parte ricorrente (noyb); impugnabile."
   - id: CH-PRIVATIM
+    autorevolezza: A
     titolo: "Resolution zur Auslagerung von Datenbearbeitungen in die Cloud"
     ente: "privatim, conferenza dei garanti svizzeri della protezione dei dati"
     paese: CH
@@ -812,6 +856,7 @@ fonti:
     uso: "Per i dati sensibili il criterio decisivo è chi controlla la chiave: entra nella valutazione tecnica e di sovranità."
     cautele: "Fuori dall'UE; vale per i garanti cantonali."
   - id: EU-EDPB-CLOUD-PA
+    autorevolezza: A
     titolo: "2022 Coordinated Enforcement Action – Use of cloud-based services by the public sector"
     ente: "Comitato europeo per la protezione dei dati (EDPB), con 22 autorità nazionali"
     paese: UE
@@ -826,6 +871,7 @@ fonti:
     sintesi: "Otto problemi ricorrenti nel cloud delle PA (DPIA, ruoli, contratti non negoziabili, subresponsabili, trasferimenti, accesso di autorità estere, telemetria, audit) e i punti di attenzione: DPIA prima, requisiti GDPR nel bando, negoziare insieme ad altri enti."
     uso: "La lista di controllo europea più completa per la protezione dei dati; la raccomandazione di negoziare in forma aggregata vale per Consip e per i soggetti aggregatori."
   - id: FR-EDUCATION-SUITE
+    autorevolezza: A
     titolo: "Risposte del Ministero dell'istruzione alle interrogazioni n. 971 (2022) e n. 10342 (2026); circolare del 28/02/2025 sulle suite non europee"
     ente: "Francia, Ministère de l'éducation nationale (risposte all'Assemblée nationale)"
     paese: FR
@@ -843,6 +889,7 @@ fonti:
     uso: "Le offerte gratuite si valutano come strategia di aggancio; l'uscita del Ministero è il caso più grande di alternativa libera ospitata dall'amministrazione."
     cautele: "Il testo della circolare 2025 è letto da una copia di April; contenuto confermato dalla risposta parlamentare."
   - id: IT-GARANTE-DAD
+    autorevolezza: A
     titolo: "Provvedimento n. 64 del 26/03/2020, «Didattica a distanza: prime indicazioni»"
     ente: "Garante per la protezione dei dati personali"
     paese: IT
@@ -858,6 +905,7 @@ fonti:
     uso: "In assenza di decisioni italiane, gli enti si appoggiano alle decisioni europee (EDPS, DSK, Datatilsynet, autorità olandese e austriaca)."
   # ---------- Sovranità e giurisdizione ----------
   - id: US-CLOUD-ACT
+    autorevolezza: A
     titolo: "18 U.S.C. § 2713 (CLOUD Act) e audizione di Microsoft France al Senato francese (10/06/2025)"
     ente: "Congresso degli Stati Uniti; Senato francese, commissione d'inchiesta sulla commessa pubblica"
     paese: US
@@ -875,6 +923,7 @@ fonti:
     uso: "La localizzazione dei dati nell'UE non basta: contano il controllo del fornitore e delle chiavi. Vale per Microsoft e Google, società statunitensi."
     cautele: "Per Google non esiste una dichiarazione equivalente sotto giuramento."
   - id: EU-DPF-LATOMBE
+    autorevolezza: A
     titolo: "Decisione (UE) 2023/1795 (Data Privacy Framework); sentenza T-553/23 Latombe del 03/09/2025; impugnazione C-703/25 P"
     ente: "Commissione europea; Tribunale e Corte di giustizia dell'UE"
     paese: UE
@@ -891,6 +940,7 @@ fonti:
     sintesi: "Il Tribunale respinge il ricorso contro il Data Privacy Framework UE-USA; l'impugnazione è pendente in Corte di giustizia. La base dei trasferimenti verso gli USA resta quindi in discussione, come fu per Safe Harbor (2015) e Privacy Shield (2020)."
     uso: "Lo scenario «DPF annullato» e il suo costo di continuità entrano nella valutazione del rischio."
   - id: IT-ACN-CLOUD
+    autorevolezza: A
     titolo: "Regolamento ACN 21007/2024 sul cloud per la PA e schede del catalogo SA-5009 (Microsoft 365) e SA-690 (Google Workspace)"
     ente: "Agenzia per la cybersicurezza nazionale (ACN)"
     paese: IT
@@ -909,6 +959,7 @@ fonti:
     uso: "Primo passo della valutazione tecnica: classificare i dati. La qualificazione è un requisito minimo, non un elemento di confronto; per i dati critici le chiavi gestite dall'ente possono richiedere licenze superiori, da mettere nel TCO."
     cautele: "Il contenuto delle schede è proposto dalle società; l'Allegato 4 (requisiti QC) non è nel PDF letto."
   - id: IT-AGID-FORMATI
+    autorevolezza: A
     titolo: "Linee guida sui documenti informatici, Allegato 2 «Formati di file e riversamento»"
     ente: "AgID"
     paese: IT
@@ -925,6 +976,7 @@ fonti:
     cautele: "Il formato predefinito di Microsoft 365 (Transitional) va verificato sulla documentazione del produttore."
   # ---------- Sicurezza ----------
   - id: US-CSRB-STORM0558
+    autorevolezza: A
     titolo: "Review of the Summer 2023 Microsoft Exchange Online Intrusion"
     ente: "Cyber Safety Review Board (Dipartimento della Sicurezza interna degli Stati Uniti)"
     paese: US
@@ -940,6 +992,7 @@ fonti:
     uso: "Concentrare la posta di molte PA in un solo fornitore crea un rischio sistemico; la trasparenza del fornitore sugli incidenti entra nella valutazione tecnica."
     cautele: "Per Google non esiste una valutazione ufficiale paragonabile."
   - id: US-CISA-SCUBA
+    autorevolezza: A
     titolo: "BOD 25-01: Implementing Secure Practices for Cloud Services (baseline SCuBA)"
     ente: "CISA (Stati Uniti)"
     paese: US
@@ -956,6 +1009,7 @@ fonti:
     cautele: "Le baseline di Google Workspace non sono in ambito della direttiva."
   # ---------- Concorrenza, licenze e portabilità ----------
   - id: EU-DATA-ACT
+    autorevolezza: A
     titolo: "Regolamento (UE) 2023/2854 (Data Act), capo VI: passaggio tra servizi di trattamento dei dati"
     ente: "Parlamento europeo e Consiglio"
     paese: UE
@@ -971,6 +1025,7 @@ fonti:
     uso: "Nel TCO la voce «tariffe di passaggio» del fornitore uscente è zero per legge dal 2027; restano migrazione, conversione, formazione, penali di recesso anticipato e lavoro interno. Le clausole dell'art. 25 si chiedono in gara."
     cautele: "Per i SaaS non garantisce l'equivalenza funzionale né la conversione dei formati; la proposta «Digital Omnibus» potrebbe modificare il capo VI."
   - id: EU-TEAMS-IMPEGNI
+    autorevolezza: A
     titolo: "Decisione della Commissione del 12/09/2025, casi AT.40721 e AT.40873 (Microsoft Teams)"
     ente: "Commissione europea (DG COMP)"
     paese: UE
@@ -985,6 +1040,7 @@ fonti:
     sintesi: "Microsoft, dominante nelle applicazioni di produttività SaaS («Google is Microsoft's only credible rival»), legava Teams alle suite. Impegni per 7–10 anni: suite senza Teams con prezzo fino a 8 € per utente al mese in meno, interoperabilità per i concorrenti, esportazione dei dati dei messaggi di Teams."
     uso: "In gara si chiede la versione senza Teams e se ne confronta il prezzo con un'alternativa di comunicazione (Matrix, Jitsi); l'esportazione dei dati di Teams entra nel piano di uscita."
   - id: UK-CMA-MICROSOFT
+    autorevolezza: A
     titolo: "Cloud services market investigation – Final decision (31/07/2025); Strategic Market Status Investigation into Microsoft's Business Software – Proposed Decision (16/10/2026)"
     ente: "Competition and Markets Authority (Regno Unito)"
     paese: UK
@@ -1002,6 +1058,7 @@ fonti:
     uso: "Il costo di uscita si valuta anche per singolo componente, non solo per la suite intera; gli sconti di pacchetto non sono un risparmio se impediscono il cambio parziale."
     cautele: "Proposta in consultazione; decisione finale attesa entro febbraio 2027."
   - id: EU-OSS-STRATEGIA-2026
+    autorevolezza: A
     titolo: "Communication on European Tech Sovereignty, accompanied by an EU Open Source Strategy, COM(2026) 503; proposta Cloud and AI Development Act, COM(2026) 502"
     ente: "Commissione europea"
     paese: UE

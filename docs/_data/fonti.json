@@ -50,9 +50,16 @@
    "nome": "Contesto di mercato e studi dei produttori"
   }
  ],
+ "autorevolezza": {
+  "A": "norma, decisione, atto ufficiale, organo di controllo",
+  "B": "studio pubblico o accademico con metodo esplicito",
+  "C": "documentazione del produttore sul proprio prodotto",
+  "D": "stampa, associazioni, studi pagati da un produttore"
+ },
  "fonti": [
   {
    "id": "CH-ZURIGO",
+   "autorevolezza": "B",
    "titolo": "Evaluierung von «openDesk» als Second-Source-Lösung für Microsoft 365",
    "ente": "Città di Zurigo (OIZ) e Berner Fachhochschule (IPST)",
    "paese": "CH",
@@ -87,6 +94,7 @@
   },
   {
    "id": "CH-BOSS",
+   "autorevolezza": "A",
    "titolo": "Machbarkeitsstudie PoC BOSS; Beilage 1 Technischer Abschlussbericht; Beilage 2 Ergebnisbericht User Acceptance Test",
    "ente": "Cancelleria federale svizzera (BK-DTI) e Ufficio federale dell'informatica (UFIT)",
    "paese": "CH",
@@ -129,6 +137,7 @@
   },
   {
    "id": "CH-BFH-2024",
+   "autorevolezza": "B",
    "titolo": "Studie zu Open-Source-Alternativen von Microsoft Services und Produkten in der Schweizerischen Bundesverwaltung (Teil 1 Backend, Teil 2 Frontend)",
    "ente": "Berner Fachhochschule (R. Standtke, M. Tiede) per la Cancelleria federale",
    "paese": "CH",
@@ -170,6 +179,7 @@
   },
   {
    "id": "CH-DVS-ERANEOS",
+   "autorevolezza": "B",
    "titolo": "Alternativen zu M365 und Konsequenzen bei einem Wechsel – Anschlussstudie zur Studie «Second Source»",
    "ente": "Digitale Verwaltung Schweiz, redatto da Eraneos, con i Cantoni AG, BE, GE, SO, BL e il Liechtenstein",
    "paese": "CH",
@@ -204,6 +214,7 @@
   },
   {
    "id": "FR-COUR-COMPTES",
+   "autorevolezza": "A",
    "titolo": "Les outils bureautiques et collaboratifs au sein de l'État",
    "ente": "Cour des comptes",
    "paese": "FR",
@@ -245,6 +256,7 @@
   },
   {
    "id": "NL-DIALOGIC-SCUOLA",
+   "autorevolezza": "B",
    "titolo": "Afhankelijkheid en autonomie ten opzichte van bigtech-dienstverlening in het funderend onderwijs",
    "ente": "Dialogic per il Ministero dell'Istruzione, Cultura e Scienza (OCW)",
    "paese": "NL",
@@ -279,6 +291,7 @@
   },
   {
    "id": "SE-SKATTEVERKET",
+   "autorevolezza": "A",
    "titolo": "Inledande utredning avseende Microsoft 365",
    "ente": "Skatteverket e Kronofogdemyndigheten",
    "paese": "SE",
@@ -309,6 +322,7 @@
   },
   {
    "id": "NO-DIGDIR-EXIT",
+   "autorevolezza": "A",
    "titolo": "Skiftende skydekke – En Skate-rapport om endringsevne i bruken av skytjenester (capitolo «Exit-kostnader»)",
    "ente": "Digitaliseringsdirektoratet (Digdir) e consiglio Skate",
    "paese": false,
@@ -348,6 +362,7 @@
   },
   {
    "id": "EU-CSF",
+   "autorevolezza": "A",
    "titolo": "Cloud Sovereignty Framework (v1.2.1) e Implementation guidance, con il calcolatore",
    "ente": "Commissione europea, DG DIGIT",
    "paese": "UE",
@@ -391,6 +406,7 @@
   },
   {
    "id": "DE-MUC-SOUVERAENITAETSCHECK",
+   "autorevolezza": "B",
    "titolo": "Der Souveränitätscheck: Digitale Souveränität messbar machen",
    "ente": "Città di Monaco di Baviera (IT-Referat) con la TU München",
    "paese": "DE",
@@ -419,6 +435,7 @@
   },
   {
    "id": "CH-GE-SOVRANITA",
+   "autorevolezza": "A",
    "titolo": "Stratégie de souveraineté numérique de l'État de Genève – Synthèse",
    "ente": "Repubblica e Cantone di Ginevra (DIN, OCSIN)",
    "paese": "CH",
@@ -446,6 +463,7 @@
   },
   {
    "id": "DK-PA-SOVRANITA",
+   "autorevolezza": "B",
    "titolo": "Digital suverænitet i den offentlige sektor – Sammenfattende analyse",
    "ente": "PA Consulting per il Ministero danese del Digitale, KL e Danske Regioner",
    "paese": "DK",
@@ -483,6 +501,7 @@
   },
   {
    "id": "NL-SLM-DPIA",
+   "autorevolezza": "B",
    "titolo": "Strategisch Leveranciersmanagement Cloud: DPIA e verifiche su Microsoft 365 e Google Workspace (tra cui «Updated verification report Google Workspace Enterprise», 15/05/2024)",
    "ente": "Governo olandese, Ministero della Giustizia e Sicurezza (SLM Rijk), con Privacy Company",
    "paese": "NL",
@@ -525,6 +544,7 @@
   },
   {
    "id": "DK-DATATILSYNET-CHROMEBOOK",
+   "autorevolezza": "A",
    "titolo": "Datatilsynet giver påbud i Chromebook-sag (2023-431-0001)",
    "ente": "Datatilsynet, autorità danese di protezione dei dati",
    "paese": "DK",
@@ -553,6 +573,7 @@
   },
   {
    "id": "CH-EFK-M365",
+   "autorevolezza": "A",
    "titolo": "Prüfung der Sicherheit und Nutzbarkeit von Microsoft 365 (EFK-25121)",
    "ente": "Controllo federale delle finanze (EFK/CDF)",
    "paese": "CH",
@@ -587,6 +608,7 @@
   },
   {
    "id": "IE-NCSC-O365",
+   "autorevolezza": "A",
    "titolo": "Office 365 Secure Configuration Framework",
    "ente": "National Cyber Security Centre (Irlanda)",
    "paese": "IE",
@@ -615,6 +637,7 @@
   },
   {
    "id": "EU-EP-ITRE-DIPENDENZE",
+   "autorevolezza": "B",
    "titolo": "European Software and Cyber Dependencies (PE 778.576)",
    "ente": "Parlamento europeo, commissione ITRE (studio di Visionary Analytics)",
    "paese": "UE",
@@ -645,6 +668,7 @@
   },
   {
    "id": "EU-JRC-SOVRANITA",
+   "autorevolezza": "B",
    "titolo": "Strengthening Digital Sovereignty in EU Public Governance – A strategic imperative (JRC147599)",
    "ente": "Commissione europea, Centro comune di ricerca (JRC)",
    "paese": "UE",
@@ -674,6 +698,7 @@
   },
   {
    "id": "DE-SH-LANDTAG",
+   "autorevolezza": "A",
    "titolo": "Risposta del governo all'interrogazione sulle licenze Microsoft (Drucksache 20/3911) e lettera alla commissione bilancio (Umdruck 20/5672)",
    "ente": "Land Schleswig-Holstein, governo e Landtag",
    "paese": "DE",
@@ -720,6 +745,7 @@
   },
   {
    "id": "FR-LYON",
+   "autorevolezza": "A",
    "titolo": "Délibération 2022/1802 – Espace Numérique de l'Agent 2022-2026",
    "ente": "Ville de Lyon, Conseil municipal",
    "paese": "FR",
@@ -751,6 +777,7 @@
   },
   {
    "id": "NL-BELASTINGDIENST",
+   "autorevolezza": "A",
    "titolo": "Kamerbrief «Overstap kantoorautomatisering» (2025-0000472024)",
    "ente": "Paesi Bassi, Sottosegretario alle Finanze (amministrazione fiscale)",
    "paese": "NL",
@@ -783,6 +810,7 @@
   },
   {
    "id": "DE-BUND-OPENDESK",
+   "autorevolezza": "A",
    "titolo": "Risposte del governo federale sulle licenze Microsoft e su openDesk (Drucksachen 21/5413 e 21/5502)",
    "ente": "Bundestag, risposte del governo federale tedesco",
    "paese": "DE",
@@ -821,6 +849,7 @@
   },
   {
    "id": "AT-BUNDESHEER",
+   "autorevolezza": "A",
    "titolo": "Risposte parlamentari del Ministero della Difesa austriaco (637/AB del 2025; 11407/AB del 2022; 15009/AB del 2023)",
    "ente": "Austria, Ministero federale della Difesa",
    "paese": "AT",
@@ -858,6 +887,7 @@
   },
   {
    "id": "DE-MUENCHEN-LIMUX",
+   "autorevolezza": "A",
    "titolo": "Rathaus Umschau del 24/11/2017 (ritorno a Windows) e risposta dell'IT-Referat del 06/10/2025",
    "ente": "Città di Monaco di Baviera",
    "paese": "DE",
@@ -897,6 +927,7 @@
   },
   {
    "id": "DK-AARHUS",
+   "autorevolezza": "B",
    "titolo": "Cases på digital suverænitet, caso 10: Aarhus Kommune",
    "ente": "PA Consulting per il Ministero danese del Digitale, KL e Danske Regioner",
    "paese": "DK",
@@ -929,6 +960,7 @@
   },
   {
    "id": "DK-DIGMIN-PILOTA",
+   "autorevolezza": "D",
    "titolo": "Pilota con Collabora nel Ministero danese del Digitale (fermato)",
    "ente": "Stampa (Ingeniøren, heise, The Register)",
    "paese": "DK",
@@ -957,6 +989,7 @@
   },
   {
    "id": "IT-CONSIP-PRINCO3",
+   "autorevolezza": "A",
    "titolo": "Public Cloud SaaS – Produttività individuale e collaboration (PRINCO 3, ID 2928): capitolato tecnico e appendici 1–3",
    "ente": "Consip",
    "paese": "IT",
@@ -992,6 +1025,7 @@
   },
   {
    "id": "IT-CONSIP-PRINCO2",
+   "autorevolezza": "A",
    "titolo": "PRINCO 2 (ID 2693), Capitolato tecnico speciale, § 2.6 «Grace period – Exit strategy»",
    "ente": "Consip",
    "paese": "IT",
@@ -1021,6 +1055,7 @@
   },
   {
    "id": "IT-AGID-260-2020",
+   "autorevolezza": "A",
    "titolo": "Determinazione AgID n. 260/2020 (segnalazioni 9/2020 e 230/2021), Provincia autonoma di Bolzano",
    "ente": "AgID, Ufficio del Difensore civico per il digitale",
    "paese": "IT",
@@ -1047,6 +1082,7 @@
   },
   {
    "id": "IT-ROMA-DD574-2019",
+   "autorevolezza": "A",
    "titolo": "Roma Capitale, determinazione dirigenziale GU/574/2019: adesione a Consip Microsoft EA5",
    "ente": "Roma Capitale, Dipartimento Trasformazione Digitale",
    "paese": "IT",
@@ -1078,6 +1114,7 @@
   },
   {
    "id": "IT-CARUGATE-2019",
+   "autorevolezza": "A",
    "titolo": "Comune di Carugate, determinazione RG 1036/2019 con le relazioni del consulente: posta Zimbra in cloud",
    "ente": "Comune di Carugate (MI)",
    "paese": "IT",
@@ -1109,6 +1146,7 @@
   },
   {
    "id": "IT-BOLZANO-388-2016",
+   "autorevolezza": "B",
    "titolo": "Provincia autonoma di Bolzano, delibera della Giunta n. 388 del 12/04/2016 (Office 365) e studio Alpin",
    "ente": "Provincia autonoma di Bolzano",
    "paese": "IT",
@@ -1138,6 +1176,7 @@
   },
   {
    "id": "IT-LEPIDA-GW-2025",
+   "autorevolezza": "A",
    "titolo": "Lepida, manifestazione di interesse «Google 2025»",
    "ente": "Lepida S.c.p.A. (Emilia-Romagna)",
    "paese": "IT",
@@ -1167,6 +1206,7 @@
   },
   {
    "id": "MS-PREZZI-2026",
+   "autorevolezza": "C",
    "titolo": "Microsoft 365 pricing and packaging updates (effective July 2026) e FAQ",
    "ente": "Microsoft",
    "paese": "US",
@@ -1196,6 +1236,7 @@
   },
   {
    "id": "GW-PREZZI-IT",
+   "autorevolezza": "C",
    "titolo": "Google Workspace: prezzi (Italia) e prezzi Education",
    "ente": "Google",
    "paese": "US",
@@ -1232,6 +1273,7 @@
   },
   {
    "id": "OSS-PREZZI-SUPPORTO",
+   "autorevolezza": "C",
    "titolo": "Prezzi pubblici del supporto: Nextcloud Enterprise, Collabora Online, ONLYOFFICE Docs Enterprise, openDesk",
    "ente": "Nextcloud GmbH, Collabora Productivity, Ascensio System, ZenDiS",
    "paese": "UE",
@@ -1274,6 +1316,7 @@
   },
   {
    "id": "FORRESTER-TEI",
+   "autorevolezza": "D",
    "titolo": "The Total Economic Impact of Google Workspace (2023) e of Microsoft 365 for Business (2025)",
    "ente": "Forrester Consulting, su incarico di Google e di Microsoft",
    "paese": "US",
@@ -1307,6 +1350,7 @@
   },
   {
    "id": "EU-EDPS-M365",
+   "autorevolezza": "A",
    "titolo": "EDPS investigation into use of Microsoft 365 by the European Commission (Case 2021-0518) – Decision; Closure of enforcement proceedings",
    "ente": "Garante europeo della protezione dei dati (GEPD/EDPS)",
    "paese": "UE",
@@ -1341,6 +1385,7 @@
   },
   {
    "id": "DE-DSK-M365",
+   "autorevolezza": "A",
    "titolo": "Festlegung der DSK zu Microsoft 365 (24/11/2022) e rapporto del garante dell'Assia (HBDI, 15/11/2025)",
    "ente": "Conferenza dei garanti tedeschi (DSK); garante dell'Assia (HBDI)",
    "paese": "DE",
@@ -1375,6 +1420,7 @@
   },
   {
    "id": "DE-BW-SCUOLE",
+   "autorevolezza": "A",
    "titolo": "LfDI erwartet von Schulen … Alternativen zum Cloud-Dienst MS 365",
    "ente": "Garante del Baden-Württemberg",
    "paese": "DE",
@@ -1403,6 +1449,7 @@
   },
   {
    "id": "NL-AP-GW-2021",
+   "autorevolezza": "A",
    "titolo": "Kamerstuk 26 643 nr. 762: parere dell'Autoriteit Persoonsgegevens su Google Workspace",
    "ente": "Paesi Bassi, Ministro della Giustizia, con il parere dell'Autoriteit Persoonsgegevens",
    "paese": "NL",
@@ -1429,6 +1476,7 @@
   },
   {
    "id": "NL-COPILOT-DPIA",
+   "autorevolezza": "B",
    "titolo": "2nd Update DPIA on Microsoft 365 Copilot e «Stand van zaken SLM Cloud juli 2026»",
    "ente": "Paesi Bassi, Ministero della Giustizia (SLM Cloud), con Privacy Company",
    "paese": "NL",
@@ -1467,6 +1515,7 @@
   },
   {
    "id": "AT-DSB-M365-EDU",
+   "autorevolezza": "B",
    "titolo": "Bescheid D135.027 (Microsoft 365 Education)",
    "ente": "Datenschutzbehörde (Austria)",
    "paese": "AT",
@@ -1493,6 +1542,7 @@
   },
   {
    "id": "CH-PRIVATIM",
+   "autorevolezza": "A",
    "titolo": "Resolution zur Auslagerung von Datenbearbeitungen in die Cloud",
    "ente": "privatim, conferenza dei garanti svizzeri della protezione dei dati",
    "paese": "CH",
@@ -1524,6 +1574,7 @@
   },
   {
    "id": "EU-EDPB-CLOUD-PA",
+   "autorevolezza": "A",
    "titolo": "2022 Coordinated Enforcement Action – Use of cloud-based services by the public sector",
    "ente": "Comitato europeo per la protezione dei dati (EDPB), con 22 autorità nazionali",
    "paese": "UE",
@@ -1552,6 +1603,7 @@
   },
   {
    "id": "FR-EDUCATION-SUITE",
+   "autorevolezza": "A",
    "titolo": "Risposte del Ministero dell'istruzione alle interrogazioni n. 971 (2022) e n. 10342 (2026); circolare del 28/02/2025 sulle suite non europee",
    "ente": "Francia, Ministère de l'éducation nationale (risposte all'Assemblée nationale)",
    "paese": "FR",
@@ -1591,6 +1643,7 @@
   },
   {
    "id": "IT-GARANTE-DAD",
+   "autorevolezza": "A",
    "titolo": "Provvedimento n. 64 del 26/03/2020, «Didattica a distanza: prime indicazioni»",
    "ente": "Garante per la protezione dei dati personali",
    "paese": "IT",
@@ -1617,6 +1670,7 @@
   },
   {
    "id": "US-CLOUD-ACT",
+   "autorevolezza": "A",
    "titolo": "18 U.S.C. § 2713 (CLOUD Act) e audizione di Microsoft France al Senato francese (10/06/2025)",
    "ente": "Congresso degli Stati Uniti; Senato francese, commissione d'inchiesta sulla commessa pubblica",
    "paese": "US",
@@ -1650,6 +1704,7 @@
   },
   {
    "id": "EU-DPF-LATOMBE",
+   "autorevolezza": "A",
    "titolo": "Decisione (UE) 2023/1795 (Data Privacy Framework); sentenza T-553/23 Latombe del 03/09/2025; impugnazione C-703/25 P",
    "ente": "Commissione europea; Tribunale e Corte di giustizia dell'UE",
    "paese": "UE",
@@ -1684,6 +1739,7 @@
   },
   {
    "id": "IT-ACN-CLOUD",
+   "autorevolezza": "A",
    "titolo": "Regolamento ACN 21007/2024 sul cloud per la PA e schede del catalogo SA-5009 (Microsoft 365) e SA-690 (Google Workspace)",
    "ente": "Agenzia per la cybersicurezza nazionale (ACN)",
    "paese": "IT",
@@ -1725,6 +1781,7 @@
   },
   {
    "id": "IT-AGID-FORMATI",
+   "autorevolezza": "A",
    "titolo": "Linee guida sui documenti informatici, Allegato 2 «Formati di file e riversamento»",
    "ente": "AgID",
    "paese": "IT",
@@ -1754,6 +1811,7 @@
   },
   {
    "id": "US-CSRB-STORM0558",
+   "autorevolezza": "A",
    "titolo": "Review of the Summer 2023 Microsoft Exchange Online Intrusion",
    "ente": "Cyber Safety Review Board (Dipartimento della Sicurezza interna degli Stati Uniti)",
    "paese": "US",
@@ -1780,6 +1838,7 @@
   },
   {
    "id": "US-CISA-SCUBA",
+   "autorevolezza": "A",
    "titolo": "BOD 25-01: Implementing Secure Practices for Cloud Services (baseline SCuBA)",
    "ente": "CISA (Stati Uniti)",
    "paese": "US",
@@ -1809,6 +1868,7 @@
   },
   {
    "id": "EU-DATA-ACT",
+   "autorevolezza": "A",
    "titolo": "Regolamento (UE) 2023/2854 (Data Act), capo VI: passaggio tra servizi di trattamento dei dati",
    "ente": "Parlamento europeo e Consiglio",
    "paese": "UE",
@@ -1840,6 +1900,7 @@
   },
   {
    "id": "EU-TEAMS-IMPEGNI",
+   "autorevolezza": "A",
    "titolo": "Decisione della Commissione del 12/09/2025, casi AT.40721 e AT.40873 (Microsoft Teams)",
    "ente": "Commissione europea (DG COMP)",
    "paese": "UE",
@@ -1869,6 +1930,7 @@
   },
   {
    "id": "UK-CMA-MICROSOFT",
+   "autorevolezza": "A",
    "titolo": "Cloud services market investigation – Final decision (31/07/2025); Strategic Market Status Investigation into Microsoft's Business Software – Proposed Decision (16/10/2026)",
    "ente": "Competition and Markets Authority (Regno Unito)",
    "paese": "UK",
@@ -1905,6 +1967,7 @@
   },
   {
    "id": "EU-OSS-STRATEGIA-2026",
+   "autorevolezza": "A",
    "titolo": "Communication on European Tech Sovereignty, accompanied by an EU Open Source Strategy, COM(2026) 503; proposta Cloud and AI Development Act, COM(2026) 502",
    "ente": "Commissione europea",
    "paese": "UE",
@@ -1944,6 +2007,12 @@
  "conteggi": {
   "fonti": 57,
   "verificate": 56,
-  "paesi": 13
+  "paesi": 13,
+  "per_autorevolezza": {
+   "A": 39,
+   "B": 13,
+   "C": 3,
+   "D": 2
+  }
  }
 }

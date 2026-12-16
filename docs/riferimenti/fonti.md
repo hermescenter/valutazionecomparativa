@@ -57,6 +57,17 @@ Le parti che nessuno ha fatto e che aggiungiamo noi:
 
 ## Regole delle fonti
 
+**Autorevolezza elevatissima e inoppugnabile** (decisione D-40). Ogni fonte ha un grado:
+
+| grado | che cosa | che cosa può sostenere |
+|---|---|---|
+| **A** | norma, sentenza, decisione di un'autorità, atto ufficiale (delibera, determina, atto parlamentare), rapporto di un organo di controllo, documento di gara | qualunque affermazione |
+| **B** | studio di un ente pubblico o di un'università con metodo esplicito, articolo con revisione paritaria, DPIA o audit ufficiale | qualunque affermazione, indicando il metodo |
+| **C** | documentazione ufficiale di un produttore, con versione e data | solo le caratteristiche e i prezzi del suo prodotto, con la prova pratica quando si può |
+| **D** | stampa, blog, associazioni, studi pagati da un produttore | nessuna affermazione da sola: serve a trovare la fonte primaria o a mostrare una posizione di parte |
+
+Oggi la base ha {{ site.data.fonti.conteggi.per_autorevolezza.A }} fonti A, {{ site.data.fonti.conteggi.per_autorevolezza.B }} B, {{ site.data.fonti.conteggi.per_autorevolezza.C }} C e {{ site.data.fonti.conteggi.per_autorevolezza.D }} D.
+
 - Ogni fonte è letta **sull'originale**, con la data della verifica e le pagine. Ciò che non è verificato è segnato **[da verificare]**.
 - Il **tipo di autore** è sempre indicato: governo, organo di controllo, autorità, parlamento, università, governo con consulente, centrale di committenza, produttore, associazione, stampa.
 - Una cifra dice sempre **che cosa è**: misurata a consuntivo, dichiarata in un atto, stimata prima, preventivata, prezzo di listino o a base d'asta.
@@ -72,7 +83,7 @@ Legenda delle parti del metodo: {% for m in site.data.fonti.metodo %}**{{ m[0] }
 {% for f in lista %}
 <div class="vc-card mb-3" id="{{ f.id }}">
 <p class="mb-1"><strong><a href="{{ f.url }}">{{ f.titolo }}</a></strong></p>
-<p class="small mb-2">{{ f.ente }} · {{ f.paese }} · {{ f.data_it }} · {{ f.tipo }} · <em>{{ f.indipendenza }}</em>{% if f.licenza %} · licenza {{ f.licenza }}{% endif %} · copre: {% if f.copre.size == 0 %}alternative{% else %}{{ f.copre | join: ", " | replace: "m365", "Microsoft 365" | replace: "gw", "Google Workspace" }}{% endif %} · metodo: {{ f.metodo | join: " " }}{% if f.verificato_il != "" %} · verificata il {{ f.verificato_il }}{% else %} · <strong>[da verificare]</strong>{% endif %}</p>
+<p class="small mb-2"><strong>autorevolezza {{ f.autorevolezza }}</strong> · {{ f.ente }} · {{ f.paese }} · {{ f.data_it }} · {{ f.tipo }} · <em>{{ f.indipendenza }}</em>{% if f.licenza %} · licenza {{ f.licenza }}{% endif %} · copre: {% if f.copre.size == 0 %}alternative{% else %}{{ f.copre | join: ", " | replace: "m365", "Microsoft 365" | replace: "gw", "Google Workspace" }}{% endif %} · metodo: {{ f.metodo | join: " " }}{% if f.verificato_il != "" %} · verificata il {{ f.verificato_il }}{% else %} · <strong>[da verificare]</strong>{% endif %}</p>
 <p>{{ f.sintesi }}</p>
 {% if f.numeri %}<ul class="small">{% for n in f.numeri %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
 <p><strong>Nel metodo:</strong> {{ f.uso }}</p>
