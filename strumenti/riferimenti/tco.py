@@ -26,10 +26,6 @@ scenari = yaml.safe_load((D / "scenari.yaml").read_text(encoding="utf-8"))
 inc = next(s for s in sol if s["soluzione"].get("incumbente"))
 ARM = yaml.safe_load((D / "armonizzazione.yaml").read_text(encoding="utf-8"))["comuni_alternative"] if (D / "armonizzazione.yaml").exists() else {}
 MODO = "dossier" if "--dossier" in sys.argv else "armonizzato"
-if MODO == "armonizzato":
-    for s in sol:
-        if not s["soluzione"].get("incumbente"):
-            s["economia"] = {**s["economia"], **ARM}
 G = dict(inc["generali"].get("parametri", {}), orizzonte_anni=inc["generali"]["orizzonte_anni"])
 CASI = ("basso", "centrale", "alto")
 TIPI = {"misurata", "dichiarata", "stimata", "preventivo", "listino", "base d'asta", "offerta", "aggiudicata", "ipotesi"}
@@ -56,11 +52,23 @@ def qualita(e):
         else: c["C"] += 1
     return c
 
-def calcola(s, utenti, caso):
-    e, nome = s["economia"], s["soluzione"]["id"]
-    g = {k: v(G[k], f"generali.{k}", caso) for k in ("costo_giornata_persona", "costo_fte_anno", "tasso_sconto", "orizzonte_anni")}
-    anni, gg = int(g["orizzonte_anni"]), g["costo_giornata_persona"]
-    p = {k: v(x, f"{nome}.{k}", caso) for k, x in e.items() if k != "uscita" and isinstance(x, dict) and "centrale" in x}
+def parametri(e, nome, caso, taglia):
+    out = {}
+    for k, x in e.items():
+        if k in ("uscita", "modalita") or not isinstance(x, dict):
+            continue
+        if "per_taglia" in x:
+            x = x["per_taglia"].get(taglia) or next(iter(x["per_taglia"].values()))
+        if "centrale" in x:
+            out[k] = v(x, f"{nome}.{k}", caso)
+    return out
+
+def calcola(s, e, utenti, taglia, caso, anni):
+    """e = blocco economico (con la modalità già applicata). Restituisce le tre viste del TCO."""
+    nome = s["soluzione"]["id"]
+    g = {k: v(G[k], f"generali.{k}", caso) for k in ("costo_giornata_persona", "costo_fte_anno", "tasso_sconto")}
+    gg, r = g["costo_giornata_persona"], g["tasso_sconto"]
+    p = parametri(e, nome, caso, taglia)
     ric = {
         "licenze e abbonamenti": p.get("canone_utente_anno", 0) * utenti,
         "ospitalità e infrastruttura": p.get("ospitalita_utente_anno", 0) * utenti,
@@ -68,7 +76,11 @@ def calcola(s, utenti, caso):
         "gestione interna": p.get("fte_gestione_per_1000", 0) * utenti / 1000 * g["costo_fte_anno"],
         "sicurezza e conformità aggiuntive": p.get("sicurezza_utente_anno", 0) * utenti,
     }
-    fatt = sum(1 / (1 + g["tasso_sconto"]) ** t for t in range(1, anni + 1))
+    # rincari documentati dei listini dell'incumbente (licenze e sicurezza vendute dal produttore), anno per anno
+    esc = v(G["rincaro_annuo_incumbente"], "generali.rincaro_annuo_incumbente", caso) if s["soluzione"].get("incumbente") and "rincaro_annuo_incumbente" in G else 0.0
+    soggetti = ric["licenze e abbonamenti"] + ric["sicurezza e conformità aggiuntive"]
+    altri = sum(ric.values()) - soggetti
+    ricorrenti = sum((soggetti * (1 + esc) ** (t - 1) + altri) / (1 + r) ** t for t in range(1, anni + 1))
     entra = {}
     if not s["soluzione"].get("incumbente"):
         canone_inc = v(inc["economia"]["canone_utente_anno"], "incumbente.canone_utente_anno", caso)
@@ -84,31 +96,53 @@ def calcola(s, utenti, caso):
         if not (isinstance(x, dict) and "centrale" in x):
             continue  # note di sintesi, non parametri
         val = v(x, f"{nome}.uscita.{cat}", caso)
-        u = str(x.get("unita", ""))
-        usc[cat] = val * utenti * gg if "giorni" in u else val * utenti
-    tot = sum(ric.values()) * fatt + sum(entra.values())
-    # LG AgID e circ. 63/2013: il TCO comprende il costo di uscita; lo si mette alla fine dell'orizzonte, attualizzato
-    usc_att = sum(usc.values()) / (1 + g["tasso_sconto"]) ** anni
-    return {"ricorrenti_anno": {k: round(x) for k, x in ric.items()}, "una_tantum_ingresso": {k: round(x) for k, x in entra.items()},
-            "totale_attualizzato": round(tot), "per_utente_anno": round(tot / utenti / anni),
-            "uscita": {k: round(x) for k, x in usc.items()}, "uscita_totale": round(sum(usc.values())),
-            "uscita_per_utente": round(sum(usc.values()) / utenti),
-            "totale_con_uscita": round(tot + usc_att), "per_utente_anno_con_uscita": round((tot + usc_att) / utenti / anni)}
+        usc[cat] = val * utenti * gg if "giorni" in str(x.get("unita", "")) else val * utenti
+    usc_att = sum(usc.values()) / (1 + r) ** anni
+    ing = sum(entra.values())
+    viste = {
+        # A. lock-in all'incumbente (UNU-MERIT 2006 p. 98; Teknologirådet 2002): il costo di passaggio è il costo di uscita
+        #    del sistema che si lascia; ogni soluzione porta il proprio costo di uscita a fine periodo
+        "lock_in": ricorrenti + usc_att,
+        # B. prudente: il passaggio pesa sull'alternativa, più il costo di uscita di ciascuna (LG AgID, circ. 63/2013)
+        "prudente": ricorrenti + ing + usc_att,
+        # C. senza costo di uscita (solo come confronto)
+        "senza_uscita": ricorrenti + ing,
+    }
+    return {"ricorrenti_anno": {k: round(x) for k, x in ric.items()}, "rincaro_annuo": esc,
+            "una_tantum_ingresso": {k: round(x) for k, x in entra.items()}, "ingresso_totale": round(ing),
+            "uscita": {k: round(x) for k, x in usc.items()}, "uscita_totale": round(sum(usc.values())), "uscita_per_utente": round(sum(usc.values()) / utenti),
+            "viste": {k: {"totale": round(x), "per_utente_anno": round(x / utenti / anni)} for k, x in viste.items()}}
 
+def varianti(s):
+    e = s["economia"]
+    base = {k: x for k, x in e.items() if k != "modalita"}
+    out = [("predefinita", base)]
+    for nome, par in (e.get("modalita") or {}).items():
+        if isinstance(par, dict):
+            out.append((nome, {**base, **{k: x for k, x in par.items() if isinstance(x, dict)}}))
+    return out
+
+ORIZZONTI = [5, 7, 10]
 ris = []
-for sc in scenari["scenari"]:
-    for s in sol:
-        r = {"scenario": sc["id"], "utenti": sc["utenti"], "soluzione": s["soluzione"]["id"], "nome": s["soluzione"]["nome"]}
-        for caso in CASI:
-            r[caso] = calcola(s, sc["utenti"], caso)
-        ris.append(r)
+for anni in ORIZZONTI:
+    for sc in scenari["scenari"]:
+        for s in sol:
+            for mod, e in varianti(s):
+                if MODO == "armonizzato" and not s["soluzione"].get("incumbente"):
+                    e = {**e, **ARM}
+                r = {"anni": anni, "scenario": sc["id"], "utenti": sc["utenti"], "soluzione": s["soluzione"]["id"], "nome": s["soluzione"]["nome"], "modalita": mod}
+                for caso in CASI:
+                    r[caso] = calcola(s, e, sc["utenti"], sc["id"], caso, anni)
+                ris.append(r)
 if errori:
     sys.exit("\n".join(sorted(set(errori))))
-out = {"modo": MODO, "armonizzazione": ARM, "aggiornato": scenari["aggiornato"], "orizzonte_anni": int(G["orizzonte_anni"]["centrale"]), "scenari": scenari["scenari"],
+out = {"modo": MODO, "armonizzazione": ARM, "aggiornato": scenari["aggiornato"], "orizzonti": ORIZZONTI, "viste": {"lock_in": "il costo di passaggio è il costo di uscita del sistema che si lascia (UNU-MERIT 2006, p. 98); ogni soluzione porta il proprio costo di uscita", "prudente": "il passaggio pesa sull'alternativa, più il costo di uscita di ciascuna", "senza_uscita": "solo per confronto"}, "scenari": scenari["scenari"],
        "soluzioni": [{"id": s["soluzione"]["id"], "nome": s["soluzione"]["nome"], "incumbente": bool(s["soluzione"].get("incumbente")),
                       "qualita_parametri": qualita(s["economia"])} for s in sol],
        "risultati": ris}
 (R / f"docs/_data/tco_{doc}{'' if MODO == 'armonizzato' else '_dossier'}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 for r in ris:
-    c = r["centrale"]
-    print(f"{r['scenario']:8} {r['nome'][:34]:34} TCO {r['basso']['totale_attualizzato']:>12,} {c['totale_attualizzato']:>12,} {r['alto']['totale_attualizzato']:>12,}  €/u/a {c['per_utente_anno']:>5}  uscita/u {c['uscita_per_utente']:>5}  con uscita €/u/a {c['per_utente_anno_con_uscita']:>5}")
+    if r["anni"] != 5 and "--tutti" not in sys.argv:
+        continue
+    c = r["centrale"]["viste"]
+    print(f"{r['anni']:2}a {r['scenario']:8} {r['nome'][:30]:30} {r['modalita'][:16]:16} €/u/a lock-in {c['lock_in']['per_utente_anno']:>5}  prudente {c['prudente']['per_utente_anno']:>5}  senza uscita {c['senza_uscita']['per_utente_anno']:>5}")
