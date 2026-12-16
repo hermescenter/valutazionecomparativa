@@ -1,0 +1,720 @@
+# Parametri per paese del modello di valutazione comparativa e TCO (#81, #77)
+# Modello europeo, indipendente dal paese; l'Italia è la prima estensione.
+# Scritto il 16/12/2026. Regole: lavoro/riferimenti/kb/ISTRUZIONI.md (autorevolezza D-40).
+# Legenda:
+#   verificato: data  -> letto sull'originale in questa sessione
+#   verificato: false -> dato da conoscenza pregressa o da sito istituzionale non aperto: [da verificare]
+#   [da verificare]   -> affermazione non ancora controllata su una fonte primaria: NON usarla nelle conclusioni.
+# Cifre Eurostat: tabella lc_lci_lev, estratta il 16/12/2026 (aggiornamento Eurostat del 23/04/2026),
+#   copia locale lavoro/riferimenti/kb/pdf/paesi/lc_lci_lev.tsv.gz (sha256 29ef278f3808e433d966de17af47462ff5c956a4624da76bf24a0be4f35f2a73).
+
+meta:
+  data: 2026-12-16
+  autore: "agente di ricerca (Claude), per Fabio"
+  stato: bozza
+  anno_eurostat_riferimento: 2024
+  perche_2024: "Il 2024 è l'anno più recente con più paesi per la NACE O: 22 su 27. Nel 2025 i Paesi Bassi sono riservati (C) e i paesi scendono a 21. I valori 2025 sono riportati accanto, solo come aggiornamento."
+  fonti_nuove:
+    - id: EU-EUROSTAT-LC-LCI-LEV
+      titolo: "Labour cost levels by NACE Rev. 2 activity (lc_lci_lev)"
+      ente: Eurostat
+      paese: UE
+      data: "2026-04-23"
+      url: https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table
+      altri_url:
+        - {nome: "API SDMX, file completo TSV", url: "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/lc_lci_lev?format=TSV&compressed=true"}
+      tipo: statistica ufficiale
+      indipendenza: governo
+      ambito: costi
+      copre: []
+      metodo: [C]
+      verificato: 2026-12-16
+      autorevolezza: A
+      pagine_lette: "righe A,EUR,D1_D4_MD5 per NACE O, J, B-S_X_O; tutti i paesi UE-27; anni 2020-2025"
+      citazioni:
+        - {afferma: "costo orario del lavoro nella PA, UE-27, 2024: 36,0 €", testo: "A,EUR,D1_D4_MD5,O,EU27_2020 ... 2024: 36", rif: "riga O, EU27_2020"}
+        - {afferma: "costo orario del lavoro nella PA, Italia, 2024: 33,4 €", testo: "A,EUR,D1_D4_MD5,O,IT ... 2024: 33.4", rif: "riga O, IT"}
+      copia: "lavoro/riferimenti/kb/pdf/paesi/lc_lci_lev.tsv.gz"
+      sha256: "29ef278f3808e433d966de17af47462ff5c956a4624da76bf24a0be4f35f2a73"
+      sintesi: "Costo orario medio del lavoro (retribuzioni più contributi e imposte sul lavoro, meno sussidi) per settore e paese. È la stima dell'Indagine sul costo del lavoro 2020 portata avanti con l'indice del costo del lavoro. Settore O = pubblica amministrazione, difesa, previdenza obbligatoria."
+      uso: "Costo dell'ora di lavoro interno per paese, in tutti i paesi con la stessa tabella e lo stesso anno."
+      cautele: "Imprese con almeno 10 dipendenti. Media di tutto il settore O, non solo degli impiegati d'ufficio. Belgio, Lussemburgo, Malta e Austria non pubblicano la NACE O; la Francia la tiene riservata dal 2021 (C). Le cifre 'p' sono provvisorie."
+    - id: EU-BR-TOOLBOX-2025-TOOL64
+      titolo: "Better regulation toolbox 2025, Tool #64 «Discount factors»"
+      ente: Commissione europea, Segretariato generale
+      paese: UE
+      data: "2025"
+      url: "https://commission.europa.eu/document/download/9c8d2189-8abd-4f29-84e9-abc843cc68e0_en?filename=BR%20toolbox%20-%20Jul%202023%20-%20FINAL.pdf"
+      tipo: linee guida
+      indipendenza: governo
+      ambito: costi
+      copre: []
+      metodo: [C]
+      verificato: 2026-12-16
+      autorevolezza: B
+      pagine_lette: "pp. 564-566 (Tool #64)"
+      citazioni:
+        - {afferma: "tasso di sconto sociale UE 3% reale", testo: "The social discount factor recommended for EU policy analysis is 3% in real terms", rif: "p. 565"}
+        - {afferma: "prova di sensibilità con tassi più bassi e più alti", testo: "use alternative lower and higher discount factors than the central 3% value", rif: "p. 565"}
+      copia: "lavoro/riferimenti/kb/pdf/paesi/br-toolbox.pdf"
+      sha256: "ced7548997fd3d6a3043c426422a218c874e468dc7c1438aa3057d0a488407bd"
+      sintesi: "Il Toolbox UE raccomanda un tasso sociale di sconto del 3% reale per le politiche UE, preso dal Vademecum DG REGIO 2021-2027. Distingue il tasso finanziario, che misura il costo del capitale."
+      uso: "Tasso di sconto UE predefinito per l'analisi sociale; prova di sensibilità."
+      cautele: "Il nome del file dice «Jul 2023», ma l'intestazione delle pagine dice «Better regulation toolbox 2025»: usare la data 2025. Il Toolbox è una guida interna della Commissione, non una norma: autorevolezza B."
+    - id: EU-REGIO-VADEMECUM-2021
+      titolo: "Economic Appraisal Vademecum 2021-2027 – General Principles and Sector Applications"
+      ente: Commissione europea, DG Politica regionale e urbana (REGIO)
+      paese: UE
+      data: "2021"
+      url: https://ec.europa.eu/regional_policy/sources/guides/vademecum_2127/vademecum_2127_en.pdf
+      tipo: linee guida
+      indipendenza: governo
+      ambito: costi
+      copre: []
+      metodo: [C]
+      verificato: 2026-12-16
+      autorevolezza: B
+      pagine_lette: "pp. 13 (tabella dei parametri), 19-21 (periodo di riferimento e tasso sociale)"
+      citazioni:
+        - {afferma: "tasso finanziario 4% (reg. 480/2014 art. 19)", testo: "According to Article 19 of Regulation No 480/2014, a 4 % discount rate will be used", rif: "p. 13"}
+        - {afferma: "tasso sociale 3% in mancanza di un valore nazionale", testo: "in the absence of national values, 3 % SDR can be taken as a reference point for EU-funded projects in 2021–2027", rif: "p. 21"}
+        - {afferma: "tassi nazionali stimati da 0,80% (Italia) a 8,13% (Estonia)", testo: "range from a maximum of 8.13 % for Estonia to 0.80 % for Italy", rif: "p. 21"}
+        - {afferma: "nessun periodo di riferimento obbligatorio 2021-2027", testo: "The CPR for 2021–2027 no longer includes binding reference periods per sector", rif: "p. 19"}
+      copia: "lavoro/riferimenti/kb/pdf/paesi/vademecum.pdf"
+      sha256: "ae5f557c8440329ae4362b22f694899a8ef0896e122bf41080654cf4f80c1ca2"
+      sintesi: "Aggiorna la guida ACB 2014 per il 2021-2027. Tasso finanziario 4% reale; tasso sociale 3% se lo Stato non ne ha uno proprio. Il periodo di riferimento segue la vita economica dell'investimento."
+      uso: "Base UE per il tasso di sconto e per l'orizzonte."
+      cautele: "Le stime nazionali del tasso sociale (Catalano et al.) sono riportate a titolo informativo, non come valori raccomandati."
+    - id: NL-HOT-2026
+      titolo: "Handleiding Overheidstarieven 2026"
+      ente: "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK)"
+      paese: NL
+      data: "2025"
+      url: https://regieorgaan-sia.nl/sites/sia/files/media-files/handleiding_overheidstarieven_2026.pdf
+      tipo: atto ufficiale (tariffe dello Stato)
+      indipendenza: governo
+      ambito: costi
+      copre: []
+      metodo: [C]
+      verificato: 2026-12-16
+      autorevolezza: A
+      pagine_lette: "§ 2.5, p. 10"
+      citazioni:
+        - {afferma: "254 giorni lordi produttivi nel 2026", testo: "bruto productieve dagen 254", rif: "§ 2.5.1, p. 10"}
+        - {afferma: "1.354 ore nette produttive per dipendente pubblico", testo: "Het aantal productieve uren voor 2026 bedraagt 1.354 uren per jaar.", rif: "§ 2.5.1, p. 10"}
+      copia: "lavoro/riferimenti/kb/pdf/paesi/nl-hot-2026.pdf"
+      sha256: "4f64b7ca98a47a755a2011429e76599ed02ab18a5767ac64418145eca1779fe0"
+      sintesi: "Manuale ufficiale dello Stato olandese per le tariffe orarie del personale pubblico. Dà il conto delle ore: 261 giorni feriali, meno 7 festivi = 254 giorni; 1.829 ore lorde; 1.354 ore produttive nette."
+      uso: "Unico paese con un conto ufficiale delle giornate e delle ore produttive letto finora; modello per gli altri paesi."
+      cautele: "La copia del file è ospitata da Regieorgaan SIA, non dal sito di BZK [da verificare la pagina di BZK]."
+    - id: ES-DGRCC-MEMORIA-2024
+      titolo: "Memoria 2024 de la Dirección General de Racionalización y Centralización de la Contratación"
+      ente: "Ministerio de Hacienda, DGRCC"
+      paese: ES
+      data: "2025"
+      url: https://www.hacienda.gob.es/sgt/gobiernoabierto/informes%20y%20memorias/memoria_dgrcc/memoria-2024-dgrcc.pdf
+      tipo: relazione ufficiale di una centrale di committenza
+      indipendenza: centrale di committenza
+      ambito: casi
+      copre: [m365, gw]
+      metodo: [C]
+      verificato: 2026-12-16
+      autorevolezza: A
+      pagine_lette: "pp. 49, 104"
+      citazioni:
+        - {afferma: "lotto 6 «productividad y colaboración» dello SDA 25/2022: 231 contratti, 272,2 M€ IVA inclusa nel 2024", testo: "LOTE 6 - PRODUCTIVIDAD Y COLABORACIÓN 47 21 231 272.154.611,82 €", rif: "p. 104"}
+        - {afferma: "lo SDA 25/2022 permette di comprare «programas en la nube» con i requisiti ENS", testo: "la contratación de “programas en la nube”, armonizando los requisitos de ciberseguridad que impone el Esquema Nacional de Seguridad", rif: "p. 49"}
+      copia: "lavoro/riferimenti/kb/pdf/paesi/es-dgrcc-2024.pdf"
+      sha256: "b2bbc94eb9589615c565730bff1a072a1ab852e8258f46df60ce66b83df3ef09"
+      dati_costo:
+        - {voce: "contratti del lotto produttività e collaborazione, SDA 25/2022, totale 2024", valore: 272154611.82, unita: EUR, periodo: "anno 2024", tipo_cifra: aggiudicata, rif: "p. 104"}
+      sintesi: "La centrale di committenza dello Stato spagnolo compra il software con un sistema dinamico di acquisizione (SDA 25/2022) a 6 lotti. Il lotto 6 è dedicato alla produttività e collaborazione ed è il più grande (272 M€ nel 2024)."
+      uso: "Mostra che in Spagna le suite d'ufficio si comprano con un sistema dinamico, non con un accordo con un solo produttore."
+      cautele: "La memoria non dice quanto del lotto 6 è Microsoft, Google o altro [da verificare sugli affidamenti]. Cifra con IVA."
+
+# ---------------------------------------------------------------------------
+ue:
+  tasso_sconto:
+    sociale:
+      valore: 0.03
+      unita: frazione annua, reale
+      fonte: EU-BR-TOOLBOX-2025-TOOL64
+      autorevolezza: B
+      verificato: 2026-12-16
+      citazione: "The social discount factor recommended for EU policy analysis is 3% in real terms"
+      rif: "Tool #64, p. 565"
+    finanziario:
+      valore: 0.04
+      unita: frazione annua, reale
+      fonte: EU-REGIO-VADEMECUM-2021
+      autorevolezza: B
+      verificato: 2026-12-16
+      citazione: "According to Article 19 of Regulation No 480/2014, a 4 % discount rate will be used"
+      rif: "p. 13; base normativa: reg. delegato (UE) 480/2014, art. 19 (A, non riletto qui)"
+    sensibilita: [0.0, 0.03, 0.05]
+    nota: "Il TCO di un ente è un'analisi finanziaria: centrale 4% (come in M365.yaml), 3% per la lettura sociale. Il Toolbox chiede comunque prove con tassi più bassi e più alti. Se un paese ha un tasso nazionale ufficiale, prevale (Vademecum p. 21). Con prezzi nominali: 3% reale + inflazione (Toolbox, p. 565)."
+  orizzonte_anni:
+    valore: 5
+    sensibilita: [3, 7]
+    fonte: IT-AGID-CIRC-63-2013
+    autorevolezza: A
+    nota: "In UE non c'è un orizzonte obbligatorio: dal 2021 «no longer includes binding reference periods per sector» (EU-REGIO-VADEMECUM-2021, p. 19); il periodo segue la vita economica del bene. Per una suite in abbonamento la vita economica è il ciclo dei contratti (3 anni per un EA Microsoft). Si tiene 5 anni come in Italia (circolare AgID 63/2013) e lo stesso orizzonte per tutte le alternative (DE-WIBE-50)."
+  iva:
+    regola: "Costi con IVA se l'ente non la recupera; senza IVA se la recupera."
+    fonte: EU-CBA-GUIDE-2014
+    autorevolezza: B
+    verificato: 2026-12-16
+    citazione: "The analysis should be carried out net of VAT, both on purchase (cost) and sales (revenues), if this is recoverable by the project promoter. On the contrary, when VAT is not recoverable, it must be included."
+    rif: "§ 2.6, p. 44 del PDF"
+    nota: "Quasi tutti gli enti pubblici, per le attività istituzionali, non recuperano l'IVA: nel modello i prezzi vanno con l'IVA del paese. Aliquote ordinarie: direttiva 2006/112/CE e tabella della Commissione «VAT rates in the EU» [da verificare e aggiungere per paese]. Attenzione: i listini e i prezzi Consip sono senza IVA."
+  costo_orario_pa:
+    valore: 36.0
+    anno: 2024
+    valore_2025: 37.1
+    unita: EUR/ora
+    aggregato: EU27_2020
+    dataset: lc_lci_lev
+    nace: O
+    voce: "D1_D4_MD5 (costo del lavoro: redditi da lavoro più imposte meno sussidi)"
+    quota_non_salariale_2025: "29,5%"
+    fonte: EU-EUROSTAT-LC-LCI-LEV
+    autorevolezza: A
+    verificato: 2026-12-16
+  costo_orario_ict_proxy:
+    valore: 46.3
+    anno: 2024
+    valore_2025: 48.2
+    unita: EUR/ora
+    dataset: lc_lci_lev
+    nace: J
+    fonte: EU-EUROSTAT-LC-LCI-LEV
+    autorevolezza: A
+    verificato: 2026-12-16
+    nota: "Approssimazione: settore J «Informazione e comunicazione» (comprende editoria, media e telecomunicazioni, non solo specialisti ICT). Eurostat non pubblica un costo orario degli specialisti ICT. Usarlo per il lavoro informatico esterno o specialistico; per il personale informatico interno della PA usare costo_orario_pa del paese. Per l'Italia c'è già il valore nazionale in M365.yaml (costo_fte_anno)."
+  da_ora_a_giornata: "giornata = costo orario × ore di una giornata (7,2 ore con 36 ore a settimana; 8 con 40). Anno = costo orario × ore lavorate davvero nell'anno, non × 220 × 8, perché il costo orario Eurostat è già per ora lavorata [da verificare nella metodologia lc_lci_lev]."
+  controllo_italia: "33,4 €/ora (Eurostat, O, 2024) × 7,2 ore = 240 €/giorno, molto vicino al centrale nazionale di M365.yaml (234,30 €/giorno, RGS 2024). Nostro calcolo."
+  fonti_ue_comuni:
+    garante_ue: EU-EDPS-M365
+    cloud_ue: "EUCS non adottato al 16/12/2026 (vedi lavoro/riferimenti/verifica/norme-autorita.md, EUCS); quadro di sovranità: EU-CSF"
+    passaggio_tra_servizi: EU-DATA-ACT
+    open_source: EU-OSS-STRATEGIA-2026
+    interoperabilita: "Regolamento (UE) 2024/903, Interoperable Europe Act: https://eur-lex.europa.eu/eli/reg/2024/903/oj (A)"
+    garanti_cloud_pa: EU-EDPB-CLOUD-PA
+
+# ---------------------------------------------------------------------------
+# Per ogni paese:
+#   costo_orario_pa: Eurostat lc_lci_lev, NACE O, EUR, D1_D4_MD5, anno 2024 (2025 accanto). Proxy dove manca.
+#   costo_orario_ict_proxy: stessa tabella, NACE J, 2024.
+#   giorni_lavorativi_anno: solo se c'è una cifra ufficiale.
+#   centrale_acquisti / accordi_suite: microsoft, google, open_source.
+#   cloud_pa, regola_open_source, garante_privacy, lingue.
+paesi:
+
+  AT:
+    nome: Austria
+    lingue: [de]
+    costo_orario_pa: {valore: null, anno: 2024, stato: "non pubblicato per la NACE O", proxy: {valore: 44.3, nace: B-S_X_O, nota: "economia esclusa la PA, dato provvisorio (p)"}}
+    costo_orario_ict_proxy: {valore: 59.0, anno: 2024, nace: J, stato: provvisorio}
+    giorni_lavorativi_anno: {valore: null, nota: "Il Ministero delle finanze pubblica tariffe per il personale federale per la valutazione d'impatto (WFA-Finanzielle-Auswirkungen-Verordnung) [da verificare: cifre e ore annue]"}
+    centrale_acquisti:
+      nome: "Bundesbeschaffung GmbH (BBG)"
+      url: https://www.bbg.gv.at
+      accordi_suite: {microsoft: "accordo quadro BBG per licenze Microsoft [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "nessuno schema nazionale di qualificazione noto [da verificare]", url: null}
+    regola_open_source: {norma: "nessuna regola di legge nota [da verificare]", caso: "AT-WIEN-OSS-2004; AT-BUNDESHEER (LibreOffice)"}
+    garante_privacy:
+      autorita: "Datenschutzbehörde (DSB)"
+      url: https://www.dsb.gv.at
+      decisioni: [AT-DSB-M365-EDU]
+      nota: "Bescheid D135.027 (2025) su Microsoft 365 Education: Microsoft titolare per i fini propri. Copia da noyb, non dal sito DSB."
+    verificato: false
+
+  BE:
+    nome: Belgio
+    lingue: [nl, fr, de]
+    costo_orario_pa: {valore: null, anno: 2024, stato: "non pubblicato per la NACE O", proxy: {valore: 48.2, nace: B-S_X_O}}
+    costo_orario_ict_proxy: {valore: 58.7, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "SPF BOSA / FOD BOSA, servizio Federal Procurement (contratti quadro federali)"
+      url: https://bosa.belgium.be
+      accordi_suite: {microsoft: "contratto quadro federale Microsoft [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "nessuno schema nazionale di qualificazione noto; riferimento del Centre for Cybersecurity Belgium (CyFun) [da verificare]", url: https://ccb.belgium.be}
+    regola_open_source: {norma: "nessuna regola di legge nota [da verificare]"}
+    garante_privacy:
+      autorita: "Autorité de protection des données / Gegevensbeschermingsautoriteit (APD/GBA)"
+      url: https://www.autoriteprotectiondonnees.be
+      decisioni: []
+      nota: "Nessuna decisione su M365 o Google Workspace trovata [da verificare]."
+    verificato: false
+
+  BG:
+    nome: Bulgaria
+    lingue: [bg]
+    costo_orario_pa: {valore: 13.1, anno: 2024, valore_2025: 14.8}
+    costo_orario_ict_proxy: {valore: 21.7, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Ministero dell'e-government (centrale per gli acquisti ICT) e Agenzia per le Gare pubbliche / Centrale Organo di Acquisto (ЦОП) [da verificare quale dei due per il software]"
+      url: https://egov.government.bg
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "cloud di Stato (Държавен хибриден частен облак) [da verificare]", url: null}
+    regola_open_source:
+      norma: "Legge sull'e-government (Закон за електронното управление), art. 58a: il software sviluppato su commissione per la PA deve essere consegnato con codice sorgente aperto [da verificare testo e numero dell'articolo]"
+      url: null
+    garante_privacy: {autorita: "Commissione per la protezione dei dati personali (КЗЛД)", url: https://www.cpdp.bg, decisioni: []}
+    verificato: false
+
+  CY:
+    nome: Cipro
+    lingue: [el, tr]
+    costo_orario_pa: {valore: 27.2, anno: 2024, valore_2025: 28.4}
+    costo_orario_ict_proxy: {valore: 38.1, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Tesoro della Repubblica, Direzione degli appalti pubblici"
+      url: https://www.publicprocurement.gov.cy
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "[da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Commissario per la protezione dei dati personali", url: https://www.dataprotection.gov.cy, decisioni: []}
+    verificato: false
+
+  CZ:
+    nome: Cechia
+    lingue: [cs]
+    costo_orario_pa: {valore: 19.5, anno: 2024, valore_2025: 21.1}
+    costo_orario_ict_proxy: {valore: 31.9, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Ministero dell'interno (acquisti centralizzati) e Digitální a informační agentura (DIA) per l'ICT [da verificare]"
+      url: https://dia.gov.cz
+      accordi_suite: {microsoft: "contratti centrali Microsoft per lo Stato [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa:
+      schema: "Catalogo del cloud computing per la PA (legge 365/2000 Sb. sui sistemi informativi pubblici; livelli di sicurezza secondo il decreto 316/2021 Sb. del NÚKIB) [da verificare numeri delle norme]"
+      url: https://www.nukib.gov.cz
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Úřad pro ochranu osobních údajů (ÚOOÚ)", url: https://uoou.gov.cz, decisioni: []}
+    verificato: false
+
+  DE:
+    nome: Germania
+    lingue: [de]
+    costo_orario_pa: {valore: 44.8, anno: 2024, valore_2025: 46.7}
+    costo_orario_ict_proxy: {valore: 57.4, anno: 2024, nace: J}
+    giorni_lavorativi_anno:
+      valore: null
+      fonte_candidata: "BMF, «Personalkosten, Sachkosten und Kalkulationszinssätze in der Bundesverwaltung für Wirtschaftlichkeitsuntersuchungen und Kostenberechnungen» (Rundschreiben annuale)"
+      url: https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Oeffentliche_Finanzen/Bundeshaushalt/personalkosten-sachkosten.html
+      nota: "Il circolare dà costi per anno e ore di lavoro al mese per funzionari e impiegati, e il tasso di sconto per le WiBe. Non letto [da verificare]: è la fonte A per costo e ore della PA federale e va preferita a Eurostat per la Germania."
+    centrale_acquisti:
+      nome: "Kaufhaus des Bundes (KdB), Beschaffungsamt del BMI; ITZBund; ZenDiS per openDesk"
+      url: https://www.bescha.bund.de
+      accordi_suite:
+        microsoft: "contratto quadro federale con Microsoft (Bundes-Rahmenvertrag) [da verificare]; dati sulle licenze federali in DE-BUND-OPENDESK"
+        google: "[da verificare]"
+        open_source: "openDesk tramite ZenDiS GmbH (DE-BUND-OPENDESK); Dataport per i Länder del nord (DE-DATAPORT-TED-433401-2026)"
+    cloud_pa:
+      schema: "BSI C5 (Cloud Computing Compliance Criteria Catalogue) e Mindeststandard des BSI zur Nutzung externer Cloud-Dienste (obbligatorio per l'amministrazione federale) [da verificare versione]"
+      url: https://www.bsi.bund.de/C5
+    regola_open_source:
+      norma: "Nessuna legge federale con obbligo generale. OZG modificata nel 2024: preferenza per software open source [da verificare articolo e testo]. Schleswig-Holstein: priorità all'open source nella legge sull'e-government del Land [da verificare]. Casi: DE-SH-LANDTAG, DE-MUENCHEN-LIMUX."
+      url: null
+    garante_privacy:
+      autorita: "Datenschutzkonferenz (DSK, garanti federale e dei Länder); BfDI per il Bund"
+      url: https://www.datenschutzkonferenz-online.de
+      decisioni: [DE-DSK-M365, DE-BW-SCUOLE]
+      nota: "DSK 24/11/2022: con il contratto di Microsoft del 2022 il titolare non può dimostrare un uso conforme. Il garante dell'Assia (HBDI, 15/11/2025) lo ritiene possibile con un contratto pubblico specifico (vedi DE-DSK-M365)."
+    verificato: false
+
+  DK:
+    nome: Danimarca
+    lingue: [da]
+    costo_orario_pa: {valore: 52.1, anno: 2024, valore_2025: 53.8}
+    costo_orario_ict_proxy: {valore: 61.5, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Staten og Kommunernes Indkøbsservice (SKI); Statens Indkøb per i ministeri"
+      url: https://www.ski.dk
+      accordi_suite: {microsoft: "accordo quadro SKI per licenze standard (02.06 o successivo) [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "nessuno schema nazionale di qualificazione; linee guida dell'Agenzia per la digitalizzazione [da verificare]", url: https://digst.dk}
+    regola_open_source: {norma: "nessuna regola di legge nota; analisi sulla sovranità DK-PA-SOVRANITA e pilota DK-DIGMIN-PILOTA"}
+    garante_privacy:
+      autorita: Datatilsynet
+      url: https://www.datatilsynet.dk
+      decisioni: [DK-DATATILSYNET-CHROMEBOOK]
+      nota: "Helsingør 2022 (divieto) e ordine ai 53 comuni del 30/01/2024 su Google Workspace for Education."
+    verificato: false
+
+  EE:
+    nome: Estonia
+    lingue: [et]
+    costo_orario_pa: {valore: 23.0, anno: 2024, valore_2025: 24.3}
+    costo_orario_ict_proxy: {valore: 36.0, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Riigi Tugiteenuste Keskus (RTK), centrale di committenza dello Stato [da verificare]"
+      url: https://www.rtk.ee
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "standard di sicurezza E-ITS (Riigi Infosüsteemi Amet) e cloud di Stato (Riigipilv) [da verificare]", url: https://eits.ria.ee}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Andmekaitse Inspektsioon (AKI)", url: https://www.aki.ee, decisioni: []}
+    verificato: false
+
+  EL:
+    nome: Grecia
+    lingue: [el]
+    costo_orario_pa: {valore: 11.9, anno: 2024, valore_2025: 12.8}
+    costo_orario_ict_proxy: {valore: 24.1, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Ministero della governance digitale (acquisti ICT centralizzati) [da verificare]"
+      url: https://mindigital.gr
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "G-Cloud dello Stato (GSIS) [da verificare]", url: null}
+    regola_open_source: {norma: "legge 4727/2020 sulla governance digitale, norme sul software aperto [da verificare]"}
+    garante_privacy: {autorita: "Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (HDPA)", url: https://www.dpa.gr, decisioni: []}
+    verificato: false
+
+  ES:
+    nome: Spagna
+    lingue: [es]
+    lingue_coufficiali: [ca, eu, gl]
+    costo_orario_pa: {valore: 29.7, anno: 2024, valore_2025: 29.8}
+    costo_orario_ict_proxy: {valore: 33.3, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Dirección General de Racionalización y Centralización de la Contratación (DGRCC), Ministerio de Hacienda"
+      url: https://contratacioncentralizada.gob.es
+      accordi_suite:
+        microsoft: "nessun accordo con un solo produttore: si compra nello SDA 25/2022, lotto 6 «Productividad y colaboración» (ES-DGRCC-MEMORIA-2024, 272 M€ nel 2024, verificato)"
+        google: "stesso SDA 25/2022, lotto 6 [quota non nota]"
+        open_source: "stesso SDA 25/2022; riuso dal Centro de Transferencia de Tecnología (CTT) [da verificare]"
+      fonte: ES-DGRCC-MEMORIA-2024
+      verificato: 2026-12-16
+    cloud_pa:
+      schema: "Esquema Nacional de Seguridad (ENS), Real Decreto 311/2022; prodotti e servizi cloud nel catalogo CPSTIC del CCN"
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191
+      nota: "Richiamato dalla DGRCC per gli acquisti cloud (ES-DGRCC-MEMORIA-2024, p. 49). URL BOE [da verificare]."
+    regola_open_source:
+      norma: "Ley 40/2015, artt. 157-158: riuso dei sistemi e delle applicazioni, licenze aperte, Centro de Transferencia de Tecnología [da verificare testo]"
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566
+    garante_privacy:
+      autorita: "Agencia Española de Protección de Datos (AEPD)"
+      url: https://www.aepd.es
+      decisioni: []
+      nota: "AEPD 2024 su Google nell'istruzione, citata dalla circolare francese (FR-EDUCATION-SUITE) [da verificare]."
+    verificato: "in parte: costo Eurostat e centrale DGRCC il 2026-12-16; resto da verificare"
+
+  FI:
+    nome: Finlandia
+    lingue: [fi, sv]
+    costo_orario_pa: {valore: 42.4, anno: 2024, valore_2025: 44.4, stato_2024: provvisorio}
+    costo_orario_ict_proxy: {valore: 48.6, anno: 2024, nace: J, stato: provvisorio}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Hansel Oy, centrale di committenza dello Stato"
+      url: https://www.hansel.fi
+      accordi_suite: {microsoft: "accordo quadro Hansel per licenze Microsoft [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "criteri Pitukri per i servizi cloud (Traficom, NCSC-FI) e Katakri [da verificare]", url: https://www.kyberturvallisuuskeskus.fi}
+    regola_open_source: {norma: "nessuna regola di legge nota; casi FI-OM-OPENOFFICE, FI-HELSINKI-OO, FI-KARJALAINEN-2010"}
+    garante_privacy: {autorita: "Tietosuojavaltuutetun toimisto", url: https://tietosuoja.fi, decisioni: []}
+    verificato: false
+
+  FR:
+    nome: Francia
+    lingue: [fr]
+    costo_orario_pa: {valore: null, anno: 2024, stato: "riservato (C) dal 2021", ultimo_valore: {valore: 38.2, anno: 2020}, proxy: {valore: 43.4, nace: B-S_X_O}}
+    costo_orario_ict_proxy: {valore: 57.2, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null, nota: "Durata legale 1.607 ore annue (décret 2000-815 per la funzione pubblica dello Stato) [da verificare su Légifrance, che risponde 403 al client automatico]"}
+    centrale_acquisti:
+      nome: "Union des groupements d'achats publics (UGAP); Direction des achats de l'État (DAE)"
+      url: https://www.ugap.fr
+      accordi_suite:
+        microsoft: "accordo quadro UGAP «fourniture de licences et de services en ligne pour les systèmes d'information équipés de solutions Microsoft», titolare SCC France [da verificare sul BOAMP]; Microsoft France al Senato sui dati affidati tramite UGAP (FR5 in norme-autorita.md)"
+        google: "[da verificare]"
+        open_source: "La Suite numérique della DINUM, servizio per lo Stato (LASUITE-SITO); marchés de support logiciels libres (SLL) del Ministero [da verificare]"
+    cloud_pa:
+      schema: "SecNumCloud (ANSSI), obbligatorio per i dati sensibili secondo la dottrina «cloud au centre» (circolari 6282-SG del 05/07/2021 e 6404/SG del 31/05/2023) e l'art. 31 della legge SREN 2024-449"
+      url: https://cyber.gouv.fr/secnumcloud
+      nota: "Pagina DINUM verificata (FR3 in norme-autorita.md); testi delle circolari e della legge SREN [da verificare]."
+    regola_open_source:
+      norma: "Loi n. 2016-1321 «pour une République numérique», art. 16: le amministrazioni «encouragent l'utilisation des logiciels libres et des formats ouverts» [da verificare citazione]"
+      url: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033202746
+    garante_privacy:
+      autorita: "Commission nationale de l'informatique et des libertés (CNIL)"
+      url: https://www.cnil.fr
+      decisioni: [FR-EDUCATION-SUITE]
+      nota: "Ministero dell'istruzione: no a Office 365 e Google gratuiti nelle scuole (2022, 2026). CNIL: buone pratiche per gli strumenti collaborativi nell'università (FR4). Nota DINUM del 15/09/2021: Office 365 non conforme alla dottrina cloud."
+    verificato: false
+
+  HR:
+    nome: Croazia
+    lingue: [hr]
+    costo_orario_pa: {valore: 15.5, anno: 2024, valore_2025: 17.1}
+    costo_orario_ict_proxy: {valore: 27.3, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Središnji državni ured za središnju javnu nabavu (ufficio centrale per gli acquisti pubblici) [da verificare nome attuale]"
+      url: null
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "Centar dijeljenih usluga (CDU), cloud di Stato [da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Agencija za zaštitu osobnih podataka (AZOP)", url: https://azop.hr, decisioni: []}
+    verificato: false
+
+  HU:
+    nome: Ungheria
+    lingue: [hu]
+    costo_orario_pa: {valore: 14.0, anno: 2024, valore_2025: 15.7}
+    costo_orario_ict_proxy: {valore: 22.5, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Közbeszerzési és Ellátási Főigazgatóság (KEF)"
+      url: https://kef.gov.hu
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "[da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)", url: https://naih.hu, decisioni: []}
+    verificato: false
+
+  IE:
+    nome: Irlanda
+    lingue: [ga, en]
+    costo_orario_pa: {valore: 43.4, anno: 2024, valore_2025: 45.2}
+    costo_orario_ict_proxy: {valore: 70.1, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Office of Government Procurement (OGP)"
+      url: https://www.gov.ie/en/organisation/office-of-government-procurement/
+      accordi_suite: {microsoft: "accordo quadro OGP per un Licensing Solution Partner Microsoft [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "nessuno schema di qualificazione; configurazione sicura NCSC per Office 365 (IE-NCSC-O365)", url: https://ncsc.gov.ie}
+    regola_open_source: {norma: "nessuna regola di legge nota [da verificare]"}
+    garante_privacy: {autorita: "Data Protection Commission (DPC)", url: https://www.dataprotection.ie, decisioni: [], nota: "Autorità capofila per Microsoft e Google nell'UE (sede europea in Irlanda); nessuna decisione su M365 o Workspace nella PA trovata [da verificare]."}
+    verificato: false
+
+  IT:
+    nome: Italia
+    lingue: [it]
+    lingue_minoritarie_tutelate: "legge 482/1999 (tedesco in Alto Adige: obblighi di bilinguismo) [da verificare]"
+    costo_orario_pa: {valore: 33.4, anno: 2024, valore_2025: 34.5}
+    costo_orario_ict_proxy: {valore: 37.4, anno: 2024, nace: J}
+    valori_nazionali:
+      nota: "Per l'Italia valgono i valori nazionali (A) già in dati/riferimenti/m365/soluzioni/M365.yaml, generali: giornata 234,30 € (RGS 2024), FTE 62.436 €/anno, orizzonte 5 anni, tasso 4%. Eurostat serve da controllo: 33,4 × 7,2 = 240 €/giorno."
+      fonti: [IT-RGS-RETRIBUZIONI-2024, IT-RGS-COSTO-LAVORO-2024, IT-AGID-CIRC-63-2013]
+    giorni_lavorativi_anno: {valore: 220, tipo: ipotesi, nota: "Ipotesi di M365.yaml; nessuna cifra ufficiale letta [da verificare]."}
+    centrale_acquisti:
+      nome: "Consip S.p.A. (MEF); centrali regionali (es. Lepida, Intercent-ER); CRUI per le università"
+      url: https://www.consip.it
+      accordi_suite:
+        microsoft: "Convenzione Microsoft Enterprise Agreement (EA9; gara EA10 ID 2871 in corso) e PRINCO 2/3"
+        google: "PRINCO 2/3 (Public Cloud SaaS produttività e collaboration); Lepida per l'Emilia-Romagna"
+        open_source: "PRINCO 3 e catalogo ACN (es. Zextras Carbonio SA-2270); nessuna convenzione dedicata a suite open source [da verificare]"
+      fonti: [IT-CONSIP-EA9, IT-CONSIP-EA10, IT-CONSIP-PRINCO2, IT-CONSIP-PRINCO3, IT-LEPIDA-GW-2025, IT-CRUI-CASA-EES-2024, IT-ACN-SA2270]
+    cloud_pa:
+      schema: "Qualificazione dei servizi cloud per la PA dell'Agenzia per la cybersicurezza nazionale (Regolamento ACN 21007/2024; livelli QC1-QC4) e Catalogo ACN"
+      url: https://www.acn.gov.it/portale/documents/d/guest/regolamentocloud
+      fonti: [IT-ACN-CLOUD, IT-ACN-CATALOGO-OPENDESK]
+    regola_open_source:
+      norma: "D.Lgs. 82/2005 (CAD), art. 68 (valutazione comparativa, preferenza per riuso e software libero) e art. 69 (riuso, codice in licenza aperta); Linee guida AgID su acquisizione e riuso del software (2019)"
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82
+      fonti: [IT-AGID-CIRC-63-2013, IT-AGID-260-2020]
+      nota: "Riforma del CAD in corso (Atto del Governo n. 476): vedi docs/ricerca/fonti.md."
+    garante_privacy:
+      autorita: "Garante per la protezione dei dati personali"
+      url: https://www.garanteprivacy.it
+      decisioni: [IT-GARANTE-DAD]
+      nota: "Nessun provvedimento specifico su M365 o Google Workspace nella PA; solo le indicazioni sulla didattica a distanza del 26/03/2020."
+    verificato: "in parte: valori e fonti italiane già verificati in fonti.yaml; Eurostat verificato il 16/12/2026"
+
+  LT:
+    nome: Lituania
+    lingue: [lt]
+    costo_orario_pa: {valore: 18.2, anno: 2024, valore_2025: 19.4}
+    costo_orario_ict_proxy: {valore: 30.1, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "VšĮ CPO LT (Centrinė perkančioji organizacija)"
+      url: https://www.cpo.lt
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "[da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Valstybinė duomenų apsaugos inspekcija (VDAI)", url: https://vdai.lrv.lt, decisioni: []}
+    verificato: false
+
+  LU:
+    nome: Lussemburgo
+    lingue: [lb, fr, de]
+    costo_orario_pa: {valore: null, anno: 2024, stato: "non pubblicato per la NACE O", proxy: {valore: 54.9, nace: B-S_X_O}}
+    costo_orario_ict_proxy: {valore: 61.0, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Centre des technologies de l'information de l'État (CTIE)"
+      url: https://ctie.gouvernement.lu
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "cloud di Stato del CTIE [da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Commission nationale pour la protection des données (CNPD)", url: https://cnpd.public.lu, decisioni: []}
+    verificato: false
+
+  LV:
+    nome: Lettonia
+    lingue: [lv]
+    costo_orario_pa: {valore: 17.9, anno: 2024, valore_2025: 19.1}
+    costo_orario_ict_proxy: {valore: 26.3, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Agenzia statale per lo sviluppo regionale (VRAA), sistema elettronico degli acquisti (EIS) [da verificare]"
+      url: https://www.vraa.gov.lv
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "[da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Datu valsts inspekcija (DVI)", url: https://www.dvi.gov.lv, decisioni: []}
+    verificato: false
+
+  MT:
+    nome: Malta
+    lingue: [mt, en]
+    costo_orario_pa: {valore: null, anno: 2024, stato: "non pubblicato per la NACE O", proxy: {valore: 19.1, nace: B-S_X_O}, nota: "O-S (servizi) 2023: 22,3 €"}
+    costo_orario_ict_proxy: {valore: 24.2, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Malta Information Technology Agency (MITA) per l'ICT del governo; Department of Contracts"
+      url: https://mita.gov.mt
+      accordi_suite: {microsoft: "accordo di governo con Microsoft tramite MITA [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "[da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Information and Data Protection Commissioner (IDPC)", url: https://idpc.org.mt, decisioni: []}
+    verificato: false
+
+  NL:
+    nome: Paesi Bassi
+    lingue: [nl]
+    lingue_regionali: [fy]
+    costo_orario_pa: {valore: 60.0, anno: 2024, valore_2025: null, stato_2025: "riservato (C)"}
+    costo_orario_ict_proxy: {valore: 58.0, anno: 2024, nace: J}
+    giorni_lavorativi_anno:
+      valore: 254
+      ore_lorde: 1829
+      ore_produttive_nette: 1354
+      anno: 2026
+      fonte: NL-HOT-2026
+      autorevolezza: A
+      verificato: 2026-12-16
+      citazione: "Het aantal productieve uren voor 2026 bedraagt 1.354 uren per jaar."
+      rif: "§ 2.5.1, p. 10"
+      nota: "254 = 261 giorni feriali meno 7 festivi; ore lorde = 254 × 7,2; nette = meno ferie, malattia (6,4%) e ore indirette (10%)."
+    centrale_acquisti:
+      nome: "Strategisch Leveranciersmanagement (SLM) Cloud per lo Stato (Rijk); per i comuni VNG / Gemeentelijke Gemeenschappelijke Infrastructuur [da verificare]"
+      url: https://www.rijksoverheid.nl/onderwerpen/zakendoen-met-het-rijk/strategisch-leveranciersmanagement-microsoft-rijk
+      accordi_suite:
+        microsoft: "contratto quadro dello Stato con Microsoft gestito da SLM, con DPIA e verifiche (NL-SLM-DPIA, NL-COPILOT-DPIA)"
+        google: "emendamento al Google Cloud Master Agreement per lo Stato (2021) dopo la DPIA (NL-AP-GW-2021)"
+        open_source: "SLM Cloud indaga le alternative europee con priorità (luglio 2026, NL-SLM1 in norme-autorita.md); caso NL-BELASTINGDIENST"
+      fonti: [NL-SLM-DPIA, NL-COPILOT-DPIA, NL-AP-GW-2021]
+    cloud_pa:
+      schema: "Baseline Informatiebeveiliging Overheid (BIO) e Rijksbreed cloudbeleid 2022 (Stato) [da verificare versione BIO2]"
+      url: https://www.digitaleoverheid.nl
+    regola_open_source:
+      norma: "Politica «open, tenzij» per il codice dello Stato (Kamerbrief del 17/04/2020) [da verificare]; standard aperti obbligatori «pas toe of leg uit» (Forum Standaardisatie)"
+      url: https://www.forumstandaardisatie.nl
+    garante_privacy:
+      autorita: "Autoriteit Persoonsgegevens (AP)"
+      url: https://www.autoriteitpersoonsgegevens.nl
+      decisioni: [NL-AP-GW-2021, NL-SLM-DPIA, NL-COPILOT-DPIA]
+      nota: "AP: consultazione preventiva su Google Workspace (2021). Le DPIA su M365 e Copilot sono di SLM, non dell'AP."
+    verificato: "in parte: costo e ore 2026-12-16; resto da fonti già in base"
+
+  PL:
+    nome: Polonia
+    lingue: [pl]
+    costo_orario_pa: {valore: 20.7, anno: 2024, valore_2025: 23.0}
+    costo_orario_ict_proxy: {valore: 26.3, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Centrum Obsługi Administracji Rządowej (COAR)"
+      url: https://www.gov.pl/web/coar
+      accordi_suite: {microsoft: "accordi centralizzati per licenze Microsoft dell'amministrazione governativa [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "standard di cibersicurezza per il cloud del Ministro della digitalizzazione (Komunikat, 2020) e Wspólna Infrastruktura Informatyczna Państwa [da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Urząd Ochrony Danych Osobowych (UODO)", url: https://uodo.gov.pl, decisioni: []}
+    verificato: false
+
+  PT:
+    nome: Portogallo
+    lingue: [pt]
+    costo_orario_pa: {valore: 19.5, anno: 2024, valore_2025: 21.1}
+    costo_orario_ict_proxy: {valore: 26.6, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Entidade de Serviços Partilhados da Administração Pública (eSPap)"
+      url: https://www.espap.gov.pt
+      accordi_suite: {microsoft: "accordo quadro eSPap per licenze software [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "Centro Nacional de Cibersegurança (CNCS): quadro di riferimento; nessuna qualificazione cloud nota [da verificare]", url: https://www.cncs.gov.pt}
+    regola_open_source: {norma: "Lei n. 36/2011 (standard aperti nei sistemi informativi dello Stato) e Regolamento Nacional de Interoperabilidade Digital [da verificare]", caso: PT-OSOR-VIEIRA}
+    garante_privacy: {autorita: "Comissão Nacional de Proteção de Dados (CNPD)", url: https://www.cnpd.pt, decisioni: []}
+    verificato: false
+
+  RO:
+    nome: Romania
+    lingue: [ro]
+    costo_orario_pa: {valore: 13.3, anno: 2024, valore_2025: 13.7}
+    costo_orario_ict_proxy: {valore: 23.7, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Oficiul Național pentru Achiziții Centralizate (ONAC)"
+      url: https://www.onac.gov.ro
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "cloud governativo (legge sul cloud privato di governo, ADR) [da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP)", url: https://www.dataprotection.ro, decisioni: []}
+    verificato: false
+
+  SE:
+    nome: Svezia
+    lingue: [sv]
+    costo_orario_pa: {valore: 41.0, anno: 2024, valore_2025: 43.9}
+    costo_orario_ict_proxy: {valore: 58.3, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Kammarkollegiet, Statens inköpscentral (accordi quadro su avropa.se); Adda per comuni e regioni"
+      url: https://www.avropa.se
+      accordi_suite: {microsoft: "accordo quadro per programvaror e licenze [da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "nessuna qualificazione nazionale; indirizzi eSam sul cloud e legge sulla sicurezza nazionale (säkerhetsskyddslagen) [da verificare]", url: https://www.esamverksamheten.se}
+    regola_open_source: {norma: "nessuna regola di legge nota [da verificare]"}
+    garante_privacy:
+      autorita: "Integritetsskyddsmyndigheten (IMY)"
+      url: https://www.imy.se
+      decisioni: []
+      nota: "Nessuna decisione IMY su M365 trovata [da verificare]. L'analisi pubblica più vicina è dell'Agenzia delle entrate (SE-SKATTEVERKET), non del garante."
+    verificato: false
+
+  SI:
+    nome: Slovenia
+    lingue: [sl]
+    costo_orario_pa: {valore: 32.7, anno: 2024, valore_2025: 37.4}
+    costo_orario_ict_proxy: {valore: 35.9, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Ministero della pubblica amministrazione, Direzione per gli appalti pubblici (acquisti centralizzati) [da verificare]"
+      url: https://www.gov.si
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "cloud di Stato (DRO, Državni računalniški oblak) [da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Informacijski pooblaščenec (IP)", url: https://www.ip-rs.si, decisioni: []}
+    verificato: false
+
+  SK:
+    nome: Slovacchia
+    lingue: [sk]
+    costo_orario_pa: {valore: 18.5, anno: 2024, valore_2025: 19.7}
+    costo_orario_ict_proxy: {valore: 28.8, anno: 2024, nace: J}
+    giorni_lavorativi_anno: {valore: null}
+    centrale_acquisti:
+      nome: "Ministero degli investimenti, dello sviluppo regionale e dell'informatizzazione (MIRRI) per l'ICT [da verificare]"
+      url: https://mirri.gov.sk
+      accordi_suite: {microsoft: "[da verificare]", google: "[da verificare]", open_source: "[da verificare]"}
+    cloud_pa: {schema: "catalogo del cloud di governo (Vládny cloud) [da verificare]", url: null}
+    regola_open_source: {norma: "[da verificare]"}
+    garante_privacy: {autorita: "Úrad na ochranu osobných údajov SR", url: https://dataprotection.gov.sk, decisioni: []}
+    verificato: false

@@ -28,6 +28,17 @@ ARM = yaml.safe_load((D / "armonizzazione.yaml").read_text(encoding="utf-8"))["c
 MODO = "dossier" if "--dossier" in sys.argv else "armonizzato"
 G = dict(inc["generali"].get("parametri", {}), orizzonte_anni=inc["generali"]["orizzonte_anni"])
 CASI = ("basso", "centrale", "alto")
+# Profilo di paese (#84): nucleo UE, Italia come estensione. Senza --paese=XX si usano i parametri nazionali italiani
+# di M365.yaml (RGS). Con --paese=XX il costo del lavoro viene da Eurostat lc_lci_lev (NACE O; se manca, il proxy del paese).
+PAESE = next((a.split("=", 1)[1].upper() for a in sys.argv if a.startswith("--paese=")), "IT")
+if PAESE != "IT":
+    P = yaml.safe_load((R / "dati/riferimenti/paesi.yaml").read_text(encoding="utf-8"))
+    prof = P["ue"] if PAESE == "UE" else P["paesi"][PAESE]
+    ora = float(prof["costo_orario_pa"]["valore"])
+    ORE_GIORNO, ORE_ANNO = 7.2, 1600  # ipotesi dichiarate: 36 ore settimanali; ore lavorate davvero in un anno
+    fonte = {"tipo_cifra": "dichiarata", "fonte": "EU-EUROSTAT-LC-LCI-LEV", "autorevolezza": "A"}
+    G["costo_giornata_persona"] = {**fonte, **{c: ora * ORE_GIORNO for c in CASI}, "nota": f"Eurostat lc_lci_lev, {PAESE}, {ora} €/ora × {ORE_GIORNO} ore"}
+    G["costo_fte_anno"] = {**fonte, **{c: ora * ORE_ANNO for c in CASI}, "nota": f"Eurostat lc_lci_lev, {PAESE}, {ora} €/ora × {ORE_ANNO} ore (ipotesi)"}
 TIPI = {"misurata", "dichiarata", "stimata", "preventivo", "listino", "base d'asta", "offerta", "aggiudicata", "ipotesi"}
 errori = []
 
@@ -136,11 +147,11 @@ for anni in ORIZZONTI:
                 ris.append(r)
 if errori:
     sys.exit("\n".join(sorted(set(errori))))
-out = {"modo": MODO, "armonizzazione": ARM, "aggiornato": scenari["aggiornato"], "orizzonti": ORIZZONTI, "viste": {"lock_in": "il costo di passaggio è il costo di uscita del sistema che si lascia (UNU-MERIT 2006, p. 98); ogni soluzione porta il proprio costo di uscita", "prudente": "il passaggio pesa sull'alternativa, più il costo di uscita di ciascuna", "senza_uscita": "solo per confronto"}, "scenari": scenari["scenari"],
+out = {"paese": PAESE, "modo": MODO, "armonizzazione": ARM, "aggiornato": scenari["aggiornato"], "orizzonti": ORIZZONTI, "viste": {"lock_in": "il costo di passaggio è il costo di uscita del sistema che si lascia (UNU-MERIT 2006, p. 98); ogni soluzione porta il proprio costo di uscita", "prudente": "il passaggio pesa sull'alternativa, più il costo di uscita di ciascuna", "senza_uscita": "solo per confronto"}, "scenari": scenari["scenari"],
        "soluzioni": [{"id": s["soluzione"]["id"], "nome": s["soluzione"]["nome"], "incumbente": bool(s["soluzione"].get("incumbente")),
                       "qualita_parametri": qualita(s["economia"])} for s in sol],
        "risultati": ris}
-(R / f"docs/_data/tco_{doc}{'' if MODO == 'armonizzato' else '_dossier'}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+(R / f"docs/_data/tco_{doc}{'' if MODO == 'armonizzato' else '_dossier'}{'' if PAESE == 'IT' else '_' + PAESE.lower()}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 for r in ris:
     if r["anni"] != 5 and "--tutti" not in sys.argv:
         continue
