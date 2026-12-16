@@ -1,0 +1,93 @@
+candidati:
+- id: nextcloud
+  repos: [{host: github, path: nextcloud/server}, {host: github, path: nextcloud/spreed}, {host: github, path: nextcloud/mail}]
+- id: opendesk
+  repos: [{host: gitlab, base: "https://gitlab.opencode.de", path: bmi/opendesk/deployment/opendesk, pausa: 5}]
+- id: lasuite
+  repos: [{host: github, path: suitenumerique/docs}, {host: github, path: suitenumerique/meet}, {host: github, path: suitenumerique/drive}, {host: github, path: suiteterritoriale/messages}]
+- id: sh-stack
+  repos: []
+- id: carbonio
+  repos: [{host: github, path: zextras/carbonio-mailbox}, {host: github, path: zextras/carbonio-shell-ui}, {host: github, path: zextras/carbonio-files-ce}]
+- id: onlyoffice
+  repos: [{host: github, path: ONLYOFFICE/sdkjs}, {host: github, path: ONLYOFFICE/server}, {host: github, path: ONLYOFFICE/DocSpace}, {host: github, path: ONLYOFFICE/CommunityServer}]
+- id: openxchange
+  repos: [{host: gitlab, base: "https://gitlab.com", path: openxchange/oss/appsuite/core/middleware, pausa: 1}, {host: gitlab, base: "https://gitlab.com", path: openxchange/oss/appsuite/core/ui, pausa: 1}]
+- id: zimbra
+  repos: [{host: github, path: Zimbra/zm-mailbox}, {host: github, path: Zimbra/zm-web-client}, {host: github, path: Zimbra/zm-build}]
+- id: twake
+  repos: [{host: github, path: linagora/tmail-backend}, {host: github, path: linagora/twake-drive}, {host: github, path: linagora/tmail-flutter}]
+- id: bluemind
+  repos: []
+- id: grommunio
+  repos: [{host: github, path: grommunio/gromox}, {host: github, path: grommunio/grommunio-web}]
+- id: kolab
+  repos: [{host: git, url: "https://git.kolab.org/source/kolab.git"}, {host: git, url: "https://git.kolab.org/source/roundcubemail-plugins-kolab.git"}]
+- id: sogo
+  repos: [{host: github, path: Alinto/sogo}]
+- id: cryptpad
+  repos: [{host: github, path: cryptpad/cryptpad}]
+- id: egroupware
+  repos: [{host: github, path: EGroupware/egroupware}]
+- id: tine
+  repos: [{host: github, path: tine-groupware/tine}]
+- id: group-office
+  repos: [{host: github, path: Intermesh/groupoffice}]
+- id: kopano
+  repos: [{host: github, path: Kopano-dev/kopano-core}]
+- id: horde
+  repos: [{host: github, path: horde/base}]
+- id: univention
+  repos: [{host: github, path: univention/univention-corporate-server}]
+- id: owncloud-ocis
+  repos: [{host: github, path: owncloud/ocis}]
+- id: seafile
+  repos: [{host: github, path: haiwen/seafile-server}, {host: github, path: haiwen/seahub}]
+- id: collabora
+  repos: [{host: github, path: CollaboraOnline/online}]
+- id: libreoffice
+  repos: [{host: github, path: LibreOffice/core}]
+- id: euro-office
+  repos: [{host: github, path: Euro-Office/DocumentServer}, {host: github, path: Euro-Office/core}, {host: github, path: Euro-Office/web-apps}]
+- id: apache-openoffice
+  repos: [{host: github, path: apache/openoffice}]
+- id: rocketchat
+  repos: [{host: github, path: RocketChat/Rocket.Chat}]
+- id: mattermost
+  repos: [{host: github, path: mattermost/mattermost}]
+- id: element-matrix
+  repos: [{host: github, path: element-hq/synapse}, {host: github, path: element-hq/element-web}]
+- id: jitsi
+  repos: [{host: github, path: jitsi/jitsi-meet}, {host: github, path: jitsi/jitsi-videobridge}]
+- id: bigbluebutton
+  repos: [{host: github, path: bigbluebutton/bigbluebutton}]
+- id: wire
+  repos: [{host: github, path: wireapp/wire-server}, {host: github, path: wireapp/wire-webapp}]
+- id: zulip
+  repos: [{host: github, path: zulip/zulip}]
+- id: openproject
+  repos: [{host: github, path: opf/openproject}]
+- id: xwiki
+  repos: [{host: github, path: xwiki/xwiki-platform}]
+- id: grist
+  repos: [{host: github, path: gristlabs/grist-core}]
+- id: etherpad
+  repos: [{host: github, path: ether/etherpad}]
+- id: stalwart
+  repos: [{host: github, path: stalwartlabs/stalwart}]
+- id: mailcow
+  repos: [{host: github, path: mailcow/mailcow-dockerized}]
+- id: mailu
+  repos: [{host: github, path: Mailu/Mailu}]
+- id: dovecot
+  repos: [{host: github, path: dovecot/core}]
+- id: cyrus
+  repos: [{host: github, path: cyrusimap/cyrus-imapd}]
+- id: thunderbird
+  repos: [{host: github, path: mozilla/releases-comm-central}]
+- id: keycloak
+  repos: [{host: github, path: keycloak/keycloak}]
+- id: linshare
+  repos: [{host: github, path: linagora/linshare-core}]
+- id: proton
+  repos: [{host: github, path: ProtonMail/WebClients}]

@@ -27,7 +27,7 @@ Le priorità sono una stima di lavoro **[da verificare]** con dati d'uso reali d
 
 ## 2. Le alternative
 
-Dieci alternative (decisione D-41), scelte con criteri fissati prima; la selezione è in revisione con i criteri propri del software open source e un registro delle scelte ([#85]({{ site.repo }}/issues/85)).
+Dieci alternative (decisione D-41), scelte con criteri fissati prima. La [selezione con i criteri propri del software open source]({{ '/riferimenti/selezione.html' | relative_url }}) ([#85]({{ site.repo }}/issues/85)) conferma otto delle dieci; **Carbonio** e **BlueMind** non superano i cancelli (politica di sicurezza; codice non misurabile) e restano qui solo come confronto; **EGroupware** entra tra le nove suite che li superano.
 
 | alternativa | che cosa è | nota principale |
 |---|---|---|

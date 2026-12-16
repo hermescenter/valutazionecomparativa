@@ -1,0 +1,798 @@
+# Base di conoscenza: metodi e criteri riconosciuti per SELEZIONARE software open source
+# (metodo di selezione per la valutazione comparativa art. 68 CAD).
+# Raccolta del 16/12/2026. Copie locali in lavoro/riferimenti/kb/pdf/selezione/ (non in git).
+# Autorevolezza secondo D-40: A atto/autorità; B peer review o studio pubblico con metodo;
+# C documentazione di progetto o metodo di consulenza; D stampa/blog/associazioni.
+# Le specifiche delle fondazioni (CHAOSS, OpenSSF) sono «C (specifica del metodo)».
+# Pagine: «p. N» = pagina stampata; «PDF N» = pagina del file.
+# Citazioni: testo originale, al massimo 25 parole. Dove la lettura è passata da uno strumento
+# di estrazione (WebFetch) è scritto in «limiti».
+fonti:
+
+  # ======================= ITALIA =======================
+  - id: SEL-AGID-LG-RIUSO
+    titolo: "Linee guida su acquisizione e riuso di software per le pubbliche amministrazioni"
+    ente: "AgID (adottate con determinazione AgID n. 115 del 9/5/2019)"
+    paese: IT
+    data: 2019-05-09
+    url: https://www.agid.gov.it/sites/agid/files/2024-05/lg-acquisizione-e-riuso-software-per-pa-docs_pubblicata.pdf
+    altri_url:
+      - https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html
+    tipo: linee guida art. 71 CAD (valutazione comparativa art. 68, riuso art. 69)
+    autorevolezza: A
+    pagine_lette: "§ 2.3.2; §§ 2.5-2.5.7 (pp. 13-17, PDF 17-21); All. A (publiccode.yml); All. D §§ D.1-D.4 (pp. 47-49)"
+    citazioni:
+      - {afferma: "la fase 2.2 valuta la qualità della soluzione con parametri in parte presi dalla scheda Developers Italia", testo: "valutare la qualità della soluzione attraverso i seguenti parametri, alcuni dei quali possono essere rinvenuti nella scheda del software presente su Developers Italia", rif: "§ 2.5.2 (Fase 2.2), p. 15 (PDF 19)"}
+      - {afferma: "primo parametro: copertura dei requisiti", testo: "grado di copertura dei requisiti, funzionali e non funzionali", rif: "§ 2.5.2, p. 15"}
+      - {afferma: "parametro: esistenza di un manutentore", testo: "presenza di un manutentore del software in questione", rif: "§ 2.5.2, p. 15"}
+      - {afferma: "parametro: dipendenze obbligatorie da software proprietario", testo: "presenza di vincoli e dipendenze obbligatorie con altro software aperto e/o con software proprietario", rif: "§ 2.5.2, p. 15"}
+      - {afferma: "parametro: competenze interne della PA", testo: "presenza e grado di competenza delle risorse interne alla PA in merito alla gestione degli ambienti e dei linguaggi", rif: "§ 2.5.2, p. 15"}
+      - {afferma: "parametro: adozione da parte di altre PA", testo: "numero e tipologia di altre pubbliche amministrazioni che utilizzano il progetto open source", rif: "§ 2.5.2, p. 15"}
+      - {afferma: "parametro: vitalità misurata sul repository", testo: "vitalità del progetto open source, attraverso la valutazione di indicatori visibili sul repository", rif: "§ 2.5.2, p. 16 (PDF 20)"}
+      - {afferma: "i cinque indicatori della vitalità", testo: "frequenza delle modifiche (code activity), frequenza dei rilasci (release history), comunità degli utenti (user community), longevità del progetto (longevity), numero sviluppatori unici", rif: "§ 2.5.2, p. 16"}
+      - {afferma: "verifica preliminare della conformità dichiarata (interoperabilità, privacy, sicurezza, accessibilità)", testo: "verificare in prima battuta la conformità almeno dichiarata alle normative vigenti, come rinvenibile nella scheda del software presente su Developers Italia", rif: "§ 2.5.2, p. 15"}
+      - {afferma: "nella ricerca dell'open source di terzi la licenza deve essere suggerita da AgID o certificata OSI", testo: "se la licenza sotto la quale il software è tra quelle suggerite nel presente documento o certificata da OSI", rif: "§ 2.5.4 (Fase 2.4), p. 17 (PDF 21)"}
+      - {afferma: "la valutazione dell'open source di terzi usa gli stessi criteri della fase 2.2", testo: "Si consideri quindi la fase 2.5 come un doppione della fase 2.2, applicata ad un diverso insieme di software", rif: "§ 2.5.5 (Fase 2.5), p. 17"}
+      - {afferma: "sono ammesse soluzioni che coprono la maggior parte dei requisiti", testo: "Sono eleggibili in questa fase anche soluzioni che soddisfano la maggior parte dei requisiti e hanno bisogno di modifiche o personalizzazioni.", rif: "§ 2.5.4, p. 16"}
+      - {afferma: "il TCO comprende il costo di migrazione verso un'altra soluzione", testo: "comprensivo del costo di migrazione verso altra soluzione", rif: "§ 2.3.2"}
+      - {afferma: "chi modifica software open source di terzi deve proporre le correzioni al maintainer originale", testo: "l’Incaricato è tenuto (MUST) ad inviare al maintainer originale la proposta di correzione", rif: "All. D, § D.3, p. 48"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/agid-lg-riuso-2019.pdf sha256 41925c4dae94c5a8b7ab5b39be03563dc80e033705b503710792d297cd225a43"
+    verificato: 2026-12-16
+    sintesi: "È la regola italiana. Per l'open source di terzi (fase 2.5) si usano gli stessi parametri della fase 2.2: copertura dei requisiti, manutentore, accordi di supporto, dipendenze obbligatorie, competenze interne, adozione da parte di altre PA e vitalità del repository. Prima si controlla la licenza (suggerita da AgID o approvata OSI). Poi si stimano TCO e tempi e si sceglie la soluzione che rispetta bilancio e tempi."
+    criteri:
+      - "conformità dichiarata: interoperabilità (art. 73 CAD), dati personali, misure minime di sicurezza, accessibilità (L. 4/2004)"
+      - "licenza suggerita AgID o certificata OSI; compatibilità della licenza"
+      - "grado di copertura dei requisiti funzionali e non funzionali"
+      - "presenza di un manutentore"
+      - "accordi di supporto con terzi utilizzabili (installazione, personalizzazione, formazione)"
+      - "vincoli e dipendenze obbligatorie da software proprietario"
+      - "competenze interne della PA"
+      - "numero e tipologia di PA che usano il progetto"
+      - "vitalità: code activity, release history, user community, longevity, sviluppatori unici"
+      - "TCO (con costo di uscita) entro bilancio; tempi di messa in produzione"
+    misura: "Parametri qualitativi senza pesi né soglie. Le soglie sono solo due vincoli finali: STCO < Tbilancio e Stempi < Ttempi (§ 2.5.2). La vitalità è calcolata da Developers Italia (vedi SEL-DEVITA-VITALITA)."
+    limiti: "Non dà pesi, scale né soglie per i parametri di qualità: la PA deve definirli. Testo del 2019: non cita sicurezza della catena di fornitura (SBOM, gestione delle vulnerabilità). Non abbiamo trovato una versione aggiornata [da verificare]."
+
+  - id: SEL-DEVITA-PUBLICCODE
+    titolo: "publiccode.yml – The Standard (schema core), versione v0.8.0"
+    ente: "publiccode.yml (standard nato in Developers Italia, ora governato dal progetto publiccodeyml; richiesto dalle Linee guida AgID, All. A)"
+    paese: INT
+    data: "v0.8.0 (letta il 2026-12-16)"
+    url: https://publiccodeyml.github.io/v0/schema.core.html
+    altri_url:
+      - https://github.com/publiccodeyml/publiccode.yml
+      - https://yml.publiccode.tools/
+    tipo: standard di metadati per il catalogo del software pubblico
+    autorevolezza: "C (specifica del metodo); l'obbligo di pubblicarlo viene da SEL-AGID-LG-RIUSO (A)"
+    pagine_lette: "Key softwareVersion, releaseDate, usedBy, developmentStatus, Section maintenance (type, contractors, contacts), dependsOn, Contractor"
+    citazioni:
+      - {afferma: "la sezione maintenance serve a capire se il software è sviluppato attivamente", testo: "This section provides information on the maintenance status of the software, useful to evaluate whether the software is actively developed or not.", rif: "Section maintenance"}
+      - {afferma: "contract = contratto commerciale di manutenzione", testo: "contract - means that there is a commercial contract that binds an entity to the maintenance of the software", rif: "Key maintenance/type"}
+      - {afferma: "community = manutenzione volontaria", testo: "community - means that the software is currently maintained by one or more people that donate their time to the project", rif: "Key maintenance/type"}
+      - {afferma: "none = non manutenuto", testo: "none - means that the software is not actively maintained.", rif: "Key maintenance/type"}
+      - {afferma: "la data di fine manutenzione comunitaria non oltre 2 anni nel futuro", testo: "In case of community maintenance, the value should not be more than 2 years in the future", rif: "Contractor, campo until"}
+      - {afferma: "i contatti devono essere persone fisiche", testo: "All contacts need to be a physical person, not a company or an organisation.", rif: "Key maintenance/contacts"}
+      - {afferma: "stable = primo rilascio pubblico e pronto per la produzione", testo: "The software has seen a first public release and is ready to be used in a production environment.", rif: "Key developmentStatus"}
+      - {afferma: "obsolete = non più manutenuto", testo: "The software is no longer maintained or kept up to date.", rif: "Key developmentStatus"}
+      - {afferma: "usedBy è deprecato ed è dichiarato dal manutentore", testo: "that are currently known to the software maintainer to be using this software.", rif: "Key usedBy (deprecated)"}
+      - {afferma: "si dichiarano le dipendenze proprietarie di esecuzione", testo: "This key contains a list of runtime dependencies that are distributed under a proprietary license.", rif: "Key dependsOn/proprietary"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/publiccode-schema.core.html sha256 31bd2fb3848995ddcbc2f57bbdb42b0eb5d78e2231bec465205f100ecf16d301"
+    verificato: 2026-12-16
+    sintesi: "È la scheda che ogni software del catalogo Developers Italia pubblica nel proprio repository. Dice chi lo mantiene (interno, contratto, comunità, nessuno), fino a quando, lo stato di sviluppo e le dipendenze proprietarie. Sono dichiarazioni del titolare, non verifiche."
+    criteri:
+      - "maintenance.type: internal / contract / community / none"
+      - "maintenance.contractors (nome, until, email, website) obbligatorio se contract"
+      - "maintenance.contacts (persone fisiche) obbligatorio se internal o community"
+      - "developmentStatus: concept / development / beta / stable / obsolete"
+      - "softwareVersion, releaseDate (ultima versione stabile)"
+      - "usedBy (deprecato), fundedBy, dependsOn/proprietary, legal/license"
+    misura: "Campi dichiarativi in YAML, validati solo nel formato (publiccode-parser). Nessun punteggio."
+    limiti: "Autodichiarazione del titolare, spesso non aggiornata. Il software open source di terzi (es. suite per ufficio) di solito non ha publiccode.yml. usedBy è deprecato."
+
+  - id: SEL-DEVITA-VITALITA
+    titolo: "Indice di vitalità del catalogo Developers Italia: vitality-ranges.yml e git/repo_activity.go (publiccode-crawler)"
+    ente: "Developers Italia (Dipartimento per la trasformazione digitale e AgID); codice in italia/publiccode-crawler, sviluppo proseguito in publiccodeyml/publiccode-crawler"
+    paese: IT
+    data: "codice letto il 2026-12-16 (ramo main)"
+    url: https://github.com/italia/publiccode-crawler/blob/main/git/repo_activity.go
+    altri_url:
+      - https://github.com/italia/publiccode-crawler/blob/main/vitality-ranges.yml
+      - https://github.com/publiccodeyml/publiccode-crawler
+      - https://github.com/italia/publiccode-crawler/blob/main/crawler/crawler.go
+    tipo: codice sorgente che implementa la «vitalità» delle Linee guida AgID
+    autorevolezza: "C (specifica del metodo: codice di un ente pubblico che attua SEL-AGID-LG-RIUSO)"
+    pagine_lette: "vitality-ranges.yml (intero); git/repo_activity.go (righe 1-152); crawler/crawler.go (righe 463-476)"
+    citazioni:
+      - {afferma: "il codice dichiara di attuare la fase 2.2 delle Linee guida AgID", testo: "In reference to section: 2.5.2. Fase 2.2: Valutazione soluzioni riusabili per la PA.", rif: "repo_activity.go, riga 33"}
+      - {afferma: "formula giornaliera: somma dei punti delle quattro dimensioni", testo: "repoActivity := ranges(\"userCommunity\", float64(len(authorSet))) + ranges(\"codeActivity\", commits+merges) + ranges(\"releaseHistory\", tagCount) + ranges(\"longevity\", longevity)", rif: "repo_activity.go, righe 95-98"}
+      - {afferma: "il punteggio giornaliero è limitato a 100", testo: "if repoActivity > 100 {", rif: "repo_activity.go, riga 100"}
+      - {afferma: "finestra di 60 giorni; l'indice è la media dei punteggi giornalieri", testo: "Calculate Repository activity index and vitality. Defaults to 60 days.", rif: "crawler/crawler.go, riga 470; meanActivity in repo_activity.go righe 145-151"}
+      - {afferma: "releaseHistory conta i rilasci (tag) del giorno", testo: "- name: releaseHistory #number of releases per day", rif: "vitality-ranges.yml"}
+      - {afferma: "codeActivity conta commit e merge del giorno", testo: "- name: codeActivity #number of commits and merges per day", rif: "vitality-ranges.yml"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/dev-italia-vitality-ranges.yml sha256 67d8a6b4a5453705517bd144a20a41f917bd0f88e8f6cdb4dda8807c3561e253; dev-italia-repo_activity.go sha256 b3cf9d7dd3b11dd45575c83d0d8ac6697b5b17f5904fedd449683720bc419a40"
+    verificato: 2026-12-16
+    sintesi: "Per ognuno degli ultimi 60 giorni il codice somma quattro punteggi a fasce: autori unici (4-36 punti), commit e merge del giorno (2-60), tag del giorno (20-50), età del repository (20-35). Ogni giorno vale al massimo 100; l'indice è la media dei 60 giorni. È l'unica misura italiana della «vitalità» con formula pubblica."
+    criteri:
+      - "userCommunity: autori unici, fasce 0-2=4 ... >=28=36 punti"
+      - "codeActivity: commit+merge nel giorno, fasce 0-4=2 ... >=35=60"
+      - "releaseHistory: tag nel giorno, 0-1=20, 1-2=30, 2-4=40, >=4=50"
+      - "longevity: età in giorni, <365=20, 365-730=30, >=730=35"
+    misura: "Indice 0-100 = media su 60 giorni di min(100, somma dei punti a fasce). Le fasce sono [min, max) (repo_activity.go, righe 128-134)."
+    limiti: "Nostro calcolo sul codice: un repository fermo (0 commit, 0 tag) con 1 autore e più di 2 anni ottiene ogni giorno 4+2+20+35 = 61, quindi indice 61 su 100: l'indice non distingue bene un progetto fermo. Gli autori sono contati su tutta la storia prima del giorno, non solo nella finestra. Misura un solo repository (le suite con molti repository sono sottostimate). Il repository italia/ è dichiarato non più mantenuto; la soglia di «vitalità sufficiente» non è definita."
+
+  # ======================= METODI STORICI =======================
+  - id: SEL-QSOS-2.0
+    titolo: "Qualification and Selection of Open Source software (QSOS), version 2.0"
+    ente: "Atos (Atos Origin), autore principale R. Semeteys; licenza GNU FDL 1.2"
+    paese: FR
+    data: 2013-01-19
+    url: https://github.com/nyco/qsos/tree/master/Docs/en/Method
+    altri_url:
+      - https://www.qsos.org/
+      - https://projects.eclipse.org/projects/technology.qsos
+    tipo: metodo di valutazione (consulenza), sorgenti markdown/XML del documento ufficiale
+    autorevolezza: C
+    pagine_lette: "qsos-head_en.md; Step 1 Define; Step 2 Evaluate; Step 3 Qualify; Step 4 Select; criteria-maturity_en.xml (albero della maturità)"
+    citazioni:
+      - {afferma: "i criteri di maturità sono obbligatori in ogni valutazione", testo: "The QSOS method defines and imposes the maturity criteria of a project.", rif: "Step 1 Define, Type of software reference"}
+      - {afferma: "scala 0-1-2", testo: "Criteria are assigned a discrete score from 0 to 2.", rif: "Step 2 Evaluate, Scoring"}
+      - {afferma: "selezione stretta: criterio critico deve valere 2", testo: "the score of a critical criterion must be equal to 2.", rif: "Step 4 Select, Strict selection"}
+      - {afferma: "selezione stretta: criterio rilevante almeno 1", testo: "the score of a relevant criterion must be greater than or equal to 1", rif: "Step 4 Select, Strict selection"}
+      - {afferma: "età: 2 punti oltre tre anni", testo: "More than three years", rif: "criteria-maturity_en.xml, Legacy/Age desc2"}
+      - {afferma: "modello open core = 0 punti nella modalità di distribuzione", testo: "Dual distribution with a commercial version along with a functionally limited free one", rif: "criteria-maturity_en.xml, Governance/Distribution mode desc0"}
+      - {afferma: "diritti detenuti da una fondazione = 2 punti", testo: "Rights are held by a legal entity or a foundation that the community trust (eg FSF, Apache, ObjectWeb)", rif: "Governance/Copyright Holders desc2"}
+      - {afferma: "servizi: 2 punti se più fornitori con risultati garantiti", testo: "Rich ecosystem of services provided by multiple suppliers, with guaranteed results", rif: "Industrialization/Services desc2"}
+      - {afferma: "tipo di comunità: entità commerciale che impiega gli sviluppatori principali", testo: "a commercial entity employs the core developers of the project and gets revenue from the sale of services or commercial version of the software.", rif: "Step 1, Type of community reference"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/qsos/ (criteria-maturity_en.xml sha256 ad562762f8a3524215468c3862cbf35d7698ddf0926a64227795eafae69f8486; qsos-step4_en.md sha256 e91a531490f2b6a54312e65a8db78696020f7f1eb8a4cb9bcc7f00f8fcc96b44; qsos-step1_en.md sha256 f0501454f8cf5793c9083f6f1051ce47bbaf6970842ccefa6d34478325003b08)"
+    verificato: 2026-12-16
+    sintesi: "Metodo in 4 passi: definire, valutare, qualificare, selezionare. La maturità del progetto ha 4 gruppi (eredità, attività, governance, industrializzazione) e 16 criteri, ognuno con punteggio 0, 1 o 2 descritto in parole. La selezione stretta elimina chi ha 0 su un criterio rilevante o meno di 2 su un criterio critico; quella morbida pesa 3/1/0."
+    criteri:
+      - "Legacy: Age, History (crisi), Core team, Popularity"
+      - "Activity: Contributing community, Activity on bugs, Activity on features, Activity on releases"
+      - "Governance: Copyright holders, Roadmap, Project management, Distribution mode (open core = 0)"
+      - "Industrialization: Services, Documentation, Quality assurance, Source code modification"
+      - "Tipo di comunità: sviluppatore singolo, gruppo, organizzazione, entità legale, entità commerciale"
+      - "Licenza: copyleft, viralità, ereditarietà"
+    misura: "0/1/2 per criterio con descrittori testuali; pesi 3 (critico/richiesto), 1 (rilevante/opzionale), 0; selezione stretta o morbida."
+    limiti: "Descrittori qualitativi e soggettivi (vedi SEL-ACAD-PETRINJA-2010: valori divergenti su Adoption e Copyright owners). Letto il sorgente markdown del repository dell'autore, non un PDF impaginato: niente numeri di pagina."
+
+  - id: SEL-OPENBRR-2005
+    titolo: "Business Readiness Rating for Open Source – A Proposed Open Standard to Facilitate Assessment and Adoption of Open Source Software (BRR 2005 – RFC 1)"
+    ente: "SpikeSource, Center for Open Source Investigation at Carnegie Mellon West, Intel Corporation (OpenBRR.org)"
+    paese: US
+    data: "2005"
+    url: https://web.archive.org/web/20051016074604/http://www.openbrr.org:80/docs/BRR_whitepaper_2005RFC1.pdf
+    altri_url:
+      - http://web.archive.org/web/20080704171950/http://www.openbrr.org/wiki/images/d/da/BRR_whitepaper_2005RFC1.pdf
+    tipo: white paper (proposta di standard, RFC)
+    autorevolezza: C
+    pagine_lette: "pp. 1-8, 11-20"
+    citazioni:
+      - {afferma: "12 categorie di valutazione", testo: "We have defined 12 categories for assessing software:", rif: "p. 7"}
+      - {afferma: "scala 1-5", testo: "A software component’s Business Readiness Rating is scored from 1 to 5", rif: "App. 1, p. 12"}
+      - {afferma: "non più di 7 categorie", testo: "we suggest that evaluators focus on no more than seven (7) assessment categories.", rif: "App. 1 § II, p. 14"}
+      - {afferma: "licenza OSI sempre", testo: "Regardless of the target usage, the license of the product should be one of the licenses recognized by Open Source Initiative (OSI)", rif: "App. 1 § I, p. 12"}
+      - {afferma: "filtro rapido: organizzazione di supporto stabile", testo: "Is a supporting or stable organization associated with the development efforts?", rif: "p. 7, Initial Filtering"}
+      - {afferma: "politica di passaggio del filtro rapido", testo: "An acceptable policy might be “all green,” or “no more than 2 yellows,” etc.", rif: "App. 1 § I punto 4, p. 13"}
+      - {afferma: "contributori unici in 6 mesi: >50 eccellente, <5 inaccettabile", testo: "Number of unique code contributors in the last 6 months", rif: "App. 1 § IV, Community, p. 19"}
+      - {afferma: "vulnerabilità aperte: 0 eccellente, >5 inaccettabile", testo: "Number of security vulnerabilities still open (unpatched)", rif: "App. 1 § IV, Security, p. 18"}
+      - {afferma: "le metriche sono solo esempi", testo: "These metrics and scores are not the definitive set, but merely a representative set to illustrate the BRR model.", rif: "App. 1 § IV, p. 17"}
+      - {afferma: "la normalizzazione delle metriche qualitative è soggettiva", testo: "This process can be subjective", rif: "p. 7"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/openbrr-whitepaper-2005rfc1.pdf sha256 fff6117f7916ac5e0e716a2c4b8fbb29b5f2b4b94081954cccd20c146fcb6112"
+    verificato: 2026-12-16
+    sintesi: "Quattro fasi: filtro rapido (licenza, standard, adottanti, organizzazione di supporto), scelta e peso delle categorie, raccolta dati, calcolo. Le categorie sono 12; se ne usano al massimo 7 con pesi in percentuale. Ogni metrica va su scala 1-5 con soglie d'esempio (es. contributori unici in 6 mesi)."
+    criteri:
+      - "Functionality, Usability, Quality, Security, Performance, Scalability"
+      - "Architecture, Support, Documentation, Adoption, Community, Professionalism"
+      - "Filtro rapido: licenza OSI, standard, adottanti referenziabili, organizzazione di supporto, linguaggio, localizzazione, recensioni, libri, analisti"
+    misura: "1-5 (Unacceptable, Poor, Acceptable, Very good, Excellent); 3 = soglia di accettabilità; pesi % per categoria (totale 100%) e per metrica; funzionalità: copertura pesata 1-3, <65% = 1, >96% = 5."
+    limiti: "Metriche dichiarate solo rappresentative; soglie del 2005 (download, libri, mailing list) poco attuali; nessuno strumento automatico (vedi SEL-ACAD-WASSERMAN-2017). Archiviato su web.archive.org: il sito originale non esiste più."
+
+  - id: SEL-CAPGEMINI-OSMM-2003
+    titolo: "Open Source Maturity Model (Capgemini Expert Letter), versione 1.5.3"
+    ente: "Capgemini; F.-W. Duijnhouwer, C. Widdows"
+    paese: NL
+    data: "2003-08"
+    url: https://web.archive.org/web/20050522050744/http://www.seriouslyopen.org:80/nuke/html/modules/Downloads/osmm/GB_Expert_Letter_Open_Source_Maturity_Model_1.5.3.pdf
+    altri_url: []
+    tipo: modello di consulenza (expert letter)
+    autorevolezza: C
+    pagine_lette: "pp. 1-13"
+    citazioni:
+      - {afferma: "4 gruppi di indicatori di prodotto", testo: "Product indicators are grouped into 4 different groups:", rif: "p. 6"}
+      - {afferma: "età: 1 punto sotto 2 mesi, 5 punti oltre 3 anni", testo: "Age < 2 months 1-2 years > 3 years", rif: "p. 11, tabella punteggi (colonne 1/3/5)"}
+      - {afferma: "punteggio deciso da un panel di esperti", testo: "the score is determined by a panel of Capgemini experts", rif: "p. 11"}
+      - {afferma: "soglia di maturità 3", testo: "Capgemini always uses a threshold value of 3+", rif: "p. 12"}
+      - {afferma: "supporto maturo: supporto professionale acquistabile e SLA", testo: "Besides community support, professional support can be purchased. A SLA can be negotiated.", rif: "p. 9, indicatore Support"}
+      - {afferma: "immaturo se lo sviluppo dipende da una sola persona", testo: "Development depends on a single person.", rif: "p. 9, indicatore Human hierarchies"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/capgemini-osmm-1.5.3.pdf sha256 2c2a31d7af1e8e70f986722fc466c736201b17511223d29536c364d78c269560"
+    verificato: 2026-12-16
+    sintesi: "12 indicatori di prodotto in 4 gruppi (Prodotto, Integrazione, Uso, Accettazione) con punteggio 1, 3 o 5. Sotto 3 il prodotto non passa alla selezione. Poi 15 indicatori applicativi pesati 1-5 dal cliente, anche in prospettiva (oggi, 6 mesi, 2 anni)."
+    criteri:
+      - "Product: Age, Licensing, Human hierarchies, Selling points, Developer community"
+      - "Integration: Modularity, Collaboration with other products, Standards"
+      - "Use: Support, Ease of deployment"
+      - "Acceptance: User community, Market penetration"
+      - "Indicatori applicativi: usabilità, interfacce, prestazioni, affidabilità, sicurezza, tecnologia provata, indipendenza dal fornitore e dalla piattaforma, supporto, reportistica, amministrazione, consulenza, formazione, personale, implementazione"
+    misura: "1/3/5 per indicatore (3 se non applicabile); soglia 3; pesi 1-5 per gli indicatori applicativi."
+    limiti: "Punteggi da panel di esperti Capgemini: non riproducibili da terzi; descrittori del 2003."
+
+  - id: SEL-NAVICA-OSMM-2005
+    titolo: "Making Open Source Ready for the Enterprise: The Open Source Maturity Model (estratto da Succeeding with Open Source)"
+    ente: "Navica; Bernard Golden (Addison-Wesley, 2005)"
+    paese: US
+    data: "2005"
+    url: https://web.archive.org/web/20060222040925/http://www.navicasoft.com:80/Newsletters/OSMMWhitepaper.pdf
+    altri_url: []
+    tipo: white paper di consulenza (estratto di libro)
+    autorevolezza: C
+    pagine_lette: "pp. 1-12"
+    citazioni:
+      - {afferma: "sei elementi di prodotto", testo: "Assess vital product elements (software, support, documentation, training, integration, and services) for maturity", rif: "p. 7"}
+      - {afferma: "punteggio 0-10 per elemento", testo: "a maturity score between 0 and 10 is assigned to document how well the product element meets the organization’s requirements.", rif: "p. 8"}
+      - {afferma: "pesi predefiniti: software 4, supporto 2, gli altri 1", testo: "Table 1 Default OSMM Element Weightings", rif: "p. 9"}
+      - {afferma: "i pesi devono sommare a 10", testo: "The only requirement for adjusting the maturity weighting is that the element scores must sum to 10", rif: "p. 10"}
+      - {afferma: "soglie minime solo raccomandate", testo: "It must be emphasized, of course, that the recommended minimum scores are just that: recommendations.", rif: "p. 11"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/navica-osmm-whitepaper.pdf sha256 64f07a3f88751a73e42f2424311615fafe595f421a2fc535110f59d4590ef1c9"
+    verificato: 2026-12-16
+    sintesi: "Sei elementi (software, supporto, documentazione, formazione, integrazioni, servizi professionali) con voto 0-10 e pesi predefiniti 4-2-1-1-1-1, totale su 100. Soglie minime raccomandate: produzione 60 (chi adotta presto) o 70 (pragmatico); pilota 40/60; sperimentazione 25/40."
+    criteri:
+      - "Software (peso 4), Supporto (2), Documentazione (1), Formazione (1), Integrazione (1), Servizi professionali (1)"
+    misura: "0-10 per elemento × peso, totale 0-100; soglie tabella 3 (p. 11): produzione 60/70, pilota 40/60, sperimentazione 25/40."
+    limiti: "Voti per elemento soggettivi (quattro passi qualitativi); fonte commerciale; testo del 2005."
+
+  # ======================= STUDI ACCADEMICI =======================
+  - id: SEL-ACAD-DEPREZ-2008
+    titolo: "Comparing Assessment Methodologies for Free/Open Source Software: OpenBRR and QSOS"
+    ente: "J.-C. Deprez, S. Alexandre (CETIC)"
+    paese: BE
+    data: "2008"
+    url: https://doi.org/10.1007/978-3-540-69566-0_17
+    altri_url: []
+    tipo: "articolo in atti con revisione (PROFES 2008, LNCS 5089, pp. 189-203)"
+    autorevolezza: B
+    pagine_lette: "nessuna (testo non accessibile liberamente)"
+    citazioni: []
+    copia: "non disponibile"
+    verificato: false
+    sintesi: "Primo confronto sistematico tra OpenBRR e QSOS, fatto sulla descrizione dei metodi e non applicandoli. Non abbiamo letto l'originale: lo citano Stol e Ali Babar 2010 e Petrinja et al. 2010."
+    criteri: []
+    misura: "non letto"
+    limiti: "Articolo a pagamento (Springer); nessuna copia aperta trovata. Le conclusioni riportate da fonti secondarie (es. ambiguità dei descrittori QSOS) sono [da verificare]."
+
+  - id: SEL-ACAD-PETRINJA-2010
+    titolo: "Comparing OpenBRR, QSOS, and OMM Assessment Models"
+    ente: "E. Petrinja, A. Sillitti, G. Succi (Libera Università di Bolzano)"
+    paese: IT
+    data: "2010"
+    url: https://doi.org/10.1007/978-3-642-13244-5_18
+    altri_url:
+      - https://dl.ifip.org/db/conf/oss/oss2010/PetrinjaSS10.pdf
+    tipo: "articolo in atti con revisione (OSS 2010, IFIP AICT 319, pp. 224-238)"
+    autorevolezza: B
+    pagine_lette: "pp. 1-15 (intero)"
+    citazioni:
+      - {afferma: "tutti e tre i modelli hanno domande poco chiare", testo: "all the three models contain some questions and proposed answers that are not clear to the assessors", rif: "Abstract"}
+      - {afferma: "valutazioni divergenti per QSOS su Adoption e Copyright owners, per OpenBRR su Functionality e Quality", testo: "The critical aspects of each model were: Functionality and Quality for OpenBRR; Adoption, Administration/Monitoring, Copyright owners, and Browser for QSOS", rif: "Abstract"}
+      - {afferma: "i modelli non sono confrontabili fra loro", testo: "it is difficult or in some cases impossible to compare them because the internal questions are often (partially) different", rif: "§ 6"}
+      - {afferma: "qualità e usabilità percepite simili", testo: "Participants perceived the quality and usability of the three models of comparable level.", rif: "Abstract"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/acad-petrinja-2010-oss.pdf sha256 1943e16254b09c71fee503d1e2328b64368dfab601bd2a8f6c1fbc10718f48f6"
+    verificato: 2026-12-16
+    sintesi: "Esperimento controllato: valutatori diversi hanno valutato Firefox e Chrome con OpenBRR, QSOS e OMM. I risultati finali sono simili, ma alcuni criteri danno valori molto diversi da persona a persona. Conferma che i criteri soggettivi vanno scritti meglio o sostituiti con misure."
+    criteri: []
+    misura: "Esperimento con partecipanti assegnati a caso a modello e progetto."
+    limiti: "Pochi partecipanti, due progetti (browser); conflitto possibile: gli autori hanno contribuito a OMM (QualiPSo)."
+
+  - id: SEL-ACAD-STOL-2010
+    titolo: "A Comparison Framework for Open Source Software Evaluation Methods"
+    ente: "K.-J. Stol (Lero, Univ. Limerick), M. Ali Babar (IT Univ. Copenhagen)"
+    paese: INT
+    data: "2010"
+    url: https://doi.org/10.1007/978-3-642-13244-5_36
+    altri_url:
+      - https://inria.hal.science/hal-01056036v1
+    tipo: "articolo breve in atti con revisione (OSS 2010, IFIP AICT 319, pp. 389-394), CC BY 4.0"
+    autorevolezza: B
+    pagine_lette: "pp. 1-6 (intero)"
+    citazioni:
+      - {afferma: "20 metodi di valutazione OSS identificati", testo: "we identified 20 approaches for OSS evaluation.", rif: "§ 2"}
+      - {afferma: "solo metà sono metodi completi", testo: "only half of the approaches that we identified are methods.", rif: "§ 2"}
+      - {afferma: "i professionisti usano raramente procedure formali", testo: "research has shown that practitioners rarely use formal selection procedures", rif: "§ 1"}
+      - {afferma: "spesso si sceglie per familiarità", testo: "OSS products are often selected based on familiarity or recommendations by colleagues", rif: "§ 1"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/acad-stol-2010-oss.pdf sha256 c21cadcc89dce9a9bab76124a89aa77f3b51e7113c570e60dd06b4d4b8d08a7b"
+    verificato: 2026-12-16
+    sintesi: "Censimento sistematico: 20 metodi di valutazione dell'open source tra 2003 e 2009 (Capgemini OSMM, Navica OSMM, OpenBRR, QSOS, SQO-OSS, OMM...). Solo la metà descrive un processo completo. Propone un quadro per confrontarli (FOCOSEM), senza giudicarli."
+    criteri:
+      - "FOCOSEM: contesto, utente, processo (attività, numero di criteri, categorie, output, strumenti), valutazione del metodo (validazione, maturità)"
+    misura: "Confronto qualitativo dei metodi."
+    limiti: "Non applica il quadro ai 20 metodi (lavoro futuro)."
+
+  - id: SEL-ACAD-SAMOLADAS-2008
+    titolo: "The SQO-OSS Quality Model: Measurement Based Open Source Software Evaluation"
+    ente: "I. Samoladas, G. Gousios, D. Spinellis, I. Stamelos"
+    paese: GR
+    data: "2008"
+    url: https://doi.org/10.1007/978-0-387-09684-1_19
+    altri_url:
+      - https://www.spinellis.gr/pubs/conf/2008-OSS-qmodel/html/SGSS08.htm
+    tipo: "articolo in atti con revisione (OSS 2008, IFIP 275, pp. 237-248); progetto UE FP6 SQO-OSS"
+    autorevolezza: B
+    pagine_lette: "versione HTML dell'autore, intera"
+    citazioni:
+      - {afferma: "non valuta la funzionalità per evitare soggettività", testo: "does not evaluate functionality. Functionality assessment requires the evaluator to play an important role in the assessment process and thus introduces subjectivity.", rif: "§ 2"}
+      - {afferma: "considera solo i fattori di comunità misurabili automaticamente", testo: "it takes into account only those community factors that can be measured automatically.", rif: "§ 2"}
+      - {afferma: "scala ordinale a 4 livelli", testo: "we used four categories: Excellent (E), Good (G), Fair (F) and Poor (P)", rif: "§ 3.2"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/acad-samoladas-2008-sqooss.html sha256 c3dbcf079905eff11061ba1510dfe2dec502c131cc51583ea736721cfc2f6824"
+    verificato: 2026-12-16
+    sintesi: "Modello automatico: qualità del codice (manutenibilità, affidabilità, sicurezza) e qualità della comunità (mailing list, documentazione, base di sviluppatori). Usa profili soglia e dà un giudizio Excellent/Good/Fair/Poor."
+    criteri:
+      - "Codice: analizzabilità, modificabilità, stabilità, testabilità, maturità e efficacia (bug in 6 mesi), sicurezza"
+      - "Comunità: mailing list, documentazione, base di sviluppatori (ingresso, turnover, crescita)"
+    misura: "Metriche automatiche aggregate con profili (outranking) in 4 classi E/G/F/P."
+    limiti: "Profili numerici d'esempio; molte metriche di codice (OO, C) poco utili per confrontare suite intere; non valuta funzionalità né supporto."
+
+  - id: SEL-ACAD-WASSERMAN-2017
+    titolo: "OSSpal: Finding and Evaluating Open Source Software"
+    ente: "A. I. Wasserman, X. Guo, B. McMillian, K. Qian, M.-Y. Wei, Q. Xu (Carnegie Mellon University, Silicon Valley)"
+    paese: US
+    data: "2017"
+    url: https://doi.org/10.1007/978-3-319-57735-7_18
+    altri_url:
+      - https://hal.science/hal-01776268
+    tipo: "articolo in atti con revisione (OSS 2017, IFIP AICT 496, pp. 193-203), accesso aperto"
+    autorevolezza: B
+    pagine_lette: "pp. 1-11 (intero)"
+    citazioni:
+      - {afferma: "OpenBRR, manuale, non ha avuto seguito", testo: "As a manual process, it failed to gain much traction in the community.", rif: "§ 2.2"}
+      - {afferma: "un punteggio numerico da solo non basta", testo: "a numeric score alone fails to reveal necessary details about a FOSS component", rif: "§ 2.2"}
+      - {afferma: "soglie empiriche per includere progetti nel catalogo", testo: "the number of commits > 1000, the number of forks > 100, and the number of subscribers > 50.", rif: "§ 3.2"}
+      - {afferma: "l'usabilità non si misura con un numero", testo: "some important quality aspects, such as usability, cannot be scored numerically.", rif: "§ 3.3"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/acad-wasserman-2017-osspal.pdf sha256 f0cddd402275c675c6cb8a424233d5f47b1b9bcc139165e775bdc38f7287daba"
+    verificato: 2026-12-16
+    sintesi: "Gli autori di OpenBRR spiegano perché non ha funzionato (manuale, punteggio prevedibile, nessuno strumento) e lo riducono a 7 categorie. Per entrare nel catalogo usano metriche «dure» (commit, fork, iscritti) con soglie trovate per tentativi; il resto sono recensioni degli utenti."
+    criteri:
+      - "Functionality; Operational Software Characteristics; Support and Service; Documentation; Software Technology Attributes; Community and Adoption; Development Process"
+    misura: "Metriche dure da GitHub/Open Hub con soglie (commit > 1000, fork > 100, iscritti > 50) + valutazioni a stelle degli utenti."
+    limiti: "Soglie empiriche non validate; metriche GitHub-centriche."
+
+  - id: SEL-ACAD-LENARDUZZI-2020
+    titolo: "Open Source Software Evaluation, Selection, and Adoption: a Systematic Literature Review"
+    ente: "V. Lenarduzzi, D. Taibi, D. Tosi, L. Lavazza, S. Morasca"
+    paese: INT
+    data: "2020"
+    url: https://doi.org/10.1109/SEAA51224.2020.00076
+    altri_url:
+      - https://trepo.tuni.fi/handle/10024/130093
+      - https://data.mendeley.com/datasets/47k4xtv8fh
+    tipo: "articolo in atti con revisione (SEAA 2020, IEEE, pp. 437-444)"
+    autorevolezza: B
+    pagine_lette: "nessuna: copia aperta bloccata (pagina anti-bot) e OpenAlex la dà come chiusa"
+    citazioni: []
+    copia: "non disponibile"
+    verificato: false
+    sintesi: "Revisione sistematica di circa 262 studi (1998-2019) sui modelli di valutazione, selezione e adozione dell'open source. Dati riportati da motori di ricerca, non dall'originale."
+    criteri: []
+    misura: "non letto"
+    limiti: "Da leggere: quali criteri sono più usati e quanti modelli sono validati [da verificare]."
+
+  - id: SEL-ACAD-LENARDUZZI-2019
+    titolo: "Why Do Developers Adopt Open Source Software? Past, Present and Future"
+    ente: "V. Lenarduzzi (Tampere Univ.), D. Tosi, L. Lavazza, S. Morasca (Univ. dell'Insubria)"
+    paese: INT
+    data: "2019"
+    url: https://doi.org/10.1007/978-3-030-20883-7_10
+    altri_url:
+      - https://hal.science/hal-02305701
+    tipo: "articolo in atti con revisione (OSS 2019, IFIP AICT 556, pp. 104-115), CC BY 4.0"
+    autorevolezza: B
+    pagine_lette: "pp. 1-12 (intero, lettura mirata a risultati e conclusioni)"
+    citazioni:
+      - {afferma: "le motivazioni dell'adozione cambiano nel tempo", testo: "The results show that motivations have actually changed over time.", rif: "Abstract"}
+      - {afferma: "le aziende sono disposte a pagare il supporto tecnico", testo: "companies appear willing to pay for technical support from FLOSS providers", rif: "§ 4.3 Discussion"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/acad-lenarduzzi-2019-oss.pdf sha256 6dc42b92665c0357fa5abc7116f9f299bd3b8d252e689d3879b6aefee1536e49"
+    verificato: 2026-12-16
+    sintesi: "Interviste a professionisti confrontate con indagini del 2010 e del 2013. Nel 2016 contano di più facilità di personalizzazione, supporto della comunità e supporto professionale; il supporto professionale è cresciuto molto."
+    criteri:
+      - "motivazioni: personalizzazione, supporto della comunità, supporto professionale, qualità, flessibilità, maturità, affidabilità"
+    misura: "Classifica su scala ordinale da interviste."
+    limiti: "Campione piccolo; misura motivazioni di adozione, non qualità dei progetti."
+
+  # ======================= METRICHE AUTOMATICHE =======================
+  - id: SEL-CHAOSS-METRICHE
+    titolo: "CHAOSS – metriche di salute delle comunità open source (pagine della Knowledge Base)"
+    ente: "CHAOSS (Linux Foundation)"
+    paese: INT
+    data: "pagine lette il 2026-12-16 (senza data di rilascio sulla pagina)"
+    url: https://chaoss.community/kb-metrics-and-metrics-models/
+    altri_url:
+      - https://www.chaoss.community/kb/metric-contributor-absence-factor/
+      - https://www.chaoss.community/kb/metric-elephant-factor/
+      - https://www.chaoss.community/kb/metric-contributors/
+      - https://www.chaoss.community/kb/metric-organizational-diversity/
+      - https://www.chaoss.community/kb/metric-release-frequency/
+      - https://www.chaoss.community/kb/metric-change-requests/
+      - https://www.chaoss.community/kb/metric-issue-response-time/
+      - https://www.chaoss.community/kb/metric-time-to-first-response/
+      - https://www.chaoss.community/kb/metric-libyears/
+      - https://chaoss.community/kb/metrics-model-oss-project-viability-compliance-security/
+    tipo: specifiche di metriche
+    autorevolezza: "C (specifica del metodo); articolo con revisione in SEL-ACAD-GOGGINS-2021"
+    pagine_lette: "le 10 pagine elencate"
+    citazioni:
+      - {afferma: "Bus factor, ora Contributor Absence Factor: minimo numero di contributori che fanno il 50%", testo: "identifying the smallest number of contributors responsible for 50% of total contributions", rif: "metric-contributor-absence-factor (ex metric-bus-factor, che reindirizza qui)"}
+      - {afferma: "Elephant factor: minimo numero di aziende con una data quota dei commit", testo: "minimum number of companies whose employees contribute a specified percentage of the total commits", rif: "metric-elephant-factor"}
+      - {afferma: "l'elephant factor su tutta la vita del progetto può ingannare", testo: "the elephant factor over the life of a product may misrepresent the current level of organizational diversity", rif: "metric-elephant-factor"}
+      - {afferma: "contributore = chiunque contribuisca", testo: "A contributor is defined as anyone who contributes to the project in any way.", rif: "metric-contributors"}
+      - {afferma: "la frequenza dei rilasci varia molto per settore", testo: "Release frequency is highly variable because software projects belong to different industries and fields", rif: "metric-release-frequency"}
+      - {afferma: "tempo di prima risposta su issue, PR, email", testo: "How much time passes between when an activity requiring attention is created and the first response?", rif: "metric-time-to-first-response"}
+      - {afferma: "issue response time esclude l'autore", testo: "This metric measures the time taken for an issue to receive its first response from a contributor other than the author.", rif: "metric-issue-response-time"}
+      - {afferma: "libyears: età cumulata delle dipendenze", testo: "Libyears measure the cumulative age of a project's dependencies compared to their current stable releases.", rif: "metric-libyears"}
+      - {afferma: "il conteggio delle change request non misura la qualità", testo: "While this metric alone cannot measure the quality of the changes", rif: "metric-change-requests"}
+      - {afferma: "le soglie di «viabilità» dipendono dalla tolleranza al rischio", testo: "will have different thresholds for risk tolerances across organizations and industries.", rif: "metrics-model-oss-project-viability-compliance-security"}
+    copia: "nessuna copia locale (pagine web lette con WebFetch); archiviare su web.archive.org prima della pubblicazione"
+    verificato: 2026-12-16
+    sintesi: "CHAOSS definisce come contare contributori, concentrazione del lavoro su persone (Contributor Absence Factor, ex bus factor) e aziende (Elephant Factor), diversità delle organizzazioni, rilasci, tempi di risposta e vecchiaia delle dipendenze. Il modello «Project Viability: Compliance + Security» unisce OpenSSF Best Practices, licenze, tempi di risoluzione dei difetti, libyears e dipendenze. Non dà soglie: le lascia a chi valuta."
+    criteri:
+      - "Contributor Absence Factor (ex Bus Factor), soglia di calcolo 50%"
+      - "Elephant Factor (50% d'esempio), Organizational Diversity"
+      - "Contributors, Change Requests, Release Frequency"
+      - "Issue Response Time, Time to First Response"
+      - "Libyears; modello Compliance + Security (OpenSSF Best Practices, OSI Approved Licenses, License Coverage, Licenses Declared, Defect Resolution Duration, Upstream Code Dependencies)"
+    misura: "Conteggi da repository, issue tracker e mailing list (strumenti Augur, GrimoireLab), con filtri su periodo, tipo di contributo, bot."
+    limiti: "Nessuna soglia di sufficienza. Citazioni estratte con WebFetch (strumento che riassume): da ricontrollare parola per parola. CHAOSS avverte su rischi di privacy nell'uso delle metriche. Calcolo su più repository a cura di chi valuta."
+
+  - id: SEL-ACAD-GOGGINS-2021
+    titolo: "Open Source Community Health: Analytical Metrics and Their Corresponding Narratives"
+    ente: "S. Goggins (Univ. of Missouri), K. Lumbard, M. Germonprez (Univ. of Nebraska Omaha)"
+    paese: US
+    data: "2021"
+    url: https://doi.org/10.5281/zenodo.4627236
+    altri_url:
+      - https://2021.icse-conferences.org/details/soheal-2021/soheal-2021-papers/4/Open-Source-Community-Health-Analytical-Metrics-and-Their-Corresponding-Narratives
+    tipo: "articolo con revisione (workshop SoHeal 2021 a ICSE)"
+    autorevolezza: B
+    pagine_lette: "pp. 1-2 (abstract e introduzione), lettura parziale"
+    citazioni:
+      - {afferma: "i progetti si valutano con metriche di attività perché sono disponibili", testo: "most often evaluated by potential contributors and consumers using metrics that describe a level of activity within the project because those measurements are available", rif: "Abstract"}
+      - {afferma: "definizione di salute del progetto", testo: "open source project health is a project’s ability to continue to produce quality software", rif: "§ I"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/acad-goggins-2021-soheal.pdf sha256 3179da000f03ba44eb4ce5e869d6ac4611340dbd487cc644250814ae50a857c9"
+    verificato: 2026-12-16
+    sintesi: "Racconta i primi quattro anni di CHAOSS. Avverte che le metriche di sola attività non bastano: vanno lette con il contesto del progetto e confrontate nel tempo e con i concorrenti."
+    criteri: []
+    misura: "Ricerca sul campo con aziende partner; nessuna soglia."
+    limiti: "Lettura parziale; gli autori sono fondatori di CHAOSS."
+
+  - id: SEL-OSSF-SCORECARD
+    titolo: "OpenSSF Scorecard – README e docs/checks.md"
+    ente: "Open Source Security Foundation (Linux Foundation)"
+    paese: INT
+    data: "ramo main letto il 2026-12-16 (API: versione v5.7.0)"
+    url: https://github.com/ossf/scorecard/blob/main/docs/checks.md
+    altri_url:
+      - https://github.com/ossf/scorecard
+      - https://api.scorecard.dev
+      - https://scorecard.dev/
+    tipo: specifica di controlli automatici di sicurezza
+    autorevolezza: "C (specifica del metodo); articoli con revisione in SEL-ACAD-ZAHAN-2023-SCORECARD e SEL-ACAD-ZAHAN-2023-PRATICHE"
+    pagine_lette: "README (obiettivi, non-obiettivi, REST API, tabella dei controlli, Aggregate Score); checks.md (tutti i controlli)"
+    citazioni:
+      - {afferma: "scala 0-10 per controllo", testo: "Each individual check returns a score of 0 to 10, with 10 representing the best possible score.", rif: "README, Aggregate Score"}
+      - {afferma: "pesi per rischio", testo: "“Critical” risk checks are weighted at 10", rif: "README, Aggregate Score (High 7.5, Medium 5, Low 2.5)"}
+      - {afferma: "il punteggio aggregato non dice cosa fa il progetto", testo: "Aggregate scores in particular tells you nothing about what individual behaviors a repository is or is not doing.", rif: "README, Project Non-Goals"}
+      - {afferma: "i controlli sono euristiche con falsi positivi e negativi", testo: "The checks themselves are heuristics; there are false positives and false negatives.", rif: "README, Project Non-Goals"}
+      - {afferma: "Maintained: massimo con almeno un commit a settimana negli ultimi 90 giorni", testo: "If there is at least one commit per week during the previous 90 days, the project receives the highest score.", rif: "checks.md, Maintained (rischio High)"}
+      - {afferma: "Contributors: almeno 3 aziende diverse negli ultimi 30 commit", testo: "the project must have had contributors from at least 3 different companies in the last 30 commits", rif: "checks.md, Contributors (rischio Low)"}
+      - {afferma: "Security-Policy: cerca SECURITY.md", testo: "It works by looking for a file named `SECURITY.md` (case-insensitive) in a few well-known directories.", rif: "checks.md, Security-Policy (rischio Medium)"}
+      - {afferma: "l'API pubblica non calcola tre controlli", testo: "Scores calculated from our weekly scan omit the `CI-Tests`, `Contributors`, and `Dependency-Update-Tool` checks", rif: "README, Scorecard REST API"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/scorecard-checks.md sha256 19984eb3688ff0f676bddcc4a3ee8406f1214b596ce7a9b4eed2bde110994d49; scorecard-readme.md sha256 3f2595f101ec6730f62572a29d2f013bb5eead554444c65c2c200bddeda739b1; esempio API scorecard-api-sample.json sha256 9225a584562db3de402fe12ede865100b12403b95f9112c394dd4d8ea1c0cffd"
+    verificato: 2026-12-16
+    sintesi: "18 controlli automatici sulla sicurezza del repository (es. Maintained, Code-Review, Security-Policy, Vulnerabilities, Signed-Releases, Dangerous-Workflow), ognuno 0-10 (-1 se non applicabile), con livello di rischio Critical/High/Medium/Low. Il punteggio aggregato è una media pesata. L'API pubblica (api.scorecard.dev/projects/github.com/<org>/<repo>) dà i risultati settimanali; prova del 16/12/2026 su nextcloud/server: 5.3, data 2026-11-30."
+    criteri:
+      - "Critical: Dangerous-Workflow, Webhooks"
+      - "High: Binary-Artifacts, Branch-Protection, Code-Review, Dependency-Update-Tool, Maintained, Signed-Releases, Token-Permissions, Vulnerabilities"
+      - "Medium: Fuzzing, Packaging, Pinned-Dependencies, SAST, SBOM, Security-Policy"
+      - "Low: CI-Tests, CII-Best-Practices, Contributors, License"
+    misura: "0-10 per controllo; aggregato = media pesata (Critical 10, High 7.5, Medium 5, Low 2.5); -1 escluso."
+    limiti: "Lo dice la stessa specifica: euristiche, nessuna soglia raccomandata, aggregato poco informativo. Funziona su GitHub (GitLab in parte, con token); Contributors usa il campo Company del profilo GitHub. Progetti su forge propri (es. GitLab di Collabora/LibreOffice, Gerrit) non sono coperti dall'API pubblica."
+
+  - id: SEL-ACAD-ZAHAN-2023-SCORECARD
+    titolo: "OpenSSF Scorecard: On the Path Toward Ecosystem-wide Automated Security Metrics"
+    ente: "N. Zahan, P. Kanakiya, B. Hambleton, S. Shohan, L. Williams (North Carolina State University)"
+    paese: US
+    data: "2023"
+    url: https://arxiv.org/abs/2208.03412
+    altri_url:
+      - https://doi.org/10.48550/arXiv.2208.03412
+    tipo: "articolo su rivista con revisione (IEEE Security & Privacy 21(6), pp. 76-88, 2023); letto il preprint arXiv v4"
+    autorevolezza: B
+    pagine_lette: "preprint v4, intero (lettura mirata a metodo, risultati, limiti)"
+    citazioni:
+      - {afferma: "la metrica Vulnerabilities ignora la gravità", testo: "If a package has one exploitable vulnerability it will score 9, whereas a package with more than 9 open but non-exploitable vulnerabilities will score 0.", rif: "§ VII Limitations"}
+      - {afferma: "molti pacchetti risultano non manutenuti", testo: "more than 85% packages in npm and 75% PyPI packages were unmaintained", rif: "risultati, punto 8) Maintained"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/acad-zahan-2023-scorecard.pdf sha256 43c4ee54a320308539fb4667a593e3c35400efc7c5f5aaa23c8d4acabdd72f72"
+    verificato: 2026-12-16
+    sintesi: "Applica Scorecard a tutti i pacchetti npm e PyPI. Mostra che molti risultati sono inconclusivi (-1) e che alcune metriche vanno migliorate; Code-Review, Maintained, Security-Policy e Branch-Protection sono quelle dove gli ecosistemi sono più carenti."
+    criteri: []
+    misura: "Analisi su larga scala dei punteggi; punteggi raggruppati in -1, 0, 1-10."
+    limiti: "Studio su librerie npm/PyPI, non su applicazioni per ufficio; finanziato in parte da Cisco e NSF."
+
+  - id: SEL-ACAD-ZAHAN-2023-PRATICHE
+    titolo: "Do Software Security Practices Yield Fewer Vulnerabilities?"
+    ente: "N. Zahan, S. Shohan, D. Harris, L. Williams (North Carolina State University)"
+    paese: US
+    data: "2023"
+    url: https://doi.org/10.1109/ICSE-SEIP58684.2023.00032
+    altri_url:
+      - https://arxiv.org/abs/2210.14884
+    tipo: "articolo in atti con revisione (ICSE-SEIP 2023, pp. 292-303); letto il preprint arXiv v2"
+    autorevolezza: B
+    pagine_lette: "abstract e introduzione"
+    citazioni:
+      - {afferma: "quattro pratiche contano di più per il numero di vulnerabilità", testo: "four security practices (Maintained, Code Review, Branch Protection, and Security Policy) were the most important practices influencing vulnerability count", rif: "Abstract"}
+      - {afferma: "ma il potere predittivo è basso", testo: "we had low R2 (ranging from 9% to 12%) when we tested the models to predict vulnerability counts.", rif: "Abstract"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/acad-zahan-2023-practices.pdf sha256 4657c9e304e677051c0425ed35439df3f7fa1904737f7f761c3feee066c7b50f"
+    verificato: 2026-12-16
+    sintesi: "Modelli statistici tra punteggi Scorecard e vulnerabilità segnalate: Maintained, Code Review, Branch Protection e Security Policy pesano di più, ma spiegano poco (R² 9-12%). Utile per scegliere quali controlli Scorecard usare, non per prevedere la sicurezza."
+    criteri: []
+    misura: "Cinque modelli di apprendimento supervisionato su npm e PyPI."
+    limiti: "Lettura del solo abstract e introduzione; librerie, non applicazioni."
+
+  - id: SEL-OSSF-BESTPRACTICES
+    titolo: "OpenSSF Best Practices Badge – criteri passing, silver, gold (docs/criteria.md e docs/other.md) e API JSON"
+    ente: "Open Source Security Foundation (ex CII Best Practices, Linux Foundation)"
+    paese: INT
+    data: "ramo main letto il 2026-12-16"
+    url: https://www.bestpractices.dev/en/criteria
+    altri_url:
+      - https://github.com/coreinfrastructure/best-practices-badge/blob/main/docs/criteria.md
+      - https://github.com/coreinfrastructure/best-practices-badge/blob/main/docs/other.md
+      - "https://www.bestpractices.dev/en/projects.json?url=<url del repository>"
+    tipo: specifica di criteri (autodichiarazione del progetto)
+    autorevolezza: "C (specifica del metodo)"
+    pagine_lette: "criteria.md (passing: basics, change control, reporting, security); other.md (silver e gold: governance, continuity, reporting, quality)"
+    citazioni:
+      - {afferma: "passing: processo pubblico di segnalazione delle vulnerabilità", testo: "The project MUST publish the process for reporting vulnerabilities on the project site.", rif: "passing, vulnerability_report_process"}
+      - {afferma: "passing: prima risposta entro 14 giorni", testo: "The project's initial response time for any vulnerability report received in the last 6 months MUST be less than or equal to 14 days.", rif: "passing, vulnerability_report_response"}
+      - {afferma: "passing: nessuna vulnerabilità media o alta nota da più di 60 giorni", testo: "There MUST be no unpatched vulnerabilities of medium or higher severity that have been publicly known for more than 60 days.", rif: "passing, vulnerabilities_fixed_60_days"}
+      - {afferma: "passing: progetto manutenuto", testo: "The project MUST be maintained.", rif: "passing, maintained"}
+      - {afferma: "passing: identificativo unico per ogni rilascio", testo: "The project results MUST have a unique version identifier for each release intended to be used by users.", rif: "passing, version_unique"}
+      - {afferma: "silver: governance documentata", testo: "The project MUST clearly define and document its project governance model (the way it makes decisions, including key roles).", rif: "silver, governance"}
+      - {afferma: "silver: continuità entro una settimana dalla perdita di una persona", testo: "within a week of confirmation of the loss of support from any one individual.", rif: "silver, access_continuity"}
+      - {afferma: "silver: bus factor almeno 2 (SHOULD; MUST nel gold)", testo: 'The project SHOULD have a "bus factor" of 2 or more.', rif: "silver, bus_factor; gold: upgrade a MUST"}
+      - {afferma: "gold: almeno due contributori significativi non associati", testo: "The project MUST have at least two unassociated significant contributors.", rif: "gold, contributors_unassociated"}
+      - {afferma: "gold: revisione di almeno il 50% delle modifiche", testo: "The project MUST have at least 50% of all proposed modifications reviewed before release by a person other than the author", rif: "gold, two_person_review"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/bestpractices-criteria.md sha256 7c835762daf61721633527b72ff9e7c7a58a04f0c3dfe2ab6378006c26770da9; bestpractices-other.md sha256 8fd1ee8843c754b8a3fcef45571e1963fd8ac036736f6bf8e813052583681ba8; esempio API bp-api-sample.json sha256 aeb98b73cabe4adfd8cba056925b908f24dce3e76672c0ba3c13001e0c593faf"
+    verificato: 2026-12-16
+    sintesi: "Tre livelli (passing, silver, gold). Passing chiede licenza FLOSS, repository pubblico, versioni univoche, note di rilascio, processo di segnalazione delle vulnerabilità, prima risposta entro 14 giorni e nessuna vulnerabilità media/alta aperta da oltre 60 giorni. Silver aggiunge governance documentata, continuità e bus factor ≥ 2 (consigliato); gold chiede due contributori non associati e revisione di metà delle modifiche. L'API JSON restituisce badge_level e percentuali."
+    criteri:
+      - "passing: floss_license, repo_public, version_unique, release_notes, vulnerability_report_process, vulnerability_report_response (≤ 14 giorni), vulnerabilities_fixed_60_days, maintained, test"
+      - "silver: governance, roles_responsibilities, access_continuity (1 settimana), bus_factor ≥ 2 (SHOULD), vulnerability_response_process, maintenance_or_update"
+      - "gold: bus_factor ≥ 2 (MUST), contributors_unassociated ≥ 2, two_person_review ≥ 50%"
+    misura: "Autodichiarazione del progetto (Met/Unmet/N/A con giustificazione), parzialmente verificata in automatico; livello passing/silver/gold."
+    limiti: "Autodichiarato e spesso vecchio: prova del 16/12/2026, Nextcloud server ha badge passing ma ultimo aggiornamento 2020-07-13. Molti progetti non partecipano: l'assenza del badge non prova l'assenza delle pratiche."
+
+  # ======================= NORME TECNICHE =======================
+  - id: SEL-ISO-25010-2023
+    titolo: "ISO/IEC 25010:2023 Systems and software engineering – SQuaRE – Product quality model"
+    ente: "ISO/IEC JTC 1/SC 7"
+    paese: INT
+    data: "2023-11 (edizione 2)"
+    url: https://www.iso.org/standard/78176.html
+    altri_url:
+      - "https://www.iso.org/obp/ui/#iso:std:iso-iec:25010:ed-2:v1:en"
+      - https://web.archive.org/web/20261210032023/https://www.iso.org/standard/78176.html
+    tipo: norma tecnica internazionale (a pagamento)
+    autorevolezza: "B (norma tecnica internazionale; letto solo l'abstract)"
+    pagine_lette: "abstract ufficiale (copia Wayback del 10/12/2026); elenco delle caratteristiche da fonte secondaria"
+    citazioni:
+      - {afferma: "nove caratteristiche di qualità del prodotto", testo: "The product quality model is composed of nine characteristics (which are further subdivided into subcharacteristics)", rif: "Abstract"}
+      - {afferma: "uso anche per gli acquirenti", testo: "by several stakeholders, including developers, acquirers, quality assurance and control staff and independent evaluators.", rif: "Abstract"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/iso-25010-2023-abstract-wayback.html sha256 11185ec922186d63c78514d5f5096ca2ad48593e41fe5086cec39f8b51b23b83"
+    verificato: 2026-12-16
+    sintesi: "Il modello di qualità di prodotto in 9 caratteristiche. È il riferimento per descrivere requisiti non funzionali, non per scegliere un progetto open source. Abbiamo letto solo l'abstract ufficiale."
+    criteri:
+      - "[da verificare sull'originale] Functional suitability, Performance efficiency, Compatibility, Interaction capability, Reliability, Security, Maintainability, Flexibility, Safety"
+    misura: "La norma rimanda all'allegato C per la misura (non letto)."
+    limiti: "Norma a pagamento: l'elenco delle 9 caratteristiche non viene dall'originale (le prime quattro confermate da iso25000.com, fonte D; le altre da memoria) [da verificare]. iso.org risponde 403 ai programmi."
+
+  # ======================= UNIONE EUROPEA =======================
+  - id: SEL-EU-CRA
+    titolo: "Regolamento (UE) 2024/2847 (Cyber Resilience Act)"
+    ente: "Parlamento europeo e Consiglio"
+    paese: UE
+    data: 2024-10-23
+    url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
+    altri_url:
+      - http://publications.europa.eu/resource/celex/32024R2847
+    tipo: regolamento UE
+    autorevolezza: A
+    pagine_lette: "considerando 19, 34; art. 3 punto 14; art. 13 par. 5 e 8; art. 24; art. 25; art. 71"
+    citazioni:
+      - {afferma: "definizione di open-source software steward", testo: "a legal person, other than a manufacturer, that has the purpose or objective of systematically providing support on a sustained basis", rif: "art. 3, punto 14"}
+      - {afferma: "lo steward deve avere una politica di cybersicurezza documentata e verificabile", testo: "shall put in place and document in a verifiable manner a cybersecurity policy to foster the development of a secure product", rif: "art. 24, par. 1"}
+      - {afferma: "la politica copre gestione e rimedio delle vulnerabilità", testo: "include aspects related to documenting, addressing and remediating vulnerabilities", rif: "art. 24, par. 1"}
+      - {afferma: "chi integra componenti di terzi, anche open source, deve fare due diligence", testo: "manufacturers shall exercise due diligence when integrating components sourced from third parties", rif: "art. 13, par. 5"}
+      - {afferma: "periodo di supporto minimo 5 anni", testo: "the support period shall be at least five years.", rif: "art. 13, par. 8"}
+      - {afferma: "attestazioni volontarie di sicurezza per il software libero", testo: "establishing voluntary security attestation programmes", rif: "art. 25"}
+      - {afferma: "applicazione dall'11/12/2027 (art. 14 dall'11/9/2026)", testo: "This Regulation shall apply from 11 December 2027.", rif: "art. 71, par. 2"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/eu-cra-2024-2847.html sha256 fe0cca4a0caec50e7cf5a91432b94a19b211f86be8584fdba56372bdcea571ed"
+    verificato: 2026-12-16
+    sintesi: "Introduce lo «steward» del software open source: una persona giuridica che sostiene in modo continuativo un progetto destinato ad attività commerciali. Lo steward deve avere una politica di sicurezza documentata e collaborare con le autorità. Il fabbricante che integra open source deve fare due diligence e garantire supporto per almeno 5 anni."
+    criteri:
+      - "esistenza di uno steward (fondazione o ente) per il progetto"
+      - "politica di cybersicurezza documentata e verificabile; gestione delle vulnerabilità"
+      - "periodo di supporto ≥ 5 anni (obbligo del fabbricante)"
+      - "due diligence sui componenti di terzi"
+    misura: "Obblighi giuridici, non punteggi."
+    limiti: "Si applica a prodotti messi sul mercato da fabbricanti e agli steward; una PA che usa una suite non è fabbricante. Gli obblighi principali si applicano dal 2027. Utile come criterio («c'è uno steward/fabbricante responsabile?»), non come obbligo diretto della PA."
+
+  - id: SEL-EU-IEA
+    titolo: "Regolamento (UE) 2024/903 (Interoperable Europe Act)"
+    ente: "Parlamento europeo e Consiglio"
+    paese: UE
+    data: 2024-03-13
+    url: https://eur-lex.europa.eu/eli/reg/2024/903/oj
+    altri_url:
+      - http://publications.europa.eu/resource/celex/32024R0903
+    tipo: regolamento UE
+    autorevolezza: A
+    pagine_lette: "art. 2 punto 12; art. 4 (in particolare par. 6)"
+    citazioni:
+      - {afferma: "priorità alle soluzioni senza licenze restrittive, come l'open source", testo: "shall prioritise the implementation of interoperability solutions that do not carry restrictive licensing terms, such as open source solutions", rif: "art. 4, par. 6"}
+      - {afferma: "a parità di funzionalità, costo totale, centralità dell'utente, cybersicurezza", testo: "where such interoperability solutions are equivalent in terms of functionalities, total cost, user-centricity, cybersecurity or other relevant objective criteria.", rif: "art. 4, par. 6"}
+      - {afferma: "definizione di licenza open source", testo: "a licence whereby the reuse, redistribution and modification of software is permitted for all uses", rif: "art. 2, punto 12"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/eu-iea-2024-903.html sha256 687062f0a4789ff3125e4b2b3d7a9da228aef2ea599db885688cff2a6693d2ce"
+    verificato: 2026-12-16
+    sintesi: "Per le soluzioni di interoperabilità le PA danno priorità a soluzioni senza licenze restrittive, come l'open source, se equivalenti per funzionalità, costo totale, centralità dell'utente e cybersicurezza. Non definisce come valutare la qualità di un progetto open source."
+    criteri:
+      - "equivalenza su funzionalità, costo totale, user-centricity, cybersicurezza, altri criteri oggettivi"
+      - "licenza open source secondo la definizione dell'art. 2"
+    misura: "Nessuna misura: criterio di preferenza."
+    limiti: "Vale per le «soluzioni di interoperabilità» dei servizi pubblici transeuropei, non per ogni acquisto di software."
+
+  - id: SEL-EU-OSS-STRATEGIA-2020
+    titolo: "Open source software strategy 2020-2023 «Think Open», comunicazione C(2020) 7149 final (presentazione)"
+    ente: "Commissione europea (DG DIGIT)"
+    paese: UE
+    data: 2020-10-21
+    url: https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/The-Commission-Open-Source-Strategy.pdf
+    altri_url:
+      - https://commission.europa.eu/about/departments-and-executive-agencies/digital-services/open-source-software-strategy_en
+    tipo: comunicazione interna della Commissione (letta la presentazione ufficiale)
+    autorevolezza: A
+    pagine_lette: "slide 1-9 della presentazione; testo della comunicazione non scaricabile (risposta 429/anti-bot)"
+    citazioni:
+      - {afferma: "principio Think Open: preferenza a parità di funzionalità, costo totale e cybersicurezza", testo: "Open-source solutions will be preferred when equivalent in functionalities, total cost and cybersecurity", rif: "slide 4"}
+      - {afferma: "principio Secure", testo: "We make sure the code we use and the code we share is free from vulnerabilities by applying continuous security testing.", rif: "slide 4"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/eu-ec-oss-strategy-2020-slides.pdf sha256 e469da8237ce5c93b13d78e3317ff6294e4539442588a5cf069963efeed28f50"
+    verificato: 2026-12-16
+    sintesi: "La Commissione preferisce l'open source quando è equivalente per funzionalità, costo totale e cybersicurezza, e si impegna a testare la sicurezza del codice che usa. Non fornisce un metodo di valutazione dei progetti."
+    criteri:
+      - "equivalenza funzionale, costo totale, cybersicurezza"
+    misura: "Nessuna."
+    limiti: "Letta solo la presentazione, non il testo integrale C(2020) 7149 [da verificare sul testo]. Vale per la Commissione, non per le PA italiane."
+
+  - id: SEL-EU-OSOR-COMUNITA-2021
+    titolo: "Guidelines for Sustainable Open Source Communities in the Public Sector – 2021 updated version"
+    ente: "Commissione europea, Open Source Observatory (OSOR), programma ISA²"
+    paese: UE
+    data: "2021"
+    url: https://joinup.ec.europa.eu/sites/default/files/inline-files/2021%20Updated%20Guidelines%20for%20creating%20sustainable%20OS%20communities_1.pdf
+    altri_url:
+      - https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/guidelines-creating-sustainable-open-source-communities
+    tipo: linee guida/studio per la Commissione (revisione della letteratura, indagine, 5 casi)
+    autorevolezza: B
+    pagine_lette: "pp. 1-6, §§ 1.1-1.3, cap. 4, allegato metodologico (PDF 45-47)"
+    citazioni:
+      - {afferma: "cinque fattori di successo", testo: "five key success factors that contribute to OSS communities’ sustainability: software maturity, sustainable finance, community vibrancy, community governance, and public sector adoption incentives.", rif: "allegato metodologico, PDF 47"}
+      - {afferma: "una soluzione esistente non deve coprire tutto per essere considerata", testo: "an open source solution existing on the market does not need to fully meet the requirements of your public administration in order to be considered.", rif: "§ 1.1, p. 13"}
+      - {afferma: "meglio lavorare con la comunità che fare un fork", testo: "Working with the OSS community is generally a more sustainable option than forking.", rif: "§ 1.1, p. 14"}
+      - {afferma: "non è la posizione ufficiale della Commissione", testo: "do not necessarily reflect the official opinion of the Commission.", rif: "Disclaimer, p. 2"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/eu-osor-sustainable-communities-2021.pdf sha256 6a25d2531aeffa793b10a0a59ef598758140d84ca37c154624e574f685d8848b"
+    verificato: 2026-12-16
+    sintesi: "Guida per le PA che vogliono usare o creare comunità open source. Indica cinque fattori di sostenibilità: maturità del software, finanziamento sostenibile, vitalità della comunità, governance chiara, incentivi all'adozione nel settore pubblico. Uno dei casi studio è Developers Italia."
+    criteri:
+      - "software maturity, sustainable finance, community vibrancy, community governance, public sector adoption incentives"
+    misura: "Qualitativa; nessuna soglia."
+    limiti: "Pensata per comunità del settore pubblico, non per valutare suite commerciali open core; disclaimer: non impegna la Commissione."
+
+  # ======================= ALTRI PAESI =======================
+  - id: SEL-FR-ANSSI-SELEZIONE-OSS
+    titolo: "Back to basics – How to select an open-source software (Les essentiels – Sélection d'un logiciel libre), V1.0"
+    ente: "ANSSI (Agence nationale de la sécurité des systèmes d'information)"
+    paese: FR
+    data: "2025-05 (V1.0, pagina pubblicata il 2/5/2025)"
+    url: https://messervices.cyber.gouv.fr/documents-guides/anssi_back-to-basics_select-open-source-software_v1.0.pdf
+    altri_url:
+      - https://messervices.cyber.gouv.fr/guides/en-how-select-open-source-software
+      - https://cyber.gouv.fr/sites/default/files/document/anssi_essentiels_selection_logiciel_libre_1.0.pdf
+    tipo: guida ufficiale dell'autorità nazionale di cybersicurezza (non vincolante)
+    autorevolezza: A
+    pagine_lette: "pp. 1-2 (intera, versione inglese)"
+    citazioni:
+      - {afferma: "non serve un punteggio perfetto", testo: "Note that it is not necessary for a project to achieve a perfect score.", rif: "p. 1, introduzione"}
+      - {afferma: "poca attività può voler dire maturità o mancanza di risorse", testo: "Low activity may indicate a high level of maturity and stability, but it may also reflect a lack of resources", rif: "p. 1, punto 1"}
+      - {afferma: "manutenzione operativa: manutentori dichiarati", testo: "the declaration of designated maintainer(s);", rif: "p. 1, punto 2 (MOC)"}
+      - {afferma: "manutenzione operativa: versioni dell'ultimo anno", testo: "commits, recent versions (over the last year) and corrections of functional bugs;", rif: "p. 1, punto 2 (MOC)"}
+      - {afferma: "manutenzione di sicurezza: contatto e procedura pubblica sulle vulnerabilità", testo: "the presence of a point of contact for security issues, as well as a public vulnerability management procedure;", rif: "p. 1, punto 3 (MCS)"}
+      - {afferma: "manutenzione di sicurezza: numero di patch e tempi di correzione", testo: "the number of security patches and the time taken to correct critical vulnerabilities.", rif: "p. 1, punto 3 (MCS)"}
+      - {afferma: "dipendenze: SBOM in SPDX o CycloneDX", testo: "checking for the availability of a dependency list (software bill of materials (SBOM) in a format such as SPDX or CycloneDX);", rif: "p. 1, punto 4"}
+      - {afferma: "pratiche di sviluppo: build riproducibili", testo: "reproducibility of generated binaries;", rif: "p. 2, punto 6"}
+      - {afferma: "contratto di supporto con comunità o entità commerciale", testo: "Subscribe, if possible, to a support contract (functional or security) with a community or with a commercial entity.", rif: "p. 2, punto 8"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/fr-anssi-select-oss-v1.0-en.pdf sha256 1332118cdf78ab3a03cc51de051cf7b5835e9a5a18025b0a4d602059e4938737"
+    verificato: 2026-12-16
+    sintesi: "Dieci punti dell'ANSSI per scegliere un software libero: storia e reputazione (anche presenza nel SILL), manutenzione operativa (manutentori, versioni dell'ultimo anno), manutenzione di sicurezza (contatto, procedura, tempi di correzione), dipendenze e SBOM, analisi di sicurezza di terzi, qualità della base tecnica, pratiche di sviluppo, audit, contratto di supporto, richieste di aiuto del progetto. Non serve il punteggio pieno."
+    criteri:
+      - "storia e reputazione: data di creazione, regolarità dei contributi, numero ed esperienza dei contributori, maturità dichiarata, presenza nel SILL"
+      - "MOC: manutentori designati, commit e versioni nell'ultimo anno, correzioni"
+      - "MCS: contatto sicurezza, procedura pubblica di gestione vulnerabilità, numero di patch, tempo di correzione delle critiche"
+      - "dipendenze: SBOM (SPDX/CycloneDX), dipendenze aggiornate e senza vulnerabilità note"
+      - "analisi di terzi (visa di sicurezza ANSSI, rapporti di valutazione)"
+      - "base tecnica: documentazione, configurazione sicura di default, standard aperti"
+      - "pratiche: revisione del codice, analisi con strumenti, test e CI, build riproducibili, linguaggi sicuri"
+      - "audit regolari; contratto di supporto; richieste di aiuto del progetto"
+    misura: "Lista di controllo qualitativa, senza pesi né soglie."
+    limiti: "La versione francese su cyber.gouv.fr non si è scaricata (pagina anti-bot): letta la versione inglese ufficiale. Nessuna soglia numerica."
+
+  - id: SEL-FR-SILL
+    titolo: "Socle interministériel de logiciels libres (SILL) – voce della documentazione code.gouv.fr"
+    ente: "DINUM, mission logiciels libres"
+    paese: FR
+    data: "pagina letta il 2026-12-16"
+    url: https://code.gouv.fr/documentation/
+    altri_url:
+      - https://code.gouv.fr/sill/
+      - https://code.gouv.fr/sill/readme
+      - https://www.data.gouv.fr/fr/datasets/socle-interministeriel-de-logiciels-libres/
+      - https://github.com/codegouvfr/catalogi
+    tipo: catalogo ufficiale dello Stato francese (raccomandazioni)
+    autorevolezza: A
+    pagine_lette: "documentazione code.gouv.fr: FAQ «Qu'est-ce que le SILL», «Internet», «Comment mesurer la maturité d'un logiciel libre ?»"
+    citazioni:
+      - {afferma: "il SILL è il catalogo dei software liberi raccomandati per tutte le PA", testo: "le catalogue des logiciels libres recommandés pour toutes les administrations publiques.", rif: "FAQ Utiliser des logiciels libres"}
+      - {afferma: "requisito: il software è già in uso in una PA", testo: "Tous les logiciels libres présentés dans le SILL sont déjà en cours d'utilisation, soit par la DSI d'un organisme public soit par un agent public", rif: "FAQ Utiliser des logiciels libres"}
+      - {afferma: "versione minima raccomandata e referenti", testo: "en recommandant une version minimale et en permettant de contacter les référents et les utilisateurs du logiciel.", rif: "sezione Internet"}
+      - {afferma: "ogni agente può dichiarare l'uso o candidarsi referente", testo: "tout agent public est invité à s’y créer un compte pour déclarer ses usages de logiciels ou se proposer comme référent d’un logiciel.", rif: "FAQ Utiliser des logiciels libres"}
+      - {afferma: "per la maturità rimanda a OW2 MRL e CHAOSS", testo: "La fondation OW2 propose un outil de mesure de la maturité Open Source d’un projet, le Market readiness level", rif: "FAQ Comment mesurer la maturité d'un logiciel libre ?"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/fr-codegouv-documentation.html sha256 4ebf11fe5026a5bace49dc77e95c451f97d2dfc449ad49e53cb1730f1271bd3f"
+    verificato: 2026-12-16
+    sintesi: "Il SILL raccoglie software liberi già usati da una PA francese, con una versione minima raccomandata e un referente pubblico. Le condizioni sono: uso effettivo in un ente pubblico e un referente; la condizione sulla licenza (FSF/OSI) è riportata solo da fonti secondarie. Per misurare la maturità la DINUM rimanda a OW2 MRL e CHAOSS."
+    criteri:
+      - "uso effettivo da parte della DSI di un ente pubblico o di un agente pubblico"
+      - "referente pubblico che conosce l'uso del software"
+      - "versione minima raccomandata"
+      - "licenza libera riconosciuta (FSF/OSI) [da verificare su fonte ufficiale]"
+    misura: "Inclusione sì/no; nessun punteggio."
+    limiti: "La pagina code.gouv.fr/sill/readme è generata in JavaScript e non si legge senza browser: le regole complete di inclusione non sono verificate. Criterio di adozione, non di qualità."
+
+  - id: SEL-DE-OPENCODE-BADGE
+    titolo: "openCode – Badges im Softwareverzeichnis"
+    ente: "ZenDiS GmbH (Zentrum für Digitale Souveränität der Öffentlichen Verwaltung, società pubblica federale)"
+    paese: DE
+    data: "pagina letta il 2026-12-16 (senza data)"
+    url: https://opencode.de/de/wissen/softwareverzeichnis/badges
+    altri_url:
+      - https://opencode.de/ssdlc
+    tipo: criteri automatici di una piattaforma pubblica di codice
+    autorevolezza: "B (ente pubblico, criteri espliciti; non è un atto formale)"
+    pagine_lette: "pagina intera (5 famiglie di badge)"
+    citazioni:
+      - {afferma: "manutenzione livello 1: almeno 5 commit in 6 mesi", testo: "Mindestens 5 Commits (versionierte Codeänderungen) in den letzten 6 Monaten.", rif: "Badge für aktive Wartung, Level 1"}
+      - {afferma: "manutenzione livello 1: risposta media alle issue sotto 7 giorni", testo: "Die durchschnittliche Reaktionszeit auf Issues, welche innerhalb der letzten 3 Monate entstanden sind, beträgt weniger als 7 Tagen", rif: "Badge für aktive Wartung, Level 1"}
+      - {afferma: "manutenzione livello 2: almeno un rilascio in 6 mesi", testo: "Mindestens 1 Veröffentlichung (Release oder Git-Tag) innerhalb der letzten 6 Monate.", rif: "Badge für aktive Wartung, Level 2"}
+      - {afferma: "manutenzione livello 3: Contributor Absence Factor almeno 2", testo: "Das Projekt hat im Betrachtungszeitraum von 6 Monaten einen Contributor Absence Factor von mindestens 2.", rif: "Badge für aktive Wartung, Level 3"}
+      - {afferma: "riuso livello 3: almeno 10 organizzazioni", testo: "Mindestens 10 Organisationen nutzen das Projekt aktiv.", rif: "Badge für aktive Nachnutzung, Level 3"}
+      - {afferma: "sicurezza livello 1: SECURITY.md", testo: "Prüft, ob eine Datei SECURITY.md im Stammverzeichnis des Default-Branches existiert.", rif: "Sicherheit, Level 1"}
+      - {afferma: "sicurezza livello 2: 75% delle merge request revisionate", testo: "Prüft, ob mind. 75 % der Merge Requests in den letzten 6 Monaten durch einen Maintainer geprüft wurden.", rif: "Sicherheit, Level 2"}
+      - {afferma: "sicurezza livello 3: CVE alte delle dipendenze trattate entro un giorno", testo: "in den Abhängigkeiten des Projekts innerhalb von einem Tag nach deren Erkennen behandelt wurden.", rif: "Sicherheit, Level 3"}
+    copia: "lavoro/riferimenti/kb/pdf/selezione/de-opencode-badges.html sha256 7c1230957d9ee0167d6f4fd27ed8bfa311e2a3b2e0dfd48bfee9a05338269bfe"
+    verificato: 2026-12-16
+    sintesi: "La piattaforma pubblica tedesca openCode assegna in automatico badge a tre livelli per manutenzione, riuso, licenza, sicurezza e catena di fornitura. Sono le soglie pubbliche più precise che abbiamo trovato: 5 commit e risposta alle issue sotto 7 giorni; un rilascio in 6 mesi; Contributor Absence Factor ≥ 2; 1 o 10 organizzazioni che lo usano; SECURITY.md, 75% di revisioni, 80% di tag firmati, CVE alte trattate entro un giorno."
+    criteri:
+      - "Aktive Wartung: L1 ≥ 5 commit/6 mesi e risposta media issue < 7 giorni (ultimi 3 mesi); L2 + ≥ 1 rilascio o tag/6 mesi; L3 + Contributor Absence Factor ≥ 2 su 6 mesi"
+      - "Aktive Nachnutzung: L1 ≥ 1 pacchetto e ≥ 1 pipeline CI riuscita in 6 mesi; L2 ≥ 1 organizzazione in produzione; L3 ≥ 10 organizzazioni"
+      - "Open-Source-Lizenzierung: licenza nella lista approvata da ZenDiS"
+      - "Sicherheit: L1 risposta issue < 7 giorni, branch principale protetto, SECURITY.md; L2 ≥ 75% merge request revisionate e ≥ 80% tag firmati; L3 nessuna CVE con CVSS ≥ 7 nelle dipendenze dei rilasci, CVE trattate entro 1 giorno"
+      - "Lieferkette (SLSA): changelog, guida ai contributi, SBOM; poi VEX; poi provenance e SARIF"
+    misura: "Controlli automatici sui repository ospitati in openCode; badge a livelli."
+    limiti: "Vale per i progetti ospitati su openCode (GitLab); le soglie non sono giustificate nel testo; nessuna data o versione della pagina."

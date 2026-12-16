@@ -1,0 +1,647 @@
+# Dati raccolti a mano per la selezione (#77). Data: 16/12/2026.
+# Ogni voto ha una nota e, dove serve, la fonte con l'autorevolezza (A/B/C/D, regola D-40).
+# Scale e regole dei voti: metodo.md § 4. Le misure automatiche sono in misure.json (misura.py).
+#
+# copertura (criterio P1): 5 blocchi di una suite di produttività e collaborazione:
+#   posta = posta e agenda lato server; collab = chat e video; ufficio = editor di testi, fogli, presentazioni;
+#   file = file e condivisione; identita = identità e accessi.
+#   Valori: 1 = nel prodotto; 0.75 = componente libero di terzi distribuito e supportato insieme;
+#   0.5 = solo integrazione con un sistema esterno, oppure funzione parziale; 0.25 = solo nell'edizione a pagamento; 0 = assente.
+# Fonti della copertura: documentazione dei produttori (C) e schede già fatte in dati/riferimenti/m365/soluzioni/.
+candidati:
+
+- id: nextcloud
+  nome: "Nextcloud Hub (Files, Talk, Groupware, Office)"
+  tipo: suite
+  copertura: {posta: 0.5, collab: 1, ufficio: 0.75, file: 1, identita: 0.5}
+  copertura_nota: "Mail è un client: serve un server IMAP/SMTP esterno. Nextcloud Office = Collabora Online (o Euro-Office) distribuito con il prodotto. Identità tramite LDAP/SAML/OIDC esterni. Fonte C, dati/riferimenti/m365/soluzioni/NEXTCLOUD.yaml."
+  licenza: {spdx: AGPL-3.0-or-later, osi: true, voto: 4, nota: "Nucleo AGPL; alcune app delle offerte a pagamento non pubbliche (es. Guard, manuale openDesk, C)."}
+  codice_pubblico: {esito: si, nota: "Repository pubblico con i tag di ogni versione."}
+  ente: {nome: Nextcloud GmbH, tipo: azienda, paese: DE, dal: 2016, supporto_url: "https://nextcloud.com/enterprise/", voto: 4, nota: "Azienda indipendente; rete di partner e rivenditori (determina MAECI, A)."}
+  ue: {voto: 4, nota: "Azienda con sede e sviluppo in UE."}
+  supporto: {voto: 5, nota: "Almeno 8 servizi qualificati ACN (top5 § 5.1, A); rivenditori italiani nella determina MAECI (A)."}
+  accessibilita: {voto: 1.5, nota: "Obiettivo WCAG 2.1 AA dichiarato, nessuna dichiarazione di conformità (C).", url: "https://docs.nextcloud.com/server/stable/user_manual/en/universal_access.html"}
+  documentazione: {voto: 2.5, url: "https://docs.nextcloud.com/"}
+  avvisi_url: "https://github.com/nextcloud/security-advisories/security/advisories"
+
+- id: opendesk
+  nome: "openDesk (ZenDiS)"
+  tipo: integrata
+  componenti: [nextcloud, openxchange, collabora, element-matrix, jitsi, xwiki, openproject, univention, cryptpad, lasuite]
+  componenti_essenziali: [nextcloud, openxchange, collabora, element-matrix, jitsi, univention]
+  copertura: {posta: 1, collab: 1, ufficio: 1, file: 1, identita: 1}
+  copertura_nota: "OX App Suite + Dovecot, Element/Matrix, Jitsi, Collabora, Nextcloud, Nubus/Keycloak nella stessa distribuzione (manuale openDesk, C; Eraneos 2026, B)."
+  licenza: {spdx: "Apache-2.0 (distribuzione); componenti AGPL/GPL/MPL/LGPL", osi: true, voto: 4, nota: "Community Edition tutta libera; l'Enterprise Edition aggiunge parti chiuse (Collabora brand package, OX Pro <10%, Dovecot Pro ~15%, immagini Element Pro) (manuale openDesk, C)."}
+  codice_pubblico: {esito: si, nota: "Distribuzione su gitlab.opencode.de con i tag delle versioni (v1.21.1 del 09/12/2026)."}
+  ente: {nome: ZenDiS GmbH, tipo: ente pubblico (società del Bund), paese: DE, dal: 2022, supporto_url: "https://www.opendesk.eu/en/faq", voto: 5, nota: "Bund socio unico (Bundestag Drs. 21/5502, A); componenti di più aziende europee."}
+  ue: {voto: 5, nota: "Società pubblica tedesca."}
+  supporto: {voto: 3, nota: "Partner e Enterprise Edition in Germania (C); nessuna scheda ACN né fornitore italiano (A, catalogo ACN)."}
+  accessibilita: {voto: 1.5, nota: "Barrierefreiheit è un obiettivo dichiarato al Bundestag (Drs. 21/5502 p. 5, A); OX ha un rapporto di conformità WCAG 2.2 (C)."}
+  documentazione: {voto: 2.5, url: "https://docs.opendesk.eu/"}
+  sicurezza_url: "https://www.opendesk.eu/.well-known/security.txt"
+  sicurezza_nota: "security.txt valido fino al 15/10/2027 con politica di divulgazione coordinata https://zendis.dev/cvd; SECURITY.md nel repository."
+
+- id: lasuite
+  nome: "La Suite numérique (DINUM)"
+  tipo: suite
+  copertura: {posta: 1, collab: 1, ufficio: 0.5, file: 1, identita: 0.5}
+  copertura_nota: "Messages (posta, giovane), Visio (LiveKit) e Tchap (Matrix), Drive, Docs (solo testi collaborativi) + Grist; niente fogli e presentazioni completi; identità ProConnect/OIDC esterna (C, LASUITE.yaml)."
+  licenza: {spdx: MIT, osi: true, voto: 5, nota: "Tutti i repository MIT; nessuna edizione chiusa."}
+  codice_pubblico: {esito: si, nota: "Repository pubblici su GitHub (suitenumerique, suiteterritoriale)."}
+  ente: {nome: "DINUM (Stato francese), con ZenDiS e Paesi Bassi per Docs", tipo: ente pubblico, paese: FR, dal: 2021, supporto_url: null, voto: 4, nota: "Amministrazione dello Stato; nessuna offerta di supporto commerciale per terzi; prodotti giovani."}
+  ue: {voto: 5, nota: "Governance pubblica francese con cooperazione franco-tedesca."}
+  supporto: {voto: 1, nota: "Servizio riservato agli agenti dello Stato francese; in Italia va installato da un integratore o in-house; nessuna scheda ACN."}
+  accessibilita: {voto: 1, nota: "Sito dichiarato non conforme al RGAA 4.1 (2023); audit di Visio previsto (C, LASUITE.yaml)."}
+  documentazione: {voto: 1.5, url: "https://github.com/suitenumerique", nota: "Documentazione per sviluppatori; manuali di esercizio parziali."}
+
+- id: sh-stack
+  nome: "Stack modulare tipo Schleswig-Holstein (LibreOffice + Thunderbird + Open-Xchange + Nextcloud + IAM)"
+  tipo: integrata
+  componenti: [libreoffice, thunderbird, openxchange, nextcloud, keycloak]
+  componenti_essenziali: [libreoffice, openxchange, nextcloud]
+  copertura: {posta: 1, collab: 0.5, ufficio: 1, file: 1, identita: 1}
+  copertura_nota: "Posta OX + Thunderbird, ufficio LibreOffice, file Nextcloud, nuova gestione delle identità al posto di AD; chat/video [da verificare] (pagina del Land, A)."
+  licenza: {spdx: "MPL-2.0, GPL/AGPL", osi: true, voto: 4, nota: "LibreOffice e Nextcloud liberi; OX Pro con meno del 10% chiuso."}
+  codice_pubblico: {esito: si, nota: "Ogni componente è pubblico; l'integrazione di Dataport non è pubblicata."}
+  ente: {nome: "Land Schleswig-Holstein e Dataport AöR; componenti di TDF, Nextcloud, OX", tipo: ente pubblico, paese: DE, dal: 2021, supporto_url: "https://www.dataport.de/", voto: 4, nota: "Integratore pubblico (Dataport); nessun pacchetto riusabile pubblicato."}
+  ue: {voto: 5, nota: "Governance pubblica, componenti europei."}
+  supporto: {voto: 4, nota: "Nextcloud e Collabora con schede ACN; OX senza fornitori italiani (A)."}
+  accessibilita: {voto: 1.5, nota: "Componente per componente: LibreOffice funzioni di accessibilità, OX rapporto WCAG 2.2 (C)."}
+  documentazione: {voto: 1.5, url: "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Projekt/projekte.html", nota: "Nessun documento di architettura complessivo (top5 § 5.2)."}
+
+- id: carbonio
+  nome: "Zextras Carbonio"
+  tipo: suite
+  copertura: {posta: 1, collab: 1, ufficio: 0.5, file: 1, identita: 0.75}
+  copertura_nota: "Posta (nucleo Zimbra), chat, video, file, editor (Collabora); modifica collaborativa in tempo reale e 2FA/SAML solo nelle edizioni a pagamento (CARBONIO.yaml, C)."
+  licenza: {spdx: "GPL-2.0-only, AGPL-3.0-only", osi: true, voto: 2, nota: "Open core: caselle condivise, 2FA/SAML, backup, multi-nodo, collaborazione in tempo reale solo a pagamento (zextras.com/editions, C)."}
+  codice_pubblico: {esito: si, nota: "Edizioni «-ce» pubbliche su GitHub; parti delle edizioni a pagamento non pubbliche."}
+  ente: {nome: Zextras S.r.l., tipo: azienda, paese: IT, dal: 2011, supporto_url: "https://www.zextras.com/", voto: 3, nota: "Produttore unico."}
+  ue: {voto: 4, nota: "Azienda italiana."}
+  supporto: {voto: 4, nota: "Schede ACN SA-2270, SA-258, SA-5263 (Studio Storti, livello 1; A)."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata (CARBONIO.yaml)."}
+  documentazione: {voto: 2, url: "https://docs.zextras.com/"}
+  sicurezza_nota: "Nessuna politica di sicurezza nei repository GitHub di Zextras (né repository .github dell'organizzazione), nessun security.txt su zextras.com (404), nessuna pagina di divulgazione trovata (ricerca web del 16/12/2026: solo discussioni del forum comunitario con segnalazioni senza risposta). [da verificare con il produttore]"
+
+- id: onlyoffice
+  nome: "ONLYOFFICE Workspace / DocSpace e Docs"
+  tipo: suite
+  copertura: {posta: 0.75, collab: 0.5, ufficio: 1, file: 1, identita: 0.5}
+  copertura_nota: "Workspace (CommunityServer) con mail server, agenda, chat XMPP; DocSpace con stanze e file; editor propri; video solo via integrazioni (C)."
+  licenza: {spdx: AGPL-3.0 (+ termini sez. 7), osi: true, voto: 3, nota: "Termini aggiuntivi sez. 7 riscritti il 06/05/2026 (attribuzione, nessun marchio); Community Edition consigliata fino a 20 utenti (top5 § 5.6, C)."}
+  codice_pubblico: {esito: si, nota: "Repository pubblici."}
+  ente: {nome: Ascensio System SIA, tipo: azienda, paese: LV, dal: 2009, supporto_url: "https://www.onlyoffice.com/", voto: 3, nota: "Origine e sede storica dello sviluppo [da verificare]."}
+  ue: {voto: 3, nota: "Sede in Lettonia; controllo e sviluppo [da verificare]."}
+  supporto: {voto: 4, nota: "Sistema Cloud Toscana SA-2448 e Continuity SA-7849 (A)."}
+  accessibilita: {voto: 1, nota: "«working toward a WCAG 2.1 Level AA accessibility audit» (C, aprile 2026)."}
+  documentazione: {voto: 2.5, url: "https://helpcenter.onlyoffice.com/"}
+  sicurezza_url: "https://www.onlyoffice.com/.well-known/security.txt"
+  sicurezza_nota: "security.txt con contatto security@onlyoffice.com, valido fino al 15/04/2027; nessuna politica sui repository GitHub."
+
+- id: openxchange
+  nome: "Open-Xchange App Suite (+ Dovecot, OX Documents)"
+  tipo: suite
+  copertura: {posta: 1, collab: 0.5, ufficio: 1, file: 1, identita: 0.5}
+  copertura_nota: "Posta, agenda, OX Drive, OX Documents (testi, fogli, presentazioni, codice pubblico in openxchange/oss/appsuite/documents); video via BBB/Jitsi/Zoom (C)."
+  licenza: {spdx: "GPL-2.0-only (backend), AGPL-3.0-or-later (frontend)", osi: true, voto: 3, nota: "Edizione Pro <10% proprietaria; Dovecot Pro ~15% chiuso (manuale openDesk, C)."}
+  codice_pubblico: {esito: si, nota: "Specchio pubblico su gitlab.com/openxchange/oss con commit del giorno (misura del 16/12/2026); il vecchio specchio GitHub era fermo al 2022."}
+  ente: {nome: Open-Xchange GmbH, tipo: azienda, paese: DE, dal: 2005, supporto_url: "https://www.open-xchange.com/", voto: 4, nota: "Azienda affermata; usata da grandi provider."}
+  ue: {voto: 4, nota: "Sede in Germania."}
+  supporto: {voto: 3, nota: "Fornitori in Germania (Dataport, IONOS, mailbox.org); nessuna scheda ACN (A)."}
+  accessibilita: {voto: 2, nota: "Rapporto di conformità WCAG 2.2 della 8.54 (25/09/2026): AA 18 supportati, 3 parziali, 1 no (C)."}
+  documentazione: {voto: 2, url: "https://documentation.open-xchange.com/"}
+  sicurezza_url: "https://www.open-xchange.com/.well-known/security.txt"
+  sicurezza_nota: "security.txt con contatto e programma YesWeHack, ma scaduto (Expires 27/02/2026): requisito soddisfatto in parte."
+  avvisi_url: "https://documentation.open-xchange.com/appsuite/security/advisories/"
+  rilasci_manuali: {rilasci_12m: 4, ultimo: "2026-12-01", ultimo_tag: "8.55.0", fonte: "https://documentation.open-xchange.com/appsuite/releases/", nota: "Lo specchio pubblico gitlab.com/openxchange/oss non ha tag: le versioni sono rami stable-8.xx (54 rami, ultimo stable-8.56). Le note di rilascio (C) danno 8.52.0 agosto, 8.53.0 settembre, 8.54.0 ottobre, 8.55.0 dicembre 2026 (giorno non indicato: si usa il 1°)."}
+
+- id: zimbra
+  nome: "Zimbra Collaboration (edizione open source)"
+  tipo: suite
+  copertura: {posta: 1, collab: 0.25, ufficio: 0.25, file: 0.25, identita: 0.75}
+  copertura_nota: "Posta, agenda, directory LDAP integrata; chat, Drive e Docs solo nella Network Edition (manuale Zimbra 10, C)."
+  licenza: {spdx: "GPL-2.0 / ZPL (repository senza licenza dichiarata)", osi: true, voto: 2, nota: "Dal 2023 Synacor non pubblica più i pacchetti dell'edizione open source; build della comunità (maldua) (C)."}
+  codice_pubblico: {esito: parziale, nota: "Codice su GitHub, ma i pacchetti ufficiali della versione corrente solo per la Network Edition [da verificare]."}
+  ente: {nome: Synacor Inc. (Centre Lane Partners), tipo: azienda, paese: US, dal: 2005, supporto_url: "https://www.zimbra.com/", voto: 2, nota: "Proprietà di un fondo; impegno sull'edizione libera ridotto."}
+  ue: {voto: 1, nota: "Azienda statunitense con partner europei."}
+  supporto: {voto: 5, nota: "Molti servizi ACN, anche di livello 2 (Fastweb SA-2322, SA-6962; A)."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 2, url: "https://zimbra.github.io/documentation/"}
+  sicurezza_url: "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
+  sicurezza_nota: "Pagina degli avvisi di sicurezza con CVE; nessun security.txt."
+  avvisi_url: "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
+
+- id: twake
+  nome: "Twake Workplace (Linagora)"
+  tipo: suite
+  copertura: {posta: 1, collab: 1, ufficio: 0.75, file: 1, identita: 1}
+  copertura_nota: "TMail (Apache James/JMAP), Twake Chat (Matrix), Visio (LiveKit), Twake Drive (Cozy), LemonLDAP::NG (Linagora); ufficio ONLYOFFICE (C, posti-9-10 § 4.1)."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 4, nota: "Repository AGPL; editor ONLYOFFICE con i termini sez. 7; completezza [da verificare]."}
+  codice_pubblico: {esito: si, nota: "Repository pubblici su GitHub."}
+  ente: {nome: Linagora SA, tipo: azienda, paese: FR, dal: 2000, supporto_url: "https://twake.app/", voto: 3, nota: "Azienda affermata; contenzioso con i fondatori di BlueMind (D)."}
+  ue: {voto: 4, nota: "Azienda francese."}
+  supporto: {voto: 2, nota: "Solo il produttore (con Docaposte secondo la stampa, D); nessuna scheda ACN."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione RGAA trovata (C)."}
+  documentazione: {voto: 1.5, url: "https://twake.app/"}
+
+- id: bluemind
+  nome: "BlueMind"
+  tipo: suite
+  copertura: {posta: 1, collab: 0, ufficio: 0, file: 0, identita: 0.75}
+  copertura_nota: "Posta e agenda con compatibilità Outlook/MAPI; directory; niente ufficio, file e chat propri (posti-9-10 § 4.2)."
+  licenza: {spdx: "AGPL-3.0 (dichiarata, D)", osi: true, voto: 1, nota: "Outlook/MAPI e versioni supportate solo in abbonamento (C)."}
+  codice_pubblico: {esito: "no", nota: "Il forge del produttore (forge.bluemind.net/stash) chiede l'autenticazione (HTTP 401 sull'API, 16/12/2026); nessun repository pubblico della versione 5 trovato [da verificare con il produttore]."}
+  ente: {nome: Blue Mind SAS, tipo: azienda, paese: FR, dal: 2012, supporto_url: "https://www.bluemind.net/", voto: 2, nota: "Azienda piccola."}
+  ue: {voto: 4, nota: "Azienda francese."}
+  supporto: {voto: 2, nota: "Solo il produttore; nessuna scheda ACN."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 1.5, url: "https://doc.bluemind.net/"}
+  sicurezza_url: null
+  sicurezza_nota: "Nessuna politica di divulgazione né security.txt trovati; solo note sparse (es. https://www.bluemind.net/ressource/securite-message-dinformation-concernant-les-failles-java-jse/)."
+
+- id: grommunio
+  nome: "grommunio"
+  tipo: suite
+  copertura: {posta: 1, collab: 0.75, ufficio: 0.75, file: 0.75, identita: 0.5}
+  copertura_nota: "gromox (MAPI/HTTP, EWS, IMAP); Chat (Mattermost), Meet (Jitsi), Files (Nextcloud), Office (ONLYOFFICE) distribuiti insieme (C)."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 4, nota: "Repository AGPL; abbonamento per il supporto."}
+  codice_pubblico: {esito: si, nota: "Repository pubblici su GitHub."}
+  ente: {nome: grommunio GmbH, tipo: azienda, paese: AT, dal: 2020, supporto_url: "https://grommunio.com/", voto: 2, nota: "Azienda piccola e recente."}
+  ue: {voto: 4, nota: "Azienda austriaca."}
+  supporto: {voto: 3, nota: "Partner in area DACH (C); nessuna scheda ACN."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 2, url: "https://docs.grommunio.com/"}
+  sicurezza_url: "https://grommunio.com/.well-known/security.txt"
+  sicurezza_nota: "security.txt valido fino al 29/05/2027 con pagina https://grommunio.com/security/."
+  avvisi_url: "https://grommunio.com/security/"
+
+- id: kolab
+  nome: "Kolab (Apheleia IT)"
+  tipo: suite
+  copertura: {posta: 1, collab: 0.5, ufficio: 0.5, file: 0.75, identita: 0.75}
+  copertura_nota: "Cyrus IMAP + Roundcube, agenda, file (Chwala), directory LDAP, Kolab Meet; ufficio tramite WOPI/Collabora [da verificare] (C)."
+  licenza: {spdx: "AGPL-3.0 / GPL", osi: true, voto: 4, nota: "Componenti con licenze libere [da verificare per singolo componente]."}
+  codice_pubblico: {esito: si, nota: "git.kolab.org (Phabricator) pubblico."}
+  ente: {nome: Apheleia IT AG, tipo: azienda, paese: CH, dal: 2021, supporto_url: "https://apheleia-it.ch/", voto: 2, nota: "Erede di Kolab Systems; azienda piccola."}
+  ue: {voto: 3, nota: "Svizzera (fuori UE, con decisione di adeguatezza)."}
+  supporto: {voto: 2, nota: "Produttore e Kolab Now; nessuna scheda ACN."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 1.5, url: "https://docs.kolab.org/"}
+  sicurezza_url: null
+  sicurezza_nota: "Nessun security.txt (kolab.org, apheleia-it.ch: 404 il 16/12/2026) e nessuna pagina di divulgazione trovata."
+
+- id: sogo
+  nome: "SOGo (Alinto)"
+  tipo: componente
+  copertura: {posta: 0.5, collab: 0, ufficio: 0, file: 0, identita: 0.5}
+  copertura_nota: "Webmail, agenda e contatti; serve un server IMAP/SMTP esterno (posti-9-10 § 4.4)."
+  licenza: {spdx: "GPL-2.0 / LGPL-2.1", osi: true, voto: 5, nota: "Tutto libero."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Alinto SA, tipo: azienda, paese: FR, dal: 2000, supporto_url: "https://www.sogo.nu/support.html", voto: 2, nota: "Azienda piccola."}
+  ue: {voto: 4, nota: "Francia."}
+  supporto: {voto: 2, nota: "Produttore; incluso in mailcow."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 1.5, url: "https://www.sogo.nu/support.html#/documentation"}
+
+- id: cryptpad
+  nome: "CryptPad"
+  tipo: componente
+  copertura: {posta: 0, collab: 0.25, ufficio: 1, file: 0.75, identita: 0}
+  copertura_nota: "Editor cifrati E2E (testi, fogli e presentazioni con codice client ONLYOFFICE), drive; niente posta, video, identità (top5 § 5.8)."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 5, nota: "Tutto libero."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: XWiki SAS (con fondi NLnet/NGI), tipo: azienda, paese: FR, dal: 2016, supporto_url: "https://cryptpad.org/", voto: 3, nota: "Squadra dentro XWiki SAS."}
+  ue: {voto: 4, nota: "Francia."}
+  supporto: {voto: 3, nota: "Istanze di più gestori europei (C)."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 2, url: "https://docs.cryptpad.org/"}
+
+- id: egroupware
+  nome: "EGroupware"
+  tipo: suite
+  copertura: {posta: 0.75, collab: 0.5, ufficio: 0.75, file: 1, identita: 0.5}
+  copertura_nota: "Client di posta con server Dovecot/Postfix nel pacchetto container, agenda, file, Collabora integrato, chat/video tramite Rocket.Chat/Jitsi/BBB (C)."
+  licenza: {spdx: GPL-2.0-or-later, osi: true, voto: 3, nota: "«Enterprise Line» a pagamento con funzioni aggiuntive (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: EGroupware GmbH, tipo: azienda, paese: DE, dal: 2001, supporto_url: "https://www.egroupware.org/en", voto: 2, nota: "Azienda piccola."}
+  ue: {voto: 4, nota: "Germania."}
+  supporto: {voto: 2, nota: "Produttore; nessuna scheda ACN."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 1.5, url: "https://help.egroupware.org/"}
+  sicurezza_url: "https://www.egroupware.org/.well-known/security.txt"
+
+- id: tine
+  nome: "tine Groupware (Metaways)"
+  tipo: suite
+  copertura: {posta: 0.75, collab: 0.5, ufficio: 0.5, file: 1, identita: 0.5}
+  copertura_nota: "Posta, agenda, file, integrazioni OnlyOffice e Matrix (C)."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 3, nota: "AGPL con «Business Edition» (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Metaways Infosystems GmbH, tipo: azienda, paese: DE, dal: 1996, supporto_url: "https://www.tine-groupware.de/", voto: 2, nota: "Azienda piccola."}
+  ue: {voto: 4, nota: "Germania."}
+  supporto: {voto: 2, nota: "Produttore."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 1.5, url: "https://tine-docu.s3web.rz1.metaways.net/"}
+
+- id: group-office
+  nome: "Group-Office (Intermesh)"
+  tipo: suite
+  copertura: {posta: 0.5, collab: 0.25, ufficio: 0.5, file: 1, identita: 0.5}
+  copertura_nota: "Client di posta, agenda, CRM, file; ufficio tramite integrazioni (C)."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 3, nota: "Moduli «Professional» proprietari (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Intermesh BV, tipo: azienda, paese: NL, dal: 2003, supporto_url: "https://www.group-office.com/", voto: 1, nota: "Azienda molto piccola."}
+  ue: {voto: 4, nota: "Paesi Bassi."}
+  supporto: {voto: 2, nota: "Produttore."}
+  accessibilita: {voto: 0, nota: "Nessuna dichiarazione trovata."}
+  documentazione: {voto: 1.5, url: "https://groupoffice.readthedocs.io/"}
+
+- id: kopano
+  nome: "Kopano"
+  tipo: suite
+  copertura: {posta: 1, collab: 0.5, ufficio: 0, file: 0.5, identita: 0.5}
+  copertura_nota: "Server groupware compatibile Outlook; sviluppo libero confluito in grommunio (C)."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 3, nota: ""}
+  codice_pubblico: {esito: parziale, nota: "Repository GitHub archiviato dal 2022."}
+  ente: {nome: Kopano BV, tipo: azienda, paese: NL, dal: 2016, supporto_url: null, voto: 0, nota: "Attività libera cessata."}
+  ue: {voto: 4, nota: "Paesi Bassi."}
+  supporto: {voto: 0, nota: ""}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 0.5, url: null}
+
+- id: horde
+  nome: "Horde Groupware"
+  tipo: suite
+  copertura: {posta: 0.5, collab: 0, ufficio: 0, file: 0.5, identita: 0.5}
+  copertura_nota: "Webmail (IMP), agenda, file; serve un server di posta."
+  licenza: {spdx: "GPL-2.0 / LGPL-2.1", osi: true, voto: 4, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub (repository principale horde/horde archiviato nel 2020; sviluppo nei repository per modulo)."}
+  ente: {nome: Horde Project (comunità), tipo: comunità, paese: INT, dal: 1998, supporto_url: null, voto: 1, nota: ""}
+  ue: {voto: 2, nota: "Comunità internazionale."}
+  supporto: {voto: 1, nota: ""}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 1, url: "https://www.horde.org/"}
+
+- id: univention
+  nome: "Univention Corporate Server / Nubus"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0, file: 0, identita: 1}
+  copertura_nota: "Gestione di identità e accessi (Nubus in openDesk) e App Center per installare altre applicazioni (C)."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 4, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub (specchio del repository interno)."}
+  ente: {nome: Univention GmbH, tipo: azienda, paese: DE, dal: 2002, supporto_url: "https://www.univention.com/", voto: 3, nota: ""}
+  ue: {voto: 4, nota: "Germania."}
+  supporto: {voto: 3, nota: "Partner in Germania (C)."}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 2.5, url: "https://docs.software-univention.de/"}
+  sicurezza_url: "https://www.univention.com/.well-known/security.txt"
+  avvisi_url: "https://errata.software-univention.de/"
+
+- id: owncloud-ocis
+  nome: "ownCloud Infinite Scale"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0.5, file: 1, identita: 0.5}
+  copertura_nota: "File e condivisione; ufficio tramite WOPI (Collabora/ONLYOFFICE); IdP integrato (C)."
+  licenza: {spdx: Apache-2.0, osi: true, voto: 4, nota: "Edizione Enterprise con funzioni aggiuntive (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: ownCloud GmbH (gruppo Kiteworks, USA), tipo: azienda, paese: DE, dal: 2011, supporto_url: "https://owncloud.com/", voto: 2, nota: "Dal 2023 di proprietà di Kiteworks (C); strategia incerta."}
+  ue: {voto: 3, nota: "Società tedesca controllata da un gruppo USA."}
+  supporto: {voto: 3, nota: "Partner europei (C)."}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 2, url: "https://doc.owncloud.com/"}
+
+- id: seafile
+  nome: "Seafile"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0.5, file: 1, identita: 0}
+  copertura_nota: "File e sincronizzazione; editor tramite integrazioni."
+  licenza: {spdx: "AGPL-3.0 (server), Apache-2.0 (seahub)", osi: true, voto: 3, nota: "Edizione Pro proprietaria con funzioni aggiuntive (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Seafile Ltd., tipo: azienda, paese: CN, dal: 2012, supporto_url: "https://www.seafile.com/", voto: 2, nota: "Sviluppo in Cina; partner europeo datamate (C)."}
+  ue: {voto: 1, nota: "Sviluppo fuori UE."}
+  supporto: {voto: 3, nota: "Partner europei (C)."}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 2, url: "https://manual.seafile.com/"}
+  sicurezza_nota: "Nessuna politica di sicurezza nei repository haiwen, nessun security.txt trovato; le CVE sono pubblicate da terzi (usd AG, SySS) (ricerca del 16/12/2026). [da verificare con il produttore]"
+
+- id: collabora
+  nome: "Collabora Online"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 1, file: 0, identita: 0}
+  copertura_nota: "Motore d'ufficio nel browser (codice LibreOffice)."
+  licenza: {spdx: MPL-2.0, osi: true, voto: 4, nota: "Brand package delle versioni a pagamento non pubblico (manuale openDesk, C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Collabora Productivity Ltd, tipo: azienda, paese: UK, dal: 2015, supporto_url: "https://www.collaboraonline.com/", voto: 4, nota: "Primo contributore di LibreOffice."}
+  ue: {voto: 3, nota: "Regno Unito (fuori UE, decisione di adeguatezza)."}
+  supporto: {voto: 4, nota: "Continuity SA-7866 (A); partner italiani (C)."}
+  accessibilita: {voto: 2, nota: "Writer e Calc conformi BITV 2.0/EN 301 549 in un test BIK commissionato dal produttore (C)."}
+  documentazione: {voto: 2, url: "https://sdk.collaboraonline.com/"}
+  sicurezza_url: "https://www.collaboraoffice.com/security/"
+
+- id: libreoffice
+  nome: "LibreOffice"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 1, file: 0, identita: 0}
+  copertura_nota: "Suite d'ufficio da scrivania."
+  licenza: {spdx: "MPL-2.0 / LGPL-3.0-or-later", osi: true, voto: 5, nota: "Tutto libero."}
+  codice_pubblico: {esito: si, nota: "git.libreoffice.org, specchio GitHub."}
+  ente: {nome: The Document Foundation, tipo: fondazione, paese: DE, dal: 2010, supporto_url: "https://www.libreoffice.org/get-help/professional-support/", voto: 5, nota: "Fondazione di diritto tedesco; più aziende contribuiscono (Collabora, allotropia, CIB)."}
+  ue: {voto: 5, nota: "Fondazione tedesca."}
+  supporto: {voto: 4, nota: "Rete di sviluppatori certificati e aziende di supporto (C); nel catalogo Developers Italia (A)."}
+  accessibilita: {voto: 2, nota: "Supporto alle tecnologie assistive e controllo di accessibilità dei documenti (C)."}
+  documentazione: {voto: 2.5, url: "https://help.libreoffice.org/"}
+  sicurezza_url: "https://www.libreoffice.org/about-us/security/"
+  avvisi_url: "https://www.libreoffice.org/about-us/security/advisories/"
+
+- id: euro-office
+  nome: "Euro-Office"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 1, file: 0, identita: 0}
+  copertura_nota: "Motore d'ufficio nel browser derivato da ONLYOFFICE (marzo 2026)."
+  licenza: {spdx: "AGPL-3.0-only con termini aggiuntivi", osi: true, voto: 3, nota: "Licenza contestata da Ascensio (top5 § 5.1, D)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: "Consorzio di aziende europee (IONOS, Nextcloud, XWiki, OpenProject...)", tipo: consorzio, paese: UE, dal: 2026, supporto_url: null, voto: 2, nota: "Nessun ente giuridico trovato [da verificare]."}
+  ue: {voto: 4, nota: "Aziende europee."}
+  supporto: {voto: 2, nota: "Tramite Nextcloud e IONOS (C)."}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 1, url: "https://github.com/Euro-Office/documentation"}
+
+- id: apache-openoffice
+  nome: "Apache OpenOffice"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 1, file: 0, identita: 0}
+  copertura_nota: "Suite d'ufficio da scrivania."
+  licenza: {spdx: Apache-2.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Apache Software Foundation, tipo: fondazione, paese: US, dal: 2011, supporto_url: null, voto: 2, nota: "Fondazione solida, progetto con pochissimi sviluppatori."}
+  ue: {voto: 1, nota: "Fondazione USA."}
+  supporto: {voto: 1, nota: ""}
+  accessibilita: {voto: 1, nota: ""}
+  documentazione: {voto: 1.5, url: "https://www.openoffice.org/"}
+  sicurezza_url: "https://www.openoffice.org/security/"
+
+- id: rocketchat
+  nome: "Rocket.Chat"
+  tipo: componente
+  copertura: {posta: 0, collab: 1, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Chat, video tramite integrazioni o modulo proprio."
+  licenza: {spdx: "MIT + licenza Enterprise per la cartella ee/", osi: true, voto: 2, nota: "Open core: funzioni Enterprise con licenza proprietaria nello stesso repository (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Rocket.Chat Technologies Corp., tipo: azienda, paese: US, dal: 2015, supporto_url: "https://www.rocket.chat/", voto: 3, nota: ""}
+  ue: {voto: 1, nota: "USA (sviluppo anche in Brasile)."}
+  supporto: {voto: 3, nota: "Partner europei (C)."}
+  accessibilita: {voto: 1.5, nota: "Rapporti VPAT del produttore (C) [da verificare]."}
+  documentazione: {voto: 2.5, url: "https://docs.rocket.chat/"}
+
+- id: mattermost
+  nome: "Mattermost"
+  tipo: componente
+  copertura: {posta: 0, collab: 1, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Chat e chiamate."
+  licenza: {spdx: "AGPL-3.0 / MIT + Source Available per enterprise", osi: true, voto: 2, nota: "Open core: funzioni enterprise con licenza non libera (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Mattermost Inc., tipo: azienda, paese: US, dal: 2016, supporto_url: "https://mattermost.com/", voto: 3, nota: ""}
+  ue: {voto: 1, nota: "USA."}
+  supporto: {voto: 3, nota: "Nel listino PSN (C), nessuna scheda ACN."}
+  accessibilita: {voto: 1.5, nota: "VPAT del produttore (C) [da verificare]."}
+  documentazione: {voto: 2.5, url: "https://docs.mattermost.com/"}
+
+- id: element-matrix
+  nome: "Element / Matrix (Synapse, Element Web, Element Call)"
+  tipo: componente
+  copertura: {posta: 0, collab: 1, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Chat federata cifrata e videochiamate."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 4, nota: "Element Server Suite Pro con parti chiuse (manuale openDesk, C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: "Element (New Vector Ltd) e Matrix.org Foundation", tipo: azienda + fondazione, paese: UK, dal: 2017, supporto_url: "https://element.io/", voto: 4, nota: ""}
+  ue: {voto: 3, nota: "Regno Unito."}
+  supporto: {voto: 4, nota: "Continuity SA-7871 (A); molti gestori europei (C)."}
+  accessibilita: {voto: 2, nota: "Dichiarazione EN 301 549 / WCAG 2.1 AA con problemi noti (C)."}
+  documentazione: {voto: 2.5, url: "https://element-hq.github.io/synapse/latest/"}
+
+- id: jitsi
+  nome: "Jitsi Meet"
+  tipo: componente
+  copertura: {posta: 0, collab: 0.5, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Solo videoconferenza."
+  licenza: {spdx: Apache-2.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: 8x8 Inc., tipo: azienda, paese: US, dal: 2018, supporto_url: "https://jitsi.org/", voto: 3, nota: ""}
+  ue: {voto: 1, nota: "USA."}
+  supporto: {voto: 3, nota: "Molti gestori europei (C)."}
+  accessibilita: {voto: 0.5, nota: ""}
+  documentazione: {voto: 2, url: "https://jitsi.github.io/handbook/"}
+
+- id: bigbluebutton
+  nome: "BigBlueButton"
+  tipo: componente
+  copertura: {posta: 0, collab: 0.5, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Videoconferenza e aule virtuali."
+  licenza: {spdx: LGPL-3.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: "BigBlueButton Inc. / Blindside Networks", tipo: azienda, paese: CA, dal: 2009, supporto_url: "https://bigbluebutton.org/commercial-support/", voto: 3, nota: ""}
+  ue: {voto: 1, nota: "Canada."}
+  supporto: {voto: 4, nota: "Continuity SA-7836 (A); molti gestori europei (C)."}
+  accessibilita: {voto: 2, nota: "Dichiarazione WCAG 2.1 AA del progetto [da verificare] (C)."}
+  documentazione: {voto: 2.5, url: "https://docs.bigbluebutton.org/"}
+
+- id: wire
+  nome: "Wire"
+  tipo: componente
+  copertura: {posta: 0, collab: 1, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Messaggistica e chiamate cifrate."
+  licenza: {spdx: "AGPL-3.0 / GPL-3.0", osi: true, voto: 4, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Wire Swiss GmbH, tipo: azienda, paese: CH, dal: 2014, supporto_url: "https://wire.com/", voto: 3, nota: ""}
+  ue: {voto: 3, nota: "Svizzera; società operativa in Germania [da verificare]."}
+  supporto: {voto: 2, nota: "Produttore."}
+  accessibilita: {voto: 0.5, nota: ""}
+  documentazione: {voto: 2, url: "https://docs.wire.com/"}
+
+- id: zulip
+  nome: "Zulip"
+  tipo: componente
+  copertura: {posta: 0, collab: 0.75, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Chat a thread; video tramite integrazioni."
+  licenza: {spdx: Apache-2.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Kandra Labs Inc., tipo: azienda, paese: US, dal: 2015, supporto_url: "https://zulip.com/plans/", voto: 3, nota: ""}
+  ue: {voto: 1, nota: "USA."}
+  supporto: {voto: 2, nota: "Produttore."}
+  accessibilita: {voto: 0.5, nota: ""}
+  documentazione: {voto: 2.5, url: "https://zulip.readthedocs.io/"}
+
+- id: openproject
+  nome: "OpenProject"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Gestione dei progetti (area 7, fuori dai 5 blocchi)."
+  licenza: {spdx: GPL-3.0, osi: true, voto: 4, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: OpenProject GmbH, tipo: azienda, paese: DE, dal: 2012, supporto_url: "https://www.openproject.org/", voto: 3, nota: ""}
+  ue: {voto: 4, nota: "Germania."}
+  supporto: {voto: 3, nota: ""}
+  accessibilita: {voto: 1.5, nota: "Lavori dichiarati su BITV (C) [da verificare]."}
+  documentazione: {voto: 2.5, url: "https://www.openproject.org/docs/"}
+
+- id: xwiki
+  nome: "XWiki"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0, file: 0.5, identita: 0}
+  copertura_nota: "Wiki e base di conoscenza (al posto di SharePoint come intranet)."
+  licenza: {spdx: LGPL-2.1, osi: true, voto: 4, nota: "Estensioni «Pro» a pagamento (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: XWiki SAS, tipo: azienda, paese: FR, dal: 2004, supporto_url: "https://xwiki.com/", voto: 3, nota: ""}
+  ue: {voto: 4, nota: "Francia."}
+  supporto: {voto: 3, nota: ""}
+  accessibilita: {voto: 1.5, nota: "«working toward WCAG 2.2 compliance» (C)."}
+  documentazione: {voto: 2.5, url: "https://www.xwiki.org/xwiki/bin/view/Documentation/"}
+
+- id: grist
+  nome: "Grist"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0.5, file: 0, identita: 0}
+  copertura_nota: "Foglio-banca dati (Access/Excel leggero)."
+  licenza: {spdx: Apache-2.0, osi: true, voto: 4, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Grist Labs Inc. (con ANCT/DINUM), tipo: azienda, paese: US, dal: 2017, supporto_url: "https://www.getgrist.com/", voto: 3, nota: ""}
+  ue: {voto: 1, nota: "USA; forte uso pubblico francese."}
+  supporto: {voto: 2, nota: ""}
+  accessibilita: {voto: 0.5, nota: ""}
+  documentazione: {voto: 2, url: "https://support.getgrist.com/"}
+
+- id: etherpad
+  nome: "Etherpad"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0.25, file: 0, identita: 0}
+  copertura_nota: "Editor di testo collaborativo semplice."
+  licenza: {spdx: Apache-2.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Etherpad Foundation (comunità), tipo: comunità, paese: INT, dal: 2011, supporto_url: null, voto: 1, nota: ""}
+  ue: {voto: 2, nota: ""}
+  supporto: {voto: 2, nota: ""}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 1.5, url: "https://docs.etherpad.org/"}
+
+- id: stalwart
+  nome: "Stalwart (server di posta e collaborazione)"
+  tipo: componente
+  copertura: {posta: 1, collab: 0, ufficio: 0, file: 0.5, identita: 0.5}
+  copertura_nota: "JMAP/IMAP/SMTP, CalDAV/CardDAV, WebDAV; directory e OIDC integrati (C)."
+  licenza: {spdx: "AGPL-3.0 + Stalwart Enterprise License", osi: true, voto: 3, nota: "Funzioni enterprise con licenza proprietaria nello stesso repository (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Stalwart Labs, tipo: azienda, paese: "[da verificare]", dal: 2020, supporto_url: "https://stalw.art/", voto: 2, nota: "Azienda piccola; sede [da verificare]."}
+  ue: {voto: 2, nota: "[da verificare]"}
+  supporto: {voto: 2, nota: ""}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 2, url: "https://stalw.art/docs/"}
+
+- id: mailcow
+  nome: "mailcow dockerized"
+  tipo: componente
+  copertura: {posta: 1, collab: 0, ufficio: 0, file: 0, identita: 0.5}
+  copertura_nota: "Pacchetto Postfix + Dovecot + SOGo + Rspamd."
+  licenza: {spdx: GPL-3.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: The Infrastructure Company GmbH (tinc), tipo: azienda, paese: DE, dal: 2017, supporto_url: "https://www.servercow.de/", voto: 2, nota: ""}
+  ue: {voto: 4, nota: "Germania."}
+  supporto: {voto: 3, nota: ""}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 2, url: "https://docs.mailcow.email/"}
+
+- id: mailu
+  nome: "Mailu"
+  tipo: componente
+  copertura: {posta: 1, collab: 0, ufficio: 0, file: 0, identita: 0.5}
+  copertura_nota: "Pacchetto di posta in container (comunità)."
+  licenza: {spdx: MIT, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Comunità Mailu, tipo: comunità, paese: INT, dal: 2016, supporto_url: null, voto: 1, nota: ""}
+  ue: {voto: 2, nota: ""}
+  supporto: {voto: 1, nota: ""}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 2, url: "https://mailu.io/"}
+
+- id: dovecot
+  nome: "Dovecot"
+  tipo: componente
+  copertura: {posta: 0.5, collab: 0, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Server IMAP."
+  licenza: {spdx: "MIT / LGPL-2.1", osi: true, voto: 4, nota: "Dovecot Pro con moduli chiusi (C)."}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Open-Xchange (Dovecot Oy), tipo: azienda, paese: DE/FI, dal: 2002, supporto_url: "https://www.open-xchange.com/", voto: 4, nota: ""}
+  ue: {voto: 4, nota: ""}
+  supporto: {voto: 3, nota: ""}
+  accessibilita: {voto: 0, nota: "Non pertinente (server)."}
+  documentazione: {voto: 2.5, url: "https://doc.dovecot.org/"}
+  sicurezza_url: "https://www.open-xchange.com/.well-known/security.txt"
+  avvisi_url: "https://doc.dovecot.org/main/core/summaries/security.html"
+
+- id: cyrus
+  nome: "Cyrus IMAP"
+  tipo: componente
+  copertura: {posta: 0.75, collab: 0, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "IMAP, JMAP, CalDAV/CardDAV."
+  licenza: {spdx: BSD-3-Clause-Attribution (CMU), osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: "Fastmail Pty Ltd (con CMU)", tipo: azienda, paese: AU, dal: 1994, supporto_url: null, voto: 3, nota: ""}
+  ue: {voto: 1, nota: "Australia."}
+  supporto: {voto: 2, nota: ""}
+  accessibilita: {voto: 0, nota: "Non pertinente (server)."}
+  documentazione: {voto: 2, url: "https://www.cyrusimap.org/"}
+
+- id: thunderbird
+  nome: "Thunderbird (desktop)"
+  tipo: componente
+  copertura: {posta: 0.5, collab: 0, ufficio: 0, file: 0, identita: 0}
+  copertura_nota: "Client di posta e agenda da scrivania (al posto di Outlook)."
+  licenza: {spdx: MPL-2.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "comm-central su hg.mozilla.org, specchio GitHub."}
+  ente: {nome: MZLA Technologies (Mozilla Foundation), tipo: fondazione, paese: US, dal: 2003, supporto_url: "https://www.thunderbird.net/en-US/thunderbird/enterprise/", voto: 4, nota: ""}
+  ue: {voto: 1, nota: "USA."}
+  supporto: {voto: 2, nota: ""}
+  accessibilita: {voto: 1.5, nota: ""}
+  documentazione: {voto: 2, url: "https://support.mozilla.org/products/thunderbird"}
+  sicurezza_url: "https://www.mozilla.org/en-US/security/"
+  avvisi_url: "https://www.mozilla.org/en-US/security/known-vulnerabilities/thunderbird/"
+  rilasci_manuali: {rilasci_12m: 69, ultimo: "2026-12-08", ultimo_tag: "162.0", fonte: "https://product-details.mozilla.org/1.0/thunderbird.json", nota: "Lo specchio GitHub releases-comm-central non porta i tag di rilascio recenti; si contano i rilasci major, stability ed esr dal 16/12/2025 nel file ufficiale product-details di Mozilla (C)."}
+
+- id: keycloak
+  nome: "Keycloak"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0, file: 0, identita: 1}
+  copertura_nota: "Identità e accesso unico (SAML, OIDC)."
+  licenza: {spdx: Apache-2.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: "CNCF (Linux Foundation) con Red Hat/IBM", tipo: fondazione, paese: US, dal: 2014, supporto_url: "https://www.redhat.com/", voto: 4, nota: ""}
+  ue: {voto: 1, nota: "USA."}
+  supporto: {voto: 3, nota: ""}
+  accessibilita: {voto: 0.5, nota: ""}
+  documentazione: {voto: 2.5, url: "https://www.keycloak.org/documentation"}
+
+- id: linshare
+  nome: "LinShare"
+  tipo: componente
+  copertura: {posta: 0, collab: 0, ufficio: 0, file: 0.75, identita: 0}
+  copertura_nota: "Condivisione di file."
+  licenza: {spdx: AGPL-3.0, osi: true, voto: 5, nota: ""}
+  codice_pubblico: {esito: si, nota: "GitHub."}
+  ente: {nome: Linagora SA, tipo: azienda, paese: FR, dal: 2000, supporto_url: "https://linshare.app/", voto: 2, nota: ""}
+  ue: {voto: 4, nota: ""}
+  supporto: {voto: 2, nota: ""}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 1, url: null}
+
+- id: proton
+  nome: "Proton (Mail, Drive, Calendar, Docs)"
+  tipo: suite
+  escluso_a_priori: "Il codice dei server non è pubblico: si pubblicano solo le applicazioni client (https://proton.me/community/open-source, C). Non si può installare in proprio né riusare: fuori dal perimetro art. 68 «open source»."
+  copertura: {posta: 1, collab: 0.5, ufficio: 0.5, file: 1, identita: 0.5}
+  licenza: {spdx: "GPL-3.0 (solo client)", osi: true, voto: 0, nota: "Server chiuso."}
+  codice_pubblico: {esito: "no", nota: "Server non pubblico."}
+  ente: {nome: Proton AG, tipo: azienda, paese: CH, dal: 2014, supporto_url: "https://proton.me/business", voto: 3, nota: ""}
+  ue: {voto: 3, nota: "Svizzera."}
+  supporto: {voto: 2, nota: ""}
+  accessibilita: {voto: 0, nota: ""}
+  documentazione: {voto: 1, url: null}
+  sicurezza_url: "https://proton.me/.well-known/security.txt"

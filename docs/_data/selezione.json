@@ -1,0 +1,470 @@
+{
+ "data": "2026-12-16",
+ "cancelli": {
+  "G0": "perimetro: server installabile in proprio",
+  "G1": "licenza OSI del nucleo",
+  "G2": "codice della versione corrente pubblico",
+  "G3": "almeno un rilascio negli ultimi 12 mesi",
+  "G4": "sostenibilità: contributori e organizzazioni, o ente con offerta di supporto",
+  "G5": "politica di sicurezza / processo per le vulnerabilità pubblicato",
+  "G6": "adozione reale documentata da almeno una fonte A o B"
+ },
+ "pesi": {
+  "P1": 20,
+  "P2": 10,
+  "P3": 15,
+  "P4": 10,
+  "P5": 10,
+  "P6": 10,
+  "P7": 10,
+  "P8": 5,
+  "P9": 5,
+  "P10": 5
+ },
+ "nomi_criteri": {
+  "P1": "copertura funzionale",
+  "P2": "maturità e rilasci",
+  "P3": "comunità e bus factor",
+  "P4": "organizzazioni dietro",
+  "P5": "sicurezza",
+  "P6": "adozione A/B",
+  "P7": "licenza e apertura",
+  "P8": "governance UE",
+  "P9": "supporto e ospitalità",
+  "P10": "accessibilità e documentazione"
+ },
+ "suite": [
+  {
+   "posto": 1,
+   "id": "nextcloud",
+   "nome": "Nextcloud Hub (Files, Talk, Groupware, Office)",
+   "tipo": "suite",
+   "totale": 81.4,
+   "pesi_uguali": 82.9,
+   "posto_min_max": [
+    1,
+    2
+   ]
+  },
+  {
+   "posto": 2,
+   "id": "opendesk",
+   "nome": "openDesk (ZenDiS)",
+   "tipo": "integrata",
+   "totale": 80.9,
+   "pesi_uguali": 80.3,
+   "posto_min_max": [
+    1,
+    2
+   ]
+  },
+  {
+   "posto": 3,
+   "id": "sh-stack",
+   "nome": "Stack modulare tipo Schleswig-Holstein (LibreOffice + Thunderbird + Open-Xchange + Nextcloud + IAM)",
+   "tipo": "integrata",
+   "totale": 80.3,
+   "pesi_uguali": 80.3,
+   "posto_min_max": [
+    3,
+    3
+   ]
+  },
+  {
+   "posto": 4,
+   "id": "lasuite",
+   "nome": "La Suite numérique (DINUM)",
+   "tipo": "suite",
+   "totale": 74.8,
+   "pesi_uguali": 72.5,
+   "posto_min_max": [
+    4,
+    4
+   ]
+  },
+  {
+   "posto": 5,
+   "id": "twake",
+   "nome": "Twake Workplace (Linagora)",
+   "tipo": "suite",
+   "totale": 68.0,
+   "pesi_uguali": 63.5,
+   "posto_min_max": [
+    5,
+    6
+   ]
+  },
+  {
+   "posto": 6,
+   "id": "openxchange",
+   "nome": "Open-Xchange App Suite (+ Dovecot, OX Documents)",
+   "tipo": "suite",
+   "totale": 67.0,
+   "pesi_uguali": 69.0,
+   "posto_min_max": [
+    5,
+    6
+   ]
+  },
+  {
+   "posto": 7,
+   "id": "onlyoffice",
+   "nome": "ONLYOFFICE Workspace / DocSpace e Docs",
+   "tipo": "suite",
+   "totale": 61.3,
+   "pesi_uguali": 62.8,
+   "posto_min_max": [
+    7,
+    7
+   ]
+  },
+  {
+   "posto": 8,
+   "id": "egroupware",
+   "nome": "EGroupware",
+   "tipo": "suite",
+   "totale": 55.0,
+   "pesi_uguali": 55.0,
+   "posto_min_max": [
+    8,
+    8
+   ]
+  },
+  {
+   "posto": 9,
+   "id": "zimbra",
+   "nome": "Zimbra Collaboration (edizione open source)",
+   "tipo": "suite",
+   "totale": 52.5,
+   "pesi_uguali": 54.0,
+   "posto_min_max": [
+    9,
+    9
+   ]
+  }
+ ],
+ "componenti": [
+  {
+   "posto": 1,
+   "id": "libreoffice",
+   "nome": "LibreOffice",
+   "totale": 72.0
+  },
+  {
+   "posto": 2,
+   "id": "element-matrix",
+   "nome": "Element / Matrix (Synapse, Element Web, Element Call)",
+   "totale": 69.5
+  },
+  {
+   "posto": 3,
+   "id": "keycloak",
+   "nome": "Keycloak",
+   "totale": 66.7
+  },
+  {
+   "posto": 4,
+   "id": "thunderbird",
+   "nome": "Thunderbird (desktop)",
+   "totale": 63.0
+  },
+  {
+   "posto": 5,
+   "id": "collabora",
+   "nome": "Collabora Online",
+   "totale": 62.0
+  },
+  {
+   "posto": 6,
+   "id": "bigbluebutton",
+   "nome": "BigBlueButton",
+   "totale": 61.0
+  },
+  {
+   "posto": 7,
+   "id": "openproject",
+   "nome": "OpenProject",
+   "totale": 59.3
+  },
+  {
+   "posto": 8,
+   "id": "xwiki",
+   "nome": "XWiki",
+   "totale": 59.2
+  },
+  {
+   "posto": 9,
+   "id": "owncloud-ocis",
+   "nome": "ownCloud Infinite Scale",
+   "totale": 57.3
+  },
+  {
+   "posto": 10,
+   "id": "univention",
+   "nome": "Univention Corporate Server / Nubus",
+   "totale": 57.0
+  },
+  {
+   "posto": 11,
+   "id": "jitsi",
+   "nome": "Jitsi Meet",
+   "totale": 57.0
+  },
+  {
+   "posto": 12,
+   "id": "wire",
+   "nome": "Wire",
+   "totale": 56.4
+  },
+  {
+   "posto": 13,
+   "id": "rocketchat",
+   "nome": "Rocket.Chat",
+   "totale": 55.4
+  },
+  {
+   "posto": 14,
+   "id": "mattermost",
+   "nome": "Mattermost",
+   "totale": 55.4
+  },
+  {
+   "posto": 15,
+   "id": "dovecot",
+   "nome": "Dovecot",
+   "totale": 53.5
+  },
+  {
+   "posto": 16,
+   "id": "grist",
+   "nome": "Grist",
+   "totale": 51.5
+  },
+  {
+   "posto": 17,
+   "id": "sogo",
+   "nome": "SOGo (Alinto)",
+   "totale": 47.8
+  }
+ ],
+ "attuali_10": {
+  "nextcloud": {
+   "supera_cancelli": true,
+   "cancelli_falliti": [],
+   "posto": 1
+  },
+  "sh-stack": {
+   "supera_cancelli": true,
+   "cancelli_falliti": [],
+   "posto": 3
+  },
+  "opendesk": {
+   "supera_cancelli": true,
+   "cancelli_falliti": [],
+   "posto": 2
+  },
+  "carbonio": {
+   "supera_cancelli": false,
+   "cancelli_falliti": [
+    "G5"
+   ],
+   "posto": null
+  },
+  "lasuite": {
+   "supera_cancelli": true,
+   "cancelli_falliti": [],
+   "posto": 4
+  },
+  "onlyoffice": {
+   "supera_cancelli": true,
+   "cancelli_falliti": [],
+   "posto": 7
+  },
+  "openxchange": {
+   "supera_cancelli": true,
+   "cancelli_falliti": [],
+   "posto": 6
+  },
+  "zimbra": {
+   "supera_cancelli": true,
+   "cancelli_falliti": [],
+   "posto": 9
+  },
+  "twake": {
+   "supera_cancelli": true,
+   "cancelli_falliti": [],
+   "posto": 5
+  },
+  "bluemind": {
+   "supera_cancelli": false,
+   "cancelli_falliti": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "posto": null
+  }
+ },
+ "esclusi": [
+  {
+   "id": "carbonio",
+   "nome": "Zextras Carbonio",
+   "cancelli_falliti": [
+    "G5"
+   ]
+  },
+  {
+   "id": "bluemind",
+   "nome": "BlueMind",
+   "cancelli_falliti": [
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ]
+  },
+  {
+   "id": "grommunio",
+   "nome": "grommunio",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "kolab",
+   "nome": "Kolab (Apheleia IT)",
+   "cancelli_falliti": [
+    "G3",
+    "G4",
+    "G5"
+   ]
+  },
+  {
+   "id": "cryptpad",
+   "nome": "CryptPad",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "tine",
+   "nome": "tine Groupware (Metaways)",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "group-office",
+   "nome": "Group-Office (Intermesh)",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "kopano",
+   "nome": "Kopano",
+   "cancelli_falliti": [
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6"
+   ]
+  },
+  {
+   "id": "horde",
+   "nome": "Horde Groupware",
+   "cancelli_falliti": [
+    "G4",
+    "G5",
+    "G6"
+   ]
+  },
+  {
+   "id": "seafile",
+   "nome": "Seafile",
+   "cancelli_falliti": [
+    "G5"
+   ]
+  },
+  {
+   "id": "euro-office",
+   "nome": "Euro-Office",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "apache-openoffice",
+   "nome": "Apache OpenOffice",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "zulip",
+   "nome": "Zulip",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "etherpad",
+   "nome": "Etherpad",
+   "cancelli_falliti": [
+    "G4"
+   ]
+  },
+  {
+   "id": "stalwart",
+   "nome": "Stalwart (server di posta e collaborazione)",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "mailcow",
+   "nome": "mailcow dockerized",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "mailu",
+   "nome": "Mailu",
+   "cancelli_falliti": [
+    "G6"
+   ]
+  },
+  {
+   "id": "cyrus",
+   "nome": "Cyrus IMAP",
+   "cancelli_falliti": [
+    "G4",
+    "G6"
+   ]
+  },
+  {
+   "id": "linshare",
+   "nome": "LinShare",
+   "cancelli_falliti": [
+    "G4",
+    "G5",
+    "G6"
+   ]
+  },
+  {
+   "id": "proton",
+   "nome": "Proton (Mail, Drive, Calendar, Docs)",
+   "cancelli_falliti": [
+    "G0",
+    "G2",
+    "G6"
+   ]
+  }
+ ],
+ "n_candidati": 46,
+ "n_superano": 26,
+ "n_voci_registro": 782
+}

@@ -1,0 +1,450 @@
+# Gate di esclusione «adozione reale»: almeno un'adozione documentata da fonte A o B (D-40).
+# Ricerca del 16/12/2026. Copie locali in lavoro/riferimenti/kb/pdf/selezione-adozione/ (dir. SA sotto).
+# Le voci marcate "KB" sono riprese da top5-alternative.md e posti-9-10.md, non ricontrollate qui.
+# Attenzione: una scheda ACN o una voce SILL senza utilizzatori documenta un'OFFERTA o un catalogo,
+# non un'adozione; il SILL riporta organizzazioni che DICHIARANO uso/referenza (dichiarazioni di agenti
+# pubblici in un catalogo ufficiale), non numeri di utenti finali.
+meta:
+  data: 2026-12-16
+  dir_copie: lavoro/riferimenti/kb/pdf/selezione-adozione/
+  sill_copia: "sill-full.json sha256 13ba27b95355a1102b904b5ad78e1fed04d683b3c9b6f61cc4bfe1df931053f2 (data.gouv.fr risorsa 512239b3-4daa-4925-9752-69ebc0e83168, dataset aggiornato il 15/12/2026)"
+  regola_gate: "superato = almeno un atto A/B che documenta uso reale da parte di un'organizzazione; incerto = solo catalogo/offerta o uso marginale; non superato = nessuna fonte A/B"
+
+adozione:
+  # ---------------- Già coperti nella base di conoscenza (KB) ----------------
+  - candidato: nextcloud
+    prove:
+      - {ente: "MAECI", paese: IT, data: 2025-11-28, tipo_atto: "determina (D.D. 5617/1276)", url: "https://www.esteri.it/wp-content/uploads/2025/12/DD_5617.1276_28.11.2025_ODA_Nextcloud.pdf", autorevolezza: A, utenti: 500, citazione: {testo: "basato sul software open source NextCloud", rif: "KB top5-alternative.md § 5.1"}, copia: null, verificato: "KB"}
+      - {ente: "Freistaat Thüringen (Thüringer Landesrechenzentrum)", paese: DE, data: 2020-07-07, tipo_atto: "avviso TED 316428-2020", url: "https://ted.europa.eu/en/notice/316428-2020/pdf", autorevolezza: A, utenti: 3500, citazione: {testo: "Die Softwarepflege umfasst Nextcloud Enterprise inkl. Clustering (mind. 3500 Lizenzen)", rif: "II.1.4"}, copia: "SA/ted-316428-2020.pdf sha256 806580dfd6c5c808c78cb945d47c7b879c95cc4a2da4dc6eea6ba495ced4c1a8", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Adozione documentata da atti in Italia e Germania; le 500 sono licenze, non utenti attivi. Il SILL francese elenca 56 organizzazioni."
+  - candidato: sh-stack
+    prove:
+      - {ente: "Land Schleswig-Holstein", paese: DE, data: 2025-10-06, tipo_atto: "comunicato del Land + Drucksache 20/3911", url: "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2025/IV/251006_ox-umstellung-abschluss", autorevolezza: A, utenti: 40000, citazione: {testo: "mehr als 40.000 Postfächern", rif: "KB top5-alternative.md § 5.2"}, copia: null, verificato: "KB"}
+    esito_gate: superato
+    nota: "Il caso più grande e meglio documentato (OX, LibreOffice, Nextcloud). Le 40.000 sono caselle migrate."
+  - candidato: opendesk
+    prove:
+      - {ente: "Amministrazione federale tedesca (ZenDiS)", paese: DE, data: 2026-04-22, tipo_atto: "atto parlamentare, Drucksache 21/5502", url: "https://dserver.bundestag.de/btd/21/055/2105502.pdf", autorevolezza: A, utenti: 8475, citazione: {testo: "Es findet noch keine exklusive Nutzung von openDesk als Ersatz für proprietäre Lösungen statt.", rif: "pp. 3-4; KB § 5.3"}, copia: "kb/pdf/alternative/2105502.txt", verificato: "KB"}
+      - {ente: "DVZ Mecklenburg-Vorpommern; Deutsche Bundesbank; Thüringen", paese: DE, data: 2026-08-17, tipo_atto: "avvisi TED 566551-2026, 490025-2026, 709669-2026 (solo elenco, non letti)", url: "https://ted.europa.eu/en/notice/566551-2026/pdf", autorevolezza: A, utenti: null, citazione: null, copia: null, verificato: false}
+    esito_gate: superato
+    nota: "8.475 licenze in produzione al 07/04/2026 (licenze, non uso esclusivo). Nuove gare 2026 su TED da leggere."
+  - candidato: carbonio
+    prove:
+      - {ente: "Studio Storti Srl (servizio qualificato)", paese: IT, data: 2025-06-11, tipo_atto: "scheda ACN SA-2270", url: "https://www.acn.gov.it/portale/w/sa-2270", autorevolezza: A, utenti: null, citazione: null, copia: null, verificato: "KB"}
+      - {ente: "Comune di Carugate", paese: IT, data: null, tipo_atto: "atto comunale del 2019 (dalla KB) — generazione precedente Zimbra + Zextras, non Carbonio", url: null, autorevolezza: A, utenti: null, citazione: null, copia: null, verificato: "KB"}
+      - {ente: "Comune di Siracusa", paese: IT, data: 2024-08-22, tipo_atto: "determinazione 3846 del 22/08/2024 (rinnovo Carbonio SaaS ACN, in uso dal 27/04/2023)", url: "https://portalepa.comune.siracusa.it/openweb/portal/doc.php?id=pfile%7Cid%7C59140%7C2024-12-17T13%3A44%3A49%7Cfile", autorevolezza: A, utenti: null, citazione: {testo: "rinnovo del servizio Zextras Carbonio SaaS ACN … per un canone annuo di € 13.000,00 (I.V.A.esclusa)", rif: "p. 2"}, copia: null, verificato: "KB (dati/riferimenti/m365/soluzioni/CARBONIO.yaml)"}
+      - {ente: "Comune di Collegno", paese: IT, data: 2023-12-15, tipo_atto: "determinazione di impegno (Zimbra&Zextras o Carbonio SaaS ACN)", url: "https://collegno.soluzionipa.it/openweb/portal/getDoc.php?t=downloadExt&f=documenti%2F8115_DeterminaImpegnoeAccertame_1702629683.pdf.p7m", autorevolezza: A, utenti: 500, citazione: {testo: "Zimbra&Zextras SaaS ACN o Zextras Carbonio SaaS ACN Funzione FILES (500 caselle suddivise per categoria - Carbonio)", rif: "determina"}, copia: null, verificato: "KB (CARBONIO.yaml)"}
+    esito_gate: superato
+    nota: "Adozione pubblica piccola ma documentata da atti comunali (Siracusa dal 2023; Collegno 500 caselle). Carugate 2019 è la generazione precedente Zimbra+Zextras; la scheda ACN è un'offerta qualificata, non un utilizzatore. Aggiunte dal coordinatore il 16/12/2026 da CARBONIO.yaml."
+  - candidato: onlyoffice
+    prove:
+      - {ente: "Regione Toscana / Sistema Cloud Toscana (TIM)", paese: IT, data: 2025-06-03, tipo_atto: "schede ACN SA-2448, SA-7849", url: "https://www.acn.gov.it/portale/w/sa-2448", autorevolezza: A, utenti: null, citazione: null, copia: null, verificato: "KB"}
+      - {ente: "Freistaat Thüringen", paese: DE, data: 2020-07-07, tipo_atto: "avviso TED 316428-2020 (app aggiuntiva di Nextcloud)", url: "https://ted.europa.eu/en/notice/316428-2020/pdf", autorevolezza: A, utenti: null, citazione: {testo: "die Zusatzapps Collabora online, OnlyOffice und Talk sowie Talk High Performance Backend", rif: "II.1.4"}, copia: "SA/ted-316428-2020.pdf sha256 806580dfd6c5c808c78cb945d47c7b879c95cc4a2da4dc6eea6ba495ced4c1a8", verificato: 2026-12-16}
+      - {ente: "18 organizzazioni francesi (MESR, DINUM, CNRS...)", paese: FR, data: 2022-07-07, tipo_atto: "SILL, voce OnlyOffice (id 296)", url: "https://code.gouv.fr/sill/detail?name=OnlyOffice", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Adozione come componente di piattaforme Nextcloud; nessun numero di utenti da fonte A/B."
+  - candidato: openxchange
+    prove:
+      - {ente: "Land Schleswig-Holstein", paese: DE, data: 2025-10-06, tipo_atto: "comunicato del Land", url: "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2025/IV/251006_ox-umstellung-abschluss", autorevolezza: A, utenti: 40000, citazione: {testo: "mehr als 40.000 Postfächern", rif: "KB § 5.2"}, copia: null, verificato: "KB"}
+      - {ente: "Land Brandenburg, MBJS (tramite Brandenburgischer IT-Dienstleister)", paese: DE, data: 2026-09-16, tipo_atto: "bando TED 636215-2026", url: "https://ted.europa.eu/en/notice/636215-2026/pdf", autorevolezza: A, utenti: 20000, citazione: {testo: "Es wurde eine umfangreiche Kommunikationslösung für 20.000 Lehrkräfte an Schulen in öffentlicher Trägerschaft im Land Brandenburg geschaffen.", rif: "5.1, descrizione del lotto"}, copia: "SA/ted-636215-2026.pdf sha256 193fd95f759f595b00a73d20b4d3d816a7bc349f5c7ecd83fb92c86509e81bc0", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Fuori da SH: posta OX per 20.000 docenti in Brandenburgo dal 2019, gara 2026 per 25.000 persone su OX 8 in SaaS."
+  - candidato: zimbra
+    prove:
+      - {ente: "Fastweb (servizio qualificato livello 2)", paese: IT, data: 2025-07-11, tipo_atto: "scheda ACN SA-2322 (anche SA-6962)", url: "https://www.acn.gov.it/portale/w/sa-2322", autorevolezza: A, utenti: null, citazione: null, copia: null, verificato: "KB"}
+      - {ente: "Instituto Nacional de Estadística (INE)", paese: ES, data: 2019-09-27, tipo_atto: "aggiudicazione TED 454413-2019, lotto 2", url: "https://ted.europa.eu/en/notice/454413-2019/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Actualización de licencias de Zimbra y del Correo Electrónico.", rif: "II.2.4, lotto 2"}, copia: "SA/ted-454413-2019.pdf sha256 e2ef3bfa8a65c6b4486f80d0c09ee12d3d58ad483c94a9e9b2eacfc5c302d83b", verificato: 2026-12-16}
+      - {ente: "Università di Angers, Lorraine, Grenoble Alpes, CNRS e altri (6 organizzazioni)", paese: FR, data: 2020-01-01, tipo_atto: "SILL, voce Zimbra Core (id 202)", url: "https://code.gouv.fr/sill/detail?name=Zimbra%20Core", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Uso pubblico documentato in Italia, Spagna e Francia; TED mostra molte altre gare francesi su Zimbra (2017-2020) non lette."
+  - candidato: twake
+    prove:
+      - {ente: "CANUT (groupement d'autorités publiques, Lione)", paese: FR, data: 2026-10-09, tipo_atto: "aggiudicazione TED 705233-2026", url: "https://ted.europa.eu/fr/notice/705233-2026/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Réalisation d'un Espace Collaboratif Souverain (ECS) de nouvelle génération", rif: "KB posti-9-10.md § 4.1"}, copia: "kb/pdf/posti-9-10/ted-705233-2026.pdf sha256 4fc3cc62d45c515b003eba7c9760dc58e85faa372cb4010ab3a6387c23074705", verificato: "KB"}
+    esito_gate: superato
+    nota: "Accordo quadro da 50 M€ appena aggiudicato: è un impegno d'acquisto, l'uso in produzione va seguito."
+  - candidato: bluemind
+    prove:
+      - {ente: "Ministère de l'Europe et des Affaires étrangères", paese: FR, data: null, tipo_atto: "aggiudicazione TED 729293-2023", url: "https://ted.europa.eu/en/notice/729293-2023/pdf", autorevolezza: A, utenti: null, citazione: {testo: "environnement de messagerie Kerio, Bluemind Exim et logiciels libres de la messagerie du Ministère", rif: "KB posti-9-10.md § 4.2"}, copia: "kb/pdf/posti-9-10/ted-729293-2023.pdf sha256 2d7f129eba33147cee8f1d6a90c31582ea658d66e254d2c6413231059274ba63", verificato: "KB"}
+      - {ente: "Ville de Villeurbanne", paese: FR, data: null, tipo_atto: "aggiudicazione TED 256182-2021", url: "https://ted.europa.eu/en/notice/256182-2021/pdf", autorevolezza: A, utenti: null, citazione: {testo: "migration de toutes les fonctionnalités de la solution Exchange vers la solution Bluemind", rif: "KB"}, copia: "kb/pdf/posti-9-10/ted-256182-2021.pdf sha256 929b728aa6a3057b8ed6590a32f669b38d78729440eb4a33d419a60b674e29c5", verificato: "KB"}
+    esito_gate: superato
+    nota: "Uso in un ministero francese; anche 4 organizzazioni nel SILL (MI referente)."
+  - candidato: kolab
+    prove:
+      - {ente: "Landeshauptstadt München", paese: DE, data: 2017-12-04, tipo_atto: "risposta del sindaco, RIS 4769019", url: "https://risi.muenchen.de/risi/dokument/v/4769019", autorevolezza: A, utenti: null, citazione: {testo: "Der Zuschlag wurde am 16.12.2013 erteilt.", rif: "KB posti-9-10.md"}, copia: "kb/pdf/posti-9-10/muenchen-risi-4769019.pdf sha256 7e33778dda880e30fbfac071fac600c91a7f3509cdacc2b6f3c8748e4fa96bc3", verificato: "KB"}
+      - {ente: "Stadt Frankfurt (Oder), scuole", paese: DE, data: 2018-12-08, tipo_atto: "TED 542068-2018", url: "https://ted.europa.eu/en/notice/542068-2018/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Kolab- Groupware Server für Lehrer und Mitarbeiter", rif: "KB"}, copia: "kb/pdf/posti-9-10/ted-542068-2018.pdf", verificato: "KB"}
+    esito_gate: superato
+    nota: "Adozione storica; Monaco è poi tornata a Exchange."
+  - candidato: libreoffice
+    prove:
+      - {ente: "Land Schleswig-Holstein", paese: DE, data: 2025-12-04, tipo_atto: "comunicato del Land", url: "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2025/IV/251204_cds_digitale_souveraenitaet", autorevolezza: A, utenti: null, citazione: {testo: "auf nahezu 80 Prozent aller Arbeitsplätze", rif: "KB § 5.2"}, copia: null, verificato: "KB"}
+      - {ente: "Deutsches Patent- und Markenamt", paese: DE, data: 2021-09-27, tipo_atto: "TED 486682-2021", url: "https://ted.europa.eu/en/notice/486682-2021/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Pflege für LibreOffice", rif: "II.1.1"}, copia: "SA/ted-486682-2021.pdf sha256 110ef64e516f5307aaf3b278ce59ad632f2ded9c79059b9c3d8fbe6fc7f7d106", verificato: 2026-12-16}
+      - {ente: "104 organizzazioni francesi (MEN, MI, MTE, CNRS...)", paese: FR, data: 2018-01-01, tipo_atto: "SILL, voce LibreOffice (id 78)", url: "https://code.gouv.fr/sill/detail?name=LibreOffice", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "La componente più diffusa nelle PA europee; il SILL ha 104 organizzazioni dichiaranti (non utenti)."
+  - candidato: collabora
+    prove:
+      - {ente: "Continuity S.r.l. (servizio qualificato)", paese: IT, data: 2026-09-16, tipo_atto: "scheda ACN SA-7866", url: "https://www.acn.gov.it/portale/w/sa-7866", autorevolezza: A, utenti: null, citazione: null, copia: null, verificato: "KB"}
+      - {ente: "Freistaat Thüringen", paese: DE, data: 2020-07-07, tipo_atto: "TED 316428-2020 (con Nextcloud, min. 3.500 licenze)", url: "https://ted.europa.eu/en/notice/316428-2020/pdf", autorevolezza: A, utenti: null, citazione: {testo: "die Zusatzapps Collabora online, OnlyOffice und Talk sowie Talk High Performance Backend", rif: "II.1.4"}, copia: "SA/ted-316428-2020.pdf sha256 806580dfd6c5c808c78cb945d47c7b879c95cc4a2da4dc6eea6ba495ced4c1a8", verificato: 2026-12-16}
+      - {ente: "7 organizzazioni francesi (MESR, MTE, CNRS, Univ. Lille...)", paese: FR, data: 2019-01-01, tipo_atto: "SILL, voce LibreOffice (Collabora) online (id 79)", url: "https://code.gouv.fr/sill/detail?name=LibreOffice%20(Collabora)%20online", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "In SH tramite Nextcloud (KB); in Turingia come app di Nextcloud. Nessun numero di utenti di Collabora in sé."
+
+  # ---------------- Ricerca nuova del 16/12/2026 ----------------
+  - candidato: lasuite
+    prove:
+      - ente: "DINUM (Stato francese)"
+        paese: FR
+        data: 2026-04-14
+        tipo_atto: "atto parlamentare: audizione della DINUM, commissione d'inchiesta Assemblée nationale, resoconto n. 25"
+        url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+        autorevolezza: A
+        utenti: 400000
+        citazione: {testo: "compte aujourd’hui près de 800 000 comptes et dépasse les 400 000 utilisateurs récurrents", rif: "p. 4 (Tchap)"}
+        copia: "SA/an-cenum2526025.pdf sha256 b1f75b598e5275a24918e6fd4aec06fe9b831245ab84168b9f7b4eba60bea8be"
+        verificato: 2026-12-16
+      - ente: "DINUM (Stato francese)"
+        paese: FR
+        data: 2026-04-14
+        tipo_atto: "atto parlamentare (stesso resoconto)"
+        url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "le nombre de participants sur Visio a été multiplié par quatre en quatre mois, pour atteindre près de 400 000.", rif: "p. 4 (Visio)"}
+        copia: "SA/an-cenum2526025.pdf sha256 b1f75b598e5275a24918e6fd4aec06fe9b831245ab84168b9f7b4eba60bea8be"
+        verificato: 2026-12-16
+      - ente: "Services du Premier ministre (DSAF) per la DINUM"
+        paese: FR
+        data: 2021-09-03
+        tipo_atto: "aggiudicazione TED 446931-2021 (esercizio di Tchap)"
+        url: https://ted.europa.eu/en/notice/446931-2021/pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "la messagerie instantanée Tchap, service interministériel délivré aux agents de l'etat", rif: "II.1.4"}
+        copia: "SA/ted-446931-2021.pdf sha256 7f1db4e75b361847ac1a0c3383b23b41e25be4d4ee5e8e5eccbe50eebeb11fe1"
+        verificato: 2026-12-16
+      - ente: "DINUM, ASP, ANCT, DGFiP, MASAF e altri (7 organizzazioni)"
+        paese: FR
+        data: 2025-04-24
+        tipo_atto: "SILL, voce Docs (id 577); anche La Suite Meet (4), Tchap (7), Fichiers (2)"
+        url: https://code.gouv.fr/sill/detail?name=Docs
+        autorevolezza: A
+        utenti: null
+        citazione: null
+        copia: "SA/sill-full.json"
+        verificato: 2026-12-16
+    esito_gate: superato
+    nota: "La fonte formale migliore è l'audizione della DINUM all'Assemblée nationale (A): ~800.000 account Tchap, >400.000 utenti ricorrenti, ~400.000 partecipanti Visio. Il dato «500 000 agents dans 15 ministères» resta solo sul sito DINUM (C); le circolari del Primo ministro (25/07/2025 Tchap, inizio 2026 acquisti) sono [da verificare] su Légifrance."
+
+  - candidato: grommunio
+    prove:
+      - {ente: "Comune di Radolfshausen", paese: DE, data: null, tipo_atto: "caso del produttore", url: "https://grommunio.com/case-study/independent-and-resilient-grommunio-in-radolfshausen/", autorevolezza: C, utenti: null, citazione: null, copia: null, verificato: false}
+    esito_gate: non superato
+    nota: "Nessuna fonte A/B trovata: 0 avvisi TED (ricerca testuale e esatta), assente da SILL, ACN e Developers Italia."
+
+  - candidato: tine
+    prove: []
+    esito_gate: non superato
+    nota: "Nessuna fonte A/B trovata: 0 avvisi TED per «tine groupware» e «Metaways», assente da SILL, ACN e Developers Italia; solo stampa e materiale del produttore."
+
+  - candidato: egroupware
+    prove:
+      - ente: "Junta de Castilla y León, Consejería de la Presidencia"
+        paese: ES
+        data: 2017-11-23
+        tipo_atto: "aggiudicazione TED 468921-2017"
+        url: https://ted.europa.eu/en/notice/468921-2017/pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "Ofertar actualización de la herramienta de gestión de incidencias EGroupware a su última versión incluyendo migración de datos", rif: "II.2.5, criteri"}
+        copia: "SA/ted-468921-2017.pdf sha256 e409cbf3ba34d897aa6ac6059cbc2451448b39d7f28f48896d25af25affa0bf4"
+        verificato: 2026-12-16
+    esito_gate: superato
+    nota: "Prova debole: nel 2017 la Junta usava EGroupware come strumento di gestione degli incidenti, non come groupware per i dipendenti. È l'unica fonte A trovata."
+
+  - candidato: sogo
+    prove:
+      - {ente: "Académie de Lille, Ministère des Armées (MD), CentraleSupélec, Univ. Le Havre e altri (6 organizzazioni)", paese: FR, data: 2020-01-01, tipo_atto: "SILL, voce SOGo (id 171)", url: "https://code.gouv.fr/sill/detail?name=SOGo", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+      - {ente: "Ministère de l'Éducation nationale", paese: FR, data: null, tipo_atto: "guida ufficiale del ministero (non è un atto)", url: "https://monaidenumerique.education.gouv.fr/pdf/messagerie/je_transfere_mes_donnees.pdf", autorevolezza: C, utenti: null, citazione: null, copia: null, verificato: false}
+    esito_gate: superato
+    nota: "Adozione documentata solo dal SILL (6 organizzazioni dichiaranti) e da pagine istituzionali delle accademie; nessuna gara o atto con numeri trovato (la ricerca TED su «SOGo» dà solo omonimi)."
+
+  - candidato: cryptpad
+    prove:
+      - {ente: "Nazioni Unite (CryptPad Forms per i principi open source)", paese: null, data: 2025-03-01, tipo_atto: "blog del produttore e stampa", url: "https://blog.cryptpad.org/2025/04/02/status-2025-03/", autorevolezza: C, utenti: null, citazione: null, copia: null, verificato: false}
+    esito_gate: non superato
+    nota: "Nessuna fonte A/B trovata: 0 avvisi TED, assente da SILL e ACN; i finanziamenti NLnet/NGI non sono adozione."
+
+  - candidato: univention
+    prove:
+      - ente: "Land Brandenburg, Ministero dell'istruzione (MBJS)"
+        paese: DE
+        data: 2026-09-16
+        tipo_atto: "bando TED 636215-2026 (descrive l'impianto UCS/UCS@school in esercizio dal 2019)"
+        url: https://ted.europa.eu/en/notice/636215-2026/pdf
+        autorevolezza: A
+        utenti: 20000
+        citazione: {testo: "auf Basis der Produkte Univention UCS und Univention UCS@School eine komplexe IT-Infrastruktur aufgebaut", rif: "5.1, descrizione"}
+        copia: "SA/ted-636215-2026.pdf sha256 193fd95f759f595b00a73d20b4d3d816a7bc349f5c7ecd83fb92c86509e81bc0"
+        verificato: 2026-12-16
+      - ente: "Land Mecklenburg-Vorpommern, Ministero dell'istruzione"
+        paese: DE
+        data: 2024-12-19
+        tipo_atto: "aggiudicazione TED 778515-2024 (licenza di Land UCS@school)"
+        url: https://ted.europa.eu/en/notice/778515-2024/pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "Landeslizenz (Landes-Subskription) des Produkts UCS@School Enterprise einschließlich eines umfassenden Produktsupports", rif: "2.1"}
+        copia: "SA/ted-778515-2024.pdf sha256 155f88f22fa7052134e9e0ad22a27d59880acaaad1b3a791686608888906c7cd"
+        verificato: 2026-12-16
+      - {ente: "Max-Planck-Gesellschaft; Stadt Chemnitz", paese: DE, data: 2025-08-01, tipo_atto: "aggiudicazioni TED 503992-2025 (15 licenze UCS, 220.000 €) e 398732-2025", url: "https://ted.europa.eu/en/notice/503992-2025/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Über die Beschaffung sollen 15 Univention Corporate Server Lizenzen beschafft werden.", rif: "2.1"}, copia: "SA/ted-503992-2025.pdf sha256 491587fdee46a3770f4b226a499e795c726105b6b66b8a90de613a393b38433f", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Gestione delle identità delle scuole di due Länder: i 20.000 sono docenti con casella OX gestiti dall'IDM UCS. In M-V la gara è senza concorrenza perché cambiare il sistema costerebbe troppo: un segnale di lock-in anche nell'open source."
+
+  - candidato: owncloud-ocis
+    prove:
+      - ente: "Ministerie van Defensie (Paesi Bassi)"
+        paese: NL
+        data: 2018-04-12
+        tipo_atto: "aggiudicazione TED 157138-2018 (ownCloud classico)"
+        url: https://ted.europa.eu/en/notice/157138-2018/pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "Onderhoud en Support OwnCloud software.", rif: "II.1.4"}
+        copia: "SA/ted-157138-2018.pdf sha256 133ee387377a8c97acd8deeec0a2d174979693223501115c384e190b394b6a22"
+        verificato: 2026-12-16
+      - ente: "Commissione europea, DG CONNECT (EOSC EU Node, lotto 3 a PSNC con ownCloud subappaltatore)"
+        paese: EU
+        data: 2023-11-24
+        tipo_atto: "aggiudicazione TED 712679-2023 + notizia ufficiale della Commissione che nomina i subappaltatori"
+        url: https://digital-strategy.ec.europa.eu/en/news/commission-announces-winners-eosc-procurement
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "Blue Safespring AB, EGI Foundation, CESNET z. s. p. o, and ownCloud GmbH.", rif: "paragrafo sul lotto 3"}
+        copia: "SA/ted-712679-2023.pdf sha256 b48caeb59e4ec66ad656f385a718737d6bea4d95c90f04a2dd25d11dea343000 (l'avviso TED non nomina ownCloud)"
+        verificato: 2026-12-16
+    esito_gate: superato
+    nota: "ownCloud classico ha adozione pubblica documentata; per oCIS la prova A è l'EOSC EU Node (ricerca, non amministrazione), e che vi si usi oCIS lo dice solo il produttore (C). Sciebo/CERN non verificati."
+
+  - candidato: seafile
+    prove:
+      - {ente: "Stiftung Naturschutz Schleswig-Holstein", paese: DE, data: 2022-08-17, tipo_atto: "bando TED 450584-2022", url: "https://ted.europa.eu/en/notice/450584-2022/pdf", autorevolezza: A, utenti: null, citazione: {testo: "auf denen ein Jitsi-Konferenz-Server und ein Seafile-Server betrieben wird.", rif: "II.2.4"}, copia: "SA/ted-450584-2022.pdf sha256 deb6f39e462649582d118fb4a0f3e6393c5c9ff287305134dd54f757172c8945", verificato: 2026-12-16}
+      - {ente: "Ministère de l'Intérieur (1 dichiarazione)", paese: FR, data: 2023-06-06, tipo_atto: "SILL, voce Seafile (id 401)", url: "https://code.gouv.fr/sill/detail?name=Seafile", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+      - {ente: "Università Mainz per tutte le università della Renania-Palatinato", paese: DE, data: null, tipo_atto: "pagine dei centri di calcolo (non atti)", url: "https://rz.rptu.de/en/support/aktuell/news/seafile-die-cloud-loesung-fuer-rheinland-pfaelzische-universitaeten-und-hochschulen", autorevolezza: C, utenti: null, citazione: null, copia: null, verificato: false}
+    esito_gate: superato
+    nota: "Adozione A piccola (una fondazione del Land, una dichiarazione SILL); l'uso più grande (atenei della Renania-Palatinato) risulta solo da pagine istituzionali."
+
+  - candidato: euro-office
+    prove:
+      - {ente: "IONOS, Nextcloud, XWiki e altri (lancio)", paese: null, data: 2026-03-27, tipo_atto: "comunicato del produttore", url: "https://nextcloud.com/blog/press_releases/industry-initiative-launches-euro-office-as-true-sovereign-office-suite/", autorevolezza: C, utenti: null, citazione: null, copia: null, verificato: false}
+    esito_gate: non superato
+    nota: "Prima versione stabile annunciata per il 09/06/2026; nessuna adozione da fonte A/B (la ricerca TED dà solo omonimi)."
+
+  - candidato: rocketchat
+    prove:
+      - ente: "Agenzia delle dogane bulgara (Агенция „Митници“)"
+        paese: BG
+        data: 2026-12-11
+        tipo_atto: "aggiudicazione TED 861338-2026 (procedura con lotto 14 Rocket.Chat; esito del lotto 14 non in questo avviso)"
+        url: https://ted.europa.eu/en/notice/861338-2026/pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "решение за сигурна писмена комуникация чрез обмен на съобщения Rocketchat", rif: "2.1, descrizione (lotto 14)"}
+        copia: "SA/ted-861338-2026.pdf sha256 7e8985cf8bff347ab9a8c00c40d52f92eb7e9e4e73b688bf4ff9f88d4347fabc"
+        verificato: 2026-12-16
+      - {ente: "MESR, MTE, Ministère de l'Intérieur, Univ. Lille e altri (6 organizzazioni)", paese: FR, data: 2018-01-01, tipo_atto: "SILL, voce Rocketchat (id 124)", url: "https://code.gouv.fr/sill/detail?name=Rocketchat", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Le dogane bulgare comprano supporto e nuove versioni per una soluzione Rocket.Chat già in uso. Sono licenze commerciali di un prodotto open core."
+
+  - candidato: mattermost
+    prove:
+      - ente: "Riigi Infosüsteemi Amet (RIA, Autorità estone dei sistemi informativi)"
+        paese: EE
+        data: 2026-06-15
+        tipo_atto: "aggiudicazione TED 408395-2026"
+        url: https://ted.europa.eu/en/notice/408395-2026/pdf
+        autorevolezza: A
+        utenti: 2000
+        citazione: {testo: "osta Mattermost instantsile Mattermost 12-kuulised litsentsid 2000 kasutaja perioodiks 01.07.2026 - 30.06.2027", rif: "2.1"}
+        copia: "SA/ted-408395-2026.pdf sha256 7b4de5eaf8e89658e28fdcce51dbe3fdcf4d2931ada75b673ab40f29ada1ce68"
+        verificato: 2026-12-16
+      - {ente: "Riigi Kaitseinvesteeringute Keskus (centro investimenti della difesa estone)", paese: EE, data: 2026-12-10, tipo_atto: "aggiudicazioni TED 863795-2026 (54.390 €) e 393111-2025 (62.965 €)", url: "https://ted.europa.eu/en/notice/863795-2026/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Mattermost litsentside soetamine vastavalt hankes olevatele dokumentidele.", rif: "2.1"}, copia: "SA/ted-863795-2026.pdf sha256 2127e1e3fd8003969f64990ba96402e0928ceaa4f941ba0c4db413f2739d9c77", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "2.000 utenti all'autorità estone dei sistemi informativi (159.640 €). Sono licenze Professional/Enterprise, cioè l'edizione non libera di un prodotto open core. Il listino PSN in Italia resta C."
+
+  - candidato: element-matrix
+    prove:
+      - ente: "Stato francese (Tchap, basato su Matrix)"
+        paese: FR
+        data: 2026-04-14
+        tipo_atto: "atto parlamentare, audizione DINUM (resoconto n. 25)"
+        url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+        autorevolezza: A
+        utenti: 400000
+        citazione: {testo: "compte aujourd’hui près de 800 000 comptes et dépasse les 400 000 utilisateurs récurrents", rif: "p. 4"}
+        copia: "SA/an-cenum2526025.pdf sha256 b1f75b598e5275a24918e6fd4aec06fe9b831245ab84168b9f7b4eba60bea8be"
+        verificato: 2026-12-16
+      - ente: "Bundesministerium der Verteidigung (area BMVg)"
+        paese: DE
+        data: 2024-09-10
+        tipo_atto: "atto parlamentare, risposta del governo, Drucksache 20/12836"
+        url: https://dserver.bundestag.de/btd/20/128/2012836.pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "Welche Bundesbehörden nutzen den BwMessenger zur internen Kommunikation?", rif: "risposta 1-3, tabella p. 3 di 5: GB BMVg «Ja» per BwMessenger"}
+        copia: "SA/bt-2012836.pdf sha256 f64fcc7899a6b3e8ef36c3a55b59218b454b2514f22ac3a92dbf17154a1d3d67"
+        verificato: 2026-12-16
+      - {ente: "Ministerium für Schule und Bildung NRW (Logineo NRW Messenger)", paese: DE, data: 2020-07-13, tipo_atto: "aggiudicazione TED 327257-2020", url: "https://ted.europa.eu/en/notice/327257-2020/pdf", autorevolezza: A, utenti: null, citazione: {testo: "den für Logineo NRW vorgesehenen Matrix-Messenger mit Riot-Clients vorab einzuführen", rif: "II.2.4"}, copia: "SA/ted-327257-2020.pdf sha256 537d51b61962e97309ef9b9bcd34558718d508e536c6f985c43328d0d200f3bf", verificato: 2026-12-16}
+      - {ente: "BWI GmbH (BundesMessenger per la PA)", paese: DE, data: 2024-07-10, tipo_atto: "bando TED 410579-2024 (concessione SaaS)", url: "https://ted.europa.eu/en/notice/410579-2024/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Sämtliche Softwareanteile des BundesMessengers werden als Open Source Software auf der Plattform OpenCoDE vom AG veröffentlicht.", rif: "2.1"}, copia: "SA/ted-410579-2024.pdf sha256 6b39c3d27b3b332445a4e29c737b4bbfdde712b192a702751f9b55cfee4d997a", verificato: 2026-12-16}
+      - {ente: "Continuity S.r.l. (servizio qualificato)", paese: IT, data: 2026-09-16, tipo_atto: "scheda ACN SA-7871 (offerta, non adozione)", url: "https://www.acn.gov.it/portale/w/sa-7871", autorevolezza: A, utenti: null, citazione: null, copia: "kb/pdf/alternative/acn_schede.csv", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Il caso Matrix più grande documentato da A è Tchap. Per BwMessenger nessun numero da fonte A (i «100.000 utenti» sono del produttore). Per NATO nessun atto trovato."
+
+  - candidato: jitsi
+    prove:
+      - ente: "Landesverwaltung Nordrhein-Westfalen"
+        paese: DE
+        data: 2020-07-07
+        tipo_atto: "atto parlamentare, risposta del governo del Land, Drucksache 17/10116"
+        url: https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD17-10116.pdf
+        autorevolezza: A
+        utenti: 460
+        citazione: {testo: "Jitsi Meet (intern/On-Premise) 460", rif: "risposta alla domanda 2, tabella «Arbeitsplätze»"}
+        copia: "SA/nrw-MMD17-10116.pdf sha256 ff1200592b03d5804e41af8b9b30411988e6cb1b22994c1bfb465e8e16a87b29"
+        verificato: 2026-12-16
+      - {ente: "Métropole de Lyon", paese: FR, data: 2021-06-25, tipo_atto: "aggiudicazione TED 320882-2021", url: "https://ted.europa.eu/en/notice/320882-2021/pdf", autorevolezza: A, utenti: null, citazione: {testo: "fourniture d'un nouveau service de visio-conférence (basé sur Jitsi)", rif: "II.1.4"}, copia: "SA/ted-320882-2021.pdf sha256 da96520bde3ee785cf64fe31b7f5fa1df79adeb2bfb75640e11b420c25495f72", verificato: 2026-12-16}
+      - {ente: "47 organizzazioni francesi (DINUM, CNRS, MTE...)", paese: FR, data: 2018-01-01, tipo_atto: "SILL, voce Jitsi Meet (id 67)", url: "https://code.gouv.fr/sill/detail?name=Jitsi%20Meet", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Uso diffuso ma su piccola scala per ente (460 postazioni in NRW nel 2020, contro 52.413 Cisco)."
+
+  - candidato: bigbluebutton
+    prove:
+      - {ente: "Land Brandenburg (ZIT-BB, Landesverwaltung)", paese: DE, data: 2023-07-19, tipo_atto: "bando TED 438650-2023", url: "https://ted.europa.eu/en/notice/438650-2023/pdf", autorevolezza: A, utenti: null, citazione: {testo: "für den Großteil des Bedarfs an Videokonferenzen in der Landesverwaltung Brandenburg", rif: "II.1.4"}, copia: "SA/ted-438650-2023.pdf sha256 1bee3fdc7cef038e585acf8d2d3618d4920b4c091a6dbe20bed76a588796857d", verificato: 2026-12-16}
+      - {ente: "BWI GmbH per la Bundeswehr", paese: DE, data: 2026-11-26, tipo_atto: "aggiudicazione TED 821776-2026", url: "https://ted.europa.eu/en/notice/821776-2026/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Wissenstransferleistungen für das OpenSource-Produkt BigBlueButton", rif: "5.1"}, copia: "SA/ted-821776-2026.pdf sha256 1909b5116e653a2aaa30ad3ea2405f73eaef3437196660bdfce070455cda36b9", verificato: 2026-12-16}
+      - {ente: "Continuity S.r.l. (servizio qualificato)", paese: IT, data: 2026-09-16, tipo_atto: "scheda ACN SA-7836 (offerta)", url: "https://www.acn.gov.it/portale/w/sa-7836", autorevolezza: A, utenti: null, citazione: null, copia: "kb/pdf/alternative/acn_schede.csv", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Piattaforma di videoconferenza della Landesverwaltung del Brandeburgo; nessun numero di utenti negli avvisi letti. Anche 14 organizzazioni nel SILL."
+
+  - candidato: openproject
+    prove:
+      - ente: "Informationstechnikzentrum Bund (ITZBund)"
+        paese: DE
+        data: 2026-11-06
+        tipo_atto: "aggiudicazione TED 777311-2026 (lotto 4, issue tracker open source, a OpenProject GmbH)"
+        url: https://ted.europa.eu/en/notice/777311-2026/pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "Obergrenze von 1.450 Instanzen und 150.776 Personenstunden", rif: "5.1, descrizione"}
+        copia: "SA/ted-777311-2026.pdf sha256 0a946972408bc918ca61def3d66bb9aa193122772077355947dad2182a013f73"
+        verificato: 2026-12-16
+      - {ente: "Stadt Köln", paese: DE, data: 2024-03-27, tipo_atto: "aggiudicazione TED 184700-2024 (rinnovo)", url: "https://ted.europa.eu/en/notice/184700-2024/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Vertragsverlängerung OpenProject SW Überlassung inkl. Pflege und DL", rif: "2.1"}, copia: "SA/ted-184700-2024.pdf sha256 9745979cccbb18975733ccd2e187c05363187ec9a5d10fc5374432b91b3ea74a", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Il contratto quadriennale del centro IT federale tedesco è la prova più forte. Anche 7 organizzazioni nel SILL (DGFiP referente)."
+
+  - candidato: xwiki
+    prove:
+      - {ente: "Università di Helsinki", paese: FI, data: 2026-09-29, tipo_atto: "avviso ex post TED 669666-2026 (verifica di sicurezza dei wiki XWiki)", url: "https://ted.europa.eu/en/notice/669666-2026/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Wiki työryhmäalueiden teknisenä alustana toimii XWiki.", rif: "2.1"}, copia: "SA/ted-669666-2026.pdf sha256 7c92628d77075f96eb40d70c5248f7f7f189d302bcbcc4ab2a5e2dc0543153de", verificato: 2026-12-16}
+      - {ente: "MTE e Ministère des Armées (referenti)", paese: FR, data: 2020-01-01, tipo_atto: "SILL, voce XWiki (id 214)", url: "https://code.gouv.fr/sill/detail?name=XWiki", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Adozione A piccola; la gara ITZBund per un wiki open source (TED 606506-2026, lotto 5) non nomina il prodotto e l'esito non è ancora pubblicato."
+
+  - candidato: stalwart
+    prove: []
+    esito_gate: non superato
+    nota: "Nessuna fonte A/B trovata: 0 avvisi TED, assente da SILL e ACN. Il finanziamento NLnet non è adozione."
+
+  - candidato: wire
+    prove:
+      - ente: "Amministrazione federale tedesca: BKAmt, BMF, BMI, BSI, BKA, AA, BMBF e molte altre autorità (Wire Bund)"
+        paese: DE
+        data: 2024-09-10
+        tipo_atto: "atto parlamentare, risposta del governo, Drucksache 20/12836"
+        url: https://dserver.bundestag.de/btd/20/128/2012836.pdf
+        autorevolezza: A
+        utenti: null
+        citazione: {testo: "Welche Bundesbehörden nutzen Wire (Bund) zur internen Kommunikation?", rif: "risposta 1-3, tabella pp. 1-5: 38 righe con «Ja» per Wire (Bund), comprese prove e piloti"}
+        copia: "SA/bt-2012836.pdf sha256 f64fcc7899a6b3e8ef36c3a55b59218b454b2514f22ac3a92dbf17154a1d3d67"
+        verificato: 2026-12-16
+      - {ente: "BSI (approvazione VS-NfD di Wire Bund)", paese: DE, data: null, tipo_atto: "certificazione di sicurezza (non adozione); nota solo dal blog del produttore", url: "https://wire.com/en/blog/vs-nfd-bsi-zulassung-secure-communication-explained", autorevolezza: C, utenti: null, citazione: null, copia: null, verificato: false}
+    esito_gate: superato
+    nota: "Uso diffuso nelle autorità federali tedesche, senza numeri di utenti. L'approvazione VS-NfD del BSI va verificata sulla lista ufficiale BSI prima di registrarla come A [da verificare]."
+
+  - candidato: zulip
+    prove:
+      - {ente: "Technische Universität München", paese: DE, data: null, tipo_atto: "pagina dei casi d'uso del produttore", url: "https://zulip.com/use-cases/", autorevolezza: C, utenti: null, citazione: null, copia: null, verificato: false}
+    esito_gate: non superato
+    nota: "Nessuna fonte A/B trovata: TED dà solo omonimi, assente da SILL e ACN. Ci sono istanze in università e al CNR, ma nessun atto."
+
+  - candidato: mailcow
+    prove: []
+    esito_gate: non superato
+    nota: "Nessuna fonte A/B trovata: 0 avvisi TED, assente da SILL e ACN."
+
+  - candidato: grist
+    prove:
+      - {ente: "38 organizzazioni francesi (ANCT, DINUM, MI, Eurométropole de Strasbourg, MEF...)", paese: FR, data: 2023-11-28, tipo_atto: "SILL, voce Grist (id 465)", url: "https://code.gouv.fr/sill/detail?name=Grist", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json sha256 13ba27b95355a1102b904b5ad78e1fed04d683b3c9b6f61cc4bfe1df931053f2", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Solo il SILL: 38 organizzazioni dichiaranti, con 8 referenti tra cui ANCT e DINUM. Nessuna gara o numero di utenti da fonte A/B (TED dà solo omonimi)."
+
+  - candidato: proton
+    prove: []
+    esito_gate: non superato
+    nota: "Non applicabile: il server di Proton non è open source, quindi non è un candidato da adottare in casa. Adozione non ricercata."
+
+  - candidato: apache-openoffice
+    prove:
+      - {ente: "Comune di Agrinio", paese: GR, data: 2020-02-28, tipo_atto: "bando TED 98762-2020 (voce di una fornitura)", url: "https://ted.europa.eu/en/notice/98762-2020/pdf", autorevolezza: A, utenti: 5, citazione: {testo: "Apache OpenOffice Τεμ. 5", rif: "allegato tecnico"}, copia: "SA/ted-98762-2020.pdf sha256 0faca5a0e541a393e35fdfa761ea72cd3d6ea1a629c9eb2b0286ae9c1bbfd510", verificato: 2026-12-16}
+    esito_gate: incerto
+    nota: "Ultima versione 4.1.16 del 10/11/2025 (C, openoffice.apache.org); i verbali ASF di febbraio 2025 indicano attività bassa. L'unica prova A è marginale: 5 postazioni."
+
+  - candidato: etherpad
+    prove:
+      - {ente: "Heinrich-Böll-Stiftung", paese: DE, data: 2019-04-30, tipo_atto: "aggiudicazione TED 201636-2019", url: "https://ted.europa.eu/en/notice/201636-2019/pdf", autorevolezza: A, utenti: null, citazione: {testo: "1 Mediawikis, ein URL-Shortener-Service und ein Etherpad.", rif: "II.2.4"}, copia: "SA/ted-201636-2019.pdf sha256 1e659bc5eeaa73a768d53b3455818a9d930c7552b52c3214997183f3ba5bcbf2", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Prova debole: una fondazione politica, non una PA. Etherpad non è nel SILL."
+
+  - candidato: keycloak
+    prove:
+      - {ente: "Ministère de la Santé (referente), CNRS, ILL, AP-HP", paese: FR, data: 2019-01-01, tipo_atto: "SILL, voce Keycloak (id 73)", url: "https://code.gouv.fr/sill/detail?name=Keycloak", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+      - {ente: "ITZBund", paese: DE, data: 2022-07-05, tipo_atto: "bando TED 363086-2022 (Keycloak come competenza richiesta)", url: "https://ted.europa.eu/en/notice/363086-2022/pdf", autorevolezza: A, utenti: null, citazione: {testo: "relevanten Technologien wie Keycloak", rif: "p. 16"}, copia: "SA/ted-363086-2022.pdf sha256 25b5cd61fe07255752a5e13e4335d57fd6c0f6da423fe85d5d2069858d918f87", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Componente infrastrutturale molto diffuso. Le prove A trovate sono il SILL e i requisiti di gara: nessun atto lo indica come sistema di identità principale di un ente, con numeri."
+
+  - candidato: linshare
+    prove:
+      - {ente: "DGITM (1 dichiarazione di uso)", paese: FR, data: 2023-10-17, tipo_atto: "SILL, voce LinShare (id 444)", url: "https://code.gouv.fr/sill/detail?name=LinShare", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: incerto
+    nota: "Una sola dichiarazione di un agente nel SILL; 0 avvisi TED."
+
+  - candidato: dovecot
+    prove:
+      - {ente: "Deutscher Bundestag", paese: DE, data: 2022-11-08, tipo_atto: "aggiudicazione TED 618141-2022", url: "https://ted.europa.eu/en/notice/618141-2022/pdf", autorevolezza: A, utenti: null, citazione: {testo: "Open-Source E-Mailsysteme (Postfix und Dovecot für die Protokolle SMTP und IMAP)", rif: "II.2.4"}, copia: "SA/ted-618141-2022.pdf sha256 b2639522906e33764dfaffe14640f840b814d90f3a38f1bbcfb3dbc1e1ef616b", verificato: 2026-12-16}
+      - {ente: "CentraleSupélec, Ministère de l'Intérieur", paese: FR, data: 2022-05-13, tipo_atto: "SILL, voce Dovecot (id 244)", url: "https://code.gouv.fr/sill/detail?name=Dovecot", autorevolezza: A, utenti: null, citazione: null, copia: "SA/sill-full.json", verificato: 2026-12-16}
+    esito_gate: superato
+    nota: "Al Bundestag Dovecot fa da IMAP accanto a Exchange per la groupware. È anche il server IMAP di OX in Schleswig-Holstein (KB)."
+
+  - candidato: cyrus
+    prove: []
+    esito_gate: non superato
+    nota: "Nessuna fonte A/B trovata: la ricerca TED dà solo omonimi, assente da SILL e ACN. Un caso del produttore Univention (Basilea) documenta un'uscita da Cyrus verso Dovecot."
+  - candidato: thunderbird
+    prove:
+      - {ente: "Land Schleswig-Holstein", paese: DE, data: 2025-10-06, tipo_atto: "comunicato del Land", url: "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2025/IV/251006_ox-umstellung-abschluss", autorevolezza: A, utenti: 40000, citazione: {testo: "mehr als 40.000 Postfächern", rif: "KB top5-alternative.md § 5.2 (passaggio a «Open-Xchange und Thunderbird»)"}, copia: null, verificato: "KB"}
+    esito_gate: superato
+    nota: "Aggiunta dal coordinatore: client di posta del cambio dello Schleswig-Holstein."
+  - candidato: kopano
+    prove:
+      - {ente: "Deutscher Bundestag; Office of Public Works (IE)", paese: DE, data: 2018, tipo_atto: "avvisi TED 265923-2018, 470938-2018, 383108-2017 (trovati con FT=\"kopano\", non letti)", url: "https://ted.europa.eu/en/notice/265923-2018/pdf", autorevolezza: A, utenti: null, citazione: null, copia: "kb/pdf/selezione-adozione/ted-extra-kopano.json", verificato: false}
+    esito_gate: incerto
+    nota: "Avvisi trovati ma non letti; il progetto è comunque fuori per i cancelli G2-G3 (repository archiviato dal 2022)."
+  - candidato: horde
+    prove: []
+    esito_gate: non superato
+    nota: "TED FT=\"horde groupware\": 0 avvisi (16/12/2026)."
+  - candidato: group-office
+    prove: []
+    esito_gate: non superato
+    nota: "TED FT=\"group-office\": 31 avvisi, tutti omonimi (16/12/2026)."
+  - candidato: mailu
+    prove: []
+    esito_gate: non superato
+    nota: "TED FT=\"mailu\": 2.352 avvisi, omonimi (16/12/2026); nessuna fonte A/B."
