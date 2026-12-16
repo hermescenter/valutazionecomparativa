@@ -113,7 +113,8 @@ Analisi economiche ed econometriche collegate al costo totale di possesso (TCO) 
 Valutazioni comparative di riferimento per le soluzioni proprietarie più usate nella PA, a partire da Microsoft 365 e Google Workspace (D-39). Richiesta di Fabio del 15/12/2026; seguito di #69.
 
 - {:.fatto} Obiettivi iniziali: Microsoft 365 e Google Workspace; la prima classifica per spesa è ritirata ([#74](https://github.com/hermescenter/valutazionecomparativa/issues/74)).
-- {:.da} Metodo di costruzione: analisi funzionale, alternative, TCO, costo di uscita, casi studio ([#75](https://github.com/hermescenter/valutazionecomparativa/issues/75)).
+- {:.fatto} Ricerca dei lavori già fatti in Italia e in Europa e [pagina delle fonti e del metodo]({{ '/riferimenti/fonti.html' | relative_url }}): fonti verificate sull'originale, ciascuna con la parte del metodo che riusa ([#80](https://github.com/hermescenter/valutazionecomparativa/issues/80)).
+- {:.corso} Metodo di costruzione: analisi funzionale, alternative, TCO, costo di uscita, casi studio ([#75](https://github.com/hermescenter/valutazionecomparativa/issues/75)).
 - {:.da} Documenti su Microsoft 365 ([#77](https://github.com/hermescenter/valutazionecomparativa/issues/77)) e Google Workspace ([#78](https://github.com/hermescenter/valutazionecomparativa/issues/78)).
 - {:.da} Base di conoscenza e skill LLM che vi si appoggia ([#76](https://github.com/hermescenter/valutazionecomparativa/issues/76)).
 - {:.da} Le altre soluzioni, un ticket ciascuna; revisione di esperti e pubblicazione come dati aperti.

@@ -1,7 +1,7 @@
 ---
 title: Documenti di riferimento
 description: "Programma e roadmap dei documenti di valutazione comparativa di riferimento per le soluzioni software proprietarie più usate nella PA, a partire da Microsoft 365 e Google Workspace: analisi funzionale, alternative open source, TCO e costo di uscita, casi studio, con le fonti di ogni affermazione."
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Documenti di riferimento
@@ -33,7 +33,8 @@ Un ente non copia il documento: lo **adatta** al suo caso (esigenze, dimensioni,
 <div class="vc-fase" markdown="1">
 
 - {:.fatto} **A. Obiettivi iniziali:** Microsoft 365 e Google Workspace (decisione D-39). Una prima classifica per spesa dai CIG ANAC è stata ritirata perché classificava male i prodotti ([#74]({{ site.repo }}/issues/74)).
-- {:.da} **B. Metodo** di costruzione, versionato: schema del documento, regole delle fonti, analisi funzionale, alternative, TCO e costo di uscita, casi studio ([#75]({{ site.repo }}/issues/75)).
+- {:.fatto} **A2. Lavori già fatti:** ricerca in Italia e in Europa; le fonti più autorevoli, verificate sull'originale, e la parte del metodo che ciascuna dà sono nella pagina [Microsoft 365 e Google Workspace: le fonti e il metodo]({{ '/riferimenti/fonti.html' | relative_url }}) ([#80]({{ site.repo }}/issues/80)).
+- {:.corso} **B. Metodo** di costruzione, versionato: schema del documento, regole delle fonti, analisi funzionale, alternative, TCO e costo di uscita, casi studio ([#75]({{ site.repo }}/issues/75)).
 - {:.da} **C. I primi due documenti:** Microsoft 365 ([#77]({{ site.repo }}/issues/77)) e Google Workspace ([#78]({{ site.repo }}/issues/78)), per collaudare il metodo. Le alternative sono in gran parte le stesse.
 - {:.da} **D. Base di conoscenza** in `dati/riferimenti/` e **skill LLM** che vi si appoggia ([#76]({{ site.repo }}/issues/76)).
 - {:.da} **E. Le altre soluzioni** più usate, scelte dopo i primi due documenti, un ticket ciascuna.
@@ -62,4 +63,4 @@ Le alternative si verificano nel lavoro su ciascun documento.
 8. Casi studio con fonti.
 9. Conclusioni per scenario (ente piccolo, medio, grande) e limiti.
 
-Il metodo definitivo è in [#75]({{ site.repo }}/issues/75).
+Il metodo definitivo è in [#75]({{ site.repo }}/issues/75). Non parte da zero: per ogni parte riusa la fonte migliore già esistente (matrice funzionale di Zurigo e BFH, prove d'uso della Cancelleria federale svizzera, modello del costo di uscita di Digdir, costo per postazione della Cour des comptes, DPIA olandesi, schema di sovranità della Commissione europea). La mappa completa è nella pagina [le fonti e il metodo]({{ '/riferimenti/fonti.html' | relative_url }}).
