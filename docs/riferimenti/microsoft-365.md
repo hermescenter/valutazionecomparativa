@@ -55,6 +55,13 @@ Scala ripresa dallo studio di Zurigo e BFH: **nella suite**; **componente open s
 {% for s in d.sintesi %}| {{ s.nome }} | {{ s.tutti.coperti }} | {{ s.tutti.parziale }} | {{ s.tutti.non_disponibile }} | {{ s.tutti.non_verificato }} | **{{ s.essenziali.coperti }}** | {{ s.essenziali.parziale }} |
 {% endfor %}
 
+**Il nucleo** ({{ d.n_nucleo }} requisiti: requisiti minimi Consip PRINCO, obblighi di legge, funzioni quotidiane; decisione D-42), verificato cella per cella contro la definizione del requisito, non contro tutte le funzioni di Microsoft 365. I requisiti non soddisfatti si chiudono quasi sempre con un componente open source standard o con il contratto del fornitore: le giornate necessarie sono nel costo (sezione 6).
+
+| alternativa | nucleo soddisfatto (su {{ d.n_nucleo }}) | non soddisfatto | da provare in laboratorio | requisiti da chiudere |
+|---|---|---|---|---|
+{% for s in d.sintesi %}{% assign n = s.nucleo_verificato %}| {{ s.nome }} | **{{ n.soddisfatti }}** | {{ n.non_soddisfatti }} | {{ n.non_verificati }} | {{ n.elenco_no | join: ", " }} |
+{% endfor %}
+
 **Requisiti coperti per area** (nella suite o con componenti open source):
 
 | area | {% for s in d.sintesi %}{{ s.id }} | {% endfor %}

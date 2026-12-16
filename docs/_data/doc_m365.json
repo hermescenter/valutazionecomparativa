@@ -136,6 +136,34 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 40,
+    "non_soddisfatti": 21,
+    "non_verificati": 2,
+    "elenco_no": [
+     "POSTA-09",
+     "POSTA-15",
+     "CHAT-01",
+     "CHAT-02",
+     "CHAT-04",
+     "CHAT-05",
+     "CHAT-08",
+     "VIDEO-02",
+     "OFF-01",
+     "OFF-02",
+     "OFF-03",
+     "OFF-04",
+     "OFF-05",
+     "OFF-06",
+     "OFF-12",
+     "OFF-13",
+     "OFF-16",
+     "ID-06",
+     "SIC-16",
+     "SIC-23",
+     "SIC-24"
+    ]
    }
   },
   {
@@ -250,6 +278,18 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 54,
+    "non_soddisfatti": 5,
+    "non_verificati": 4,
+    "elenco_no": [
+     "FILE-08",
+     "FILE-14",
+     "EXIT-01",
+     "SIC-16",
+     "SIC-23"
+    ]
    }
   },
   {
@@ -364,6 +404,26 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 48,
+    "non_soddisfatti": 13,
+    "non_verificati": 2,
+    "elenco_no": [
+     "POSTA-08",
+     "POSTA-09",
+     "POSTA-15",
+     "CHAT-04",
+     "VIDEO-02",
+     "OFF-12",
+     "FILE-07",
+     "FILE-08",
+     "FILE-14",
+     "EXIT-01",
+     "SIC-16",
+     "SIC-23",
+     "SIC-24"
+    ]
    }
   },
   {
@@ -478,6 +538,18 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 56,
+    "non_soddisfatti": 5,
+    "non_verificati": 2,
+    "elenco_no": [
+     "POSTA-09",
+     "POSTA-15",
+     "VIDEO-02",
+     "OFF-12",
+     "SIC-23"
+    ]
    }
   },
   {
@@ -592,6 +664,20 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 50,
+    "non_soddisfatti": 7,
+    "non_verificati": 6,
+    "elenco_no": [
+     "POSTA-09",
+     "POSTA-15",
+     "OFF-12",
+     "EXIT-01",
+     "SIC-23",
+     "SIC-24",
+     "SIC-28"
+    ]
    }
   },
   {
@@ -706,6 +792,19 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 56,
+    "non_soddisfatti": 6,
+    "non_verificati": 1,
+    "elenco_no": [
+     "POSTA-09",
+     "POSTA-15",
+     "VIDEO-02",
+     "SIC-23",
+     "SIC-24",
+     "SIC-28"
+    ]
    }
   },
   {
@@ -820,6 +919,24 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 50,
+    "non_soddisfatti": 11,
+    "non_verificati": 2,
+    "elenco_no": [
+     "POSTA-08",
+     "POSTA-09",
+     "VIDEO-02",
+     "OFF-12",
+     "FILE-08",
+     "ID-01",
+     "ID-07",
+     "AMM-01",
+     "SIC-23",
+     "SIC-24",
+     "SIC-28"
+    ]
    }
   },
   {
@@ -934,6 +1051,19 @@
      "non_verificato": 0,
      "coperti": 4
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 57,
+    "non_soddisfatti": 6,
+    "non_verificati": 0,
+    "elenco_no": [
+     "POSTA-09",
+     "VIDEO-02",
+     "OFF-12",
+     "SIC-23",
+     "SIC-24",
+     "SIC-28"
+    ]
    }
   },
   {
@@ -1048,6 +1178,22 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 49,
+    "non_soddisfatti": 9,
+    "non_verificati": 5,
+    "elenco_no": [
+     "POSTA-09",
+     "POSTA-15",
+     "VIDEO-02",
+     "OFF-12",
+     "FILE-08",
+     "EXIT-01",
+     "SIC-16",
+     "SIC-23",
+     "SIC-24"
+    ]
    }
   },
   {
@@ -1162,6 +1308,16 @@
      "non_verificato": 0,
      "coperti": 0
     }
+   },
+   "nucleo_verificato": {
+    "soddisfatti": 56,
+    "non_soddisfatti": 3,
+    "non_verificati": 4,
+    "elenco_no": [
+     "VIDEO-02",
+     "SIC-16",
+     "SIC-23"
+    ]
    }
   }
  ],
@@ -1456,7 +1612,9 @@
        "aut": "C",
        "rif": "README (ultimo push 11/12/2026, tag v1.6.74)"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: casella di almeno 1 GB. Dipende dal disco del Mail Server (Dovecot); una quota per casella non è documentata."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -1795,7 +1953,9 @@
        "aut": "C",
        "rif": "Mail, Overview"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: messaggi da 10 MB. Il limite di Postfix del Mail Server non è documentato nelle pagine lette."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -1993,7 +2153,9 @@
        "aut": "A",
        "rif": "Beilage 1, § 4.5, p. 8"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: colloquio con protocolli standard. IMAPS, POP3S e SMTP di invio esistono e si accendono nella configurazione; il BOSS ha usato Thunderbird con password per applicazione."
     },
     "OPENXCHANGE": {
      "stato": "nella_suite",
@@ -2117,7 +2279,9 @@
        "aut": "C",
        "rif": "OX App Suite middleware 8.x, «CalDAV and CardDAV» (pagina segnata «deprecated»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: interfaccia web sicura e sincronizzazione con i dispositivi mobili. Messagerie è una webmail (OX App Suite) con CalDAV/CardDAV. L'app mobile nativa è una caratteristica ulteriore."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -2309,7 +2473,9 @@
        "aut": "C",
        "rif": "OX App Suite middleware 8.x, «CalDAV and CardDAV» (pagina segnata «deprecated»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: accesso dai client di posta desktop e mobili. La Messagerie usa Dovecot (IMAP) e Postfix, più CalDAV/CardDAV di OX: Thunderbird o Outlook vi si collegano. Attenzione: il nuovo modulo Messages esclude IMAP."
     },
     "NEXTCLOUD": {
      "stato": "componente_open_terzi",
@@ -2474,7 +2640,9 @@
        "aut": "C",
        "rif": "«Éditer les utilisateurs externes», 5.7"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: liste di distribuzione gestite centralmente. I gruppi con indirizzo di posta, creati dall'amministratore o importati da AD/LDAP, fanno da liste. La restrizione dei mittenti è una facciata."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -2501,7 +2669,10 @@
        "aut": "C",
        "rif": "README, People v1.27.2 del 24/11/2026, licenza MIT"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: liste di distribuzione gestite centralmente. Sono in roadmap DINUM; People gestisce caselle e alias, non liste.",
+     "come_coprirlo": "Gruppi LDAP espansi da Postfix (ldap_table con special_result_attribute) o alias con più destinatari; per liste grandi Mailman 3 (GPL)."
     },
     "NEXTCLOUD": {
      "stato": "componente_open_terzi",
@@ -2533,7 +2704,9 @@
        "aut": "C",
        "rif": "pagina Workspace, Mails"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: liste di distribuzione gestite centralmente. L'amministratore crea gruppi di posta nel Mail Server, senza limite di numero. La restrizione dei mittenti è una facciata."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -2554,7 +2727,9 @@
        "aut": "B",
        "rif": "Anhang 1, Tabelle 20, p. 46 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: gestione centralizzata delle liste di distribuzione. Le liste sono oggetti dell'IAM Nubus; Zurigo le dà «già disponibili»."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -2570,7 +2745,10 @@
        "aut": "C",
        "rif": "access(5), azioni di rifiuto (Postfix 3.11)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: liste di distribuzione gestite centralmente. OX ha solo liste personali o condivise nella rubrica; le liste centrali sono alias di Postfix senza gestione (come per La Suite).",
+     "come_coprirlo": "Gruppi LDAP espansi da Postfix (ldap_table con special_result_attribute) o Mailman 3 (GPL) per le liste grandi; restrizione dei mittenti con access(5)."
     },
     "SH-STACK": {
      "stato": "nella_suite",
@@ -2636,7 +2814,10 @@
        "aut": "C",
        "rif": "cartella parent/ldap del ramo release/5.7 (importazione ed export LDAP)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: liste dinamiche. Nessuna funzione in BlueMind.",
+     "come_coprirlo": "Gruppi calcolati nella directory dell'ente (overlay dynlist di OpenLDAP o gruppi dinamici AD) importati dalla sincronizzazione di BlueMind; oppure ldap_table di Postfix sul server Edge."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -2658,7 +2839,10 @@
        "aut": "A",
        "rif": "allegato 4, tab. 6, pp. 88–89 (dipendenze della brique Messagerie; elenco ricostruito dalle righe della tabella)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: liste dinamiche. Nessuna funzione nella suite.",
+     "come_coprirlo": "Una tabella LDAP di Postfix con query_filter sugli attributi (es. (&(ou=Ragioneria)(objectClass=person))) o special_result_attribute con URL LDAP, una per lista; oppure l'overlay dynlist di OpenLDAP. Nessun programma nuovo: configurazione dell'MTA e una convenzione sugli attributi."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -2669,7 +2853,10 @@
        "aut": "C",
        "rif": "Features"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Il nucleo PRINCO 2 chiede liste generate da criteri dell'ente. Nextcloud non ha un server di posta; nel server di terzi (Postfix/Dovecot) le liste dinamiche non sono pronte.",
+     "come_coprirlo": "Una tabella LDAP di Postfix con query_filter sugli attributi (es. (&(ou=Ragioneria)(objectClass=person))) o special_result_attribute con URL LDAP, una per lista; oppure l'overlay dynlist di OpenLDAP. Nessun programma nuovo: configurazione dell'MTA e una convenzione sugli attributi."
     },
     "ONLYOFFICE": {
      "stato": "non_disponibile",
@@ -2680,17 +2867,26 @@
        "aut": "C",
        "rif": "Mail aliases and groups"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: liste dinamiche. I gruppi del Mail Server sono statici.",
+     "come_coprirlo": "Una tabella LDAP di Postfix con query_filter sugli attributi (es. (&(ou=Ragioneria)(objectClass=person))) o special_result_attribute con URL LDAP, una per lista; oppure l'overlay dynlist di OpenLDAP. Nessun programma nuovo: configurazione dell'MTA e una convenzione sugli attributi."
     },
     "OPENDESK": {
      "stato": "non_verificato",
      "come": "Nessuna fonte su liste dinamiche calcolate dagli attributi LDAP. Da provare in laboratorio (regole di Nubus o script sul REST API UDM).",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: liste dinamiche da criteri. Nubus assegna i membri dei gruppi solo a mano; nessun gruppo dinamico.",
+     "come_coprirlo": "Una tabella LDAP di Postfix con query_filter sugli attributi (es. (&(ou=Ragioneria)(objectClass=person))) o special_result_attribute con URL LDAP, una per lista; oppure l'overlay dynlist di OpenLDAP. Nessun programma nuovo: configurazione dell'MTA e una convenzione sugli attributi. In openDesk va fatto nei valori Helm di Postfix, oppure con uno script sulla UDM REST API che aggiorna i gruppi dagli attributi."
     },
     "OPENXCHANGE": {
      "stato": "non_disponibile",
      "come": "Né OX né Dovecot/Postfix calcolano liste dinamiche dagli attributi anagrafici (sede, ufficio): nella documentazione letta (product guide 8.55, user guide 8.54) non c'è una funzione simile. Si ripiega con uno script che rigenera gli alias dalla directory dell'ente.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: liste dinamiche. Né OX né Postfix/Dovecot le hanno pronte.",
+     "come_coprirlo": "Una tabella LDAP di Postfix con query_filter sugli attributi (es. (&(ou=Ragioneria)(objectClass=person))) o special_result_attribute con URL LDAP, una per lista; oppure l'overlay dynlist di OpenLDAP. Nessun programma nuovo: configurazione dell'MTA e una convenzione sugli attributi."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -2701,7 +2897,10 @@
        "aut": "C",
        "rif": "9.3.4.4 Management of mail groups"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Il nucleo chiede liste generate da criteri dell'ente. In UCS/Nubus i gruppi di posta seguono i membri assegnati, non gli attributi.",
+     "come_coprirlo": "Una tabella LDAP di Postfix con query_filter sugli attributi (es. (&(ou=Ragioneria)(objectClass=person))) o special_result_attribute con URL LDAP, una per lista; oppure l'overlay dynlist di OpenLDAP. Nessun programma nuovo: configurazione dell'MTA e una convenzione sugli attributi."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -2712,7 +2911,10 @@
        "aut": "C",
        "rif": "introduzione; controlli sul mittente openList … domainRestrictedList"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: liste dinamiche. Le liste di Twake Mail seguono i gruppi LDAP; i gruppi dinamici vanno configurati nella directory.",
+     "come_coprirlo": "Una tabella LDAP di Postfix con query_filter sugli attributi (es. (&(ou=Ragioneria)(objectClass=person))) o special_result_attribute con URL LDAP, una per lista; oppure l'overlay dynlist di OpenLDAP. Nessun programma nuovo: configurazione dell'MTA e una convenzione sugli attributi."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -2778,7 +2980,9 @@
        "aut": "C",
        "rif": "Univention, OX Connector 3.2.2, indice del capitolo «Usage» (risorse prenotabili di OX App Suite)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: rubrica globale con l'anagrafica. La Global Address Book di OX contiene un contatto per ogni utente del contesto, alimentata dal provisioning."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -2810,7 +3014,9 @@
        "aut": "C",
        "rif": "Mail, Overview"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: rubrica globale con l'anagrafica. Utenti e gruppi arrivano da LDAP/AD nel modulo People, che fa da rubrica del portale nella posta; ci sono anche rubriche CardDAV. L'accesso dei client esterni è una facciata."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -3143,7 +3349,9 @@
        "aut": "C",
        "rif": "Calendar, Overview"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: condivisione di rubrica, agenda e cartelle personali. L'agenda si condivide con utenti o gruppi; le cartelle di Documents si condividono (FILE-02 in matrice); la rubrica People è comune al portale. La delega della casella è una facciata."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -3217,7 +3425,9 @@
        "aut": "C",
        "rif": "introduzione"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: condivisione di rubrica, agenda e cartelle personali. Delega della posta (IMAP) e condivisione dei file sì; la condivisione dell'agenda in Twake Calendar non è documentata."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -3610,7 +3820,10 @@
        "aut": "C",
        "rif": "pagina «Écosystème technologique» (anche LiveCollaboration di Orange Business, W'Sweet, Jalios, eXo, Vade, Altospam, XiVO)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: quarantena consultabile. BlueMind non ha antispam né antivirus.",
+     "come_coprirlo": "Proxmox Mail Gateway (AGPL-3.0) davanti all'MTA: quarantena dello spam con accesso dell'utente tramite LDAP/AD e rapporto periodico. In alternativa la quarantena di Amavis con un'interfaccia di consultazione."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -3647,7 +3860,10 @@
        "aut": "A",
        "rif": "allegato 3, tab. 5, p. 86 (Messagerie, 1° semestre 2026)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: quarantena consultabile. SpamAssassin, Amavis e ClamAV filtrano; la quarantena per l'utente non è documentata (migliorie in roadmap).",
+     "come_coprirlo": "Proxmox Mail Gateway (AGPL-3.0) davanti all'MTA: quarantena dello spam con accesso dell'utente tramite LDAP/AD e rapporto periodico. In alternativa la quarantena di Amavis con un'interfaccia di consultazione."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -3663,7 +3879,10 @@
        "aut": "C",
        "rif": "introduzione"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Il nucleo chiede una quarantena centralizzata consultabile dall'utente. Rspamd e ClamAV filtrano, ma la quarantena per l'utente non c'è.",
+     "come_coprirlo": "Proxmox Mail Gateway (AGPL-3.0) davanti all'MTA: quarantena dello spam con accesso dell'utente tramite LDAP/AD e rapporto periodico. In alternativa la quarantena di Amavis con un'interfaccia di consultazione."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -3674,7 +3893,10 @@
        "aut": "C",
        "rif": "README (ultimo push 11/12/2026, tag v1.6.74)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: quarantena consultabile dall'utente. SpamAssassin e ClamAV filtrano; c'è solo la cartella spam.",
+     "come_coprirlo": "Proxmox Mail Gateway (AGPL-3.0) davanti all'MTA: quarantena dello spam con accesso dell'utente tramite LDAP/AD e rapporto periodico. In alternativa la quarantena di Amavis con un'interfaccia di consultazione."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -3695,7 +3917,10 @@
        "aut": "C",
        "rif": "CHANGELOG, release 1.14.0 (22/04/2026)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: quarantena consultabile dall'utente. ClamAV respinge i messaggi infetti, ma la quarantena non è documentata e il phishing non va in quarantena (Zurigo).",
+     "come_coprirlo": "Proxmox Mail Gateway (AGPL-3.0) davanti all'MTA: quarantena dello spam con accesso dell'utente tramite LDAP/AD e rapporto periodico. In alternativa la quarantena di Amavis con un'interfaccia di consultazione."
     },
     "OPENXCHANGE": {
      "stato": "componente_open_terzi",
@@ -3748,7 +3973,10 @@
        "aut": "C",
        "rif": "README"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: quarantena consultabile dall'utente. Rspamd e ClamAV come estensioni di James; quarantena non documentata.",
+     "come_coprirlo": "Proxmox Mail Gateway (AGPL-3.0) davanti all'MTA: quarantena dello spam con accesso dell'utente tramite LDAP/AD e rapporto periodico. In alternativa la quarantena di Amavis con un'interfaccia di consultazione."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -3792,12 +4020,16 @@
        "aut": "C",
        "rif": "«Les services», 5.7, tabella dei servizi (nessun servizio di chat, antispam o antivirus)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "DSN e MDN: l'utente chiede accusé de réception o di lettura dalla composizione; l'MTA è Postfix (RFC 3464). La console di tracciamento è una facciata."
     },
     "CARBONIO": {
      "stato": "non_verificato",
      "come": "Ricevute di lettura e tracciamento dei messaggi per l'amministratore: non trovati nella documentazione letta. Il tracciamento si fa sui log di Postfix.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "MDN: richiesta della ricevuta di lettura nell'interfaccia web (anche regolabile per COS). DSN: le genera l'MTA Postfix di Carbonio (RFC 3464). zmmsgtrace ricostruisce il percorso dei messaggi per l'amministratore. La richiesta di DSN di consegna positiva dall'interfaccia web non è documentata."
     },
     "LASUITE": {
      "stato": "non_verificato",
@@ -3808,7 +4040,9 @@
        "aut": "A",
        "rif": "allegato 4, tab. 6, pp. 88–89 (dipendenze della brique Messagerie; elenco ricostruito dalle righe della tabella)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "DSN da Postfix e richiesta della ricevuta di lettura in OX App Suite, componenti della Messagerie."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -3819,17 +4053,23 @@
        "aut": "C",
        "rif": "sezione «Local IMAP and SMTP servers»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Il nucleo chiede DSN e MDN. Le DSN (RFC 3464) le genera Postfix, l'MTA della soluzione; la ricevuta di lettura (MDN) si chiede dal compositore di Nextcloud Mail. Il tracciamento con console è una facciata di Microsoft 365, non del nucleo."
     },
     "ONLYOFFICE": {
      "stato": "non_verificato",
      "come": "Ricevute di lettura e tracciamento dei messaggi da parte dell'amministratore: non documentati nelle pagine lette.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "DSN da Postfix (componente del Mail Server, RFC 3464) e richiesta della ricevuta di lettura nel modulo Mail."
     },
     "OPENDESK": {
      "stato": "non_verificato",
      "come": "Ricevute di lettura in OX e registri di Postfix probabili, ma il tracciamento dei messaggi per l'amministratore non è documentato. Da provare.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "DSN da Postfix e richiesta di ricevuta di lettura in OX App Suite (componente di openDesk)."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -3845,7 +4085,9 @@
        "aut": "C",
        "rif": "Mail Log plugin"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "DSN da Postfix (RFC 3464) e richiesta della ricevuta di lettura in OX. La console di tracciamento è una facciata."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -3861,12 +4103,16 @@
        "aut": "C",
        "rif": "Mail Log plugin"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "DSN generate da Postfix (RFC 3464) e richiesta della ricevuta di lettura (MDN) in OX. La console di tracciamento è una facciata."
     },
     "TWAKE": {
      "stato": "non_verificato",
      "come": "Ricevute di lettura (MDN) e tracciamento dei messaggi per l'amministratore non trovati nella documentazione letta.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: DSN e MDN. Non trovati nella documentazione letta di Twake Mail."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -3877,7 +4123,9 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, «Log files»; inoltro a syslog/SIEM («Centralized Logging and Auditing»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Il nucleo chiede DSN e MDN. Le DSN le genera Postfix, l'MTA di Zimbra (RFC 3464); la ricevuta di lettura si chiede e si restituisce dal client web. Il tracciamento con console è una facciata."
     }
    }
   },
@@ -3922,7 +4170,9 @@
        "aut": "A",
        "rif": "allegato 4, tab. 6, pp. 88–89 (dipendenze della brique Messagerie; elenco ricostruito dalle righe della tabella)"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: supporto S/MIME. OX lo offre con OX Guard secondo la configurazione, ma per la Messagerie DINUM Guard non risulta."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -3938,7 +4188,9 @@
     "ONLYOFFICE": {
      "stato": "non_verificato",
      "come": "S/MIME nel modulo Mail: non documentato. Con Thunderbird (terzi) è possibile, ma senza fonte letta qui.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: supporto S/MIME (RFC 1847). Il modulo Mail non lo documenta; con un client desktop via IMAP è possibile, ma senza fonte letta."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -3954,7 +4206,9 @@
        "aut": "C",
        "rif": "CHANGELOG, release 1.x"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 chiede il supporto degli standard S/MIME. In openDesk v1.21.1 la capability S/MIME di OX è legata all'interruttore della cifratura, con OX Guard attivo di serie; la guida OX ammette S/MIME accanto a PGP. Nota: la matrice cita solo l'opzione di prova «smime.test» e va corretta; licenza del backend di Guard [da verificare]."
     },
     "OPENXCHANGE": {
      "stato": "nella_suite",
@@ -4007,7 +4261,9 @@
        "aut": "C",
        "rif": "introduzione"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: S/MIME. Twake cifra con OpenPGP; S/MIME solo da un client desktop, senza fonte letta."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -4277,7 +4533,9 @@
        "aut": "C",
        "rif": "API Workspace, Backend REST API"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: relay SMTP per gli applicativi. Il Mail Server è Postfix con SMTP autenticato; un'applicazione invia con una casella di servizio. Le quote di invio massivo si configurano in Postfix."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -4427,7 +4685,9 @@
        "aut": "C",
        "rif": "README, Messages v0.10.0 del 29/09/2026 (ANCT, «La Suite territoriale»), licenza MIT"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: importazione massiva via IMAP con imapsync o con un utente master di Dovecot; Messages importa anche MBOX (beta)."
     },
     "NEXTCLOUD": {
      "stato": "componente_open_terzi",
@@ -4454,7 +4714,9 @@
        "aut": "C",
        "rif": "Mail, Overview (aggregatore di caselle esterne POP/IMAP)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: importazione massiva in formato aperto. IMAP è aperto; il Mail Server ha la sincronizzazione IMAP e imapsync copia le caselle."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -4475,7 +4737,9 @@
        "aut": "A",
        "rif": "Beilage 1, § 1.3, p. 3"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: importazione massiva in formato aperto. IMAP è aperto; imapsync copia le caselle con le credenziali dell'utente (o un utente master di Dovecot). La modalità di migrazione con password principale è solo Enterprise."
     },
     "OPENXCHANGE": {
      "stato": "nella_suite",
@@ -4723,7 +4987,9 @@
        "aut": "C",
        "rif": "«MDM - Mobile Device Management», 5.7"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Sincronizzazione con Exchange ActiveSync, con approvazione e cancellazione remota. I criteri sul dispositivo sono fuori perimetro."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -4755,7 +5021,9 @@
        "aut": "C",
        "rif": "OX App Suite middleware 8.x, «CalDAV and CardDAV» (pagina segnata «deprecated»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Sincronizzazione con IMAP e CalDAV/CardDAV di OX; i criteri sul dispositivo sono fuori perimetro."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -4771,7 +5039,9 @@
        "aut": "C",
        "rif": "README"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Il nucleo è la sincronizzazione di posta, agenda e contatti con i dispositivi mobili; i criteri sul dispositivo sono fuori perimetro (gestione dei dispositivi). IMAP, CalDAV e CardDAV con DAVx⁵ o le app native bastano."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -4787,7 +5057,9 @@
        "aut": "C",
        "rif": "Export calendars to devices"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Sincronizzazione con IMAP, CalDAV per le agende e rubriche CardDAV; ActiveSync e criteri sul dispositivo sono fuori perimetro."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -4808,7 +5080,9 @@
        "aut": "B",
        "rif": "§ 3.3.2.2, p. 28"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Sincronizzazione con IMAP, CalDAV e CardDAV («CalDAV ist voll unterstützt»); i criteri sul dispositivo sono fuori perimetro."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -4829,7 +5103,9 @@
        "aut": "B",
        "rif": "Tabelle 29, Synchronisation mit mobilen Endgeräten, p. 52 (openDesk)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Sincronizzazione con IMAP, CalDAV e CardDAV (con Web Push dalla 8.54); ActiveSync e criteri sul dispositivo sono fuori perimetro."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -4850,7 +5126,9 @@
        "aut": "B",
        "rif": "Tabelle 29, Synchronisation mit mobilen Endgeräten, p. 52 (openDesk)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Sincronizzazione con IMAP, CalDAV e CardDAV sulle app native; i criteri sul dispositivo sono fuori perimetro."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -4866,7 +5144,9 @@
        "aut": "C",
        "rif": "descrizione del repository (GPL-3.0), 30/11/2026"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Posta sull'app mobile con push; agenda e contatti con CalDAV/CardDAV (Twake Sync). Criteri sul dispositivo fuori perimetro."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -4942,7 +5222,9 @@
        "aut": "A",
        "rif": "allegato 4, tab. 6, pp. 88–89 (dipendenze della brique Messagerie; elenco ricostruito dalle righe della tabella)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: recupero dei messaggi in OX con lazy_expunge di Dovecot e backup delle caselle con dsync (componenti della Messagerie). Va configurato."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -4953,7 +5235,9 @@
        "aut": "C",
        "rif": "introduzione"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: capacità di ripristinare i dati. Con Dovecot: lazy_expunge per i messaggi cancellati e doveadm backup (dsync) per le caselle."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -4969,7 +5253,9 @@
        "aut": "C",
        "rif": "Control Panel, Backup («Backup for migration to DocSpace»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: backup e ripristino del portale dal Control Panel, con i dati del Mail Server."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -4985,7 +5271,9 @@
        "aut": "B",
        "rif": "p. 28"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: l'amministratore recupera i messaggi cancellati con keepPurged; openDesk documenta tutti gli archivi dati per il backup e il ripristino. Il ripristino per singolo utente manca (Zurigo): è una facciata, il ripristino dopo un incidente c'è."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -5001,7 +5289,9 @@
        "aut": "C",
        "rif": "Lazy Expunge Plugin"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: recupero dei messaggi per 14 giorni (lazy_expunge) e backup delle caselle con dsync."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -5017,7 +5307,9 @@
        "aut": "C",
        "rif": "Lazy Expunge Plugin"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: recupero dei messaggi per 14 giorni in OX con lazy_expunge e backup delle caselle con dsync."
     },
     "TWAKE": {
      "stato": "nella_suite",
@@ -5385,7 +5677,9 @@
        "aut": "C",
        "rif": "README, Calendars v0.2.0 del 12/11/2026, licenza MIT"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: fissare appuntamenti con gli utenti della rubrica. La vista di pianificazione di OX mostra gli impegni dei partecipanti."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -5412,7 +5706,9 @@
        "aut": "C",
        "rif": "Calendar, Overview"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: appuntamenti con gli utenti della rubrica. Si invitano gli utenti all'evento e partono gli inviti. La vista della disponibilità è una facciata."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -5476,7 +5772,9 @@
        "aut": "C",
        "rif": "README «Goals» (esn-sabre), release 1.4.4 del 07/12/2026"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: appuntamenti con gli utenti della rubrica. Il calendario manda gli inviti ai partecipanti e notifica le risposte. La disponibilità dei colleghi è una facciata."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -6154,7 +6452,9 @@
        "aut": "C",
        "rif": "OX App Suite middleware 8.x, «CalDAV and CardDAV» (pagina segnata «deprecated»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: rubrica personale e liste di distribuzione personali. Ci sono in OX. I contatti esterni comuni sono una facciata."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -6426,7 +6726,10 @@
        "aut": "C",
        "rif": "pagina «Écosystème technologique» (anche LiveCollaboration di Orange Business, W'Sweet, Jalios, eXo, Vade, Altospam, XiVO)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: messaggi istantanei. BlueMind non ha una chat.",
+     "come_coprirlo": "Attivare Nextcloud Talk (AGPL-3.0) nel Nextcloud già collegato a BlueMind per i file (FILE-01 «componente_open_terzi»), con lo stesso accesso unico: chat uno a uno e di gruppo, stato impostabile, link ai file di Nextcloud, client web, desktop e mobile. In alternativa Matrix/Element."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -6623,7 +6926,10 @@
        "aut": "C",
        "rif": "pagina «Écosystème technologique» (anche LiveCollaboration di Orange Business, W'Sweet, Jalios, eXo, Vade, Altospam, XiVO)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: gruppi e stanze. Nessuna chat.",
+     "come_coprirlo": "Coperto dallo stesso intervento di CHAT-01."
     },
     "CARBONIO": {
      "stato": "parziale",
@@ -6639,7 +6945,9 @@
        "aut": "C",
        "rif": "Carbonio CE, componente Chats"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: creazione di gruppi. La guida utente descrive le chat di gruppo. I canali tematici con file sono una facciata (e restano in conflitto tra scheda ACN e documentazione)."
     },
     "LASUITE": {
      "stato": "nella_suite",
@@ -6671,7 +6979,9 @@
        "aut": "C",
        "rif": "dipendenze"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Il nucleo PRINCO 2 è creare e partecipare a gruppi. Talk ha conversazioni di gruppo e Teams (Circles) raggruppa persone, file e calendari. La gerarchia team > canali è una facciata di Microsoft Teams."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -6687,7 +6997,9 @@
        "aut": "C",
        "rif": "pagina Rooms: collaboration rooms, public rooms, virtual data rooms, custom"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: creare gruppi e stanze. Talk ha stanze di chat. I canali con file sono una facciata."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -6703,7 +7015,9 @@
        "aut": "B",
        "rif": "Anhang 1, Tabelle 48, p. 65 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: creazione di gruppi. Spazi e stanze di Element, «già disponibili» per Zurigo. L'integrazione dei file è una facciata."
     },
     "OPENXCHANGE": {
      "stato": "componente_open_terzi",
@@ -6761,7 +7075,9 @@
        "aut": "C",
        "rif": "README, tabella dei flag"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: creare gruppi. Spazi e stanze Matrix in Twake Chat. Gli spazi di squadra con file e agenda sono facciate."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -6982,12 +7298,17 @@
        "aut": "C",
        "rif": "pagina «Écosystème technologique» (anche LiveCollaboration di Orange Business, W'Sweet, Jalios, eXo, Vade, Altospam, XiVO)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: stato di presenza. Nessuna chat.",
+     "come_coprirlo": "Coperto dallo stesso intervento di CHAT-01."
     },
     "CARBONIO": {
      "stato": "non_verificato",
      "come": "Stato di presenza: non trovato nella documentazione né nelle pagine delle funzioni.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: personalizzazione dello stato. Lo stato degli altri utenti c'è (l'amministratore decide se è visibile), ma non è documentato che l'utente possa impostarlo."
     },
     "LASUITE": {
      "stato": "non_verificato",
@@ -6998,7 +7319,10 @@
        "aut": "C",
        "rif": "README, tchap-web 4.25.0-rc.1 del 15/12/2026, licenza AGPL-3.0"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: personalizzazione dello stato. Tchap spegne la presenza su tutti i server di produzione; lo stato impostabile esiste solo come funzione sperimentale di Element.",
+     "come_coprirlo": "Nell'installazione propria accendere la presenza di Synapse e del client; per lo stato scelto dall'utente serve la funzione sperimentale di Element o un piccolo sviluppo nel fork Tchap."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -7020,7 +7344,9 @@
        "aut": "C",
        "rif": "Talk, Overview"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: personalizzazione dello stato. Talk mostra chi è in linea; uno stato impostabile dall'utente non è documentato."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -7031,7 +7357,9 @@
        "aut": "C",
        "rif": "functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: personalizzazione dello stato. La presenza Matrix si accende nella configurazione, ma non è documentato che l'utente possa impostare lo stato in Element (in Tchap la funzione è solo sperimentale)."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -7047,7 +7375,9 @@
        "aut": "C",
        "rif": "User Guide 8.54, 3.8, p. 55"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: personalizzazione dello stato. OX ha uno stato di presenza impostato dall'utente (online, assente, occupato, invisibile) visibile agli altri. Il legame con il calendario è una facciata."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -7068,12 +7398,16 @@
        "aut": "C",
        "rif": "Talk, Calls (Nextcloud 36)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Il nucleo PRINCO 2 è personalizzare lo stato di presenza. In Nextcloud (parte della soluzione) l'utente imposta lo stato in linea; Matrix permette di impostare lo stato e un messaggio. Il legame con il calendario è una facciata."
     },
     "TWAKE": {
      "stato": "non_verificato",
      "come": "La presenza Matrix esiste nel protocollo; la presenza nella posta e lo stato impostabile in Twake non sono documentati.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: stato impostabile. La presenza Matrix esiste nel protocollo e si accende in Synapse; lo stato impostabile in Twake Chat non è documentato."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -7089,7 +7423,9 @@
        "aut": "C",
        "rif": "Chat Admin Guide, «Resource Sizing» (Advanced Chat = Zulip)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: personalizzazione dello stato. Zimbra Chat mostra la presenza e permette all'utente di impostare uno stato personalizzato (anche «invisibile»). Solo Network Edition, come tutta la chat."
     }
    }
   },
@@ -7117,12 +7453,17 @@
        "aut": "C",
        "rif": "pagina «Écosystème technologique» (anche LiveCollaboration di Orange Business, W'Sweet, Jalios, eXo, Vade, Altospam, XiVO)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Scenario BOSS 6. Nessuna chat.",
+     "come_coprirlo": "Coperto dallo stesso intervento di CHAT-01."
     },
     "CARBONIO": {
      "stato": "non_verificato",
      "come": "Chat legata al documento e file allegati in chat: non trovati nella documentazione letta.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 6: si invia in chat un file di Carbonio Files (link generato in automatico); l'upload di file in chat e chiamate si abilita per COS."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -7138,7 +7479,9 @@
        "aut": "A",
        "rif": "p. 62"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 6: si condividono file nelle riunioni Visio (spenta di serie, si accende) e link ai documenti nei salotti Tchap. Manca l'integrazione tra moduli (Cour des comptes): è una facciata."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -7181,7 +7524,9 @@
        "aut": "A",
        "rif": "Beilage 2, § 1.2 e scenario 6, p. 9"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 6 svolto su openDesk con voto 5,26/6, con problemi nella condivisione dalla chat."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -7202,7 +7547,9 @@
        "aut": "C",
        "rif": "User Guide 8.54, 11.2.2 Sharing data, p. 324"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 6: con Element (componente della soluzione, CHAT-01) si condivide il link a un file; lo stesso schema (openDesk) ha preso 5,26/6 nel BOSS, con problemi nella condivisione dalla chat."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -7223,7 +7570,9 @@
        "aut": "C",
        "rif": "Talk, Integrations [titolo pagina; contenuto da rileggere]"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 6 «chat con riferimento a un documento»: con Element e il link di Nextcloud lo scenario è stato svolto con voto 5,26/6, pur con problemi nella condivisione dalla chat."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -7234,7 +7583,9 @@
        "aut": "C",
        "rif": "README, elenco funzioni (ver. 10.0)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 6: in Twake Chat si inviano file e link di condivisione del Drive; commenti e chat anche dentro l'editor."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -7250,7 +7601,9 @@
        "aut": "C",
        "rif": "User Guide Modern Web App, «Document editing from Briefcase»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 6 «chat con riferimento a un documento»: nella chat si caricano documenti nei messaggi, e il file di Briefcase si condivide con un link. La conversazione legata al documento è una facciata."
     }
    }
   },
@@ -7601,7 +7954,10 @@
        "aut": "C",
        "rif": "pagina «Écosystème technologique» (anche LiveCollaboration di Orange Business, W'Sweet, Jalios, eXo, Vade, Altospam, XiVO)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: chat da browser o client. Nessuna chat.",
+     "come_coprirlo": "Coperto dallo stesso intervento di CHAT-01."
     },
     "CARBONIO": {
      "stato": "parziale",
@@ -7617,7 +7973,9 @@
        "aut": "C",
        "rif": "scheda SA-2270, «Caratteristiche funzionali»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: uso da browser o da client PC. Il client web c'è; ci sono anche le app mobili. Il client desktop è una facciata."
     },
     "LASUITE": {
      "stato": "nella_suite",
@@ -7655,7 +8013,9 @@
        "aut": "C",
        "rif": "Talk, Using instant messenger"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: uso da browser o da client PC. Talk si usa come client web."
     },
     "OPENDESK": {
      "stato": "componente_open_terzi",
@@ -7745,7 +8105,9 @@
        "aut": "C",
        "rif": "Chat Admin Guide, «Basic Chat Vs. Advanced Chat Comparisons» (righe 13 e 20)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: uso «attraverso un comune browser web oppure» un client PC. Il client web basta; app desktop e mobili sono facciate."
     }
    }
   },
@@ -8126,12 +8488,17 @@
        "aut": "C",
        "rif": "«La souscription BlueMind», 5.7: account «Collaboratif»; «Collaboratif + Visio» fino a 100 partecipanti"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 3: 500 partecipanti. BlueMind Video arriva a 100; i motori collegati non sono provati a 500.",
+     "come_coprirlo": "Jitsi con più videobridge in cascata (relay, «secure octo») per la stessa riunione, oppure LiveKit (Apache-2.0, motore di La Suite Visio) su un nodo dedicato: il produttore misura 10 relatori e 3.000 ascoltatori in una stanza su 16 core. Poi prova di carico con 500 partecipanti."
     },
     "CARBONIO": {
      "stato": "non_verificato",
      "come": "Nessun numero massimo di partecipanti nelle fonti ufficiali. Va misurato.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 3: 500 partecipanti. Nessun massimo nelle fonti ufficiali; i requisiti hardware dicono solo che dipende dai partecipanti. I partecipanti esterni sono solo nell'edizione Workspace."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -8147,7 +8514,10 @@
        "aut": "C",
        "rif": "README «Features», Meet v1.40.0 del 16/12/2026, licenza MIT"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 3: 500 partecipanti. Visio dichiara fino a 150.",
+     "come_coprirlo": "Nodo LiveKit dedicato e dimensionato (il produttore misura 3.000 ascoltatori con 10 relatori su 16 core), poi prova di carico con 500 partecipanti."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -8168,7 +8538,10 @@
        "aut": "C",
        "rif": "Scaling beyond 5-20 users in a call"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 3 chiede riunioni fino a 500 partecipanti. Talk regge circa 20 persone senza HPB e 30-50 con l'HPB.",
+     "come_coprirlo": "Jitsi con più videobridge in cascata (relay, «secure octo») per la stessa riunione, oppure LiveKit (Apache-2.0, motore di La Suite Visio) su un nodo dedicato: il produttore misura 10 relatori e 3.000 ascoltatori in una stanza su 16 core. Poi prova di carico con 500 partecipanti."
     },
     "ONLYOFFICE": {
      "stato": "componente_open_terzi",
@@ -8205,7 +8578,10 @@
        "aut": "C",
        "rif": "Scaling, riga Jitsi"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 3: 500 partecipanti. Installazione standard 75-100; 100-150 per videobridge (BOSS).",
+     "come_coprirlo": "Jitsi con più videobridge in cascata (relay, «secure octo») per la stessa riunione, oppure LiveKit (Apache-2.0, motore di La Suite Visio) su un nodo dedicato: il produttore misura 10 relatori e 3.000 ascoltatori in una stanza su 16 core. Poi prova di carico con 500 partecipanti."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -8226,7 +8602,10 @@
        "aut": "C",
        "rif": "DevOps Guide (scalable setup)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 3: 500 partecipanti. Jitsi standard 75-100 (Zurigo), 100-150 per ponte video (BOSS).",
+     "come_coprirlo": "Jitsi con più videobridge in cascata (relay, «secure octo») per la stessa riunione, oppure LiveKit (Apache-2.0, motore di La Suite Visio) su un nodo dedicato: il produttore misura 10 relatori e 3.000 ascoltatori in una stanza su 16 core. Poi prova di carico con 500 partecipanti."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -8247,7 +8626,10 @@
        "aut": "B",
        "rif": "p. 42, Tabelle 16"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 3 chiede 500 partecipanti. Le prove pubbliche di Jitsi arrivano a 75-150 per ponte video, senza prove di carico.",
+     "come_coprirlo": "Jitsi con più videobridge in cascata (relay, «secure octo») per la stessa riunione, oppure LiveKit (Apache-2.0, motore di La Suite Visio) su un nodo dedicato: il produttore misura 10 relatori e 3.000 ascoltatori in una stanza su 16 core. Poi prova di carico con 500 partecipanti."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -8258,12 +8640,18 @@
        "aut": "C",
        "rif": "README «Features», v1.40.0 del 16/12/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 3: 500 partecipanti. Meet dichiara stabilità «+100 p.».",
+     "come_coprirlo": "Nodo LiveKit dedicato e dimensionato, poi prova di carico con 500 partecipanti."
     },
     "ZIMBRA": {
      "stato": "non_verificato",
      "come": "Dipende da Jitsi installato a parte; nessun dato nella documentazione Zimbra.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 3: riunioni fino a 500 partecipanti. Zimbra si appoggia a un Jitsi esterno; nessun dato oltre 75-150 per ponte video.",
+     "come_coprirlo": "Jitsi con più videobridge in cascata (relay, «secure octo») per la stessa riunione, oppure LiveKit (Apache-2.0, motore di La Suite Visio) su un nodo dedicato: il produttore misura 10 relatori e 3.000 ascoltatori in una stanza su 16 core. Poi prova di carico con 500 partecipanti."
     }
    }
   },
@@ -8625,7 +9013,9 @@
        "aut": "C",
        "rif": "«Intégrer les visioconférences avec Jitsi», 5.7 (anche BBB, LiveKit, Nextcloud Talk, Pexip, Teams, Webex, Zoom)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: registrazione. Con Jitsi collegato (VIDEO-01 in matrice) la registrazione locale salva un file webm; Jibri sul server."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -8736,7 +9126,9 @@
        "aut": "B",
        "rif": "p. 40, Tabelle 10, Aufzeichnung: openDesk senza funzione propria nella CE; stato Open-Source-Drittunternehmens-Lösung"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: registrazione della conferenza. Jitsi registra in locale (webm) o sul server con Jibri. Il salvataggio automatico nello spazio file è una facciata."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -8757,7 +9149,9 @@
        "aut": "C",
        "rif": "FAQ, Record using the native feature"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Il nucleo PRINCO 2 è la registrazione audio/video della conferenza: Jibri sul server, la registrazione locale di Jitsi oppure OpenTalk. Il salvataggio nello spazio file dell'ente è una facciata."
     },
     "TWAKE": {
      "stato": "componente_open_terzi",
@@ -8778,7 +9172,9 @@
     "ZIMBRA": {
      "stato": "non_verificato",
      "come": "Registrazione: dipende dall'istanza Jitsi (Jibri) installata a parte; nessuna integrazione con Briefcase documentata.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: registrazione della conferenza. Con Jitsi (componente della soluzione, VIDEO-01) la registrazione locale salva un file webm; Jibri registra sul server. Il salvataggio in Briefcase è una facciata."
     }
    }
   },
@@ -10361,7 +10757,9 @@
        "aut": "C",
        "rif": "pagina «Écosystème technologique» (anche LiveCollaboration di Orange Business, W'Sweet, Jalios, eXo, Vade, Altospam, XiVO)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: audio e videoconferenze con uno o più utenti. BlueMind crea dall'agenda riunioni su Jitsi, LiveKit, BBB o Talk. L'avvio dalla chat è una facciata."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -10415,7 +10813,9 @@
        "aut": "C",
        "rif": "Jitsi plugin"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: audio e videoconferenze con uno o più utenti. Con Jitsi (componente della soluzione, VIDEO-01) e il plugin degli editor. L'avvio dalla chat è una facciata."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -10801,7 +11201,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Scenario BOSS 2: nessun editor in BlueMind.",
+     "come_coprirlo": "Collabora Online (MPL-2.0, immagine CODE) collegato al Nextcloud già affiancato per i file (app richdocuments): scrittura contemporanea, commenti e revisioni, ODF nativo; LibreOffice sui PC per PDF/A-1b. Copre OFF-01…06, 13, 16."
     },
     "CARBONIO": {
      "stato": "componente_open_terzi",
@@ -10983,7 +11386,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Scenario BOSS 2: nessun editor.",
+     "come_coprirlo": "Coperto dallo stesso intervento di OFF-01."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -11190,7 +11596,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Scenario BOSS 2: nessun editor.",
+     "come_coprirlo": "Coperto dallo stesso intervento di OFF-01."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -11311,7 +11720,9 @@
        "aut": "C",
        "rif": "Collabora Office 26.04.6, 10/12/2026"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 2: OX Documents (modulo AGPL di OX) modifica i documenti insieme ad altri in tempo reale con il servizio Realtime II; in alternativa Collabora. Va installato, non costruito."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -11332,7 +11743,9 @@
        "aut": "C",
        "rif": "FAQ, How many users can work on a document at the same time?"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 2: la scrittura contemporanea c'è nel browser con Collabora (voto 5,72/6 nel BOSS, cursori visibili per Zurigo). La coautoria nel LibreOffice desktop è una facciata."
     },
     "TWAKE": {
      "stato": "componente_open_terzi",
@@ -11392,7 +11805,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Linee guida AgID: ODF. Nessun editor.",
+     "come_coprirlo": "Coperto dallo stesso intervento di OFF-01."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -11424,7 +11840,9 @@
        "aut": "C",
        "rif": "README «Features», Drive v1.3.0 del 14/12/2026, licenza MIT"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Linee guida AgID: produrre in ODF. Docs esporta in .odt; l'editor WOPI (Collabora o OnlyOffice) e LibreOffice, componenti della soluzione, scrivono ODF."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -11461,7 +11879,9 @@
        "aut": "C",
        "rif": "Supported formats (fogli), riga ODS: modifica dopo conversione in OOXML"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Linee guida AgID: produrre in ODF. L'editor salva in ODT, ODS e ODP (dopo conversione interna da OOXML). La fedeltà va provata, ma la funzione c'è."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -11535,7 +11955,9 @@
        "aut": "C",
        "rif": "README «Components», core"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Linee guida AgID: produrre in ODF. L'editor OnlyOffice converte e salva in ODT, ODS, ODP."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -11574,7 +11996,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Linee guida AgID: PDF/A. Nessun editor.",
+     "come_coprirlo": "Coperto dallo stesso intervento di OFF-01."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -11611,7 +12036,9 @@
        "aut": "C",
        "rif": "README, avviso, Docs v6.1.1 del 26/11/2026"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Linee guida AgID: PDF/A. LibreOffice (componente della soluzione) esporta PDF/A-1b, 2b e 3b; Collabora anche PDF/A-4 (Zurigo)."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -11723,7 +12150,9 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, pacchetto «Zimbra OnlyOffice»; entitlement DocumentEditingAccountsLimit («Zimbra Office»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Linee guida AgID: PDF/A-1. LibreOffice sul PC, previsto dalla matrice accanto a Zimbra Office, esporta PDF/A-1b."
     }
    }
   },
@@ -11751,7 +12180,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Scenario BOSS 2: commenti e revisioni. Nessun editor.",
+     "come_coprirlo": "Coperto dallo stesso intervento di OFF-01."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -11788,7 +12220,9 @@
        "aut": "A",
        "rif": "allegato 3, tab. 5, p. 86 (Docs, 2° semestre 2026)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 2: commenti in Docs; revisioni (accetta/rifiuta) nell'editor WOPI o in LibreOffice. In Docs il tracciamento è «bientôt disponible»."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -11799,7 +12233,9 @@
        "aut": "B",
        "rif": "Tabelle 46, p. 64 del PDF"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 2 (lavoro comune su un documento): commenti e revisioni ci sono in Collabora/LibreOffice; nei fogli di calcolo il tracciamento è arrivato con Collabora 26.04.4. Zurigo segnalava limiti sulla versione precedente."
     },
     "ONLYOFFICE": {
      "stato": "nella_suite",
@@ -11905,7 +12341,9 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, pacchetto «Zimbra OnlyOffice»; entitlement DocumentEditingAccountsLimit («Zimbra Office»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 2: commenti e revisioni. Zimbra Office è ONLYOFFICE, che ha commenti e revisioni (Track Changes, accetta/rifiuta). Solo Network Edition."
     }
    }
   },
@@ -12708,7 +13146,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "EN 301 549 § 11.8.2: nessun editor; con Collabora la verifica guidata c'è solo per i testi.",
+     "come_coprirlo": "Nel breve: esportare in PDF/UA e validare con un verificatore libero (es. veraPDF) e regole interne sui modelli. Nel medio: finanziare l'estensione del verificatore di LibreOffice/Collabora a Calc e Impress (sviluppo a monte, come chiede l'art. 69 CAD per il riuso)."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -12735,7 +13176,10 @@
        "aut": "C",
        "rif": "README «Why use Docs?», Docs v6.1.1 del 26/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "EN 301 549 § 11.8.2: Docs e OnlyOffice non hanno un verificatore; Collabora e LibreOffice solo per i testi.",
+     "come_coprirlo": "Scegliere Collabora come editor WOPI (verificatore nei testi) e coprire fogli e presentazioni come per le altre soluzioni. Nel breve: esportare in PDF/UA e validare con un verificatore libero (es. veraPDF) e regole interne sui modelli. Nel medio: finanziare l'estensione del verificatore di LibreOffice/Collabora a Calc e Impress (sviluppo a monte, come chiede l'art. 69 CAD per il riuso)."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -12746,7 +13190,10 @@
        "aut": "B",
        "rif": "§ 8.5, p. 53 del PDF"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "EN 301 549 § 11.8.2: gli strumenti di creazione devono permettere e guidare la produzione di contenuti accessibili. Il verificatore di Collabora/LibreOffice lavora sui documenti di testo; per fogli e presentazioni non c'è. Caso limite: per i testi il nucleo è soddisfatto.",
+     "come_coprirlo": "Nel breve: esportare in PDF/UA e validare con un verificatore libero (es. veraPDF) e regole interne sui modelli. Nel medio: finanziare l'estensione del verificatore di LibreOffice/Collabora a Calc e Impress (sviluppo a monte, come chiede l'art. 69 CAD per il riuso)."
     },
     "ONLYOFFICE": {
      "stato": "non_verificato",
@@ -12762,7 +13209,10 @@
        "aut": "C",
        "rif": "Accessibility, alternative text (citazione troncata: «text»)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "EN 301 549 § 11.8.2: nessun verificatore di accessibilità negli editor; solo il testo alternativo.",
+     "come_coprirlo": "Nel breve: esportare in PDF/UA e validare con un verificatore libero (es. veraPDF) e regole interne sui modelli. Nel medio: finanziare l'estensione del verificatore di LibreOffice/Collabora a Calc e Impress (sviluppo a monte, come chiede l'art. 69 CAD per il riuso)."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -12799,7 +13249,10 @@
        "aut": "B",
        "rif": "Tabelle 33, p. 55 del PDF (openDesk)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "EN 301 549 § 11.8.2: con LibreOffice/Collabora la verifica guidata c'è solo per i testi; OX Documents non documenta un verificatore.",
+     "come_coprirlo": "Nel breve: esportare in PDF/UA e validare con un verificatore libero (es. veraPDF) e regole interne sui modelli. Nel medio: finanziare l'estensione del verificatore di LibreOffice/Collabora a Calc e Impress (sviluppo a monte, come chiede l'art. 69 CAD per il riuso)."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -12820,12 +13273,18 @@
        "aut": "B",
        "rif": "Tabelle 33, p. 55 del PDF (openDesk)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "EN 301 549 § 11.8.2: la verifica guidata c'è in Writer e in Collabora per i testi, non per fogli e presentazioni.",
+     "come_coprirlo": "Nel breve: esportare in PDF/UA e validare con un verificatore libero (es. veraPDF) e regole interne sui modelli. Nel medio: finanziare l'estensione del verificatore di LibreOffice/Collabora a Calc e Impress (sviluppo a monte, come chiede l'art. 69 CAD per il riuso)."
     },
     "TWAKE": {
      "stato": "non_verificato",
      "come": "Verifica di accessibilità dei documenti non documentata nelle pagine lette.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "no",
+     "nucleo_motivo": "EN 301 549 § 11.8.2: nessun verificatore di accessibilità negli editor.",
+     "come_coprirlo": "Nel breve: esportare in PDF/UA e validare con un verificatore libero (es. veraPDF) e regole interne sui modelli. Nel medio: finanziare l'estensione del verificatore di LibreOffice/Collabora a Calc e Impress (sviluppo a monte, come chiede l'art. 69 CAD per il riuso)."
     },
     "ZIMBRA": {
      "stato": "componente_open_terzi",
@@ -12864,7 +13323,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Scenario BOSS 1: nessun editor.",
+     "come_coprirlo": "Coperto dallo stesso intervento di OFF-01."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -12901,7 +13363,9 @@
        "aut": "C",
        "rif": "descrizione del repository (nessun rilascio), licenza MIT"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 1: il foglio di calcolo c'è in Fichiers con OnlyOffice (o Collabora) e in LibreOffice. Docs e Grist non bastano da soli."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -13033,7 +13497,9 @@
        "aut": "C",
        "rif": "pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math; MPL-2.0)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 1 «lavorare con i file»: i fogli di calcolo XLSX e ODS si modificano in Briefcase con l'editor; LibreOffice Calc sul PC. Pivot e funzioni avanzate sono facciate."
     }
    }
   },
@@ -13352,7 +13818,10 @@
        "aut": "D",
        "rif": "caso del produttore, Pont-Audemer e CC Pont-Audemer Val de Risle, 24/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Scenario BOSS 5: nessun editor.",
+     "come_coprirlo": "Coperto dallo stesso intervento di OFF-01."
     },
     "CARBONIO": {
      "stato": "nella_suite",
@@ -13389,7 +13858,9 @@
        "aut": "C",
        "rif": "pagina Fichiers"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 5: presentazioni in Fichiers con OnlyOffice e in LibreOffice Impress."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -13506,7 +13977,9 @@
        "aut": "C",
        "rif": "pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math; MPL-2.0)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 5 «preparare la riunione»: presentazioni PPTX e ODP nell'editor e in LibreOffice Impress."
     }
    }
   },
@@ -15297,7 +15770,9 @@
        "aut": "C",
        "rif": "User Guide, Briefcase, «Managing multiple versions»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: spazio di almeno 1 TB. Briefcase usa la quota della casella, che l'amministratore fissa per COS o per account: è un'impostazione. Va dimensionato lo storage."
     }
    }
   },
@@ -15341,7 +15816,9 @@
        "aut": "C",
        "rif": "changelog 26.6.0, quota unica per Mail, Files e Chat"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: cartelle condivise con permessi di lettura e scrittura. Ruoli Viewer ed Editor e link in lettura o scrittura. La quota per ufficio è una facciata."
     },
     "LASUITE": {
      "stato": "nella_suite",
@@ -15411,7 +15888,9 @@
        "aut": "C",
        "rif": "User Guide 8.54, 11.2.1 Which data can be shared?, p. 323"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: cartelle condivise con permessi. In OX Drive file e cartelle si condividono con lettura o modifica. Quota e proprietà dell'ufficio sono facciate."
     },
     "SH-STACK": {
      "stato": "nella_suite",
@@ -15443,7 +15922,9 @@
        "aut": "C",
        "rif": "README, tabella dei flag"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: cartelle condivise con permessi. Il Drive condivide file e cartelle con altri utenti, anche in sola lettura (read_only_recipients). Quote d'ufficio sono facciate."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -15459,7 +15940,9 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, «Setting up NextCloud»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: cartelle condivise con permessi di lettura e scrittura. Le cartelle di Briefcase si condividono in sola lettura o in lettura e scrittura. La quota d'ufficio è una facciata."
     }
    }
   },
@@ -15497,7 +15980,9 @@
     "CARBONIO": {
      "stato": "non_verificato",
      "come": "Limite di caricamento in Files: non documentato.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: file fino a 10 GB. Il limite di caricamento in Files non è impostato di serie («no limit»), anche in CE. Da provare con un file di 10 GB."
     },
     "LASUITE": {
      "stato": "nella_suite",
@@ -15529,7 +16014,9 @@
     "ONLYOFFICE": {
      "stato": "non_verificato",
      "come": "Limite di dimensione dei file caricati: configurabile, valore non letto nella documentazione [da verificare].",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: file fino a 10 GB. Il limite è configurabile ma il valore non è documentato."
     },
     "OPENDESK": {
      "stato": "non_verificato",
@@ -15540,7 +16027,9 @@
        "aut": "C",
        "rif": "tabella dei componenti, release v1.21.1"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: file fino a 10 GB. Nextcloud in openDesk carica a blocchi da 10 MB e il proxy dell'immagine accetta fino a 10G; serve alzare la quota di serie (1 GB). Ricavato dalla configurazione: da provare con un file di 10 GB."
     },
     "OPENXCHANGE": {
      "stato": "non_verificato",
@@ -15551,7 +16040,9 @@
        "aut": "C",
        "rif": "User Guide 8.54, 10.5 Uploading Files or Folders, p. 293"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: file fino a 10 GB. Il limite di caricamento di OX Drive non è indicato: dipende dalla configurazione."
     },
     "SH-STACK": {
      "stato": "nella_suite",
@@ -15583,7 +16074,9 @@
     "ZIMBRA": {
      "stato": "non_verificato",
      "come": "Limite di caricamento in Briefcase: legato ai limiti di upload, non documentato in modo chiaro.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: file fino a 10 GB. Il limite di Briefcase è un'impostazione (in KB), uguale a quello degli allegati; un file da 10 GB non è documentato né provato."
     }
    }
   },
@@ -15972,7 +16465,9 @@
        "aut": "C",
        "rif": "README «Features», Drive v1.3.0 del 14/12/2026"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: trasferimento di file tramite link. Drive ha link di condivisione con scadenza (password solo via API) e invito di esterni; Transfers per i file grandi."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -16079,7 +16574,9 @@
        "aut": "C",
        "rif": "User Guide, Briefcase, «Share a file as Public» (permessi «Can view»/«Can edit»; nessuna password o scadenza descritta)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: trasferimento tramite link. Briefcase genera un link pubblico in lettura o modifica. Password e scadenza sono facciate."
     }
    }
   },
@@ -16129,7 +16626,10 @@
        "aut": "C",
        "rif": "pagina Docs, FAQ"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: versioni con autore e marca temporale. Drive v1.3.0 non ha versioni dei file; Docs ha uno storico solo per i propri documenti.",
+     "come_coprirlo": "Nel breve: versionamento del bucket S3 (conserva le versioni, senza autore né interfaccia). Nel medio: sviluppare le versioni in Drive (progetto aperto, licenza MIT) o tenere i file in Nextcloud."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -16209,7 +16709,9 @@
        "aut": "C",
        "rif": "User manual 36, «Naming a version»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 chiede le versioni con autore e marca temporale. L'app Versions registra l'autore di ogni versione (metadato «author» nel codice) e la data; le versioni con nome non scadono. Il diradamento automatico è una differenza da Microsoft 365, governabile con la configurazione."
     },
     "TWAKE": {
      "stato": "nella_suite",
@@ -16280,7 +16782,10 @@
        "aut": "C",
        "rif": "pagina «Editions»"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Art. 32 GDPR: in Community Edition non c'è il backup; nelle edizioni a pagamento il backup in tempo reale copre la posta, mentre Files ha un percorso di ripristino separato non documentato.",
+     "come_coprirlo": "Backup a livello di storage e di database con uno strumento libero (restic o BorgBackup) e prova di ripristino; oppure il modulo Backup a pagamento per la posta."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -16291,7 +16796,10 @@
        "aut": "C",
        "rif": "README «Features», Drive v1.3.0 del 14/12/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Art. 32 GDPR: cestino con ripristino sì, ma nessuna procedura documentata di backup e ripristino di Drive (database e S3).",
+     "come_coprirlo": "Backup continuo di PostgreSQL (pgBackRest, ripristino a un istante) e versionamento del bucket S3, con prova di ripristino."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -16302,7 +16810,9 @@
        "aut": "C",
        "rif": "Deleted Items (trash bin)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: capacità di ripristino. Cestino con ripristino in blocco per periodo (occ trashbin:restore --since/--until) e procedura ufficiale di ripristino dal backup. Il ripristino di una libreria a una data dall'interfaccia è una facciata di OneDrive."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -16318,7 +16828,9 @@
        "aut": "C",
        "rif": "Control Panel, Backup"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: backup e ripristino di tutto il portale dal Control Panel, anche su storage esterni. Il ripristino di una libreria a una data è una facciata."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -16334,7 +16846,9 @@
        "aut": "B",
        "rif": "Anhang 1, Tabelle 54, p. 71 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: cestino con conservazione configurabile e documentazione degli archivi per backup e ripristino. Il ripristino di un singolo utente a un'ora precedente manca: facciata."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -16345,7 +16859,10 @@
        "aut": "C",
        "rif": "User Guide 8.54, 10.9 Deleting or Recovering Files and Drive Folders, p. 304"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Art. 32 GDPR: c'è il cestino, ma non una procedura documentata di backup e ripristino dello storage della Drive (filestore e database).",
+     "come_coprirlo": "Backup del database (MariaDB) e del filestore con uno strumento libero (restic o BorgBackup), dsync per la posta, e prova di ripristino."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -16366,7 +16883,9 @@
        "aut": "B",
        "rif": "cap. 6.4.1 «Risiken», p. 28"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: ripristino in blocco dal cestino per periodo e ripristino dal backup."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -16377,7 +16896,10 @@
        "aut": "C",
        "rif": "§ «Versions», cozy-stack 1.6.76 del 14/12/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Art. 32 GDPR: cestino e versioni sì; nessuna procedura documentata di backup e ripristino di CouchDB e dello storage.",
+     "come_coprirlo": "Backup continuo di CouchDB e versionamento del bucket S3 (o backup del disco), con prova di ripristino."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -16393,7 +16915,9 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, «License Features» (tabella: ZCO, EWS, Zimbra Mobile, S/MIME, Archiving, Zimbra Office, Backup & Restore, Storage Management, Attachment Indexing, CrossMailboxSearch, Delegated Admin)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Art. 32 GDPR: capacità di ripristino. La Network Edition (riferimento della matrice) ha Backup and Restore delle caselle, Briefcase compreso. Nella build FOSS non c'è: lì serve un backup di storage."
     }
    }
   },
@@ -16688,7 +17212,9 @@
        "aut": "C",
        "rif": "repository nextcloud/fulltextsearch, AGPL-3.0 (dal dossier NEXTCLOUD)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3: ricerca a testo pieno nella posta e negli allegati; per i file la ricerca unificata del Nextcloud affiancato (FILE-01 in matrice)."
     },
     "CARBONIO": {
      "stato": "parziale",
@@ -16704,7 +17230,9 @@
        "aut": "C",
        "rif": "pagina «Editions»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3: la ricerca copre anche i file (per nome e metadati). Il testo pieno e l'indicizzazione degli allegati (solo a pagamento) sono facciate."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -16725,7 +17253,9 @@
        "aut": "C",
        "rif": "README, Find (nessun rilascio pubblicato al 16/12/2026), licenza MIT"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3: ricerca per titolo, tipo, spazio e posizione. Testo pieno e ricerca trasversale (Find) sono facciate in roadmap."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -16741,7 +17271,9 @@
        "aut": "C",
        "rif": "repository nextcloud/fulltextsearch, AGPL-3.0"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3 «ritrovare documenti»: la ricerca unificata per nome, etichette e app basta; con Nextcloud in openDesk lo scenario ha preso 5,44/6. Il testo pieno è una facciata di Microsoft 365."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -16752,7 +17284,9 @@
        "aut": "C",
        "rif": "CHANGELOG 12.9.0 (ricerca a testo pieno con Elasticsearch)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3: ricerca a testo pieno con Elasticsearch/OpenSearch. La ricerca unica su file, posta e chat è una facciata."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -16773,7 +17307,9 @@
        "aut": "A",
        "rif": "Beilage 2, Management Summary, p. 4, tabella degli scenari"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3 «ritrovare documenti» svolto su openDesk con voto 5,44/6 (ricerca per nome ed etichette)."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -16789,7 +17325,9 @@
        "aut": "C",
        "rif": "openDesk Enterprise Edition > OX Dovecot"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3: la ricerca di OX copre posta, calendario, contatti e Drive per nome e tipo di file. Il testo pieno nei file è una facciata."
     },
     "SH-STACK": {
      "stato": "componente_comunita",
@@ -16821,7 +17359,9 @@
        "aut": "C",
        "rif": "README «What's Drive?»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3: ricerca di file e cartelle nel Drive. La ricerca unica è una facciata."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -16837,7 +17377,9 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, «License Features» (tabella: ZCO, EWS, Zimbra Mobile, S/MIME, Archiving, Zimbra Office, Backup & Restore, Storage Management, Attachment Indexing, CrossMailboxSearch, Delegated Admin)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Scenario BOSS 3 «ritrovare documenti»: ricerca in Briefcase per nome ed estensione; testo pieno negli allegati con la NE. La ricerca unica nei siti è una facciata."
     }
    }
   },
@@ -17178,7 +17720,9 @@
        "aut": "C",
        "rif": "riga «Enterprise capabilities», inclusa in Standard, Premium, Ultimate (dal dossier NEXTCLOUD)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: lo spazio file è Nextcloud (componente della soluzione): WebDAV e rclone copiano in massa conservando le date."
     },
     "CARBONIO": {
      "stato": "non_disponibile",
@@ -17189,7 +17733,10 @@
        "aut": "C",
        "rif": "«Migration from other platforms», Carbonio 25.12 (copia Wayback del 30/01/2026, sha256 56bb87ec…; oggi 404 sul sito)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "ACN IP.PO-01: per Files non c'è un'importazione massiva documentata (solo caricamento manuale); c'è la Storage REST API per caricare file uno per uno; date e permessi non si conservano.",
+     "come_coprirlo": "Uno script sulla Storage REST API che ricrea l'albero delle cartelle; in alternativa tenere i file su Nextcloud (WebDAV) accanto alla posta Carbonio."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -17205,7 +17752,10 @@
        "aut": "A",
        "rif": "allegato 3, tab. 5, p. 86 (Fichiers, 2° semestre 2026)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "ACN IP.PO-01: esistono solo strumenti Drive→Drive; nessuna importazione massiva documentata da file server.",
+     "come_coprirlo": "Uno script sull'API di Drive [da verificare] o adattare drive-migrator (MIT) a una sorgente file system/WebDAV."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -17221,7 +17771,9 @@
        "aut": "C",
        "rif": "riga «Enterprise capabilities», inclusa in Standard, Premium, Ultimate"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: funzioni o API per importare ed esportare in massa in formati aperti. WebDAV è supportato per intero; rclone copia via WebDAV e conserva le date di modifica. La conversione dei permessi NTFS è una facciata, non il nucleo."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -17232,7 +17784,9 @@
        "aut": "C",
        "rif": "Data import"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: il modulo Documents ha un server WebDAV (copia in massa con un client WebDAV) e c'è l'importazione dei dati da Workspace, Google e Nextcloud."
     },
     "OPENDESK": {
      "stato": "non_verificato",
@@ -17243,7 +17797,9 @@
        "aut": "B",
        "rif": "Anhang 1, Tabelle 55, p. 74 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: Nextcloud 33 in openDesk espone WebDAV; rclone copia in massa conservando le date."
     },
     "OPENXCHANGE": {
      "stato": "non_disponibile",
@@ -17254,7 +17810,9 @@
        "aut": "C",
        "rif": "User Guide 8.54, 10.11 Accessing Files with WebDAV, p. 306"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: la Drive è accessibile via WebDAV, protocollo aperto con cui un client (es. rclone) copia cartelle in massa. Storico delle versioni e permessi NTFS sono facciate."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -17275,7 +17833,9 @@
        "aut": "C",
        "rif": "Admin manual 35, «External Storage»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: importazione massiva via WebDAV, con rclone che conserva le date."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -17291,7 +17851,9 @@
        "aut": "C",
        "rif": "README"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: il comando cozy-stack files import importa file e cartelle in massa; c'è la migrazione da Nextcloud. Permessi e date sono facciate."
     },
     "ZIMBRA": {
      "stato": "non_disponibile",
@@ -17302,7 +17864,9 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, «Downloadable Wizards and Connectors» (Migration Wizard for Exchange/PST, Domino e legacy: «This package is deprecated!»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "ACN IP.PO-01: esportazione e importazione massiva in formati aperti. L'account (Briefcase compreso) si esporta e si reimporta in .tgz, contatti in CSV, agende in ICS; i file si caricano anche con client WebDAV. Permessi NTFS e date sono facciate."
     }
    }
   },
@@ -18011,7 +18575,10 @@
        "aut": "C",
        "rif": "pagina «Carbonio»"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2 § 2.6: esportare tutti i dati. Posta (TGZ, ZIP, MBOX dalla 26.9 e IMAP), agenda e contatti escono; i file si scaricano in ZIP. Per le chat non c'è un'esportazione documentata.",
+     "come_coprirlo": "Estrarre l'archivio dei messaggi dal server di chat (MongooseIM, XMPP) con uno script verso JSON o HTML [da verificare sulla documentazione di MongooseIM]."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -18032,7 +18599,10 @@
        "aut": "C",
        "rif": "pagina «services en beta», condizioni per uscire dalla beta"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2 § 2.6: esportare tutti i dati. Si esporta documento per documento (Docs in DOCX/ODT/PDF) e la posta via IMAP; manca un'esportazione completa dell'ente. La DINUM promette l'export solo alla chiusura di un servizio.",
+     "come_coprirlo": "Script sulle API di Docs e Drive e esportazione delle stanze Matrix; in casa l'ente ha comunque database e S3."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -18048,7 +18618,9 @@
        "aut": "C",
        "rif": "Federation sharing"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.6: esportare i dati in un formato concordato. File via WebDAV, posta via IMAP, calendari e contatti via CalDAV/CardDAV, conversazioni di Talk via API (JSON), account con User migration."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -18069,7 +18641,10 @@
        "aut": "C",
        "rif": "pagina Workspace, Mails"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2 § 2.6: esportare i dati. File, posta e agende escono; la chat di Talk e i dati di CRM e Projects non hanno un'esportazione in formato aperto documentata (il backup è nel formato del portale).",
+     "come_coprirlo": "Script sull'API REST di Workspace (CRM, Projects) verso CSV/JSON e estrazione dello storico di Talk."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -18153,7 +18728,10 @@
        "aut": "C",
        "rif": "README, v2.30.0 del 28/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2 § 2.6: esportare i dati. Posta, agende e file escono con protocolli aperti; per la chat e gli spazi non c'è uno strumento documentato.",
+     "come_coprirlo": "Script sull'API client-server di Matrix (/messages) o sull'Admin API di Synapse verso JSON."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -18174,7 +18752,9 @@
        "aut": "C",
        "rif": "Chat Admin Guide, «Resource Sizing» (Advanced Chat = Zulip)"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2 § 2.6: esportare i dati. Posta, agende, contatti e file escono (IMAP, CalDAV, CardDAV, .tgz). La chat Advanced è Zulip, che ha un'esportazione in JSON; che sia usabile nel server di chat Zimbra non è documentato."
     }
    }
   },
@@ -18293,7 +18873,10 @@
        "aut": "C",
        "rif": "Product Guide 8.55, OX App Suite Middleware"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: integrazione con la directory almeno via LDAP. OX non è una directory e nelle fonti lette non documenta l'autenticazione LDAP: riceve gli utenti via SCIM o API da una directory di terzi. Caso limite.",
+     "come_coprirlo": "Keycloak (Apache-2.0) con federazione LDAP/Active Directory dell'ente, accesso unico OIDC verso OX (pagina «OpenID Connect 1.0 SSO» del middleware) e provisioning SCIM verso OX 8.54+. La console di Keycloak diventa la console web di gestione degli account; la password temporanea copre il cambio al primo accesso."
     },
     "SH-STACK": {
      "stato": "nella_suite",
@@ -18860,7 +19443,9 @@
        "aut": "C",
        "rif": "Nubus Manual 1.x, § 8.2"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "NIS2 art. 21(2)(j): MFA. Keycloak chiede l'OTP a ogni accesso per i gruppi attivati; ci sono anche passkey/WebAuthn. La mancata integrazione nel ciclo di vita UCS è un limite di gestione, non del nucleo."
     },
     "TWAKE": {
      "stato": "nella_suite",
@@ -19057,12 +19642,17 @@
        "aut": "C",
        "rif": "«Synchronisation Active Directory», 5.7 (import incrementale di utenti e gruppi, autenticazione su AD, creazione al primo accesso)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: recupero automatico delle credenziali. BlueMind documenta solo la reimpostazione da parte dell'amministratore.",
+     "come_coprirlo": "Keycloak (Apache-2.0) come IdP OIDC di BlueMind (configurazione documentata da BlueMind) con «forgot password» acceso; oppure il self-service della directory dell'ente."
     },
     "CARBONIO": {
      "stato": "non_verificato",
      "come": "Reimpostazione autonoma della password: non documentata nelle fonti lette.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: recupero automatico delle credenziali. Recupero della password con indirizzo di recupero; in CE con codice di recupero (dalla 24.07)."
     },
     "LASUITE": {
      "stato": "componente_open_terzi",
@@ -19089,7 +19679,9 @@
     "ONLYOFFICE": {
      "stato": "non_verificato",
      "come": "Reimpostazione della password via email per gli account locali [da verificare]; con LDAP dipende dalla directory dell'ente.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: recupero automatico delle credenziali. «Forgot your password?» sulla pagina di accesso manda un link di reimpostazione; con LDAP vale la directory."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -19121,7 +19713,9 @@
        "aut": "C",
        "rif": "Login and Sessions (indice delle pagine), middleware 8.55.636"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: recupero automatico delle credenziali. OX ha la funzione Account Recovery: l'utente reimposta da solo la password con un link via mail o SMS (secondo configurazione)."
     },
     "SH-STACK": {
      "stato": "nella_suite",
@@ -19197,7 +19791,9 @@
     "CARBONIO": {
      "stato": "non_verificato",
      "come": "Regole sulle password per COS: presenti nel modello Zimbra ma non verificate nella documentazione Carbonio letta.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: cambio della password al primo accesso. Opzione «User will change password on the next login» e criteri di lunghezza e durata per COS."
     },
     "LASUITE": {
      "stato": "componente_open_terzi",
@@ -19229,7 +19825,9 @@
     "ONLYOFFICE": {
      "stato": "non_verificato",
      "come": "Regole sulla robustezza delle password nelle impostazioni di sicurezza [da verificare la pagina].",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: cambio della password al primo accesso. Per gli account locali la regola non è documentata; con LDAP dipende dalla directory."
     },
     "OPENDESK": {
      "stato": "nella_suite",
@@ -19250,7 +19848,10 @@
     "OPENXCHANGE": {
      "stato": "non_verificato",
      "come": "Le regole sulle password dipendono dalla directory o dall'IdP scelto; non ho trovato una fonte OX che descriva criteri di complessità o cambio obbligatorio al primo accesso.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: cambio della password al primo accesso. Nessuna fonte OX; dipende dalla directory o dall'IdP, che OX non include.",
+     "come_coprirlo": "Coperto dallo stesso intervento di ID-01 (password temporanea di Keycloak)."
     },
     "SH-STACK": {
      "stato": "nella_suite",
@@ -19871,7 +20472,9 @@
        "aut": "C",
        "rif": "«Synchronisation Active Directory», 5.7 (import incrementale di utenti e gruppi, autenticazione su AD, creazione al primo accesso)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: tutte le funzioni sono esposte come web service (anche utenti); sincronizzazione AD/LDAP. SCIM è una facciata."
     },
     "CARBONIO": {
      "stato": "non_verificato",
@@ -19882,7 +20485,9 @@
        "aut": "C",
        "rif": "Carbonio CE, autenticazione esterna LDAP/AD e provisioning automatico"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API per i sistemi del personale. La SOAP Admin API gestisce gli account (CreateAccount). SCIM è una facciata."
     },
     "LASUITE": {
      "stato": "non_verificato",
@@ -19898,7 +20503,9 @@
        "aut": "C",
        "rif": "Keycloak 26.8.3, Server Administration Guide"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API per i sistemi del personale. Keycloak 26.8 ha l'API SCIM (supportata, pensata anche per i sistemi HR) e l'Admin REST API."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -19909,7 +20516,9 @@
        "aut": "C",
        "rif": "introduzione"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: attivazione anche tramite API, anche per i sistemi del personale. La Provisioning API crea e gestisce gli account. SCIM è una facciata di Microsoft 365."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -19920,7 +20529,9 @@
        "aut": "C",
        "rif": "Control Panel, LDAP"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API anche per i sistemi del personale. L'API REST di Workspace gestisce le persone; c'è la sincronizzazione LDAP. SCIM è una facciata."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -19931,7 +20542,9 @@
        "aut": "C",
        "rif": "Administration, Benutzer, § Benutzer-Lifecycle"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API per i sistemi del personale. La UDM REST API crea, modifica e cancella gli oggetti (va accesa). Limite noto: la disattivazione non arriva da sola a OpenProject, XWiki e Nextcloud."
     },
     "OPENXCHANGE": {
      "stato": "nella_suite",
@@ -19968,7 +20581,9 @@
        "aut": "C",
        "rif": "UCS 5.2-8 Release Notes"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API per l'integrazione con i sistemi del personale. UDM REST API e Provisioning Service propagano creazioni e disattivazioni (anche verso OX)."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -19984,12 +20599,16 @@
        "aut": "C",
        "rif": "Contact autocomplete"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: importazione utenti via SCIM e sincronizzazione LSC. I connettori pronti per i sistemi del personale sono facciate."
     },
     "ZIMBRA": {
      "stato": "non_verificato",
      "come": "SCIM non documentato; provisioning da LDAP/AD o via SOAP.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: attivazione anche via API. zmprov e l'API SOAP di amministrazione creano e modificano gli account; c'è la sincronizzazione da LDAP/AD. SCIM è una facciata."
     }
    }
   },
@@ -20432,7 +21051,9 @@
        "aut": "C",
        "rif": "Synapse (latest), Admin API"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: gestione via interfaccia web sicura. Console di Keycloak e amministrazione di ogni modulo, Admin API di Synapse. La console unica è una facciata."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -20464,7 +21085,9 @@
        "aut": "C",
        "rif": "Readme, «Admin Panel» della Community"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: gestione via interfaccia web. Control Panel web di Workspace. Il pannello di Docs Enterprise è una facciata."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -20480,7 +21103,9 @@
        "aut": "B",
        "rif": "p. 69"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: gestione amministrativa tramite interfaccia web sicura. Portale di amministrazione Nubus e console di ogni applicazione. La console unica è una facciata."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -20501,7 +21126,10 @@
        "aut": "C",
        "rif": "Product Guide 8.55, OX App Suite Deployment with Kubernetes"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: gestione amministrativa via interfaccia web. OX si gestisce da riga di comando e API; una console web non è documentata.",
+     "come_coprirlo": "Coperto dallo stesso intervento di ID-01 (console di Keycloak)."
     },
     "SH-STACK": {
      "stato": "nella_suite",
@@ -20533,7 +21161,9 @@
        "aut": "C",
        "rif": "pagina prodotto, pannello di amministrazione"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2: gestione via web. Console di Twake Mail, LinShare e LemonLDAP::NG. La console unica è una facciata."
     },
     "ZIMBRA": {
      "stato": "nella_suite",
@@ -22519,7 +23149,9 @@
        "aut": "C",
        "rif": "«Client CLI pour l'administration», 5.7 (bm-cli)"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "Garante punto 4.5: il codice ha moduli di audit (auditlog), ma consultazione ed esportazione dei registri di accesso non sono documentate."
     },
     "CARBONIO": {
      "stato": "parziale",
@@ -22530,7 +23162,9 @@
        "aut": "C",
        "rif": "«Logs»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Garante punto 4.5: audit.log registra l'autenticazione di utenti e amministratori. La consultazione dalla console è una facciata."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -22546,7 +23180,9 @@
        "aut": "C",
        "rif": "pagina Docs"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Garante punto 4.5: Keycloak registra gli eventi degli amministratori; i moduli dichiarano registri di audit. Va raccolto in un registro inalterabile."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -22583,7 +23219,9 @@
        "aut": "C",
        "rif": "CHANGELOG 4.0.0, Info panel (cronologia esportabile in XLSX)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Garante punto 4.5: cronologia degli accessi e audit trail nel Control Panel, con esportazione; Apps 4.0 inoltra eventi e accessi a un syslog esterno."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -22599,12 +23237,16 @@
        "aut": "C",
        "rif": "Roles & Permissions, § Audit/Logging"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Garante punto 4.5: i registri di audit di OX, Nextcloud e Keycloak si accendono nella configurazione. Il registro di Nubus è in arrivo."
     },
     "OPENXCHANGE": {
      "stato": "non_verificato",
      "come": "Registri separati: Dovecot (plugin mail_log: letture, spostamenti, cancellazioni nelle caselle) e log del middleware OX; esportabili verso syslog/SIEM. Manca una console di ricerca del registro per l'amministratore. [Stato «parziale» proposto senza fonte: riportato a «non verificato» (D-40).]",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "Garante punto 4.5: Dovecot registra gli eventi delle caselle (mail_log) e il middleware ha i suoi log, ma la registrazione degli accessi degli amministratori non è documentata nelle fonti lette."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -22625,7 +23267,9 @@
        "aut": "B",
        "rif": "cap. 6.1 «E-Mail», p. 24 (riguarda la posta di openDesk)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Garante 27/11/2008 punto 4.5: registrare gli accessi degli amministratori. admin_audit di Nextcloud scrive su file, syslog o journald, quindi verso un raccoglitore inalterabile; Keycloak registra gli eventi di amministrazione. Va attivato (spento di serie)."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -22641,7 +23285,9 @@
        "aut": "C",
        "rif": "pagina prodotto, «Journal d'activité»"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Garante punto 4.5: LemonLDAP::NG registra accessi e tentativi di accesso di tutti, amministratori compresi; LinShare ha il registro delle attività. Va raccolto in un registro inalterabile."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -22652,7 +23298,9 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, «Log files»; inoltro a syslog/SIEM («Centralized Logging and Auditing»)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "Garante punto 4.5: audit.log registra le autenticazioni, comprese quelle degli amministratori, e si inoltra a syslog/SIEM. La consultazione dalla console è una facciata."
     }
    }
   },
@@ -23617,7 +24265,10 @@
        "aut": "C",
        "rif": "«Dimensionnement matériel», 5.7, § Jeux d'instructions"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: cifratura at-rest. Solo TLS; il disco è dell'ente.",
+     "come_coprirlo": "Cifratura del disco del server con LUKS/dm-crypt o cifratura lato server dello storage a oggetti S3; per la posta il plugin mail_crypt di Dovecot."
     },
     "CARBONIO": {
      "stato": "parziale",
@@ -23633,7 +24284,10 @@
        "aut": "A",
        "rif": "scheda SA-2270, «Standard tecnici»"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: cifratura at-rest. TLS in transito sì; a riposo il prodotto non la documenta e la scheda SA-2270 non la dichiara.",
+     "come_coprirlo": "Cifratura del disco del server con LUKS/dm-crypt o cifratura lato server dello storage a oggetti S3; per la posta il plugin mail_crypt di Dovecot."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -23654,7 +24308,10 @@
        "aut": "A",
        "rif": "allegato 3, tab. 5, p. 87 (Visio, 2° semestre 2026)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: cifratura at-rest. Dichiarata solo in transito.",
+     "come_coprirlo": "Cifratura del disco del server con LUKS/dm-crypt o cifratura lato server dello storage a oggetti S3; per la posta il plugin mail_crypt di Dovecot."
     },
     "NEXTCLOUD": {
      "stato": "nella_suite",
@@ -23765,7 +24422,10 @@
        "aut": "C",
        "rif": "README «What you get», stato al 28/11/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: cifratura at-rest. La casella OpenPGP è a scelta dell'utente; il resto dipende dall'infrastruttura.",
+     "come_coprirlo": "Cifratura del disco del server con LUKS/dm-crypt o cifratura lato server dello storage a oggetti S3; per la posta il plugin mail_crypt di Dovecot."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -23776,7 +24436,10 @@
        "aut": "C",
        "rif": "Admin Guide 10.1, «Information Security and Privacy Functions» (a riposo: solo S/MIME; TLS in transito; DKIM, DMARC)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: cifratura at-rest. Il prodotto offre solo S/MIME; la cifratura dei dischi è dell'infrastruttura.",
+     "come_coprirlo": "Cifratura del disco del server con LUKS/dm-crypt o cifratura lato server dello storage a oggetti S3; per la posta il plugin mail_crypt di Dovecot."
     }
    }
   },
@@ -24609,12 +25272,18 @@
        "aut": "C",
        "rif": "«Les services», 5.7, § Haute disponibilité"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: 99,9%. Nessuna alta disponibilità «clé en main».",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "CARBONIO": {
      "stato": "non_verificato",
      "come": "Il livello di servizio dipende dal contratto con il fornitore SaaS; nessuno SLA pubblico trovato.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: 99,9%. Nessuno SLA pubblico, nemmeno nella scheda ACN SA-2270.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -24630,7 +25299,10 @@
        "aut": "C",
        "rif": "pagina «C'est quoi ce logo beta sur vos services ?»"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: 99,9%. Nessuno SLA: i servizi beta non garantiscono la disponibilità.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -24641,7 +25313,10 @@
        "aut": "C",
        "rif": "riga «Reaction time»"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2 chiede il 99,9% di disponibilità. Nextcloud GmbH dà solo tempi di reazione.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -24657,7 +25332,10 @@
        "aut": "C",
        "rif": "Readme, «Scaling and reliability»"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: 99,9%. Nessun impegno pubblico; la Community non ha cluster.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -24673,7 +25351,10 @@
        "aut": "C",
        "rif": "Enterprise, CE vs. EE"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: 99,9%. La CE non ha garanzie; l'Enterprise «secondo contratto», senza valore pubblico.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -24689,7 +25370,10 @@
        "aut": "A",
        "rif": "Umdruck 20/6328 del 19/03/2026, p. 1"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: 99,9%. Il software non dà SLA; nel 2025 il Land ha avuto rallentamenti.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -24705,17 +25389,26 @@
        "aut": "A",
        "rif": "Umdruck 20/6328 del 19/03/2026, p. 1"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2 chiede il 99,9%. Il software non dà SLA; nel 2025 il Land ha avuto rallentamenti.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "TWAKE": {
      "stato": "non_verificato",
      "come": "Nessuno SLA pubblico del servizio twake.app; in proprio dipende dall'architettura.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: 99,9%. Nessuno SLA pubblico.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     },
     "ZIMBRA": {
      "stato": "non_verificato",
      "come": "SLA: dipende dal fornitore; Zimbra pubblica solo le informazioni sullo SLA del supporto.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: 99,9%. Nessuno SLA di servizio pubblico.",
+     "come_coprirlo": "Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della disponibilità."
     }
    }
   },
@@ -24738,7 +25431,10 @@
        "aut": "C",
        "rif": "«Mentions légales» (SAS, capitale 337.500 €, Labège)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Nessuna ISO 27001 né scheda ACN.",
+     "come_coprirlo": "Affidare l'esercizio a un fornitore con ISO/IEC 27001 che pubblichi l'autovalutazione CSA STAR di livello 1 (questionario CAIQ, gratuito nel registro) e qualifichi il servizio presso ACN; nel pilastro IaaS usare un'infrastruttura già qualificata ACN."
     },
     "CARBONIO": {
      "stato": "parziale",
@@ -24759,7 +25455,9 @@
        "aut": "A",
        "rif": "scheda SA-2322 Fastweb, livello 2, 11/07/2025–11/07/2028, Private Cloud"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "Il servizio SA-2270 è qualificato ACN (livello 1) e Studio Storti ha ISO 27001/27017/27018; CSA STAR non verificata. Zextras non ha ISO 27001 trovata."
     },
     "LASUITE": {
      "stato": "non_disponibile",
@@ -24780,7 +25478,10 @@
        "aut": "A",
        "rif": "allegato 3, tab. 5, p. 87 (Tchap, 1° semestre 2026)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Nessun componente nel catalogo ACN.",
+     "come_coprirlo": "Affidare l'esercizio a un fornitore con ISO/IEC 27001 che pubblichi l'autovalutazione CSA STAR di livello 1 (questionario CAIQ, gratuito nel registro) e qualifichi il servizio presso ACN; nel pilastro IaaS usare un'infrastruttura già qualificata ACN."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -24796,7 +25497,9 @@
        "aut": "A",
        "rif": "scheda SA-3440: livello 1"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "Ci sono 9 servizi SaaS Nextcloud qualificati ACN (livello 1) e un CSPN ANSSI sul prodotto; le ISO 27001 sono dei fornitori dei servizi. L'autovalutazione CSA STAR dei fornitori italiani non è stata verificata."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -24812,7 +25515,10 @@
        "aut": "C",
        "rif": "Security, Penetration testing (rapporto solo sotto NDA)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: ISO 27001 e CSA STAR. Il produttore dichiara di non essere certificato ISO.",
+     "come_coprirlo": "Affidare l'esercizio a un fornitore con ISO/IEC 27001 che pubblichi l'autovalutazione CSA STAR di livello 1 (questionario CAIQ, gratuito nel registro) e qualifichi il servizio presso ACN; nel pilastro IaaS usare un'infrastruttura già qualificata ACN."
     },
     "OPENDESK": {
      "stato": "non_disponibile",
@@ -24828,7 +25534,10 @@
        "aut": "A",
        "rif": "Drucksache 21/5502, risposta 7, p. 5"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Nessun servizio openDesk nel catalogo ACN; versione per l'IT-Grundschutz attesa per il 31/03/2027.",
+     "come_coprirlo": "Affidare l'esercizio a un fornitore con ISO/IEC 27001 che pubblichi l'autovalutazione CSA STAR di livello 1 (questionario CAIQ, gratuito nel registro) e qualifichi il servizio presso ACN; nel pilastro IaaS usare un'infrastruttura già qualificata ACN."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -24839,7 +25548,10 @@
        "aut": "C",
        "rif": "certificato ISO/IEC 27001:2022 Open-Xchange GmbH, emesso 2026-07-14"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2: ISO 27001 e CSA STAR del fornitore. Il certificato ISO pubblicato da Open-Xchange scadeva l'11/12/2026; CSA STAR non trovata.",
+     "come_coprirlo": "Affidare l'esercizio a un fornitore con ISO/IEC 27001 che pubblichi l'autovalutazione CSA STAR di livello 1 (questionario CAIQ, gratuito nel registro) e qualifichi il servizio presso ACN; nel pilastro IaaS usare un'infrastruttura già qualificata ACN."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -24860,7 +25572,10 @@
        "aut": "C",
        "rif": "pagina Security"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "PRINCO 2 chiede ISO 27001 e CSA STAR del fornitore del servizio. Per tutto lo stack non c'è un servizio qualificato ACN; il certificato ISO di Open-Xchange pubblicato scadeva l'11/12/2026; nessuna CSA STAR trovata.",
+     "come_coprirlo": "Affidare l'esercizio a un fornitore con ISO/IEC 27001 che pubblichi l'autovalutazione CSA STAR di livello 1 (questionario CAIQ, gratuito nel registro) e qualifichi il servizio presso ACN; nel pilastro IaaS usare un'infrastruttura già qualificata ACN."
     },
     "TWAKE": {
      "stato": "non_disponibile",
@@ -24871,7 +25586,10 @@
        "aut": "A",
        "rif": "elenco di 2.386 schede scaricato il 16/12/2026 (pdf/alternative/acn_schede.csv): 0 righe per Linagora, Twake, LinShare, LemonLDAP, Apache James"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "Nessuna certificazione e nessuna scheda ACN.",
+     "come_coprirlo": "Affidare l'esercizio a un fornitore con ISO/IEC 27001 che pubblichi l'autovalutazione CSA STAR di livello 1 (questionario CAIQ, gratuito nel registro) e qualifichi il servizio presso ACN; nel pilastro IaaS usare un'infrastruttura già qualificata ACN."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -24882,7 +25600,9 @@
        "aut": "C",
        "rif": "pagina «Edition Comparison» Daffodil v10"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "PRINCO 2: ISO 27001 e CSA STAR del fornitore. Nel catalogo ACN ci sono 5 servizi SaaS Zimbra qualificati (Fastweb livello 2; Studio Storti con ISO 27001); CSA STAR non verificata. Synacor non ha certificazioni."
     }
    }
   },
@@ -25281,7 +26001,9 @@
        "aut": "C",
        "rif": "note di rilascio 5.7.0 (01/09/2026): IA, nuova app Contatti, supervisione Grafana/Mimir, LiveKit e LaSuite Visio"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "L. 4/2004: nessuna dichiarazione né audit pubblico."
     },
     "CARBONIO": {
      "stato": "parziale",
@@ -25292,7 +26014,9 @@
        "aut": "C",
        "rif": "pagina «Accessibility» di Collabora (vale per il motore, non per l'interfaccia Carbonio)"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "L. 4/2004: nessuna dichiarazione o prova di accessibilità dell'interfaccia Carbonio; solo il motore Collabora (Writer, Calc) è verificato."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -25313,7 +26037,9 @@
        "aut": "C",
        "rif": "User Guide, Accessibility (dichiarazione del produttore, non un audit)"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "L. 4/2004: la dichiarazione «non conforme» riguarda il sito vetrina, non le applicazioni; per Visio un audit annunciato, per Docs l'accessibilità è in roadmap. Nessuna prova sulle applicazioni."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -25329,7 +26055,9 @@
        "aut": "C",
        "rif": "rapporto BITV-Test Collabora Writer 25.04.9.4, 2026"
       }
-     ]
+     ],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "L. 4/2004 art. 4: strumenti accessibili ai dipendenti. Nextcloud dichiara solo l'obiettivo WCAG 2.1 AA, senza rapporto pubblico; Collabora Writer ha superato un BITV-Test. Né conformità né non conformità dimostrate."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -25350,7 +26078,10 @@
        "aut": "C",
        "rif": "Accessibility (frase troncata nella citazione: «in preparation»)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "L. 4/2004: nessuna conformità dichiarata e il produttore ammette un'accessibilità da tastiera più limitata nell'editor PDF.",
+     "come_coprirlo": "Commissionare una verifica EN 301 549 (o usare il modello di autovalutazione delle Linee guida AgID) sulle funzioni del nucleo, e correggere a monte le non conformità."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -25371,7 +26102,10 @@
        "aut": "B",
        "rif": "Anhang 1, Tabelle 11, p. 40 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "L. 4/2004 ed EN 301 549: ultima prova pubblicata (07/2024) con il 17% dei criteri non superati.",
+     "come_coprirlo": "Commissionare una verifica EN 301 549 (o usare il modello di autovalutazione delle Linee guida AgID) sulle funzioni del nucleo, e correggere a monte le non conformità."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -25387,7 +26121,10 @@
        "aut": "B",
        "rif": "BIK BITV-Test Collabora Writer, rapporto 17/06/2026"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "L. 4/2004 ed EN 301 549: l'ACR di OX App Suite 8.54 dichiara criteri AA non supportati (reflow a 320 px).",
+     "come_coprirlo": "Commissionare una verifica EN 301 549 (o usare il modello di autovalutazione delle Linee guida AgID) sulle funzioni del nucleo, e correggere a monte le non conformità."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -25408,17 +26145,24 @@
        "aut": "C",
        "rif": "Nextcloud 35 User Manual, Universal access"
       }
-     ]
+     ],
+     "nucleo": "no",
+     "nucleo_motivo": "L. 4/2004 ed EN 301 549: l'ACR di OX App Suite 8.54 dichiara criteri AA non supportati (reflow a 320 px). Collabora Writer e Calc sono conformi.",
+     "come_coprirlo": "Commissionare una verifica EN 301 549 (o usare il modello di autovalutazione delle Linee guida AgID) sulle funzioni del nucleo, e correggere a monte le non conformità."
     },
     "TWAKE": {
      "stato": "non_verificato",
      "come": "Nessuna dichiarazione di accessibilità (RGAA o EN 301 549) trovata per Twake.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "L. 4/2004: nessuna dichiarazione né prova pubblica."
     },
     "ZIMBRA": {
      "stato": "non_verificato",
      "come": "Nessuna dichiarazione di accessibilità, VPAT o rapporto EN 301 549 trovata per Zimbra 10 (cercata il 16/12/2026). La guida documenta solo le scorciatoie da tastiera.",
-     "fonti": []
+     "fonti": [],
+     "nucleo": "non_verificato",
+     "nucleo_motivo": "L. 4/2004: nessuna dichiarazione, VPAT o prova EN 301 549 per Zimbra 10. Né conformità né non conformità dimostrate."
     }
    }
   },
@@ -25839,7 +26583,9 @@
        "aut": "C",
        "rif": "«La souscription BlueMind», 5.7, introduzione"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API REST su tutto il perimetro BlueMind. File e chat stanno nei componenti affiancati con le loro API."
     },
     "CARBONIO": {
      "stato": "parziale",
@@ -25855,7 +26601,9 @@
        "aut": "C",
        "rif": "scheda SA-2270, «prerequisiti» (HTTPS)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API SOAP, REST e GraphQL. L'API unica è una facciata."
     },
     "LASUITE": {
      "stato": "parziale",
@@ -25876,7 +26624,9 @@
        "aut": "A",
        "rif": "allegato 3, tab. 5, p. 86 (Messagerie, 2° semestre 2026)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: ogni modulo ha la sua API (Docs, Synapse, Keycloak)."
     },
     "NEXTCLOUD": {
      "stato": "parziale",
@@ -25892,7 +26642,9 @@
        "aut": "C",
        "rif": "API di Talk"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: attivazione delle funzioni anche tramite API. Ci sono API aperte (OCS, WebDAV, CalDAV, Talk). L'API unica tipo Graph è una facciata di Microsoft 365."
     },
     "ONLYOFFICE": {
      "stato": "parziale",
@@ -25908,7 +26660,9 @@
        "aut": "C",
        "rif": "API Documentation, Apps"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API REST di Workspace e di Apps. L'API unica è una facciata."
     },
     "OPENDESK": {
      "stato": "parziale",
@@ -25924,7 +26678,9 @@
        "aut": "C",
        "rif": "functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: ogni componente ha la sua API (OX HTTP API, WebDAV/OCS, Matrix, UDM REST)."
     },
     "OPENXCHANGE": {
      "stato": "parziale",
@@ -25940,7 +26696,9 @@
        "aut": "C",
        "rif": "Product Guide 8.55, changelog v8.54"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: HTTP API di OX per posta, calendario, contatti, attività e Drive; provisioning REST e SCIM. L'API unica con la chat è una facciata."
     },
     "SH-STACK": {
      "stato": "parziale",
@@ -25956,7 +26714,9 @@
        "aut": "C",
        "rif": "Admin manual 35, titolo pagina"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API per ogni componente (OCS, WebDAV, OX HTTP API, Matrix, UDM)."
     },
     "TWAKE": {
      "stato": "parziale",
@@ -25977,7 +26737,9 @@
        "aut": "C",
        "rif": "README «Goals» (esn-sabre), release 1.4.4 del 07/12/2026"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API aperte per ogni componente (JMAP, CalDAV/CardDAV, Matrix, cozy-stack). L'API unica è una facciata."
     },
     "ZIMBRA": {
      "stato": "parziale",
@@ -25993,7 +26755,9 @@
        "aut": "C",
        "rif": "Chat Admin Guide, «Resource Sizing» (Advanced Chat = Zulip)"
       }
-     ]
+     ],
+     "nucleo": "si",
+     "nucleo_motivo": "PRINCO 2 § 2.3: API SOAP e REST per posta, agende, contatti e Briefcase; API di Zulip per la chat. L'API unica è una facciata."
     }
    }
   },

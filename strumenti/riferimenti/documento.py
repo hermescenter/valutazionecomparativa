@@ -46,12 +46,29 @@ def conta(sid, filtro=lambda r: True):
     return {s: c.get(s, 0) for s in STATI} | {"coperti": sum(c.get(s, 0) for s in COPERTO)}
 
 aree = list(dict.fromkeys(r["area"] for r in righe))
+# verifica del nucleo contro la definizione del requisito (D-42): «si» = soddisfa il nucleo anche se lo stato pieno è parziale
+NV = yaml.safe_load((D / "nucleo-verifica.yaml").read_text(encoding="utf-8")) if (D / "nucleo-verifica.yaml").exists() else {}
+def nucleo(sid):
+    cop = [r for r in righe if r["classe"] == "nucleo" and r["soluzioni"].get(sid, {}).get("stato") in COPERTO]
+    v = NV.get(sid) or {}
+    si = [k for k, x in v.items() if str(x.get("nucleo_soddisfatto")).lower() in ("si", "sì", "true")]
+    no = [k for k, x in v.items() if str(x.get("nucleo_soddisfatto")).lower() in ("no", "false")]
+    nv = [k for k, x in v.items() if str(x.get("nucleo_soddisfatto")).lower() == "non_verificato"]
+    for r in righe:
+        x = v.get(r["id"])
+        if x and sid in r["soluzioni"]:
+            r["soluzioni"][sid]["nucleo"] = str(x.get("nucleo_soddisfatto"))
+            r["soluzioni"][sid]["nucleo_motivo"] = x.get("motivo", "")
+            se = x.get("se_no") or {}
+            if se:
+                r["soluzioni"][sid]["come_coprirlo"] = se.get("come_coprirlo", "")
+    return {"soddisfatti": len(cop) + len(si), "non_soddisfatti": len(no), "non_verificati": len(nv), "elenco_no": no}
 sintesi = []
 for s in alt:
     sid = s["soluzione"]["id"]
     sintesi.append({"id": sid, "nome": s["soluzione"]["nome"], "tutti": conta(sid), "essenziali": conta(sid, lambda r: r["priorita"] == "essenziale"),
                     "nucleo": conta(sid, lambda r: r["classe"] == "nucleo"), "ancillari": conta(sid, lambda r: r["classe"] == "ancillare"),
-                    "per_area": {a: conta(sid, lambda r, a=a: r["area"] == a) for a in aree}})
+                    "per_area": {a: conta(sid, lambda r, a=a: r["area"] == a) for a in aree}, "nucleo_verificato": nucleo(sid)})
 if errori:
     sys.exit("\n".join(errori[:60]) + f"\n… {len(errori)} errori")
 out = {"titolo": req.get("titolo"), "n_requisiti": len(righe), "n_essenziali": sum(r["priorita"] == "essenziale" for r in righe), "n_nucleo": sum(r["classe"] == "nucleo" for r in righe),
@@ -62,6 +79,6 @@ out = {"titolo": req.get("titolo"), "n_requisiti": len(righe), "n_essenziali": s
 (R / f"docs/_data/doc_{doc}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 for x in sintesi:
     t, e = x["tutti"], x["essenziali"]
-    n = x["nucleo"]
-    print(f"NUCLEO {n['coperti']:2}/{out['n_nucleo']} parziali {n['parziale']:2} non disp. {n['non_disponibile']:2} non verif. {n['non_verificato']:2} | ", end="")
+    n = x["nucleo_verificato"]
+    print(f"NUCLEO soddisfatto {n['soddisfatti']:2}/{out['n_nucleo']} no {n['non_soddisfatti']:2} da provare {n['non_verificati']:2} | ", end="")
     print(f"{x['nome'][:40]:40} coperti {t['coperti']:3}/{len(righe)}  parziali {t['parziale']:3}  no {t['non_disponibile']:3}  ?{t['non_verificato']:3} | essenziali coperti {e['coperti']:2}/{out['n_essenziali']} parziali {e['parziale']}")
