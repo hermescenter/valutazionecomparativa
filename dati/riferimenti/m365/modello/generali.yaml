@@ -1,0 +1,65 @@
+aggiornato: '2026-12-16'
+nota: 'Parametri comuni del modello v2 (#77, D-42). Italia = estensione: valori nazionali RGS/Consip; con --paese=XX il costo del lavoro viene da dati/riferimenti/paesi.yaml (Eurostat).'
+parametri:
+  costo_giornata_persona:
+    basso: 207.6
+    centrale: 234.3
+    alto: 283.8
+    unita: EUR/giorno
+    fonte: IT-RGS-RETRIBUZIONI-2024
+    fonte_url: https://contoannuale.rgs.mef.gov.it/ext/Documents/LE%20RETRIBUZIONI%20MEDIE.pdf
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: FUNZIONI LOCALI 29.993 30.144 30.385 31.349 31.696 31.610 32.002 32.791 33.747 34.341
+    nota: 'Costo pieno di una giornata di un dipendente pubblico = retribuzione media annua lordo dipendente 2024 (RGS, Conto annuale, tab. 6.1, p. 6: Funzioni locali 34.341 €, Funzioni centrali 41.017 €) × fattore di carico / 220 giorni. Fattore di carico = costo totale del personale / retribuzioni lorde del 2024 (RGS, «Il costo del lavoro pubblico», tab. 5.1 p. 4 e tab. 5.11 p. 23): Funzioni locali 24.604 / 16.393 = 1,501; Funzioni centrali 13.274 / 8.720 = 1,522 (nostro calcolo). Centrale = Funzioni locali (comuni, regioni: la maggior parte degli enti). Alto = Funzioni centrali (41.017 × 1,522 / 220). Basso = Funzioni locali con fattore 1,33 [ipotesi: solo contributi a carico dell''ente e IRAP, aliquote non lette]. Cautela: il costo totale della tab. 5.1 comprende anche personale estraneo e a tempo determinato, quindi il fattore 1,5 sovrastima un po''; i 220 giorni sono un''ipotesi.'
+  costo_fte_anno:
+    basso: 51542
+    centrale: 62436
+    alto: 108966
+    unita: EUR/anno
+    fonte: IT-RGS-COSTO-LAVORO-2024
+    fonte_url: https://contoannuale.rgs.mef.gov.it/ext/Documents/IL%20COSTO%20DEL%20LAVORO%20PUBBLICO.pdf
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: FUNZIONI CENTRALI 12.427 12.366 12.108 12.464 12.597 11.779 11.468 12.582 13.156 13.274
+    nota: 'Basso: dipendente medio delle Funzioni locali a costo pieno (34.341 × 1,501). Centrale: dipendente medio delle Funzioni centrali a costo pieno (41.017 × 1,522), come approssimazione di un funzionario informatico interno [ipotesi: la retribuzione dei soli profili ICT non è nel Conto annuale letto]. Alto: personale esterno, tariffa mix a base d''asta del «Supporto Tecnico-Specialistico» Consip ID 2860 (495,30 €/giorno, IT-CONSIP-2860, A, base d''asta prima dello sconto) × 220 giorni. Per confronto, le tariffe medie aggiudicate del vecchio accordo Consip SIGEF ID 1607 lotto 1 erano 192-218 €/giorno per gestione e assistenza (circa 42.000-48.000 €/anno) [listino non datato, da verificare].'
+  tasso_sconto:
+    basso: 0.03
+    centrale: 0.04
+    alto: 0.05
+    unita: frazione annua, reale
+    fonte: EU-CBA-GUIDE-2014
+    fonte_url: https://ec.europa.eu/regional_policy/en/information/publications/guides/2014/guide-to-cost-benefit-analysis-of-investment-projects-for-cohesion-policy-2014-2020
+    autorevolezza: B
+    tipo_cifra: dichiarata
+    citazione: the European Commission recommends that a 4 % discount rate in real terms is considered as the reference parameter
+    nota: 'Centrale 4% reale per l''analisi finanziaria (reg. delegato UE 480/2014, art. 19, richiamato dalla guida, p. 44 del PDF): il TCO è un''analisi finanziaria dell''ente. Basso 3%: tasso sociale per gli Stati non della coesione (stessa guida, p. 57 del PDF; anche il Green Book britannico 2026 usa 3%, UK-GREENBOOK-SCONTO-2026, A). Alto 5%: solo per la prova di sensibilità (tasso sociale dei paesi della coesione: l''Italia non lo è). Il Better Regulation Toolbox UE (tool #61) e le linee guida italiane per la valutazione degli investimenti pubblici non sono state lette [da verificare]. Con flussi simili tra le alternative il tasso cambia poco il confronto; pesa di più sul costo di uscita, che è una tantum.'
+  costo_giornata_esterna:
+    basso: 205
+    centrale: 350
+    alto: 495.3
+    unita: EUR/giorno
+    tipo_cifra: dichiarata
+    fonte: IT-AGID-CIRC-63-2013
+    autorevolezza: A
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, M-5): le giornate di progetto vengono da tariffe esterne. Centrale: esempi della circolare AgID 63/2013, p. 30 (350–500 €, A); alto: Consip ID 2860, base d''asta (A); basso: tariffe aggiudicate Consip [da verificare].'
+  andamento_infrastruttura:
+    basso: -0.045
+    centrale: 0.005
+    alto: 0.075
+    unita: frazione annua, reale
+    tipo_cifra: stimata
+    fonte: lavoro/riferimenti/kb/modalita-esercizio.yaml
+    autorevolezza: C
+    nota: 'Andamento dei prezzi di server e IaaS: nominale −2% / +3% / +10% l''anno (listini IaaS datati, rincari 2025-2026 di memorie ed energia), meno l''inflazione dell''area euro (~2,5%, Eurostat prc_hicp_aind). [da verificare con una serie di listini IaaS qualificati ACN]'
+  orizzonte_anni:
+    basso: 5
+    centrale: 5
+    alto: 5
+    unita: anni
+    fonte: IT-AGID-CIRC-63-2013
+    fonte_url: https://www.agid.gov.it/sites/default/files/repository_files/linee_guida/circolare_agid_63-2013_linee_guida_art_68_del_cad_ver_13_b.pdf
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: (a mero titolo di esempio, potrebbe essere un periodo di 5 anni), comprensivo dei costi di uscita
+    nota: 'p. 9, tabella dei criteri; la circolare suggerisce anche 3 o 7 anni (p. 28, nota 15). Stesso orizzonte per tutte le alternative (DE-WIBE-50). La circolare è superata dalle Linee guida AgID 2019, che riprendono il TCO con il costo di uscita ma non fissano un orizzonte [da verificare]. tco.py legge un numero solo: usare 5 e fare la prova di sensibilità a 3 e 7.'

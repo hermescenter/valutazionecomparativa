@@ -1,16 +1,16 @@
 ---
 title: "Microsoft 365: valutazione comparativa di riferimento"
-description: "Documento di riferimento (bozza) per la valutazione comparativa ex art. 68 CAD di Microsoft 365: 177 requisiti per funzioni, cinque alternative open source (Nextcloud, stack Schleswig-Holstein, openDesk, Zextras Carbonio, La Suite numérique) confrontate requisito per requisito, costo complessivo e costo di uscita per enti da 50, 500 e 5.000 utenti, con le fonti di ogni affermazione."
+description: "Documento di riferimento (bozza) per la valutazione comparativa ex art. 68 CAD di Microsoft 365: 177 requisiti per funzioni, dieci alternative open source (Nextcloud, stack Schleswig-Holstein, openDesk, Zextras Carbonio, La Suite numérique, Zimbra, Open-Xchange, ONLYOFFICE, Twake, BlueMind) confrontate requisito per requisito, costo complessivo in tre modalità (in casa, IaaS, SaaS) e piano di uscita da Microsoft 365 per enti da 50, 500 e 5.000 utenti, con le fonti di ogni affermazione."
 last_modified_at: 2026-12-16
 ---
 {% assign d = site.data.doc_m365 %}{% assign t = site.data.tco_m365 %}
 # Microsoft 365: valutazione comparativa di riferimento
 
 <div class="vc-missione mb-4" markdown="1">
-**Bozza 0.1 del 16/12/2026, da rivedere.** Non è ancora un documento da usare così com'è: serve a collaudare il [metodo]({{ '/riferimenti/fonti.html' | relative_url }}) ([#75]({{ site.repo }}/issues/75)). I giudizi di priorità, i punteggi e molti parametri di costo sono **ipotesi dichiarate**, in attesa di revisione e di prove in laboratorio. Ticket [#77]({{ site.repo }}/issues/77).
+**Bozza 0.2 del 16/12/2026, da rivedere:** dieci alternative, modello di costo v2 con tre pilastri e piano di uscita prudente. Non è ancora un documento da usare così com'è: serve a collaudare il [metodo]({{ '/riferimenti/fonti.html' | relative_url }}) ([#75]({{ site.repo }}/issues/75)). I giudizi di priorità, i punteggi e molti parametri di costo sono **ipotesi dichiarate**, in attesa di revisione e di prove in laboratorio. Ticket [#77]({{ site.repo }}/issues/77).
 </div>
 
-Un ente che vuole comprare o rinnovare Microsoft 365 deve prima fare una **valutazione comparativa** (art. 68 del CAD, [Linee guida AgID]({{ '/ricerca/linee-guida-e-modelli.html' | relative_url }})); il [capitolato Consip PRINCO 3]({{ '/riferimenti/fonti.html#IT-CONSIP-PRINCO3' | relative_url }}) lo ripete per chi sceglie un marchio. Questo documento fa il lavoro comune a tutti gli enti: descrive le esigenze **per funzioni**, confronta **cinque alternative open source** requisito per requisito e calcola **costo complessivo e costo di uscita** per tre taglie di ente. Ogni ente lo **adatta** al suo caso.
+Un ente che vuole comprare o rinnovare Microsoft 365 deve prima fare una **valutazione comparativa** (art. 68 del CAD, [Linee guida AgID]({{ '/ricerca/linee-guida-e-modelli.html' | relative_url }})); il [capitolato Consip PRINCO 3]({{ '/riferimenti/fonti.html#IT-CONSIP-PRINCO3' | relative_url }}) lo ripete per chi sceglie un marchio. Questo documento fa il lavoro comune a tutti gli enti: descrive le esigenze **per funzioni**, confronta **dieci alternative open source** requisito per requisito e calcola **costo complessivo e costo di uscita** per tre taglie di ente. Ogni ente lo **adatta** al suo caso.
 
 Le fonti hanno [autorevolezza A–D]({{ '/riferimenti/fonti.html' | relative_url }}#regole-delle-fonti) (decisione D-40): le affermazioni si reggono su fonti A e B lette sull'originale; la documentazione dei produttori (C) vale solo per le caratteristiche del loro prodotto.
 
@@ -27,19 +27,24 @@ Le priorità sono una stima di lavoro **[da verificare]** con dati d'uso reali d
 
 ## 2. Le alternative
 
-Cinque alternative scelte con **criteri fissati prima** (copertura, maturità, adozione pubblica documentata da atti, licenza, governance europea, disponibilità in Italia e qualificazione ACN, sicurezza, accessibilità); il costo non è un criterio di scelta ma di confronto. Con pesi uguali le cinque restano le stesse.
+Dieci alternative (decisione D-41), scelte con criteri fissati prima; la selezione è in revisione con i criteri propri del software open source e un registro delle scelte ([#85]({{ site.repo }}/issues/85)).
 
-| alternativa | perché è tra le cinque |
-|---|---|
-| **Nextcloud Hub + Nextcloud Office** | la più matura e la più disponibile in Italia: 9 servizi qualificati ACN (livello 1); acquisti documentati di MAECI e Regione Veneto |
-| **Stack modulare tipo Schleswig-Holstein** (LibreOffice, Open-Xchange, Nextcloud, Univention, Matrix/Jitsi) | l'unico cambio su larga scala documentato da atti di governo: oltre 40.000 caselle, LibreOffice su quasi l'80% delle postazioni, costi pubblicati |
-| **openDesk** (ZenDiS, società federale tedesca) | la suite integrata più completa con governance pubblica; provata dalla Confederazione svizzera (5,4 su 6) e da Zurigo; nessun fornitore né qualificazione in Italia |
-| **Zextras Carbonio** (Italia) | produttore italiano, servizio qualificato ACN; ma *open core*: funzioni chiave solo nelle edizioni a pagamento |
-| **La Suite numérique** (DINUM, Francia) | codice libero di uno Stato; oggi è un servizio solo per lo Stato francese: per l'Italia è codice da reinstallare |
+| alternativa | che cosa è | nota principale |
+|---|---|---|
+| **Nextcloud Hub + Nextcloud Office** | suite di file, collaborazione, posta (client), chat e video | la più disponibile in Italia: 9 servizi qualificati ACN (livello 1); acquisti di MAECI e Regione Veneto |
+| **Stack tipo Schleswig-Holstein** | LibreOffice, Collabora, Open-Xchange, Nextcloud, Univention, Matrix, OpenTalk/Jitsi | il cambio più grande documentato da atti (oltre 40.000 caselle); problemi dichiarati dal Land |
+| **openDesk** (ZenDiS, Germania) | suite integrata di componenti europei | provata dalla Confederazione svizzera (5,4 su 6); nessun fornitore in Italia |
+| **Zextras Carbonio** (Italia) | posta, file, documenti, chat | *open core*: molte funzioni solo a pagamento; un servizio qualificato ACN |
+| **La Suite numérique** (DINUM, Francia) | moduli dello Stato francese | non in vendita: codice da reinstallare; moduli in parte sperimentali |
+| **Zimbra** | posta e collaborazione | 19 vulnerabilità sfruttate attivamente (CISA); unici servizi di posta open source ACN di livello 2 (Fastweb) |
+| **Open-Xchange** (da solo) | posta, calendario, contatti, file | decine di migliaia di caselle pubbliche in Germania; nessun ente italiano trovato |
+| **ONLYOFFICE** | documenti e collaborazione | nessun importatore da Microsoft 365; storia proprietaria opaca; editor enterprise con licenza proprietaria |
+| **Twake Workplace** (Linagora, Francia) | posta, chat, file | accordo quadro francese fino a 50 M€; nessun numero d'uso pubblico |
+| **BlueMind** (Francia) | posta e calendario, compatibile Outlook | Ministero degli Esteri francese; Outlook nativo solo con abbonamento |
 
-Fuori dalle cinque, con il punteggio: ONLYOFFICE e Open-Xchange da solo (48), CryptPad (43), EGroupware (38). **LibreOffice** (desktop) e **Collabora Online** (browser) sono il motore d'ufficio comune di tre alternative.
+**Open-Xchange, Zimbra e BlueMind** coprono posta e collaborazione: per lo stesso perimetro di Microsoft 365 vanno affiancati da file, documenti e chat (per esempio Nextcloud con Collabora). LibreOffice e Collabora Online sono il motore d'ufficio comune di più alternative.
 
-Un fatto pesa su tutte: nel catalogo ACN i servizi open source di collaborazione qualificati sono a **livello 1** (dati ordinari), tranne due servizi di posta Zimbra a livello 2; Microsoft 365 e Google Workspace sono a **livello 2** (dati ordinari e critici). Per i dati critici un ente deve quindi ospitare l'alternativa su un'infrastruttura qualificata adatta o in proprio, con le chiavi.
+Un fatto pesa su tutte: nel catalogo ACN i servizi open source di collaborazione qualificati sono a **livello 1** (dati ordinari), tranne i servizi di posta Zimbra di Fastweb a livello 2; Microsoft 365 e Google Workspace sono a **livello 2**. Per i dati critici l'alternativa va ospitata su un'infrastruttura qualificata adatta o in proprio, con le chiavi.
 
 ## 3. Copertura funzionale
 
@@ -92,32 +97,29 @@ Per ogni requisito: come lo fa Microsoft 365, lo stato in ogni alternativa con l
 
 ## 6. Costo complessivo e costo di uscita
 
-Il modello ([`strumenti/riferimenti/tco.py`]({{ site.repo }}/blob/main/strumenti/riferimenti/tco.py)) riprende le fonti migliori: le voci di Eraneos per DVS (niente «illusione della licenza»), le 8 categorie del costo di uscita di Digdir, il costo di uscita assegnato al sistema che si lascia (UNU-MERIT per la Commissione europea), l'orizzonte di 5 anni e il costo di uscita dentro il TCO (circolare AgID 63/2013, Linee guida AgID). Valori attuali al tasso del 4% (guida UE all'analisi costi-benefici, B); giornata di lavoro e costo del personale ICT dal Conto annuale della Ragioneria generale dello Stato (A).
+Modello di costo **versione 2** ([`strumenti/riferimenti/tco.py`]({{ site.repo }}/blob/main/strumenti/riferimenti/tco.py)), dopo una revisione indipendente che ha corretto doppi conteggi e perimetri (decisione D-42). Le regole:
 
-- **Ricorrenti:** licenze o abbonamenti, ospitalità, supporto, gestione interna, sicurezza aggiuntiva per arrivare al livello che l'ACN chiede per i dati critici.
-- **Una tantum, solo per chi lascia Microsoft 365:** migrazione dei dati, formazione, progetto e integrazione, calo di produttività, doppio esercizio.
-- **Costo di uscita di ogni soluzione:** quanto costerebbe lasciarla alla fine del periodo.
-- I costi di transizione sono **uguali per tutte le alternative** ([armonizzazione]({{ site.repo }}/blob/main/dati/riferimenti/m365/armonizzazione.yaml)): stesso perimetro, come chiedono le Linee guida; nel dubbio la scelta va **contro** le alternative.
+- **Stesso perimetro:** Microsoft 365 è valutato come Office 365 E3 (suite, posta, file, collaborazione) più ciò che serve per i dati critici secondo l'ACN (passaggio a E5 per le chiavi gestite dall'ente e backup esterno), ai prezzi pagati dalle PA italiane (Comune di Firenze, convenzione Consip EA9, A). Sistema operativo e postazioni sono fuori perimetro per tutti.
+- **Tre pilastri per ogni alternativa:** **in casa** (server comprati e gestiti), **IaaS** (server noleggiato), **SaaS** (servizio di un fornitore, se esiste). In casa e IaaS hanno la stessa gestione (servizi di un fornitore più una quota di personale dell'ente); cambia solo il ferro. Il software è libero: si pagano infrastruttura, gestione e, dove serve, piccole parti chiuse.
+- **Rincari:** i listini Microsoft crescono di circa l'1% l'anno oltre l'inflazione (storia 2016-2026, deflazionata con l'indice Eurostat), fino al 4,8% nel caso alto; l'infrastruttura segue un suo andamento. Tutti i tassi sono reali, scontati al 4% reale.
+- **Passaggio da Microsoft 365:** un [piano di uscita in 17 fasi]({{ site.repo }}/blob/main/dati/riferimenti/m365/uscita-m365.yaml), prudente, con le giornate per fase, i limiti documentati di Microsoft e i diritti del Data Act. Per ogni alternativa le fasi si riducono o crescono secondo i suoi strumenti di importazione. Si aggiungono le giornate per chiudere i requisiti del nucleo non coperti.
+- **Tre viste:** **lock-in** (principale: il costo di passaggio è il costo di uscita del sistema che si lascia, come nello studio UNU-MERIT per la Commissione europea, e ogni soluzione porta il proprio costo di uscita a fine periodo); **prudente** (il passaggio pesa anche sull'alternativa); **«Microsoft 365 per sempre»** (solo per confronto: ignora che anche restare lascia un costo di uscita).
 
-Microsoft 365 è valutato com'è comprato dalle PA italiane: **M365 E3 a 298,80 €/utente/anno** (Comune di Firenze, convenzione Consip EA9, A), più il passaggio al livello E5 e il backup esterno che servono per chiavi gestite dall'ente e approvazione degli accessi (ACN per i dati critici; audit dell'EFK svizzero).
+{% assign rs0 = t.risultati | where: "soluzione", "M365" | where: "anni", 5 %}
+{% for sc in t.scenari %}{% assign m = rs0 | where: "scenario", sc.id | first %}
+### Ente {{ sc.id }} ({{ sc.utenti }} utenti)
 
-Tre modi di attribuire il costo di passaggio: **lock-in** (vista principale: il passaggio è il costo di uscita del sistema che si lascia, come nello studio UNU-MERIT per la Commissione europea; ogni soluzione porta anche il proprio costo di uscita), **prudente** (il passaggio pesa sull'alternativa), **senza uscita** (solo per confronto). I tre pilastri di esercizio dell'open source (in casa, IaaS, SaaS) e i rincari decennali dei listini Microsoft sono in arrivo (decisione D-42): i valori qui sotto sono ancora quelli delle schede, in revisione.
+Microsoft 365: **{{ m.centrale.viste.lock_in.per_utente_anno }} €/utente/anno** a 5 anni nella vista lock-in; uscire da Microsoft 365 alla fine del periodo costerebbe circa **{{ m.centrale.uscita_a_fine_periodo | divided_by: sc.utenti }} € per utente** (stima centrale del piano di uscita).
 
-{% for sc in t.scenari %}
-### Ente {{ sc.id }} ({{ sc.utenti }} utenti), 5 anni, valori centrali
-
-| soluzione | **€/utente/anno, lock-in** | €/utente/anno, prudente | €/utente/anno, senza uscita | costo di uscita per utente | intervallo lock-in (basso–alto) |
+| alternativa | pilastro | **lock-in, 5 anni** | prudente, 5 anni | prudente, 10 anni | ricorrenti, anno 1 |
 |---|---|---|---|---|---|
-{% assign rs = t.risultati | where: "scenario", sc.id | where: "anni", 5 | where: "modalita", "predefinita" %}{% for r in rs %}| {{ r.nome }} | **{{ r.centrale.viste.lock_in.per_utente_anno }} €** | {{ r.centrale.viste.prudente.per_utente_anno }} € | {{ r.centrale.viste.senza_uscita.per_utente_anno }} € | {{ r.centrale.uscita_per_utente }} € | {{ r.basso.viste.lock_in.per_utente_anno }}–{{ r.alto.viste.lock_in.per_utente_anno }} € |
-{% endfor %}
+{% assign r5 = t.risultati | where: "scenario", sc.id | where: "anni", 5 %}{% assign r10 = t.risultati | where: "scenario", sc.id | where: "anni", 10 %}{% for r in r5 %}{% if r.soluzione != "M365" %}{% assign x10 = r10 | where: "soluzione", r.soluzione | where: "pilastro", r.pilastro | first %}{% assign a1 = r.centrale.ricorrenti_anno1 %}| {{ r.soluzione }} | {{ r.pilastro | replace: "_", " " }} | **{{ r.centrale.viste.lock_in.per_utente_anno }} €** | {{ r.centrale.viste.prudente.per_utente_anno }} € | {{ x10.centrale.viste.prudente.per_utente_anno }} € | {{ a1["licenze e abbonamenti"] | plus: a1.infrastruttura | plus: a1["servizi di gestione"] | plus: a1.sicurezza | plus: a1["personale interno"] | divided_by: sc.utenti }} € |
+{% endif %}{% endfor %}
+| **Microsoft 365** | SaaS | **{{ m.centrale.viste.lock_in.per_utente_anno }} €** | {{ m.centrale.viste.prudente.per_utente_anno }} € | {% assign m10 = r10 | where: "soluzione", "M365" | first %}{{ m10.centrale.viste.prudente.per_utente_anno }} € | {% assign a1 = m.centrale.ricorrenti_anno1 %}{{ a1["licenze e abbonamenti"] | plus: a1.infrastruttura | plus: a1["servizi di gestione"] | plus: a1.sicurezza | plus: a1["personale interno"] | divided_by: sc.utenti }} € |
 {% endfor %}
 
-**Qualità dei parametri** (quanti poggiano su fonti A o B, quanti sono ipotesi):
+Valori centrali in €/utente/anno; i casi basso e alto e tutte le voci sono nei [dati]({{ site.repo }}/blob/main/docs/_data/tco_m365.json). Il caso «alto» mette insieme tutti i valori alti: è un limite, non lo scenario più probabile.
 
-| soluzione | A/B | C | ipotesi |
-|---|---|---|---|
-{% for s in t.soluzioni %}| {{ s.nome }} | {{ s.qualita_parametri["A/B"] }} | {{ s.qualita_parametri.C }} | {{ s.qualita_parametri.ipotesi }} |
-{% endfor %}
 
 ## 7. Che cosa si può dire oggi
 

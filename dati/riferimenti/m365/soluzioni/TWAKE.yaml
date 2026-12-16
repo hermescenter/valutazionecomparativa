@@ -1,0 +1,3258 @@
+# Scheda e matrice di Twake Workplace (LINAGORA) per #77. Generato da lavoro/riferimenti/kb/genera_TWAKE.py il 16/12/2026.
+# Fonti lette il 16/12/2026; copie locali in lavoro/riferimenti/kb/pdf/twake/ e pdf/posti-9-10/.
+soluzione:
+  id: TWAKE
+  nome: Twake Workplace (Twake.ai) di LINAGORA, da installare in proprio o in servizio
+  versione_valutata: 'stato al 16/12/2026: TMail 1.0.24 (15/12/2026), Twake Mail app v0.40.2, Twake Chat v2.30.0, Synapse v1.167.0, cozy-stack 1.6.76, Twake Drive 1.114.0, Twake Desktop
+    5.6.0, LinShare 6.5.4, Twake Calendar 1.4.4, Meet v1.40.0, OnlyOffice 9.4.0 (immagine Twake), LemonLDAP::NG 2.23.4'
+  fornitore:
+    nome: LINAGORA SAS
+    sede: 37 rue Pierre Poli, Issy-les-Moulineaux (FR)
+    dimensione: Grande (TED 705233-2026)
+  componenti:
+  - nome: Twake Mail server (TMail)
+    ruolo: 'posta: SMTP, IMAP, JMAP, caselle di gruppo, archivio dei messaggi cancellati, proxy di migrazione'
+    versione: 1.0.24 (15/12/2026)
+    licenza: AGPL-3.0
+    repository: https://github.com/linagora/tmail-backend
+    manutentore: LINAGORA
+    paese: FR
+    note: Estende Apache James (Apache-2.0, Apache Software Foundation). Versione distribuita con Cassandra o PostgreSQL, OpenSearch, RabbitMQ e storage S3.
+  - nome: Apache James
+    ruolo: motore di posta
+    versione: 3.9.x (ramo principale)
+    licenza: Apache-2.0
+    repository: https://github.com/apache/james-project
+    manutentore: Apache Software Foundation (molti committer LINAGORA)
+    paese: US
+    note: Fondazione statunitense; codice e governance aperti. Estensioni Rspamd e ClamAV in third-party/rspamd.
+  - nome: Twake Mail (app)
+    ruolo: client di posta web, Android, iOS (JMAP)
+    versione: v0.40.2 (18/11/2026); nuova interfaccia React twake-mail-frontend in sviluppo
+    licenza: AGPL-3.0
+    repository: https://github.com/linagora/tmail-flutter
+    manutentore: LINAGORA
+    paese: FR
+    note: Estensione per Thunderbird (thunderbird-tmail-label, AGPL-3.0).
+  - nome: Twake Calendar e Contacts
+    ruolo: agenda, rubrica, prenotazione di risorse, pagina pubblica di prenotazione
+    versione: frontend 1.4.4 (07/12/2026); side service 2.6.0 (03/12/2026); esn-sabre
+    licenza: AGPL-3.0 (frontend, side service); esn-sabre senza SPDX nell'API GitHub (basato su sabre/dav, BSD-3-Clause)
+    repository: https://github.com/linagora/twake-calendar-frontend
+    manutentore: LINAGORA
+    paese: FR
+    note: Server CalDAV/CardDAV esn-sabre; usa MongoDB, RabbitMQ, OpenSearch.
+  - nome: Twake Chat
+    ruolo: chat (client Matrix) e server d'identità ToM
+    versione: client v2.30.0 (28/11/2026); ToM-Server v2.1.0 (12/11/2026)
+    licenza: AGPL-3.0
+    repository: https://github.com/linagora/twake-on-matrix
+    manutentore: LINAGORA
+    paese: FR
+    note: Compatibile con gli altri client Matrix (Element ecc.).
+  - nome: Synapse
+    ruolo: server Matrix della chat
+    versione: v1.167.0 (08/12/2026)
+    licenza: AGPL-3.0-or-later
+    repository: https://github.com/element-hq/synapse
+    manutentore: Element (New Vector Ltd)
+    paese: UK
+    note: Componente di terzi nel pacchetto (Kickstart). Element vende anche una versione commerciale con funzioni aggiuntive.
+  - nome: Twake Drive (Cozy)
+    ruolo: file personali e condivisi, note, impostazioni; un'istanza Cozy per utente
+    versione: app 1.114.0 (16/12/2026); cozy-stack 1.6.76 (14/12/2026)
+    licenza: AGPL-3.0
+    repository: https://github.com/linagora/twake-drive
+    manutentore: LINAGORA (Cozy Cloud è passata a LINAGORA)
+    paese: FR
+    note: Usa CouchDB; editor via OnlyOffice; versioni e link con password e scadenza nel cozy-stack.
+  - nome: Twake Desktop
+    ruolo: sincronizzazione dei file con il PC
+    versione: v5.6.0 (15/10/2026)
+    licenza: AGPL-3.0
+    repository: https://github.com/cozy-labs/cozy-desktop
+    manutentore: LINAGORA
+    paese: FR
+    note: Replica completa delle cartelle; file solo su richiesta non documentati.
+  - nome: LinShare
+    ruolo: condivisione sicura di file grandi, richieste di caricamento, antivirus ClamAV
+    versione: core 6.5.4
+    licenza: AGPL-3.0
+    repository: https://github.com/linagora/linshare-core
+    manutentore: LINAGORA
+    paese: FR
+    note: Plugin per allegati di grandi dimensioni nella posta; registro delle attività.
+  - nome: Twake Visio (La Suite Meet + LiveKit)
+    ruolo: videoconferenza
+    versione: Meet v1.40.0 (16/12/2026); app mobile Twake Visio v0.8.0 in test
+    licenza: MIT (Meet), Apache-2.0 (LiveKit), AGPL-3.0 (app mobile LINAGORA)
+    repository: https://github.com/suitenumerique/meet
+    manutentore: DINUM (Meet), LiveKit Inc. (US), LINAGORA (app mobile e integrazioni)
+    paese: FR
+    note: Lo stesso «commun numérique» di La Suite numérique (vedi alt/LASUITE.yaml). Registrazioni salvate nel Drive dell'organizzatore.
+  - nome: OnlyOffice DocumentServer (immagine Twake) o Euro-Office
+    ruolo: editor di testi, fogli, presentazioni, PDF nel browser
+    versione: OnlyOffice 9.4.0 senza analytics + plugin Twake Scribe; immagine Euro-Office 9.3.8
+    licenza: AGPL-3.0 con termini aggiuntivi della sezione 7 (OnlyOffice Community); Euro-Office AGPL-3.0
+    repository: https://github.com/linagora/onlyoffice-twake
+    manutentore: Ascensio System SIA (LV) / consorzio Euro-Office; immagini di LINAGORA
+    paese: LV
+    note: L'edizione Community è indicata «Up to 20» utenti raccomandati; oltre serve Enterprise (da 33 USD per connessione/anno) o Euro-Office.
+  - nome: La Suite Docs e Twake Pages
+    ruolo: note collaborative, wiki
+    versione: Docs (fork twake-docs, MIT); Twake Pages in sviluppo
+    licenza: MIT (Docs); Twake Pages senza licenza dichiarata al 16/12/2026
+    repository: https://github.com/linagora/twake-pages
+    manutentore: DINUM (Docs), LINAGORA (Pages)
+    paese: FR
+    note: 'Twake Pages è giovane (repository senza licenza): non contarlo come componente utilizzabile finché non è pubblicato con licenza.'
+  - nome: Grist
+    ruolo: tabelle relazionali e piccole applicazioni
+    versione: grist-core (versione del pacchetto)
+    licenza: Apache-2.0
+    repository: https://github.com/gristlabs/grist-core
+    manutentore: Grist Labs
+    paese: US
+    note: Componente di terzi nel pacchetto Kickstart.
+  - nome: Twake Tasks e Twake Space
+    ruolo: bacheche di attività; spazi di squadra che uniscono chat, posta, file, agenda
+    versione: in sviluppo
+    licenza: AGPL-3.0 (codice di twake-space e twake-project)
+    repository: https://github.com/linagora/twake-space
+    manutentore: LINAGORA
+    paese: FR
+    note: 'Le immagini di Twake Space «are not public yet» (Kickstart, 16/12/2026): oggi non si installa da sole fonti pubbliche.'
+  - nome: LemonLDAP::NG
+    ruolo: accesso unico (OIDC, SAML, CAS), secondo fattore, reimpostazione della password
+    versione: 2.23.4 (24/09/2026)
+    licenza: GPL-2.0-or-later
+    repository: https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng
+    manutentore: Consorzio OW2; sviluppo principale LINAGORA e Worteks
+    paese: FR
+    note: Usato anche per FranceConnect/ProConnect secondo LINAGORA (C).
+  - nome: OpenLDAP, ldap-rest, LinID
+    ruolo: elenco degli utenti e dei gruppi; amministrazione delle identità
+    versione: versione del pacchetto
+    licenza: OLDAP-2.8 (OpenLDAP); AGPL-3.0 (ldap-rest, linid-identity-manager, twake-directory-manager)
+    repository: https://github.com/linagora/linid-identity-manager
+    manutentore: OpenLDAP Foundation; LINAGORA
+    paese: FR
+    note: Importazione utenti via SCIM documentata nel Kickstart.
+  - nome: Twake Assistant, OpenRAG, ai-gateway
+    ruolo: assistente IA sui documenti dell'ente
+    versione: OpenRAG v2.3.7 (02/12/2026); Assistant in sviluppo
+    licenza: AGPL-3.0
+    repository: https://github.com/linagora/openrag
+    manutentore: LINAGORA
+    paese: FR
+    note: Serve un modello linguistico (locale o esterno, endpoint compatibile OpenAI). Nessun modello incluso.
+  - nome: Rspamd e ClamAV
+    ruolo: antispam e antivirus
+    versione: versioni di terzi
+    licenza: Apache-2.0 (Rspamd), GPL-2.0 (ClamAV)
+    repository: https://github.com/apache/james-project/tree/master/third-party/rspamd
+    manutentore: progetto Rspamd; Cisco Talos (ClamAV)
+    paese: UE/US
+    note: Estensioni di Apache James.
+scheda:
+  architettura:
+    testo: 'Twake Workplace (marchio commerciale recente: Twake.ai) è un insieme di applicazioni con un accesso unico LemonLDAP::NG e un portale. Posta: Twake Mail, cioè Apache James
+      esteso da LINAGORA (JMAP, IMAP, SMTP), con Cassandra o PostgreSQL, OpenSearch, RabbitMQ e storage S3. Agenda e contatti: esn-sabre (CalDAV/CardDAV) con un servizio laterale in
+      Java e MongoDB. Chat: client Twake Chat su Synapse (Matrix). File: Twake Drive su cozy-stack (un''istanza per utente, CouchDB). File grandi: LinShare. Video: La Suite Meet della
+      DINUM con LiveKit. Ufficio: immagine OnlyOffice 9.4.0 di LINAGORA (o Euro-Office). Note e wiki: La Suite Docs; tabelle: Grist. Il pacchetto di riferimento pubblico è il Kickstart
+      Docker Compose (13 progetti, circa 30 immagini); non c''è una guida pubblica per la produzione ad alta disponibilità.'
+    fonti:
+    - &id018
+      id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: Authentication and routing are handled transparently behind a single sign-on portal.
+      rif: README «What you get», stato al 28/11/2026
+      accesso: '2026-12-16'
+      paese: FR
+    - &id046
+      id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: LemonLDAP-NG (SSO and OIDC provider)
+      rif: README «What runs under the hood»
+      accesso: '2026-12-16'
+      paese: FR
+    - &id031
+      id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: Matrix Synapse + Tom server
+      rif: README «What runs under the hood», chat_app
+      accesso: '2026-12-16'
+      paese: FR
+    - &id001
+      id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend
+      autorevolezza: C
+      citazione: This project adapts and enhances [Apache James project](https://james.apache.org)
+      rif: README, release 1.0.24 del 15/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    - &id002
+      id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: ~8 GB RAM available to Docker
+      rif: README «Prerequisites»
+      accesso: '2026-12-16'
+      paese: FR
+  licenze_e_moduli_chiusi:
+    testo: 'Il codice LINAGORA è AGPL-3.0 (TMail, app Twake Mail, Twake Chat, ToM-Server, cozy-stack e Twake Drive, Twake Desktop, LinShare, Calendar, Assistant, OpenRAG); Apache James
+      è Apache-2.0; LemonLDAP::NG GPL-2.0; componenti di terzi: Synapse AGPL-3.0, Meet MIT, LiveKit e Grist Apache-2.0. Non è un open core dichiarato, ma: (1) le immagini di Twake Space
+      «are not public yet»; (2) alcuni repository nuovi non hanno licenza (Twake Pages, twake-teams-connect, twake-docs-side-service); (3) l''editor OnlyOffice Community ha i termini
+      aggiuntivi della sezione 7 e il limite raccomandato di 20 utenti (Enterprise è commerciale); (4) l''automazione con n8n usa una licenza non open source. Nessuna funzione risulta
+      riservata a un''edizione a pagamento di Twake: si paga il servizio.'
+    fonti:
+    - url: https://github.com/linagora
+      autorevolezza: C
+      citazione: 'Twake Workplace : the open-source digital workplace'
+      rif: 'organizzazione GitHub: 561 repository; licenze lette dall''API GitHub il 16/12/2026 (pdf/twake/linagora-repos.tsv)'
+      accesso: '2026-12-16'
+      paese: FR
+    - &id008
+      id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: Twake Space, with Tasks, Mail, Chat, Calendar and Meet (its images are not public yet, so only this flag starts it)
+      rif: README, tabella dei flag
+      accesso: '2026-12-16'
+      paese: FR
+    - &id045
+      url: https://github.com/linagora/twake-pages
+      autorevolezza: C
+      citazione: Wikis for Twake Workplace.
+      rif: README (nessuna licenza dichiarata, 11/12/2026)
+      accesso: '2026-12-16'
+      paese: FR
+    - &id005
+      url: https://github.com/linagora/twake-teams-connect
+      autorevolezza: C
+      citazione: It is a proof of concept
+      rif: README (nessun file di licenza al 16/12/2026)
+      accesso: '2026-12-16'
+      paese: FR
+    - &id016
+      id: OSS-PREZZI-SUPPORTO
+      url: https://github.com/ONLYOFFICE/DocumentServer
+      autorevolezza: C
+      citazione: Recommended number of users | Up to 20
+      rif: README, tabella delle edizioni (colonna Community)
+      accesso: '2026-12-16'
+      paese: LV
+    - &id061
+      url: https://github.com/linagora/n8n-app-wrapper
+      autorevolezza: C
+      citazione: Twake shell app embedding an n8n instance in an iframe
+      rif: descrizione del repository
+      accesso: '2026-12-16'
+      paese: FR
+  governance_e_fornitore:
+    testo: 'LINAGORA SAS, Issy-les-Moulineaux (Francia), «Grande» impresa secondo TED, beneficiario effettivo francese; decide la roadmap da solo (nessuna fondazione). Apache James è
+      governato dalla Apache Software Foundation; LemonLDAP::NG dal consorzio OW2; Meet dalla DINUM. LINAGORA vive anche di servizi sul software libero: è titolare di accordi quadro
+      pubblici francesi di supporto (CANUT «Open Source» 20 M€ stimati, 2024; DGFiP «expertise logiciels libres» con Worteks, 2025). Contenzioso tra LINAGORA e i fondatori di BlueMind
+      citato solo dalla stampa [da verificare].'
+    fonti:
+    - id: FR-CANUT-ECS-TED-2026
+      url: https://ted.europa.eu/fr/notice/705233-2026/pdf
+      autorevolezza: A
+      citazione: 'Nom officiel: LINAGORA'
+      rif: § 6.1.2, p. 3
+      accesso: '2026-12-16'
+      paese: FR
+    - &id003
+      id: FR-CANUT-OSS-TED-2024
+      url: https://ted.europa.eu/fr/notice/181727-2024/pdf
+      autorevolezza: A
+      citazione: 'Valeur estimée hors TVA: 20 000 000,00 EUR'
+      rif: § 2.1.3 (CANUT, «Etude, intégration, et maintenance de solutions open source», LINAGORA)
+      accesso: '2026-12-16'
+      paese: FR
+    - id: FR-DGFIP-OSS-TED-2025
+      url: https://ted.europa.eu/fr/notice/97081-2025/pdf
+      autorevolezza: A
+      citazione: Prestations d'expertise en matière de logiciels libres
+      rif: § 2.1 (DGFiP; aggiudicatari LINAGORA SAS e WORTEKS SAS)
+      accesso: '2026-12-16'
+      paese: FR
+  sicurezza_e_certificazioni:
+    testo: 'Nessuna certificazione di prodotto (ANSSI CSPN, BSI) né di servizio (ISO/IEC 27001, SecNumCloud) trovata per Twake. Processo di segnalazione delle vulnerabilità documentato
+      per Twake Mail; analisi delle dipendenze con Snyk e fuzzing con Jazzer. Vulnerabilità recenti di Apache James: CVE-2023-51747 (SMTP smuggling, alta), CVE-2024-37358 e CVE-2024-45626
+      (negazione del servizio). La CANUT orienta l''ECS verso un''ospitalità SecNumCloud (A), ma il nome dell''ospitante (Docaposte/Outscale) viene solo dalla stampa.'
+    fonti:
+    - id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/security.adoc
+      autorevolezza: C
+      citazione: We actively review both our dependencies and docker images with
+      rif: «Active steps we are taking toward improving security»
+      accesso: '2026-12-16'
+      paese: FR
+    - url: https://james.apache.org/server/feature-security.html
+      autorevolezza: C
+      citazione: CVE-2023-51747
+      rif: elenco delle vulnerabilità (SMTP smuggling, corretta in 3.7.5/3.8.1)
+      accesso: '2026-12-16'
+      paese: UE
+    - id: FR-AN-CENUM-23-2026
+      url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526023_compte-rendu.pdf
+      autorevolezza: A
+      citazione: Nous l’incorporons dans le marché ECS avec une volonté d’orientation vers le SecNumCloud.
+      rif: p. 22 (Thorel, Canut)
+      accesso: '2026-12-16'
+      paese: FR
+  qualificazione_acn:
+    testo: Questa voce vale solo per l'Italia.
+    fonti:
+    - &id017
+      url: https://www.acn.gov.it/portale/catalogo-dei-servizi-cloud
+      autorevolezza: A
+      citazione: Id Scheda;Nome;Tipologia;Nome Fornitore
+      rif: 'elenco di 2.386 schede scaricato il 16/12/2026 (pdf/alternative/acn_schede.csv): 0 righe per Linagora, Twake, LinShare, LemonLDAP, Apache James'
+      accesso: '2026-12-16'
+      paese: IT
+    it: Nessuna scheda nel catalogo ACN per Linagora, Twake, LinShare, LemonLDAP::NG o Apache James (elenco di 2.386 schede, 16/12/2026). Un ente italiano può usare Twake solo installandolo
+      in casa o su un IaaS qualificato. Per la sola chat esiste un SaaS qualificato su Matrix/Element (SA-7871, Continuity, livello 1), compatibile con il protocollo di Twake Chat.
+  accessibilita:
+    testo: Nessuna dichiarazione di accessibilità (RGAA, EN 301 549, WCAG) né VPAT trovata per Twake Mail, Chat, Drive o Calendar. Gli editor OnlyOffice e La Suite Meet hanno pagine
+      proprie sull'accessibilità (vedi le loro schede). Da provare in laboratorio con lettore di schermo.
+    fonti: []
+    it: 'La PA italiana deve pubblicare la dichiarazione di accessibilità AgID: va chiesta al fornitore come requisito di gara.'
+  formati_e_fedelta:
+    testo: 'L''editor è OnlyOffice: lavora in OOXML e converte ODF, esporta PDF e PDF/A-2a. Nessuna prova pubblica di fedeltà su Twake. Per ODF nativo serve LibreOffice sul PC. Posta,
+      agenda e contatti in formati aperti (MIME, ICS, vCard).'
+    fonti:
+    - &id038
+      id: OSS-PREZZI-SUPPORTO
+      url: https://github.com/ONLYOFFICE/DocumentServer
+      autorevolezza: C
+      citazione: enable the conversion between the most popular office document formats (DOC, DOCX, ODT, RTF, TXT, PDF, HTML, EPUB, XPS, OFD, DjVu, XLS, XLSX, ODS, CSV, PPT, PPTX, ODP)
+      rif: README «Components», core
+      accesso: '2026-12-16'
+      paese: LV
+    - &id039
+      id: OSS-PREZZI-SUPPORTO
+      url: https://github.com/ONLYOFFICE/DocumentServer
+      autorevolezza: C
+      citazione: The editors empower you to create, edit, save, and export text documents, spreadsheets, presentations, PDFs, create and fill out PDF forms, open diagrams
+      rif: README «Features you'll love»
+      accesso: '2026-12-16'
+      paese: LV
+  interoperabilita:
+    testo: 'Protocolli aperti: IMAP, SMTP, JMAP (RFC 8620/8621), CalDAV, CardDAV, Matrix (federazione e ponti verso altre chat), OIDC, SAML 2.0, CAS, LDAP, SCIM in importazione, WOPI-like
+      verso OnlyOffice. Niente Exchange ActiveSync, EWS o MAPI: Outlook si usa solo come client IMAP. Prototipo di ponte verso le chat di Teams.'
+    fonti:
+    - *id001
+    - &id004
+      id: TWAKE-CAL-DOC
+      url: https://github.com/linagora/twake-calendar-frontend
+      autorevolezza: C
+      citazione: CalDAV + CardDAV server, tailor made for LINAGORA needs.
+      rif: README «Goals» (esn-sabre), release 1.4.4 del 07/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    - &id030
+      id: TWAKE-CHAT-DOC
+      url: https://github.com/linagora/twake-on-matrix
+      autorevolezza: C
+      citazione: Twake Chat is an open source, decentralized chat app based on the Matrix protocol.
+      rif: README, v2.30.0 del 28/11/2026
+      accesso: '2026-12-16'
+      paese: FR
+    - &id011
+      id: LEMONLDAP-DOC
+      url: https://lemonldap-ng.org/documentation/latest/idpopenidconnect.html
+      autorevolezza: C
+      citazione: LL::NG can act as an OpenID Connect Provider (OP).
+      rif: OpenID Connect Provider
+      accesso: '2026-12-16'
+      paese: FR
+    - &id010
+      id: LEMONLDAP-DOC
+      url: https://lemonldap-ng.org/documentation/latest/idpsaml.html
+      autorevolezza: C
+      citazione: LL::NG can act as an SAML 2.0 Identity Provider
+      rif: SAML Identity Provider
+      accesso: '2026-12-16'
+      paese: FR
+    - &id012
+      id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: bulk user provisioning over SCIM
+      rif: README, elenco docs/scim-import.md
+      accesso: '2026-12-16'
+      paese: FR
+    - &id006
+      url: https://github.com/linagora/twake-teams-connect
+      autorevolezza: C
+      citazione: A bridge between Twake Chat (Matrix) and Microsoft Teams chats, so that people who moved to Twake Chat keep chatting with the people who stay on Teams
+      rif: README
+      accesso: '2026-12-16'
+      paese: FR
+  adozione_pubblica:
+    testo: 'UE (solo atti): la CANUT, centrale d''acquisto delle collettività francesi (oltre 3.300 beneficiari dichiarati in audizione), ha concluso il 09/10/2026 con LINAGORA l''accordo
+      quadro «Espace Collaboratif Souverain», dialogo competitivo, 11 offerte, valore massimo 50 M€, 48 mesi (TED 705233-2026, A). In audizione all''Assemblée nationale (09/04/2026,
+      A) la CANUT lo descrive come alternativa ai Gafam «packagée et accompagnée», nata dalla Regione Occitanie, con interesse della Métropole de Lyon. Gli atti non nominano il prodotto
+      (Twake) né il numero di postazioni: il nome Twake.ai e il partner Docaposte vengono solo dalla stampa (D). Casi del produttore (C/D, non usati come prova): CNB (avvocati), scuola
+      ensIIE.'
+    fonti:
+    - id: FR-CANUT-ECS-TED-2026
+      url: https://ted.europa.eu/fr/notice/705233-2026/pdf
+      autorevolezza: A
+      citazione: Réalisation d'un Espace Collaboratif Souverain (ECS) de nouvelle génération
+      rif: § 2.1, p. 1
+      accesso: '2026-12-16'
+      paese: FR
+    - id: FR-CANUT-ECS-TED-2026
+      url: https://ted.europa.eu/fr/notice/705233-2026/pdf
+      autorevolezza: A
+      citazione: 'Valeur maximale de l’accord-cadre: 50 000 000,00 EUR'
+      rif: § 6.1, p. 3
+      accesso: '2026-12-16'
+      paese: FR
+    - id: FR-CANUT-ECS-TED-2026
+      url: https://ted.europa.eu/fr/notice/705233-2026/pdf
+      autorevolezza: A
+      citazione: 'Durée: 48 Mois'
+      rif: § 5.1.3, p. 2
+      accesso: '2026-12-16'
+      paese: FR
+    - id: FR-CANUT-ECS-TED-2026
+      url: https://ted.europa.eu/fr/notice/705233-2026/pdf
+      autorevolezza: A
+      citazione: 'Nombre d''offres ou de demandes de participation/candidatures reçues: 11'
+      rif: § 6.1.4, p. 3
+      accesso: '2026-12-16'
+      paese: FR
+    - id: FR-CANUT-ECS-TED-2026
+      url: https://ted.europa.eu/fr/notice/705233-2026/pdf
+      autorevolezza: A
+      citazione: 'Date de conclusion du marché/concession: 09/10/2026'
+      rif: § 6.1.2, p. 3
+      accesso: '2026-12-16'
+      paese: FR
+    - id: FR-AN-CENUM-23-2026
+      url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526023_compte-rendu.pdf
+      autorevolezza: A
+      citazione: une solution alternative aux Gafam et reprenant l’ensemble des grands services, packagés et accompagnés
+      rif: p. 13 (Thorel, Canut)
+      accesso: '2026-12-16'
+      paese: FR
+    - id: FR-AN-CENUM-23-2026
+      url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526023_compte-rendu.pdf
+      autorevolezza: A
+      citazione: Le projet d’environnement collaboratif souverain a été amorcé par la région Occitanie
+      rif: p. 15 (Schweitzer, Canut)
+      accesso: '2026-12-16'
+      paese: FR
+    - id: FR-AN-CENUM-23-2026
+      url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526023_compte-rendu.pdf
+      autorevolezza: A
+      citazione: la métropole de Lyon et d’autres collectivités importantes s’intéressent à cette démarche
+      rif: p. 17 (Thorel, Canut)
+      accesso: '2026-12-16'
+      paese: FR
+    it: Nessuna adozione italiana trovata (ricerche su web, ANAC/atti pubblici non svolte in modo sistematico [da fare]).
+  misure_e_prove:
+    testo: 'Nessuna prova pubblica indipendente (tipo Zurigo/BFH o PoC BOSS) su Twake. Il produttore pubblica solo il requisito minimo di prova (circa 8 GB di RAM per tutto il pacchetto)
+      e nessun dato di scalabilità. Da misurare in laboratorio: posta con 500 caselle (James distribuito), chat con 300 utenti, editor con 50 connessioni.'
+    fonti:
+    - *id002
+  supporto_e_fornitori_in_italia:
+    testo: Il supporto è di LINAGORA (Francia, con sedi anche in Tunisia e Vietnam) e, per l'offerta CANUT, del suo raggruppamento. In Francia esiste un accordo quadro «Open Source»
+      CANUT–LINAGORA per studio, integrazione, assistenza e manutenzione.
+    fonti:
+    - url: https://canut-libre.fr/
+      autorevolezza: C
+      citazione: 'Accord-cadre Open Source : étude, intégration, assistance, maintenance et prestations associées'
+      rif: pagina del titolare (LINAGORA)
+      accesso: '2026-12-16'
+      paese: FR
+    - *id003
+    it: Nessun fornitore italiano o rivenditore ufficiale trovato; nessuna presenza su MePA verificata [da verificare].
+  migrazione_da_m365:
+    testo: LINAGORA vende la migrazione come servizio, ma non pubblica strumenti per Microsoft 365. Lo strumento proprio più utile è il proxy di migrazione di TMail (convivenza IMAP/SMTP
+      per gruppi di utenti); per i file c'è solo la migrazione da Nextcloud; per Teams un ponte in prototipo. Tutto il resto si fa con strumenti liberi di terzi (imapsync, readpst, rclone)
+      ed esportazioni ICS/vCard, con perdita di permessi, versioni e storico delle chat. Nessuna prova pubblica A/B.
+    per_carico:
+    - carico: posta (caselle)
+      strumento: imapsync (Gilles Lamiral) o altro strumento IMAP; proxy di migrazione di TMail per la convivenza
+      versione: imapsync 2.3xx; proxy nel ramo principale di tmail-backend (dicembre 2026)
+      licenza: NOLIMIT Public License (imapsync); AGPL-3.0 (proxy)
+      a_pagamento: no (il servizio di migrazione LINAGORA è a pagamento, prezzo non pubblico)
+      protocolli: IMAP con OAuth2 verso Exchange Online (l'autenticazione di base è disattivata da Microsoft); IMAP/SMTP verso TMail
+      porta: messaggi, cartelle, flag letto/non letto, date
+      perde: categorie e colori di Outlook, regole lato server, flag di follow-up, firme, elementi di Outlook non di posta
+      limiti: 'Il proxy di migrazione instrada IMAP sull''utente autenticato e ripete la password verso il vecchio server: verso Exchange Online, che non accetta più password IMAP, non
+        è utilizzabile così com''è [da verificare]; serve un passaggio per gruppi con cambio dei client. Velocità limitata dalle soglie di Exchange Online.'
+      prove_pubbliche: nessuna prova pubblica A/B di migrazione da Microsoft 365 a Twake
+      fonti:
+      - &id013
+        id: TWAKE-TMAIL-DOC
+        url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/migration-proxy/objective.adoc
+        autorevolezza: C
+        citazione: is a tool to ease the migration of mailboxes from an *old* MDA/MTA stack to a *new* one, transparently for end-user clients.
+        rif: introduzione
+        accesso: '2026-12-16'
+        paese: FR
+      - &id026
+        id: TWAKE-TMAIL-DOC
+        url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/migration-proxy/objective.adoc
+        autorevolezza: C
+        citazione: IMAP is routed on the authenticated user.
+        rif: «What it does»
+        accesso: '2026-12-16'
+        paese: FR
+    - carico: archivi PST
+      strumento: nessuno strumento LINAGORA documentato; readpst (libpst) per convertire in mbox, poi caricamento IMAP
+      versione: —
+      licenza: GPL-2.0 (libpst)
+      a_pagamento: 'no'
+      protocolli: file PST → mbox → IMAP
+      porta: messaggi e cartelle
+      perde: metadati specifici di Outlook
+      limiti: lavoro manuale per ogni archivio
+      prove_pubbliche: nessuna
+      fonti: []
+    - carico: calendari e contatti
+      strumento: esportazione ICS e vCard da Outlook o via Graph; importazione in Twake Calendar e Contacts (CalDAV/CardDAV, con notifica di fine importazione)
+      versione: Twake Calendar side service 2.6.0
+      licenza: AGPL-3.0
+      a_pagamento: 'no'
+      protocolli: ICS, vCard, CalDAV, CardDAV
+      porta: eventi, ricorrenze, partecipanti, contatti
+      perde: stato delle risposte degli invitati, sale di Exchange (vanno ricreate come risorse), permessi di condivisione e deleghe
+      limiti: nessun connettore diretto Exchange → Twake Calendar; un file per utente
+      prove_pubbliche: nessuna
+      fonti:
+      - id: TWAKE-CAL-DOC
+        url: https://github.com/linagora/twake-calendar-side-service/blob/main/docs/features.md
+        autorevolezza: C
+        citazione: Calendar / address book import notifications
+        rif: features.md
+        accesso: '2026-12-16'
+        paese: FR
+      - *id004
+    - carico: caselle condivise e delegati
+      strumento: ricreare come caselle di squadra (team mailbox) e deleghe IMAP; copia dei messaggi con imapsync
+      versione: TMail 1.0.24
+      licenza: AGPL-3.0
+      a_pagamento: 'no'
+      protocolli: IMAP, JMAP
+      porta: messaggi
+      perde: permessi «Send on behalf» e deleghe di calendario (da rifare a mano)
+      limiti: mappatura manuale dei membri
+      prove_pubbliche: nessuna
+      fonti:
+      - &id022
+        id: TWAKE-TMAIL-DOC
+        url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/index.adoc
+        autorevolezza: C
+        citazione: Members can reply and send emails using the address of the team mailbox.
+        rif: Team mailboxes
+        accesso: '2026-12-16'
+        paese: FR
+      - &id019
+        id: TWAKE-TMAIL-DOC
+        url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/imap-extensions/imapAuthDelegationExtension.adoc
+        autorevolezza: C
+        citazione: Allows delegated login through the IMAP Command.
+        rif: introduzione
+        accesso: '2026-12-16'
+        paese: FR
+    - carico: OneDrive
+      strumento: rclone (backend OneDrive, via Microsoft Graph) verso una cartella locale, poi `cozy-stack files import` o Twake Desktop
+      versione: rclone 1.7x; cozy-stack 1.6.76
+      licenza: MIT (rclone); AGPL-3.0 (cozy-stack)
+      a_pagamento: 'no'
+      protocolli: Microsoft Graph → file locali → API del cozy-stack
+      porta: file e cartelle, date di modifica
+      perde: condivisioni e permessi, versioni precedenti, commenti, metadati
+      limiti: LINAGORA documenta solo la migrazione da Nextcloud (servizio twake-migration-nextcloud), non da OneDrive
+      prove_pubbliche: nessuna
+      fonti:
+      - &id015
+        id: TWAKE-DRIVE-DOC
+        url: https://github.com/linagora/cozy-stack/blob/master/docs/cli/cozy-stack_files_import.md
+        autorevolezza: C
+        citazione: Import the specified file or directory into cozy
+        rif: comando `cozy-stack files import`
+        accesso: '2026-12-16'
+        paese: FR
+      - &id014
+        url: https://github.com/linagora/twake-migration-nextcloud
+        autorevolezza: C
+        citazione: Migrates a user's entire Nextcloud file tree into their Cozy instance.
+        rif: README
+        accesso: '2026-12-16'
+        paese: FR
+    - carico: SharePoint (librerie, permessi, versioni, metadati, pagine)
+      strumento: rclone per i file delle librerie; nessuno strumento per pagine, elenchi, permessi, versioni e metadati
+      versione: —
+      licenza: MIT (rclone)
+      a_pagamento: 'no'
+      protocolli: Microsoft Graph
+      porta: solo i file
+      perde: siti e pagine (da rifare in La Suite Docs o Twake Pages), elenchi (Grist), permessi, versioni, colonne di metadati, flussi
+      limiti: lavoro di progetto, non migrazione automatica
+      prove_pubbliche: nessuna
+      fonti:
+      - &id007
+        id: TWAKE-KICKSTART
+        url: https://github.com/linagora/twake-workplace-docker
+        autorevolezza: C
+        citazione: collaborative notes and wiki pages (La Suite Docs)
+        rif: README «What you get»
+        accesso: '2026-12-16'
+        paese: FR
+      - &id009
+        id: TWAKE-KICKSTART
+        url: https://github.com/linagora/twake-workplace-docker
+        autorevolezza: C
+        citazione: spreadsheets that work as relational databases
+        rif: README «What you get» (Grist)
+        accesso: '2026-12-16'
+        paese: FR
+    - carico: 'Teams: chat e canali'
+      strumento: 'twake-teams-connect: ponte Matrix ↔ Teams per la convivenza (messaggi nuovi), non per lo storico'
+      versione: prototipo (dicembre 2026), senza file di licenza
+      licenza: non dichiarata
+      a_pagamento: 'no'
+      protocolli: Microsoft Graph ↔ Matrix (application service)
+      porta: messaggi nuovi nelle chat 1:1 tra chi è passato a Twake e chi resta su Teams, anche di altri tenant
+      perde: storico delle chat e dei canali, file dei canali (vanno in OneDrive/SharePoint), app e schede
+      limiti: '«proof of concept»: non pronto per la produzione'
+      prove_pubbliche: rapporto di prova del produttore su tenant reali (C), nessuna prova A/B
+      fonti:
+      - *id005
+      - *id006
+    - carico: registrazioni delle riunioni
+      strumento: download dei file MP4 da OneDrive/SharePoint e caricamento nel Drive
+      versione: —
+      licenza: —
+      a_pagamento: 'no'
+      protocolli: Graph/HTTP → Drive
+      porta: video
+      perde: trascrizioni collegate e capitoli
+      limiti: nessun portale video in Twake
+      prove_pubbliche: nessuna
+      fonti:
+      - &id032
+        id: TWAKE-KICKSTART
+        url: https://github.com/linagora/twake-workplace-docker
+        autorevolezza: C
+        citazione: Meet recordings saved to the organizer's Drive
+        rif: README, elenco docs/meet-recording.md
+        accesso: '2026-12-16'
+        paese: FR
+    - carico: OneNote
+      strumento: nessuno strumento; esportazione manuale (PDF/DOCX) e ricostruzione in La Suite Docs o note
+      versione: —
+      licenza: —
+      a_pagamento: 'no'
+      protocolli: —
+      porta: contenuti come documenti
+      perde: struttura a blocchi, inchiostro, allegati incorporati
+      limiti: manuale
+      prove_pubbliche: nessuna
+      fonti:
+      - *id007
+    - carico: Planner
+      strumento: nessuno strumento; ricostruzione in Twake Tasks
+      versione: in sviluppo
+      licenza: AGPL-3.0
+      a_pagamento: 'no'
+      protocolli: —
+      porta: —
+      perde: tutto lo storico
+      limiti: Twake Tasks dentro Twake Space ha immagini non ancora pubbliche
+      prove_pubbliche: nessuna
+      fonti:
+      - &id029
+        id: TWAKE-KICKSTART
+        url: https://github.com/linagora/twake-workplace-docker
+        autorevolezza: C
+        citazione: task boards, standalone or inside Twake Space
+        rif: README «What you get» (Tasks)
+        accesso: '2026-12-16'
+        paese: FR
+      - *id008
+    - carico: Forms
+      strumento: nessuno strumento; esportazione delle risposte in Excel e caricamento in Grist
+      versione: —
+      licenza: Apache-2.0 (Grist)
+      a_pagamento: 'no'
+      protocolli: XLSX/CSV
+      porta: risposte
+      perde: i moduli (da rifare)
+      limiti: nessun sostituto pieno per i questionari
+      prove_pubbliche: nessuna
+      fonti:
+      - *id009
+    - carico: identità ed Entra ID
+      strumento: LemonLDAP::NG come fornitore OIDC/SAML; federazione con Entra ID durante la convivenza; utenti da Active Directory locale con LSC o importazione SCIM
+      versione: LemonLDAP::NG 2.23.4
+      licenza: GPL-2.0-or-later (LemonLDAP::NG); BSD (LSC)
+      a_pagamento: 'no'
+      protocolli: SAML 2.0, OIDC, LDAP, SCIM
+      porta: utenti, gruppi, attributi
+      perde: accesso condizionato, PIM, revisioni degli accessi, gruppi dinamici di Entra ID
+      limiti: 'le password non si migrano: reimpostazione o federazione'
+      prove_pubbliche: nessuna
+      fonti:
+      - *id010
+      - *id011
+      - *id012
+      - &id021
+        id: TWAKE-TMAIL-DOC
+        url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/index.adoc
+        autorevolezza: C
+        citazione: synchronisation with LDAP for all domain contacts via a LSC script
+        rif: Contact autocomplete
+        accesso: '2026-12-16'
+        paese: FR
+    - carico: gruppi e liste di distribuzione
+      strumento: gruppi LDAP letti da TMail come liste con controlli sul mittente
+      versione: TMail 1.0.24
+      licenza: AGPL-3.0
+      a_pagamento: 'no'
+      protocolli: LDAP
+      porta: membri e indirizzi
+      perde: gruppi Microsoft 365 con risorse (Teams, SharePoint, Planner)
+      limiti: ricreare i gruppi nell'LDAP
+      prove_pubbliche: nessuna
+      fonti:
+      - &id020
+        id: TWAKE-TMAIL-DOC
+        url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/ldapMailingLists.adoc
+        autorevolezza: C
+        citazione: Twake Mail allows binding mailing lists resolution onto LDAP groups.
+        rif: introduzione; controlli sul mittente openList … domainRestrictedList
+        accesso: '2026-12-16'
+        paese: FR
+    fonti:
+    - *id013
+    - *id005
+    - *id014
+    - *id015
+  rischi_e_limiti:
+    testo: '(1) Maturità: la suite con questo nome è giovane e cambia in fretta (Twake Space, Pages, Tasks, nuova Twake Mail in React); i componenti di base (James, LemonLDAP::NG, Matrix)
+      sono maturi. (2) Un solo fornitore per gran parte del codice. (3) Nessuna guida pubblica di produzione né dimensionamento. (4) Nessuna certificazione né dichiarazione di accessibilità.
+      (5) Editor oltre 20 utenti: Enterprise a pagamento o Euro-Office (giovane). (6) Mancano sicurezza e conformità di livello E5 (DLP, eDiscovery, conservazione). (7) Per l''Italia:
+      niente ACN, niente fornitori locali.'
+    fonti:
+    - *id008
+    - *id016
+    - *id017
+fonti:
+- id: FR-CANUT-ECS-TED-2026
+  titolo: Avis d'attribution 705233-2026 – Réalisation d'un Espace Collaboratif Souverain (ECS) de nouvelle génération
+  ente: CANUT (Centrale d'achat du numérique et des télécoms), Lione
+  paese: FR
+  data: '2026-10-13'
+  url: https://ted.europa.eu/fr/notice/705233-2026/pdf
+  tipo: documento di gara
+  indipendenza: centrale di committenza
+  ambito: casi
+  copre:
+  - m365
+  metodo:
+  - K
+  - C
+  verificato: '2026-12-16'
+  autorevolezza: A
+  pagine_lette: pp. 1-5 (tutto)
+  copia: lavoro/riferimenti/kb/pdf/posti-9-10/ted-705233-2026.pdf
+  sha256: 4fc3cc62d45c515b003eba7c9760dc58e85faa372cb4010ab3a6387c23074705
+  sintesi: 'Avviso di aggiudicazione: la CANUT conclude con LINAGORA un accordo quadro senza rilancio per un «espace collaboratif souverain», dopo un dialogo competitivo con 11 offerte.
+    Valore massimo 50 M€, durata 48 mesi. L''avviso non nomina il prodotto né i prezzi unitari.'
+  numeri:
+  - valore massimo 50.000.000 € (§ 6.1)
+  - 48 mesi dal 18/05/2026 (§ 5.1.3)
+  - 11 offerte (§ 6.1.4)
+  - 'pesi: qualità tecnica 40, metodo di diffusione 20, ambiente 5, commercializzazione 5, prezzo 30 (§ 5.1.10)'
+  - contratto concluso il 09/10/2026
+  citazioni:
+  - afferma: valore massimo 50 M€
+    testo: 'Valeur maximale de l’accord-cadre: 50 000 000,00 EUR'
+    rif: § 6.1, p. 3
+  - afferma: aggiudicatario LINAGORA
+    testo: 'Nom officiel: LINAGORA'
+    rif: § 6.1.2, p. 3
+  - afferma: 11 offerte
+    testo: 'Nombre d''offres ou de demandes de participation/candidatures reçues: 11'
+    rif: § 6.1.4, p. 3
+  - afferma: durata 48 mesi
+    testo: 'Durée: 48 Mois'
+    rif: § 5.1.3, p. 2
+  dati_costo:
+  - voce: valore massimo dell'accordo quadro ECS (suite collaborativa, servizi)
+    valore: 50000000
+    unita: EUR
+    periodo: 48 mesi
+    tipo_cifra: aggiudicata
+    rif: § 6.1
+  uso: Prova A dell'adozione pubblica di LINAGORA come fornitore di una suite collaborativa alternativa; non prova numeri di postazioni.
+  cautele: Il nome del prodotto (Twake Workplace/Twake.ai) e il partner Docaposte vengono solo dalla stampa; il valore è un tetto, non una spesa.
+- id: FR-AN-CENUM-23-2026
+  titolo: Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique, compte rendu n° 23 (table ronde des acheteurs publics)
+  ente: Assemblée nationale
+  paese: FR
+  data: '2026-04-09'
+  url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526023_compte-rendu.pdf
+  tipo: atti parlamentari
+  indipendenza: parlamento
+  ambito: casi
+  copre:
+  - m365
+  metodo:
+  - K
+  verificato: '2026-12-16'
+  autorevolezza: A
+  pagine_lette: pp. 1-23 (tutto)
+  copia: lavoro/riferimenti/kb/pdf/posti-9-10/an-cenum2526023.pdf
+  sha256: 369f40a8cc84f6cf92872c36c954f8ddad1e773800a1be6d4c0ba135bea28ef8
+  sintesi: Audizione di Ugap, UniHa e CANUT. La CANUT descrive la gara per un ambiente collaborativo sovrano, nata dalla Regione Occitanie, rivolta a enti grandi (Métropole de Lyon),
+    con telefonia software e agende, e orientata a SecNumCloud.
+  numeri:
+  - oltre 3.300 beneficiari della CANUT (p. 7)
+  - 28 accordi quadro attivi in 180 lotti (p. 7)
+  citazioni:
+  - afferma: ECS come alternativa ai Gafam
+    testo: une solution alternative aux Gafam et reprenant l’ensemble des grands services, packagés et accompagnés
+    rif: p. 13
+  - afferma: origine Occitanie
+    testo: Le projet d’environnement collaboratif souverain a été amorcé par la région Occitanie
+    rif: p. 15
+  - afferma: softphonie e agende
+    testo: elle inclut notamment de la softphonie et la gestion d’agendas
+    rif: p. 17
+  - afferma: SecNumCloud
+    testo: Nous l’incorporons dans le marché ECS avec une volonté d’orientation vers le SecNumCloud.
+    rif: p. 22
+  uso: Contesto dell'accordo quadro CANUT; perimetro funzionale richiesto.
+  cautele: Dichiarazioni prima dell'aggiudicazione; nessun nome di prodotto.
+- id: FR-CANUT-OSS-TED-2024
+  titolo: Avis d'attribution 181727-2024 – Étude, intégration et maintenance de solutions open source
+  ente: CANUT
+  paese: FR
+  data: '2024-03-26'
+  url: https://ted.europa.eu/fr/notice/181727-2024/pdf
+  tipo: documento di gara
+  indipendenza: centrale di committenza
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: '2026-12-16'
+  autorevolezza: A
+  pagine_lette: pp. 1-4
+  copia: lavoro/riferimenti/kb/pdf/twake/ted-181727-2024.pdf
+  sha256: 7368002858889438f8174230be6aed7747476019cbcd53ecb589e9e129851690
+  sintesi: Accordo quadro CANUT per studio, integrazione e manutenzione di soluzioni open source, aggiudicato a LINAGORA l'08/03/2024 (2 offerte). È il canale per i servizi di gestione
+    in proprio nelle collettività francesi.
+  numeri:
+  - valore stimato 20.000.000 € IVA esclusa (§ 2.1.3)
+  - 2 offerte (§ 6.1.4)
+  citazioni:
+  - afferma: valore stimato 20 M€
+    testo: 'Valeur estimée hors TVA: 20 000 000,00 EUR'
+    rif: § 2.1.3
+  uso: Esistenza di un canale pubblico per i servizi di gestione (pilastri in_casa e iaas in Francia).
+  cautele: Prezzi unitari non pubblici.
+- id: FR-DGFIP-OSS-TED-2025
+  titolo: Avis d'attribution 97081-2025 – Prestations d'expertise en matière de logiciels libres
+  ente: Direction générale des finances publiques
+  paese: FR
+  data: '2025-02-13'
+  url: https://ted.europa.eu/fr/notice/97081-2025/pdf
+  tipo: documento di gara
+  indipendenza: governo
+  ambito: contesto
+  copre: []
+  metodo:
+  - C
+  verificato: '2026-12-16'
+  autorevolezza: A
+  pagine_lette: pp. 1-3 (lotti)
+  copia: lavoro/riferimenti/kb/pdf/twake/ted-97081-2025.pdf
+  sha256: 047df63798b034c0d2db4ba1edea4b8ba8dc50c3008e14b2cc26625c9057c37b
+  sintesi: La DGFiP compra perizie sul software libero per 48 mesi; aggiudicatari LINAGORA SAS e WORTEKS SAS (risultato dell'API TED). Prova la solidità di LINAGORA come fornitore di
+    servizi, non l'uso di Twake.
+  numeri:
+  - 'lotto 1 «génériques»: valore stimato 20 M€, massimo 40 M€, 48 mesi'
+  citazioni:
+  - afferma: oggetto
+    testo: Prestations d'expertise en matière de logiciels libres
+    rif: § 2.1
+  uso: Governance e fornitore.
+  cautele: Non riguarda Twake.
+- id: TWAKE-KICKSTART
+  titolo: Twake.AI Kickstart (twake-workplace-docker), README
+  ente: LINAGORA
+  paese: FR
+  data: '2026-11-28'
+  url: https://github.com/linagora/twake-workplace-docker
+  tipo: documentazione
+  indipendenza: fornitore
+  ambito: confronti
+  copre: []
+  metodo:
+  - D
+  verificato: '2026-12-16'
+  autorevolezza: C
+  pagine_lette: README completo
+  sintesi: 'Pacchetto Docker Compose di riferimento: elenca i componenti (OpenLDAP, LemonLDAP::NG, Synapse, TMail, LinShare con ClamAV, OnlyOffice, Calendar, Meet/LiveKit, La Suite Docs,
+    Grist, Tasks) e dice che le immagini di Twake Space non sono pubbliche.'
+  numeri:
+  - ~8 GB RAM e ~20 GB di disco per la prova
+  - 13 progetti Docker Compose, circa 30 immagini
+  citazioni:
+  - afferma: Twake Space non pubblico
+    testo: its images are not public yet
+    rif: tabella dei flag
+  - afferma: requisito minimo
+    testo: ~8 GB RAM available to Docker
+    rif: Prerequisites
+  uso: Composizione della soluzione per la matrice.
+  cautele: Pensato per prova e sviluppo, non per la produzione.
+- id: TWAKE-PIANI
+  titolo: Twake – Plans
+  ente: LINAGORA
+  paese: FR
+  data: '2026-12-16'
+  url: https://twake.app/plans/
+  tipo: listino
+  indipendenza: fornitore
+  ambito: costi
+  copre: []
+  metodo:
+  - L
+  verificato: '2026-12-16'
+  autorevolezza: C
+  pagine_lette: pagina intera (FR)
+  copia: lavoro/riferimenti/kb/pdf/twake/twake_app_plans.html
+  sintesi: 'Listino del servizio twake.app: gratuito (5 GB), Standard 4 €/mese, Premium 12 €/mese; offerta per imprese e collettività su richiesta.'
+  numeri:
+  - 'Standard 4 €/mese: 50 GB cloud, 15 GB posta, editor Office'
+  - 'Premium 12 €/mese: 1.000 GB cloud, 500 GB posta'
+  citazioni:
+  - afferma: Standard 4 €/mese
+    testo: € 4.00/m
+    rif: piano Standard
+  - afferma: Premium 12 €/mese
+    testo: € 12.00/m
+    rif: piano Premium
+  dati_costo:
+  - voce: Twake Standard per utente
+    valore: 48
+    unita: EUR
+    periodo: anno
+    tipo_cifra: listino
+    rif: 4 €/mese × 12
+  uso: Pilastro SaaS.
+  cautele: Piani per singoli; IVA non indicata; prezzi per enti non pubblici.
+- id: TWAKE-TMAIL-DOC
+  titolo: 'Twake Mail server (tmail-backend): README e documentazione'
+  ente: LINAGORA
+  paese: FR
+  data: '2026-12-15'
+  url: https://github.com/linagora/tmail-backend
+  tipo: documentazione
+  indipendenza: fornitore
+  ambito: confronti
+  copre: []
+  metodo:
+  - D
+  verificato: '2026-12-16'
+  autorevolezza: C
+  pagine_lette: README; features, migration-proxy, security, estensioni IMAP/JMAP
+  sintesi: 'Funzioni del server di posta: caselle di squadra, filtri, inoltri, recupero dei cancellati, casella cifrata OpenPGP, liste LDAP, diffusione ristretta, proxy di migrazione.'
+  numeri: []
+  citazioni: []
+  uso: Matrice, area posta.
+  cautele: Documentazione del produttore.
+- id: LEMONLDAP-DOC
+  titolo: LemonLDAP::NG 2.x documentation
+  ente: Consorzio OW2 / progetto LemonLDAP::NG
+  paese: FR
+  data: '2026-09-24'
+  url: https://lemonldap-ng.org/documentation/latest/start.html
+  tipo: documentazione
+  indipendenza: fornitore
+  ambito: confronti
+  copre: []
+  metodo:
+  - D
+  verificato: '2026-12-16'
+  autorevolezza: C
+  pagine_lette: secondfactor, resetpassword, adaptativeauthenticationlevel, idpsaml, idpopenidconnect, loginhistory
+  sintesi: 'Funzioni di identità: SSO OIDC/SAML/CAS, secondo fattore, reimpostazione della password, livello di autenticazione adattivo, storico degli accessi.'
+  numeri:
+  - versione 2.23.4 del 24/09/2026
+  citazioni: []
+  uso: Matrice, area identità.
+  cautele: ''
+- id: OVH-PUBLIC-CLOUD-2026
+  titolo: Tariffe Public Cloud OVHcloud (Italia)
+  ente: OVH SAS
+  paese: FR
+  data: '2026-12-16'
+  url: https://www.ovhcloud.com/it/public-cloud/prices/
+  tipo: listino
+  indipendenza: fornitore
+  ambito: costi
+  copre: []
+  metodo:
+  - L
+  verificato: '2026-12-16'
+  autorevolezza: C
+  copia: lavoro/riferimenti/kb/pdf/modalita-esercizio/ovh-pc-prices-it-20261216.html
+  sha256: 0d36a787a3f16a3727d4f2990c8bd40c2d54efd22c7d6742c03eb8a4b7d44fb7
+  pagine_lette: istanze General Purpose b3, Object Storage
+  sintesi: Listino delle istanze virtuali e dello storage a oggetti di OVHcloud, IVA esclusa.
+  numeri:
+  - b3-16 63,48 €/mese, b3-32 126,95 €/mese, b3-64 253,91 €/mese (piano 12 mesi)
+  - Object Storage Standard ~0,0071 €/GiB/mese
+  citazioni:
+  - afferma: b3-64 253,91 €/mese
+    testo: b3-64 64 GB 16 Local storage low latency ** 4 Gbit/s 4 Gbit/s max. 0,4092 € Piano di 12 mesi 253,91 €
+    rif: tabella General Purpose
+  uso: Pilastro IaaS.
+  cautele: Prezzi variabili; sconto con impegno a 12 mesi.
+- id: IT-AGID-2483-PF
+  titolo: AgID – Piano dei fabbisogni, AQ Consip ID 2483 lotto 1 (servizi applicativi), RTI Enterprise Services Italia
+  ente: Agenzia per l'Italia Digitale
+  paese: IT
+  data: '2024'
+  url: https://trasparenza.agid.gov.it/download/9314.html
+  tipo: atto di affidamento
+  indipendenza: governo
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: '2026-12-16'
+  autorevolezza: A
+  copia: lavoro/riferimenti/kb/pdf/modalita-esercizio/agid-9314.pdf
+  sha256: 8c40dcae37beeb115d85a607f0049ad78c2453ca416eaa157b53695c4021ca6f
+  pagine_lette: § 2.2 Importi, pp. 11-12
+  sintesi: 'Tariffe aggiudicate di servizi applicativi Consip pagate da AgID: utile come valore basso dei servizi di gestione di software open source.'
+  numeri:
+  - Configurazione e personalizzazione di soluzioni di terze parti/open source/riuso 165 €/gg
+  - Gestione del portafoglio applicativo standard 2.285 €/FTE-mese, premium 3.000 €/FTE-mese
+  - Supporto tecnico-specialistico 217 €/gg
+  citazioni:
+  - afferma: 165 €/gg per soluzioni open source
+    testo: Configurazione e Personalizzazione di Soluzioni di terze parti/open source/riuso
+    rif: § 2.2, p. 11 (riga 165,00 €)
+  dati_costo:
+  - voce: giornata di configurazione di soluzioni open source
+    valore: 165
+    unita: EUR
+    periodo: giorno
+    tipo_cifra: aggiudicata
+    rif: § 2.2, p. 11
+  uso: Prova di sensibilità della tariffa dei servizi di gestione (it).
+  cautele: URL del portale di trasparenza da riverificare [da verificare]; tariffe di un singolo ordinativo.
+matrice:
+  POSTA-01:
+    stato: nella_suite
+    come: Twake Mail server (Apache James esteso da LINAGORA) ospita caselle sui domini dell'ente; firma DKIM e controlli SPF sono funzioni di James (jdkim, jSPF). Nel Kickstart il dominio
+      si imposta con MAIL_DOMAIN.
+    fonti:
+    - *id001
+    - *id018
+    prova: Creare una casella su un dominio dell'ente verificato via DNS; inviare e ricevere da e verso un dominio esterno; controllare SPF, DKIM e DMARC con un verificatore pubblico.
+    priorita: essenziale
+  POSTA-02:
+    stato: nella_suite
+    come: Spazio limitato solo dallo storage S3 nell'installazione in proprio; nel servizio twake.app 15 GB (Standard) o 500 GB (Premium) di posta.
+    fonti:
+    - *id001
+    - id: TWAKE-PIANI
+      url: https://twake.app/plans/
+      autorevolezza: C
+      citazione: Standard Le plus populaire € 4.00/m
+      rif: 'pagina Plans (FR): 50 Go cloud, 15 Go posta, editor Office'
+      accesso: '2026-12-16'
+      paese: FR
+    - id: TWAKE-PIANI
+      url: https://twake.app/plans/
+      autorevolezza: C
+      citazione: Premium € 12.00/m
+      rif: 'pagina Plans (FR): 1000 Go cloud, 500 Go posta'
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Leggere la quota assegnata dalla console; riempire una casella di prova oltre il 90% e verificare avvisi e blocco.
+    priorita: essenziale
+  POSTA-03:
+    stato: parziale
+    come: 'Cartelle ed etichette sì; un archivio separato con regole di archiviazione automatica non è documentato: era un obiettivo dichiarato («Provide Archiving and automated actions»)
+      e non risulta rilasciato. Manca la casella d''archivio separata.'
+    fonti:
+    - id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend
+      autorevolezza: C
+      citazione: Provide Archiving and automated actions
+      rif: README, FAQ «roadmap» (obiettivo dichiarato per fine 2023)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Spostare 10 GB di posta nell'archivio con una regola di conservazione; cercarli dal client web e dal client desktop.
+    priorita: importante
+  POSTA-04:
+    stato: nella_suite
+    come: Allegati grandi tramite LinShare (plugin per la posta, «taille illimitée») e link al Drive.
+    fonti:
+    - &id024
+      url: https://linagora.com/linshare
+      autorevolezza: C
+      citazione: Utilisez le plugin LinShare pour partager des pièces jointes de taille illimitée dans votre email
+      rif: pagina prodotto LinShare
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Inviare a un indirizzo esterno un messaggio da 9,9 MB e uno da 30 MB; misurare esito e tempo di recapito.
+    priorita: essenziale
+  POSTA-05:
+    stato: nella_suite
+    come: IMAP, SMTP autenticato e JMAP (Apache James). TMail aggiunge estensioni IMAP e SMTP (delega, etichette, identità).
+    fonti:
+    - *id019
+    - *id001
+    prova: Configurare Thunderbird e Apple Mail con IMAP/SMTP su TLS; scaricare 1.000 messaggi e inviarne 10; verificare che l'autenticazione moderna (OAuth2) funzioni.
+    priorita: essenziale
+  POSTA-06:
+    stato: nella_suite
+    come: 'Twake Mail: applicazione Flutter per browser, Android e iOS sul protocollo JMAP, con notifiche push.'
+    fonti:
+    - &id025
+      url: https://github.com/linagora/tmail-flutter
+      autorevolezza: C
+      citazione: A multi-platform (Flutter) application for reading your emails, with your favorite devices, using the JMAP protocol!
+      rif: descrizione del repository, v0.40.2 del 18/11/2026
+      accesso: '2026-12-16'
+      paese: FR
+    - &id027
+      id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/index.adoc
+      autorevolezza: C
+      citazione: Thanks to that, devices can receive realtime email notifications and updates.
+      rif: Push subscription with Firebase Cloud Messaging
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Usare la webmail da Firefox, Chrome, Safari ed Edge; eseguire le 8 operazioni minime della webmail elencate da PRINCO 2 (§ 2.3.1, lettere a–h).
+    priorita: essenziale
+  POSTA-07:
+    stato: componente_open_terzi
+    come: 'Nessun client desktop proprio: si usa Thunderbird (MPL-2.0) con IMAP, CalDAV e CardDAV e l''estensione Twake Mail per Thunderbird.'
+    fonti:
+    - &id023
+      id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/restricted-distribution.adoc
+      autorevolezza: C
+      citazione: The clients (Twake Mail web, Twake Mail mobile, the Twake Mail extension for Thunderbird) do the rest.
+      rif: introduzione
+      accesso: '2026-12-16'
+      paese: FR
+    - *id004
+    prova: Installare il client su una postazione standard; misurare il tempo di apertura di una casella da 20 GB e la ricerca su 5 anni di posta.
+    priorita: essenziale
+  POSTA-08:
+    stato: nella_suite
+    come: 'Liste legate ai gruppi LDAP, con controlli sul mittente: aperta, interna, solo membri, solo proprietari, solo dominio.'
+    fonti:
+    - *id020
+    prova: Creare una lista di 2.000 indirizzi riservata ai mittenti interni; verificare che un mittente esterno venga respinto.
+    priorita: essenziale
+  POSTA-09:
+    stato: parziale
+    come: Le liste risolvono ricorsivamente i gruppi LDAP. Liste calcolate da attributi richiedono gruppi dinamici nell'LDAP (es. overlay dynlist di OpenLDAP), non documentati da LINAGORA.
+    fonti:
+    - *id020
+    prova: Creare la lista «tutti i dipendenti della sede X»; spostare un utente di sede e verificare l'aggiornamento entro 24 ore.
+    priorita: importante
+  POSTA-10:
+    stato: nella_suite
+    come: Contatti del dominio sincronizzati dall'LDAP con LSC e completamento automatico JMAP.
+    fonti:
+    - *id021
+    prova: Aggiungere un dipendente nella fonte anagrafica; misurare dopo quanto compare nella rubrica del client web e dell'app mobile.
+    priorita: essenziale
+  POSTA-11:
+    stato: nella_suite
+    come: 'Caselle di squadra (team mailbox): indirizzo proprio, membri che leggono e rispondono con l''indirizzo della squadra, lettori in sola lettura.'
+    fonti:
+    - *id022
+    prova: Creare la casella «protocollo@…» condivisa fra 5 utenti; inviare «per conto di» e «come»; verificare il registro di chi ha letto o spostato.
+    priorita: essenziale
+  POSTA-12:
+    stato: parziale
+    come: Delega della posta con un'estensione IMAP (login «segretario+ministro»). La delega dell'agenda non è documentata nelle pagine lette.
+    fonti:
+    - *id019
+    prova: Delegare la gestione del calendario di un dirigente a una segreteria; la segreteria accetta un invito per conto del dirigente.
+    priorita: importante
+  POSTA-13:
+    stato: nella_suite
+    come: Regole personali (filtri JMAP) e inoltro; risposta di assenza con il metodo standard JMAP VacationResponse di James [verificare nell'interfaccia].
+    fonti:
+    - id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/index.adoc
+      autorevolezza: C
+      citazione: TMail allows users to specify automate actions, based on specified rules, to be applied when receiving messages
+      rif: Email filtering
+      accesso: '2026-12-16'
+      paese: FR
+    - id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/index.adoc
+      autorevolezza: C
+      citazione: TMail allows users to configure their account to forward mails to other mail addresses via JMAP methods.
+      rif: Forwards
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Creare 3 regole (sposta, inoltra interno, etichetta) e un messaggio di assenza; verificarle da client web e desktop.
+    priorita: essenziale
+  POSTA-14:
+    stato: parziale
+    come: Instradamento lato server con i mailet di Apache James (configurazione XML) e limiti di invio per piani; manca un'interfaccia per testi legali e regole condizionali.
+    fonti:
+    - id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/index.adoc
+      autorevolezza: C
+      citazione: Administrator can manage rate limiting plans
+      rif: TMail Rate Limiting
+      accesso: '2026-12-16'
+      paese: FR
+    - *id001
+    prova: Creare una regola che aggiunge un testo in calce ai messaggi verso l'esterno e una che blocca l'invio a un dominio; verificare con 2 invii.
+    priorita: importante
+  POSTA-15:
+    stato: parziale
+    come: Antispam Rspamd e antivirus ClamAV come estensioni di James (componenti di terzi). Quarantena gestita dall'amministratore non documentata.
+    fonti:
+    - &id055
+      url: https://github.com/apache/james-project/tree/master/third-party/rspamd
+      autorevolezza: C
+      citazione: This module is for developing and delivering extensions to James for the [Rspamd](https://rspamd.com/) (the spam filtering system)
+      rif: README
+      accesso: '2026-12-16'
+      paese: UE
+    prova: Inviare il file di prova EICAR e 20 messaggi di spam campione; misurare quanti vengono bloccati o messi in quarantena e se l'utente li vede.
+    priorita: essenziale
+  POSTA-16:
+    stato: non_verificato
+    come: Ricevute di lettura (MDN) e tracciamento dei messaggi per l'amministratore non trovati nella documentazione letta.
+    fonti: []
+    prova: Inviare un messaggio con richiesta di ricevuta; ritrovarlo nel tracciamento con data e ora entro 5 minuti.
+    priorita: importante
+  POSTA-17:
+    stato: parziale
+    come: Twake Mail cifra a riposo con OpenPGP (casella cifrata); S/MIME non documentato nei client Twake. S/MIME è possibile con Thunderbird.
+    fonti:
+    - &id059
+      id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/index.adoc
+      autorevolezza: C
+      citazione: TMail allows your users to store their emails encrypted in their mailbox
+      rif: The Encrypted mailbox
+      accesso: '2026-12-16'
+      paese: FR
+    - *id023
+    prova: Firmare e cifrare un messaggio verso un client terzo (Thunderbird) e verificarne la validità.
+    priorita: accessoria
+  POSTA-18:
+    stato: parziale
+    come: '«Diffusione ristretta» impedisce inoltro, stampa e invio fuori piattaforma, ma vale solo all''interno. Per esterni: link LinShare con scadenza. Manca la posta cifrata verso
+      esterni con revoca.'
+    fonti:
+    - &id057
+      id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/features/restricted-distribution.adoc
+      autorevolezza: C
+      citazione: their client does not let them forward it, print it or add other recipients to the conversation, and TMail never delivers it outside the platform
+      rif: introduzione («diffusion restreinte»)
+      accesso: '2026-12-16'
+      paese: FR
+    - *id024
+    prova: Inviare un messaggio cifrato a un indirizzo di un altro fornitore; il destinatario lo apre con codice monouso; l'inoltro risulta bloccato.
+    priorita: importante
+  POSTA-19:
+    stato: nella_suite
+    come: Relay SMTP di James per gli applicativi e API JMAP (RFC 8621) per leggere e scrivere la posta.
+    fonti:
+    - *id001
+    - *id025
+    prova: Configurare un applicativo che invia 1.000 messaggi/ora via relay autenticato; misurare consegne, rifiuti e limiti di frequenza.
+    priorita: essenziale
+  POSTA-20:
+    stato: nella_suite
+    come: 'Proxy di migrazione di TMail: instrada IMAP e SMTP tra vecchio e nuovo server durante lo spostamento per gruppi; copia dei messaggi con strumenti IMAP (es. imapsync).'
+    fonti:
+    - *id013
+    - *id026
+    prova: Migrare 5 caselle da un server IMAP con 50.000 messaggi; confrontare numero di messaggi, cartelle e allegati prima e dopo.
+    priorita: importante
+  POSTA-21:
+    stato: nella_suite
+    come: Caselle di squadra condivise tra i membri.
+    fonti:
+    - *id022
+    prova: Creare una cartella condivisa con permessi di sola lettura per 10 utenti e verificarla da client web e desktop.
+    priorita: accessoria
+  POSTA-22:
+    stato: parziale
+    come: Posta su app mobile Twake Mail (JMAP con push); agenda e contatti su Android con Twake Sync (CalDAV/CardDAV). Niente ActiveSync e niente cancellazione remota del dispositivo.
+    fonti:
+    - *id027
+    - url: https://github.com/linagora/twake-sync
+      autorevolezza: C
+      citazione: Twake Sync is an open-source CalDAV/CardDAV suite and sync app for Android.
+      rif: descrizione del repository (GPL-3.0), 30/11/2026
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Collegare un telefono Android e un iPhone con l'app nativa e con un'app terza; imporre PIN e cancellazione remota.
+    priorita: essenziale
+  POSTA-23:
+    stato: nella_suite
+    come: 'Archivio dei messaggi cancellati: l''utente li recupera per 15 giorni (valore predefinito, configurabile).'
+    fonti:
+    - &id058
+      id: TWAKE-TMAIL-DOC
+      url: https://github.com/linagora/tmail-backend/blob/master/docs/modules/ROOT/pages/tmail-backend/jmap-extensions/deletedMessagesVault.adoc
+      autorevolezza: C
+      citazione: Allows users to recover deleted messages in their vault.
+      rif: introduzione; `restorationHorizon` predefinito 15 giorni
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Cancellare definitivamente una cartella e ripristinarla dopo 7 giorni; misurare il tempo e la completezza.
+    priorita: importante
+  POSTA-24:
+    stato: non_verificato
+    come: Avvisi di quota non trovati nella documentazione TMail letta (James ha quote configurabili).
+    fonti: []
+    prova: Impostare una soglia di avviso al 90% su una casella di prova e verificarne l'invio.
+    priorita: accessoria
+  CAL-01:
+    stato: nella_suite
+    come: 'Twake Calendar: inviti, risposte, aggiornamenti e promemoria via posta.'
+    fonti:
+    - id: TWAKE-CAL-DOC
+      url: https://github.com/linagora/twake-calendar-side-service/blob/main/docs/features.md
+      autorevolezza: C
+      citazione: Upon new event send calendar invites to attendees
+      rif: features.md, release 2.6.0 del 03/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Inviare un invito a 10 persone, di cui 2 esterne con altro fornitore; verificare risposte, aggiornamenti e annullamento.
+    priorita: essenziale
+  CAL-02:
+    stato: parziale
+    come: Calendari condivisi su CalDAV (esn-sabre). La consultazione della disponibilità dei colleghi non è descritta nelle pagine lette.
+    fonti:
+    - *id004
+    prova: Pianificare una riunione di 8 persone scegliendo lo spazio libero proposto; condividere un calendario in sola lettura.
+    priorita: essenziale
+  CAL-03:
+    stato: nella_suite
+    come: Risorse prenotabili con moderazione dell'amministratore della risorsa.
+    fonti:
+    - id: TWAKE-CAL-DOC
+      url: https://github.com/linagora/twake-calendar-side-service/blob/main/docs/features.md
+      autorevolezza: C
+      citazione: Resource moderation request, allowing resource administrator to accept/deny events in the name of resources
+      rif: features.md
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Creare 3 sale con regole di approvazione; prenotarne una in conflitto e verificare il rifiuto automatico.
+    priorita: importante
+  CAL-04:
+    stato: parziale
+    come: Calendari CalDAV condivisi; i calendari di squadra in Twake Space dipendono da immagini non ancora pubbliche.
+    fonti:
+    - *id004
+    - *id008
+    prova: Creare un calendario di ufficio; 3 utenti aggiungono eventi; verificare la vista combinata dal client mobile.
+    priorita: importante
+  CAL-05:
+    stato: parziale
+    come: Anteprima pubblica degli eventi con un link firmato e pagina di prenotazione; pubblicazione ICS e scambio di disponibilità con altri sistemi non documentati.
+    fonti:
+    - id: TWAKE-CAL-DOC
+      url: https://github.com/linagora/twake-calendar-frontend
+      autorevolezza: C
+      citazione: Event preview via JWT token
+      rif: README, rotte dell'app pubblica (`/excal`)
+      accesso: '2026-12-16'
+      paese: FR
+    - &id028
+      id: TWAKE-CAL-DOC
+      url: https://github.com/linagora/twake-calendar-frontend
+      autorevolezza: C
+      citazione: Public booking page for a shared link
+      rif: README, rotte dell'app pubblica (`/booking/…`)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Pubblicare un calendario in formato iCalendar e aprirlo da un client di un altro fornitore.
+    priorita: accessoria
+  CAL-06:
+    stato: nella_suite
+    come: Pagina pubblica di prenotazione da un link condiviso.
+    fonti:
+    - *id028
+    prova: Pubblicare una pagina per 2 servizi e 3 operatori; un utente esterno prenota da smartphone e riceve conferma e promemoria.
+    priorita: importante
+  CAL-07:
+    stato: nella_suite
+    come: Twake Contacts (CardDAV) e contatti di dominio dall'LDAP.
+    fonti:
+    - url: https://github.com/linagora/twake-contacts-frontend
+      autorevolezza: C
+      citazione: Twake Contactsfrontend
+      rif: descrizione del repository (AGPL-3.0), 15/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    - *id021
+    prova: Importare 500 contatti da un file vCard e condividerne una cartella con un collega.
+    priorita: essenziale
+  CAL-08:
+    stato: parziale
+    come: Twake Tasks offre bacheche di attività; un elenco personale sincronizzato tra posta, chat e dispositivi non è documentato.
+    fonti:
+    - *id029
+    prova: Creare un'attività da un messaggio di posta e ritrovarla sullo smartphone.
+    priorita: accessoria
+  CHAT-01:
+    stato: nella_suite
+    come: 'Twake Chat (client Matrix di LINAGORA) con server Synapse: chat uno a uno e di gruppo con storico.'
+    fonti:
+    - *id030
+    - *id031
+    prova: Due utenti scambiano 50 messaggi con file e menzioni; verificare lo storico dopo 30 giorni e da un secondo dispositivo.
+    priorita: essenziale
+  CHAT-02:
+    stato: parziale
+    come: Spazi Matrix con stanze tematiche; gli spazi di squadra con file, posta e agenda (Twake Space) usano immagini non ancora pubbliche.
+    fonti:
+    - &id049
+      id: TWAKE-CHAT-DOC
+      url: https://github.com/linagora/twake-on-matrix
+      autorevolezza: C
+      citazione: Spaces
+      rif: README «Features»
+      accesso: '2026-12-16'
+      paese: FR
+    - *id008
+    prova: Creare un team con 3 canali e 30 membri; misurare in quanto tempo un nuovo membro ritrova un file e una conversazione di 2 settimane prima.
+    priorita: essenziale
+  CHAT-03:
+    stato: nella_suite
+    come: Stanze private; stanze condivise con altre organizzazioni tramite la federazione Matrix e ponti verso altre chat.
+    fonti:
+    - *id030
+    - id: TWAKE-SITO
+      url: https://twake.app/
+      autorevolezza: C
+      citazione: Utilisez Twake Chat pour envoyer et revevoir des messages sécurisés à travers diverses applications telles que Telegram, Discord ou Signal etc.
+      rif: sezione Twake Chat, «Bridges»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Condividere un canale con un utente di un altro ente sulla stessa piattaforma e uno su piattaforma diversa; annotare cosa funziona.
+    priorita: importante
+  CHAT-04:
+    stato: non_verificato
+    come: La presenza Matrix esiste nel protocollo; la presenza nella posta e lo stato impostabile in Twake non sono documentati.
+    fonti: []
+    prova: Impostare «non disturbare» e verificare che le notifiche si fermino; verificare che durante una riunione lo stato diventi «occupato».
+    priorita: importante
+  CHAT-05:
+    stato: parziale
+    come: Commenti e chat dentro l'editor OnlyOffice; manca la conversazione di squadra legata al file nella chat.
+    fonti:
+    - &id037
+      id: OSS-PREZZI-SUPPORTO
+      url: https://github.com/ONLYOFFICE/DocumentServer
+      autorevolezza: C
+      citazione: real-time co-editing, comments, chat, track changes, version history, comparison
+      rif: README, elenco funzioni (ver. 10.0)
+      accesso: '2026-12-16'
+      paese: LV
+    prova: 'Scenario BOSS 6: discutere in chat un documento aperto in modifica da 3 persone; valutazione 1–6 dagli utenti.'
+    priorita: essenziale
+  CHAT-06:
+    stato: parziale
+    come: Ospiti tramite federazione Matrix e account esterni; il controllo dell'amministratore si fa nella configurazione di Synapse, non in una console Twake.
+    fonti:
+    - *id030
+    - id: TWAKE-CHAT-DOC
+      url: https://github.com/linagora/twake-on-matrix
+      autorevolezza: C
+      citazione: Feature rich group moderation including all matrix features
+      rif: README «Features»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Invitare un ospite con indirizzo di altro fornitore; verificare accesso con codice monouso, limiti e revoca.
+    priorita: importante
+  CHAT-07:
+    stato: parziale
+    come: Ricerca nella chat (limitata nelle stanze cifrate end-to-end) e ricerca nel Drive separate; nessuna ricerca unica su conversazioni, file e persone.
+    fonti:
+    - id: TWAKE-CHAT-DOC
+      url: https://github.com/linagora/twake-on-matrix
+      autorevolezza: C
+      citazione: End to end encryption
+      rif: README «Features»
+      accesso: '2026-12-16'
+      paese: FR
+    - &id044
+      id: TWAKE-DRIVE-DOC
+      url: https://github.com/linagora/twake-drive
+      autorevolezza: C
+      citazione: Files and folders search
+      rif: README «What's Drive?»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Cercare una parola presente in un messaggio di 3 mesi prima e in un file allegato; misurare tempo e pertinenza dei primi 5 risultati.
+    priorita: importante
+  CHAT-08:
+    stato: nella_suite
+    come: Client Flutter per browser e mobile con notifiche push; compatibile con i client Matrix desktop.
+    fonti:
+    - id: TWAKE-CHAT-DOC
+      url: https://github.com/linagora/twake-on-matrix
+      autorevolezza: C
+      citazione: Push notifications
+      rif: README «Features»
+      accesso: '2026-12-16'
+      paese: FR
+    - *id030
+    prova: Ricevere una menzione su smartphone con app chiusa entro 10 secondi; ripetere su Linux da browser.
+    priorita: essenziale
+  CHAT-09:
+    stato: nella_suite
+    come: Bot e servizi applicativi Matrix (es. il servizio che crea le chiamate in Meet, l'assistente personale twake-harness).
+    fonti:
+    - &id035
+      url: https://github.com/linagora/twake-chat-side-service
+      autorevolezza: C
+      citazione: Matrix application service of Twake Chat that issues call tokens through Meet
+      rif: descrizione del repository (AGPL-3.0)
+      accesso: '2026-12-16'
+      paese: FR
+    - &id054
+      url: https://github.com/linagora/twake-harness
+      autorevolezza: C
+      citazione: A personal assistant in Twake Chat for every Twake Workplace user
+      rif: descrizione del repository (AGPL-3.0)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Aggiungere a un canale una scheda con un sito interno e un bot di notifica da un sistema dell'ente.
+    priorita: accessoria
+  VIDEO-01:
+    stato: componente_open_terzi
+    come: Twake Visio è La Suite Meet (DINUM, MIT) con LiveKit; l'agenda crea le stanze degli eventi.
+    fonti:
+    - url: https://github.com/linagora/twake-visio
+      autorevolezza: C
+      citazione: Client mobile de visioconférence pour les instances de Twake Visio s'appuyant sur le commun numérique
+      rif: README
+      accesso: '2026-12-16'
+      paese: FR
+    - id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: Meet serves its external API on `meet.twake.local`, where the calendar creates the rooms of its events
+      rif: README «Run», punto 4
+      accesso: '2026-12-16'
+      paese: FR
+    prova: 'Scenario BOSS 7: riunione di 8 persone con condivisione dello schermo; valutazione 1–6; misurare tempo per entrare e qualità audio.'
+    priorita: essenziale
+  VIDEO-02:
+    stato: parziale
+    come: Meet dichiara stabilità «+100 p.»; 300-1.000 partecipanti attivi non sono documentati.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/meet
+      autorevolezza: C
+      citazione: Optimized for stability in large meetings (+100 p.)
+      rif: README «Features», v1.40.0 del 16/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    prova: 'Prova di carico con 300 partecipanti reali o simulati: misurare ingresso, perdita di pacchetti e qualità percepita.'
+    priorita: importante
+  VIDEO-03:
+    stato: componente_open_terzi
+    come: Condivisione di più schermi.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/meet
+      autorevolezza: C
+      citazione: Support for multiple screen sharing streams
+      rif: README «Features»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Condividere una finestra da Windows, macOS e Linux (browser); verificare il passaggio di presentatore.
+    priorita: essenziale
+  VIDEO-04:
+    stato: componente_open_terzi
+    come: Ingresso da link; sala d'attesa per le stanze chiuse con ammissione dell'organizzatore.
+    fonti:
+    - url: https://github.com/linagora/twake-visio
+      autorevolezza: C
+      citazione: Un salon fermé place dans une salle d'attente jusqu'à ce qu'un organisateur admette.
+      rif: README «Ce que l'application fait»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Un esterno entra da browser senza installare nulla; l'organizzatore lo ammette dalla sala d'attesa.
+    priorita: essenziale
+  VIDEO-05:
+    stato: componente_open_terzi
+    come: Registrazione di Meet salvata nel Drive dell'organizzatore.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/meet
+      autorevolezza: C
+      citazione: Meeting recording
+      rif: README «Features»
+      accesso: '2026-12-16'
+      paese: FR
+    - *id032
+    prova: Registrare 60 minuti; verificare dove viene salvato il file, chi può vederlo e la conservazione.
+    priorita: importante
+  VIDEO-06:
+    stato: parziale
+    come: Trascrizione e riassunto dopo la riunione in beta; sottotitoli in tempo reale in italiano non documentati.
+    fonti:
+    - &id053
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/meet
+      autorevolezza: C
+      citazione: Meeting transcription & Summary (currently in beta)
+      rif: README «Features»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: 'Riunione di 20 minuti in italiano: misurare la percentuale di parole corrette dei sottotitoli su un campione di 200 parole.'
+    priorita: importante
+  VIDEO-07:
+    stato: non_verificato
+    come: Sale secondarie non citate nella documentazione di Meet e Twake Visio letta.
+    fonti: []
+    prova: Creare 4 sale secondarie, spostare i partecipanti e riportarli nella sala principale.
+    priorita: accessoria
+  VIDEO-08:
+    stato: non_verificato
+    come: Lavagna non citata nella documentazione letta.
+    fonti: []
+    prova: Tre partecipanti disegnano sulla stessa lavagna; esportare il risultato in un formato immagine aperto.
+    priorita: accessoria
+  VIDEO-09:
+    stato: parziale
+    come: Reazioni, mano alzata e chat; sondaggi e domande-risposte non documentati.
+    fonti:
+    - &id034
+      url: https://github.com/linagora/twake-visio
+      autorevolezza: C
+      citazione: admettre ou refuser à l'entrée, couper le micro d'un participant, l'exclure, le passer administrateur
+      rif: README «Modération»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Lanciare un sondaggio a 20 partecipanti e scaricare i risultati.
+    priorita: accessoria
+  VIDEO-10:
+    stato: componente_open_terzi
+    come: Sfocatura o immagine di sfondo (sull'app mobile calcolate sul dispositivo).
+    fonti:
+    - url: https://github.com/linagora/twake-visio
+      autorevolezza: C
+      citazione: flou ou image, calculés **sur l'appareil**
+      rif: README «Effets d'arrière-plan»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Attivare la sfocatura su un PC di fascia bassa e misurare l'uso della CPU.
+    priorita: accessoria
+  VIDEO-11:
+    stato: componente_open_terzi
+    come: Integrazione telefonica di Meet (LiveKit SIP); serve un operatore SIP. La CANUT chiede anche la «softphonie».
+    fonti:
+    - &id033
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/meet
+      autorevolezza: C
+      citazione: Telephony integration
+      rif: README «Features»
+      accesso: '2026-12-16'
+      paese: FR
+    - &id036
+      id: FR-AN-CENUM-23-2026
+      url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526023_compte-rendu.pdf
+      autorevolezza: A
+      citazione: elle inclut notamment de la softphonie et la gestion d’agendas
+      rif: p. 17 (Thorel, Canut)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Chiamare il numero italiano della riunione da un telefono fisso e verificare l'ingresso con codice.
+    priorita: accessoria
+  VIDEO-12:
+    stato: non_verificato
+    come: Webinar con registrazione dei partecipanti non documentati.
+    fonti: []
+    prova: Organizzare un webinar con modulo di iscrizione per 200 esterni; esportare l'elenco dei presenti.
+    priorita: importante
+  VIDEO-13:
+    stato: non_verificato
+    come: Eventi in diretta per migliaia di spettatori non documentati.
+    fonti: []
+    prova: Trasmettere un evento a 2.000 spettatori; misurare ritardo, interruzioni e domande moderate.
+    priorita: accessoria
+  VIDEO-14:
+    stato: parziale
+    come: Collegamento via SIP possibile con LiveKit; compatibilità con sale H.323 o sistemi proprietari non documentata.
+    fonti:
+    - *id033
+    prova: Collegare una sala esistente (SIP/H.323) a una riunione e verificare audio, video e condivisione.
+    priorita: accessoria
+  VIDEO-15:
+    stato: componente_open_terzi
+    come: 'Moderazione: ammettere o rifiutare, silenziare, escludere, nominare amministratori.'
+    fonti:
+    - *id034
+    prova: Impostare sala d'attesa per gli esterni e solo organizzatori come relatori; verificare che un esterno non possa condividere lo schermo.
+    priorita: importante
+  VIDEO-16:
+    stato: parziale
+    come: LiveKit adatta la qualità (simulcast, SVC); manca un cruscotto della qualità delle chiamate per l'amministratore.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/meet
+      autorevolezza: C
+      citazione: SVC codecs (VP9, AV1)
+      rif: README «Features», funzioni LiveKit
+      accesso: '2026-12-16'
+      paese: FR
+    prova: 'Riunione con un partecipante limitato a 1 Mbit/s e 2% di perdita: misurare interruzioni e punteggio di qualità (MOS) dai registri.'
+    priorita: importante
+  TEL-01:
+    stato: nella_suite
+    come: 'Chiamate dalla chat: il servizio di Twake Chat emette i gettoni di chiamata tramite Meet.'
+    fonti:
+    - *id035
+    prova: Avviare una chiamata dalla chat e passare a videochiamata con un terzo partecipante.
+    priorita: importante
+  TEL-02:
+    stato: parziale
+    come: La «softphonie» è nell'offerta CANUT (A) e c'è un repository twake-phone; un centralino con numeri pubblici richiede un operatore e un PBX (es. Asterisk) non documentati nel
+      pacchetto.
+    fonti:
+    - *id036
+    - url: https://github.com/linagora/twake-phone
+      autorevolezza: C
+      citazione: twake-phone
+      rif: repository AGPL-3.0 senza descrizione, aggiornato il 14/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Collegare un numero geografico, configurare un risponditore con 3 scelte e una coda; misurare il tempo di risposta.
+    priorita: accessoria
+  COLL-01:
+    stato: parziale
+    come: Canali pubblici Matrix con migliaia di partecipanti; la bacheca di Twake Space non è ancora installabile da fonti pubbliche.
+    fonti:
+    - *id030
+    - *id008
+    prova: Creare una comunità di 100 persone, pubblicare un annuncio e misurare letture e risposte.
+    priorita: accessoria
+  OFF-01:
+    stato: componente_open_terzi
+    come: 'Nessun programma installato proprio: ONLYOFFICE Desktop Editors (AGPL) o LibreOffice.'
+    fonti:
+    - &id040
+      id: OSS-PREZZI-SUPPORTO
+      url: https://github.com/ONLYOFFICE/DocumentServer
+      autorevolezza: C
+      citazione: '**Desktop Editors** for Windows, macOS, and Linux'
+      rif: README «Desktop and mobile apps»
+      accesso: '2026-12-16'
+      paese: LV
+    prova: Installare la suite su 3 postazioni; aprire un campione di 100 documenti reali dell'ente e contare quelli con differenze di impaginazione.
+    priorita: essenziale
+  OFF-02:
+    stato: componente_open_terzi
+    come: Editor OnlyOffice (immagine Twake 9.4.0) aperto dal Drive.
+    fonti:
+    - id: TWAKE-DRIVE-DOC
+      url: https://github.com/linagora/cozy-stack/blob/master/docs/office.md
+      autorevolezza: C
+      citazione: Collaborative edition of Office and PDF documents
+      rif: titolo; integrazione OnlyOffice
+      accesso: '2026-12-16'
+      paese: FR
+    - url: https://github.com/linagora/onlyoffice-twake
+      autorevolezza: C
+      citazione: Google Analytics tracking removed from the editors.
+      rif: README (OnlyOffice DocumentServer 9.4.0, build 9.4.0-129)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Creare e modificare da Firefox su Linux un documento, un foglio e una presentazione; salvarli e riaprirli nella versione desktop senza perdite.
+    priorita: essenziale
+  OFF-03:
+    stato: componente_open_terzi
+    come: 'Scrittura contemporanea in OnlyOffice. La Community è indicata per «Up to 20» utenti: per enti medi serve Enterprise o l''immagine Euro-Office.'
+    fonti:
+    - *id037
+    - *id016
+    prova: 'Scenario BOSS 2: 4 persone modificano lo stesso testo per 20 minuti (2 da web, 2 da desktop); contare conflitti e perdite.'
+    priorita: essenziale
+  OFF-04:
+    stato: parziale
+    come: OnlyOffice apre e converte ODT, ODS, ODP ma lavora internamente in OOXML; per fedeltà ODF piena serve LibreOffice.
+    fonti:
+    - *id038
+    prova: Aprire, modificare e risalvare 50 file ODF prodotti da un'altra suite; misurare le differenze con un confronto automatico.
+    priorita: essenziale
+  OFF-05:
+    stato: componente_open_terzi
+    come: Esportazione PDF e PDF/A-2a in OnlyOffice.
+    fonti:
+    - *id039
+    prova: Esportare 10 documenti in PDF/A-1b o PDF/A-2b e validarli con veraPDF.
+    priorita: essenziale
+  OFF-06:
+    stato: componente_open_terzi
+    come: Commenti e revisioni (tracciamento delle modifiche).
+    fonti:
+    - *id037
+    prova: Due revisori modificano lo stesso atto con revisioni attive; un terzo accetta o rifiuta; aprire il risultato in un'altra suite e confrontare.
+    priorita: essenziale
+  OFF-07:
+    stato: componente_open_terzi
+    come: Sommari, note, didascalie nell'editor OnlyOffice [verificare bibliografia e indici analitici].
+    fonti:
+    - *id039
+    prova: Rifare un regolamento di 40 pagine con sommario, indice analitico e didascalie; contare le differenze aprendolo in un'altra suite.
+    priorita: importante
+  OFF-08:
+    stato: componente_open_terzi
+    come: Stampa unione in OnlyOffice (editor di testi).
+    fonti:
+    - *id039
+    prova: Produrre 500 lettere personalizzate da un foglio di calcolo e da un file CSV.
+    priorita: importante
+  OFF-09:
+    stato: parziale
+    come: Macro in JavaScript; le macro VBA esistenti vanno riscritte.
+    fonti:
+    - &id062
+      id: OSS-PREZZI-SUPPORTO
+      url: https://github.com/ONLYOFFICE/DocumentServer
+      autorevolezza: C
+      citazione: plugins and macros
+      rif: README, elenco funzioni
+      accesso: '2026-12-16'
+      paese: LV
+    prova: 'Inventariare i file con macro (.docm, .xlsm) dell''ente; provare le 10 macro più usate e classificarle: funziona / da riscrivere / da abbandonare.'
+    priorita: importante
+  OFF-10:
+    stato: non_verificato
+    come: Distribuzione centralizzata dei modelli dell'ente non documentata in Twake Drive.
+    fonti: []
+    prova: Pubblicare 5 modelli; verificare che compaiano a tutti gli utenti nella creazione di un nuovo documento da web e da desktop.
+    priorita: importante
+  OFF-11:
+    stato: componente_open_terzi
+    come: Controllo ortografico con dizionari, italiano compreso.
+    fonti:
+    - *id039
+    prova: Passare un testo di prova con 30 errori noti (ortografia e grammatica) e contare quelli segnalati.
+    priorita: importante
+    it: Dizionario italiano presente negli editor OnlyOffice [verificare la grammatica].
+  OFF-12:
+    stato: non_verificato
+    come: Verifica di accessibilità dei documenti non documentata nelle pagine lette.
+    fonti: []
+    prova: Su 10 documenti con errori noti di accessibilità, contare quanti errori la verifica trova; esportare in PDF e controllare i tag con PAC.
+    priorita: essenziale
+  OFF-13:
+    stato: componente_open_terzi
+    come: Foglio di calcolo OnlyOffice con formule, tabelle pivot, formattazione condizionale.
+    fonti:
+    - *id039
+    prova: Aprire 30 fogli reali dell'ente (con pivot e formule complesse) e confrontare i risultati delle celle con uno script.
+    priorita: essenziale
+  OFF-14:
+    stato: parziale
+    come: Grist importa e collega dati; manca uno strumento tipo Power Query nel foglio.
+    fonti:
+    - *id009
+    prova: Collegare un foglio a un file CSV aperto e a un database; aggiornare i dati e misurare il tempo su 1 milione di righe.
+    priorita: importante
+  OFF-15:
+    stato: non_verificato
+    come: Prestazioni su file grandi non misurate da fonti pubbliche.
+    fonti: []
+    prova: 'Aprire, ricalcolare e salvare un file da 100 MB con 500.000 righe: misurare i secondi sullo stesso PC con ciascuna suite.'
+    priorita: importante
+  OFF-16:
+    stato: componente_open_terzi
+    come: Editor di presentazioni OnlyOffice.
+    fonti:
+    - *id039
+    prova: Aprire 20 presentazioni reali e contare le diapositive con differenze visibili; presentare in riunione con note del relatore.
+    priorita: essenziale
+  OFF-17:
+    stato: parziale
+    come: Note collaborative (La Suite Docs, Notes di Cozy); non è un blocco note a sezioni come OneNote.
+    fonti:
+    - *id007
+    prova: 'Scenario BOSS 8: prendere note in riunione da PC e telefono; ritrovarle cercando una parola; esportarle in formato aperto.'
+    priorita: importante
+  OFF-18:
+    stato: parziale
+    come: Grist (tabelle relazionali) sostituisce in parte Access; maschere e report più semplici.
+    fonti:
+    - *id009
+    prova: Inventariare i database Access dell'ente (numero, utenti, dimensione); migrarne 3 in un'alternativa e misurare le giornate di lavoro.
+    priorita: importante
+  OFF-19:
+    stato: parziale
+    come: OnlyOffice apre i diagrammi in sola visualizzazione; serve un editor di diagrammi esterno (es. draw.io).
+    fonti:
+    - *id039
+    prova: Disegnare un flusso di 20 passi e esportarlo in SVG e PDF.
+    priorita: accessoria
+  OFF-20:
+    stato: parziale
+    come: Moduli PDF compilabili in OnlyOffice; questionari online con analisi delle risposte non inclusi.
+    fonti:
+    - *id039
+    prova: Creare un modulo con 10 domande e logica condizionale; raccogliere 100 risposte anonime; esportarle in CSV.
+    priorita: importante
+  OFF-21:
+    stato: nella_suite
+    come: 'Twake Tasks: bacheche di attività.'
+    fonti:
+    - *id029
+    prova: 'Scenario BOSS 9: creare un piano con 20 attività per 5 persone; verificare notifiche e vista calendario.'
+    priorita: importante
+  OFF-22:
+    stato: non_verificato
+    come: Diagrammi di Gantt non documentati.
+    fonti: []
+    prova: 'Scenario BOSS 11: pianificare un progetto di 30 attività con dipendenze ed esportarlo.'
+    priorita: accessoria
+  OFF-23:
+    stato: componente_open_terzi
+    come: App ONLYOFFICE per iOS e Android; app Twake Mail, Chat, Drive.
+    fonti:
+    - id: OSS-PREZZI-SUPPORTO
+      url: https://github.com/ONLYOFFICE/DocumentServer
+      autorevolezza: C
+      citazione: '**Mobile apps** for iOS and Android'
+      rif: README «Desktop and mobile apps»
+      accesso: '2026-12-16'
+      paese: LV
+    - *id025
+    prova: Modificare un documento su smartphone Android e iPhone e verificare la sincronizzazione.
+    priorita: importante
+  OFF-24:
+    stato: componente_open_terzi
+    come: 'Nessun limite di installazioni: client e app gratuiti.'
+    fonti:
+    - *id040
+    prova: Attivare la suite su 2 PC e 1 tablet con lo stesso utente; disattivarne uno dalla console.
+    priorita: importante
+  OFF-25:
+    stato: parziale
+    come: Editor in 46 lingue; Twake Visio in sette lingue compreso l'italiano; il sito twake.app non ha l'italiano e la traduzione completa delle app non è verificata.
+    fonti:
+    - id: OSS-PREZZI-SUPPORTO
+      url: https://github.com/ONLYOFFICE/DocumentServer
+      autorevolezza: C
+      citazione: Interface available in 46 languages
+      rif: README «Localization»
+      accesso: '2026-12-16'
+      paese: LV
+    - url: https://github.com/linagora/twake-visio
+      autorevolezza: C
+      citazione: 'L''interface existe en **sept langues** : allemand, anglais, espagnol, français, italien, russe, vietnamien.'
+      rif: README
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Passare l'interfaccia in tedesco e usare il correttore sloveno su un documento.
+    priorita: importante
+  OFF-26:
+    stato: parziale
+    come: Uso da browser possibile su desktop virtuali; nessuna guida per postazioni condivise.
+    fonti:
+    - *id018
+    prova: Attivare la suite su un desktop virtuale usato da 5 persone e verificare profili e licenze.
+    priorita: accessoria
+  OFF-27:
+    stato: parziale
+    come: Twake Pages incorpora documenti Grist; nessun componente «vivo» condiviso tra chat e posta.
+    fonti:
+    - url: https://github.com/linagora/twake-pages
+      autorevolezza: C
+      citazione: Pages frame Grist documents from the origins in the backend's `GRIST_ORIGINS` only.
+      rif: README
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Inserire una tabella condivisa in una chat e modificarla dalla posta; esportarla in formato aperto.
+    priorita: accessoria
+  FILE-01:
+    stato: nella_suite
+    come: Twake Drive (Cozy) personale, da ogni dispositivo.
+    fonti:
+    - &id041
+      id: TWAKE-DRIVE-DOC
+      url: https://github.com/linagora/twake-drive
+      autorevolezza: C
+      citazione: Files and folders sharing (via URLs)
+      rif: README «What's Drive?», release 1.114.0 del 16/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Caricare 50 GB in 10.000 file; misurare tempo di caricamento e di elenco della cartella dal web.
+    priorita: essenziale
+  FILE-02:
+    stato: parziale
+    come: Condivisioni del Drive e gruppi di lavoro LinShare con quote; spazi di ufficio con quota per l'ente (Twake Space) non ancora pubblici.
+    fonti:
+    - &id048
+      url: https://linagora.com/linshare
+      autorevolezza: C
+      citazione: La supervision complète des fichiers partagés, des téléchargements, des quotas et des dépenses de ressources
+      rif: pagina prodotto, pannello di amministrazione
+      accesso: '2026-12-16'
+      paese: FR
+    - *id008
+    prova: Calcolare lo spazio disponibile per l'ente (n. licenze × 10 GB + 1 TB) e confrontarlo con il volume dei file server attuali.
+    priorita: essenziale
+  FILE-03:
+    stato: nella_suite
+    come: LinShare per file molto grandi.
+    fonti:
+    - *id024
+    prova: Caricare un file da 10 GB da web e da client di sincronizzazione; misurare tempo e ripresa dopo interruzione.
+    priorita: importante
+  FILE-04:
+    stato: parziale
+    come: Twake Desktop replica i file sul PC; file solo su richiesta non documentati.
+    fonti:
+    - &id043
+      id: TWAKE-DRIVE-DOC
+      url: https://github.com/cozy-labs/cozy-desktop
+      autorevolezza: C
+      citazione: It replicates your files on your hard drive and applies changes you made on them on other synced devices and on your online Twake Drive.
+      rif: README, v5.6.0 del 15/10/2026
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Sincronizzare 20.000 file; lavorare offline 1 ora su 10 file; riconnettersi e contare conflitti e perdite.
+    priorita: essenziale
+  FILE-05:
+    stato: nella_suite
+    come: Condivisione di file e cartelle.
+    fonti:
+    - *id041
+    prova: Condividere una cartella in sola lettura a un gruppo e in modifica a una persona; verificare che i permessi vengano rispettati.
+    priorita: essenziale
+  FILE-06:
+    stato: nella_suite
+    come: Link con password e scadenza, revocabili.
+    fonti:
+    - id: TWAKE-DRIVE-DOC
+      url: https://github.com/linagora/cozy-stack/blob/master/docs/permissions.md
+      autorevolezza: C
+      citazione: Giving an empty string for `password` or `expires_at` will remove it
+      rif: § link di condivisione (password, scadenza)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Creare un link con password e scadenza a 7 giorni; verificare l'accesso esterno, la scadenza e il registro di chi ha scaricato.
+    priorita: essenziale
+  FILE-07:
+    stato: nella_suite
+    come: Versioni precedenti dei file nel cozy-stack.
+    fonti:
+    - &id042
+      id: TWAKE-DRIVE-DOC
+      url: https://github.com/linagora/cozy-stack/blob/master/docs/files.md
+      autorevolezza: C
+      citazione: downloading an old version of a file
+      rif: § «Versions», cozy-stack 1.6.76 del 14/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Modificare un file 20 volte con 3 utenti; ripristinare la versione 5 e verificare autore e data di ogni versione.
+    priorita: essenziale
+  FILE-08:
+    stato: parziale
+    come: Cestino sì; ripristino di un'intera libreria a una data precedente non documentato.
+    fonti:
+    - *id042
+    prova: Cifrare con uno script di prova 1.000 file sincronizzati; ripristinare la libreria allo stato di 1 ora prima e misurare tempo e completezza.
+    priorita: essenziale
+  FILE-09:
+    stato: parziale
+    come: Twake Desktop sincronizza una cartella scelta; nessun reindirizzamento automatico di Documenti, Desktop, Immagini.
+    fonti:
+    - *id043
+    prova: Attivare il backup su un PC, cambiare PC e verificare il ripristino delle cartelle in meno di 1 ora.
+    priorita: importante
+  FILE-10:
+    stato: parziale
+    come: Metadati tecnici dei file; vocabolari controllati e classificazione non presenti.
+    fonti:
+    - *id042
+    prova: Creare un vocabolario di 30 voci (titolario semplificato); etichettare 200 file; cercare per voce e per data.
+    priorita: importante
+  FILE-11:
+    stato: parziale
+    come: Ricerca nella posta (OpenSearch) e nel Drive separate; nessuna ricerca unica rispettosa dei permessi.
+    fonti:
+    - *id044
+    prova: 'Scenario BOSS 3: cercare 20 documenti noti per una parola del contenuto; misurare quanti appaiono tra i primi 5 risultati e i secondi impiegati.'
+    priorita: essenziale
+  FILE-12:
+    stato: nella_suite
+    come: App mobili Twake Drive e LinShare.
+    fonti:
+    - *id041
+    - *id024
+    prova: Aprire, annotare e condividere un PDF da smartphone.
+    priorita: importante
+  FILE-13:
+    stato: parziale
+    come: Allegati grandi come link LinShare; il salvataggio diretto degli allegati nel Drive non è documentato nelle pagine lette.
+    fonti:
+    - *id024
+    prova: Salvare 5 allegati nello spazio di ufficio dal client web; inviare un file come link con permessi.
+    priorita: accessoria
+  FILE-14:
+    stato: parziale
+    come: Importazione da riga di comando (`cozy-stack files import`) e servizio di migrazione da Nextcloud; permessi e date dei file server non sono preservati in modo documentato.
+    fonti:
+    - *id015
+    - *id014
+    prova: Migrare 100 GB di un file server; confrontare numero di file, permessi e date di modifica prima e dopo.
+    priorita: importante
+  INTRA-01:
+    stato: parziale
+    come: Nessun sito intranet; Twake Pages (wiki) è giovane e senza licenza dichiarata.
+    fonti:
+    - *id045
+    prova: Creare un sito intranet con 3 sezioni e un flusso di approvazione delle notizie; misurare il tempo di pubblicazione.
+    priorita: importante
+  INTRA-02:
+    stato: parziale
+    come: Twake Space unisce chat, posta, file e agenda per squadra, ma le immagini non sono ancora pubbliche.
+    fonti:
+    - *id008
+    prova: Creare un sito per un ufficio di 15 persone e verificare permessi ereditati dal gruppo.
+    priorita: importante
+  INTRA-03:
+    stato: componente_open_terzi
+    come: 'La Suite Docs nel pacchetto: pagine collegate e ricerca.'
+    fonti:
+    - *id007
+    prova: 'Scenario BOSS 10: creare 20 pagine collegate di procedure; cercarle; esportarle in HTML o Markdown.'
+    priorita: importante
+  INTRA-04:
+    stato: componente_open_terzi
+    come: Grist per elenchi strutturati con viste e permessi.
+    fonti:
+    - *id009
+    prova: Creare un registro delle richieste con 8 campi, 3 viste e una regola di notifica; esportarlo in CSV.
+    priorita: importante
+  INTRA-05:
+    stato: non_disponibile
+    come: Nessun portale video nel pacchetto (componenti del Kickstart, 16/12/2026).
+    fonti:
+    - *id018
+    prova: Caricare un video di 1 ora; verificare trascrizione, ricerca nel parlato e permessi.
+    priorita: accessoria
+  EXIT-01:
+    stato: parziale
+    come: 'Dati in protocolli aperti: IMAP/JMAP per la posta, CalDAV/CardDAV, file scaricabili, Matrix per la chat. L''esportazione completa della chat e degli spazi non ha uno strumento
+      documentato.'
+    fonti:
+    - *id001
+    - *id004
+    - *id030
+    prova: Esportare 3 caselle, 2 siti e 1 team; reimportarli in un sistema diverso; contare gli elementi persi e le giornate di lavoro (prova di uscita).
+    priorita: essenziale
+  ID-01:
+    stato: nella_suite
+    come: OpenLDAP nel pacchetto con strumenti LINAGORA (ldap-rest, console dell'elenco).
+    fonti:
+    - *id046
+    - url: https://github.com/linagora/twake-directory-manager
+      autorevolezza: C
+      citazione: The administration console of an enterprise directory
+      rif: descrizione del repository (AGPL-3.0)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Creare 100 utenti e 10 gruppi via file CSV e via API; verificare che compaiano in posta, chat e file.
+    priorita: essenziale
+  ID-02:
+    stato: nella_suite
+    come: Sincronizzazione dall'LDAP o Active Directory con LSC; LemonLDAP::NG autentica su LDAP/AD.
+    fonti:
+    - *id021
+    - &id047
+      id: LEMONLDAP-DOC
+      url: https://lemonldap-ng.org/documentation/latest/resetpassword.html
+      autorevolezza: C
+      citazione: If LDAP backend is used and LDAP password policy is enabled
+      rif: Password reset by mail, nota
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Collegare la directory di prova; modificare un attributo e disattivare un utente; misurare il ritardo di propagazione.
+    priorita: essenziale
+  ID-03:
+    stato: nella_suite
+    come: LemonLDAP::NG come fornitore OIDC e SAML 2.0 per tutte le app.
+    fonti:
+    - *id011
+    - *id010
+    prova: Collegare un'applicazione SAML e una OpenID Connect dell'ente; verificare accesso e uscita unici.
+    priorita: essenziale
+  ID-04:
+    stato: nella_suite
+    come: Secondo fattore TOTP, WebAuthn, Yubico, e-mail, RADIUS.
+    fonti:
+    - &id050
+      id: LEMONLDAP-DOC
+      url: https://lemonldap-ng.org/documentation/latest/secondfactor.html
+      autorevolezza: C
+      citazione: Since 2.0, LL::NG provides some second factor plugins that can be used for completing authentication module with 2FA
+      rif: Second Factors (TOTP, WebAuthn, Yubico OTP, e-mail, RADIUS)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Attivare la MFA per 50 utenti con app, chiave FIDO2 e SMS; misurare richieste di assistenza nella prima settimana.
+    priorita: essenziale
+  ID-05:
+    stato: parziale
+    come: Livello di autenticazione adattato a rete e dispositivo; manca la conformità del dispositivo gestito e il rischio calcolato.
+    fonti:
+    - id: LEMONLDAP-DOC
+      url: https://lemonldap-ng.org/documentation/latest/adaptativeauthenticationlevel.html
+      autorevolezza: C
+      citazione: This plugin allows to adapt this authentication level depending on other conditions, like network, device, etc.
+      rif: Adaptative Authentication Level
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Creare un criterio che richiede dispositivo gestito per i file; verificare il blocco da un PC personale.
+    priorita: importante
+  ID-06:
+    stato: nella_suite
+    come: Reimpostazione della password via posta dal portale.
+    fonti:
+    - id: LEMONLDAP-DOC
+      url: https://lemonldap-ng.org/documentation/latest/resetpassword.html
+      autorevolezza: C
+      citazione: LL::NG can propose a password reset form, for users who loose their password
+      rif: Password reset by mail
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Un utente reimposta la password dallo smartphone; misurare il tempo e verificarne la propagazione alla directory locale.
+    priorita: importante
+  ID-07:
+    stato: nella_suite
+    come: Regole di password e cambio obbligatorio con la policy LDAP.
+    fonti:
+    - *id047
+    prova: Creare un utente con password temporanea; verificare il cambio obbligatorio al primo accesso.
+    priorita: importante
+  ID-08:
+    stato: parziale
+    come: Federazione SAML 2.0 e OIDC con un IdP esterno (anche Keycloak o Entra ID); WS-Federation non documentata.
+    fonti:
+    - *id010
+    - id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: To delegate authentication to an existing identity provider (Keycloak, your in-house OP, …), set `AUTH_MODE=OpenIDConnect`
+      rif: README «External SSO»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Federare il dominio con un fornitore di identità open source (es. Keycloak) e verificare l'accesso.
+    priorita: importante
+  ID-09:
+    stato: parziale
+    come: Amministrazione per dominio di posta e agenda, deleghe nel pannello LinShare; nessun modello di ruoli unico.
+    fonti:
+    - &id051
+      url: https://github.com/linagora/twake-mail-admin
+      autorevolezza: C
+      citazione: Global and per-domain administration frontend for Twake Mail and Twake Calendar
+      rif: descrizione del repository (AGPL-3.0)
+      accesso: '2026-12-16'
+      paese: FR
+    - *id048
+    prova: Creare un ruolo che gestisce solo le password di un ufficio; verificare che non possa leggere la posta.
+    priorita: essenziale
+  ID-10:
+    stato: non_disponibile
+    come: Nessuna gestione dei privilegi «al bisogno» nei componenti.
+    fonti:
+    - *id018
+    prova: Un amministratore chiede il ruolo per 2 ore; un secondo approva; verificare la revoca automatica nel registro.
+    priorita: importante
+  ID-11:
+    stato: non_disponibile
+    come: Nessuna revisione periodica degli accessi nei componenti.
+    fonti:
+    - *id018
+    prova: Avviare una revisione trimestrale di un gruppo di 50 persone e verificare la rimozione degli accessi non confermati.
+    priorita: accessoria
+  ID-12:
+    stato: parziale
+    come: Importazione utenti via SCIM e sincronizzazione LSC; nessun connettore pronto per i sistemi del personale.
+    fonti:
+    - *id012
+    - *id021
+    prova: Simulare una cessazione nel sistema del personale; verificare la disattivazione in tutti i servizi entro 1 ora.
+    priorita: importante
+  ID-13:
+    stato: parziale
+    come: Gli utenti creano stanze e spazi Matrix; nessuna regola di scadenza o di nomenclatura.
+    fonti:
+    - *id049
+    prova: Un utente crea un gruppo con nome conforme alla regola; il gruppo scade dopo 180 giorni senza attività.
+    priorita: importante
+  ID-14:
+    stato: parziale
+    come: WebAuthn come secondo fattore; accesso solo con chiave senza password non documentato nelle pagine lette.
+    fonti:
+    - *id050
+    prova: Configurare l'accesso con chiave FIDO2 su 5 postazioni; misurare gli accessi falliti in una settimana.
+    priorita: accessoria
+  ID-15:
+    stato: parziale
+    come: Storico degli accessi e plugin contro gli attacchi a forza bruta; nessun rilevamento di «viaggi impossibili».
+    fonti:
+    - &id056
+      id: LEMONLDAP-DOC
+      url: https://lemonldap-ng.org/documentation/latest/loginhistory.html
+      autorevolezza: C
+      citazione: LemonLDAP::NG allows one to store user logins and login attempts in their persistent session.
+      rif: Login history
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Simulare un accesso da un paese insolito; verificare avviso e blocco.
+    priorita: accessoria
+  AMM-01:
+    stato: parziale
+    come: Più console (Twake Mail admin, LinShare, manager LemonLDAP) e la riga di comando `scripts/twake`; nessuna console unica.
+    fonti:
+    - *id051
+    - *id048
+    prova: Eseguire 10 compiti comuni (nuovo utente, reset, licenza, lista, quota) dalla console e da script; misurare i minuti.
+    priorita: essenziale
+  AMM-02:
+    stato: nella_suite
+    come: Caricamento massivo via SCIM o LDIF.
+    fonti:
+    - *id012
+    prova: Caricare 500 utenti da CSV e contare gli errori.
+    priorita: accessoria
+  IA-01:
+    stato: parziale
+    come: Twake Assistant con OpenRAG e un modello scelto dall'ente (locale o esterno, endpoint compatibile OpenAI). Nessun modello incluso; qualità in italiano non misurata.
+    fonti:
+    - &id052
+      url: https://github.com/linagora/twake-assistant
+      autorevolezza: C
+      citazione: Chat with an assistant that answers from the documents of your Twake Workplace
+      rif: README
+      accesso: '2026-12-16'
+      paese: FR
+    - url: https://github.com/linagora/openrag
+      autorevolezza: C
+      citazione: An open source, modular, lightweight, and extensible RAG application stack
+      rif: descrizione del repository (AGPL-3.0), v2.3.7 del 02/12/2026
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Porre 20 domande standard (riassunti, bozze, traduzioni); valutare correttezza 1–5 e verificare dove sono trattati i dati.
+    priorita: accessoria
+  IA-02:
+    stato: parziale
+    come: Plugin Twake Scribe nell'editor OnlyOffice e assistente come «scribe» nelle altre app; serve un modello e un server RAG.
+    fonti:
+    - &id063
+      url: https://github.com/linagora/onlyoffice-twake
+      autorevolezza: C
+      citazione: the Twake Scribe plugin of Twake Drive
+      rif: README, overlay Scribe
+      accesso: '2026-12-16'
+      paese: FR
+    - url: https://github.com/linagora/twake-assistant
+      autorevolezza: C
+      citazione: a RAG server configured in cozy-stack
+      rif: README «Requirements»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Far riassumere 10 thread di posta e 5 documenti lunghi; valutare errori e omissioni rispetto a un riassunto umano.
+    priorita: accessoria
+  IA-03:
+    stato: parziale
+    come: L'assistente risponde dai documenti del Drive (RAG); copertura di posta e chat non documentata.
+    fonti:
+    - *id052
+    prova: Chiedere 10 informazioni presenti in documenti con permessi diversi; verificare che l'IA non mostri contenuti non autorizzati.
+    priorita: accessoria
+  IA-04:
+    stato: parziale
+    come: Trascrizione e riassunto delle riunioni in beta (Meet); LINAGORA ha anche LinTO per la trascrizione.
+    fonti:
+    - *id053
+    prova: Generare il verbale di 3 riunioni in italiano e confrontarlo con il verbale umano (decisioni mancanti o errate).
+    priorita: accessoria
+  IA-05:
+    stato: parziale
+    come: Assistente personale in chat (twake-harness) e server MCP per agenti esterni; nessuno strumento per creare agenti su procedure.
+    fonti:
+    - *id054
+    prova: Creare un assistente sulle FAQ del personale (50 domande); misurare le risposte corrette.
+    priorita: accessoria
+  IA-06:
+    stato: parziale
+    come: ai-gateway concede chiavi API approvate; nessuna DLP o etichetta applicata all'IA.
+    fonti:
+    - url: https://github.com/linagora/ai-gateway
+      autorevolezza: C
+      citazione: One OpenAI-compatible endpoint for a whole company, with API keys requested and approved
+      rif: descrizione del repository (AGPL-3.0)
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Impostare una regola che impedisce all'IA di usare file con etichetta «riservato»; verificarla con 5 prove.
+    priorita: importante
+  SIC-01:
+    stato: non_disponibile
+    come: Nessuna analisi dei link al clic né sandbox degli allegati nei componenti (Rspamd fa filtri antispam).
+    fonti:
+    - *id055
+    prova: Inviare 20 messaggi di phishing di prova (link e allegati) da un dominio esterno; contare quelli bloccati o neutralizzati.
+    priorita: importante
+  SIC-02:
+    stato: non_disponibile
+    come: Nessuna simulazione di phishing.
+    fonti:
+    - *id018
+    prova: Lanciare una campagna simulata a 200 utenti; misurare percentuale di clic e di segnalazioni.
+    priorita: accessoria
+  SIC-03:
+    stato: nella_suite
+    come: ClamAV in LinShare e antivirus del cozy-stack per i file del Drive.
+    fonti:
+    - id: TWAKE-KICKSTART
+      url: https://github.com/linagora/twake-workplace-docker
+      autorevolezza: C
+      citazione: file sharing + admin UIs + ClamAV
+      rif: README «What runs under the hood», linshare_app
+      accesso: '2026-12-16'
+      paese: FR
+    - id: TWAKE-DRIVE-DOC
+      url: https://github.com/linagora/cozy-stack/blob/master/docs/files.md
+      autorevolezza: C
+      citazione: when the antivirus is enabled
+      rif: § changes feed / download
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Caricare il file EICAR e un documento con macro malevola di prova; verificare blocco e avviso.
+    priorita: essenziale
+  SIC-04:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Eseguire 10 tecniche di attacco simulate (es. Atomic Red Team) su 3 postazioni; contare quelle rilevate e il tempo di isolamento.
+    priorita: importante
+  SIC-05:
+    stato: non_disponibile
+    come: Nessuna correlazione degli incidenti tra posta, identità e postazioni; serve un SIEM separato.
+    fonti:
+    - *id018
+    prova: Simulare un attacco con phishing e movimento laterale; verificare che compaia come un unico incidente.
+    priorita: accessoria
+  SIC-06:
+    stato: non_disponibile
+    come: Nessuna scoperta delle app cloud non autorizzate.
+    fonti:
+    - *id018
+    prova: Caricare i registri del proxy di una settimana e verificare l'elenco dei servizi cloud usati.
+    priorita: accessoria
+  SIC-07:
+    stato: non_disponibile
+    come: Nessun punteggio di sicurezza.
+    fonti:
+    - *id018
+    prova: Misurare il punteggio iniziale e dopo aver applicato 10 raccomandazioni; confrontarlo con le linee guida CCN-STIC-885A o NCSC Irlanda.
+    priorita: importante
+  SIC-08:
+    stato: parziale
+    come: Storico degli accessi (LemonLDAP::NG), registro delle attività LinShare, log strutturati di Twake Mail; nessun registro unico consultabile.
+    fonti:
+    - *id056
+    - url: https://linagora.com/linshare
+      autorevolezza: C
+      citazione: 'Visualisez les événements sur vos fichiers : suivez la date de partage, la date de téléchargement, la suppression de vos fichiers'
+      rif: pagina prodotto, «Journal d'activité»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Eseguire 10 azioni note (lettura, condivisione, cancellazione, cambio permessi); ritrovarle nel registro e esportarle verso un SIEM.
+    priorita: essenziale
+  SIC-09:
+    stato: parziale
+    come: La conservazione dipende dal sistema di log dell'ente (es. Loki); nessuna regola nel prodotto.
+    fonti:
+    - *id056
+    prova: Verificare la data più vecchia del registro e il costo per estenderlo a 1 e a 10 anni.
+    priorita: importante
+  SIC-10:
+    stato: parziale
+    come: «Diffusione ristretta» per la posta (etichetta `dr`, niente inoltro né invio esterno); nessuna etichetta su file e chat.
+    fonti:
+    - *id057
+    prova: Creare 4 etichette (pubblico, interno, riservato, riservato cifrato); applicarle a 20 file; verificare che un esterno non apra il file cifrato.
+    priorita: importante
+  SIC-11:
+    stato: non_disponibile
+    come: Nessuna DLP su posta e file.
+    fonti:
+    - *id018
+    prova: Inviare all'esterno 10 messaggi con codici fiscali e IBAN di prova; contare blocchi e avvisi; ripetere con file condivisi.
+    priorita: importante
+  SIC-12:
+    stato: non_disponibile
+    come: Nessuna regola di conservazione e cancellazione automatica; solo l'orizzonte di recupero dei messaggi cancellati.
+    fonti:
+    - *id058
+    prova: 'Creare un criterio «posta: 10 anni, chat: 2 anni»; verificare che un messaggio cancellato dall''utente resti recuperabile.'
+    priorita: importante
+  SIC-13:
+    stato: non_disponibile
+    come: Nessun blocco legale.
+    fonti:
+    - *id018
+    prova: Mettere in blocco la casella di un utente; l'utente cancella 50 messaggi; verificare che restino ricercabili.
+    priorita: importante
+  SIC-14:
+    stato: non_disponibile
+    come: Nessuna funzione di eDiscovery; si cerca con gli strumenti di amministrazione dei singoli componenti.
+    fonti:
+    - *id018
+    prova: Cercare tutti i messaggi e file con una parola in un periodo per 5 utenti; esportarli in PST/EML e file originali; misurare il tempo.
+    priorita: importante
+  SIC-15:
+    stato: non_disponibile
+    come: Nessun archivio immodificabile di record.
+    fonti:
+    - *id018
+    prova: Dichiarare record 10 file; verificare che non si possano modificare né cancellare.
+    priorita: accessoria
+  SIC-16:
+    stato: parziale
+    come: 'TLS in transito; a riposo: casella cifrata OpenPGP su richiesta dell''utente; cifratura dello storage S3 e dei dischi a cura dell''infrastruttura.'
+    fonti:
+    - *id059
+    - *id018
+    prova: Verificare TLS 1.2+ su tutti gli endpoint con un analizzatore; chiedere la documentazione della cifratura a riposo (gestione delle chiavi).
+    priorita: essenziale
+  SIC-17:
+    stato: nella_suite
+    come: Installato in casa o su IaaS, l'ente custodisce chiavi e segreti (generati in `.env`). Nel servizio twake.app non documentato.
+    fonti:
+    - *id018
+    prova: Configurare le chiavi in un modulo hardware dell'ente; revocarle in prova e verificare che i dati diventino illeggibili.
+    priorita: importante
+  SIC-18:
+    stato: parziale
+    come: In casa o su IaaS il fornitore accede solo se l'ente lo autorizza; nel servizio SaaS nessuna procedura di approvazione pubblicata.
+    fonti:
+    - *id018
+    prova: Aprire un caso di assistenza che richiede accesso ai dati e verificare che arrivi la richiesta di approvazione.
+    priorita: importante
+  SIC-19:
+    stato: non_disponibile
+    come: Nessuna barriera informativa tra gruppi.
+    fonti:
+    - *id018
+    prova: Impostare una barriera tra due gruppi; verificare che non possano chattare né condividere file.
+    priorita: accessoria
+  SIC-20:
+    stato: non_disponibile
+    come: Nessuno strumento di valutazione della conformità.
+    fonti:
+    - *id018
+    prova: Verificare se esiste un modello di valutazione per NIS2 o per le misure minime AgID.
+    priorita: accessoria
+  SIC-21:
+    stato: nella_suite
+    come: In proprio, dove decide l'ente; il servizio twake.app dichiara dati in Francia.
+    fonti:
+    - &id060
+      id: TWAKE-SITO
+      url: https://twake.app/
+      autorevolezza: C
+      citazione: Toutes vos données sont stockées en France.
+      rif: sezione «Sécurité chez Twake»
+      accesso: '2026-12-16'
+      paese: FR
+    prova: Leggere nel contratto e nella documentazione l'elenco delle eccezioni al confine UE e dei sub-responsabili extra-UE; verificare la regione del tenant nella console.
+    priorita: essenziale
+  SIC-22:
+    stato: parziale
+    come: Possibile solo installando in casa o su IaaS in Italia; il servizio twake.app è in Francia.
+    fonti:
+    - *id060
+    prova: Chiedere al fornitore l'impegno scritto sulla localizzazione in Italia di posta, file e chat e il costo dell'aggiunta.
+    priorita: importante
+    it: 'Per l''Italia: installazione in casa o su IaaS qualificato ACN in Italia (es. schede IaaS di Aruba, PSN). Nessun servizio Twake qualificato ACN.'
+  SIC-23:
+    stato: non_verificato
+    come: Nessuno SLA pubblico del servizio twake.app; in proprio dipende dall'architettura.
+    fonti: []
+    prova: Raccogliere per 12 mesi i dati del pannello di stato e confrontarli con lo SLA; calcolare i crediti dovuti.
+    priorita: essenziale
+  SIC-24:
+    stato: non_disponibile
+    come: Nessuna certificazione di prodotto o di servizio trovata (ANSSI, ISO/IEC 27001, CSA STAR); nessuna scheda nel catalogo ACN.
+    fonti:
+    - *id017
+    prova: Verificare nel catalogo ACN livello e data della qualificazione e scaricare i certificati ISO in corso di validità.
+    priorita: essenziale
+    it: Nessuna scheda ACN per Linagora, Twake, LinShare, LemonLDAP::NG, Apache James nel catalogo (2.386 schede, 16/12/2026). Esiste una scheda SaaS di chat Matrix/Element (SA-7871,
+      Continuity, livello 1).
+  SIC-25:
+    stato: non_verificato
+    come: Pagina di stato del servizio e preavviso delle modifiche non trovati.
+    fonti: []
+    prova: Contare per 3 mesi le modifiche annunciate e il preavviso medio in giorni.
+    priorita: importante
+  SIC-26:
+    stato: non_verificato
+    come: Rapporti di utilizzo per ufficio e utente non documentati (esiste un servizio di analisi pseudonima del prodotto per LINAGORA).
+    fonti: []
+    prova: Estrarre l'uso di posta, file e riunioni degli ultimi 90 giorni; individuare le licenze inutilizzate.
+    priorita: importante
+  SIC-27:
+    stato: non_disponibile
+    come: Nessun accesso limitato per dispositivi non gestiti.
+    fonti:
+    - *id018
+    prova: 'Da un PC personale aprire un file: verificare che si possa leggere nel browser ma non scaricare né stampare.'
+    priorita: importante
+  SIC-28:
+    stato: non_verificato
+    come: Nessuna dichiarazione di accessibilità (RGAA o EN 301 549) trovata per Twake.
+    fonti: []
+    prova: Prova con lettore di schermo (NVDA) su 10 compiti comuni (leggere posta, entrare in riunione, modificare un documento); contare i compiti completati.
+    priorita: essenziale
+    it: 'Per la PA italiana servono la dichiarazione di accessibilità AgID e la verifica EN 301 549: da chiedere al fornitore.'
+  APP-01:
+    stato: parziale
+    come: Grist per piccole applicazioni su tabelle; niente app con flussi e connettori.
+    fonti:
+    - *id009
+    prova: Costruire un'app di richiesta ferie con approvazione; misurare le ore di sviluppo e verificare se serve una licenza premium.
+    priorita: importante
+  APP-02:
+    stato: parziale
+    come: 'Integrazione con n8n (app di LINAGORA che incorpora n8n): n8n ha la licenza «Sustainable Use», non open source; in alternativa script sulle API.'
+    fonti:
+    - *id061
+    prova: Creare un flusso «allegato ricevuto → salva nella cartella di ufficio → notifica in chat»; contare le esecuzioni fallite in un mese.
+    priorita: importante
+  APP-03:
+    stato: parziale
+    come: Grafici e viste in Grist; nessuno strumento di BI.
+    fonti:
+    - *id009
+    prova: Pubblicare un cruscotto da un CSV di 1 milione di righe; condividerlo con 10 persone; esportare i dati in formato aperto.
+    priorita: importante
+  APP-04:
+    stato: parziale
+    come: 'API aperte e standard ma separate: JMAP, CalDAV/CardDAV, Matrix, API del cozy-stack. Nessuna API unica.'
+    fonti:
+    - *id025
+    - *id030
+    - *id004
+    prova: 'Con uno script: creare un utente, inviare un messaggio, caricare un file, leggere un calendario; misurare limiti di frequenza.'
+    priorita: essenziale
+  APP-05:
+    stato: parziale
+    come: Integrazione tramite protocolli standard e API; nessun connettore pronto.
+    fonti:
+    - *id001
+    prova: Elencare le integrazioni attive (protocollo, contabilità, personale); per ognuna verificare API usate e tempo per rifarla.
+    priorita: importante
+    it: Nessun connettore per i sistemi di protocollo informatico italiani (DPCM 3/12/2013) trovato.
+  APP-06:
+    stato: nella_suite
+    come: Bot Matrix costruiti dall'ente (application service).
+    fonti:
+    - *id035
+    prova: Creare un bot che risponde a 20 domande sul regolamento interno; misurare risposte corrette.
+    priorita: accessoria
+  APP-07:
+    stato: componente_open_terzi
+    come: Plugin dell'editor OnlyOffice (es. Twake Scribe); firma digitale e protocollo non disponibili come plugin pronti.
+    fonti:
+    - *id062
+    - *id063
+    prova: Elencare i componenti aggiuntivi installati sulle postazioni dell'ente e verificare se esistono per le alternative.
+    priorita: importante
+    it: Firma digitale qualificata italiana (CAdES/PAdES) non disponibile come plugin pronto.
+  OS-01:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Inventariare edizioni e licenze di Windows installate; verificare quali funzioni Enterprise sono davvero usate.
+    priorita: importante
+  OS-02:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Registrare 20 dispositivi (Windows, Android, iOS); imporre cifratura e PIN; cancellare da remoto un dispositivo smarrito.
+    priorita: importante
+  OS-03:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Su un telefono personale impedire il copia-incolla dalla posta aziendale verso app private.
+    priorita: importante
+  OS-04:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Consegnare un PC nuovo a un utente e misurare i minuti fino alla postazione pronta.
+    priorita: accessoria
+  OS-05:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Applicare 20 criteri (blocco macro da internet, salvataggio predefinito in ODF, aggiornamenti) e verificarli su 5 PC.
+    priorita: importante
+  OS-06:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Misurare la percentuale di postazioni aggiornate 7 e 30 giorni dopo un rilascio di sicurezza.
+    priorita: essenziale
+  OS-07:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Verificare su 20 portatili che il disco sia cifrato e che le chiavi di ripristino siano recuperabili dalla console.
+    priorita: essenziale
+  OS-08:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Verificare dalla console lo stato dell'antivirus su tutte le postazioni e la data delle firme.
+    priorita: essenziale
+  OS-09:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Pubblicare un desktop virtuale per 10 utenti e misurare latenza e costo mensile.
+    priorita: accessoria
+  OS-10:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Collegare 3 stampanti e stampare da PC non nel dominio; contare i lavori disponibili al mese.
+    priorita: accessoria
+  OS-11:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Collegarsi a 5 postazioni con consenso dell'utente e registrare le sessioni.
+    priorita: accessoria
+  OS-12:
+    stato: non_disponibile
+    come: Fuori dal perimetro di Twake Workplace, che non gestisce sistema operativo né postazioni (componenti nel Kickstart, 16/12/2026). Serve un prodotto separato.
+    fonti:
+    - *id018
+    prova: Raccogliere per 30 giorni tempi di avvio e arresti anomali di 50 PC.
+    priorita: accessoria
+economia:
+  nota: Parametri predefiniti = pilastro `iaas` (ospitalità, supporto e personale per taglia). I tre pilastri sono in `modalita`; la parte comune di in_casa e iaas è in `gestione_comune`.
+    Valori UE prima, italiani in `it`. In modalità «armonizzato» tco.py sostituisce migrazione, formazione, produttività, doppio esercizio e sicurezza con i valori comuni (dati/riferimenti/m365/armonizzazione.yaml).
+  canone_utente_anno: &id067
+    basso: 0
+    centrale: 0
+    alto: 7.69
+    unita: EUR/utente/anno
+    fonte: OSS-PREZZI-SUPPORTO
+    fonte_url: https://www.onlyoffice.com/pricing
+    autorevolezza: C
+    tipo_cifra: listino
+    citazione: Starting from 50 connections
+    nota: 'Basso e centrale: canone 0 (tutto AGPL/Apache/MIT; editor con l''immagine Euro-Office pubblicata da LINAGORA o OnlyOffice Community fino a 20 utenti). Alto: ONLYOFFICE Docs
+      Enterprise da 33 USD per connessione/anno (C) per il 25% degli utenti connessi insieme [ipotesi], al cambio BCE 1,0733 del 15/12/2026 = 7.69 €/utente/anno. Twake Space (spazi di
+      squadra) non ha immagini pubbliche: se serve, va chiesto a LINAGORA [prezzo non pubblico].'
+  ospitalita_utente_anno: &id068
+    per_taglia:
+      piccolo:
+        basso: 49.96
+        centrale: 69.46
+        alto: 108.44
+        unita: EUR/utente/anno
+        fonte: OVH-PUBLIC-CLOUD-2026
+        fonte_url: https://www.ovhcloud.com/it/public-cloud/prices/
+        autorevolezza: C
+        tipo_cifra: ipotesi
+        citazione: b3-64 64 GB 16 Local storage low latency ** 4 Gbit/s 4 Gbit/s max. 0,4092 € Piano di 12 mesi 253,91 €
+        nota: 'Listino OVHcloud Public Cloud (Italia, 16/12/2026, piano 12 mesi, IVA esclusa): b3-16 63,48 €, b3-32 126,95 €, b3-64 253,91 €/mese; Object Storage Standard circa 0,0071
+          €/GiB/mese. Dimensionamento nostro [ipotesi]: basso {''b3-32'': 1, ''b3-16'': 1}, centrale {''b3-32'': 2}, alto {''b3-32'': 3}; 25/50/100 GB per utente (posta + file) ×2 per
+          la copia di sicurezza. Il solo riferimento ufficiale di LINAGORA è il minimo del Kickstart (~8 GB RAM per tutto, per prova): nessuna guida di dimensionamento per la produzione.
+          È tipo «ipotesi» perché il prezzo è di listino ma il numero di server è nostro.'
+      medio:
+        basso: 24.07
+        centrale: 35.94
+        alto: 59.7
+        unita: EUR/utente/anno
+        fonte: OVH-PUBLIC-CLOUD-2026
+        fonte_url: https://www.ovhcloud.com/it/public-cloud/prices/
+        autorevolezza: C
+        tipo_cifra: ipotesi
+        citazione: b3-64 64 GB 16 Local storage low latency ** 4 Gbit/s 4 Gbit/s max. 0,4092 € Piano di 12 mesi 253,91 €
+        nota: 'Listino OVHcloud Public Cloud (Italia, 16/12/2026, piano 12 mesi, IVA esclusa): b3-16 63,48 €, b3-32 126,95 €, b3-64 253,91 €/mese; Object Storage Standard circa 0,0071
+          €/GiB/mese. Dimensionamento nostro [ipotesi]: basso {''b3-64'': 3, ''b3-16'': 1}, centrale {''b3-64'': 4, ''b3-32'': 1}, alto {''b3-64'': 6, ''b3-32'': 2}; 25/50/100 GB per
+          utente (posta + file) ×2 per la copia di sicurezza. Il solo riferimento ufficiale di LINAGORA è il minimo del Kickstart (~8 GB RAM per tutto, per prova): nessuna guida di dimensionamento
+          per la produzione. È tipo «ipotesi» perché il prezzo è di listino ma il numero di server è nostro.'
+      grande:
+        basso: 10.96
+        centrale: 18.27
+        alto: 32.27
+        unita: EUR/utente/anno
+        fonte: OVH-PUBLIC-CLOUD-2026
+        fonte_url: https://www.ovhcloud.com/it/public-cloud/prices/
+        autorevolezza: C
+        tipo_cifra: ipotesi
+        citazione: b3-64 64 GB 16 Local storage low latency ** 4 Gbit/s 4 Gbit/s max. 0,4092 € Piano di 12 mesi 253,91 €
+        nota: 'Listino OVHcloud Public Cloud (Italia, 16/12/2026, piano 12 mesi, IVA esclusa): b3-16 63,48 €, b3-32 126,95 €, b3-64 253,91 €/mese; Object Storage Standard circa 0,0071
+          €/GiB/mese. Dimensionamento nostro [ipotesi]: basso {''b3-64'': 10, ''b3-32'': 2}, centrale {''b3-64'': 14, ''b3-32'': 4}, alto {''b3-64'': 22, ''b3-32'': 6}; 25/50/100 GB
+          per utente (posta + file) ×2 per la copia di sicurezza. Il solo riferimento ufficiale di LINAGORA è il minimo del Kickstart (~8 GB RAM per tutto, per prova): nessuna guida
+          di dimensionamento per la produzione. È tipo «ipotesi» perché il prezzo è di listino ma il numero di server è nostro.'
+    it: 'Equivalente italiano: IaaS qualificati ACN (Aruba, PSN, OVH Italia) con listino diverso; non convertito.'
+    ue: OVHcloud è un fornitore francese; listini simili in Hetzner (DE), Scaleway (FR), IONOS (DE) (copie in pdf/modalita-esercizio/).
+  supporto_utente_anno: &id064
+    per_taglia:
+      piccolo:
+        basso: 99.06
+        centrale: 148.59
+        alto: 247.65
+        unita: EUR/utente/anno
+        fonte: IT-CONSIP-2860
+        fonte_url: https://www.consip.it/sites/default/files/bandi/documentazione_firmata/ID%202860%20-%20AQ%20SAC%20PAC%20-%20Chiarimenti%20II%20tranche-signed.pdf
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        citazione: Per la voce di offerta 52 - Tariffa Mix GG.PP a consumo (8 ore al giorno) - Supporto Tecnico il prezzo unitario a base d’asta riportato in tabella e calcolato dal
+          sistema nell’offerta economica è pari a 495,30 euro
+        nota: Giorni della riga «servizi_esterni_giorni» × 495,30 € (tariffa mix Consip, base d'asta prima del ribasso) / 50 utenti. Stessa tariffa delle altre alternative (confrontabilità).
+      medio:
+        basso: 24.77
+        centrale: 39.62
+        alto: 69.34
+        unita: EUR/utente/anno
+        fonte: IT-CONSIP-2860
+        fonte_url: https://www.consip.it/sites/default/files/bandi/documentazione_firmata/ID%202860%20-%20AQ%20SAC%20PAC%20-%20Chiarimenti%20II%20tranche-signed.pdf
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        citazione: Per la voce di offerta 52 - Tariffa Mix GG.PP a consumo (8 ore al giorno) - Supporto Tecnico il prezzo unitario a base d’asta riportato in tabella e calcolato dal
+          sistema nell’offerta economica è pari a 495,30 euro
+        nota: Giorni della riga «servizi_esterni_giorni» × 495,30 € (tariffa mix Consip, base d'asta prima del ribasso) / 500 utenti. Stessa tariffa delle altre alternative (confrontabilità).
+      grande:
+        basso: 7.92
+        centrale: 12.88
+        alto: 21.79
+        unita: EUR/utente/anno
+        fonte: IT-CONSIP-2860
+        fonte_url: https://www.consip.it/sites/default/files/bandi/documentazione_firmata/ID%202860%20-%20AQ%20SAC%20PAC%20-%20Chiarimenti%20II%20tranche-signed.pdf
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        citazione: Per la voce di offerta 52 - Tariffa Mix GG.PP a consumo (8 ore al giorno) - Supporto Tecnico il prezzo unitario a base d’asta riportato in tabella e calcolato dal
+          sistema nell’offerta economica è pari a 495,30 euro
+        nota: Giorni della riga «servizi_esterni_giorni» × 495,30 € (tariffa mix Consip, base d'asta prima del ribasso) / 5000 utenti. Stessa tariffa delle altre alternative (confrontabilità).
+    it: 'Tariffa italiana Consip ID 2860 (A, base d''asta). Prova di sensibilità: la tariffa aggiudicata AQ Consip ID 2483 per «Configurazione e Personalizzazione di Soluzioni di terze
+      parti/open source/riuso» è 165 €/gg (AgID, A), cioè un terzo. In Francia lo stesso servizio si compra da LINAGORA con l''accordo quadro CANUT «Open Source» (TED 181727-2024, 20
+      M€ stimati, prezzi unitari non pubblici).'
+    ue: Nell'UE si usa il numero di giorni × la tariffa locale; il valore in giorni è nella riga «servizi_esterni_giorni».
+  fte_gestione_per_1000: &id065
+    per_taglia:
+      piccolo:
+        basso: 1.0
+        centrale: 2.0
+        alto: 3.0
+        unita: FTE per 1.000 utenti
+        fonte: CH-BFH-2024
+        fonte_url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+        autorevolezza: B
+        tipo_cifra: dichiarata
+        citazione: Für die Administration wird momentan nur eine Person benötigt, die parallel dazu auch noch weitere Systeme betreut.
+        nota: 'Quota di personale dell''ente con i servizi esterni sopra: 0.1 FTE per 50 utenti (centrale). Riferimento: Tribunale federale svizzero, circa 600 utenti gestiti da una
+          persona non a tempo pieno (B). Più alto di Zimbra perché i componenti sono di più; le taglie sono una nostra ipotesi.'
+      medio:
+        basso: 0.5
+        centrale: 0.8
+        alto: 1.2
+        unita: FTE per 1.000 utenti
+        fonte: CH-BFH-2024
+        fonte_url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+        autorevolezza: B
+        tipo_cifra: dichiarata
+        citazione: Für die Administration wird momentan nur eine Person benötigt, die parallel dazu auch noch weitere Systeme betreut.
+        nota: 'Quota di personale dell''ente con i servizi esterni sopra: 0.4 FTE per 500 utenti (centrale). Riferimento: Tribunale federale svizzero, circa 600 utenti gestiti da una
+          persona non a tempo pieno (B). Più alto di Zimbra perché i componenti sono di più; le taglie sono una nostra ipotesi.'
+      grande:
+        basso: 0.25
+        centrale: 0.4
+        alto: 0.6
+        unita: FTE per 1.000 utenti
+        fonte: CH-BFH-2024
+        fonte_url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+        autorevolezza: B
+        tipo_cifra: dichiarata
+        citazione: Für die Administration wird momentan nur eine Person benötigt, die parallel dazu auch noch weitere Systeme betreut.
+        nota: 'Quota di personale dell''ente con i servizi esterni sopra: 2.0 FTE per 5000 utenti (centrale). Riferimento: Tribunale federale svizzero, circa 600 utenti gestiti da una
+          persona non a tempo pieno (B). Più alto di Zimbra perché i componenti sono di più; le taglie sono una nostra ipotesi.'
+    it: Costo pieno FTE 51.542–62.436 €/anno (RGS 2024, A; parametro generale in M365.yaml).
+  sicurezza_utente_anno: &id066
+    basso: 5
+    centrale: 20
+    alto: 50
+    unita: EUR/utente/anno
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: null
+    nota: 'Componenti da aggiungere per avvicinarsi a M365 E3/E5 su posta e identità: protezione dei link e degli allegati, SIEM per i registri, backup fuori sede, monitoraggio. Nessuna
+      cifra pubblica; in modalità armonizzata tco.py usa il valore comune.'
+  migrazione_utente:
+    basso: 20
+    centrale: 60
+    alto: 150
+    unita: EUR/utente
+    fonte: EU-UNU-MERIT-2006
+    fonte_url: https://arquivo.pt/wayback/20100609135329mp_/http://www.umic.pt/images/stories/2006-11-20-flossimpact.pdf
+    autorevolezza: B
+    tipo_cifra: ipotesi
+    citazione: null
+    nota: 'Solo lo spostamento di posta, calendari, contatti e file da Microsoft 365 (imapsync, esportazioni ICS/vCard, rclone + `cozy-stack files import`). Nessun prezzo pubblico di
+      LINAGORA per la migrazione. Le cifre misurate di UNU-MERIT (233-1.663 € per postazione) comprendono anche suite d''ufficio e formazione: sono un tetto.'
+  giorni_formazione_utente:
+    basso: 0.5
+    centrale: 1.0
+    alto: 4.5
+    unita: giorni
+    fonte: FI-OM-OPENOFFICE
+    fonte_url: https://urn.fi/urn:isbn:978-951-44-8216-8
+    autorevolezza: B
+    tipo_cifra: dichiarata
+    citazione: null
+    nota: 'Centrale: 1 giorno di corso base (Ministero della giustizia finlandese, B). Basso: mezza giornata (Århus, B). Alto: 4-5 giorni per un cambio completo (Eraneos per DVS, B).
+      Twake cambia posta, chat, file e ufficio insieme.'
+  giorni_progetto_fissi:
+    basso: 200
+    centrale: 400
+    alto: 800
+    unita: giorni-persona
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: null
+    nota: Architettura e installazione di molti componenti (posta distribuita, Matrix, Cozy, LinShare, OnlyOffice, LiveKit, LemonLDAP::NG), integrazione con la directory, sicurezza,
+      prove pilota. Più di Nextcloud per il numero di componenti; LINAGORA vende questo lavoro come servizio (accordi CANUT).
+  giorni_progetto_per_1000:
+    basso: 100
+    centrale: 250
+    alto: 500
+    unita: giorni-persona per 1.000 utenti
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: null
+    nota: Accompagnamento degli uffici, conversione di modelli e macro, assistenza in presenza nei primi mesi. Da tarare con il pilota.
+  ore_produttivita_persa_utente:
+    basso: 4
+    centrale: 16
+    alto: 30
+    unita: ore
+    fonte: EU-UNU-MERIT-2006
+    fonte_url: https://arquivo.pt/wayback/20100609135329mp_/http://www.umic.pt/images/stories/2006-11-20-flossimpact.pdf
+    autorevolezza: B
+    tipo_cifra: ipotesi
+    citazione: null
+    nota: 'Alto: circa 30 ore di autoformazione per postazione alla Provincia di Pisa (UNU-MERIT, pp. 261-263, calcolato).'
+  mesi_doppio_esercizio:
+    basso: 3
+    centrale: 6
+    alto: 12
+    unita: mesi
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: null
+    nota: Convivenza con Microsoft 365 per gruppi di uffici con il proxy di migrazione della posta; il ponte verso Teams è solo un prototipo.
+  gestione_comune:
+    nota: 'Stesso profilo di gestione per in_casa e iaas (precisazione di Fabio del 16/12/2026): servizi di un fornitore per i componenti software più una quota di personale dell''ente.
+      Scritto una volta; i due pilastri lo richiamano (ancora YAML).'
+    servizi_esterni_giorni:
+      per_taglia:
+        piccolo:
+          basso: 10
+          centrale: 15
+          alto: 25
+          unita: giorni-persona/anno di servizi esterni (aggiornamenti, patch, monitoraggio, secondo livello)
+          fonte: null
+          fonte_url: null
+          autorevolezza: null
+          tipo_cifra: ipotesi
+          citazione: null
+          nota: 'Ipotesi nostra: Twake ha molti componenti con cicli di rilascio propri (James con Cassandra/PostgreSQL, OpenSearch e RabbitMQ; Synapse; cozy-stack con CouchDB; LinShare;
+            OnlyOffice; LiveKit e Meet; LemonLDAP::NG; Calendar con MongoDB). Il fornitore aggiorna, applica le patch di sicurezza, presidia i log e fa il secondo livello. Più giorni
+            di Zimbra (alt/ZIMBRA.yaml) per il numero di componenti.'
+        medio:
+          basso: 25
+          centrale: 40
+          alto: 70
+          unita: giorni-persona/anno di servizi esterni (aggiornamenti, patch, monitoraggio, secondo livello)
+          fonte: null
+          fonte_url: null
+          autorevolezza: null
+          tipo_cifra: ipotesi
+          citazione: null
+          nota: 'Ipotesi nostra: Twake ha molti componenti con cicli di rilascio propri (James con Cassandra/PostgreSQL, OpenSearch e RabbitMQ; Synapse; cozy-stack con CouchDB; LinShare;
+            OnlyOffice; LiveKit e Meet; LemonLDAP::NG; Calendar con MongoDB). Il fornitore aggiorna, applica le patch di sicurezza, presidia i log e fa il secondo livello. Più giorni
+            di Zimbra (alt/ZIMBRA.yaml) per il numero di componenti.'
+        grande:
+          basso: 80
+          centrale: 130
+          alto: 220
+          unita: giorni-persona/anno di servizi esterni (aggiornamenti, patch, monitoraggio, secondo livello)
+          fonte: null
+          fonte_url: null
+          autorevolezza: null
+          tipo_cifra: ipotesi
+          citazione: null
+          nota: 'Ipotesi nostra: Twake ha molti componenti con cicli di rilascio propri (James con Cassandra/PostgreSQL, OpenSearch e RabbitMQ; Synapse; cozy-stack con CouchDB; LinShare;
+            OnlyOffice; LiveKit e Meet; LemonLDAP::NG; Calendar con MongoDB). Il fornitore aggiorna, applica le patch di sicurezza, presidia i log e fa il secondo livello. Più giorni
+            di Zimbra (alt/ZIMBRA.yaml) per il numero di componenti.'
+    supporto_utente_anno: *id064
+    fte_gestione_per_1000: *id065
+    sicurezza_utente_anno: *id066
+  modalita:
+    in_casa:
+      descrizione: Server dell'ente nel suo centro dati, software comunitario; gestione come in `gestione_comune`.
+      canone_utente_anno: *id067
+      ospitalita_utente_anno:
+        per_taglia:
+          piccolo:
+            basso: 47.41
+            centrale: 102.73
+            alto: 181.18
+            unita: EUR/utente/anno
+            fonte: IT-CONSIP-2714
+            fonte_url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202714%20-%20Determina%20a%20contrarre.pdf
+            autorevolezza: A
+            tipo_cifra: base d'asta
+            citazione: server rackable bi-processore base 465 € 4.331.695,42
+            nota: Server rackable bi-processore base a 9315 € l'uno (base d'asta Consip ID 2714 lotto 3, garanzia compresa), ammortamento in 5 anni [ipotesi]; server basso/centrale/alto
+              (1, 2, 3); dischi 150 €/TB ×3 copie (25/50/100 GB per utente) [ipotesi]; spazio, energia e rete del centro dati +20/30/50% [ipotesi]. Stesso metodo di alt/ZIMBRA.yaml.
+          medio:
+            basso: 16.11
+            centrale: 30.07
+            alto: 58.21
+            unita: EUR/utente/anno
+            fonte: IT-CONSIP-2714
+            fonte_url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202714%20-%20Determina%20a%20contrarre.pdf
+            autorevolezza: A
+            tipo_cifra: base d'asta
+            citazione: server rackable bi-processore base 465 € 4.331.695,42
+            nota: Server rackable bi-processore base a 9315 € l'uno (base d'asta Consip ID 2714 lotto 3, garanzia compresa), ammortamento in 5 anni [ipotesi]; server basso/centrale/alto
+              (3, 5, 8); dischi 150 €/TB ×3 copie (25/50/100 GB per utente) [ipotesi]; spazio, energia e rete del centro dati +20/30/50% [ipotesi]. Stesso metodo di alt/ZIMBRA.yaml.
+          grande:
+            basso: 8.07
+            centrale: 14.57
+            alto: 29.15
+            unita: EUR/utente/anno
+            fonte: IT-CONSIP-2714
+            fonte_url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202714%20-%20Determina%20a%20contrarre.pdf
+            autorevolezza: A
+            tipo_cifra: base d'asta
+            citazione: server rackable bi-processore base 465 € 4.331.695,42
+            nota: Server rackable bi-processore base a 9315 € l'uno (base d'asta Consip ID 2714 lotto 3, garanzia compresa), ammortamento in 5 anni [ipotesi]; server basso/centrale/alto
+              (12, 18, 28); dischi 150 €/TB ×3 copie (25/50/100 GB per utente) [ipotesi]; spazio, energia e rete del centro dati +20/30/50% [ipotesi]. Stesso metodo di alt/ZIMBRA.yaml.
+        it: 'Prezzo italiano (Consip, A). Valore UE: stesso ordine di grandezza; nessun listino UE pubblico di server letto.'
+      supporto_utente_anno: *id064
+      fte_gestione_per_1000: *id065
+      sicurezza_utente_anno: *id066
+    iaas:
+      descrizione: Server noleggiati (OVHcloud Public Cloud, listino Italia 16/12/2026), software comunitario a canone 0; gestione come in `gestione_comune`.
+      canone_utente_anno: *id067
+      ospitalita_utente_anno: *id068
+      supporto_utente_anno: *id064
+      fte_gestione_per_1000: *id065
+      sicurezza_utente_anno: *id066
+    saas:
+      descrizione: Servizio twake.app di LINAGORA (dati in Francia) o, in Francia, l'Espace Collaboratif Souverain della CANUT. Esiste, ma senza listino per enti né SLA pubblico.
+      canone_utente_anno:
+        basso: 48
+        centrale: 48
+        alto: 144
+        unita: EUR/utente/anno
+        fonte: TWAKE-PIANI
+        fonte_url: https://twake.app/plans/
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: Standard Le plus populaire € 4.00/m
+        nota: 'Listino pubblico twake.app (16/12/2026): Standard 4 €/mese (50 GB file, 15 GB posta, editor Office, chat), Premium 12 €/mese. Sono piani per singoli; per enti c''è un''«offre
+          pro» su richiesta, senza prezzi pubblici. Il prezzo dell''accordo quadro CANUT (TED 705233-2026) non è pubblico. Il vecchio prezzo «2,99 € per utente» viene solo dalla stampa
+          del 2021 (D): non usato.'
+        it: 'Nessuna offerta italiana; nessuna scheda ACN: per la PA italiana il SaaS non è acquistabile senza qualificazione (art. 33-septies DL 179/2012 e regolamento ACN).'
+      ospitalita_utente_anno:
+        basso: 0
+        centrale: 0
+        alto: 0
+        unita: EUR/utente/anno
+        fonte: TWAKE-PIANI
+        fonte_url: https://twake.app/plans/
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: Standard Le plus populaire € 4.00/m
+        nota: Compresa nel canone.
+      supporto_utente_anno:
+        basso: 0
+        centrale: 5
+        alto: 15
+        unita: EUR/utente/anno
+        fonte: null
+        fonte_url: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: Supporto «avancé» compreso nei piani; centrale e alto per assistenza di primo livello in lingua locale e integrazione con la directory dell'ente [ipotesi].
+      fte_gestione_per_1000:
+        basso: 0.1
+        centrale: 0.2
+        alto: 0.4
+        unita: FTE per 1.000 utenti
+        fonte: null
+        fonte_url: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: Amministrazione degli utenti e assistenza interna; meno che in proprio [ipotesi].
+      sicurezza_utente_anno: *id066
+      limiti: 'Il SaaS è pensato per singoli e piccole organizzazioni: SSO con la directory dell''ente, dominio proprio, SLA e DPA per enti vanno chiesti a LINAGORA. Per la PA italiana
+        manca la qualificazione ACN.'
+  uscita:
+    nota: Costo di USCITA DA Twake alla fine dell'orizzonte, 8 categorie di Digdir (NO-DIGDIR-EXIT). Tutte ipotesi. I dati sono in protocolli aperti (IMAP/JMAP, CalDAV/CardDAV, Matrix,
+      file scaricabili, ODF/OOXML), quindi le voci tecniche sono basse; pesano chat (nessuno strumento di esportazione completa documentato), spazi e integrazioni.
+    mappatura_e_pianificazione:
+      basso: 0.02
+      centrale: 0.05
+      alto: 0.1
+      unita: giorni_per_utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Inventario di dati, stanze, spazi, integrazioni e bot.
+    migrazione_e_integrazione:
+      basso: 10
+      centrale: 35
+      alto: 90
+      unita: EUR/utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Copia via IMAP/JMAP, CalDAV/CardDAV e download dei file; chat Matrix senza esportazione completa documentata (si può restare su Matrix con un altro server); integrazioni
+        via API da rifare.
+    competenze_formazione_produttivita:
+      basso: 0.25
+      centrale: 0.5
+      alto: 1.0
+      unita: giorni_per_utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Dipende dal prodotto di arrivo; se è un'altra suite con OnlyOffice o Matrix basta mezza giornata.
+    contratti_licenze_acquisti:
+      basso: 0
+      centrale: 2
+      alto: 10
+      unita: EUR/utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Canone 0 in proprio; nel SaaS abbonamenti mensili. Con un contratto CANUT di 48 mesi il residuo dipende dal contratto attuativo.
+    sicurezza_conformita_continuita:
+      basso: 2
+      centrale: 5
+      alto: 10
+      unita: EUR/utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Cancellazione certificata dei dati, nuova DPIA, verifica dei registri.
+    infrastruttura_esercizio:
+      basso: 0
+      centrale: 5
+      alto: 15
+      unita: EUR/utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Spegnimento dei server o fine del noleggio.
+    cambiamento_organizzativo:
+      basso: 0.1
+      centrale: 0.25
+      alto: 0.5
+      unita: giorni_per_utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Comunicazione e nuove procedure.
+    ecosistema:
+      basso: 0
+      centrale: 5
+      alto: 20
+      unita: EUR/utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Integrazioni su protocolli standard riusabili; estensioni proprie (Twake Space, Scribe, team mailbox JMAP) da sostituire.

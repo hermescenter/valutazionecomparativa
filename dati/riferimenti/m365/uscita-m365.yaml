@@ -1,0 +1,3483 @@
+# Piano e modello di costo PRUDENTE per USCIRE da Microsoft 365 (#77, #81, #82, #83, #84)
+# Bozza 0.1 del 16/12/2026. Nucleo europeo + estensione italiana nei campi «it:».
+# Regola delle fonti (D-40): A e B reggono le affermazioni; C (documentazione Microsoft) solo per il prodotto Microsoft; D mai da sola.
+# scenari.risultati, scenari.it.risultati e scenari.contro_verifica sono CALCOLATI da lavoro/uscita-script/calcola_uscita.py:
+# non modificarli a mano, cambia i parametri e rilancia lo script.
+meta:
+  titolo: 'Uscire da Microsoft 365: processo, durate e costi (modello prudente)'
+  versione: '0.1'
+  data: 2026-12-16
+  ticket: '#77 (documento di riferimento Microsoft 365), #81 (base delle fonti)'
+  stato: bozza, da rivedere; non approvata da Fabio
+  come_si_legge: 'Ogni fase ha attività, strumenti Microsoft per esportare (con i limiti documentati da Microsoft, fonte C), formule di sforzo in giorni-persona, durata in settimane per 50, 500 e 5.000
+    utenti, rischi, perdite di fedeltà. Ogni parametro ha tre valori: basso (tutto va bene), centrale (prudente), alto (pessimista). Il totale per taglia è in «scenari». Le unità sono europee (giorni-persona,
+    ore, GB, EUR di listino); i costi italiani sono in «scenari.it».'
+  unita:
+    gp: giorni-persona di personale di progetto (informatici interni o consulenti)
+    gu: 'giorni-utente: tempo degli utenti finali (formazione, calo di produttività, nuove credenziali)'
+    settimane: settimane di calendario
+  principi_di_prudenza:
+  - 'Il valore centrale non è il più probabile ma quello che un ente può difendere davanti a un organo di controllo: dove c''è un solo studio pubblico (Eraneos, B) il centrale lo segue, non lo sconta.'
+  - 'Ai giorni-persona di progetto si aggiunge una riserva per l''ottimismo delle stime (HM Treasury, A): +10% basso, +50% centrale, +100% alto; alle durate +10%, +27%, +54%.'
+  - Le funzioni Microsoft senza un esportatore documentato verso formati aperti si considerano perse o da ricostruire a mano.
+  - Il calo di produttività e il doppio esercizio si contano sempre (Eraneos li esclude dal costo di progetto ma li stima a parte; la Commissione nel 2018 li escludeva e lo dichiarava).
+  - 'Il costo di uscita appartiene a Microsoft 365 (il sistema che si lascia), non all''alternativa di arrivo: l''infrastruttura e il canone di arrivo sono nel TCO dell''alternativa.'
+  categorie_digdir: 'Le 8 categorie di costo di NO-DIGDIR-EXIT (A) sono la chiave di sintesi: ogni fase indica la sua (campo categoria_digdir).'
+parametri_comuni:
+  costo_gp:
+    basso: 385.6
+    centrale: 697.4
+    alto: 697.4
+    unita: EUR/giorno-persona di progetto
+    fonte: EU-EUROSTAT-LC-2025
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: EU27_2020 J 2025 48.2 (lc_lci_lev, EUR per ora, costo del lavoro totale)
+    nota: 'Basso: costo orario del lavoro nel settore informazione e comunicazione (NACE J), UE-27, 2025: 48,2 €/h × 8 h = 385,6 € (Eurostat lc_lci_lev, A): personale informatico interno. Centrale e alto:
+      giornata di 650 CHF usata da Eraneos per il progetto di uscita (CH-DVS-ERANEOS, B, p. 79), convertita al cambio BCE del 15/12/2026 (0,9321 CHF per euro, EU-BCE-CAMBI-2026-12-15): 697,4 €, coerente
+      con una consulenza esterna. Il pessimismo dell''alto è nei volumi e nella riserva, non nella tariffa. Nessuna tariffa europea pubblica di consulenza per migrazioni trovata [lacuna].'
+    it:
+      basso: 283.8
+      centrale: 389.6
+      alto: 495.3
+      fonte: IT-RGS-COSTO-LAVORO-2024 (A), IT-CONSIP-2860 (A)
+      tipo_cifra: dichiarata
+      nota: 'Basso: funzionario delle Funzioni centrali a costo pieno, 41.017 × 1,522 / 220 = 283,8 € (M365.yaml, generali). Alto: tariffa mix a base d''asta Consip «Supporto tecnico-specialistico» ID 2860,
+        495,30 €/giorno (prima dello sconto). Centrale: metà interno e metà esterno (ipotesi), (283,8 + 495,3) / 2 = 389,6 €.'
+  costo_gu:
+    basso: 279.2
+    centrale: 296.8
+    alto: 373.6
+    unita: EUR/giorno-utente
+    fonte: EU-EUROSTAT-LC-2025
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: EU27_2020 O 2025 37.1; EU27_2020 B-S_X_O 2025 34.9; DE O 2025 46.7 (EUR per ora)
+    nota: 'Costo di una giornata di un utente finale (8 ore). Centrale: pubblica amministrazione (NACE O), UE-27, 2025, 37,1 €/h. Basso: economia escluso PA, UE-27, 34,9 €/h. Alto: PA tedesca, 46,7 €/h
+      (i Paesi Bassi, 60,0 €/h nel 2024, sarebbero ancora più alti). Vale per il tempo in aula e per il calo di produttività.'
+    it:
+      basso: 207.6
+      centrale: 234.3
+      alto: 283.8
+      fonte: IT-RGS-RETRIBUZIONI-2024
+      autorevolezza: A
+      tipo_cifra: dichiarata
+      nota: 'Valori di M365.yaml, generali.parametri.costo_giornata_persona (RGS, Conto annuale 2024). Per confronto Eurostat dà per la PA italiana 34,5 €/h nel 2025 = 276 €/giorno: la differenza viene
+        dai 220 giorni lavorativi ipotizzati da RGS contro le ore effettive di Eurostat.'
+  docenza_utente_giorno:
+    basso: 30
+    centrale: 58
+    alto: 374.4
+    unita: EUR per utente per giorno di corso (docente, aula, materiali)
+    fonte: CH-SO-LINUX
+    autorevolezza: A
+    tipo_cifra: preventivo
+    citazione: 'formazione (240 giorni di corso da 7-9 persone, e-learning, aule): 593.300 CHF per 1.700 postazioni (RRB 2011/427, p. 10)'
+    nota: 'Alto: Soletta, 593.300 CHF / 1.700 utenti / 1 giorno = 349 CHF = 374,4 € (comprende e-learning e aule). Centrale: ipotesi, docente esterno a 697,4 €/giorno per un''aula di 12 persone = 58 €.
+      Basso: ipotesi, docente interno e aule proprie. Il tempo degli utenti è a parte (costo_gu).'
+  canone_utente_anno:
+    basso: 290.7
+    centrale: 436.0
+    alto: 670.8
+    unita: EUR/utente/anno
+    fonte: MS-PREZZI-2026
+    autorevolezza: C
+    tipo_cifra: listino
+    citazione: 'USD/utente/mese: M365 E3 36 → 39; E5 57 → 60; O365 E3 23 → 26 (dal 01/07/2026)'
+    nota: 'Listino Microsoft in USD dal 01/07/2026 convertito al cambio BCE del 15/12/2026 (1,0733 USD per euro): Office 365 E3 26 USD = 290,7 €/anno (basso), Microsoft 365 E3 39 USD = 436,0 € (centrale),
+      Microsoft 365 E5 60 USD = 670,8 € (alto). Nel SEE le suite senza Teams costano almeno 8 € al mese in meno (MS-TEAMS-SEE-2025, C; EU-TEAMS-IMPEGNI, A). Serve per il doppio esercizio e per le licenze
+      residue.'
+    it:
+      basso: 210.48
+      centrale: 298.8
+      alto: 323.7
+      fonte: IT-ROMA-DD574-2019, IT-FIRENZE-EA9-2025, MS-PREZZI-2026
+      tipo_cifra: aggiudicata
+      nota: Valori di M365.yaml generali.parametri.canone_m365_utente_anno (prezzi Consip EA).
+  riserva_costi:
+    basso: 0.1
+    centrale: 0.5
+    alto: 1.0
+    unita: frazione dei giorni-persona di progetto
+    fonte: UK-GREENBOOK-OB-2003
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: Equipment/Development 54 10 200 10
+    nota: 'HM Treasury, Supplementary Green Book Guidance – Optimism Bias, tab. 1 p. 2: per i progetti «equipment/development» (compresi i progetti ICT, p. 3) la correzione della spesa va dal 10% (limite
+      basso) al 200% (limite alto); la guida dice di partire dal limite alto e ridurlo con un fattore di mitigazione da 0 a 1 (§§ 3.11-3.13). Centrale 50% = 200% × (1 − 0,75); alto 100% = 200% × (1 − 0,5):
+      ipotesi sul fattore di mitigazione. Prova di sensibilità: 200%. Si applica solo ai giorni-persona di progetto e agli strumenti, non a licenze e tempo degli utenti. Per confronto Soletta mise il 5%
+      per rischi e imprevisti (CH-SO-LINUX, A) e il Ministero della Giustizia finlandese chiuse il 5% sotto la stima (FI-OM-OPENOFFICE, B).'
+  riserva_durata:
+    basso: 0.1
+    centrale: 0.27
+    alto: 0.54
+    unita: frazione della durata
+    fonte: UK-GREENBOOK-OB-2003
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: Equipment/Development 54 10 200 10
+    nota: 'Stessa tabella: per la durata dei lavori il limite alto è 54% e il basso 10%. Centrale 27% = 54% × (1 − 0,5) (ipotesi sul fattore di mitigazione).'
+  dati_gb_utente:
+    basso: 8
+    centrale: 16.5
+    alto: 50
+    unita: GB per utente (posta, OneDrive, SharePoint, Teams)
+    fonte: CH-DVS-ERANEOS
+    autorevolezza: B
+    tipo_cifra: stimata
+    citazione: 96 TB per circa 5.800 utenti (p. 51)
+    nota: 'Centrale: 96 TB / 5.800 = 16,5 GB (nostro calcolo, come in M365.yaml). Basso e alto: ipotesi; l''alto tiene conto di registrazioni delle riunioni (circa 350 MB per un''ora secondo Microsoft,
+      MS-LEARN-TEAMS-EXPORT) e delle versioni dei file. Misurarlo nel proprio tenant (fase 1).'
+  file_per_utente:
+    basso: 3000
+    centrale: 11000
+    alto: 25000
+    unita: elementi di OneDrive e SharePoint da esportare per utente (file, cartelle, versioni)
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    nota: 'Ipotesi: centrale = 16,5 GB con file medi di 1,5 MB; alto comprende una parte delle versioni. Microsoft conta le versioni come elementi (limite di 1 milione di elementi per OneDrive, MS-LEARN-XT-ONEDRIVE).
+      Da misurare nella fase 1 con i rapporti di utilizzo.'
+  ru_per_file:
+    basso: 4
+    centrale: 6
+    alto: 8
+    unita: unità di risorsa SharePoint per file esportato
+    fonte: MS-LEARN-SPO-THROTTLING
+    autorevolezza: C
+    tipo_cifra: ipotesi
+    citazione: you can estimate the request rate using an average of 2 resource units per request
+    nota: 'Microsoft stima 2 unità per richiesta; servono 2-4 richieste per file (elenco, scaricamento, permessi, metadati o versioni): ipotesi.'
+  app_parallele:
+    basso: 4
+    centrale: 2
+    alto: 2
+    unita: applicazioni di migrazione registrate in parallelo
+    fonte: MS-LEARN-SPO-THROTTLING
+    autorevolezza: C
+    tipo_cifra: ipotesi
+    nota: Il limite di SharePoint vale per applicazione e per tenant; più applicazioni in parallelo arrivano al limite del tenant. Quante usarne è una scelta (ipotesi).
+  quota_fuori_picco:
+    basso: 1.0
+    centrale: 0.64
+    alto: 0.5
+    unita: frazione del giorno utilizzabile per esportare senza disturbare gli utenti
+    fonte: MS-LEARN-SPO-THROTTLING
+    autorevolezza: C
+    tipo_cifra: ipotesi
+    citazione: Off peak hours are typically nights and weekends in your region's time zone.
+    nota: 'Centrale: 12 ore di notte nei giorni feriali e i fine settimana = 108 ore su 168 (0,64, nostro calcolo).'
+  siti_per_100:
+    basso: 5
+    centrale: 10
+    alto: 25
+    unita: siti SharePoint e team di Teams ogni 100 utenti
+    fonte: null
+    tipo_cifra: ipotesi
+    nota: Nessuna fonte pubblica; da misurare. Serve per gli strumenti a pagamento a sito.
+  app_per_1000:
+    basso: 2
+    centrale: 7
+    alto: 14
+    unita: applicazioni di settore o integrazioni da riscrivere ogni 1.000 utenti
+    fonte: CH-DVS-ERANEOS
+    autorevolezza: B
+    tipo_cifra: stimata
+    citazione: 'Anpassungskosten (ca. 5.65 Mio. CHF): Das Umschreiben von Fachanwendungen mit M365-Schnittstellen sowie die Anpassung von Dokumentenformaten'
+    nota: 'Alto: 5,65 M CHF / 70.000 CHF per applicazione = circa 80 applicazioni per 5.800 utenti = 14 ogni 1.000 (nostro calcolo, tetto perché la voce comprende anche i formati). Centrale: metà (ipotesi).
+      Basso: ipotesi. Per confronto lo Schleswig-Holstein sostituisce oltre 100 applicazioni Access per circa 30.000 postazioni = 3,3 ogni 1.000 solo per Access (DE-SH-260707-ACCESS-A12, A).'
+  flussi_per_1000:
+    basso: 10
+    centrale: 30
+    alto: 100
+    unita: flussi Power Automate e app Power Apps ogni 1.000 utenti
+    fonte: null
+    tipo_cifra: ipotesi
+    nota: Nessuna fonte pubblica; da misurare con il centro di amministrazione di Power Platform.
+  modelli_per_1000:
+    basso: 20
+    centrale: 50
+    alto: 150
+    unita: modelli, moduli e documenti vivi con macro da convertire ogni 1.000 utenti
+    fonte: null
+    tipo_cifra: ipotesi
+    nota: 'Nessuna fonte pubblica isola il numero. Il Ministero della Giustizia finlandese spese 468.000 € per sviluppo, conversioni e integrazioni per 10.500 postazioni (FI-OM-OPENOFFICE, B, tab. 9-2 p.
+      188): contro-verifica del basso.'
+  dispositivi_per_utente:
+    basso: 1.0
+    centrale: 1.5
+    alto: 2.0
+    unita: dispositivi gestiti per utente (PC, telefoni)
+    fonte: null
+    tipo_cifra: ipotesi
+    nota: 'Il Cabinet Office aveva circa 7.250 PC Windows più Mac e Chromebook per circa 15.000 persone (UK-CO-GOOGLE-M365, A): i soli PC sono 0,5 per persona; i telefoni con posta aziendale si aggiungono.'
+  pagine_onenote_per_utente:
+    basso: 50
+    centrale: 300
+    alto: 1000
+    unita: pagine OneNote per utente
+    fonte: null
+    tipo_cifra: ipotesi
+    nota: Da misurare. Lo Schleswig-Holstein ha dovuto concedere 55 licenze OneNote in deroga fino a fine 2026 perché il sostituto non copre tutti gli usi (DE-SH-DRS-20-3831, A).
+  euro_gb_mese_archivio:
+    basso: 0.005
+    centrale: 0.02
+    alto: 0.1398
+    unita: EUR per GB al mese per la copia d'archivio fuori da Microsoft
+    fonte: MS-BACKUP-PREZZI
+    autorevolezza: C
+    tipo_cifra: ipotesi
+    citazione: The list price is $0.15/GiB/month of protected content.
+    nota: 'Alto: prezzo del backup di Microsoft 365 (0,15 USD = 0,1398 €), che però resta dentro Microsoft. Basso e centrale: ipotesi per uno storage a oggetti europeo; listini non letti [da verificare].
+      Conta un anno: gli anni successivi sono nel TCO dell''arrivo.'
+  ritmo_caselle_settimana:
+    basso: 1500
+    centrale: 900
+    alto: 200
+    unita: caselle (o utenti) passati alla nuova piattaforma per settimana
+    fonte: DE-SH-UMDRUCK-20-5245, CH-EFK-M365, DE-SH-DRS-20-3628
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: oltre 29.000 caselle migrate da aprile 2025 a metà settembre 2025 (Umdruck 20/5245, p. 2)
+    nota: 'Basso: Schleswig-Holstein, oltre 40.000 caselle da aprile a inizio ottobre 2025 = circa 1.500 a settimana (da Exchange in casa a Open-Xchange, A). Centrale: amministrazione federale svizzera,
+      54.000 postazioni in 14 mesi = circa 900 a settimana (verso Microsoft 365, CH-EFK-M365, A, p. 4). Alto: un lotto di 200 caselle a settimana; 200 è la dimensione dei lotti in Schleswig-Holstein dopo
+      l''incidente delle 790 caselle (DE-SH-DRS-20-3628, A). Il ritmo è limitato più dall''organizzazione (formazione, supporto) che dalla rete.'
+  tb_giorno_ediscovery:
+    basso: 5
+    centrale: 2
+    alto: 2
+    unita: TB al giorno esportabili con eDiscovery
+    fonte: MS-LEARN-EDISC-LIMITS
+    autorevolezza: C
+    tipo_cifra: listino
+    citazione: Maximum an organization can export in a single day. | 2 TB | 5 TB
+    nota: 2 TB con eDiscovery standard, 5 TB con le funzioni Premium (E5 o componente aggiuntivo).
+  settimane_avvio:
+    basso: 1
+    centrale: 2
+    alto: 4
+    unita: settimane per preparare e provare ogni flusso di migrazione
+    fonte: null
+    tipo_cifra: ipotesi
+  team_app_fte:
+    per_taglia:
+      50:
+        basso: 1
+        centrale: 1
+        alto: 1
+      500:
+        basso: 3
+        centrale: 3
+        alto: 3
+      5000:
+        basso: 15
+        centrale: 15
+        alto: 15
+    unita: persone a tempo pieno che riscrivono integrazioni e automazioni
+    tipo_cifra: ipotesi
+    nota: 'Scelta dell''ente: con più persone la durata scende ma i giorni-persona no. Eraneos prevede 1,5-2,25 FTE di ingegneria per l''ente medio (CH-DVS-ERANEOS, B, p. 79).'
+  scala_fissa:
+    per_taglia:
+      50:
+        basso: 0.4
+        centrale: 0.4
+        alto: 0.4
+      500:
+        basso: 1
+        centrale: 1
+        alto: 1
+      5000:
+        basso: 2
+        centrale: 2
+        alto: 2
+    unita: moltiplicatore della parte fissa dello sforzo di ogni fase
+    tipo_cifra: ipotesi
+    nota: La parte «fissa» di ogni fase (atti, progetto, preparazione degli strumenti) è tarata su un ente di 500 utenti; in un ente di 50 utenti un solo fornitore fa quasi tutto (0,4), in uno di 5.000
+      uffici e livelli di decisione si moltiplicano (2). Ipotesi da sostituire con i dati del primo caso reale.
+  team_formati_fte:
+    per_taglia:
+      50:
+        basso: 0.25
+        centrale: 0.25
+        alto: 0.25
+      500:
+        basso: 1
+        centrale: 1
+        alto: 1
+      5000:
+        basso: 3
+        centrale: 3
+        alto: 3
+    unita: persone a tempo pieno che convertono modelli e documenti
+    tipo_cifra: ipotesi
+limiti_microsoft:
+- id: L-GRAPH-OUTLOOK
+  che_cosa: 'Microsoft Graph, posta, calendari e contatti: limite per applicazione e per casella'
+  valore: 10.000 richieste ogni 10 minuti, 4 richieste contemporanee, 150 MB di caricamento ogni 5 minuti per casella
+  citazione: 10,000 API requests in a 10-minute period | v1.0 and beta endpoints | Four concurrent requests
+  fonte: MS-LEARN-GRAPH-THROTTLING
+  effetto: Una casella di 50.000 elementi richiede almeno circa 50 minuti; le caselle si esportano in parallelo, quindi il limite pesa sulle caselle grandi, non sul totale.
+- id: L-GRAPH-MAILBOX-EXPORT
+  che_cosa: API Graph di importazione ed esportazione delle caselle (sostituto di EWS)
+  valore: esporta in un flusso «opaco» a piena fedeltà, reimportabile solo in Exchange Online; in beta
+  citazione: These items can be exported as an opaque stream in full fidelity (you can't change the export stream).
+  fonte: MS-LEARN-MAILBOX-EXPORT-API
+  effetto: 'Utile per una copia di riserva da riportare in Microsoft, inutile per una piattaforma non Microsoft: per uscire servono MIME (IMAP o Graph $value), iCalendar e vCard, con perdita di fedeltà.'
+- id: L-EWS-SPEGNIMENTO
+  che_cosa: Exchange Web Services (EWS) in Exchange Online
+  valore: spegnimento iniziato a ottobre 2026, completo ad aprile 2027
+  citazione: 'October 2026: EWS starts to be disabled globally for all organizations.'
+  citazione_2: 'April 2027: EWS is fully disabled.'
+  fonte: MS-LEARN-EWS-DEPRECATION
+  effetto: 'Molti strumenti di migrazione di posta e calendari verso piattaforme non Microsoft usano EWS: da verificare con ogni fornitore che usino Graph o IMAP. L''esportazione a piena fedeltà degli archivi
+    è prevista solo nel 4° trimestre 2026, quella delle cartelle pubbliche nel 1° trimestre 2027.'
+- id: L-EDISC-EXPORT
+  che_cosa: Purview eDiscovery, esportazione dei risultati
+  valore: 2 TB al giorno per organizzazione (5 TB con Premium); 2 GB l'ora per casella; PST al massimo 10 GB; pacchetti al massimo 40 GB; un'esportazione si annulla dopo 7 giorni; i pacchetti scadono dopo
+    14 giorni
+  citazione: Rate at which content from mailboxes are exported | 2 GB per hour per mailbox
+  citazione_2: Search export packages expire 14 days after you create the export.
+  fonte: MS-LEARN-EDISC-LIMITS, MS-LEARN-EDISC-EXPORT
+  effetto: Per 5.000 utenti × 16,5 GB = 82,5 TB servono almeno 41 giorni di esportazione con eDiscovery standard; con 50 GB per utente 125 giorni. Serve personale che scarichi ogni pacchetto entro 14 giorni.
+- id: L-EDISC-LICENZA
+  che_cosa: Licenza per esportare con eDiscovery
+  valore: l'operatore deve avere Microsoft 365 E3 o E5 (per SharePoint anche SharePoint E3)
+  citazione: To export content in eDiscovery, assign the eDiscovery user a Microsoft 365 Enterprise E3 or E5 license.
+  fonte: MS-LEARN-EDISC-EXPORT
+  effetto: Le licenze degli operatori vanno tenute fino alla fine dell'esportazione.
+- id: L-SPO-RU
+  che_cosa: 'SharePoint e OneDrive: unità di risorsa per applicazione e per tenant'
+  valore: 'per applicazione: 1.200.000 unità al giorno fino a 1.000 licenze, 2.400.000 da 1.001 a 5.000, 3.600.000 da 5.001 a 15.000; per tenant 18.750, 37.500, 56.250 unità ogni 5 minuti; uscita di dati
+    400 GB l''ora per applicazione'
+  citazione: Per APP Per Tenant | Resource Units | 24 H | 0 - 1,000 | 1,200,000
+  fonte: MS-LEARN-SPO-THROTTLING
+  effetto: È il limite che più allunga l'esportazione dei file degli enti grandi (formula della fase 7).
+- id: L-SPO-LICENZE-RIDOTTE
+  che_cosa: Limiti SharePoint legati al numero di licenze
+  valore: i limiti dipendono dal numero di licenze del tenant; Microsoft può abbassarli per l'uso senza licenza
+  citazione: Microsoft Reserves the right to lower limits on Unpaid/Unlicensed usage.
+  fonte: MS-LEARN-SPO-THROTTLING
+  effetto: 'Se si riducono le licenze durante l''uscita, l''esportazione rallenta: tenere le licenze fino alla fine dell''esportazione dei file.'
+- id: L-TEAMS-EXPORT
+  che_cosa: API di esportazione di Teams (getAllMessages)
+  valore: 200 richieste al secondo per applicazione e tenant; contenuti incorporati 60 al secondo e 1 al secondo per chat; il limite sostenuto è circa l'83% di quello indicato
+  citazione: A sustained limit of approximately 83 percent of the listed value is also evaluated over a longer window
+  fonte: MS-LEARN-GRAPH-THROTTLING
+  effetto: 'Il limite non blocca: il problema è dove importare i messaggi, non come leggerli.'
+- id: L-TEAMS-NON-A-CONSUMO
+  che_cosa: Costo delle API di Teams
+  valore: dal 25/08/2025 le API di Teams non sono più a consumo
+  citazione: Starting August 25, 2025, the Teams APIs are no longer metered, and no billing configuration is required to use these APIs.
+  fonte: MS-LEARN-METERED
+  effetto: Nessun costo a messaggio per esportare le chat. Serve però una licenza Teams attiva per ogni utente esportato.
+- id: L-TEAMS-LICENZA
+  che_cosa: Licenza per le API di esportazione di Teams
+  valore: licenza Teams attiva sugli utenti esportati
+  citazione: organizations must have an active Microsoft Teams license assigned to the users whose data is being exported.
+  fonte: MS-LEARN-TEAMS-EXPORT
+  effetto: Le chat si esportano prima di togliere le licenze.
+- id: L-TEAMS-CANCELLATI
+  che_cosa: Messaggi e utenti cancellati
+  valore: messaggi cancellati dagli utenti leggibili per 21 giorni; team, canali e utenti cancellati per 30 giorni
+  citazione: Messages deleted by users from the Teams client can be accessed using export APIs up to 21 days from the time of deletion.
+  fonte: MS-LEARN-TEAMS-EXPORT
+  effetto: Prima di cancellare utenti o team, esportare; senza un blocco legale o di conservazione il resto si perde.
+- id: L-ONENOTE
+  che_cosa: API OneNote
+  valore: con permesso dell'applicazione 240 richieste al minuto e 800 l'ora; per utente delegato 120 al minuto e 400 l'ora
+  citazione: 240 requests per 1 minute and 800 per 1 hour
+  fonte: MS-LEARN-GRAPH-THROTTLING
+  effetto: 'Il limite più stretto di tutta l''uscita: 5.000 utenti × 300 pagine × 2 richieste = 3 milioni di richieste = circa 3.750 ore con una sola applicazione.'
+- id: L-DATI-DOPO-CONTRATTO
+  che_cosa: Dati dopo la fine dell'abbonamento
+  valore: 90 giorni in un account a funzioni ridotte per estrarre i dati; cancellazione entro 180 giorni
+  citazione: Microsoft retains customer data stored in Microsoft 365 in a limited-function account for 90 days to enable the subscriber to extract the data.
+  fonte: MS-LEARN-DATA-RETENTION
+  effetto: 'Finestra di sicurezza, non piano: nello stato «disabilitato» solo gli amministratori accedono ai dati.'
+- id: L-ABBONAMENTO-VL
+  che_cosa: Stati dell'abbonamento in Enterprise Agreement e licenze in volume
+  valore: 'contratto annuale: scaduto 30 giorni, inattivo 90; pluriennale: 90 e 90; riducendo i posti non c''è lo stato «scaduto» e il servizio si ferma subito per i posti in eccesso dopo 90 giorni'
+  citazione: Services available for 90 days from subscription end date If seat quantity is reduced, no expired status is available
+  fonte: MS-LEARN-SUB-EXPIRES
+  effetto: L'uscita graduale (ridurre le licenze a ondate) va concordata col rivenditore; cancellare esplicitamente l'abbonamento cancella subito SharePoint e OneDrive.
+- id: L-ABBONAMENTO-CANCELLATO
+  che_cosa: Cancellazione esplicita
+  valore: SharePoint e OneDrive cancellati subito
+  citazione: If you explicitly delete a subscription, it skips the Expired and Disabled statuses and SharePoint Online data and content, including OneDrive, is immediately deleted.
+  fonte: MS-LEARN-SUB-EXPIRES
+  effetto: Mai cancellare l'abbonamento prima di aver verificato le esportazioni.
+- id: L-CROSS-TENANT
+  che_cosa: Migrazione tra tenant Microsoft (caselle e OneDrive)
+  valore: licenza a pagamento una tantum per utente; caselle con blocchi legali non migrano; gruppi Microsoft 365 non supportati
+  citazione: Cross-Tenant migrations require a per user license (one-time fee)
+  fonte: MS-LEARN-XT-MAILBOX, MS-LEARN-XT-ONEDRIVE
+  effetto: 'Serve solo per passare a un altro tenant Microsoft (es. un cloud nazionale Microsoft), non per uscire da Microsoft: non è un percorso di uscita.'
+- id: L-POWER-AUTOMATE
+  che_cosa: Esportazione dei flussi Power Automate
+  valore: ogni flusso è un file JSON nel formato proprietario di Power Platform; si esportano solo i componenti pubblicati
+  citazione: Each exported workflow is represented as a JSON file.
+  fonte: MS-LEARN-PA-EXPORT
+  effetto: 'La definizione serve come documentazione: nessuna piattaforma non Microsoft la esegue. I flussi si riscrivono.'
+- id: L-LOOP
+  che_cosa: Loop e componenti Loop
+  valore: i componenti in Teams sono file .fluid nel OneDrive di chi li invia; gli spazi di lavoro Loop stanno in contenitori SharePoint Embedded
+  citazione: Content in a loop component is saved in a .fluid file that's stored in the OneDrive account of the user who sends the loop component.
+  fonte: MS-LEARN-EDISC-TEAMS, MS-LEARN-LOOP-STORAGE
+  effetto: 'Nessuno strumento documentato converte in blocco Loop in un formato aperto [da verificare]: si esporta a mano in documenti o si perde.'
+fasi:
+- id: F00
+  nome: Governo del progetto e contratto
+  obiettivo: Decidere, finanziare e mettere per iscritto l'uscita; allineare la fine dei contratti Microsoft con il piano; comprare servizi e piattaforma di arrivo.
+  attivita:
+  - Decisione formale con le 7 opzioni di Digdir (da «non fare nulla» a «uscita totale») e la scelta motivata (NO-DIGDIR-EXIT, A).
+  - Gruppo di progetto, comitato, responsabile della protezione dei dati, rappresentanti degli uffici.
+  - 'Lettura dei contratti Microsoft: durata, rate, possibilità di ridurre le licenze all''anniversario, clausole di uscita; calendario delle scadenze.'
+  - 'Richiesta formale a Microsoft (o al rivenditore) delle informazioni dell''art. 26 Data Act: metodi, formati, limiti noti dell''esportazione.'
+  - Notifica del passaggio con il preavviso dell'art. 25 Data Act (al massimo 2 mesi) quando il piano è pronto.
+  - 'Gara o adesione per la piattaforma di arrivo e per il partner di migrazione (procedura aperta: almeno 35 giorni per le offerte, direttiva 2014/24/UE art. 27).'
+  - Piano dei rischi e riserva (riserva_costi, riserva_durata).
+  strumenti_microsoft: []
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    parametri:
+      fisso:
+        basso: 10
+        centrale: 20
+        alto: 40
+        unita: gp
+        tipo_cifra: ipotesi
+        nota: Atti, gara, contratti.
+      per_1000:
+        basso: 10
+        centrale: 30
+        alto: 60
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+        nota: 'Comitati e coordinamento crescono con gli uffici coinvolti. Contro-verifica: Eraneos mette 1,85 M CHF di consulenza (architettura, audit, supporto) per 5.800 utenti = circa 0,49 gp per utente
+          per le fasi 0-3 e 12 insieme (CH-DVS-ERANEOS, B, p. 60).'
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 4
+      - 8
+      - 16
+      500:
+      - 8
+      - 16
+      - 30
+      5000:
+      - 12
+      - 26
+      - 52
+    nota: 'Comprende una gara: 35 giorni minimi per le offerte (EU-DIR-2014-24, A) più preparazione, valutazione e firma. Il resto è ipotesi. Il partner del Cabinet Office fu bandito per un contratto di
+      tre anni (UK-CO-GOOGLE-M365, A).'
+  rischi:
+  - rischio: 'Contratto pluriennale pagato in anticipo: uscire a metà significa pagare comunque le rate.'
+    mitigazione: Allineare la fine della migrazione con la scadenza; chiedere all'anniversario la riduzione delle licenze o il passaggio alle suite senza Teams (possibile ogni anno per 5 anni nel SEE, MS-TEAMS-SEE-2025,
+      C).
+    fonte: 'EU-DATA-ACT considerando 89 (A): le penali di recesso anticipato non sono tariffe di passaggio'
+  - rischio: 'Sottovalutare il progetto: i costi di uscita pubblici sono stime ex ante e i consuntivi mancano.'
+    mitigazione: Riserva per l'ottimismo (HM Treasury) e revisione esterna del piano, come chiesto a Monaco prima del rientro (DE-MUC-RUECKKEHR-2017, A).
+    fonte: UK-GREENBOOK-OB-2003 (A)
+  - rischio: Analisi dei costi persa a metà progetto, come nel caso GSA.
+    mitigazione: Registro dei costi e dei giorni-persona per fase fin dall'inizio.
+    fonte: 'US-GSA-OIG-2012 (A): «unable to locate the supporting cost analysis due to staffing changes»'
+  fedelta_persa: []
+  categoria_digdir: mappatura_e_pianificazione
+  it:
+  - Valutazione comparativa ex art. 68 CAD prima di scegliere l'arrivo; il costo di uscita da Microsoft entra nel TCO di Microsoft (IT-AGID-CIRC-63-2013, A).
+  - 'Contratti Consip EA: 36 mesi, pagati in 3 rate annuali anticipate (IT-MAECI-EA9-2025, A; IT-CONSIP-EA10, A). Molti enti hanno firmato nel 2025 fino al 2028 (Firenze marzo 2025-2028, Ministero degli
+    Esteri dal 01/11/2025, INPS 01/05/2025-30/04/2028: IT-FIRENZE-EA9-2025, IT-MAECI-EA9-2025, IT-INPS-EA, A). La possibilità di ridurre le licenze all''anniversario dentro la convenzione non è nei documenti
+    letti [da verificare con Consip].'
+  - 'Arrivo: PRINCO 3 (Consip ID 2928) per i servizi di produttività senza marchio; PRINCO 2 aveva una clausola di uscita di 30 giorni gratuiti, PRINCO 3 no (IT-CONSIP-PRINCO2, IT-CONSIP-PRINCO3, A).'
+  - Il servizio di arrivo deve essere qualificato ACN al livello adatto ai dati (ordinari, critici, strategici) (IT-ACN-CLOUD, A).
+- id: F01
+  nome: Scoperta e inventario
+  obiettivo: Sapere che cosa c'è, quanto pesa e chi lo usa, prima di stimare.
+  attivita:
+  - Inventario di caselle (utente, condivise, risorse, archivi), gruppi, siti SharePoint, OneDrive, team e canali (anche privati e condivisi), registrazioni, OneNote, Planner, Forms, Lists, Loop, Power
+    Automate, Power Apps, Power BI, componenti aggiuntivi.
+  - 'Volumi reali: GB, numero di elementi e di versioni per sito e per utente (sostituiscono dati_gb_utente e file_per_utente).'
+  - 'Integrazioni: applicazioni che usano Graph, EWS, SMTP, connettori; rapporti di uso di EWS (Microsoft li fornisce per la dismissione di EWS).'
+  - Macro VBA, modelli, componenti aggiuntivi di Office; documenti con collegamenti a SharePoint.
+  - Dispositivi gestiti da Intune e configurazioni.
+  strumenti_microsoft:
+  - nome: Rapporti di utilizzo del centro di amministrazione e API dei rapporti di Graph
+    limiti: []
+    nota: Danno volumi e attività per servizio; i rapporti di Graph hanno limiti propri (MS-LEARN-GRAPH-THROTTLING).
+  - nome: EWS Usage Reports ed EWS Analyzer
+    limiti:
+    - L-EWS-SPEGNIMENTO
+    nota: Indicati da Microsoft per trovare le applicazioni che usano EWS (MS-LEARN-EWS-DEPRECATION, C).
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    parametri:
+      fisso:
+        basso: 5
+        centrale: 10
+        alto: 20
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 20
+        centrale: 40
+        alto: 80
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+        nota: Interviste agli uffici e verifica delle integrazioni. IDA (2003) mette l'inventario dei dati (aperti, convertibili, chiusi) come primo passo (EU-IDA-MIGRAZIONE-2003, B, p. 18).
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 2
+      - 3
+      - 6
+      500:
+      - 3
+      - 6
+      - 12
+      5000:
+      - 6
+      - 12
+      - 24
+    nota: ipotesi
+  rischi:
+  - rischio: Integrazioni nascoste (script, connettori, scanner che inviano posta, applicazioni di settore con EWS).
+    mitigazione: Rapporti di uso di EWS e dei registri di accesso delle applicazioni registrate in Entra ID.
+    fonte: MS-LEARN-EWS-DEPRECATION (C)
+  - rischio: Volumi molto sopra la media (registrazioni, versioni).
+    mitigazione: Misurare e ricalcolare le formule delle fasi 7 e 12 prima della gara.
+    fonte: null
+  fedelta_persa: []
+  categoria_digdir: mappatura_e_pianificazione
+- id: F02
+  nome: Classificazione dei dati e blocchi legali
+  obiettivo: Decidere che cosa migra vivo, che cosa va in archivio, che cosa si cancella, e non perdere ciò che è sotto blocco legale o di conservazione.
+  attivita:
+  - Regole di conservazione, blocchi legali, casi eDiscovery aperti, etichette di riservatezza e cifratura (le etichette di Purview non sono leggibili fuori da Microsoft senza decifrare).
+  - 'Dati ROT (ridondanti, obsoleti, banali): ridurli prima abbassa la durata della fase 7.'
+  - Classificazione secondo le regole nazionali (dati ordinari, critici, strategici) per scegliere dove vanno.
+  - 'Registro delle decisioni per il responsabile della protezione dei dati (GDPR art. 28 par. 3 lett. g: il responsabile restituisce o cancella i dati a fine servizio).'
+  strumenti_microsoft:
+  - nome: Microsoft Purview (conservazione, blocchi, eDiscovery)
+    limiti:
+    - L-EDISC-EXPORT
+    - L-EDISC-LICENZA
+    nota: Le caselle con blocchi non migrano tra tenant (MS-LEARN-XT-MAILBOX, C); per l'uscita verso non-Microsoft il blocco va riprodotto nell'archivio di arrivo.
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    parametri:
+      fisso:
+        basso: 3
+        centrale: 8
+        alto: 20
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 10
+        centrale: 20
+        alto: 50
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 1
+      - 2
+      - 4
+      500:
+      - 2
+      - 4
+      - 8
+      5000:
+      - 4
+      - 8
+      - 16
+    nota: Ipotesi. Nel totale conta per metà, perché si sovrappone alla fase 1.
+  rischi:
+  - rischio: Documenti cifrati con etichette Purview illeggibili dopo l'uscita.
+    mitigazione: Togliere la cifratura (o esportare in chiaro con eDiscovery) prima di spegnere il tenant; conservare le chiavi se si usa Customer Key.
+    fonte: 'MS-LEARN-XT-ONEDRIVE (C): con Customer Key la migrazione tra tenant fallisce; [da verificare] il comportamento dell''esportazione'
+  - rischio: Cancellare utenti o team prima di esportarli.
+    mitigazione: Nessuna cancellazione fino alla fine della fase 12.
+    fonte: 'MS-LEARN-TEAMS-EXPORT (C): 30 giorni per utenti e team cancellati'
+  fedelta_persa:
+  - 'Le etichette di riservatezza e le regole DLP di Purview non hanno un equivalente standard: si ricreano nel sistema di arrivo.'
+  categoria_digdir: sicurezza_conformita_continuita
+  it:
+  - Classificazione dei dati e dei servizi secondo il regolamento ACN 21007/2024 (IT-ACN-CLOUD, A).
+  - 'Documenti amministrativi informatici: verificare che i documenti protocollati e i fascicoli siano già nel sistema di gestione documentale e in conservazione; ciò che resta solo in SharePoint o nella
+    posta va riversato prima dell''uscita (Linee guida AgID sui documenti informatici, IT-AGID-FORMATI, A).'
+- id: F03
+  nome: Progetto dell'arrivo
+  obiettivo: Corrispondenza funzione per funzione tra Microsoft 365 e l'arrivo (i 177 requisiti), architettura, sicurezza, identità, regole di migrazione.
+  attivita:
+  - Matrice dei 177 requisiti di dati/riferimenti/m365/requisiti.yaml contro la soluzione scelta (schede in dati/riferimenti/m365/soluzioni/).
+  - 'Mappa dei permessi: gruppi Entra ID, permessi SharePoint e condivisioni esterne verso il modello dell''arrivo.'
+  - Scelta dei formati di arrivo (ODF, ISO/IEC 26300) e delle regole per i formati OOXML.
+  - Piano delle ondate (per ufficio, con deleghe e caselle condivise insieme).
+  strumenti_microsoft: []
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    parametri:
+      fisso:
+        basso: 10
+        centrale: 25
+        alto: 60
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 5
+        centrale: 15
+        alto: 30
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 2
+      - 4
+      - 8
+      500:
+      - 4
+      - 8
+      - 12
+      5000:
+      - 8
+      - 12
+      - 26
+    nota: ipotesi
+  rischi:
+  - rischio: Funzioni mancanti scoperte tardi (caselle condivise, deleghe, assistente riunioni, firma e cifratura).
+    mitigazione: Usare l'elenco delle funzioni mancanti dello Schleswig-Holstein come lista di controllo.
+    fonte: DE-SH-UMDRUCK-20-5509, DE-SH-UMDRUCK-20-6328 (A)
+  fedelta_persa: []
+  categoria_digdir: mappatura_e_pianificazione
+- id: F04
+  nome: Progetto pilota
+  obiettivo: Provare strumenti, ritmi e formazione su un gruppo reale (5-10% degli utenti) e ricalibrare il modello.
+  attivita:
+  - Migrazione di prova di caselle, OneDrive, un sito e un team per ufficio pilota; misura dei tempi reali.
+  - 'Prova di ritorno: riportare indietro il gruppo pilota se fallisce (il Peace Corps tornò al vecchio sistema dopo la prova).'
+  - Aggiornare ritmo_caselle_settimana, file_per_utente, ru_per_file con i valori misurati.
+  strumenti_microsoft: []
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    parametri:
+      fisso:
+        basso: 10
+        centrale: 20
+        alto: 40
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 5
+        centrale: 10
+        alto: 20
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 2
+      - 4
+      - 8
+      500:
+      - 4
+      - 8
+      - 12
+      5000:
+      - 6
+      - 12
+      - 26
+    nota: Ipotesi. Il pilota del Peace Corps durò da settembre 2014 a maggio 2015 (US-GSA-OIG-2016-PEACECORPS, A); il pilota della polizia di Los Angeles (50 persone) mostrò ritardi di posta di ore e bloccò
+      la migrazione (US-LA-LAPD-2010, A).
+  rischi:
+  - rischio: Il pilota mostra requisiti non soddisfatti e il progetto si ferma a metà.
+    mitigazione: Criteri di uscita dal pilota scritti prima; budget per tenere i due sistemi.
+    fonte: 'US-LA-CLA-2011 (A): 17.000 utenti migrati su 30.000, licenze vecchie pagate dal fornitore nuovo fino a 350.000 $/anno'
+  fedelta_persa: []
+  categoria_digdir: migrazione_e_integrazione
+- id: F05
+  nome: Identità
+  obiettivo: Spostare utenti, gruppi, autenticazione a più fattori e accesso unico fuori da Entra ID (o renderli indipendenti).
+  attivita:
+  - Esportare utenti, gruppi, appartenenze, attributi da Entra ID (Graph) verso la directory di arrivo (LDAP, Keycloak o altro, con SCIM dove esiste).
+  - Ricollegare le applicazioni che usano Entra ID per l'accesso unico (SAML/OIDC) al nuovo fornitore di identità.
+  - Nuova registrazione dei fattori di autenticazione per ogni utente (tempo degli utenti).
+  - 'Domini: spostare MX, SPF, DKIM, DMARC, autodiscover al momento giusto; togliere i domini dal tenant prima di chiuderlo.'
+  strumenti_microsoft:
+  - nome: Microsoft Graph (utenti, gruppi)
+    limiti: []
+    nota: Limiti propri del servizio identità (MS-LEARN-GRAPH-THROTTLING); volumi piccoli, non bloccanti.
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    formula_gu: gu_per_utente * U
+    parametri:
+      fisso:
+        basso: 5
+        centrale: 15
+        alto: 40
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 5
+        centrale: 10
+        alto: 30
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+      gu_per_utente:
+        basso: 0.03
+        centrale: 0.06
+        alto: 0.12
+        unita: giorni-utente
+        tipo_cifra: ipotesi
+        nota: 15-60 minuti per nuove credenziali, MFA e riconfigurazione dei dispositivi.
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 1
+      - 2
+      - 4
+      500:
+      - 2
+      - 4
+      - 8
+      5000:
+      - 4
+      - 8
+      - 16
+    nota: ipotesi
+  rischi:
+  - rischio: Applicazioni di terzi legate a Entra ID smettono di funzionare quando si chiude il tenant.
+    mitigazione: Inventario delle applicazioni aziendali registrate (fase 1) e loro migrazione prima della fase 16.
+    fonte: null
+  - rischio: Errore umano nell'abbinare caselle e utenti (posta finita a destinatari sbagliati).
+    mitigazione: Doppio controllo delle liste per ente e lotti piccoli.
+    fonte: 'DE-SH-DRS-20-3628 (A): 790 caselle coinvolte, «menschliches Versagen»'
+  fedelta_persa:
+  - 'Criteri di accesso condizionale, Identity Protection e Privileged Identity Management non hanno un formato di esportazione standard: si riscrivono.'
+  categoria_digdir: sicurezza_conformita_continuita
+  it:
+  - 'Accesso con SPID/CIE e federazioni nazionali: verificare che il fornitore di identità di arrivo li supporti.'
+- id: F06
+  nome: Posta, calendari e contatti
+  obiettivo: Portare caselle utente, condivise, di risorsa, archivi, calendari, contatti, regole e deleghe sulla piattaforma di arrivo.
+  attivita:
+  - Copia iniziale in background, poi copie differenziali, poi passaggio del record MX per ondata.
+  - 'Caselle condivise e delegati nella stessa ondata dei titolari (Microsoft lo chiede anche tra tenant: i permessi tra organizzazioni non sono supportati).'
+  - Archivi in linea e archivi a espansione automatica (fino a 1,5 TB per utente in Microsoft) [dato da verificare sulla descrizione del servizio].
+  - Calendari ricorrenti, sale e risorse; regole lato server; firme (non migrano).
+  strumenti_microsoft:
+  - nome: IMAP di Exchange Online
+    limiti: []
+    nota: Porta solo la posta (MIME); niente calendari, contatti, regole, deleghe. Limiti di IMAP non documentati nelle pagine lette [lacuna].
+  - nome: Microsoft Graph (messaggi $value in MIME, eventi, contatti)
+    limiti:
+    - L-GRAPH-OUTLOOK
+    nota: Via principale dopo lo spegnimento di EWS.
+  - nome: API Graph di importazione ed esportazione delle caselle
+    limiti:
+    - L-GRAPH-MAILBOX-EXPORT
+    nota: Flusso opaco, utile solo verso Exchange.
+  - nome: EWS
+    limiti:
+    - L-EWS-SPEGNIMENTO
+    nota: 'In spegnimento: non pianificare su EWS.'
+  - nome: eDiscovery con esportazione in PST
+    limiti:
+    - L-EDISC-EXPORT
+    nota: 'Per l''archivio di conformità (fase 12), non per la migrazione viva: il PST va poi letto da un convertitore.'
+  strumenti_arrivo:
+  - 'imapsync (libero) per la posta via IMAP; strumenti del fornitore di arrivo o commerciali (es. audriga, usato in Schleswig-Holstein: DE-SH-UMDRUCK-20-5245, A).'
+  - 'Strumenti commerciali a licenza per utente: MigrationWiz 14 USD per casella fino a 50 GB, 17,50 USD per il pacchetto utente (VEND-BITTITAN-2026, C, listino letto il 16/12/2026). Le destinazioni non
+    Microsoft supportate vanno verificate [da verificare].'
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_utente * U
+    formula_eur: strumento_eur_utente * U
+    parametri:
+      fisso:
+        basso: 3
+        centrale: 10
+        alto: 20
+        unita: gp
+        tipo_cifra: ipotesi
+        nota: Preparazione e prove dello strumento.
+      per_utente:
+        basso: 0.14
+        centrale: 0.35
+        alto: 0.9
+        unita: gp per utente
+        fonte: DE-SH-LANDTAG (A), UK-CO-GOOGLE-M365 (A), CH-DVS-ERANEOS (B)
+        tipo_cifra: stimata
+        nota: 'Il 35% della migrazione dei dati totale (ipotesi sulla ripartizione: posta 35%, file 40%, Teams 15%, altro 10%). Migrazione totale per utente: basso 0,4 gp (Schleswig-Holstein, 9 M€ di migrazione
+          e sviluppo nel 2026 per circa 30.000 postazioni = 300 €, a 697,4 € = 0,43 gp; DE-SH-LANDTAG p. 2); centrale 1,0 gp (Cabinet Office, contratto di migrazione con Microsoft 9.041.140 £ per circa
+          15.000 persone = 603 £ = 720 € = 1,03 gp, SaaS verso SaaS; UK-CO-GOOGLE-M365); alto 2,56 gp (Eraneos ente medio, migrazione dati 2,5 M CHF / 1.500 = 1.667 CHF = 2,56 giornate da 650 CHF; CH-DVS-ERANEOS
+          p. 79).'
+      strumento_eur_utente:
+        basso: 0
+        centrale: 13.04
+        alto: 16.3
+        unita: EUR per utente
+        fonte: VEND-BITTITAN-2026
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: $14 per user ... $17.50 per user
+        nota: 'Basso: strumento libero (imapsync). Centrale e alto: listino MigrationWiz convertito a 1,0733 USD per euro.'
+  durata_settimane:
+    tipo: formula
+    formula: settimane_avvio + U / ritmo_caselle_settimana
+    nota: Il ritmo comprende formazione e supporto, non solo la copia. Una casella resta irraggiungibile pochi minuti e si migra in 1-3 ore (DE-SH-UMDRUCK-20-5107, A).
+  rischi:
+  - rischio: Database della piattaforma di arrivo non dimensionato per i calendari migrati (14 milioni di appuntamenti in Schleswig-Holstein, rallentamenti inaccettabili).
+    mitigazione: Prova di carico con il volume reale di eventi prima delle ondate grandi.
+    fonte: DE-SH-UMDRUCK-20-5245 (A)
+  - rischio: Strumento basato su EWS che smette di funzionare durante l'uscita.
+    mitigazione: 'Clausola nel contratto: lo strumento usa Graph o IMAP; prova nel pilota.'
+    fonte: MS-LEARN-EWS-DEPRECATION (C)
+  - rischio: Ritardi di consegna e funzioni mancanti segnalati da uffici critici (tribunali).
+    mitigazione: Task force per gli uffici critici e canale di segnalazione con il gestore.
+    fonte: DE-SH-DRS-20-3632 (A)
+  fedelta_persa:
+  - 'Firme delle caselle (non migrano nemmeno tra tenant Microsoft: MS-LEARN-XT-MAILBOX, C).'
+  - 'Regole lato server, categorie colorate, menzioni, risposte rapide: in parte o per niente.'
+  - 'Deleghe e permessi di cartella: si ricreano; le caselle condivise di Outlook non hanno sempre un equivalente (DE-SH-UMDRUCK-20-6328, A: «caselle condivise 3.0» e deleghe ancora in sviluppo nel 2026).'
+  - 'Riunioni Teams negli inviti: il collegamento resta a Teams finché le riunioni non si ricreano.'
+  - Elementi nella posta in uscita di Outlook (locali).
+  categoria_digdir: migrazione_e_integrazione
+  it:
+  - 'Caselle PEC: di solito fuori da Microsoft ma lette con Outlook; riconfigurare i client e le integrazioni con il protocollo [da verificare caso per caso].'
+- id: F07
+  nome: 'File: OneDrive e SharePoint'
+  obiettivo: Portare file, cartelle, permessi, metadati e (se serve) versioni dei siti e dei OneDrive.
+  attivita:
+  - Pulizia preventiva (ROT) ed esclusione delle versioni vecchie dalla migrazione viva; le versioni vanno nell'archivio di conformità (fase 12) se servono.
+  - Mappa dei permessi e delle condivisioni esterne; i collegamenti di condivisione non sopravvivono.
+  - Copia dei file con le API (Graph) fuori dalle ore di punta; copie differenziali con il delta di Graph (1 unità di risorsa per richiesta con token).
+  - 'Raccolte con metadati, tipi di contenuto, colonne calcolate: da ricostruire o appiattire.'
+  - 'Percorsi lunghi e caratteri non validi: correggere prima.'
+  strumenti_microsoft:
+  - nome: Microsoft Graph, OneDrive e SharePoint (driveItem, delta)
+    limiti:
+    - L-SPO-RU
+    - L-SPO-LICENZE-RIDOTTE
+    nota: Via principale; CSOM e REST costano più unità di Graph (MS-LEARN-SPO-THROTTLING, C).
+  - nome: eDiscovery con esportazione dei documenti e delle versioni
+    limiti:
+    - L-EDISC-EXPORT
+    - L-EDISC-LICENZA
+    nota: 'Utile per l''archivio, non per ricreare siti vivi: esporta file e un rapporto CSV, non la struttura dei permessi.'
+  - nome: Migrazione OneDrive tra tenant
+    limiti:
+    - L-CROSS-TENANT
+    nota: Solo verso un altro tenant Microsoft.
+  strumenti_arrivo:
+  - Strumenti del fornitore di arrivo o rclone (libero) per i file; i permessi richiedono script dedicati.
+  - 'Strumenti commerciali a sito: 50 USD per sito o team ogni 100 GB (VEND-BITTITAN-2026, C), destinazioni non Microsoft da verificare.'
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_utente * U
+    formula_eur: siti_per_100 * U / 100 * strumento_eur_sito
+    parametri:
+      fisso:
+        basso: 3
+        centrale: 10
+        alto: 20
+        unita: gp
+        tipo_cifra: ipotesi
+      per_utente:
+        basso: 0.16
+        centrale: 0.4
+        alto: 1.02
+        unita: gp per utente
+        tipo_cifra: stimata
+        nota: Il 40% della migrazione dei dati totale (vedi F06.per_utente).
+      strumento_eur_sito:
+        basso: 0
+        centrale: 0
+        alto: 46.59
+        unita: EUR per sito (fino a 100 GB)
+        fonte: VEND-BITTITAN-2026
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: $50 per Site, Team, or Shared Drive, per 100 GB
+        nota: 'Centrale: strumenti liberi o del fornitore di arrivo; alto: strumento commerciale.'
+  durata_settimane:
+    tipo: formula
+    formula: settimane_avvio + U * file_per_utente * ru_per_file / (min(app_parallele * RU_APP_GIORNO, RU_TENANT_GIORNO) * quota_fuori_picco) / 7
+    nota: 'RU_APP_GIORNO e RU_TENANT_GIORNO vengono dalla tabella di Microsoft secondo il numero di licenze (L-SPO-RU): fino a 1.000 licenze 1.200.000 e 5.400.000 (18.750 × 288 intervalli di 5 minuti);
+      da 1.001 a 5.000 2.400.000 e 10.800.000. È il limite minimo teorico: non comprende errori, riprese e lavoro sui permessi.'
+  rischi:
+  - rischio: Rallentamento per il limite delle unità di risorsa; peggiora se si riducono le licenze durante l'uscita.
+    mitigazione: Esportare i file prima di ridurre le licenze; più applicazioni; delta di Graph; meno versioni.
+    fonte: MS-LEARN-SPO-THROTTLING (C)
+  - rischio: Il client di sincronizzazione OneDrive attivo durante la migrazione provoca limitazioni.
+    mitigazione: Sospendere la sincronizzazione per l'ondata.
+    fonte: 'MS-LEARN-SPO-THROTTLING (C): «Running the OneDrive Sync client while also running migration applications ... may trigger throttling»'
+  fedelta_persa:
+  - 'Collegamenti di condivisione e collegamenti tra documenti: si rompono (i reindirizzamenti esistono solo tra tenant Microsoft).'
+  - 'Versioni: in pratica solo l''ultima nella migrazione viva.'
+  - Metadati di raccolta, tipi di contenuto, colonne calcolate, viste, flussi collegati.
+  - 'Pagine moderne di SharePoint e web part: nessun formato di esportazione aperto documentato [da verificare]; si ricostruiscono.'
+  - Etichette di riservatezza e cifratura (vedi F02).
+  categoria_digdir: migrazione_e_integrazione
+- id: F08
+  nome: 'Teams: chat, canali, riunioni, registrazioni'
+  obiettivo: Conservare le conversazioni utili, spostare i file dei canali (sono in SharePoint), ricreare team e riunioni sulla piattaforma di arrivo.
+  attivita:
+  - Esportare con le API di esportazione di Teams chat 1:1, di gruppo, di riunione e messaggi di canale (anche canali condivisi), reazioni e modifiche.
+  - 'Decidere: importare come conversazioni vive (raro, dipende dall''arrivo) o tenere come archivio leggibile (HTML/JSON/PDF).'
+  - 'Registrazioni e trascrizioni: sono file MP4 e trascrizioni in OneDrive o SharePoint (si muovono con la fase 7); le API le elencano solo per le riunioni private pianificate.'
+  - Ricreare team, canali, membri, schede e riunioni ricorrenti (gli inviti vanno rimandati).
+  - 'Telefonia Teams, sale riunioni e dispositivi Teams: fuori dal perimetro di questo modello [lacuna].'
+  strumenti_microsoft:
+  - nome: API di esportazione di Teams (getAllMessages, getAllRecordings, getAllTranscripts)
+    limiti:
+    - L-TEAMS-EXPORT
+    - L-TEAMS-NON-A-CONSUMO
+    - L-TEAMS-LICENZA
+    - L-TEAMS-CANCELLATI
+    nota: 'API protette: richiedono il consenso dell''amministratore ai permessi Chat.Read.All e ChannelMessage.Read.All (MS-LEARN-TEAMS-EXPORT, C).'
+  - nome: eDiscovery su Teams
+    limiti:
+    - L-EDISC-EXPORT
+    nota: 'Le chat finiscono come elementi in PST: leggibili con Outlook, non reimportabili altrove come conversazioni (MS-LEARN-EDISC-TEAMS, C).'
+  - nome: Strumento di esportazione di Teams per piccole imprese e utenti, senza costi aggiuntivi
+    limiti: []
+    nota: Annunciato con gli impegni UE (MS-TEAMS-SEE-2025, C); portata e formati non letti [da verificare].
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_utente * U
+    parametri:
+      fisso:
+        basso: 2
+        centrale: 5
+        alto: 15
+        unita: gp
+        tipo_cifra: ipotesi
+      per_utente:
+        basso: 0.06
+        centrale: 0.15
+        alto: 0.38
+        unita: gp per utente
+        tipo_cifra: stimata
+        nota: Il 15% della migrazione dei dati totale (vedi F06.per_utente).
+  durata_settimane:
+    tipo: formula
+    formula: settimane_avvio + U / ritmo_caselle_settimana
+    nota: Le chat si leggono in fretta (L-TEAMS-EXPORT); la durata segue le ondate degli utenti.
+  rischi:
+  - rischio: Gli utenti perdono il contesto delle conversazioni e i file condivisi in chat (stanno nel OneDrive di chi li ha condivisi).
+    mitigazione: Archivio leggibile e ricercabile delle chat per utente; migrare i OneDrive prima delle chat.
+    fonte: MS-LEARN-EDISC-TEAMS (C)
+  - rischio: Le riunioni ricorrenti restano su Teams dopo il passaggio.
+    mitigazione: Ricreazione assistita delle riunioni ricorrenti nell'ondata.
+    fonte: null
+  fedelta_persa:
+  - 'Messaggi di controllo delle riunioni non esportati (MS-LEARN-TEAMS-EXPORT, C: «Meeting related control messages are currently not supported by Export API»).'
+  - Reazioni personalizzate con colori non esportate (stessa fonte).
+  - 'Registrazioni e trascrizioni: le API coprono solo le riunioni private pianificate (stessa fonte).'
+  - 'Componenti Loop, schede (card), app e bot nelle chat: restano come riferimenti o si perdono (MS-LEARN-EDISC-TEAMS, C).'
+  - 'Conversazioni vive: quasi nessuna piattaforma di arrivo importa la cronologia di Teams [da verificare per ciascuna].'
+  categoria_digdir: migrazione_e_integrazione
+- id: F09
+  nome: OneNote, Planner, Forms, Lists, Loop, Stream, Bookings, Power BI
+  obiettivo: Salvare i contenuti delle applicazioni minori, che non hanno quasi mai un importatore sulla piattaforma di arrivo.
+  attivita:
+  - 'OneNote: esportare le pagine via Graph (HTML) o scaricare i blocchi .one (formato chiuso, leggibile solo da OneNote); convertire in documenti o note.'
+  - 'Planner: esportare piani e compiti (Graph o Excel) e ricrearli nel gestore di compiti di arrivo.'
+  - 'Forms: esportare risposte in Excel/CSV; ricreare i moduli a mano.'
+  - 'Lists: esportare in CSV; ricreare struttura, viste e regole.'
+  - 'Loop: esportare a mano in documenti (nessun esportatore in blocco documentato).'
+  - 'Stream (su SharePoint): i video sono file MP4, si muovono con la fase 7; commenti e capitoli no.'
+  - 'Power BI: rapporti e set di dati vanno ricostruiti con lo strumento di arrivo [fuori perimetro: costo non stimato].'
+  strumenti_microsoft:
+  - nome: API OneNote (Graph)
+    limiti:
+    - L-ONENOTE
+    nota: Il limite più stretto; per utente delegato i limiti valgono per utente e si sommano.
+  - nome: Contenitori SharePoint Embedded (Loop)
+    limiti:
+    - L-LOOP
+    nota: Lo spazio personale Loop condivide il contenitore con Copilot Pages e Copilot Notebooks (MS-LEARN-LOOP-STORAGE, C).
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_utente * U
+    parametri:
+      fisso:
+        basso: 2
+        centrale: 5
+        alto: 15
+        unita: gp
+        tipo_cifra: ipotesi
+      per_utente:
+        basso: 0.04
+        centrale: 0.1
+        alto: 0.26
+        unita: gp per utente
+        tipo_cifra: stimata
+        nota: Il 10% della migrazione dei dati totale (vedi F06.per_utente).
+  durata_settimane:
+    tipo: formula
+    formula: settimane_avvio + U * pagine_onenote_per_utente * 2 / (800 * 24 * 7 * app_parallele)
+    nota: 'Limite delle API OneNote con permesso dell''applicazione: 800 richieste l''ora per applicazione (L-ONENOTE); 2 richieste per pagina (contenuto e risorse, ipotesi).'
+  rischi:
+  - rischio: Gli utenti che vivono in OneNote non trovano un sostituto equivalente.
+    mitigazione: Deroghe temporanee limitate e misurate.
+    fonte: 'DE-SH-DRS-20-3831 (A): 55 licenze OneNote in deroga fino a fine 2026'
+  fedelta_persa:
+  - 'OneNote: inchiostro, audio, sottopagine e collegamenti interni si conservano male in HTML [da verificare in laboratorio].'
+  - 'Loop: contenuto collaborativo vivo; in uscita diventa documento statico.'
+  - 'Forms e Lists: logica di ramificazione, regole, formattazione.'
+  - 'Planner: commenti (stanno in un gruppo), etichette, cronologia.'
+  categoria_digdir: migrazione_e_integrazione
+- id: F10
+  nome: Automazioni, macro, componenti aggiuntivi e applicazioni collegate
+  obiettivo: 'Riscrivere ciò che dipende da Microsoft 365: Power Automate, Power Apps, macro VBA, componenti aggiuntivi, applicazioni di settore che usano Graph, EWS, SMTP autenticato o Office.'
+  attivita:
+  - 'Per ogni flusso Power Automate: esportare la definizione (JSON) come documentazione, riscriverlo nello strumento di arrivo (es. motori di flusso liberi), provarlo.'
+  - 'Power Apps e Dataverse: esportare i dati, riscrivere l''app.'
+  - 'Macro VBA e modelli: riscrivere in Basic/Python dell''arrivo o eliminare.'
+  - 'Applicazioni di settore: cambiare le interfacce (posta, calendario, documenti, firma, protocollo) verso standard (IMAP/SMTP, CalDAV, WebDAV, WOPI, ODF).'
+  strumenti_microsoft:
+  - nome: Esportazione delle soluzioni Power Platform
+    limiti:
+    - L-POWER-AUTOMATE
+    nota: 'Formato proprietario: serve solo come specifica.'
+  sforzo:
+    formula_gp: fisso * scala_fissa + app_per_1000 * U / 1000 * gp_per_app + flussi_per_1000 * U / 1000 * gp_per_flusso
+    parametri:
+      fisso:
+        basso: 3
+        centrale: 10
+        alto: 25
+        unita: gp
+        tipo_cifra: ipotesi
+        nota: Piccoli componenti aggiuntivi e macro anche negli enti piccoli.
+      gp_per_app:
+        basso: 20
+        centrale: 107.7
+        alto: 107.7
+        unita: gp per applicazione
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: stimata
+        citazione: 70.000 CHF per applicazione (p. 60)
+        nota: 'Centrale e alto: 70.000 CHF / 650 CHF al giorno = 107,7 gp (Eraneos, ente grande). Basso: ipotesi per integrazioni semplici. Prudenza: Eraneos è l''unica fonte e il centrale non la sconta.'
+      gp_per_flusso:
+        basso: 0.5
+        centrale: 2
+        alto: 5
+        unita: gp per flusso o app Power Platform
+        tipo_cifra: ipotesi
+  durata_settimane:
+    tipo: formula
+    formula: gp / (team_app_fte * 4)
+    nota: '4 giorni produttivi a settimana per persona (ipotesi). Parte con la fase 3 ed è spesso il percorso critico degli enti medi e grandi: lo Schleswig-Holstein sostituisce oltre 100 applicazioni Access
+      a partire dal 2026, dopo la posta (DE-SH-260707-ACCESS-A12, A), e prevede licenze Office residue fino al 2029 (DE-SH-LANDTAG, A).'
+  rischi:
+  - rischio: Applicazioni di fornitori terzi che supportano solo Outlook/Word/Excel.
+    mitigazione: Chiedere al fornitore la roadmap; prevedere licenze residue (fase 16).
+    fonte: 'DE-SH-PI-251204-LIBREOFFICE (A): circa il 20% delle postazioni ancora dipendente in parte da Word o Excel'
+  - rischio: Automazioni critiche non documentate che si fermano al passaggio.
+    mitigazione: Inventario dai registri di Power Platform e periodo di esercizio parallelo.
+    fonte: null
+  fedelta_persa:
+  - 'Connettori Power Automate verso servizi Microsoft: nessun equivalente diretto.'
+  - 'Macro VBA: non portabili senza riscrittura (EU-IDA-MIGRAZIONE-2003, B, p. 36).'
+  categoria_digdir: migrazione_e_integrazione
+  it:
+  - 'Integrazioni tipiche da verificare: protocollo informatico e PEC con componenti aggiuntivi di Outlook, firma digitale integrata in Office, modelli ministeriali e allegati di gara in formato Word/Excel
+    con macro (IT-ROMA-DD574-2019, A, p. 1).'
+- id: F11
+  nome: Dispositivi, Intune e applicazioni Office
+  obiettivo: Togliere i dispositivi da Intune, installare client e suite di arrivo, ritirare le applicazioni Microsoft 365.
+  attivita:
+  - Nuovo sistema di gestione dei dispositivi (o politiche locali); nuove configurazioni di posta e calendario su telefoni.
+  - 'Distribuzione della suite d''ufficio di arrivo e dei client; disinstallazione delle app Microsoft 365 (le app non licenziate passano a funzioni ridotte: MS-LEARN-SUB-EXPIRES, C).'
+  - Ritiro dei dispositivi da Intune senza cancellare i dati personali (BYOD).
+  strumenti_microsoft:
+  - nome: Intune (ritiro e cancellazione dei dispositivi)
+    limiti: []
+    nota: Limiti di Graph per Intune in MS-LEARN-GRAPH-THROTTLING; non bloccanti.
+  sforzo:
+    formula_gp: fisso * scala_fissa + dispositivi_per_utente * U / 100 * gp_per_100_dispositivi
+    parametri:
+      fisso:
+        basso: 3
+        centrale: 10
+        alto: 25
+        unita: gp
+        tipo_cifra: ipotesi
+      gp_per_100_dispositivi:
+        basso: 0.5
+        centrale: 2
+        alto: 6
+        unita: gp ogni 100 dispositivi
+        tipo_cifra: ipotesi
+        nota: 'Basso: distribuzione automatica; alto: mezz''ora di intervento per dispositivo.'
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 1
+      - 2
+      - 4
+      500:
+      - 2
+      - 4
+      - 8
+      5000:
+      - 6
+      - 12
+      - 26
+    nota: 'In parallelo alle ondate: non entra nel percorso critico.'
+  rischi:
+  - rischio: Doppia gestione dei dispositivi per tutta la durata dell'uscita.
+    mitigazione: Contare i mesi di doppio esercizio (fase 15).
+    fonte: 'CH-EFK-CEBA (A): il controllo federale chiede di limitare la doppia gestione Teams/Skype'
+  fedelta_persa: []
+  categoria_digdir: infrastruttura_esercizio
+- id: F12
+  nome: Archivi di conformità, conservazione ed esportazioni eDiscovery
+  obiettivo: Una copia completa, verificata e fuori da Microsoft di ciò che si deve conservare (blocchi legali, regole di conservazione, versioni), prima della chiusura.
+  attivita:
+  - Esportazioni eDiscovery per caselle (PST), siti e OneDrive (file e versioni), Teams; scaricamento entro 14 giorni; verifica di completezza con i rapporti CSV.
+  - Conversione dei PST in un formato aperto (MBOX/EML) e indicizzazione nell'archivio di arrivo.
+  - Ricostruzione dei blocchi legali nell'archivio di arrivo.
+  - Copia in tempo reale fuori dal cloud come piano di emergenza (scelta del fisco olandese) se l'uscita è lunga.
+  strumenti_microsoft:
+  - nome: Purview eDiscovery (esportazione)
+    limiti:
+    - L-EDISC-EXPORT
+    - L-EDISC-LICENZA
+    nota: 'Le esportazioni lunghe vanno divise in lotti: si annullano dopo 7 giorni.'
+  - nome: Microsoft 365 Backup
+    limiti: []
+    nota: 'A pagamento (0,15 USD per GiB al mese, MS-BACKUP-PREZZI, C) e resta dentro Microsoft: non è una copia di uscita.'
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    formula_eur: U * dati_gb_utente * euro_gb_mese_archivio * 12
+    parametri:
+      fisso:
+        basso: 3
+        centrale: 10
+        alto: 30
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 5
+        centrale: 15
+        alto: 40
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+  durata_settimane:
+    tipo: formula
+    formula: settimane_avvio + U * dati_gb_utente / 1000 / tb_giorno_ediscovery / 7
+    nota: 'Esportazione completa a 2 TB al giorno (5 TB con Premium): limite minimo, in parallelo alle ondate ma prima della fase 16.'
+  rischi:
+  - rischio: Pacchetti scaduti prima dello scaricamento; esportazioni annullate a 7 giorni.
+    mitigazione: Lotti per ufficio e per intervallo di date, scaricamento automatico con l'API di eDiscovery.
+    fonte: MS-LEARN-EDISC-EXPORT, MS-LEARN-EDISC-LIMITS (C)
+  - rischio: Nessuna copia fuori da Microsoft se il collegamento si interrompe durante l'uscita.
+    mitigazione: Copia locale prima di iniziare.
+    fonte: 'CH-EFK-M365 (A), p. 15; NL-BELASTINGDIENST (A): copia in tempo reale stimata 2 M€ l''anno'
+  fedelta_persa:
+  - Nei PST di eDiscovery le chat Teams diventano elementi di posta; i file condivisi restano nei OneDrive.
+  categoria_digdir: sicurezza_conformita_continuita
+  it:
+  - 'Conservazione a norma: ciò che è documento amministrativo va al conservatore (già fuori da Microsoft); il resto (posta non protocollata, file di lavoro) segue i massimari di scarto dell''ente [da verificare
+    con l''archivista].'
+- id: F13
+  nome: Conversione dei formati
+  obiettivo: Portare modelli e documenti vivi a formati aperti; lasciare leggibili gli archivi OOXML.
+  attivita:
+  - 'Modelli, moduli e documenti vivi: conversione in ODF (ISO/IEC 26300) e verifica manuale della resa (impaginazione, campi, macro).'
+  - 'Archivio: nessuna conversione in blocco obbligatoria; si convertono i documenti che servono quando servono, o con strumenti automatici e controllo a campione.'
+  - Regole di scambio con l'esterno (chi chiede .docx/.xlsx).
+  strumenti_microsoft: []
+  sforzo:
+    formula_gp: fisso * scala_fissa + modelli_per_1000 * U / 1000 * gp_per_modello
+    parametri:
+      fisso:
+        basso: 2
+        centrale: 5
+        alto: 15
+        unita: gp
+        tipo_cifra: ipotesi
+      gp_per_modello:
+        basso: 0.1
+        centrale: 0.25
+        alto: 0.5
+        unita: gp per modello
+        tipo_cifra: ipotesi
+  durata_settimane:
+    tipo: formula
+    formula: gp / (team_formati_fte * 4)
+    nota: Parte con la fase 3.
+  rischi:
+  - rischio: Partner esterni che chiedono formati Microsoft o modelli con macro.
+    mitigazione: Esportazione in OOXML dalla suite di arrivo quando serve; elenco dei casi in cui è obbligatorio.
+    fonte: 'FI-HELSINKI-OO (B): costi indiretti di compatibilità stimati 3,4 M€ l''anno per 21.000 postazioni'
+  fedelta_persa:
+  - Impaginazione complessa, campi, controlli di contenuto, macro VBA (vedi F10).
+  categoria_digdir: ecosistema
+  it:
+  - 'Le Linee guida AgID raccomandano ODF e, dove non possibile, OOXML solo nel profilo Strict; per i fogli di calcolo Strict è il solo profilo raccomandato; i formati «virtuali» delle suite cloud solo
+    per documenti temporanei (IT-AGID-FORMATI, A, Allegato 2). I documenti definitivi in OOXML Transitional (predefinito di Office: [da verificare sulla documentazione Microsoft]) vanno riversati.'
+- id: F14
+  nome: Formazione e gestione del cambiamento
+  obiettivo: Utenti capaci di lavorare con l'arrivo dal primo giorno; calo di produttività contato e contenuto.
+  attivita:
+  - Corsi per ruolo (base, avanzati per amministrativi e tecnici), referenti per ufficio, guide brevi.
+  - Comunicazione, ascolto, supporto rinforzato nelle prime settimane.
+  strumenti_microsoft: []
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    formula_gu: (giorni_formazione + giorni_produttivita_persa) * U
+    formula_eur: giorni_formazione * U * docenza_utente_giorno
+    parametri:
+      fisso:
+        basso: 5
+        centrale: 15
+        alto: 30
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 20
+        centrale: 130
+        alto: 430
+        unita: gp ogni 1.000 utenti (cambiamento, comunicazione, referenti)
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: stimata
+        nota: 'Centrale: Eraneos ente grande, «Schulung & Adoption» 18,37 M CHF meno il tempo in aula (5.500 × 5 × 650) = 0,495 M CHF / 5.800 = 85 CHF = 91 € per utente = 0,13 gp (come M365.yaml, cambiamento_organizzativo).
+          Alto: 300 € per utente (M365.yaml, ipotesi) = 0,43 gp. Lione ha previsto 2,26 M€ e 0,82 M€ di accompagnamento al cambiamento (FR-LYON, A).'
+      giorni_formazione:
+        basso: 1
+        centrale: 4
+        alto: 5
+        unita: giorni per utente
+        fonte: CH-SO-LINUX (A), FI-OM-OPENOFFICE (B), CH-DVS-ERANEOS (B)
+        tipo_cifra: stimata
+        citazione: Grundlage ist eine Annahme von vier Schulungstagen pro Verwaltungsmitarbeitenden
+        nota: 'Basso: un corso base di un giorno ritenuto sufficiente a Soletta (RRB 2011/427 pp. 8-9) e nel Ministero della Giustizia finlandese (p. 89). Centrale: Eraneos ente medio, 4 giorni (p. 79).
+          Alto: Eraneos ente grande, 5 giorni (p. 60).'
+      giorni_produttivita_persa:
+        basso: 0
+        centrale: 2
+        alto: 6
+        unita: giorni per utente
+        fonte: CH-DVS-ERANEOS (B), NL-BELASTINGDIENST (A)
+        tipo_cifra: stimata
+        citazione: auf etwa 4 Tage Arbeitsausfall pro Mitarbeiter im ersten Jahr und 2 Tage im zweiten Jahr geschätzt
+        nota: 'Alto: Eraneos ente grande, 4 + 2 giorni (p. 61). Centrale: ipotesi; ordine di grandezza dal fisco olandese, che stima 15-30 minuti al giorno per dipendente persi con soluzioni di ripiego
+          (p. 2): 15 minuti al giorno per 3 mesi ≈ 2 giorni.'
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 1
+      - 2
+      - 4
+      500:
+      - 4
+      - 8
+      - 16
+      5000:
+      - 12
+      - 26
+      - 52
+    nota: In parallelo alle ondate; non entra da sola nel percorso critico.
+  rischi:
+  - rischio: Resistenza e richieste di tornare indietro (Monaco tornò a Windows e Office).
+    mitigazione: Coinvolgere gli uffici nella fase 3; misurare la soddisfazione; risolvere in fretta le funzioni mancanti.
+    fonte: DE-MUC-RUECKKEHR-2017 (A), CH-SO-LINUX (A)
+  fedelta_persa: []
+  categoria_digdir: competenze_formazione_produttivita
+  nota_categorie: Il lavoro di cambiamento (gp) va in cambiamento_organizzativo; il tempo degli utenti e la docenza in competenze_formazione_produttivita.
+- id: F15
+  nome: Esercizio parallelo e passaggio
+  obiettivo: Tenere i due sistemi finché l'ultima ondata è stabile; passaggio definitivo; supporto rinforzato.
+  attivita:
+  - Copie differenziali finali, passaggio di MX e dei collegamenti, sola lettura su Microsoft 365.
+  - Supporto rinforzato (hypercare) e correzione dei problemi.
+  - Doppie licenze dal pilota alla chiusura.
+  strumenti_microsoft: []
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    formula_eur: U * canone_utente_anno * mesi_doppio_esercizio / 12
+    parametri:
+      fisso:
+        basso: 2
+        centrale: 5
+        alto: 10
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 5
+        centrale: 20
+        alto: 50
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+      mesi_doppio_esercizio:
+        basso: 1
+        centrale: 6
+        alto: 12
+        unita: mesi di licenze Microsoft pagate in più per tutti gli utenti
+        fonte: EU-DATA-ACT (A), IT-MAECI-EA9-2025 (A), CH-DVS-ERANEOS (B)
+        tipo_cifra: ipotesi
+        nota: 'Basso: uscita alla scadenza del contratto, con il periodo di transizione di 30 giorni dell''art. 25 Data Act. Centrale: sei mesi (ipotesi: le ondate e il recupero dei dati raramente coincidono
+          con la scadenza). Alto: un anno intero, come una rata annuale anticipata di un contratto di 36 mesi. Eraneos stima per l''ente grande un doppio esercizio di 30,66 M CHF in 6 anni, personale compreso
+          (tab. 11): non sommato qui perché comprende costi del sistema di arrivo.'
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 2
+      - 4
+      - 8
+      500:
+      - 4
+      - 8
+      - 12
+      5000:
+      - 4
+      - 8
+      - 16
+    nota: ipotesi
+  rischi:
+  - rischio: Esercizio parallelo che dura anni (licenze residue, uffici non migrati).
+    mitigazione: Criteri di chiusura per ufficio; budget per le licenze residue (fase 16).
+    fonte: US-LA-CLA-2011 (A), DE-SH-LANDTAG (A)
+  fedelta_persa: []
+  categoria_digdir: contratti_licenze_acquisti
+  nota_categorie: I gp di supporto vanno in infrastruttura_esercizio; le doppie licenze in contratti_licenze_acquisti.
+- id: F16
+  nome: Dismissione, cancellazione dei dati e fine del contratto
+  obiettivo: Chiudere il tenant senza perdere dati e con la prova della cancellazione.
+  attivita:
+  - Verifica finale delle esportazioni (conteggi per casella, sito, team).
+  - Togliere i domini, chiudere le applicazioni registrate, disattivare la sincronizzazione delle identità.
+  - 'Lasciare scadere l''abbonamento (mai cancellarlo prima delle verifiche: L-ABBONAMENTO-CANCELLATO).'
+  - Chiedere la conferma scritta della cancellazione completa (art. 25 par. 2 lett. h Data Act; art. 28 par. 3 lett. g GDPR). Microsoft dichiara la cancellazione entro 180 giorni (L-DATI-DOPO-CONTRATTO);
+    un certificato per il singolo cliente non è documentato nelle pagine lette [da verificare].
+  - Licenze residue per gli utenti che restano su Office.
+  strumenti_microsoft: []
+  sforzo:
+    formula_gp: fisso * scala_fissa + per_1000 * U / 1000
+    formula_eur: U * quota_licenze_residue * anni_licenze_residue * canone_utente_anno
+    parametri:
+      fisso:
+        basso: 2
+        centrale: 5
+        alto: 15
+        unita: gp
+        tipo_cifra: ipotesi
+      per_1000:
+        basso: 1
+        centrale: 3
+        alto: 10
+        unita: gp ogni 1.000 utenti
+        tipo_cifra: ipotesi
+      quota_licenze_residue:
+        basso: 0
+        centrale: 0.05
+        alto: 0.2
+        unita: frazione degli utenti che tiene una licenza Microsoft
+        fonte: DE-SH-PI-251204-LIBREOFFICE (A), FI-OM-OPENOFFICE (B)
+        tipo_cifra: dichiarata
+        nota: 'Alto: circa il 20% delle postazioni dello Schleswig-Holstein ancora in parte su Word/Excel a dicembre 2025. Il Ministero della Giustizia finlandese tenne 1.500 licenze su circa 10.500 postazioni
+          (14%). Centrale: ipotesi.'
+      anni_licenze_residue:
+        basso: 0
+        centrale: 2
+        alto: 4
+        unita: anni
+        fonte: DE-SH-LANDTAG
+        autorevolezza: A
+        tipo_cifra: dichiarata
+        nota: 'Alto: in Schleswig-Holstein le licenze Office ancora necessarie passano da 5.042 (ottobre 2025) a 101 (fine 2029). Si usa il canone della suite completa: sovrastima prudente.'
+  durata_settimane:
+    tipo: valori
+    valori:
+      50:
+      - 2
+      - 4
+      - 6
+      500:
+      - 2
+      - 4
+      - 8
+      5000:
+      - 4
+      - 6
+      - 12
+    nota: 'Lavoro attivo. Dopo la fine del contratto Microsoft tiene i dati 90 giorni a funzioni ridotte e li cancella entro 180 giorni (MS-LEARN-DATA-RETENTION, C): fino a 26 settimane di attesa per la
+      conferma, fuori dal totale.'
+  rischi:
+  - rischio: Dati dimenticati e cancellati per sempre alla scadenza.
+    mitigazione: Lista di controllo firmata per servizio; copia di fase 12 verificata.
+    fonte: MS-LEARN-SUB-EXPIRES (C)
+  fedelta_persa: []
+  categoria_digdir: infrastruttura_esercizio
+  nota_categorie: Le licenze residue vanno in contratti_licenze_acquisti.
+diritti:
+  data_act:
+    fonte: EU-DATA-ACT
+    autorevolezza: A
+    testo_letto: Regolamento (UE) 2023/2854, versione inglese della Gazzetta ufficiale dal servizio Cellar dell'Ufficio delle pubblicazioni (EUR-Lex non risponde agli accessi automatici), letta il 16/12/2026,
+      sha256 1085b7fa3011970b65b1e4d56205202dceb37f72cd22336aa0c78af35ceaea66
+    vale_per_m365: 'Sì: i servizi di trattamento dei dati comprendono il SaaS (considerando 81).'
+    date:
+    - data: 2024-01-11
+      che_cosa: Da qui al 12/01/2027 il fornitore può chiedere solo tariffe di passaggio ridotte, non oltre i suoi costi diretti (art. 29 par. 2-3).
+      citazione: From 11 January 2024 to 12 January 2027, providers of data processing services may impose reduced switching charges
+    - data: 2025-09-12
+      che_cosa: Il regolamento si applica (art. 50).
+      citazione: It shall apply from 12 September 2025.
+    - data: 2027-01-12
+      che_cosa: Nessuna tariffa di passaggio (art. 29 par. 1).
+      citazione: From 12 January 2027, providers of data processing services shall not impose any switching charges on the customer for the switching process.
+    garantisce:
+    - articolo: '23'
+      che_cosa: Il fornitore toglie gli ostacoli commerciali, tecnici, contrattuali e organizzativi a recedere, firmare con un altro, portare via i dati, separare i servizi.
+      citazione: providers of data processing services shall not impose and shall remove pre-commercial, commercial, technical, contractual and organisational obstacles
+    - articolo: 25 par. 2 lett. d
+      che_cosa: Preavviso massimo di 2 mesi per avviare il passaggio.
+      citazione: a maximum notice period for initiation of the switching process, which shall not exceed two months
+    - articolo: 25 par. 2 lett. a
+      che_cosa: Periodo di transizione massimo di 30 giorni di calendario, con assistenza, continuità del servizio e sicurezza.
+      citazione: not after the mandatory maximum transitional period of 30 calendar days
+    - articolo: 25 par. 4-5
+      che_cosa: Se 30 giorni non bastano tecnicamente, il fornitore lo dice entro 14 giorni lavorativi e indica un periodo fino a 7 mesi; il cliente può prorogare una volta la transizione.
+      citazione: indicate an alternative transitional period, which shall not exceed seven months
+    - articolo: 25 par. 2 lett. g
+      che_cosa: Almeno 30 giorni per recuperare i dati dopo la transizione.
+      citazione: a minimum period for data retrieval of at least 30 calendar days
+    - articolo: 25 par. 2 lett. h
+      che_cosa: Cancellazione completa dei dati dopo il periodo di recupero, se il passaggio è riuscito.
+      citazione: a clause guaranteeing full erasure of all exportable data and digital assets
+    - articolo: 25 par. 2 lett. b
+      che_cosa: Obbligo di sostenere la strategia di uscita del cliente con tutte le informazioni rilevanti.
+      citazione: an obligation of the provider of data processing services to support the customer's exit strategy
+    - articolo: '26'
+      che_cosa: Informazioni su metodi, formati, limiti tecnici noti e un registro in linea dei formati dei dati esportabili.
+      citazione: including information on available switching and porting methods and formats as well as restrictions and technical limitations
+    - articolo: 30 par. 2
+      che_cosa: 'Per il SaaS: interfacce aperte gratuite per la portabilità e l''interoperabilità.'
+      citazione: shall make open interfaces available to an equal extent to all their customers and the concerned destination providers of data processing services free of charge
+    - articolo: 30 par. 5
+      che_cosa: 'Finché non ci sono specifiche comuni pubblicate: esportazione di tutti i dati esportabili in formato strutturato, di uso comune e leggibile da macchina, su richiesta.'
+      citazione: export all exportable data in a structured, commonly used and machine-readable format
+    - articolo: '34'
+      che_cosa: 'Uso in parallelo (doppio esercizio): le stesse regole di interoperabilità; tariffe di uscita dei dati solo al costo.'
+      citazione: may impose data egress charges, but only for the purpose of passing on egress costs incurred, without exceeding such costs
+    non_garantisce:
+    - che_cosa: 'Equivalenza funzionale per il SaaS: l''obbligo dell''art. 30 par. 1 riguarda solo l''infrastruttura (IaaS).'
+      fonte: art. 30 par. 1
+    - che_cosa: 'Formati aperti standard (ODF, MBOX, iCalendar): basta un formato «strutturato, di uso comune e leggibile da macchina»; nessun obbligo di sviluppare nuove tecnologie.'
+      fonte: art. 30 par. 5-6
+      citazione: shall not be required to develop new technologies or services
+    - che_cosa: Dati coperti da proprietà intellettuale o segreto commerciale del fornitore (es. formati interni) sono esclusi dai dati esportabili.
+      fonte: art. 2, definizione di «exportable data»; art. 25 par. 2 lett. f
+    - che_cosa: 'Canoni e penali di recesso anticipato non sono tariffe di passaggio: le rate di un contratto pluriennale restano dovute.'
+      fonte: art. 2, definizione di «switching charges»; considerando 89
+      citazione: parties from agreeing on contracts for data processing services of a fixed duration, including proportionate early termination penalties
+    - che_cosa: 'Il costo interno (personale, consulenti, formazione, conversioni) resta tutto al cliente: il cliente può pagare terzi per la migrazione.'
+      fonte: considerando 89
+    - che_cosa: Servizi costruiti su misura per un cliente e versioni di prova sono in parte esclusi.
+      fonte: art. 31
+    - che_cosa: Le tariffe di passaggio ridotte sono ancora ammesse fino al 12/01/2027.
+      fonte: art. 29 par. 2
+    cautele: 'La proposta di «Digital Omnibus» della Commissione (novembre 2025) potrebbe modificare il capo VI: stato dell''iter al 16/12/2026 non verificato [da verificare]. Nessuna dichiarazione pubblica
+      di Microsoft ai sensi dell''art. 26 (registro dei formati) trovata [da verificare].'
+  impegni_teams:
+    fonte: EU-TEAMS-IMPEGNI (A), MS-TEAMS-SEE-2025 (C)
+    garantisce:
+    - che_cosa: API per accedere ai dati di Entra ID, Exchange Online, SharePoint e OneDrive equivalenti a quelle che usa Teams; API e strumenti per esportare i dati di Teams e usarli in altre soluzioni,
+        senza costi aggiuntivi.
+      citazione: Customers can now access APIs for Teams data migration, and small businesses and end users can use our Teams data export tool, at no additional cost.
+      fonte: MS-TEAMS-SEE-2025
+      autorevolezza: C
+    - che_cosa: 'Nel SEE i clienti con contratti pluriennali possono passare alle suite senza Teams all''ordine annuale, per cinque anni: utile per un''uscita a tappe (prima Teams).'
+      citazione: EEA customers on multi-year contracts will be able to transition from suites with Teams to the corresponding suites without Teams at their annual order period for the next five years.
+      fonte: MS-TEAMS-SEE-2025
+      autorevolezza: C
+    - che_cosa: 'Differenza minima di prezzo con e senza Teams: 8 € al mese per E3/E5 dal 01/11/2025.'
+      fonte: MS-TEAMS-SEE-2025 (C); vincolante la decisione EU-TEAMS-IMPEGNI (A)
+    non_garantisce:
+    - 'Un importatore per piattaforme non Microsoft: l''impegno riguarda le interfacce, non la conversione.'
+    - 'La fedeltà completa: messaggi di controllo delle riunioni, alcune reazioni e registrazioni fuori dalle riunioni private pianificate non sono esportati (MS-LEARN-TEAMS-EXPORT, C).'
+    cautele: 'Il testo integrale degli impegni (casi AT.40721 e AT.40873) non è stato letto: EUR-Lex respinge gli accessi automatici e il documento non è nel servizio Cellar con il CELEX provato [da verificare].'
+  gdpr:
+    fonte: EU-GDPR
+    autorevolezza: A
+    garantisce:
+    - articolo: 28 par. 3 lett. g
+      che_cosa: A fine servizio il responsabile del trattamento (Microsoft) cancella o restituisce i dati personali, a scelta del titolare.
+      citazione: at the choice of the controller, deletes or returns all the personal data to the controller after the end of the provision of services relating to processing
+    non_garantisce:
+    - articolo: 20 par. 3
+      che_cosa: 'La portabilità è un diritto della persona, non dell''ente; e non si applica ai trattamenti per compiti di interesse pubblico o pubblici poteri: per la PA quasi mai.'
+      citazione: That right shall not apply to processing necessary for the performance of a task carried out in the public interest
+    - articolo: 20 par. 1
+      che_cosa: 'Copre solo i dati forniti dall''interessato e trattati per consenso o contratto, con mezzi automatizzati: non copre i dati dell''ente.'
+  contratto_microsoft:
+    fonte: MS-LEARN-DATA-RETENTION, MS-LEARN-SUB-EXPIRES (C)
+    che_cosa: 'Per contratto Microsoft tiene i dati 90 giorni dopo la fine in un account a funzioni ridotte e li cancella entro 180 giorni; con EA pluriennale 90 giorni «scaduto» e 90 «inattivo». Sono pagine
+      di documentazione, non il contratto: il testo vincolante (Product Terms e DPA) non è stato letto [da verificare].'
+  it:
+  - 'PRINCO 2 (Consip ID 2693): 30 giorni gratuiti per recuperare i dati in un formato «idoneo a consentire il ricaricamento», poi cancellazione verificabile; PRINCO 3 non ha una clausola di uscita esplicita
+    (IT-CONSIP-PRINCO2, IT-CONSIP-PRINCO3, A).'
+  - 'Regolamento ACN 21007/2024: il requisito IP.PO-01 chiede l''esportazione massiva in formati aperti non proprietari per i servizi qualificati (IT-ACN-CLOUD, A).'
+  - 'Il fisco olandese ha 9 mesi contrattuali per portare via i dati (NL-BELASTINGDIENST, A): modello di clausola da chiedere nelle convenzioni Consip.'
+casi_di_confronto:
+- id: CH-DVS-ERANEOS
+  autorevolezza: B
+  che_cosa: Stima ex ante di uscita da Microsoft 365 per due amministrazioni tipo
+  durata: 4-8 anni
+  costo: ente grande 25,87 M CHF di progetto (4.786 € per utente) più 21,45 M CHF di produttività persa e 30,66 M CHF di doppio esercizio; ente medio circa 9 M CHF (6.437 € per utente); 7-8 volte il budget
+    annuo di Microsoft 365
+  tipo_cifra: stimata
+- id: DE-SH-LANDTAG
+  autorevolezza: A
+  che_cosa: Uscita da Office ed Exchange in casa (non dal cloud), circa 30.000 postazioni
+  durata: 'posta: aprile-ottobre 2025 per oltre 40.000 caselle; Office: licenze residue fino al 2029; Access: dal 2026'
+  costo: 9 M€ di migrazione e sviluppo nel 2026; 2,8 M€ di licenze Office ancora necessarie
+  tipo_cifra: dichiarata
+- id: CH-EFK-M365
+  autorevolezza: A
+  che_cosa: Ingresso in Microsoft 365 dell'amministrazione federale svizzera (direzione opposta, utile per il ritmo)
+  durata: 54.000 postazioni in 14 mesi
+  costo: null
+  tipo_cifra: dichiarata
+- id: UK-CO-GOOGLE-M365
+  autorevolezza: A
+  che_cosa: Uscita da Google Workspace verso Microsoft 365, circa 15.000 persone (SaaS verso SaaS)
+  durata: contratto del partner di tre anni fino a marzo 2025; contratto Microsoft aprile 2023-gennaio 2024 chiuso prima; lavoro ancora in corso a ottobre 2025 secondo la stampa [da verificare]
+  costo: partner 12-15 M£ (base d'asta) + migrazione 9,04 M£ (aggiudicata) = circa 1.500 £ a persona
+  tipo_cifra: aggiudicata
+- id: NL-BELASTINGDIENST
+  autorevolezza: A
+  che_cosa: Clausola di uscita scritta prima di adottare Microsoft 365
+  durata: 9 mesi contrattuali per portare via i dati
+  costo: copia in tempo reale fuori dal cloud circa 2 M€ l'anno
+  tipo_cifra: stimata
+- id: US-GSA-OIG-2016-PEACECORPS
+  autorevolezza: A
+  che_cosa: Uscita da una posta in cloud dopo un pilota e ritorno al sistema precedente
+  durata: servizi tenuti fino al 31/07/2015 dopo la fine del pilota a maggio
+  costo: 15.465 $ stimati per estrazione e ritorno
+  tipo_cifra: stimata
+- id: US-LA-CLA-2011
+  autorevolezza: A
+  che_cosa: Migrazione a metà (17.000 su 30.000 utenti) per requisiti di sicurezza
+  durata: dal 2009, bloccata nel 2011
+  costo: doppie licenze fino a 350.000 $ l'anno
+  tipo_cifra: dichiarata
+- id: CH-SO-LINUX
+  autorevolezza: A
+  che_cosa: Rientro da Linux/OpenOffice a Windows/Office per 1.700 postazioni
+  durata: 2011-2012
+  costo: 8,46 M CHF = 4.974 CHF a postazione tutto compreso; riserva 5%
+  tipo_cifra: preventivo
+- id: FI-OM-OPENOFFICE
+  autorevolezza: B
+  che_cosa: Passaggio a OpenOffice di oltre 10.000 postazioni
+  durata: 2006-2009
+  costo: 1,96 M€ in 6 anni, 5% sotto la stima; conversioni e integrazioni 468.000 €
+  tipo_cifra: misurata
+- id: DE-MUC-RUECKKEHR-2017
+  autorevolezza: A
+  che_cosa: Rientro di Monaco a Windows e Office
+  durata: programma di 6 anni
+  costo: circa 86 M€, di cui circa 49 M€ per la postazione Windows unica
+  tipo_cifra: dichiarata
+- id: EU-CLOUD-SWITCHING-2018
+  autorevolezza: B
+  che_cosa: Costo di passaggio tra fornitori cloud (non suite d'ufficio)
+  durata: null
+  costo: 40-125% del canone annuo, esclusi fermo e uso parallelo
+  tipo_cifra: stimata
+scenari:
+  taglie:
+  - 50
+  - 500
+  - 5000
+  metodo:
+    costo: 'Per ogni taglia e livello: giorni-persona di progetto di tutte le fasi × (1 + riserva_costi) × costo_gp + strumenti × (1 + riserva_costi) + giorni-utente × costo_gu + docenza + doppie licenze
+      + licenze residue + archivio di un anno. I livelli non si mescolano: «alto» usa tutti i valori alti insieme (scenario pessimista coerente, non il peggiore immaginabile).'
+    durata: (F00 + F01 + 0,5 × F02 + max(F03 + F04 + F05 + ondate, F03 + F10, F03 + F13, F03 + F04 + F05 + F12) + F15 + F16) × (1 + riserva_durata), dove ondate = max(F06, F07, F08, F09). F11 e F14 corrono
+      in parallelo alle ondate. Non comprende l'attesa della cancellazione (fino a 26 settimane) né l'attesa della scadenza del contratto.
+    categorie: Ogni costo va in una delle 8 categorie Digdir secondo il campo categoria_digdir della fase (con le eccezioni scritte in nota_categorie).
+  risultati:
+    50:
+      basso:
+        costo_totale_eur: 40909
+        costo_per_utente_eur: 818
+        multiplo_del_canone_annuo: 2.8
+        durata_settimane: 18
+        durata_mesi: 4.2
+        percorso_critico: ondate
+        giorni_persona_progetto:
+          senza_riserva: 56
+          con_riserva: 62
+        giorni_utente: 52
+        voci_eur:
+          progetto_gp: 23795
+          strumenti: 0
+          tempo_utenti: 14379
+          docenza: 1500
+          doppie_licenze: 1211
+          licenze_residue: 0
+          archivio_un_anno: 24
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 4984
+          migrazione_e_integrazione: 13446
+          competenze_formazione_produttivita: 15879
+          contratti_licenze_acquisti: 1211
+          sicurezza_conformita_continuita: 2290
+          infrastruttura_esercizio: 1445
+          cambiamento_organizzativo: 1272
+          ecosistema: 382
+        fasi_giorni_persona:
+          F00: 4.5
+          F01: 3.0
+          F02: 1.7
+          F03: 4.2
+          F04: 4.2
+          F05: 2.2
+          F06: 8.2
+          F07: 9.2
+          F08: 3.8
+          F09: 2.8
+          F10: 3.5
+          F11: 1.5
+          F12: 1.5
+          F13: 0.9
+          F14: 3.0
+          F15: 1.1
+          F16: 0.9
+        fasi_settimane:
+          F00: 4
+          F01: 2
+          F02: 1
+          F03: 2
+          F04: 2
+          F05: 1
+          F06: 1.0
+          F07: 1.0
+          F08: 1.0
+          F09: 1.0
+          F10: 0.9
+          F11: 1
+          F12: 1.0
+          F13: 0.9
+          F14: 1
+          F15: 2
+          F16: 2
+      centrale:
+        costo_totale_eur: 306877
+        costo_per_utente_eur: 6138
+        multiplo_del_canone_annuo: 14.1
+        durata_settimane: 45
+        durata_mesi: 10.3
+        percorso_critico: integrazioni_F10
+        giorni_persona_progetto:
+          senza_riserva: 183
+          con_riserva: 274
+        giorni_utente: 303
+        voci_eur:
+          progetto_gp: 191091
+          strumenti: 978
+          tempo_utenti: 89930
+          docenza: 11600
+          doppie_licenze: 10900
+          licenze_residue: 2180
+          archivio_un_anno: 198
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 27460
+          migrazione_e_integrazione: 121483
+          competenze_formazione_produttivita: 101530
+          contratti_licenze_acquisti: 13080
+          sicurezza_conformita_continuita: 16162
+          infrastruttura_esercizio: 11339
+          cambiamento_organizzativo: 13076
+          ecosistema: 2746
+        fasi_giorni_persona:
+          F00: 9.5
+          F01: 6.0
+          F02: 4.2
+          F03: 10.8
+          F04: 8.5
+          F05: 6.5
+          F06: 21.5
+          F07: 24.0
+          F08: 9.5
+          F09: 7.0
+          F10: 44.7
+          F11: 5.5
+          F12: 4.8
+          F13: 2.6
+          F14: 12.5
+          F15: 3.0
+          F16: 2.1
+        fasi_settimane:
+          F00: 8
+          F01: 3
+          F02: 2
+          F03: 4
+          F04: 4
+          F05: 2
+          F06: 2.1
+          F07: 2.3
+          F08: 2.1
+          F09: 2.1
+          F10: 11.2
+          F11: 2
+          F12: 2.1
+          F13: 2.6
+          F14: 2
+          F15: 4
+          F16: 4
+      alto:
+        costo_totale_eur: 1002117
+        costo_per_utente_eur: 20042
+        multiplo_del_canone_annuo: 29.9
+        durata_settimane: 113
+        durata_mesi: 26.2
+        percorso_critico: integrazioni_F10
+        giorni_persona_progetto:
+          senza_riserva: 454
+          con_riserva: 908
+        giorni_utente: 556
+        voci_eur:
+          progetto_gp: 633434
+          strumenti: 2795
+          tempo_utenti: 207722
+          docenza: 93600
+          doppie_licenze: 33540
+          licenze_residue: 26832
+          archivio_un_anno: 4194
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 78806
+          migrazione_e_integrazione: 398067
+          competenze_formazione_produttivita: 301322
+          contratti_licenze_acquisti: 60372
+          sicurezza_conformita_continuita: 58582
+          infrastruttura_esercizio: 44643
+          cambiamento_organizzativo: 46726
+          ecosistema: 13599
+        fasi_giorni_persona:
+          F00: 19.0
+          F01: 12.0
+          F02: 10.5
+          F03: 25.5
+          F04: 17.0
+          F05: 17.5
+          F06: 53.0
+          F07: 59.0
+          F08: 25.0
+          F09: 19.0
+          F10: 110.4
+          F11: 16.0
+          F12: 14.0
+          F13: 9.8
+          F14: 33.5
+          F15: 6.5
+          F16: 6.5
+        fasi_settimane:
+          F00: 16
+          F01: 6
+          F02: 4
+          F03: 8
+          F04: 8
+          F05: 4
+          F06: 4.2
+          F07: 5.2
+          F08: 4.2
+          F09: 4.4
+          F10: 27.6
+          F11: 4
+          F12: 4.2
+          F13: 9.8
+          F14: 4
+          F15: 8
+          F16: 6
+    500:
+      basso:
+        costo_totale_eur: 316203
+        costo_per_utente_eur: 632
+        multiplo_del_canone_annuo: 2.2
+        durata_settimane: 32
+        durata_mesi: 7.4
+        percorso_critico: ondate
+        giorni_persona_progetto:
+          senza_riserva: 342
+          con_riserva: 376
+        giorni_utente: 515
+        voci_eur:
+          progetto_gp: 145063
+          strumenti: 0
+          tempo_utenti: 143788
+          docenza: 15000
+          doppie_licenze: 12112
+          licenze_residue: 0
+          archivio_un_anno: 240
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 18027
+          migrazione_e_integrazione: 105192
+          competenze_formazione_produttivita: 158788
+          contratti_licenze_acquisti: 12112
+          sicurezza_conformita_continuita: 8907
+          infrastruttura_esercizio: 5542
+          cambiamento_organizzativo: 6362
+          ecosistema: 1272
+        fasi_giorni_persona:
+          F00: 15.0
+          F01: 15.0
+          F02: 8.0
+          F03: 12.5
+          F04: 12.5
+          F05: 7.5
+          F06: 73.0
+          F07: 83.0
+          F08: 32.0
+          F09: 22.0
+          F10: 25.5
+          F11: 5.5
+          F12: 5.5
+          F13: 3.0
+          F14: 15.0
+          F15: 4.5
+          F16: 2.5
+        fasi_settimane:
+          F00: 8
+          F01: 3
+          F02: 2
+          F03: 4
+          F04: 4
+          F05: 2
+          F06: 1.3
+          F07: 1.2
+          F08: 1.3
+          F09: 1.1
+          F10: 2.1
+          F11: 2
+          F12: 1.1
+          F13: 0.8
+          F14: 4
+          F15: 4
+          F16: 2
+      centrale:
+        costo_totale_eur: 2478774
+        costo_per_utente_eur: 4958
+        multiplo_del_canone_annuo: 11.4
+        durata_settimane: 100
+        durata_mesi: 23.1
+        percorso_critico: integrazioni_F10
+        giorni_persona_progetto:
+          senza_riserva: 1263
+          con_riserva: 1894
+        giorni_utente: 3030
+        voci_eur:
+          progetto_gp: 1320910
+          strumenti: 9780
+          tempo_utenti: 899304
+          docenza: 116000
+          doppie_licenze: 109000
+          licenze_residue: 21800
+          archivio_un_anno: 1980
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 101995
+          migrazione_e_integrazione: 1026537
+          competenze_formazione_produttivita: 1015304
+          contratti_licenze_acquisti: 130800
+          sicurezza_conformita_continuita: 58059
+          infrastruttura_esercizio: 50624
+          cambiamento_organizzativo: 83688
+          ecosistema: 11769
+        fasi_giorni_persona:
+          F00: 35.0
+          F01: 30.0
+          F02: 18.0
+          F03: 32.5
+          F04: 25.0
+          F05: 20.0
+          F06: 185.0
+          F07: 210.0
+          F08: 80.0
+          F09: 55.0
+          F10: 416.9
+          F11: 25.0
+          F12: 17.5
+          F13: 11.2
+          F14: 80.0
+          F15: 15.0
+          F16: 6.5
+        fasi_settimane:
+          F00: 16
+          F01: 6
+          F02: 4
+          F03: 8
+          F04: 8
+          F05: 4
+          F06: 2.6
+          F07: 5.1
+          F08: 2.6
+          F09: 3.1
+          F10: 34.7
+          F11: 4
+          F12: 2.6
+          F13: 2.8
+          F14: 8
+          F15: 8
+          F16: 4
+      alto:
+        costo_totale_eur: 8180032
+        costo_per_utente_eur: 16360
+        multiplo_del_canone_annuo: 24.4
+        durata_settimane: 252
+        durata_mesi: 58.2
+        percorso_critico: integrazioni_F10
+        giorni_persona_progetto:
+          senza_riserva: 3221
+          con_riserva: 6443
+        giorni_utente: 5560
+        voci_eur:
+          progetto_gp: 4493209
+          strumenti: 27948
+          tempo_utenti: 2077216
+          docenza: 936000
+          doppie_licenze: 335400
+          licenze_residue: 268320
+          archivio_un_anno: 41940
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 285934
+          migrazione_e_integrazione: 3415777
+          competenze_formazione_produttivita: 3013216
+          contratti_licenze_acquisti: 603720
+          sicurezza_conformita_continuita: 209220
+          infrastruttura_esercizio: 237212
+          cambiamento_organizzativo: 341726
+          ecosistema: 73227
+        fasi_giorni_persona:
+          F00: 70.0
+          F01: 60.0
+          F02: 45.0
+          F03: 75.0
+          F04: 50.0
+          F05: 55.0
+          F06: 470.0
+          F07: 530.0
+          F08: 205.0
+          F09: 145.0
+          F10: 1028.9
+          F11: 85.0
+          F12: 50.0
+          F13: 52.5
+          F14: 245.0
+          F15: 35.0
+          F16: 20.0
+        fasi_settimane:
+          F00: 30
+          F01: 12
+          F02: 8
+          F03: 12
+          F04: 12
+          F05: 8
+          F06: 6.5
+          F07: 15.9
+          F08: 6.5
+          F09: 7.7
+          F10: 85.7
+          F11: 8
+          F12: 5.8
+          F13: 13.1
+          F14: 16
+          F15: 12
+          F16: 8
+    5000:
+      basso:
+        costo_totale_eur: 2914323
+        costo_per_utente_eur: 583
+        multiplo_del_canone_annuo: 2.0
+        durata_settimane: 55
+        durata_mesi: 12.8
+        percorso_critico: ondate
+        giorni_persona_progetto:
+          senza_riserva: 2836
+          con_riserva: 3120
+        giorni_utente: 5150
+        voci_eur:
+          progetto_gp: 1202918
+          strumenti: 0
+          tempo_utenti: 1437880
+          docenza: 150000
+          doppie_licenze: 121125
+          licenze_residue: 0
+          archivio_un_anno: 2400
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 95436
+          migrazione_e_integrazione: 973871
+          competenze_formazione_produttivita: 1587880
+          contratti_licenze_acquisti: 121125
+          sicurezza_conformita_continuita: 51748
+          infrastruttura_esercizio: 31667
+          cambiamento_organizzativo: 46658
+          ecosistema: 5938
+        fasi_giorni_persona:
+          F00: 70.0
+          F01: 110.0
+          F02: 56.0
+          F03: 45.0
+          F04: 45.0
+          F05: 35.0
+          F06: 706.0
+          F07: 806.0
+          F08: 304.0
+          F09: 204.0
+          F10: 231.0
+          F11: 31.0
+          F12: 31.0
+          F13: 14.0
+          F14: 110.0
+          F15: 29.0
+          F16: 9.0
+        fasi_settimane:
+          F00: 12
+          F01: 6
+          F02: 4
+          F03: 8
+          F04: 6
+          F05: 4
+          F06: 4.3
+          F07: 1.9
+          F08: 4.3
+          F09: 1.9
+          F10: 3.9
+          F11: 6
+          F12: 2.1
+          F13: 1.2
+          F14: 12
+          F15: 4
+          F16: 4
+      centrale:
+        costo_totale_eur: 23214410
+        costo_per_utente_eur: 4643
+        multiplo_del_canone_annuo: 10.6
+        durata_settimane: 173
+        durata_mesi: 39.9
+        percorso_critico: integrazioni_F10
+        giorni_persona_progetto:
+          senza_riserva: 11123
+          con_riserva: 16684
+        giorni_utente: 30300
+        voci_eur:
+          progetto_gp: 11635770
+          strumenti: 97800
+          tempo_utenti: 8993040
+          docenza: 1160000
+          doppie_licenze: 1090000
+          licenze_residue: 218000
+          archivio_un_anno: 19800
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 559664
+          migrazione_e_integrazione: 9763241
+          competenze_formazione_produttivita: 10153040
+          contratti_licenze_acquisti: 1308000
+          sicurezza_conformita_continuita: 304415
+          infrastruttura_esercizio: 338860
+          cambiamento_organizzativo: 711348
+          ecosistema: 75842
+        fasi_giorni_persona:
+          F00: 190.0
+          F01: 220.0
+          F02: 116.0
+          F03: 125.0
+          F04: 90.0
+          F05: 80.0
+          F06: 1770.0
+          F07: 2020.0
+          F08: 760.0
+          F09: 510.0
+          F10: 4089.5
+          F11: 170.0
+          F12: 95.0
+          F13: 72.5
+          F14: 680.0
+          F15: 110.0
+          F16: 25.0
+        fasi_settimane:
+          F00: 26
+          F01: 12
+          F02: 8
+          F03: 12
+          F04: 12
+          F05: 8
+          F06: 7.6
+          F07: 17.3
+          F08: 7.6
+          F09: 13.2
+          F10: 68.2
+          F11: 12
+          F12: 7.9
+          F13: 6.0
+          F14: 26
+          F15: 8
+          F16: 6
+      alto:
+        costo_totale_eur: 76890626
+        costo_per_utente_eur: 15378
+        multiplo_del_canone_annuo: 22.9
+        durata_settimane: 471
+        durata_mesi: 108.8
+        percorso_critico: integrazioni_F10
+        giorni_persona_progetto:
+          senza_riserva: 28694
+          con_riserva: 57388
+        giorni_utente: 55600
+        voci_eur:
+          progetto_gp: 40022391
+          strumenti: 279475
+          tempo_utenti: 20772160
+          docenza: 9360000
+          doppie_licenze: 3354000
+          licenze_residue: 2683200
+          archivio_un_anno: 419400
+        categorie_digdir_eur:
+          mappatura_e_pianificazione: 1520332
+          migrazione_e_integrazione: 32651388
+          competenze_formazione_produttivita: 30132160
+          contratti_licenze_acquisti: 6037200
+          sicurezza_conformita_continuita: 1087944
+          infrastruttura_esercizio: 1814200
+          cambiamento_organizzativo: 3082508
+          ecosistema: 564894
+        fasi_giorni_persona:
+          F00: 380.0
+          F01: 440.0
+          F02: 290.0
+          F03: 270.0
+          F04: 180.0
+          F05: 230.0
+          F06: 4540.0
+          F07: 5140.0
+          F08: 1930.0
+          F09: 1330.0
+          F10: 10089.0
+          F11: 650.0
+          F12: 260.0
+          F13: 405.0
+          F14: 2210.0
+          F15: 270.0
+          F16: 80.0
+        fasi_settimane:
+          F00: 52
+          F01: 24
+          F02: 16
+          F03: 26
+          F04: 26
+          F05: 16
+          F06: 29.0
+          F07: 63.5
+          F08: 29.0
+          F09: 41.2
+          F10: 168.2
+          F11: 26
+          F12: 21.9
+          F13: 33.8
+          F14: 52
+          F15: 16
+          F16: 12
+  contro_verifica:
+  - confronto: Eraneos ente grande, costo di progetto (senza produttività persa e doppio esercizio)
+    fonte: CH-DVS-ERANEOS (B)
+    valore_eur_per_utente: 4785
+    modello: 5.000 utenti centrale 4643 €/utente (comprende 2 giorni di produttività persa e 6 mesi di doppie licenze)
+  - confronto: Eraneos ente medio (1.500 utenti), costo di progetto
+    fonte: CH-DVS-ERANEOS (B)
+    valore_eur_per_utente: 6437
+    modello: 500 utenti centrale 4958 €/utente; alto 16360 €/utente
+  - confronto: Eraneos ente grande, tutto compreso (progetto + produttività + 6 anni di doppio esercizio)
+    fonte: CH-DVS-ERANEOS (B)
+    valore_eur_per_utente: 14424
+    modello: 5.000 utenti alto 15378 €/utente
+  - confronto: Soletta, rientro a Windows/Office (2011), tutto compreso, anche hardware
+    fonte: CH-SO-LINUX (A)
+    valore_eur_per_utente: 5336
+    modello: 500 utenti centrale 4958 €/utente
+  - confronto: Cabinet Office, uscita da Google Workspace (partner a base d'asta + migrazione aggiudicata)
+    fonte: UK-CO-GOOGLE-M365 (A)
+    valore_eur_per_utente: 1796
+    modello: il modello è più alto perché conta formazione, tempo degli utenti, integrazioni e doppie licenze
+  - confronto: 'Commissione 2018: passaggio tra cloud 40-125% del canone annuo, senza fermo e uso parallelo'
+    fonte: EU-CLOUD-SWITCHING-2018 (B)
+    valore_eur_per_utente: null
+    modello: 'multiplo del canone annuo: 50 utenti centrale 14.1×, 500 utenti centrale 11.4×, 5000 utenti centrale 10.6× (le suite d''ufficio pesano più dei servizi cloud generici dello studio; Eraneos:
+      7-8×)'
+  - confronto: 'Durata: Eraneos 4-8 anni; Schleswig-Holstein circa 2024-2029 per Office, 6 mesi per la sola posta'
+    fonte: CH-DVS-ERANEOS (B), DE-SH-LANDTAG (A), DE-SH-UMDRUCK-20-6328 (A)
+    valore_eur_per_utente: null
+    modello: 50 utenti 10.3 mesi (centrale), 26.2 mesi (alto); 500 utenti 23.1 mesi (centrale), 58.2 mesi (alto); 5000 utenti 39.9 mesi (centrale), 108.8 mesi (alto)
+  it:
+    sostituzioni: costo_gp, costo_gu e canone_utente_anno prendono i valori «it» dei parametri comuni (RGS, Consip, prezzi EA); tutto il resto è uguale.
+    risultati:
+      50:
+        basso:
+          costo_totale_eur: 30606
+          costo_per_utente_eur: 612
+          multiplo_del_canone_annuo: 2.9
+          durata_settimane: 18
+          durata_mesi: 4.2
+          percorso_critico: ondate
+          giorni_persona_progetto:
+            senza_riserva: 56
+            con_riserva: 62
+          giorni_utente: 52
+          voci_eur:
+            progetto_gp: 17513
+            strumenti: 0
+            tempo_utenti: 10691
+            docenza: 1500
+            doppie_licenze: 877
+            licenze_residue: 0
+            archivio_un_anno: 24
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 3668
+            migrazione_e_integrazione: 9896
+            competenze_formazione_produttivita: 12191
+            contratti_licenze_acquisti: 877
+            sicurezza_conformita_continuita: 1686
+            infrastruttura_esercizio: 1070
+            cambiamento_organizzativo: 937
+            ecosistema: 281
+          fasi_giorni_persona:
+            F00: 4.5
+            F01: 3.0
+            F02: 1.7
+            F03: 4.2
+            F04: 4.2
+            F05: 2.2
+            F06: 8.2
+            F07: 9.2
+            F08: 3.8
+            F09: 2.8
+            F10: 3.5
+            F11: 1.5
+            F12: 1.5
+            F13: 0.9
+            F14: 3.0
+            F15: 1.1
+            F16: 0.9
+          fasi_settimane:
+            F00: 4
+            F01: 2
+            F02: 1
+            F03: 2
+            F04: 2
+            F05: 1
+            F06: 1.0
+            F07: 1.0
+            F08: 1.0
+            F09: 1.0
+            F10: 0.9
+            F11: 1
+            F12: 1.0
+            F13: 0.9
+            F14: 1
+            F15: 2
+            F16: 2
+        centrale:
+          costo_totale_eur: 199485
+          costo_per_utente_eur: 3990
+          multiplo_del_canone_annuo: 13.4
+          durata_settimane: 45
+          durata_mesi: 10.3
+          percorso_critico: integrazioni_F10
+          giorni_persona_progetto:
+            senza_riserva: 183
+            con_riserva: 274
+          giorni_utente: 303
+          voci_eur:
+            progetto_gp: 106752
+            strumenti: 978
+            tempo_utenti: 70993
+            docenza: 11600
+            doppie_licenze: 7470
+            licenze_residue: 1494
+            archivio_un_anno: 198
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 15340
+            migrazione_e_integrazione: 68298
+            competenze_formazione_produttivita: 82593
+            contratti_licenze_acquisti: 8964
+            sicurezza_conformita_continuita: 9029
+            infrastruttura_esercizio: 6422
+            cambiamento_organizzativo: 7305
+            ecosistema: 1534
+          fasi_giorni_persona:
+            F00: 9.5
+            F01: 6.0
+            F02: 4.2
+            F03: 10.8
+            F04: 8.5
+            F05: 6.5
+            F06: 21.5
+            F07: 24.0
+            F08: 9.5
+            F09: 7.0
+            F10: 44.7
+            F11: 5.5
+            F12: 4.8
+            F13: 2.6
+            F14: 12.5
+            F15: 3.0
+            F16: 2.1
+          fasi_settimane:
+            F00: 8
+            F01: 3
+            F02: 2
+            F03: 4
+            F04: 4
+            F05: 2
+            F06: 2.1
+            F07: 2.3
+            F08: 2.1
+            F09: 2.1
+            F10: 11.2
+            F11: 2
+            F12: 2.1
+            F13: 2.6
+            F14: 2
+            F15: 4
+            F16: 4
+        alto:
+          costo_totale_eur: 737386
+          costo_per_utente_eur: 14748
+          multiplo_del_canone_annuo: 45.6
+          durata_settimane: 113
+          durata_mesi: 26.2
+          percorso_critico: integrazioni_F10
+          giorni_persona_progetto:
+            senza_riserva: 454
+            con_riserva: 908
+          giorni_utente: 556
+          voci_eur:
+            progetto_gp: 449871
+            strumenti: 2795
+            tempo_utenti: 157793
+            docenza: 93600
+            doppie_licenze: 16185
+            licenze_residue: 12948
+            archivio_un_anno: 4194
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 55969
+            migrazione_e_integrazione: 283521
+            competenze_formazione_produttivita: 251393
+            contratti_licenze_acquisti: 29133
+            sicurezza_conformita_continuita: 41605
+            infrastruttura_esercizio: 32921
+            cambiamento_organizzativo: 33185
+            ecosistema: 9658
+          fasi_giorni_persona:
+            F00: 19.0
+            F01: 12.0
+            F02: 10.5
+            F03: 25.5
+            F04: 17.0
+            F05: 17.5
+            F06: 53.0
+            F07: 59.0
+            F08: 25.0
+            F09: 19.0
+            F10: 110.4
+            F11: 16.0
+            F12: 14.0
+            F13: 9.8
+            F14: 33.5
+            F15: 6.5
+            F16: 6.5
+          fasi_settimane:
+            F00: 16
+            F01: 6
+            F02: 4
+            F03: 8
+            F04: 8
+            F05: 4
+            F06: 4.2
+            F07: 5.2
+            F08: 4.2
+            F09: 4.4
+            F10: 27.6
+            F11: 4
+            F12: 4.2
+            F13: 9.8
+            F14: 4
+            F15: 8
+            F16: 6
+      500:
+        basso:
+          costo_totale_eur: 237690
+          costo_per_utente_eur: 475
+          multiplo_del_canone_annuo: 2.3
+          durata_settimane: 32
+          durata_mesi: 7.4
+          percorso_critico: ondate
+          giorni_persona_progetto:
+            senza_riserva: 342
+            con_riserva: 376
+          giorni_utente: 515
+          voci_eur:
+            progetto_gp: 106766
+            strumenti: 0
+            tempo_utenti: 106914
+            docenza: 15000
+            doppie_licenze: 8770
+            licenze_residue: 0
+            archivio_un_anno: 240
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 13268
+            migrazione_e_integrazione: 77421
+            competenze_formazione_produttivita: 121914
+            contratti_licenze_acquisti: 8770
+            sicurezza_conformita_continuita: 6556
+            infrastruttura_esercizio: 4142
+            cambiamento_organizzativo: 4683
+            ecosistema: 937
+          fasi_giorni_persona:
+            F00: 15.0
+            F01: 15.0
+            F02: 8.0
+            F03: 12.5
+            F04: 12.5
+            F05: 7.5
+            F06: 73.0
+            F07: 83.0
+            F08: 32.0
+            F09: 22.0
+            F10: 25.5
+            F11: 5.5
+            F12: 5.5
+            F13: 3.0
+            F14: 15.0
+            F15: 4.5
+            F16: 2.5
+          fasi_settimane:
+            F00: 8
+            F01: 3
+            F02: 2
+            F03: 4
+            F04: 4
+            F05: 2
+            F06: 1.3
+            F07: 1.2
+            F08: 1.3
+            F09: 1.1
+            F10: 2.1
+            F11: 2
+            F12: 1.1
+            F13: 0.8
+            F14: 4
+            F15: 4
+            F16: 2
+        centrale:
+          costo_totale_eur: 1665251
+          costo_per_utente_eur: 3331
+          multiplo_del_canone_annuo: 11.1
+          durata_settimane: 100
+          durata_mesi: 23.1
+          percorso_critico: integrazioni_F10
+          giorni_persona_progetto:
+            senza_riserva: 1263
+            con_riserva: 1894
+          giorni_utente: 3030
+          voci_eur:
+            progetto_gp: 737922
+            strumenti: 9780
+            tempo_utenti: 709929
+            docenza: 116000
+            doppie_licenze: 74700
+            licenze_residue: 14940
+            archivio_un_anno: 1980
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 56979
+            migrazione_e_integrazione: 577788
+            competenze_formazione_produttivita: 825929
+            contratti_licenze_acquisti: 89640
+            sicurezza_conformita_continuita: 32434
+            infrastruttura_esercizio: 29155
+            cambiamento_organizzativo: 46752
+            ecosistema: 6574
+          fasi_giorni_persona:
+            F00: 35.0
+            F01: 30.0
+            F02: 18.0
+            F03: 32.5
+            F04: 25.0
+            F05: 20.0
+            F06: 185.0
+            F07: 210.0
+            F08: 80.0
+            F09: 55.0
+            F10: 416.9
+            F11: 25.0
+            F12: 17.5
+            F13: 11.2
+            F14: 80.0
+            F15: 15.0
+            F16: 6.5
+          fasi_settimane:
+            F00: 16
+            F01: 6
+            F02: 4
+            F03: 8
+            F04: 8
+            F05: 4
+            F06: 2.6
+            F07: 5.1
+            F08: 2.6
+            F09: 3.1
+            F10: 34.7
+            F11: 4
+            F12: 2.6
+            F13: 2.8
+            F14: 8
+            F15: 8
+            F16: 4
+        alto:
+          costo_totale_eur: 6066264
+          costo_per_utente_eur: 12133
+          multiplo_del_canone_annuo: 37.5
+          durata_settimane: 252
+          durata_mesi: 58.2
+          percorso_critico: integrazioni_F10
+          giorni_persona_progetto:
+            senza_riserva: 3221
+            con_riserva: 6443
+          giorni_utente: 5560
+          voci_eur:
+            progetto_gp: 3191119
+            strumenti: 27948
+            tempo_utenti: 1577928
+            docenza: 936000
+            doppie_licenze: 161850
+            licenze_residue: 129480
+            archivio_un_anno: 41940
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 203073
+            migrazione_e_integrazione: 2434016
+            competenze_formazione_produttivita: 2513928
+            contratti_licenze_acquisti: 291330
+            sicurezza_conformita_continuita: 148590
+            infrastruttura_esercizio: 180624
+            cambiamento_organizzativo: 242697
+            ecosistema: 52006
+          fasi_giorni_persona:
+            F00: 70.0
+            F01: 60.0
+            F02: 45.0
+            F03: 75.0
+            F04: 50.0
+            F05: 55.0
+            F06: 470.0
+            F07: 530.0
+            F08: 205.0
+            F09: 145.0
+            F10: 1028.9
+            F11: 85.0
+            F12: 50.0
+            F13: 52.5
+            F14: 245.0
+            F15: 35.0
+            F16: 20.0
+          fasi_settimane:
+            F00: 30
+            F01: 12
+            F02: 8
+            F03: 12
+            F04: 12
+            F05: 8
+            F06: 6.5
+            F07: 15.9
+            F08: 6.5
+            F09: 7.7
+            F10: 85.7
+            F11: 8
+            F12: 5.8
+            F13: 13.1
+            F14: 16
+            F15: 12
+            F16: 8
+      5000:
+        basso:
+          costo_totale_eur: 2194582
+          costo_per_utente_eur: 439
+          multiplo_del_canone_annuo: 2.1
+          durata_settimane: 55
+          durata_mesi: 12.8
+          percorso_critico: ondate
+          giorni_persona_progetto:
+            senza_riserva: 2836
+            con_riserva: 3120
+          giorni_utente: 5150
+          voci_eur:
+            progetto_gp: 885342
+            strumenti: 0
+            tempo_utenti: 1069140
+            docenza: 150000
+            doppie_licenze: 87700
+            licenze_residue: 0
+            archivio_un_anno: 2400
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 70241
+            migrazione_e_integrazione: 716765
+            competenze_formazione_produttivita: 1219140
+            contratti_licenze_acquisti: 87700
+            sicurezza_conformita_continuita: 38086
+            infrastruttura_esercizio: 23940
+            cambiamento_organizzativo: 34340
+            ecosistema: 4371
+          fasi_giorni_persona:
+            F00: 70.0
+            F01: 110.0
+            F02: 56.0
+            F03: 45.0
+            F04: 45.0
+            F05: 35.0
+            F06: 706.0
+            F07: 806.0
+            F08: 304.0
+            F09: 204.0
+            F10: 231.0
+            F11: 31.0
+            F12: 31.0
+            F13: 14.0
+            F14: 110.0
+            F15: 29.0
+            F16: 9.0
+          fasi_settimane:
+            F00: 12
+            F01: 6
+            F02: 4
+            F03: 8
+            F04: 6
+            F05: 4
+            F06: 4.3
+            F07: 1.9
+            F08: 4.3
+            F09: 1.9
+            F10: 3.9
+            F11: 6
+            F12: 2.1
+            F13: 1.2
+            F14: 12
+            F15: 4
+            F16: 4
+        centrale:
+          costo_totale_eur: 15773571
+          costo_per_utente_eur: 3155
+          multiplo_del_canone_annuo: 10.6
+          durata_settimane: 173
+          durata_mesi: 39.9
+          percorso_critico: integrazioni_F10
+          giorni_persona_progetto:
+            senza_riserva: 11123
+            con_riserva: 16684
+          giorni_utente: 30300
+          voci_eur:
+            progetto_gp: 6500281
+            strumenti: 97800
+            tempo_utenti: 7099290
+            docenza: 1160000
+            doppie_licenze: 747000
+            licenze_residue: 149400
+            archivio_un_anno: 19800
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 312654
+            migrazione_e_integrazione: 5497364
+            competenze_formazione_produttivita: 8259290
+            contratti_licenze_acquisti: 896400
+            sicurezza_conformita_continuita: 170060
+            infrastruttura_esercizio: 198042
+            cambiamento_organizzativo: 397392
+            ecosistema: 42369
+          fasi_giorni_persona:
+            F00: 190.0
+            F01: 220.0
+            F02: 116.0
+            F03: 125.0
+            F04: 90.0
+            F05: 80.0
+            F06: 1770.0
+            F07: 2020.0
+            F08: 760.0
+            F09: 510.0
+            F10: 4089.5
+            F11: 170.0
+            F12: 95.0
+            F13: 72.5
+            F14: 680.0
+            F15: 110.0
+            F16: 25.0
+          fasi_settimane:
+            F00: 26
+            F01: 12
+            F02: 8
+            F03: 12
+            F04: 12
+            F05: 8
+            F06: 7.6
+            F07: 17.3
+            F08: 7.6
+            F09: 13.2
+            F10: 68.2
+            F11: 12
+            F12: 7.9
+            F13: 6.0
+            F14: 26
+            F15: 8
+            F16: 6
+        alto:
+          costo_totale_eur: 57175731
+          costo_per_utente_eur: 11435
+          multiplo_del_canone_annuo: 35.3
+          durata_settimane: 471
+          durata_mesi: 108.8
+          percorso_critico: integrazioni_F10
+          giorni_persona_progetto:
+            senza_riserva: 28694
+            con_riserva: 57388
+          giorni_utente: 55600
+          voci_eur:
+            progetto_gp: 28424276
+            strumenti: 279475
+            tempo_utenti: 15779280
+            docenza: 9360000
+            doppie_licenze: 1618500
+            licenze_residue: 1294800
+            archivio_un_anno: 419400
+          categorie_digdir_eur:
+            mappatura_e_pianificazione: 1079754
+            migrazione_e_integrazione: 23270310
+            competenze_formazione_produttivita: 25139280
+            contratti_licenze_acquisti: 2913300
+            sicurezza_conformita_continuita: 772668
+            infrastruttura_esercizio: 1410000
+            cambiamento_organizzativo: 2189226
+            ecosistema: 401193
+          fasi_giorni_persona:
+            F00: 380.0
+            F01: 440.0
+            F02: 290.0
+            F03: 270.0
+            F04: 180.0
+            F05: 230.0
+            F06: 4540.0
+            F07: 5140.0
+            F08: 1930.0
+            F09: 1330.0
+            F10: 10089.0
+            F11: 650.0
+            F12: 260.0
+            F13: 405.0
+            F14: 2210.0
+            F15: 270.0
+            F16: 80.0
+          fasi_settimane:
+            F00: 52
+            F01: 24
+            F02: 16
+            F03: 26
+            F04: 26
+            F05: 16
+            F06: 29.0
+            F07: 63.5
+            F08: 29.0
+            F09: 41.2
+            F10: 168.2
+            F11: 26
+            F12: 21.9
+            F13: 33.8
+            F14: 52
+            F15: 16
+            F16: 12
+    note:
+    - 'Contratti Consip EA di 36 mesi pagati in 3 rate anticipate: chi esce a metà paga comunque le rate dell''anno in corso (lo scenario alto conta 12 mesi di doppio esercizio).'
+    - 'Molti contratti EA scadono nel 2028 (Firenze, Ministero degli Esteri, INPS): un''uscita che finisca alla scadenza va avviata nel 2026-2027 perché la durata centrale per gli enti medi e grandi supera
+      i due anni.'
+    - Il costo di uscita qui calcolato sostituisce, per Microsoft 365, la stima di M365.yaml (economia.uscita, 2.887 € per utente al centrale con giornata RGS) quando sarà approvato.
+fonti:
+- id: MS-LEARN-GRAPH-THROTTLING
+  titolo: Microsoft Graph service-specific throttling limits
+  ente: Microsoft
+  paese: US
+  data: 2026-11-19
+  url: https://learn.microsoft.com/en-us/graph/throttling-limits
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: sezioni globali, Outlook, Microsoft Teams, OneNote, Files and lists
+  sintesi: 'Limiti di velocità delle API Graph per servizio. Posta: 10.000 richieste ogni 10 minuti e 4 contemporanee per casella e applicazione. Teams: API di esportazione a 200 richieste al secondo per
+    applicazione e tenant. OneNote: 800 richieste l''ora per applicazione.'
+  numeri:
+  - 'Outlook: 10.000 richieste / 10 minuti, 4 contemporanee, 150 MB / 5 minuti per casella'
+  - 'Teams getAllMessages: 1.000 rps per applicazione, 200 rps per applicazione e tenant'
+  - 'OneNote: 240 / minuto e 800 / ora (applicazione), 120 / minuto e 400 / ora (delegato)'
+  - 'globale: 130.000 richieste / 10 secondi per applicazione'
+  citazioni:
+  - afferma: limite per casella
+    testo: 10,000 API requests in a 10-minute period
+    rif: Outlook service limits
+  - afferma: limite OneNote con permesso dell'applicazione
+    testo: 240 requests per 1 minute and 800 per 1 hour
+    rif: OneNote service limits
+  - afferma: limite sostenuto Teams
+    testo: A sustained limit of approximately 83 percent of the listed value is also evaluated over a longer window
+    rif: Microsoft Teams service limits
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/graph-throttling.html'
+  sha256: d407510be3fcc6b978847d2850402a46e24695bad9e3207e5b4844744dfc1c47
+  uso: Limiti di durata delle fasi 6, 8 e 9.
+  cautele: 'Microsoft scrive che i limiti possono cambiare («subject to change»). Fonte C: vale solo per il prodotto Microsoft.'
+- id: MS-LEARN-SPO-THROTTLING
+  titolo: Avoid getting throttled or blocked in SharePoint Online
+  ente: Microsoft
+  paese: US
+  data: 2026-08-10
+  url: https://learn.microsoft.com/en-us/sharepoint/dev/general-development/how-to-avoid-getting-throttled-or-blocked-in-sharepoint-online
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: Limiti di SharePoint e OneDrive in unità di risorsa per utente, per tenant e per applicazione, secondo il numero di licenze; uscita di dati 400 GB l'ora per applicazione; ore di punta e fuori
+    punta; Microsoft può abbassare i limiti per l'uso senza licenza.
+  numeri:
+  - 'per applicazione e tenant: 1.200.000 / 2.400.000 / 3.600.000 unità al giorno (fino a 1.000 / 5.000 / 15.000 licenze)'
+  - 'per tenant: 18.750 / 37.500 / 56.250 unità ogni 5 minuti'
+  - uscita 400 GB l'ora per applicazione; utente 100 GB l'ora
+  - 2 unità per richiesta in media
+  citazioni:
+  - afferma: limite giornaliero per applicazione fino a 1.000 licenze
+    testo: Per APP Per Tenant | Resource Units | 24 H | 0 - 1,000 | 1,200,000
+    rif: tabella per applicazioni multi-tenant
+  - afferma: 2 unità per richiesta
+    testo: you can estimate the request rate using an average of 2 resource units per request
+    rif: sezione Resource units
+  - afferma: limiti più bassi senza licenza
+    testo: Microsoft Reserves the right to lower limits on Unpaid/Unlicensed usage.
+    rif: nota alle tabelle
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/spo-throttle.html'
+  sha256: d84f659e3be974abe31272b00bf1ffc679f04692db832a61c0b7495bbfd20c04
+  uso: Formula della durata della fase 7.
+  cautele: Valori predefiniti, modificabili da Microsoft in ogni momento («Microsoft may change these limits at any time»).
+- id: MS-LEARN-TEAMS-EXPORT
+  titolo: Export content with the Microsoft Teams Export APIs
+  ente: Microsoft
+  paese: US
+  data: 2026-12-09
+  url: https://learn.microsoft.com/en-us/microsoftteams/export-teams-content
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: Le API esportano chat 1:1, di gruppo, di riunione e messaggi di canale, reazioni, modifiche, collegamenti a registrazioni e trascrizioni. Servono licenze Teams attive sugli utenti esportati.
+    Messaggi cancellati leggibili 21 giorni; team e utenti cancellati 30 giorni. Esclusi i messaggi di controllo delle riunioni.
+  numeri:
+  - 'messaggi cancellati: 21 giorni; team, canali, utenti cancellati: 30 giorni'
+  - registrazione media circa 350 MB per riunioni di 30-60 minuti, in MP4
+  - $top consigliato 250
+  citazioni:
+  - afferma: licenza Teams necessaria
+    testo: organizations must have an active Microsoft Teams license assigned to the users whose data is being exported.
+    rif: License requirements for Teams Export APIs
+  - afferma: messaggi di controllo delle riunioni esclusi
+    testo: Meeting related control messages are currently not supported by Export API.
+    rif: What's supported
+  - afferma: registrazioni solo riunioni private pianificate
+    testo: This API currently only supports private scheduled meetings.
+    rif: Meeting Recordings
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/teams-export.html'
+  sha256: 88d847e30a2d210877ab21e5b7c0679b01a0ce2221f619cbf8721f036cde84b9
+  uso: 'Fase 8: strumenti, licenze e perdite di fedeltà.'
+- id: MS-LEARN-METERED
+  titolo: Metered APIs and services in Microsoft Graph
+  ente: Microsoft
+  paese: US
+  data: 2026-04-03
+  url: https://learn.microsoft.com/en-us/graph/metered-api-list
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: costi
+  copre:
+  - m365
+  metodo:
+  - P
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: Dal 25/08/2025 le API di Teams (comprese quelle di esportazione) non sono più a consumo; resta a pagamento l'API per assegnare etichette di riservatezza.
+  numeri:
+  - API Teams non a consumo dal 25/08/2025
+  - assignSensitivityLabel 0,00185 USD per chiamata
+  citazioni:
+  - afferma: Teams non più a consumo
+    testo: Starting August 25, 2025, the Teams APIs are no longer metered, and no billing configuration is required to use these APIs.
+    rif: nota iniziale
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/metered-list.html'
+  sha256: f1054d29ce1c66d0332583229f1881a3f5c72c977e7a066c813c6bbe4dc80c67
+  uso: Il costo a consumo delle API di esportazione di Teams è zero dal 2025.
+  cautele: 'Fino ad agosto 2025 le API di esportazione erano a consumo: i documenti più vecchi riportano costi che non valgono più.'
+- id: MS-LEARN-EWS-DEPRECATION
+  titolo: Deprecation of Exchange Web Services in Exchange Online
+  ente: Microsoft
+  paese: US
+  data: 2026-12-10
+  url: https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-ews-exchange-online
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: EWS si spegne in Exchange Online da ottobre 2026 e del tutto ad aprile 2027. Le alternative in Graph per esportare e importare archivi, caselle di gruppo e cartelle pubbliche sono previste tra
+    fine 2026 e inizio 2027; alcune funzioni EWS non avranno equivalente.
+  numeri:
+  - spegnimento da ottobre 2026, completo ad aprile 2027
+  - 'Import-Export archivi: 4° trim. 2026; cartelle pubbliche: 1° trim. 2027; caselle di gruppo: 4° trim. 2026'
+  citazioni:
+  - afferma: inizio dello spegnimento
+    testo: 'October 2026: EWS starts to be disabled globally for all organizations.'
+    rif: EWS deprecation timeline
+  - afferma: spegnimento completo
+    testo: 'April 2027: EWS is fully disabled.'
+    rif: EWS deprecation timeline
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/ews-deprecation.html'
+  sha256: c15ca0123b8b6ec99e540c7cbcfa79e4242268948e1b3994b997e4039b1b500a
+  uso: Rischio sugli strumenti di migrazione della fase 6.
+- id: MS-LEARN-MAILBOX-EXPORT-API
+  titolo: Use the mailbox import and export APIs in Microsoft Graph (beta)
+  ente: Microsoft
+  paese: US
+  data: 2026-07-21
+  url: https://learn.microsoft.com/en-us/graph/api/resources/mailbox-import-export-api-overview?view=graph-rest-beta
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: API beta per esportare e importare elementi delle caselle (primarie, condivise, archivi) a piena fedeltà come flusso opaco reimportabile in Exchange; non pensate per backup e ripristino.
+  citazioni:
+  - afferma: flusso opaco
+    testo: These items can be exported as an opaque stream in full fidelity (you can't change the export stream).
+    rif: introduzione
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/mailbox-export-api.html'
+  sha256: 9189422e4971b328c83bbe73549b8d6e4bcd3ea0b0edc155fc4bf8785484d77b
+  uso: Mostra che l'esportazione a piena fedeltà serve a restare in Microsoft, non a uscire.
+  cautele: API beta, non supportata in produzione secondo la stessa pagina.
+- id: MS-LEARN-EDISC-LIMITS
+  titolo: Limits in eDiscovery (Microsoft Purview)
+  ente: Microsoft
+  paese: US
+  data: 2026-12-08
+  url: https://learn.microsoft.com/en-us/purview/edisc-ref-limits
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: Export limits, process limits, review set export limits
+  sintesi: 'Limiti di esportazione di eDiscovery: 2 TB al giorno per organizzazione (5 TB Premium), 2 GB l''ora per casella, PST da 10 GB, pacchetti da 40 GB, 500.000 elementi e 100.000 posizioni per esportazione,
+    annullamento dopo 7 giorni.'
+  numeri:
+  - 2 TB/giorno (5 TB Premium)
+  - 2 GB/ora per casella
+  - PST max 10 GB; pacchetto max 40 GB
+  - 500.000 elementi per esportazione
+  - processi contemporanei 50 (200 Premium)
+  - annullamento dopo 7 giorni
+  citazioni:
+  - afferma: limite giornaliero
+    testo: Maximum an organization can export in a single day. | 2 TB | 5 TB
+    rif: Export limits
+  - afferma: velocità per casella
+    testo: Rate at which content from mailboxes are exported | 2 GB per hour per mailbox
+    rif: Export limits
+  - afferma: annullamento a 7 giorni
+    testo: If an export runs for seven days without completing, the system automatically cancels it.
+    rif: nota 4
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/edisc-limits.html'
+  sha256: f82992758496bc06ec2f601ad8370ee03fc11733c5801a644ba0e335a4d4b976
+  uso: Durata della fase 12.
+- id: MS-LEARN-EDISC-EXPORT
+  titolo: Export search results in eDiscovery
+  ente: Microsoft
+  paese: US
+  data: 2026-12-08
+  url: https://learn.microsoft.com/en-us/purview/edisc-search-export
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: Le esportazioni producono PST per la posta e file nativi per SharePoint e OneDrive, con versioni a scelta e un rapporto CSV; i pacchetti scadono dopo 14 giorni; l'operatore deve avere E3 o E5.
+  citazioni:
+  - afferma: scadenza dei pacchetti
+    testo: Search export packages expire 14 days after you create the export.
+    rif: introduzione
+  - afferma: licenza dell'operatore
+    testo: To export content in eDiscovery, assign the eDiscovery user a Microsoft 365 Enterprise E3 or E5 license.
+    rif: introduzione
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/edisc-export.html'
+  sha256: 228feb8c07605fb42a681cb4393e2996d7d1334af58a3d4d7b19784f8b2c5a5f
+  uso: Fase 12.
+- id: MS-LEARN-EDISC-TEAMS
+  titolo: Finding content in Microsoft Teams in eDiscovery
+  ente: Microsoft
+  paese: US
+  data: 2026-12-08
+  url: https://learn.microsoft.com/en-us/purview/edisc-search-teams
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: Where Teams content is stored; tabella dei contenuti
+  sintesi: 'Dove stanno i dati di Teams: chat nelle caselle dei partecipanti, canali nella casella del team, file nei OneDrive e nei siti, registrazioni nel OneDrive di chi registra, componenti Loop come
+    file .fluid.'
+  citazioni:
+  - afferma: Loop come file .fluid
+    testo: Content in a loop component is saved in a .fluid file that's stored in the OneDrive account of the user who sends the loop component.
+    rif: tabella dei contenuti
+  - afferma: dati in Cosmos DB
+    testo: Teams data is stored in Azure Cosmos DB.
+    rif: Where Teams content is stored
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/edisc-teams.html'
+  sha256: e39845045989d6336250cb719206f52ea4ff7fadcf0d6ff798a668183415beac
+  uso: Fasi 8 e 9.
+- id: MS-LEARN-SUB-EXPIRES
+  titolo: What happens to my data and access when my Microsoft 365 for business subscription ends?
+  ente: Microsoft
+  paese: US
+  data: 2026-12-15
+  url: https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/what-if-my-subscription-expires
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: Stati dell'abbonamento dopo la fine (attivo, scaduto, disabilitato, cancellato) e durate per acquisto diretto, EA e licenze in volume; la cancellazione esplicita elimina subito SharePoint e OneDrive.
+  numeri:
+  - 'diretto: scaduto 30 giorni, disabilitato 90'
+  - EA annuale 30 + 90 giorni; pluriennale 90 + 90
+  - 'dati lasciati: cancellabili dopo 90 giorni, cancellati entro 180'
+  citazioni:
+  - afferma: cancellazione entro 180 giorni
+    testo: Any customer data that you leave behind might be deleted after 90 days and will be deleted no later than 180 days after cancellation.
+    rif: What happens when you cancel a subscription
+  - afferma: cancellazione esplicita immediata
+    testo: SharePoint Online data and content, including OneDrive, is immediately deleted.
+    rif: Important
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/sub-expires.html'
+  sha256: 355ec3bf8d26ca7c33f82f11b5a32c8e3c90eb095fe1c9663512257374a969be
+  uso: Fasi 0 e 16.
+- id: MS-LEARN-DATA-RETENTION
+  titolo: Data retention, deletion, and destruction in Microsoft 365
+  ente: Microsoft
+  paese: US
+  data: 2026-05-28
+  url: https://learn.microsoft.com/en-us/compliance/assurance/assurance-data-retention-deletion-and-destruction-overview
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: Dopo la fine dell'abbonamento Microsoft tiene i dati 90 giorni in un account a funzioni ridotte per l'estrazione e li cancella al più tardi entro 180 giorni.
+  citazioni:
+  - afferma: 90 giorni per estrarre
+    testo: Microsoft retains customer data stored in Microsoft 365 in a limited-function account for 90 days to enable the subscriber to extract the data.
+    rif: Subscription retention
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/data-retention.html'
+  sha256: 0d4812cd06c8c5c442515f5150edf7b997b882454533465fdfeb139314899787
+  uso: Fase 16 e diritti.
+- id: MS-LEARN-XT-MAILBOX
+  titolo: Cross-tenant mailbox migration
+  ente: Microsoft
+  paese: US
+  data: 2026-12-15
+  url: https://learn.microsoft.com/en-us/microsoft-365/enterprise/cross-tenant-mailbox-migration
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: Licensing, FAQ, Known issues
+  sintesi: 'Migrazione di caselle tra tenant Microsoft: licenza una tantum per utente, caselle con blocchi escluse, firme e gruppi Microsoft 365 non migrati, lotti fino a 2.000 caselle.'
+  citazioni:
+  - afferma: licenza a pagamento
+    testo: Cross-Tenant migrations require a per user license (one-time fee)
+    rif: Licensing
+  - afferma: blocchi escludono la migrazione
+    testo: Mailboxes that are on any type of hold aren't migrated, and the move for those mailboxes is blocked.
+    rif: introduzione
+  - afferma: firme non migrate
+    testo: Mailbox signatures aren't migrated cross tenant and must be recreated.
+    rif: Known issues
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/xt-mailbox.html'
+  sha256: 26db05462dc1c9b148da6058bba64ed6ec770d19b0bb36b2581bfbbd682ae7b3
+  uso: Mostra che anche la via più fedele di Microsoft perde firme e gruppi; non è una via di uscita.
+  cautele: Il prezzo della licenza non è pubblicato nella pagina («Contact your Microsoft account team»).
+- id: MS-LEARN-XT-ONEDRIVE
+  titolo: Cross-tenant OneDrive migration
+  ente: Microsoft
+  paese: US
+  data: 2026-10-30
+  url: https://learn.microsoft.com/en-us/microsoft-365/enterprise/cross-tenant-onedrive-migration
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: Overview, Licensing, limiti
+  sintesi: 'Migrazione dei OneDrive tra tenant: una sola passata, licenza a pagamento, blocchi legali e Customer Key la impediscono; limite di 5 TB o 1 milione di elementi (versioni comprese) per OneDrive.'
+  citazioni:
+  - afferma: elementi comprese le versioni
+    testo: The 1 million item limit can be any item, including files (and versions), folders, and list line entries
+    rif: OneDrive account size limits
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/xt-onedrive.html'
+  sha256: 48dc2ac5dd8207c1bd0a433099b29102842dd20b4a4c0f1eee96dbb3a945fe51
+  uso: 'Le versioni contano come elementi: parametro file_per_utente.'
+  cautele: Riguarda solo il passaggio tra tenant Microsoft.
+- id: MS-LEARN-PA-EXPORT
+  titolo: Export a solution (Power Automate)
+  ente: Microsoft
+  paese: US
+  data: 2026-10-29
+  url: https://learn.microsoft.com/en-us/power-automate/export-flow-solution
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: Le soluzioni Power Automate si esportano come file zip; ogni flusso è un file JSON; si esportano solo i componenti pubblicati.
+  citazioni:
+  - afferma: flusso in JSON
+    testo: Each exported workflow is represented as a JSON file.
+    rif: fine pagina
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/pa-export.html'
+  sha256: 703d3ebe8d915c9544e589f02fef81749f99ce8ab978ee536a8f731c59da1ee9
+  uso: Fase 10.
+- id: MS-LEARN-LOOP-STORAGE
+  titolo: Loop workspaces storage and permissions
+  ente: Microsoft
+  paese: US
+  data: 2026-09-10
+  url: https://learn.microsoft.com/en-us/microsoft-365/loop/loop-workspaces-storage-permission
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: dati
+  copre:
+  - m365
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: Gli spazi di lavoro Loop stanno in contenitori SharePoint Embedded; lo spazio personale condivide il contenitore con Copilot Pages e Notebooks; alla cancellazione del titolare il contenitore
+    va in cancellazione.
+  citazioni:
+  - afferma: contenitore condiviso con Copilot
+    testo: Loop My workspace shares a single user-owned SharePoint Embedded container with Copilot Pages and Copilot Notebooks.
+    rif: My workspace
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/loop-storage.html'
+  sha256: 23c8f0313ee9c9e12ad5c69545ba385ab3e27bfba062c25eefbbcd92a77039b1
+  uso: 'Fase 9: Loop si perde con l''utente se non lo si esporta prima.'
+- id: MS-TEAMS-SEE-2025
+  citazioni:
+  - afferma: API ed esportazione di Teams senza costi aggiuntivi
+    testo: Customers can now access APIs for Teams data migration, and small businesses and end users can use our Teams data export tool, at no additional cost.
+    rif: Commitments to interoperability and data portability
+  - afferma: passaggio alle suite senza Teams all'ordine annuale per 5 anni
+    testo: EEA customers on multi-year contracts will be able to transition from suites with Teams to the corresponding suites without Teams at their annual order period for the next five years.
+    rif: sezione sui prezzi
+  pagine_lette: tutta la pagina
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/ms-teams-see.html'
+  sha256: ba3f4dedcfad995c3c0fb2d9e8d5214a3d9474642b160052df3e9dfdc7fa1e06
+- id: EU-DATA-ACT
+  verificato: 2026-12-16
+  pagine_lette: considerando 81, 88, 89; art. 2 (definizioni), 23-31, 34, 50
+  altri_url:
+  - nome: testo dal servizio Cellar dell'Ufficio delle pubblicazioni (CELEX 32023R2854)
+    url: http://publications.europa.eu/resource/celex/32023R2854
+  citazioni:
+  - afferma: niente tariffe di passaggio dal 12/01/2027
+    testo: From 12 January 2027, providers of data processing services shall not impose any switching charges on the customer for the switching process.
+    rif: art. 29 par. 1
+  - afferma: preavviso massimo 2 mesi
+    testo: a maximum notice period for initiation of the switching process, which shall not exceed two months
+    rif: art. 25 par. 2 lett. d
+  - afferma: transizione fino a 7 mesi se 30 giorni non bastano
+    testo: indicate an alternative transitional period, which shall not exceed seven months
+    rif: art. 25 par. 4
+  - afferma: recupero dei dati almeno 30 giorni
+    testo: a minimum period for data retrieval of at least 30 calendar days
+    rif: art. 25 par. 2 lett. g
+  - afferma: formato strutturato senza specifiche comuni
+    testo: export all exportable data in a structured, commonly used and machine-readable format
+    rif: art. 30 par. 5
+  - afferma: 'uso in parallelo: uscita dei dati al costo'
+    testo: may impose data egress charges, but only for the purpose of passing on egress costs incurred, without exceeding such costs
+    rif: art. 34 par. 2
+  - afferma: penali di recesso anticipato ammesse
+    testo: including proportionate early termination penalties to cover the early termination of such contracts
+    rif: considerando 89
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/data-act-cellar.html'
+  sha256: 1085b7fa3011970b65b1e4d56205202dceb37f72cd22336aa0c78af35ceaea66
+  cautele: 'Testo letto sull''originale (Cellar) il 16/12/2026: confermati art. 25, 29, 30 come riassunti in base; aggiunti art. 25 par. 4-5 (fino a 7 mesi), art. 34 e considerando 89 (penali di recesso).
+    Il «Digital Omnibus» potrebbe modificare il capo VI [da verificare].'
+- id: EU-GDPR
+  titolo: Regolamento (UE) 2016/679 (GDPR), art. 20 e art. 28
+  ente: Parlamento europeo e Consiglio
+  paese: UE
+  data: 2016-04-27
+  url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+  altri_url:
+  - nome: testo dal servizio Cellar (CELEX 32016R0679)
+    url: http://publications.europa.eu/resource/celex/32016R0679
+  tipo: regolamento
+  indipendenza: parlamento
+  autorevolezza: A
+  ambito: dati
+  copre:
+  - m365
+  - gw
+  metodo:
+  - L
+  verificato: 2026-12-16
+  pagine_lette: art. 20, art. 28 par. 3
+  sintesi: 'La portabilità è un diritto della persona per i dati che ha fornito, con consenso o contratto, e non vale per i compiti di interesse pubblico: non aiuta la PA a uscire. Il responsabile del trattamento
+    deve restituire o cancellare i dati a fine servizio, a scelta del titolare.'
+  citazioni:
+  - afferma: portabilità esclusa per compiti pubblici
+    testo: That right shall not apply to processing necessary for the performance of a task carried out in the public interest
+    rif: art. 20 par. 3
+  - afferma: restituzione o cancellazione a fine servizio
+    testo: deletes or returns all the personal data to the controller after the end of the provision of services relating to processing
+    rif: art. 28 par. 3 lett. g
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/gdpr.html'
+  sha256: 962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d
+  uso: Sezione diritti.
+- id: EU-DIR-2014-24
+  titolo: Direttiva 2014/24/UE sugli appalti pubblici, art. 27 (procedura aperta)
+  ente: Parlamento europeo e Consiglio
+  paese: UE
+  data: 2014-02-26
+  url: https://eur-lex.europa.eu/eli/dir/2014/24/oj
+  altri_url:
+  - nome: testo dal servizio Cellar (CELEX 32014L0024)
+    url: http://publications.europa.eu/resource/celex/32014L0024
+  tipo: direttiva
+  indipendenza: parlamento
+  autorevolezza: A
+  ambito: contesto
+  copre: []
+  metodo:
+  - L
+  verificato: 2026-12-16
+  pagine_lette: art. 27
+  sintesi: 'Nella procedura aperta il termine minimo per le offerte è 35 giorni dall''invio del bando: limite inferiore della durata della fase 0 quando serve una gara.'
+  citazioni:
+  - afferma: 35 giorni per le offerte
+    testo: The minimum time limit for the receipt of tenders shall be 35 days from the date on which the contract notice was sent.
+    rif: art. 27 par. 1
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/dir2014-24.html'
+  sha256: f1bda778025246058f05af4bf2c4b29da2d45569a46ea516c501f01c7ad121d1
+  uso: Durata della fase 0.
+  cautele: 'L''art. 27 prevede termini ridotti (preinformazione, urgenza, offerte elettroniche): 35 giorni è il caso normale.'
+- id: EU-EUROSTAT-LC-2025
+  titolo: Labour cost levels by NACE Rev. 2 activity (lc_lci_lev)
+  ente: Eurostat
+  paese: UE
+  data: 2026-04-23
+  url: https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table
+  altri_url:
+  - nome: API usata
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_lev?format=JSON&lang=EN&geo=EU27_2020&nace_r2=J&nace_r2=O&nace_r2=B-S_X_O&lcstruct=D1_D4_MD5&unit=EUR
+  tipo: statistica ufficiale
+  indipendenza: governo
+  autorevolezza: A
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: valori 2023-2025 per UE-27, IT, DE, FR, ES, NL, PL; settori J, O, P, B-S_X_O
+  sintesi: 'Costo orario del lavoro (salari e contributi) per settore e paese. Nel 2025 nell''UE-27: 37,1 €/h nella pubblica amministrazione, 48,2 €/h nell''informazione e comunicazione, 34,9 €/h nell''economia
+    esclusa la PA. In Italia 34,5, 38,4 e 32,0 €/h.'
+  numeri:
+  - 'UE-27 2025: O 37,1; J 48,2; B-S_X_O 34,9 €/h'
+  - 'IT 2025: O 34,5; J 38,4; B-S_X_O 32,0 €/h'
+  - 'DE 2025: O 46,7; J 58,5 €/h'
+  - 'NL 2024: O 60,0; J 58,0 €/h'
+  dati_costo:
+  - voce: costo orario del lavoro, pubblica amministrazione, UE-27
+    valore: 37.1
+    unita: EUR
+    periodo: per ora, 2025
+    tipo_cifra: dichiarata
+    rif: lc_lci_lev, nace_r2=O
+  - voce: costo orario del lavoro, informazione e comunicazione, UE-27
+    valore: 48.2
+    unita: EUR
+    periodo: per ora, 2025
+    tipo_cifra: dichiarata
+    rif: lc_lci_lev, nace_r2=J
+  citazioni:
+  - afferma: PA UE-27 2025
+    testo: EU27_2020 O 2025 37.1
+    rif: risposta JSON dell'API, aggiornata il 23/04/2026
+  - afferma: ICT UE-27 2025
+    testo: EU27_2020 J 2025 48.2
+    rif: risposta JSON dell'API
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/eurostat-lc.json'
+  sha256: dffcd6059619a7e81e42451d4f57bf2707c28b53a32c45e06c064eadd9cf64a4
+  uso: Costo della giornata nel nucleo europeo (8 ore).
+  cautele: Statistica ufficiale (autorevolezza A come il Conto annuale RGS). Imprese con almeno 10 dipendenti; per ora effettivamente lavorata.
+- id: UK-GREENBOOK-OB-2003
+  titolo: Supplementary Green Book Guidance – Optimism Bias
+  ente: HM Treasury (su studio Mott MacDonald 2002)
+  paese: GB
+  data: '2003'
+  url: https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias
+  altri_url:
+  - nome: PDF
+    url: https://assets.publishing.service.gov.uk/media/5a74dae740f0b65f61322c72/Optimism_bias.pdf
+  tipo: linee guida
+  indipendenza: governo
+  autorevolezza: A
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-5
+  sintesi: 'Correzioni per l''ottimismo delle stime dei progetti pubblici. Per i progetti di sviluppo di sistemi ICT («equipment/development»): durata +10% / +54%, spesa +10% / +200%. Si parte dal limite
+    alto e lo si riduce secondo quanto i fattori di rischio sono gestiti.'
+  numeri:
+  - 'Equipment/Development: durata 54% (alto) 10% (basso); spesa 200% (alto) 10% (basso) (tab. 1, p. 2)'
+  - 'Outsourcing: spesa operativa 41% (alto) 0% (basso)'
+  citazioni:
+  - afferma: tabella dei progetti ICT
+    testo: Equipment/Development 54 10 200 10
+    rif: tab. 1, p. 2
+  - afferma: ICT compreso
+    testo: provision of equipment and/or development of software and systems (i.e. manufactured equipment, Information and Communication Technology (ICT) development projects)
+    rif: p. 3
+  - afferma: partire dal limite alto
+    testo: Use the appropriate upper bound value for optimism bias from Table 1 above as the starting value
+    rif: § 3.11, p. 3
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/optimism_bias.pdf'
+  sha256: 6b04012b6d3ba4759e3b72141b941f27555f538cc8e210e81dc01650237a2a49
+  uso: Riserva per costi e durate (parametri riserva_costi e riserva_durata).
+  cautele: Del 2003, su progetti britannici 1970-2002; i fattori di mitigazione scelti (0,75 e 0,5) sono nostre ipotesi.
+- id: VEND-BITTITAN-2026
+  titolo: Pricing - BitTitan MigrationWiz
+  ente: BitTitan
+  paese: US
+  data: 2026-12-16
+  url: https://www.bittitan.com/pricing/
+  tipo: listino
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: costi
+  copre:
+  - m365
+  - gw
+  metodo:
+  - P
+  verificato: 2026-12-16
+  pagine_lette: tutta la pagina
+  sintesi: 'Listino di uno strumento commerciale di migrazione: casella 14 USD per utente fino a 50 GB; pacchetto utente (casella, archivio, OneDrive, chat private di Teams) 17,50 USD; siti e team 50 USD
+    per 100 GB; cartelle pubbliche 114 USD per 10 GB.'
+  numeri:
+  - casella 14 USD/utente
+  - pacchetto utente 17,50 USD/utente
+  - siti, team 50 USD per 100 GB
+  - cartelle pubbliche 114 USD per 10 GB
+  citazioni:
+  - afferma: pacchetto utente
+    testo: User Migration Bundle ... $17.50 per user
+    rif: sezione Mailboxes
+  - afferma: siti e team
+    testo: $50 per Site, Team, or Shared Drive, per 100 GB
+    rif: sezione Shared Documents & Collaboration
+  copia: 'locale: lavoro/riferimenti/kb/pdf/uscita-m365/bittitan-pricing.html'
+  sha256: 7d5eca7c66a5807a9f80969b878f094ba099093d591c8003c8b081085b2745bb
+  uso: Ordine di grandezza del costo degli strumenti a licenza (fasi 6 e 7).
+  cautele: 'Listino di un solo fornitore, senza data sulla pagina; lo strumento è pensato soprattutto per destinazioni Microsoft e Google: il supporto alle piattaforme libere di arrivo va verificato. Esempio,
+    non raccomandazione.'

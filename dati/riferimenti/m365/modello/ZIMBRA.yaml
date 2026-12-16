@@ -1,0 +1,671 @@
+# ZIMBRA: economia nello schema canonico (lavoro/riferimenti/kb/SCHEMA-CANONICO.md), generato il 16/12/2026 (#77, D-42). Provenienza e conflitti in norm/NOTE.md.
+id: ZIMBRA
+nome: Zimbra Collaboration 10.1 (Network Edition Professional; build comunitaria come basso)
+pilastri:
+  in_casa:
+    disponibile: true
+    ricorrenti:
+      canone:
+        basso: 0.0
+        centrale: 17.11
+        alto: 17.11
+        unita: EUR/utente/anno
+        fonte: https://www.areu.lombardia.it/L190/atto/download/66207?idSezione=71&justGrid=1&activePage=14&sort=unita&order=desc
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: Licenza perpetua zimbra mail – professional ZCSPE-T2-PL-G € 25,75 … Supporto standard per licenza perpetua € 11.20
+        nota: 'Uguale per in_casa e iaas (stessa gestione, regola del 16/12/2026). Da alt/ZIMBRA.yaml economia.modalita.in_casa.canone_utente_anno: centrale e alto Network Edition Professional (serve per
+          2FA, backup, ActiveSync del nucleo). Il pilastro iaas del dossier aveva centrale 0 (build comunitaria Maldua) e l''economia piatta alto 35 € da un rivenditore USA (fonte D, non utilizzabile da
+          sola): non usati. Basso: build comunitaria (canone 0, con le perdite in `edizione_comunitaria`). Centrale e alto: Network Edition Professional, perpetua 25,75 € ammortizzata in 5 anni + supporto
+          11,96 €/anno (prezzo Gov Italia 2022). Serve per i requisiti essenziali POSTA-22, ID-04, OFF-02/03, CHAT.'
+      infrastruttura:
+        per_taglia:
+          piccolo:
+            basso: 45.25
+            centrale: 49.61
+            alto: 58.59
+          medio:
+            basso: 9.48
+            centrale: 10.86
+            alto: 13.88
+          grande:
+            basso: 5.91
+            centrale: 6.98
+            alto: 9.41
+        unita: EUR/utente/anno
+        fonte: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202714%20-%20Determina%20a%20contrarre.pdf
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        citazione: 3 server rackable bi-processore base 465 € 4.331.695,42
+        nota: 'Da alt/ZIMBRA.yaml economia.modalita.in_casa.infrastruttura_utente_anno. 2 server (posta, MTA/proxy, LDAP e copia; per 5.000 utenti 10 di esercizio + 2 di riserva) a 9.315 € l''uno (base
+          d''asta Consip 2023, comprende garanzia; prezzo aggiudicato più basso), ammortamento 5 anni; dischi 150 €/TB ×3 [ipotesi]; centro dati (spazio, energia, rete) +20/30/50% [ipotesi]. Valore UE:
+          stesso ordine di grandezza (nessun listino UE pubblico letto). Solo posta (5/10/20 GB per utente): senza editor, chat e Jitsi.'
+      servizi_gestione:
+        per_taglia:
+          piccolo:
+            basso: 21.7
+            centrale: 59.7
+            alto: 148.59
+          medio:
+            basso: 5.21
+            centrale: 14.92
+            alto: 34.67
+          grande:
+            basso: 2.17
+            centrale: 5.97
+            alto: 13.87
+        unita: EUR/utente/anno
+        fonte: IT-CONSIP-2860
+        autorevolezza: A
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Giornate esterne/anno del dossier ZIMBRA × tariffa armonizzata di modalita-esercizio.yaml (217 / 373,10 / 495,30 €/giorno, Consip, A) ÷ utenti. Il dossier usava 495,30 € per tutti i livelli:
+          ricalcolato per confrontarlo con le altre alternative. Giornate 5/8/15 (50 utenti), 12/20/35 (500), 50/80/140 (5.000): ipotesi del dossier (patch critiche quasi ogni mese).'
+      personale_fte:
+        per_taglia:
+          piccolo:
+            basso: 0.03
+            centrale: 0.05
+            alto: 0.1
+          medio:
+            basso: 0.2
+            centrale: 0.3
+            alto: 0.5
+          grande:
+            basso: 1.0
+            centrale: 1.5
+            alto: 2.5
+        unita: FTE
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'FTE totali = FTE per 1.000 del dossier (alt/ZIMBRA.yaml economia.modalita.gestione_comune.fte_gestione_per_1000: 0,6/1/2 a 50 utenti, 0,4/0,6/1 a 500, 0,2/0,3/0,5 a 5.000; riferimento CH-BFH-2024,
+          B: circa 600 utenti Zimbra gestiti da una persona non a tempo pieno; le taglie sono ipotesi del dossier) × utenti / 1.000.'
+      sicurezza:
+        basso: 5.0
+        centrale: 25.0
+        alto: 234.0
+        unita: EUR/utente/anno
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Valore armonizzato comune a tutte le alternative e a tutti i pilastri (modalita-esercizio.yaml, gestione_comune.sicurezza_utente_anno = armonizzazione.yaml): basso 5, centrale 25 (ipotesi),
+          alto 234 = stack di sicurezza separato di Eraneos 233,7 € (CH-DVS-ERANEOS, B). Il dossier ZIMBRA aveva valori propri; sostituiti dal valore comune per il confronto.'
+    una_tantum:
+      progetto_giorni:
+        per_taglia:
+          piccolo:
+            basso: 15.0
+            centrale: 30.0
+            alto: 60.0
+          medio:
+            basso: 30.0
+            centrale: 60.0
+            alto: 120.0
+          grande:
+            basso: 30.0
+            centrale: 60.0
+            alto: 120.0
+        unita: giorni-persona
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Giornate esterne fisse di adozione della piattaforma (installazione e integrazione in proprio) dal dossier ZIMBRA, economia.giorni_progetto_fissi 30/60/120 (ipotesi del dossier). Medio e
+          grande = valori del dossier. Piccolo = basso×0,5 / basso / centrale (ipotesi nostra: a 50 utenti un solo nodo senza alta affidabilità, modalita-esercizio.yaml dimensionamento 1 nodo N8). giorni_progetto_per_1000
+          NON è qui: la revisione (E-4) lo classifica come costo di uscita da Microsoft comune a tutte le destinazioni, ora nelle fasi F10, F13 e F14 di uscita-m365.yaml. Attenzione al doppio conteggio
+          con F03 (progetto dell''arrivo) e F04 (pilota) di uscita-m365.yaml: vedi norm/NOTE.md.'
+      hardware_iniziale:
+        basso: 0.0
+        centrale: 0.0
+        alto: 0.0
+        unita: EUR/ente
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Zero perché l''ammortamento dei server (Allegato 4/3 D.Lgs. 118/2011: 25%, oppure 5 anni nei dossier ZIMBRA/OPENXCHANGE/TWAKE/ONLYOFFICE) è già nella voce infrastruttura. Se il modello preferisce
+          l''acquisto all''anno 0 con rinnovo, spostare qui il valore dei server (revisione M-3).'
+  iaas:
+    disponibile: true
+    ricorrenti:
+      canone:
+        basso: 0.0
+        centrale: 17.11
+        alto: 17.11
+        unita: EUR/utente/anno
+        fonte: https://www.areu.lombardia.it/L190/atto/download/66207?idSezione=71&justGrid=1&activePage=14&sort=unita&order=desc
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: Licenza perpetua zimbra mail – professional ZCSPE-T2-PL-G € 25,75 … Supporto standard per licenza perpetua € 11.20
+        nota: 'Uguale per in_casa e iaas (stessa gestione, regola del 16/12/2026). Da alt/ZIMBRA.yaml economia.modalita.in_casa.canone_utente_anno: centrale e alto Network Edition Professional (serve per
+          2FA, backup, ActiveSync del nucleo). Il pilastro iaas del dossier aveva centrale 0 (build comunitaria Maldua) e l''economia piatta alto 35 € da un rivenditore USA (fonte D, non utilizzabile da
+          sola): non usati. Basso: build comunitaria (canone 0, con le perdite in `edizione_comunitaria`). Centrale e alto: Network Edition Professional, perpetua 25,75 € ammortizzata in 5 anni + supporto
+          11,96 €/anno (prezzo Gov Italia 2022). Serve per i requisiti essenziali POSTA-22, ID-04, OFF-02/03, CHAT.'
+      infrastruttura:
+        per_taglia:
+          piccolo:
+            basso: 25.44
+            centrale: 28.56
+            alto: 34.8
+          medio:
+            basso: 7.71
+            centrale: 11.22
+            alto: 18.23
+          grande:
+            basso: 7.01
+            centrale: 10.52
+            alto: 17.53
+        unita: EUR/utente/anno
+        fonte: https://www.hetzner.com/cloud/general-purpose/
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: CCX23 4 vCPU 16 GB 160 GB NBG1 86,49 €/mese; CCX33 8 vCPU 32 GB 240 GB 138,99 €; CCX43 16 vCPU 64 GB 360 GB 276,49 € (IVA esclusa)
+        nota: 'Da alt/ZIMBRA.yaml economia.modalita.iaas.infrastruttura_utente_anno (Hetzner, nessuna scheda ACN). 500 utenti: CCX33 mailbox+LDAP, CPX32 MTA+proxy; posta su volumi a 0,052 €/GB-mese (5/10/20
+          GB per utente: basso/centrale/alto) e copia di backup su object storage. Dimensionamento nostro [ipotesi] sui requisiti minimi ufficiali (8 GB RAM, PassMark > 15.000 per server); oltre un server
+          Zimbra rimanda al commerciale. Senza editor e chat (non nella build comunitaria); con NE aggiungere OnlyOffice e un server Zulip (per 5.000 utenti attivi: 12 vCPU/32 GB + 2 vCPU/16 GB, dalla guida
+          della chat).'
+      servizi_gestione:
+        per_taglia:
+          piccolo:
+            basso: 21.7
+            centrale: 59.7
+            alto: 148.59
+          medio:
+            basso: 5.21
+            centrale: 14.92
+            alto: 34.67
+          grande:
+            basso: 2.17
+            centrale: 5.97
+            alto: 13.87
+        unita: EUR/utente/anno
+        fonte: IT-CONSIP-2860
+        autorevolezza: A
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Giornate esterne/anno del dossier ZIMBRA × tariffa armonizzata di modalita-esercizio.yaml (217 / 373,10 / 495,30 €/giorno, Consip, A) ÷ utenti. Il dossier usava 495,30 € per tutti i livelli:
+          ricalcolato per confrontarlo con le altre alternative. Giornate 5/8/15 (50 utenti), 12/20/35 (500), 50/80/140 (5.000): ipotesi del dossier (patch critiche quasi ogni mese).'
+      personale_fte:
+        per_taglia:
+          piccolo:
+            basso: 0.03
+            centrale: 0.05
+            alto: 0.1
+          medio:
+            basso: 0.2
+            centrale: 0.3
+            alto: 0.5
+          grande:
+            basso: 1.0
+            centrale: 1.5
+            alto: 2.5
+        unita: FTE
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'FTE totali = FTE per 1.000 del dossier (alt/ZIMBRA.yaml economia.modalita.gestione_comune.fte_gestione_per_1000: 0,6/1/2 a 50 utenti, 0,4/0,6/1 a 500, 0,2/0,3/0,5 a 5.000; riferimento CH-BFH-2024,
+          B: circa 600 utenti Zimbra gestiti da una persona non a tempo pieno; le taglie sono ipotesi del dossier) × utenti / 1.000.'
+      sicurezza:
+        basso: 5.0
+        centrale: 25.0
+        alto: 234.0
+        unita: EUR/utente/anno
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Valore armonizzato comune a tutte le alternative e a tutti i pilastri (modalita-esercizio.yaml, gestione_comune.sicurezza_utente_anno = armonizzazione.yaml): basso 5, centrale 25 (ipotesi),
+          alto 234 = stack di sicurezza separato di Eraneos 233,7 € (CH-DVS-ERANEOS, B). Il dossier ZIMBRA aveva valori propri; sostituiti dal valore comune per il confronto.'
+    una_tantum:
+      progetto_giorni:
+        per_taglia:
+          piccolo:
+            basso: 15.0
+            centrale: 30.0
+            alto: 60.0
+          medio:
+            basso: 30.0
+            centrale: 60.0
+            alto: 120.0
+          grande:
+            basso: 30.0
+            centrale: 60.0
+            alto: 120.0
+        unita: giorni-persona
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Giornate esterne fisse di adozione della piattaforma (installazione e integrazione in proprio) dal dossier ZIMBRA, economia.giorni_progetto_fissi 30/60/120 (ipotesi del dossier). Medio e
+          grande = valori del dossier. Piccolo = basso×0,5 / basso / centrale (ipotesi nostra: a 50 utenti un solo nodo senza alta affidabilità, modalita-esercizio.yaml dimensionamento 1 nodo N8). giorni_progetto_per_1000
+          NON è qui: la revisione (E-4) lo classifica come costo di uscita da Microsoft comune a tutte le destinazioni, ora nelle fasi F10, F13 e F14 di uscita-m365.yaml. Attenzione al doppio conteggio
+          con F03 (progetto dell''arrivo) e F04 (pilota) di uscita-m365.yaml: vedi norm/NOTE.md.'
+  saas:
+    disponibile: true
+    nota: OVHcloud Zimbra Pro (UE). Scheda ACN non verificata; per la Toscana SA-2448 (TIM, Nextcloud + Onlyoffice + Zimbra, livello 1). Niente editor né chat.
+    ricorrenti:
+      canone:
+        basso: 3.6
+        centrale: 21.84
+        alto: 28.8
+        unita: EUR/utente/anno
+        fonte: https://www.ovhcloud.com/fr/emails/zimbra-emails/
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: Pro … À partir de 1,82 € HT/mois/compte … Webmail Zimbra 1 boîte e-mail 50 Go de stockage Calendriers, tâches et contacts
+        nota: 'Da alt/ZIMBRA.yaml economia.modalita.saas.canone_utente_anno. UE: OVHcloud Zimbra «Pro» 1,82 €/mese = 21,84 € (50 GB, agenda, attività, contatti); «Starter» 0,30 €/mese (15 GB). Edizione
+          Zimbra usata da OVH e presenza di ActiveSync non dichiarate [da verificare]. Niente editor né chat. Alto: base d''asta Consip PRINCO 3 «Mail Silver» (100 GB).'
+      servizi_gestione:
+        basso: 0.0
+        centrale: 2.0
+        alto: 5.0
+        unita: EUR/utente/anno
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: ''
+        nota: Da alt/ZIMBRA.yaml economia.modalita.saas.supporto_utente_anno. Secondo livello e integrazioni oltre al canone.
+      personale_fte:
+        per_taglia:
+          piccolo:
+            basso: 0.01
+            centrale: 0.02
+            alto: 0.04
+          medio:
+            basso: 0.1
+            centrale: 0.2
+            alto: 0.4
+          grande:
+            basso: 1.0
+            centrale: 2.0
+            alto: 4.0
+        unita: FTE
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'FTE totali = 0,2/0,4/0,8 per 1.000 (alt/ZIMBRA.yaml economia.modalita.saas.fte_gestione_per_1000, ipotesi: solo amministrazione di utenti e liste) × utenti / 1.000.'
+      sicurezza:
+        basso: 5.0
+        centrale: 25.0
+        alto: 234.0
+        unita: EUR/utente/anno
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Valore armonizzato comune a tutte le alternative e a tutti i pilastri (modalita-esercizio.yaml, gestione_comune.sicurezza_utente_anno = armonizzazione.yaml): basso 5, centrale 25 (ipotesi),
+          alto 234 = stack di sicurezza separato di Eraneos 233,7 € (CH-DVS-ERANEOS, B). Il dossier aveva 3/10/20 per il SaaS.'
+    una_tantum:
+      progetto_giorni:
+        per_taglia:
+          piccolo:
+            basso: 4.5
+            centrale: 9.0
+            alto: 18.0
+          medio:
+            basso: 9.0
+            centrale: 18.0
+            alto: 36.0
+          grande:
+            basso: 9.0
+            centrale: 18.0
+            alto: 36.0
+        unita: giorni-persona
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'SaaS: 30% delle giornate fisse di adozione in proprio di ZIMBRA (ipotesi nostra). Installazione, alta affidabilità e messa in sicurezza dei server sono del fornitore; restano configurazione,
+          accesso unico con la directory dell''ente, DNS, integrazione con protocollo e PEC, prove (revisione M-3: «configurazione, accesso unico, DNS: poche giornate»).'
+ingresso_da_m365:
+  F05:
+    fattore: 1.0
+    motivo: 'Il piano di uscita (F05) presuppone già l''esportazione da Entra ID verso LDAP/Keycloak con SCIM dove esiste e la nuova registrazione MFA per utente (tempo degli utenti, che nessuno strumento
+      riduce). Zimbra: SAML per dominio, caricamento CSV, nessun SCIM.'
+    fonte:
+      url: https://zimbra.github.io/documentation/zimbra-10/adminguide.html
+      autorevolezza: C
+      citazione: Require users to change password after first login
+      rif: Admin Guide 10.1, Bulk Provisioning
+  F06:
+    fattore: 1.0
+    motivo: 'audriga porta posta, contatti, appuntamenti e attività verso questa destinazione (guida del produttore, C) ed è lo stesso tipo di strumento commerciale che il piano di uscita presuppone al
+      centrale (F06). Prova A: Schleswig-Holstein, oltre 40.000 caselle in sei mesi e 36.340 caselle in meno di 24 ore con lo 0,7% di ritocchi, ma da Exchange in casa, non da Exchange Online (CH-ZURIGO,
+      B, p. 27). Non si scende sotto 1,0: audriga accede con un account di servizio Microsoft 365; il protocollo dopo lo spegnimento di EWS è [da verificare], che Microsoft spegne in Exchange Online tra
+      ottobre 2026 e aprile 2027 [da verificare il passaggio a Graph]. Con una prova in laboratorio su Graph si potrebbe usare 0,9. Zimbra stesso raccomanda audriga; i suoi Migration Wizard sono deprecati.'
+    fonte:
+      url: https://zimbra.audriga.com/docs/MS365-Zimbra.pdf
+      autorevolezza: C
+      citazione: What data can be migrated • Emails • Contacts • Calendars • Tasks
+      rif: audriga, guida «Microsoft 365 → Zimbra», 27/04/2026, p. 3
+  F07:
+    fattore: 1.1
+    motivo: 'La destinazione complica: Briefcase sta dentro la quota della casella, non ha siti, librerie con metadati né aree d''ufficio con quota propria; nessuno strumento, solo WebDAV o Nextcloud affiancato.
+      +10% (ipotesi nostra) per ridisegnare le cartelle condivise.'
+    fonte:
+      url: https://zimbra.github.io/documentation/zimbra-10/adminguide.html
+      autorevolezza: C
+      citazione: Install NextCloud zimlet and its dependencies on Zimbra Server
+      rif: Admin Guide 10.1, «Setting up NextCloud»
+  F08:
+    fattore: 1.0
+    motivo: 'Nessuna destinazione importa lo storico di chat e canali di Teams (CH-ZURIGO, B; uscita-m365.yaml F08): resta l''archivio esportato, come nel piano.'
+    fonte:
+      url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: nicht alle in der M365-Cloud gespeicherten Daten, wie beispielsweise bestehende Teams-Chats, in die neue Lösung überführt werden können
+      rif: CH-ZURIGO, p. 28
+  F09:
+    fattore: 1.0
+    motivo: 'Nessuno strumento di importazione per OneNote, Planner, Forms, Lists, Loop: lavoro come nel piano.'
+    fonte:
+      url: lavoro/riferimenti/kb/uscita-m365.yaml#F09
+      autorevolezza: null
+      citazione: null
+      rif: 'fedelta_persa di F09: nessun formato di esportazione completo per OneNote, Loop, Forms, Planner'
+nucleo_integrazione:
+  giorni:
+    per_taglia:
+      piccolo:
+        basso: 28.0
+        centrale: 46.0
+        alto: 133.0
+      medio:
+        basso: 29.0
+        centrale: 47.5
+        alto: 135.0
+      grande:
+        basso: 39.0
+        centrale: 62.5
+        alto: 155.0
+    unita: giorni-persona
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: null
+    nota: 'Somma delle voci sotto. Voci ricavate da noi dalla matrice del dossier (celle dei 63 requisiti di classe nucleo in stato parziale, non_disponibile o non_verificato), giudicate contro la definizione
+      del nucleo (classe_fonte di requisiti.yaml) con le stesse regole di nucleo-verifica.yaml, senza la verifica cella per cella sulle fonti: da confermare. Le celle «componente_open_terzi» contano come
+      coperte, come in nucleo-verifica.yaml. Nel pilastro SaaS le voci di infrastruttura (SIC-16, FILE-08, SIC-23, VIDEO-02) ricadono sul fornitore e vanno chieste nel capitolato.'
+  voci:
+  - requisito: VIDEO-01
+    come: 'La chat Advanced usa per impostazione l''istanza pubblica meet.jit.si (8x8, USA): per una PA serve un''istanza propria. Installare un Jitsi Meet proprio (Apache-2.0) e collegarlo a calendario/chat
+      e all''accesso unico; copre anche VIDEO-03, VIDEO-04 e TEL-01.'
+    giorni:
+      basso: 3.0
+      centrale: 5.0
+      alto: 10.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Ipotesi nostra, stesso ordine di grandezza della scalatura di VIDEO-02 in nucleo-verifica.yaml (5-10 giornate). La cella è «componente_open_terzi», ma il componente va installato e integrato
+        dall'ente.
+    fonte:
+      url: https://zimbra.github.io/documentation/zimbra-10/chat-admin-guide.pdf
+      autorevolezza: C
+      citazione: 'Voice: In-built integration with public instance of Jitsi'
+      rif: Zimbra Chat Admin Guide
+  - requisito: VIDEO-02
+    come: Jitsi con più videobridge in cascata o LiveKit su nodo dedicato, con prova di carico a 500 partecipanti.
+    giorni:
+      basso: 5.0
+      centrale: 7.5
+      alto: 10.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Da nucleo-verifica.yaml (VIDEO-02, stesso rimedio). Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo, centrale = punto medio, alto = massimo dell''intervallo.
+        Servono anche 1-2 server da 16 core, non contati qui.'
+    fonte: &id001
+      url: https://raw.githubusercontent.com/jitsi/jitsi-videobridge/master/doc/relay.md
+      autorevolezza: C
+      citazione: Relays (aka secure octo) use ICE and DTLS/SRTP between each pair of bridges
+      rif: jitsi-videobridge, doc/relay.md «Setting up relays (cascaded bridges)»
+  - requisito: VIDEO-05
+    come: Registrazione con Jibri (una per istanza) e salvataggio nello spazio file.
+    giorni:
+      basso: 2.0
+      centrale: 3.0
+      alto: 5.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Ipotesi nostra: installazione e dimensionamento di Jibri.'
+    fonte: *id001
+  - requisito: OFF-06
+    come: Provare commenti e revisioni nell'editor ONLYOFFICE integrato in Zimbra.
+    giorni:
+      basso: 0.0
+      centrale: 1.0
+      alto: 2.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Cella non verificata: basso 0 se la prova riesce; centrale e alto = prova ed eventuale configurazione (ipotesi nostra).'
+    fonte: null
+  - requisito: FILE-01
+    come: Fissare la quota di Briefcase (stessa quota della casella) per arrivare a 1 TB; altrimenti Nextcloud affiancato (zimlet).
+    giorni:
+      basso: 0.0
+      centrale: 0.5
+      alto: 1.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Cella non verificata: basso 0 se la prova riesce; centrale e alto = prova ed eventuale configurazione (ipotesi nostra).'
+    fonte: null
+  - requisito: FILE-03
+    come: Provare il caricamento di un file da 10 GB in Briefcase; se fallisce, Nextcloud affiancato.
+    giorni:
+      basso: 0.0
+      centrale: 1.0
+      alto: 5.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Cella non verificata: basso 0 se la prova riesce; centrale e alto = prova ed eventuale configurazione (ipotesi nostra).'
+    fonte: null
+  - requisito: FILE-14
+    come: Importazione via WebDAV con uno script che ricrea cartelle e permessi.
+    giorni:
+      basso: 5.0
+      centrale: 7.5
+      alto: 10.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Rimedio e giornate di FILE-14 in nucleo-verifica.yaml (Carbonio, La Suite). Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo, centrale = punto medio, alto
+        = massimo dell''intervallo.'
+    fonte:
+      url: https://docs.zextras.com/carbonio/html/develop/api-reference.html
+      autorevolezza: C
+      citazione: Endpoints for interacting with storage, including file upload, download, deletion, and copy operations
+      rif: API reference, REST API, Storage API
+  - requisito: EXIT-01
+    come: Esportazione della chat Zulip [da verificare in Zimbra]; posta, agende e contatti escono già con IMAP/CalDAV/CardDAV.
+    giorni:
+      basso: 0.0
+      centrale: 1.0
+      alto: 5.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Cella non verificata: basso 0 se la prova riesce; centrale e alto = prova ed eventuale configurazione (ipotesi nostra).'
+    fonte:
+      url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: Docs comes with a resource server API and a server to server API which allows for awesome integrations.
+      rif: README «Interoperability», Docs v6.1.1
+  - requisito: OFF-12
+    come: Esportare in PDF/UA e validare con veraPDF; finanziare a monte il verificatore per fogli e presentazioni.
+    giorni:
+      basso: 2.0
+      centrale: 3.0
+      alto: 63.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Da nucleo-verifica.yaml (OFF-12). Basso 2 e centrale 3: procedura PDF/UA e validazione (veraPDF). Alto 63: più 60 giornate di sviluppo a monte del verificatore per Calc e Impress (da chiedere
+        a TDF o Collabora).'
+    fonte:
+      url: https://help.libreoffice.org/latest/en-US/text/swriter/01/accessibility_check.html
+      autorevolezza: C
+      citazione: The Accessibility Check panel on sidebar shows a list of all issues found in the text document.
+      rif: LibreOffice 26.8 Help, Accessibility Check (Writer)
+  - requisito: SIC-16
+    come: Cifratura LUKS/dm-crypt dei dischi o cifratura lato server dello storage a oggetti.
+    giorni:
+      per_taglia:
+        piccolo:
+          basso: 1.0
+          centrale: 1.5
+          alto: 2.0
+        medio:
+          basso: 2.0
+          centrale: 3.0
+          alto: 4.0
+        grande:
+          basso: 12.0
+          centrale: 18.0
+          alto: 24.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: Da nucleo-verifica.yaml (SIC-16, 1-2 giornate per server) × server del pilastro in casa del dossier.
+    fonte: null
+  - requisito: SIC-23
+    come: Clausola del 99,9% nel contratto di servizio; architettura ridondata.
+    giorni:
+      basso: 0.0
+      centrale: 0.0
+      alto: 0.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Zero giornate: è una clausola del contratto; l''alta affidabilità (nodi doppi) è già nel dimensionamento dell''infrastruttura.'
+    fonte: null
+  - requisito: SIC-24
+    come: Affidare l'esercizio a un fornitore con ISO/IEC 27001 e CSA STAR; qualificazione ACN.
+    giorni:
+      basso: 0.0
+      centrale: 0.0
+      alto: 0.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Zero giornate per l''ente: ISO 27001, CSA STAR e qualificazione ACN sono a carico del fornitore del servizio (settimane o mesi). Zimbra (Synacor) non dichiara certificazioni di prodotto.'
+    fonte:
+      url: https://cloudsecurityalliance.org/star/registry
+      autorevolezza: C
+      citazione: STAR Level 1 2,988 CAIQ 2,888
+      rif: STAR Registry, filtro per programma (autovalutazione CAIQ di livello 1)
+  - requisito: SIC-28
+    come: Verifica EN 301 549 (o autovalutazione con le Linee guida AgID) e correzioni a monte.
+    giorni:
+      basso: 10.0
+      centrale: 15.0
+      alto: 20.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Da nucleo-verifica.yaml (SIC-28). Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo, centrale = punto medio, alto = massimo dell''intervallo.'
+    fonte: null
+fonti_nuove:
+- id: IT-AREU-65-2022
+  titolo: AREU Lombardia, affidamento licenze Zimbra (2022)
+  ente: AREU Lombardia
+  paese: IT
+  data: '2026'
+  url: https://www.areu.lombardia.it/L190/atto/download/66207?idSezione=71&justGrid=1&activePage=14&sort=unita&order=desc
+  tipo: determina
+  indipendenza: governo
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: false
+  sintesi: 'Zimbra Network Edition Professional: perpetua 25,75 € e supporto annuo per licenza.'
+  autorevolezza: A
+  pagine_lette: non riletta qui; accesso del 16/12/2026 nei file di origine
+  cautele: Prezzo 2022; IVA da verificare.
+- id: IT-CONSIP-2714
+  titolo: Tecnologie Server 5 (ID 2714), determina a contrarre
+  ente: Consip
+  paese: IT
+  data: '2026'
+  url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202714%20-%20Determina%20a%20contrarre.pdf
+  tipo: documento di gara
+  indipendenza: centrale di committenza
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: false
+  sintesi: 'Lotto 3: 465 server bi-processore base, base d''asta 4.331.695,42 € (circa 9.315 € a server).'
+  autorevolezza: A
+  pagine_lette: non riletta qui; accesso del 16/12/2026 nei file di origine
+  cautele: Base d'asta.
+- id: DE-HETZNER-CLOUD-2026
+  titolo: Hetzner Cloud, server general purpose e dedicated vCPU
+  ente: Hetzner Online (fornitore)
+  paese: DE
+  data: '2026'
+  url: https://www.hetzner.com/cloud/general-purpose/
+  tipo: listino
+  indipendenza: fornitore
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: false
+  sintesi: Prezzi mensili delle istanze CCX e CPX; usato nei dossier ZIMBRA e ONLYOFFICE.
+  autorevolezza: C
+  pagine_lette: non riletta qui; accesso del 16/12/2026 nei file di origine
+  cautele: Nessuna scheda ACN; il 16/12/2026 alcune istanze risultavano non disponibili.
+- id: FR-OVH-ZIMBRA-2026
+  titolo: OVHcloud, offerte e-mail Zimbra
+  ente: OVHcloud (fornitore)
+  paese: FR
+  data: '2026'
+  url: https://www.ovhcloud.com/fr/emails/zimbra-emails/
+  tipo: listino
+  indipendenza: fornitore
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: false
+  sintesi: Zimbra Pro da 1,82 € HT al mese per casella (50 GB).
+  autorevolezza: C
+  pagine_lette: non riletta qui; accesso del 16/12/2026 nei file di origine
+  cautele: Edizione Zimbra e ActiveSync non dichiarati [da verificare]; nessuna scheda ACN verificata.

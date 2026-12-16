@@ -1,0 +1,666 @@
+# CARBONIO: economia nello schema canonico (lavoro/riferimenti/kb/SCHEMA-CANONICO.md), generato il 16/12/2026 (#77, D-42). Provenienza e conflitti in norm/NOTE.md.
+id: CARBONIO
+nome: Zextras Carbonio
+pilastri:
+  in_casa:
+    disponibile: true
+    ricorrenti:
+      canone:
+        per_taglia:
+          piccolo:
+            basso: 0.0
+            centrale: 6.0
+            alto: 13.6
+          medio:
+            basso: 0.0
+            centrale: 6.0
+            alto: 13.6
+          grande:
+            basso: 0.0
+            centrale: 6.0
+            alto: 13.6
+        unita: EUR/utente/anno
+        fonte: IT-COLLEGNO-1455-2023
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: null
+        nota: 'Da modalita-esercizio.yaml, soluzioni.CARBONIO.gestione_comune.canone_utente_anno (uguale per in_casa e iaas). La Community Edition manca di funzioni che un ente pubblico considera necessarie
+          (2FA e SAML, backup, caselle condivise, ActiveSync, scalabilità su più nodi): qui le «piccole parti chiuse» non sono piccole e il centrale prevede l''edizione a pagamento. Il prezzo della sola
+          licenza non è pubblico («To get a quote, find a provider»). Centrale: Provincia di Pistoia, licenze Zextras Suite Pro 1.320 € per 220 utenti per un anno = 6,0 € (A, aggiudicata, 2023, generazione
+          Zimbra+Zextras). Alto: Collegno, Carbonio SaaS ACN 13,60 €/utente/anno compresa l''ospitalità (IT-COLLEGNO-1455-2023, A) come tetto.'
+      infrastruttura:
+        per_taglia:
+          piccolo:
+            basso: 47.54
+            centrale: 93.38
+            alto: 337.81
+          medio:
+            basso: 11.6
+            centrale: 32.22
+            alto: 104.3
+          grande:
+            basso: 4.05
+            centrale: 20.74
+            alto: 82.84
+        unita: EUR/utente/anno
+        fonte: https://www.consip.it/bandi/gara-tecnologie-server-id-2878
+        autorevolezza: A
+        tipo_cifra: ipotesi
+        citazione: OPZ_2878_L3-01 … 4.495,70 €
+        nota: 'Da modalita-esercizio.yaml, soluzioni.CARBONIO.modalita.in_casa.ospitalita_utente_anno. Dimensionamento 50 utenti: 1/1/2 nodi N8; 500 utenti: 2/3/5 nodi N8; 5000 utenti: 6/10/16 nodi N8 (vedi
+          dimensionamento); 1 server = 8 N8; da 500 utenti un server in più (N+1). Server 4.495,70/6.500/9.315 €, ammortamento 5/4/3 anni (Allegato 4/3 D.Lgs. 118/2011: hardware 25%), energia, spazio e
+          rete, dischi SSD con replica, copie fuori sede su object storage. Tipo «ipotesi» perché combina cifre A (Consip, Allegato 4/3), C (listini) e ipotesi (W, PUE).'
+      servizi_gestione:
+        per_taglia:
+          piccolo:
+            basso: 27.78
+            centrale: 89.54
+            alto: 198.12
+          medio:
+            basso: 8.68
+            centrale: 23.88
+            alto: 55.47
+          grande:
+            basso: 2.78
+            centrale: 7.76
+            alto: 17.43
+        unita: EUR/utente/anno
+        fonte: IT-CONSIP-2860
+        autorevolezza: A
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Da modalita-esercizio.yaml, soluzioni.CARBONIO.gestione_comune.supporto_utente_anno: giornate esterne/anno × tariffa Consip (217 aggiudicata AgID / 373,10 ID 2860 «Gestione operativa» / 495,30
+          ID 2860 mix, A) ÷ utenti. Le giornate sono un''ipotesi (complessità 0.8). Servizi esterni di gestione e consulenza sulle componenti (aggiornamenti, monitoraggio, 2°/3° livello, piccoli sviluppi)
+          = giornate/anno × tariffa ÷ utenti. Giornate base (Nextcloud) 50 utenti 8/15/25, 500 utenti 25/40/70, 5.000 utenti 80/130/220, moltiplicate per la complessità della soluzione (0.8: numero di componenti
+          e ritmo dei rilasci). Tariffe Consip, fonte A (vedi ipotesi_comuni.tariffa_servizi): basso 217, centrale 373,10, alto 495,30 €/giorno. Le giornate sono un''ipotesi: nessun contratto pubblico di
+          sola gestione per utente trovato. Controlli: ISTAT, assistenza e licenze Zimbra 18.2'
+      personale_fte:
+        per_taglia:
+          piccolo:
+            basso: 0.04
+            centrale: 0.12
+            alto: 0.24
+          medio:
+            basso: 0.2
+            centrale: 0.4
+            alto: 0.68
+          grande:
+            basso: 0.8
+            centrale: 2.0
+            alto: 4.0
+        unita: FTE
+        fonte: null
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'FTE totali dell''ente = FTE per 1.000 utenti (modalita-esercizio.yaml, soluzioni.CARBONIO.gestione_comune.fte_gestione_per_1000) × utenti / 1.000. Personale dell''ente (responsabile del servizio,
+          primo livello, governo del fornitore), con i servizi esterni sopra. Valori base 50 utenti 1/3/6 (0,05-0,3 persone), 500 utenti 0,5/1/1,7, 5.000 utenti 0,2/0,5/1 per 1.000, × complessità 0.8. Prove:
+          Tribunale federale svizzero, circa 600 utenti Zimbra gestiti da una persona che segue anche altri sistemi, quindi meno di 1,7 per 1.000 (CH-BFH-2024, B, p. 25: «Für die Administration wird momentan
+          nur eine Person benötigt, die parallel dazu auch noch weitere Systeme betreut»); Eraneos: 2,25 FTE di ingegneria per openDesk in un ente di circa 1.500 persone = 1,5 per 1.000, contro 1,5 FTE
+          (1,0 per 1.000) con M365 (CH-DVS-ERANEOS, B, p. 80); DINUM: 17 E'
+      sicurezza:
+        basso: 5.0
+        centrale: 25.0
+        alto: 234.0
+        unita: EUR/utente/anno
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Valore armonizzato comune a tutte le alternative e a tutti i pilastri (modalita-esercizio.yaml, gestione_comune.sicurezza_utente_anno = armonizzazione.yaml): basso 5, centrale 25 (ipotesi),
+          alto 234 = stack di sicurezza separato di Eraneos 233,7 € (CH-DVS-ERANEOS, B). '
+    una_tantum:
+      progetto_giorni:
+        per_taglia:
+          piccolo:
+            basso: 20.0
+            centrale: 40.0
+            alto: 80.0
+          medio:
+            basso: 40.0
+            centrale: 80.0
+            alto: 150.0
+          grande:
+            basso: 40.0
+            centrale: 80.0
+            alto: 150.0
+        unita: giorni-persona
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Giornate esterne fisse di adozione della piattaforma (installazione e integrazione in proprio) dal dossier CARBONIO, economia.giorni_progetto_fissi 40/80/150 (ipotesi del dossier). Medio
+          e grande = valori del dossier. Piccolo = basso×0,5 / basso / centrale (ipotesi nostra: a 50 utenti un solo nodo senza alta affidabilità, modalita-esercizio.yaml dimensionamento 1 nodo N8). giorni_progetto_per_1000
+          NON è qui: la revisione (E-4) lo classifica come costo di uscita da Microsoft comune a tutte le destinazioni, ora nelle fasi F10, F13 e F14 di uscita-m365.yaml. Attenzione al doppio conteggio
+          con F03 (progetto dell''arrivo) e F04 (pilota) di uscita-m365.yaml: vedi norm/NOTE.md.'
+      hardware_iniziale:
+        basso: 0.0
+        centrale: 0.0
+        alto: 0.0
+        unita: EUR/ente
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Zero perché l''ammortamento dei server (Allegato 4/3 D.Lgs. 118/2011: 25%, oppure 5 anni nei dossier ZIMBRA/OPENXCHANGE/TWAKE/ONLYOFFICE) è già nella voce infrastruttura. Se il modello preferisce
+          l''acquisto all''anno 0 con rinnovo, spostare qui il valore dei server (revisione M-3).'
+  iaas:
+    disponibile: true
+    ricorrenti:
+      canone:
+        per_taglia:
+          piccolo:
+            basso: 0.0
+            centrale: 6.0
+            alto: 13.6
+          medio:
+            basso: 0.0
+            centrale: 6.0
+            alto: 13.6
+          grande:
+            basso: 0.0
+            centrale: 6.0
+            alto: 13.6
+        unita: EUR/utente/anno
+        fonte: IT-COLLEGNO-1455-2023
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: null
+        nota: 'Da modalita-esercizio.yaml, soluzioni.CARBONIO.gestione_comune.canone_utente_anno (uguale per in_casa e iaas). La Community Edition manca di funzioni che un ente pubblico considera necessarie
+          (2FA e SAML, backup, caselle condivise, ActiveSync, scalabilità su più nodi): qui le «piccole parti chiuse» non sono piccole e il centrale prevede l''edizione a pagamento. Il prezzo della sola
+          licenza non è pubblico («To get a quote, find a provider»). Centrale: Provincia di Pistoia, licenze Zextras Suite Pro 1.320 € per 220 utenti per un anno = 6,0 € (A, aggiudicata, 2023, generazione
+          Zimbra+Zextras). Alto: Collegno, Carbonio SaaS ACN 13,60 €/utente/anno compresa l''ospitalità (IT-COLLEGNO-1455-2023, A) come tetto.'
+      infrastruttura:
+        per_taglia:
+          piccolo:
+            basso: 34.88
+            centrale: 78.14
+            alto: 317.24
+          medio:
+            basso: 15.9
+            centrale: 50.54
+            alto: 206.84
+          grande:
+            basso: 12.58
+            centrale: 42.66
+            alto: 181.82
+        unita: EUR/utente/anno
+        fonte: https://www.ovhcloud.com/it/public-cloud/prices/
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: b3-32 … 0,2046 € (ora) … ~149,358 € (mese)
+        nota: 'Da modalita-esercizio.yaml, soluzioni.CARBONIO.modalita.iaas.ospitalita_utente_anno. Dimensionamento 50 utenti: 1/1/2 nodi N8; 500 utenti: 2/3/5 nodi N8; 5000 utenti: 6/10/16 nodi N8. Nodo
+          N8 (8 vCPU/32 GB) 94,17 (Aruba) / 149,36 (OVH Public Cloud, ACN livello 2) / 266,67 €/mese (OVH SecNumCloud), + 5/10/15% per rete e bilanciatori; archiviazione 20/50/100 GB/utente su blocchi più
+          copie su oggetti. Listini letti il 16/12/2026, dopo i rincari 2026.'
+      servizi_gestione:
+        per_taglia:
+          piccolo:
+            basso: 27.78
+            centrale: 89.54
+            alto: 198.12
+          medio:
+            basso: 8.68
+            centrale: 23.88
+            alto: 55.47
+          grande:
+            basso: 2.78
+            centrale: 7.76
+            alto: 17.43
+        unita: EUR/utente/anno
+        fonte: IT-CONSIP-2860
+        autorevolezza: A
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Da modalita-esercizio.yaml, soluzioni.CARBONIO.gestione_comune.supporto_utente_anno: giornate esterne/anno × tariffa Consip (217 aggiudicata AgID / 373,10 ID 2860 «Gestione operativa» / 495,30
+          ID 2860 mix, A) ÷ utenti. Le giornate sono un''ipotesi (complessità 0.8). Servizi esterni di gestione e consulenza sulle componenti (aggiornamenti, monitoraggio, 2°/3° livello, piccoli sviluppi)
+          = giornate/anno × tariffa ÷ utenti. Giornate base (Nextcloud) 50 utenti 8/15/25, 500 utenti 25/40/70, 5.000 utenti 80/130/220, moltiplicate per la complessità della soluzione (0.8: numero di componenti
+          e ritmo dei rilasci). Tariffe Consip, fonte A (vedi ipotesi_comuni.tariffa_servizi): basso 217, centrale 373,10, alto 495,30 €/giorno. Le giornate sono un''ipotesi: nessun contratto pubblico di
+          sola gestione per utente trovato. Controlli: ISTAT, assistenza e licenze Zimbra 18.2'
+      personale_fte:
+        per_taglia:
+          piccolo:
+            basso: 0.04
+            centrale: 0.12
+            alto: 0.24
+          medio:
+            basso: 0.2
+            centrale: 0.4
+            alto: 0.68
+          grande:
+            basso: 0.8
+            centrale: 2.0
+            alto: 4.0
+        unita: FTE
+        fonte: null
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'FTE totali dell''ente = FTE per 1.000 utenti (modalita-esercizio.yaml, soluzioni.CARBONIO.gestione_comune.fte_gestione_per_1000) × utenti / 1.000. Personale dell''ente (responsabile del servizio,
+          primo livello, governo del fornitore), con i servizi esterni sopra. Valori base 50 utenti 1/3/6 (0,05-0,3 persone), 500 utenti 0,5/1/1,7, 5.000 utenti 0,2/0,5/1 per 1.000, × complessità 0.8. Prove:
+          Tribunale federale svizzero, circa 600 utenti Zimbra gestiti da una persona che segue anche altri sistemi, quindi meno di 1,7 per 1.000 (CH-BFH-2024, B, p. 25: «Für die Administration wird momentan
+          nur eine Person benötigt, die parallel dazu auch noch weitere Systeme betreut»); Eraneos: 2,25 FTE di ingegneria per openDesk in un ente di circa 1.500 persone = 1,5 per 1.000, contro 1,5 FTE
+          (1,0 per 1.000) con M365 (CH-DVS-ERANEOS, B, p. 80); DINUM: 17 E'
+      sicurezza:
+        basso: 5.0
+        centrale: 25.0
+        alto: 234.0
+        unita: EUR/utente/anno
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Valore armonizzato comune a tutte le alternative e a tutti i pilastri (modalita-esercizio.yaml, gestione_comune.sicurezza_utente_anno = armonizzazione.yaml): basso 5, centrale 25 (ipotesi),
+          alto 234 = stack di sicurezza separato di Eraneos 233,7 € (CH-DVS-ERANEOS, B). '
+    una_tantum:
+      progetto_giorni:
+        per_taglia:
+          piccolo:
+            basso: 20.0
+            centrale: 40.0
+            alto: 80.0
+          medio:
+            basso: 40.0
+            centrale: 80.0
+            alto: 150.0
+          grande:
+            basso: 40.0
+            centrale: 80.0
+            alto: 150.0
+        unita: giorni-persona
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Giornate esterne fisse di adozione della piattaforma (installazione e integrazione in proprio) dal dossier CARBONIO, economia.giorni_progetto_fissi 40/80/150 (ipotesi del dossier). Medio
+          e grande = valori del dossier. Piccolo = basso×0,5 / basso / centrale (ipotesi nostra: a 50 utenti un solo nodo senza alta affidabilità, modalita-esercizio.yaml dimensionamento 1 nodo N8). giorni_progetto_per_1000
+          NON è qui: la revisione (E-4) lo classifica come costo di uscita da Microsoft comune a tutte le destinazioni, ora nelle fasi F10, F13 e F14 di uscita-m365.yaml. Attenzione al doppio conteggio
+          con F03 (progetto dell''arrivo) e F04 (pilota) di uscita-m365.yaml: vedi norm/NOTE.md.'
+  saas:
+    disponibile: true
+    nota: 'Fornitori: Italia: Studio Storti, Zextras Carbonio SaaS, scheda ACN SA-2270 livello 1 (fino all''11/06/2028) su AWS (IA-804). UE: prezzo solo dai partner.'
+    ricorrenti:
+      canone:
+        per_taglia:
+          piccolo:
+            basso: 13.6
+            centrale: 20.0
+            alto: 129.6
+          medio:
+            basso: 13.6
+            centrale: 20.0
+            alto: 129.6
+          grande:
+            basso: 13.6
+            centrale: 20.0
+            alto: 129.6
+        unita: EUR/utente/anno
+        fonte: IT-COLLEGNO-1455-2023
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: null
+        nota: 'Tutto compreso (ospitalità e gestione). Da modalita-esercizio.yaml, soluzioni.CARBONIO.modalita.saas.canone_utente_anno. Basso: Collegno 2024-26, 13,60 €/utente/anno (IT-COLLEGNO-1455-2023,
+          A, aggiudicata). Centrale: Carugate, 8.400 € / 3 anni / circa 140 caselle = 20 € (IT-CARUGATE-2019, A). Alto: Consip PRINCO 3, bundle Gold open source 129,60 € (base d''asta). Valori dal dossier
+          CARBONIO; gli atti riguardano quasi solo la posta, non l''edizione Workspace.'
+      servizi_gestione:
+        per_taglia:
+          piccolo:
+            basso: 0.0
+            centrale: 5.0
+            alto: 15.0
+          medio:
+            basso: 0.0
+            centrale: 5.0
+            alto: 15.0
+          grande:
+            basso: 0.0
+            centrale: 5.0
+            alto: 15.0
+        unita: EUR/utente/anno
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Da modalita-esercizio.yaml, soluzioni.CARBONIO.modalita.saas.supporto_utente_anno. Assistenza di terzi oltre al servizio (integrazioni, secondo livello in lingua). Riferimento: ISTAT, assistenza
+          e licenze Zimbra 4,9 €/utente (IT-ISTAT-167-2025, A).'
+      personale_fte:
+        per_taglia:
+          piccolo:
+            basso: 0.02
+            centrale: 0.09
+            alto: 0.18
+          medio:
+            basso: 0.14
+            centrale: 0.27
+            alto: 0.54
+          grande:
+            basso: 0.7
+            centrale: 1.6
+            alto: 3.15
+        unita: FTE
+        fonte: null
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'FTE totali = FTE per 1.000 (modalita-esercizio.yaml, soluzioni.CARBONIO.modalita.saas.fte_gestione_per_1000) × utenti / 1.000. Personale dell''ente con un servizio gestito: amministrazione
+          utenti, primo livello, governo del contratto. Riferimento: M365 SaaS in un ente di circa 1.500 persone, 1,5 FTE di ingegneria = 1,0 per 1.000 (CH-DVS-ERANEOS, B, p. 80).'
+      sicurezza:
+        basso: 5.0
+        centrale: 25.0
+        alto: 234.0
+        unita: EUR/utente/anno
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Valore armonizzato comune a tutte le alternative e a tutti i pilastri (modalita-esercizio.yaml, gestione_comune.sicurezza_utente_anno = armonizzazione.yaml): basso 5, centrale 25 (ipotesi),
+          alto 234 = stack di sicurezza separato di Eraneos 233,7 € (CH-DVS-ERANEOS, B). Nel SaaS parte della protezione della posta è del fornitore; resta il valore comune per non favorire nessun pilastro.'
+    una_tantum:
+      progetto_giorni:
+        per_taglia:
+          piccolo:
+            basso: 6.0
+            centrale: 12.0
+            alto: 24.0
+          medio:
+            basso: 12.0
+            centrale: 24.0
+            alto: 45.0
+          grande:
+            basso: 12.0
+            centrale: 24.0
+            alto: 45.0
+        unita: giorni-persona
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'SaaS: 30% delle giornate fisse di adozione in proprio di CARBONIO (ipotesi nostra). Installazione, alta affidabilità e messa in sicurezza dei server sono del fornitore; restano configurazione,
+          accesso unico con la directory dell''ente, DNS, integrazione con protocollo e PEC, prove (revisione M-3: «configurazione, accesso unico, DNS: poche giornate»).'
+ingresso_da_m365:
+  F05:
+    fattore: 1.0
+    motivo: 'Il piano di uscita (F05) presuppone già l''esportazione da Entra ID verso LDAP/Keycloak con SCIM dove esiste e la nuova registrazione MFA per utente (tempo degli utenti, che nessuno strumento
+      riduce). Carbonio: AD/LDAP e SAML.'
+    fonte: null
+  F06:
+    fattore: 1.1
+    motivo: 'Il piano di uscita (F06, centrale) presuppone uno strumento commerciale che porta posta, calendari e contatti (MigrationWiz 13,04 €/utente). Per questa destinazione nessuno strumento documentato
+      porta calendari e contatti: posta con imapsync via IMAP/OAuth2, calendari e contatti con esportazione ICS/vCard utente per utente. Fattore 1,1 (ipotesi nostra, +10% di lavoro manuale per utente).
+      La documentazione Zextras indica imapsync per la posta, ICS per le agende e CSV per i contatti; la guida «Migration» è sparita dal sito.'
+    fonte:
+      url: https://docs.zextras.com/carbonio-ce/html/admincli/migration.html
+      autorevolezza: C
+      citazione: suggest imapsync as the tool
+      rif: Carbonio CE, «Migration»
+  F07:
+    fattore: 1.0
+    motivo: Condivisioni e Files si migrano solo da piattaforme Zextras; per OneDrive e SharePoint serve lo script sulla Storage REST API, già contato in nucleo_integrazione (FILE-14). Dopo lo script, lavoro
+      come nel piano.
+    fonte:
+      url: https://web.archive.org/web/20260130/https://docs.zextras.com/carbonio/html/migration/migration-from-other.html
+      autorevolezza: C
+      citazione: Shares migration is not supported when the Source is no Zextras-compatible platform.
+      rif: copia Wayback 30/01/2026
+  F08:
+    fattore: 1.0
+    motivo: 'Nessuna destinazione importa lo storico di chat e canali di Teams (CH-ZURIGO, B; uscita-m365.yaml F08): resta l''archivio esportato, come nel piano.'
+    fonte:
+      url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: nicht alle in der M365-Cloud gespeicherten Daten, wie beispielsweise bestehende Teams-Chats, in die neue Lösung überführt werden können
+      rif: CH-ZURIGO, p. 28
+  F09:
+    fattore: 1.0
+    motivo: 'Nessuno strumento di importazione per OneNote, Planner, Forms, Lists, Loop: lavoro come nel piano.'
+    fonte:
+      url: lavoro/riferimenti/kb/uscita-m365.yaml#F09
+      autorevolezza: null
+      citazione: null
+      rif: 'fedelta_persa di F09: nessun formato di esportazione completo per OneNote, Loop, Forms, Planner'
+nucleo_integrazione:
+  giorni:
+    per_taglia:
+      piccolo:
+        basso: 29.0
+        centrale: 44.5
+        alto: 123.0
+      medio:
+        basso: 30.0
+        centrale: 46.0
+        alto: 123.0
+      grande:
+        basso: 30.0
+        centrale: 47.5
+        alto: 125.0
+    unita: giorni-persona
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: null
+    nota: Somma delle voci sotto. Voci dalle celle «no» e «non_verificato» di nucleo-verifica.yaml (63 requisiti di classe nucleo, verifica cella per cella). Più le incoerenze segnalate in nucleo-verifica-note.md,
+      contate con la stessa regola. Nel pilastro SaaS le voci di infrastruttura (SIC-16, FILE-08, SIC-23, VIDEO-02) ricadono sul fornitore e vanno chieste nel capitolato.
+  voci:
+  - requisito: CHAT-04
+    come: Prova in laboratorio; se manca, chiederlo al produttore o usare la risposta automatica di assenza come stato.
+    giorni:
+      basso: 0.0
+      centrale: 1.0
+      alto: 1.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.CHAT-04: esito «non_verificato», sforzo «1 giorno di prova [stima di lavoro]». Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo,
+        centrale = punto medio, alto = massimo dell''intervallo.'
+    fonte: null
+  - requisito: VIDEO-02
+    come: Prova di carico del Videoserver (Janus) con 500 partecipanti; se non regge, integrare una videoconferenza open source che scala (LiveKit o Jitsi in cascata).
+    giorni:
+      basso: 5.0
+      centrale: 7.5
+      alto: 10.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.VIDEO-02: esito «non_verificato», sforzo «5-10 giorni-persona (dimensionamento, configurazione, prova di carico) e 1-2 server da 16 core [stima di lavoro]». Giornate
+        da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo, centrale = punto medio, alto = massimo dell''intervallo.  Non verificato, ma la prova di carico serve comunque: stesse
+        giornate.'
+    fonte:
+      url: https://raw.githubusercontent.com/jitsi/jitsi-videobridge/master/doc/relay.md
+      autorevolezza: C
+      citazione: Relays (aka secure octo) use ICE and DTLS/SRTP between each pair of bridges
+      rif: jitsi-videobridge, doc/relay.md «Setting up relays (cascaded bridges)»
+  - requisito: FILE-08
+    come: Backup a livello di storage e di database con uno strumento libero (restic o BorgBackup) e prova di ripristino; oppure il modulo Backup a pagamento per la posta.
+    giorni:
+      basso: 3.0
+      centrale: 4.0
+      alto: 5.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.FILE-08: esito «no», sforzo «3-5 giorni-persona più prove periodiche [stima di lavoro]». Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso
+        = minimo, centrale = punto medio, alto = massimo dell''intervallo.'
+    fonte: null
+  - requisito: FILE-14
+    come: Uno script sulla Storage REST API che ricrea l'albero delle cartelle; in alternativa tenere i file su Nextcloud (WebDAV) accanto alla posta Carbonio.
+    giorni:
+      basso: 5.0
+      centrale: 7.5
+      alto: 10.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.FILE-14: esito «no», sforzo «5-10 giorni-persona [stima di lavoro]». Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo, centrale
+        = punto medio, alto = massimo dell''intervallo.'
+    fonte:
+      url: https://docs.zextras.com/carbonio/html/develop/api-reference.html
+      autorevolezza: C
+      citazione: Endpoints for interacting with storage, including file upload, download, deletion, and copy operations
+      rif: API reference, REST API, Storage API
+  - requisito: EXIT-01
+    come: Estrarre l'archivio dei messaggi dal server di chat (MongooseIM, XMPP) con uno script verso JSON o HTML [da verificare sulla documentazione di MongooseIM].
+    giorni:
+      basso: 3.0
+      centrale: 4.0
+      alto: 5.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.EXIT-01: esito «no», sforzo «3-5 giorni-persona [stima di lavoro]». Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo, centrale
+        = punto medio, alto = massimo dell''intervallo.'
+    fonte: null
+  - requisito: SIC-16
+    come: Cifratura del disco del server con LUKS/dm-crypt o cifratura lato server dello storage a oggetti S3; per la posta il plugin mail_crypt di Dovecot.
+    giorni:
+      per_taglia:
+        piccolo:
+          basso: 1.0
+          centrale: 1.5
+          alto: 4.0
+        medio:
+          basso: 2.0
+          centrale: 3.0
+          alto: 4.0
+        grande:
+          basso: 2.0
+          centrale: 4.5
+          alto: 6.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.SIC-16: esito «no», sforzo «1-2 giorni-persona per server [stima di lavoro] (fonte da aggiungere: documentazione cryptsetup/LUKS)». 1-2 giornate per server × server
+        del pilastro in casa (modalita-esercizio.yaml, dettaglio: basso/centrale/alto).'
+    fonte: null
+  - requisito: SIC-23
+    come: Scrivere il 99,9% mensile, la misura e i crediti nel contratto di servizio gestito (pilastri IaaS e in casa) o nel contratto SaaS; architettura con nodi ridondanti e monitoraggio esterno della
+      disponibilità.
+    giorni:
+      basso: 0.0
+      centrale: 0.0
+      alto: 0.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.SIC-23: esito «no», sforzo «nessun costo di software; costo dell''alta affidabilità (nodi doppi) già nel modello di costo; clausola nel capitolato [stima di lavoro]».
+        Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo, centrale = punto medio, alto = massimo dell''intervallo. Zero giornate: è una clausola del contratto; l''alta
+        affidabilità (nodi doppi) è già nel dimensionamento dell''infrastruttura.'
+    fonte: null
+  - requisito: SIC-24
+    come: Affidare l'esercizio a un fornitore con ISO/IEC 27001 che pubblichi l'autovalutazione CSA STAR di livello 1 (questionario CAIQ, gratuito nel registro) e qualifichi il servizio presso ACN; nel
+      pilastro IaaS usare un'infrastruttura già qualificata ACN.
+    giorni:
+      basso: 0.0
+      centrale: 0.0
+      alto: 0.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.SIC-24: esito «non_verificato», sforzo «CSA STAR livello 1: settimane (questionario); ISO 27001 e qualificazione ACN: mesi, a carico del fornitore [stima di lavoro]».
+        Giornate da nucleo-verifica.yaml (campo sforzo, «stima di lavoro»): basso = minimo, centrale = punto medio, alto = massimo dell''intervallo. Zero giornate per l''ente: ISO 27001, CSA STAR e qualificazione
+        ACN sono a carico del fornitore del servizio (settimane o mesi).'
+    fonte:
+      url: https://cloudsecurityalliance.org/star/registry
+      autorevolezza: C
+      citazione: STAR Level 1 2,988 CAIQ 2,888
+      rif: STAR Registry, filtro per programma (autovalutazione CAIQ di livello 1)
+  - requisito: SIC-28
+    come: Commissionare una verifica EN 301 549 (o usare il modello di autovalutazione delle Linee guida AgID) sulle funzioni del nucleo, e correggere a monte le non conformità.
+    giorni:
+      basso: 10.0
+      centrale: 15.0
+      alto: 20.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'nucleo-verifica.yaml CARBONIO.SIC-28: esito «non_verificato», sforzo «10-20 giorni-persona di verifica più le correzioni [stima di lavoro]». Giornate da nucleo-verifica.yaml (campo sforzo,
+        «stima di lavoro»): basso = minimo, centrale = punto medio, alto = massimo dell''intervallo.'
+    fonte: null
+  - requisito: OFF-12
+    come: Come per le altre soluzioni con Collabora.
+    giorni:
+      basso: 2.0
+      centrale: 3.0
+      alto: 63.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Incoerenza n. segnalata in nucleo-verifica-note.md («Incoerenze trovate nelle matrici»): con la regola del nucleo la cella CARBONIO.OFF-12 sarebbe «no». Stesso motore Collabora. Basso 2 e centrale
+        3: procedura PDF/UA e validazione (veraPDF). Alto 63: più 60 giornate di sviluppo a monte del verificatore per Calc e Impress (da chiedere a TDF o Collabora).'
+    fonte:
+      url: https://help.libreoffice.org/latest/en-US/text/swriter/01/accessibility_check.html
+      autorevolezza: C
+      citazione: The Accessibility Check panel on sidebar shows a list of all issues found in the text document.
+      rif: LibreOffice 26.8 Help, Accessibility Check (Writer)
+  - requisito: POSTA-15
+    come: Provare la quarantena consultabile dall'utente; se manca, Proxmox Mail Gateway davanti all'MTA.
+    giorni:
+      basso: 0.0
+      centrale: 1.0
+      alto: 5.0
+      unita: giorni-persona
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: null
+      nota: 'Incoerenza n. segnalata in nucleo-verifica-note.md («Incoerenze trovate nelle matrici»): con la regola del nucleo la cella CARBONIO.POSTA-15 sarebbe «no». La quarantena per l''utente è «da
+        provare»: basso 0 se c''è, centrale 1 giornata di prova, alto 5 con Proxmox Mail Gateway (3-5 giornate).'
+    fonte:
+      url: https://pmg.proxmox.com/pmg-docs/pmg-admin-guide.html
+      autorevolezza: C
+      citazione: users can use LDAP and Active directory as authentication methods to access their individual Spam Quarantine
+      rif: Proxmox Mail Gateway Admin Guide, LDAP/Active Directory
+fonti_nuove:
+- id: IT-CONSIP-2878
+  titolo: Gara Tecnologie Server (ID 2878)
+  ente: Consip
+  paese: IT
+  data: '2026'
+  url: https://www.consip.it/bandi/gara-tecnologie-server-id-2878
+  tipo: documento di gara
+  indipendenza: centrale di committenza
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: false
+  sintesi: Base d'asta dei server per la PA (es. 4.495,70 € per la configurazione del lotto 3). Usata in modalita-esercizio.yaml per il pilastro in casa.
+  autorevolezza: A
+  pagine_lette: non riletta qui; accesso del 16/12/2026 nei file di origine
+  cautele: Base d'asta, non prezzo pagato; alcuni lotti deserti.
+- id: OVH-PUBLIC-CLOUD-2026
+  titolo: OVHcloud Public Cloud, listino prezzi (Italia)
+  ente: OVHcloud (fornitore)
+  paese: FR
+  data: '2026'
+  url: https://www.ovhcloud.com/it/public-cloud/prices/
+  tipo: listino
+  indipendenza: fornitore
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: false
+  sintesi: Prezzi orari e mensili delle istanze (es. b3-32 8 vCore/32 GB circa 149,36 €/mese) e dello storage. Centrale IaaS di modalita-esercizio.yaml.
+  autorevolezza: C
+  pagine_lette: non riletta qui; accesso del 16/12/2026 nei file di origine
+  cautele: Listino del produttore; IVA non indicata [da verificare].

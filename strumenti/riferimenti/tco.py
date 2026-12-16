@@ -1,18 +1,23 @@
 #!/usr/bin/env python3
-"""Modello di costo complessivo (TCO) e di costo di uscita per i documenti di riferimento (#77, #75, #81).
+"""Modello di costo complessivo (TCO) e di costo di uscita, versione 2 (#77, #83, #84; decisioni D-40, D-42).
 
-Legge, per il documento <doc> (oggi: m365):
-- dati/riferimenti/<doc>/soluzioni/*.yaml: un file per soluzione (l'incumbente e le alternative), blocco «economia»;
-  il file dell'incumbente ha anche il blocco «generali» (costo di una giornata, costo di un FTE, tasso di sconto, orizzonte);
-- dati/riferimenti/<doc>/scenari.yaml: taglie di ente.
-Scrive docs/_data/tco_<doc>.json.  Uso: python3 strumenti/riferimenti/tco.py m365
+Ingressi (dati/riferimenti/<doc>/):
+- modello/<ID>.yaml: una soluzione per file nello schema canonico (lavoro/riferimenti/kb/SCHEMA-CANONICO.md):
+  tre pilastri (in_casa, iaas, saas) con voci ricorrenti e una tantum per taglia; fattori degli strumenti di importazione
+  sulle fasi del piano di uscita da Microsoft 365; giornate per chiudere i requisiti del nucleo;
+- modello/generali.yaml: costo della giornata interna ed esterna, costo di un FTE, tasso di sconto, andamento dell'infrastruttura;
+- uscita-m365.yaml: piano di uscita da Microsoft 365 in 17 fasi, con giornate e voci per taglia e livello (prudente);
+- soluzioni/<ID>.yaml: blocco «economia.uscita» (8 categorie Digdir) per il costo di uscita DALLE alternative;
+- scenari.yaml: taglie (piccolo 50, medio 500, grande 5.000).
 
-Struttura (dalle fonti, vedi docs/riferimenti/fonti.html):
-- voci ricorrenti e una tantum come Eraneos per DVS (CH-DVS-ERANEOS, § 3.2.5): niente «illusione della licenza»;
-- il costo d'ingresso si conta solo per chi lascia l'incumbente; il costo di uscita appartiene al sistema che si lascia
-  (UNU-MERIT 2006, p. 98) ed è calcolato a parte per ogni soluzione con le 8 categorie di Digdir (NO-DIGDIR-EXIT);
-- valori attuali con il tasso di sconto; tre casi (basso, centrale, alto) per ogni parametro.
-Ogni parametro porta fonte, autorevolezza e tipo di cifra; il risultato dice quanti parametri sono ipotesi.
+Regole (fonti in docs/riferimenti/fonti.html):
+- stessi perimetri: Microsoft 365 = Office 365 E3 più ciò che serve per i dati critici (D-42); postazioni fuori perimetro;
+- in casa e IaaS hanno la stessa gestione; cambia solo l'infrastruttura (precisazione di Fabio, D-42);
+- tutti i tassi di crescita sono REALI (audit M-1); valori attuali al tasso reale;
+- il costo di passaggio da Microsoft 365 a X = piano di uscita, con le fasi ridotte o aumentate dagli strumenti di importazione
+  di X; lo stesso evento nelle tre viste (audit M-4); il costo di uscita appartiene al sistema che si lascia (UNU-MERIT 2006, p. 98).
+Viste: lock_in (principale), prudente, m365_per_sempre (solo confronto: addebita il passaggio solo all'alternativa).
+Uso: python3 strumenti/riferimenti/tco.py m365 [--paese=XX] [--tutti]
 """
 import json, sys
 from pathlib import Path
@@ -21,143 +26,164 @@ import yaml
 R = Path(__file__).resolve().parents[2]
 doc = next((a for a in sys.argv[1:] if not a.startswith("--")), "m365")
 D = R / f"dati/riferimenti/{doc}"
-sol = [yaml.safe_load(p.read_text(encoding="utf-8")) for p in sorted((D / "soluzioni").glob("*.yaml"))]
-scenari = yaml.safe_load((D / "scenari.yaml").read_text(encoding="utf-8"))
-inc = next(s for s in sol if s["soluzione"].get("incumbente"))
-ARM = yaml.safe_load((D / "armonizzazione.yaml").read_text(encoding="utf-8"))["comuni_alternative"] if (D / "armonizzazione.yaml").exists() else {}
-MODO = "dossier" if "--dossier" in sys.argv else "armonizzato"
-G = dict(inc["generali"].get("parametri", {}), orizzonte_anni=inc["generali"]["orizzonte_anni"])
 CASI = ("basso", "centrale", "alto")
-# Profilo di paese (#84): nucleo UE, Italia come estensione. Senza --paese=XX si usano i parametri nazionali italiani
-# di M365.yaml (RGS). Con --paese=XX il costo del lavoro viene da Eurostat lc_lci_lev (NACE O; se manca, il proxy del paese).
-PAESE = next((a.split("=", 1)[1].upper() for a in sys.argv if a.startswith("--paese=")), "IT")
-if PAESE != "IT":
-    P = yaml.safe_load((R / "dati/riferimenti/paesi.yaml").read_text(encoding="utf-8"))
-    prof = P["ue"] if PAESE == "UE" else P["paesi"][PAESE]
-    ora = float(prof["costo_orario_pa"]["valore"])
-    ORE_GIORNO, ORE_ANNO = 7.2, 1600  # ipotesi dichiarate: 36 ore settimanali; ore lavorate davvero in un anno
-    fonte = {"tipo_cifra": "dichiarata", "fonte": "EU-EUROSTAT-LC-LCI-LEV", "autorevolezza": "A"}
-    G["costo_giornata_persona"] = {**fonte, **{c: ora * ORE_GIORNO for c in CASI}, "nota": f"Eurostat lc_lci_lev, {PAESE}, {ora} €/ora × {ORE_GIORNO} ore"}
-    G["costo_fte_anno"] = {**fonte, **{c: ora * ORE_ANNO for c in CASI}, "nota": f"Eurostat lc_lci_lev, {PAESE}, {ora} €/ora × {ORE_ANNO} ore (ipotesi)"}
+TAGLIE = {"piccolo": "50", "medio": "500", "grande": "5000"}
 TIPI = {"misurata", "dichiarata", "stimata", "preventivo", "listino", "base d'asta", "offerta", "aggiudicata", "ipotesi"}
 errori = []
 
-def v(p, nome, caso):
-    if not isinstance(p, dict) or any(k not in p for k in CASI + ("tipo_cifra",)):
-        errori.append(f"{nome}: parametro incompleto"); return 0
-    if p["tipo_cifra"] not in TIPI:
-        errori.append(f"{nome}: tipo_cifra {p['tipo_cifra']}")
-    if p["tipo_cifra"] != "ipotesi" and not (p.get("fonte") or p.get("fonte_url")):
+leggi = lambda p: yaml.safe_load(p.read_text(encoding="utf-8"))
+sol = {p.stem: leggi(p) for p in sorted((D / "modello").glob("*.yaml")) if p.stem != "generali"}
+dossier = {p.stem: leggi(p) for p in sorted((D / "soluzioni").glob("*.yaml"))}
+G = leggi(D / "modello/generali.yaml")["parametri"]
+piano = leggi(D / "uscita-m365.yaml")
+scenari = leggi(D / "scenari.yaml")
+
+PAESE = next((a.split("=", 1)[1].upper() for a in sys.argv if a.startswith("--paese=")), "IT")
+if PAESE != "IT":
+    P = leggi(R / "dati/riferimenti/paesi.yaml")
+    prof = P["ue"] if PAESE == "UE" else P["paesi"][PAESE]
+    ora = float(prof["costo_orario_pa"]["valore"])
+    base = {"tipo_cifra": "dichiarata", "fonte": "EU-EUROSTAT-LC-LCI-LEV", "autorevolezza": "A"}
+    G["costo_giornata_persona"] = {**base, **{c: ora * 7.2 for c in CASI}}
+    G["costo_fte_anno"] = {**base, **{c: ora * 1600 for c in CASI}}
+    # giornata esterna: la tariffa europea del piano di uscita (Eraneos), finché non c'è un dato per paese
+    G["costo_giornata_esterna"] = {**piano["parametri_comuni"]["costo_gp"], "tipo_cifra": "stimata", "fonte": "CH-DVS-ERANEOS", "autorevolezza": "B"}
+
+def num(p, nome, caso, taglia=None):
+    """Valore di un parametro per caso e taglia, con i controlli di D-40."""
+    if p is None:
+        return 0.0
+    if "per_taglia" in p:
+        t = p["per_taglia"].get(taglia) or p["per_taglia"].get(TAGLIE.get(taglia, ""))
+        if t is None:
+            errori.append(f"{nome}: manca la taglia {taglia}"); return 0.0
+        q = {**p, **t}
+    else:
+        q = p
+    if any(k not in q for k in CASI):
+        errori.append(f"{nome}: parametro incompleto"); return 0.0
+    tc = q.get("tipo_cifra")
+    if tc and tc not in TIPI:
+        errori.append(f"{nome}: tipo_cifra {tc}")
+    if tc and tc != "ipotesi" and not (q.get("fonte") or q.get("fonte_url")):
         errori.append(f"{nome}: cifra senza fonte")
-    if p["tipo_cifra"] != "ipotesi" and p.get("autorevolezza") == "D":
-        errori.append(f"{nome}: fonte D non può reggere una cifra (D-40)")
-    return float(p[caso] or 0)
+    if tc and tc != "ipotesi" and q.get("autorevolezza") == "D":
+        errori.append(f"{nome}: fonte D (D-40)")
+    return float(q[caso] or 0)
 
-def qualita(e):
-    """Quanti parametri sono sostenuti da fonti A/B, quanti C, quanti ipotesi."""
-    par = [p for k, p in e.items() if k != "uscita" and isinstance(p, dict)] + [x for x in (e.get("uscita") or {}).values() if isinstance(x, dict) and "centrale" in x]
-    c = {"A/B": 0, "C": 0, "ipotesi": 0}
-    for p in par:
-        if p.get("tipo_cifra") == "ipotesi": c["ipotesi"] += 1
-        elif p.get("autorevolezza") in ("A", "B"): c["A/B"] += 1
-        else: c["C"] += 1
-    return c
+def g(k, caso):
+    return num(G[k], f"generali.{k}", caso)
 
-def parametri(e, nome, caso, taglia):
-    out = {}
-    for k, x in e.items():
-        if k in ("uscita", "modalita") or not isinstance(x, dict):
-            continue
-        if "per_taglia" in x:
-            if taglia not in x["per_taglia"]:
-                errori.append(f"{nome}.{k}: per_taglia senza {taglia}"); continue
-            x = x["per_taglia"][taglia]
-        if "centrale" in x:
-            out[k] = v(x, f"{nome}.{k}", caso)
-    return out
+def piano_taglia(taglia, caso):
+    return piano["scenari"]["risultati"][int(TAGLIE[taglia])][caso]
 
-def calcola(s, e, utenti, taglia, caso, anni):
-    """e = blocco economico (con la modalità già applicata). Restituisce le tre viste del TCO."""
-    nome = s["soluzione"]["id"]
-    g = {k: v(G[k], f"generali.{k}", caso) for k in ("costo_giornata_persona", "costo_fte_anno", "tasso_sconto", "costo_giornata_esterna")}
-    gg, r, ge = g["costo_giornata_persona"], g["tasso_sconto"], g["costo_giornata_esterna"]
-    p = parametri(e, nome, caso, taglia)
-    ric = {
-        "licenze e abbonamenti": p.get("canone_utente_anno", 0) * utenti,
-        "ospitalità e infrastruttura": p.get("ospitalita_utente_anno", 0) * utenti,
-        "supporto e assistenza": p.get("supporto_utente_anno", 0) * utenti,
-        "gestione interna": p.get("fte_gestione_per_1000", 0) * utenti / 1000 * g["costo_fte_anno"],
-        "sicurezza e conformità aggiuntive": p.get("sicurezza_utente_anno", 0) * utenti,
+def passaggio(sid, taglia, caso):
+    """Costo di passare da Microsoft 365 alla soluzione sid (per sid = M365: piano di uscita senza riduzioni)."""
+    pt = piano_taglia(taglia, caso)
+    pc = piano["parametri_comuni"]
+    gp_piano, gu_piano = float(pc["costo_gp"][caso]), float(pc["costo_gu"][caso])
+    ge, gg = g("costo_giornata_esterna", caso), g("costo_giornata_persona", caso)
+    fasi = pt["fasi_giorni_persona"]
+    fatt = {f: float(((sol.get(sid) or {}).get("ingresso_da_m365") or {}).get(f, {}).get("fattore", 1.0)) for f in fasi}
+    quota = sum(fasi[f] * fatt[f] for f in fasi) / sum(fasi.values())
+    v = pt["voci_eur"]
+    voci = {
+        "progetto (fasi del piano di uscita)": v["progetto_gp"] * quota * ge / gp_piano,
+        "tempo degli utenti (formazione e apprendimento)": v["tempo_utenti"] * gg / gu_piano,
+        "docenza": v["docenza"],
+        "doppie licenze durante il passaggio": v["doppie_licenze"],
+        "licenze residue": v["licenze_residue"],
+        "strumenti e archivio": v["strumenti"] + v["archivio_un_anno"],
     }
-    # rincari documentati dei listini dell'incumbente (licenze e sicurezza vendute dal produttore), anno per anno
-    if s["soluzione"].get("incumbente") and "rincaro_annuo_incumbente" not in G:
-        errori.append("generali.rincaro_annuo_incumbente mancante (audit M-1)")
-    esc = v(G["rincaro_annuo_incumbente"], "generali.rincaro_annuo_incumbente", caso) if s["soluzione"].get("incumbente") and "rincaro_annuo_incumbente" in G else 0.0
-    soggetti = ric["licenze e abbonamenti"] + ric["sicurezza e conformità aggiuntive"]
-    altri = sum(ric.values()) - soggetti
-    ricorrenti = sum((soggetti * (1 + esc) ** (t - 1) + altri) / (1 + r) ** t for t in range(1, anni + 1))
-    entra = {}
-    if not s["soluzione"].get("incumbente"):
-        canone_inc = v(inc["economia"]["canone_utente_anno"], "incumbente.canone_utente_anno", caso)
-        entra = {
-            "migrazione dei dati": p.get("migrazione_utente", 0) * utenti,
-            "formazione": p.get("giorni_formazione_utente", 0) * utenti * gg,
-            "progetto e integrazione": (p.get("giorni_progetto_fissi", 0) + p.get("giorni_progetto_per_1000", 0) * utenti / 1000) * ge,  # tariffe esterne (audit M-5)
-            "calo di produttività": p.get("ore_produttivita_persa_utente", 0) * utenti * gg / 8,
-            "doppio esercizio": p.get("mesi_doppio_esercizio", 0) / 12 * canone_inc * utenti,
-        }
-    usc = {}
-    for cat, x in (e.get("uscita") or {}).items():
-        if not (isinstance(x, dict) and "centrale" in x):
-            continue  # note di sintesi, non parametri
-        val = v(x, f"{nome}.uscita.{cat}", caso)
-        usc[cat] = val * utenti * gg if "giorni" in str(x.get("unita", "")) else val * utenti
-    usc_att = sum(usc.values()) / (1 + r) ** anni
-    ing = sum(entra.values())
-    viste = {
-        # A. lock-in all'incumbente (UNU-MERIT 2006 p. 98; Teknologirådet 2002): il costo di passaggio è il costo di uscita
-        #    del sistema che si lascia; ogni soluzione porta il proprio costo di uscita a fine periodo
-        "lock_in": ricorrenti + usc_att,
-        # B. prudente: il passaggio pesa sull'alternativa, più il costo di uscita di ciascuna (LG AgID, circ. 63/2013)
-        "prudente": ricorrenti + ing + usc_att,
-        # C. senza costo di uscita (solo come confronto)
-        "senza_uscita": ricorrenti + ing,  # «Microsoft 365 per sempre»: non è un risultato (audit M-4)
-    }
-    return {"ricorrenti_anno": {k: round(x) for k, x in ric.items()}, "rincaro_annuo": esc,
-            "una_tantum_ingresso": {k: round(x) for k, x in entra.items()}, "ingresso_totale": round(ing),
-            "uscita": {k: round(x) for k, x in usc.items()}, "uscita_totale": round(sum(usc.values())), "uscita_per_utente": round(sum(usc.values()) / utenti),
-            "viste": {k: {"totale": round(x), "per_utente_anno": round(x / utenti / anni)} for k, x in viste.items()}}
+    return voci, quota
 
-def varianti(s):
-    e = s["economia"]
-    base = {k: x for k, x in e.items() if k != "modalita"}
-    out = [("predefinita", base)]
-    for nome, par in (e.get("modalita") or {}).items():
-        if isinstance(par, dict):
-            out.append((nome, {**base, **{k: x for k, x in par.items() if isinstance(x, dict)}}))
-    return out
+def ricorrenti(sid, pil, taglia, caso, anni, r):
+    """Valore attuale dei costi ricorrenti di un pilastro."""
+    s = sol[sid]
+    p = s["pilastri"][pil]
+    u = scenari_utenti[taglia]
+    rv = p["ricorrenti"]
+    pre = f"{sid}.{pil}"
+    canone = num(rv.get("canone"), f"{pre}.canone", caso, taglia) * u
+    infra = num(rv.get("infrastruttura"), f"{pre}.infrastruttura", caso, taglia) * u
+    serv = num(rv.get("servizi_gestione"), f"{pre}.servizi_gestione", caso, taglia) * u
+    sic = num(rv.get("sicurezza"), f"{pre}.sicurezza", caso, taglia) * u
+    pers = num(rv.get("personale_fte"), f"{pre}.personale_fte", caso, taglia) * g("costo_fte_anno", caso)
+    e_lic = num(s.get("rincaro_licenze"), f"{sid}.rincaro_licenze", caso) if sid == "M365" else 0.0
+    e_inf = g("andamento_infrastruttura", caso)
+    # per Microsoft 365 la sicurezza (passaggio a E5) è una licenza Microsoft: segue il rincaro delle licenze
+    lic = canone + (sic if sid == "M365" else 0)
+    altri = serv + pers + (0 if sid == "M365" else sic)
+    pv = sum((lic * (1 + e_lic) ** (t - 1) + infra * (1 + e_inf) ** (t - 1) + altri) / (1 + r) ** t for t in range(1, anni + 1))
+    anno1 = {"licenze e abbonamenti": canone, "infrastruttura": infra, "servizi di gestione": serv,
+             "sicurezza": sic, "personale interno": pers}
+    return pv, {k: round(x) for k, x in anno1.items()}
 
+def uscita_da(sid, taglia, caso):
+    """Costo di uscita dalla soluzione alla fine del periodo."""
+    if sid == "M365":
+        voci, _ = passaggio("M365", taglia, caso)
+        return sum(voci.values())
+    u, gg = scenari_utenti[taglia], g("costo_giornata_persona", caso)
+    tot = 0.0
+    for cat, x in ((dossier.get(sid) or {}).get("economia", {}).get("uscita") or {}).items():
+        if isinstance(x, dict) and ("centrale" in x or "per_taglia" in x):
+            val = num(x, f"{sid}.uscita.{cat}", caso, taglia)
+            tot += val * u * gg if "giorni" in str(x.get("unita", "")) else val * u
+    return tot
+
+def una_tantum(sid, pil, taglia, caso):
+    """Adozione della piattaforma (oltre al piano di passaggio) e chiusura dei requisiti del nucleo."""
+    s, ge = sol[sid], g("costo_giornata_esterna", caso)
+    ut = s["pilastri"][pil].get("una_tantum") or {}
+    pt = piano_taglia(taglia, caso)
+    # le giornate di progetto della piattaforma si sovrappongono alle fasi F03 e F04 del piano: si conta la parte in più
+    gior = num(ut.get("progetto_giorni"), f"{sid}.{pil}.progetto_giorni", caso, taglia)
+    gior = max(0.0, gior - pt["fasi_giorni_persona"].get("F03", 0) - pt["fasi_giorni_persona"].get("F04", 0))
+    hw = num(ut.get("hardware_iniziale"), f"{sid}.{pil}.hardware_iniziale", caso, taglia)
+    nuc = num((s.get("nucleo_integrazione") or {}).get("giorni"), f"{sid}.nucleo_integrazione", caso, taglia)
+    return {"adozione della piattaforma": gior * ge, "hardware iniziale": hw, "chiusura dei requisiti del nucleo": nuc * ge}
+
+scenari_utenti = {s["id"]: s["utenti"] for s in scenari["scenari"]}
 ORIZZONTI = [5, 7, 10]
 ris = []
 for anni in ORIZZONTI:
-    for sc in scenari["scenari"]:
-        for s in sol:
-            for mod, e in varianti(s):
-                if MODO == "armonizzato" and not s["soluzione"].get("incumbente"):
-                    e = {**e, **ARM}
-                r = {"anni": anni, "scenario": sc["id"], "utenti": sc["utenti"], "soluzione": s["soluzione"]["id"], "nome": s["soluzione"]["nome"], "modalita": mod}
+    for taglia, u in scenari_utenti.items():
+        for sid, s in sol.items():
+            for pil, p in s["pilastri"].items():
+                if not p.get("disponibile"):
+                    continue
+                riga = {"anni": anni, "scenario": taglia, "utenti": u, "soluzione": sid, "nome": s["nome"], "pilastro": pil}
                 for caso in CASI:
-                    r[caso] = calcola(s, e, sc["utenti"], sc["id"], caso, anni)
-                ris.append(r)
+                    r = g("tasso_sconto", caso)
+                    pv, anno1 = ricorrenti(sid, pil, taglia, caso, anni, r)
+                    usc_fine = uscita_da(sid, taglia, caso)
+                    usc = usc_fine / (1 + r) ** anni
+                    if sid == "M365":
+                        ing, quota, ut = {}, 1.0, {}
+                        viste = {"lock_in": pv + usc, "prudente": pv + usc, "m365_per_sempre": pv}
+                    else:
+                        ing, quota = passaggio(sid, taglia, caso)
+                        ut = una_tantum(sid, pil, taglia, caso)
+                        viste = {"lock_in": pv + sum(ut.values()) + usc,   # il passaggio è l'uscita di Microsoft 365
+                                 "prudente": pv + sum(ing.values()) + sum(ut.values()) + usc,
+                                 "m365_per_sempre": pv + sum(ing.values()) + sum(ut.values())}
+                    riga[caso] = {"ricorrenti_anno1": anno1, "passaggio": {k: round(x) for k, x in ing.items()},
+                                  "quota_fasi_con_strumenti": round(quota, 3), "una_tantum": {k: round(x) for k, x in ut.items()},
+                                  "uscita_a_fine_periodo": round(usc_fine),
+                                  "viste": {k: {"totale": round(x), "per_utente_anno": round(x / u / anni)} for k, x in viste.items()}}
+                ris.append(riga)
 if errori:
-    sys.exit("\n".join(sorted(set(errori))))
-out = {"paese": PAESE, "modo": MODO, "armonizzazione": ARM, "aggiornato": scenari["aggiornato"], "orizzonti": ORIZZONTI, "viste": {"lock_in": "il costo di passaggio è il costo di uscita del sistema che si lascia (UNU-MERIT 2006, p. 98); ogni soluzione porta il proprio costo di uscita", "prudente": "il passaggio pesa sull'alternativa, più il costo di uscita di ciascuna", "senza_uscita": "solo per confronto"}, "scenari": scenari["scenari"],
-       "soluzioni": [{"id": s["soluzione"]["id"], "nome": s["soluzione"]["nome"], "incumbente": bool(s["soluzione"].get("incumbente")),
-                      "qualita_parametri": qualita(s["economia"])} for s in sol],
+    sys.exit("\n".join(sorted(set(errori))[:80]))
+out = {"versione": 2, "paese": PAESE, "orizzonti": ORIZZONTI, "scenari": scenari["scenari"],
+       "viste": {"lock_in": "principale: il passaggio è il costo di uscita di Microsoft 365 (UNU-MERIT 2006, p. 98); ogni soluzione porta il proprio costo di uscita a fine periodo",
+                 "prudente": "il passaggio pesa anche sull'alternativa, più il costo di uscita di ciascuna",
+                 "m365_per_sempre": "solo per confronto: addebita il passaggio all'alternativa e ignora che anche restare lascia un costo di uscita"},
+       "soluzioni": [{"id": k, "nome": v["nome"], "pilastri": [p for p, x in v["pilastri"].items() if x.get("disponibile")]} for k, v in sol.items()],
        "risultati": ris}
-(R / f"docs/_data/tco_{doc}{'' if MODO == 'armonizzato' else '_dossier'}{'' if PAESE == 'IT' else '_' + PAESE.lower()}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
-for r in ris:
-    if r["anni"] != 5 and "--tutti" not in sys.argv:
+(R / f"docs/_data/tco_{doc}{'' if PAESE == 'IT' else '_' + PAESE.lower()}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+for x in ris:
+    if x["anni"] != 5 and "--tutti" not in sys.argv:
         continue
-    c = r["centrale"]["viste"]
-    print(f"{r['anni']:2}a {r['scenario']:8} {r['nome'][:30]:30} {r['modalita'][:16]:16} €/u/a lock-in {c['lock_in']['per_utente_anno']:>5}  prudente {c['prudente']['per_utente_anno']:>5}  senza uscita {c['senza_uscita']['per_utente_anno']:>5}")
+    c = x["centrale"]["viste"]
+    print(f"{x['anni']:2}a {x['scenario']:7} {x['soluzione']:11} {x['pilastro']:7} lock-in {c['lock_in']['per_utente_anno']:>6}  prudente {c['prudente']['per_utente_anno']:>6}  per sempre {c['m365_per_sempre']['per_utente_anno']:>6}")

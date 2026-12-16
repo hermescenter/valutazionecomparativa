@@ -1,0 +1,166 @@
+# M365: economia nello schema canonico (lavoro/riferimenti/kb/SCHEMA-CANONICO.md), generato il 16/12/2026 (#77, D-42). Provenienza e conflitti in norm/NOTE.md.
+id: M365
+nome: 'Microsoft 365 nel perimetro D-42 (Office 365 E3: suite, posta, file, collaborazione; postazioni e sistema operativo fuori perimetro)'
+pilastri:
+  in_casa:
+    disponibile: false
+    motivo_se_no: 'Fuori confronto: Office/Exchange/SharePoint Server in casa non sono la soluzione in uso valutata (#77).'
+  iaas:
+    disponibile: false
+    motivo_se_no: Microsoft 365 non si installa su un IaaS dell'ente.
+  saas:
+    disponibile: true
+    ricorrenti:
+      canone:
+        basso: 191.76
+        centrale: 215.8
+        alto: 304.59
+        unita: EUR/utente/anno
+        fonte: IT-FIRENZE-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: M365 E3 Unified Existing Customer Sub Per User AAD-33204 461 D 12 24,90 €
+        nota: 'Da dati/riferimenti/m365/soluzioni/M365.yaml economia.canone_utente_anno (già corretto: revisione E-10, E-11 opzione A, perimetro D-42). Corretto dalla revisione indipendente del 16/12/2026
+          (lavoro/riferimenti/kb/audit-tco.md, E-10, E-11, opzione A per D-42 punto 3): stesso perimetro delle alternative (suite, posta, file, collaborazione; sistema operativo e postazioni fuori perimetro):
+          Office 365 E3. Centrale 298,80 € (M365 E3, Firenze EA9, A) × 26/36 = prezzo O365 E3 dopo luglio 2026 (ipotesi su A e C); basso: O365 E3 ricavato da EA9 e EA6 (A); alto: AICS EA7 (A, preventivo).'
+      servizi_gestione:
+        basso: 66.7
+        centrale: 91.7
+        alto: 116.7
+        unita: EUR/utente/anno
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: dichiarata
+        citazione: Für spezialisierte Betriebsunterstützung und M365‑Engineering werden jährlich rund 13 % der direkt M365 zugewiesenen Kosten eingesetzt.
+        nota: 'Da M365.yaml economia.supporto_utente_anno. Revisione E-12: nessuna correzione ma [da verificare] con i «servizi connessi» della convenzione EA (costi svizzeri). Consulenza esterna sul servizio:
+          ente grande 7% di circa 5,16 M CHF / 5.800 = 62 CHF; ente medio 13% di 1,255 M CHF / 1.500 = 109 CHF (§ 3.5.2.4 p. 50 e § 3.5.3 p. 72; nostro calcolo, 1 CHF = 1,0729 EUR). Centrale = media. Costi
+          svizzeri: in Italia probabilmente più bassi [da verificare]. I servizi connessi della convenzione EA non sono stati letti [da verificare].'
+      personale_fte:
+        per_taglia:
+          piccolo:
+            basso: 0.05
+            centrale: 0.05
+            alto: 0.07
+          medio:
+            basso: 0.5
+            centrale: 0.5
+            alto: 0.68
+          grande:
+            basso: 5.0
+            centrale: 5.0
+            alto: 6.8
+        unita: FTE
+        fonte: CH-DVS-ERANEOS
+        autorevolezza: B
+        tipo_cifra: dichiarata
+        citazione: Im Kostenmodell sind für Engineering & Integration aktuell rund 1.5 FTE ausgewiesen.
+        nota: 'FTE totali = FTE per 1.000 (M365.yaml economia.fte_gestione_per_1000: 1,0/1,0/1,36, revisione E-11) × utenti / 1.000. Lineare: nessuna fonte dà un minimo per gli enti piccoli (le alternative
+          invece hanno un minimo per taglia in modalita-esercizio.yaml): asimmetria segnalata in norm/NOTE.md.'
+      sicurezza:
+        basso: 35.45
+        centrale: 172.33
+        alto: 235.44
+        unita: EUR/utente/anno
+        fonte: IT-FIRENZE-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: M365 E5 Unified Existing Customer Sub Per User AAD-33168 6 D 12 39,76 €
+        nota: 'Da M365.yaml economia.sicurezza_utente_anno: passaggio O365 E3→E5 per Customer Key e Lockbox (dati critici, ACN 11_C) più backup esterno 45,50 €. Revisione E-11: per un ente con soli dati
+          ordinari basterebbe il backup (interruttore per taglia, decisione di Fabio aperta): qui non applicato. Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md,
+          E-11): passaggio da O365 E3 a O365 E5 per Customer Key e Lockbox (126,83 €, listini C) più backup esterno (45,50 €, EFK ed Eraneos). Serve per i dati critici (ACN 11_C); per un ente con soli dati
+          ordinari basterebbe il backup.'
+    una_tantum:
+      progetto_giorni:
+        basso: 0.0
+        centrale: 0.0
+        alto: 0.0
+        unita: giorni-persona
+        fonte: null
+        autorevolezza: null
+        tipo_cifra: ipotesi
+        citazione: null
+        nota: 'Soluzione in uso: nessuna adozione (M365.yaml economia.giorni_progetto_fissi = 0). DPIA e configurazione privacy sono in costi_aggiuntivi di M365.yaml.'
+rincaro_licenze:
+  basso: -0.0016
+  centrale: 0.01
+  alto: 0.048
+  unita: frazione annua, reale
+  fonte: EU-EUROSTAT-HICP-AIND
+  autorevolezza: C
+  tipo_cifra: ipotesi
+  citazione: 'EA, CP00, INX_A_AVG: 2016 100.23; 2017 101.78; 2019 104.8; 2020 105.06; 2021 107.78; 2022 116.82; 2025 128.75'
+  nota: 'Rincaro REALE dei listini Microsoft (revisione M-1): e_reale = (1 + e_nominale) / (1 + π) − 1, con π = HICP medio annuo dell''area dell''euro nello stesso periodo (Eurostat prc_hicp_aind, indice
+    medio annuo 2015 = 100, A, letto il 16/12/2026; l''ultimo anno disponibile è il 2025, quindi i periodi che finiscono nel 2026 usano π fino al 2025). Nominali da modalita-esercizio.yaml m365_rincari
+    (listini C, Consip A). Basso -0.0016: O365 E3 (il prodotto del perimetro D-42) in USD 2016→2026, +2,66%/anno nominale, contro HICP 2016-2025 +2.82%/anno: la serie più lunga. Centrale 0,01: le serie
+    in euro e Consip deflazionate stanno tra −1,1% e +0,9% (vedi calcoli); si prende +1% per i rincari fuori listino (fine degli sconti di volume EA dal 01/11/2025, separazione di Teams, passaggi obbligati),
+    come la revisione E-10. Arrotondato per eccesso dal massimo misurato in euro (O365 E3 EUR +0,87%). Alto 0.0480: 7% nominale (alto di modalita-esercizio.yaml: aumenti a scalini del 2026, amministrazioni
+    federali tedesche fino a +41,7% al rinnovo, A) deflazionato con l''HICP 2025 (2,1%), l''anno prima degli aumenti. Il 4% nominale centrale di modalita-esercizio.yaml, deflazionato con l''HICP dei suoi
+    periodi (2020-2025 +4,15%, 2022-2025 +3,30%), dà tra −0,1% e +0,7%: coerente con il centrale. Vale per canone e sicurezza (licenze Microsoft); il backup di terzi (45,50 €) andrebbe con l''andamento
+    del lavoro (revisione M-2).'
+  calcoli:
+  - serie: O365 E3 USD 2016→2026 (20→26), +2,66%/anno
+    nominale: 0.0266
+    hicp_periodo: 2016-2025
+    hicp_medio_annuo: 0.0282
+    reale: -0.0016
+  - serie: M365 E3 USD 2017→2026 (32→39), +2,24%/anno
+    nominale: 0.0224
+    hicp_periodo: 2017-2025
+    hicp_medio_annuo: 0.0298
+    reale: -0.0072
+  - serie: O365 E3 EUR 09/2020→07/2026 (19,70→26,27), +5,06%/anno
+    nominale: 0.0506
+    hicp_periodo: 2020-2025
+    hicp_medio_annuo: 0.0415
+    reale: 0.0087
+  - serie: M365 E3 EUR 02/2021→07/2026 (31,50→37,78), +3,41%/anno
+    nominale: 0.0341
+    hicp_periodo: 2021-2025
+    hicp_medio_annuo: 0.0454
+    reale: -0.0109
+  - serie: Consip EA5→EA9 M365 E3 (2019-2025), +3,38%/anno
+    nominale: 0.0338
+    hicp_periodo: 2019-2025
+    hicp_medio_annuo: 0.0349
+    reale: -0.0011
+  - serie: Consip EA6→EA9 M365 E3 (2022-2025), +3,98%/anno
+    nominale: 0.0398
+    hicp_periodo: 2022-2025
+    hicp_medio_annuo: 0.0329
+    reale: 0.0066
+fonti_nuove:
+- id: EU-EUROSTAT-HICP-AIND
+  titolo: HICP - annual data (average index and rate of change)
+  ente: Eurostat
+  paese: UE
+  data: '2026-02-06'
+  url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table
+  altri_url:
+  - nome: API JSON usata
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&geo=EA&coicop=CP00&unit=RCH_A_AVG&unit=INX_A_AVG&sinceTimePeriod=2010
+  licenza: CC BY 4.0
+  tipo: statistica ufficiale
+  indipendenza: governo
+  ambito: costi
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: '2026-12-16'
+  sintesi: Indice armonizzato dei prezzi al consumo dell'area dell'euro, media annua (2015 = 100) e variazione annua. Serve a togliere l'inflazione dai rincari nominali dei listini.
+  numeri:
+  - 'EA CP00 indice medio: 2016 100,23; 2017 101,78; 2019 104,80; 2020 105,06; 2021 107,78; 2022 116,82; 2023 123,15; 2024 126,07; 2025 128,75'
+  - 'EA CP00 variazione media annua: 2016 0,2; 2017 1,5; 2018 1,8; 2019 1,2; 2020 0,3; 2021 2,6; 2022 8,4; 2023 5,4; 2024 2,4; 2025 2,1 %'
+  uso: Deflatore dei rincari nominali di Microsoft 365 (rincaro_licenze reale, revisione M-1).
+  cautele: 'Ultimo anno disponibile il 16/12/2026: 2025 (aggiornamento del 06/02/2026). EA = area dell''euro a composizione variabile.'
+  autorevolezza: A
+  pagine_lette: serie EA, CP00, INX_A_AVG e RCH_A_AVG 2010-2025 (JSON)
+  citazioni:
+  - afferma: HICP EA 2025 = 128,75 (2015 = 100)
+    testo: INX_A_AVG 2025 128.75
+    rif: prc_hicp_aind, geo EA, coicop CP00
+  - afferma: inflazione 2025 2,1%
+    testo: RCH_A_AVG 2025 2.1
+    rif: prc_hicp_aind, geo EA, coicop CP00
+  copia: scratchpad della sessione (file JSON non salvato nel repository)
+  sha256: 1ae90af4e60a925d344607d59eb20a6d2a21a0e23a159662eb6c1f3bae812582
