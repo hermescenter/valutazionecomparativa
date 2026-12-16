@@ -74,6 +74,19 @@ Oggi la base ha {{ site.data.fonti.conteggi.per_autorevolezza.A }} fonti A, {{ s
 - Gli **studi dei produttori** non entrano nel TCO.
 - Le fonti con licenza aperta (BFH 2024 in CC BY 4.0, Monaco in CC BY-SA 4.0) si possono riprendere nel testo con attribuzione; le altre si citano e si riformulano.
 
+## Le cifre di costo raccolte
+
+Ogni cifra di costo o di sforzo trovata nelle fonti, con il suo **tipo**: *misurata* (consuntivo), *dichiarata* (in un atto ufficiale), *stimata* (prima della decisione), *preventivo*, *offerta*, *listino*, *base d'asta*, *aggiudicata*. Le cifre non sono confrontabili tra loro senza leggere la scheda della fonte: perimetro, anni e postazioni cambiano. Servono al modello di costo dei documenti di riferimento ([#77]({{ site.repo }}/issues/77)).
+
+<details><summary>Mostra la tabella delle cifre</summary>
+
+<table class="small">
+<thead><tr><th>fonte</th><th>aut.</th><th>voce</th><th>valore</th><th>periodo</th><th>postazioni</th><th>tipo</th><th>rif.</th></tr></thead>
+<tbody>
+{% for f in site.data.fonti.fonti %}{% for c in f.dati_costo %}<tr><td><a href="#{{ f.id }}">{{ f.id }}</a></td><td>{{ f.autorevolezza }}</td><td>{{ c.voce }}</td><td>{{ c.valore }} {{ c.unita }}</td><td>{{ c.periodo }}</td><td>{{ c.postazioni }}</td><td>{{ c.tipo_cifra }}</td><td>{{ c.rif }}</td></tr>
+{% endfor %}{% endfor %}</tbody></table>
+</details>
+
 ## Le fonti, per ambito
 
 Legenda delle parti del metodo: {% for m in site.data.fonti.metodo %}**{{ m[0] }}** {{ m[1] }}{% unless forloop.last %} · {% endunless %}{% endfor %}.
@@ -86,6 +99,7 @@ Legenda delle parti del metodo: {% for m in site.data.fonti.metodo %}**{{ m[0] }
 <p class="small mb-2"><strong>autorevolezza {{ f.autorevolezza }}</strong> · {{ f.ente }} · {{ f.paese }} · {{ f.data_it }} · {{ f.tipo }} · <em>{{ f.indipendenza }}</em>{% if f.licenza %} · licenza {{ f.licenza }}{% endif %} · copre: {% if f.copre.size == 0 %}alternative{% else %}{{ f.copre | join: ", " | replace: "m365", "Microsoft 365" | replace: "gw", "Google Workspace" }}{% endif %} · metodo: {{ f.metodo | join: " " }}{% if f.verificato_il != "" %} · verificata il {{ f.verificato_il }}{% else %} · <strong>[da verificare]</strong>{% endif %}</p>
 <p>{{ f.sintesi }}</p>
 {% if f.numeri %}<ul class="small">{% for n in f.numeri %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+{% if f.citazioni %}<details class="small mb-2"><summary>Citazioni dall'originale ({{ f.citazioni.size }}){% if f.pagine_lette %} · lette: {{ f.pagine_lette }}{% endif %}</summary><ul>{% for c in f.citazioni %}<li>{{ c.afferma }}: «{{ c.testo }}» ({{ c.rif }})</li>{% endfor %}</ul></details>{% endif %}
 <p><strong>Nel metodo:</strong> {{ f.uso }}</p>
 {% if f.cautele %}<p class="small"><strong>Cautele:</strong> {{ f.cautele }}</p>{% endif %}
 {% if f.altri_url %}<p class="small">Altri documenti: {% for u in f.altri_url %}<a href="{{ u.url }}">{{ u.nome }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
