@@ -1,0 +1,1920 @@
+{
+ "modo": "dossier",
+ "armonizzazione": {
+  "migrazione_utente": {
+   "basso": 8.45,
+   "centrale": 233,
+   "alto": 1663,
+   "unita": "EUR/utente",
+   "tipo_cifra": "misurata",
+   "fonte": "EU-UNU-MERIT-2006",
+   "autorevolezza": "B",
+   "nota": "basso: Carugate, 1.098 € per migrare 130 caselle (IT-CARUGATE-2019, A, offerta); centrale: comuni dell'Alto Adige, 660 k€ su 2.829 PC; alto: Provincia di Pisa, 199,5 k€ su 120 postazioni (UNU-MERIT 2006, misurate). Le cifre UNU-MERIT possono includere parte della formazione: il doppio conteggio va contro le alternative."
+  },
+  "giorni_formazione_utente": {
+   "basso": 0.5,
+   "centrale": 1,
+   "alto": 4.5,
+   "unita": "giorni/utente",
+   "tipo_cifra": "dichiarata",
+   "fonte": "FI-OM-OPENOFFICE",
+   "autorevolezza": "B",
+   "nota": "basso: Århus, mezza giornata (DK-TEKNOLOGIRAADET-2002, B); centrale: Ministero della Giustizia finlandese, un giorno di corso base (B); alto: Eraneos per DVS, 4–5 giorni a persona (CH-DVS-ERANEOS, B, stima ex ante per il cambio completo)."
+  },
+  "ore_produttivita_persa_utente": {
+   "basso": 0,
+   "centrale": 30,
+   "alto": 48,
+   "unita": "ore/utente",
+   "tipo_cifra": "misurata",
+   "fonte": "EU-UNU-MERIT-2006",
+   "autorevolezza": "B",
+   "nota": "basso: il progetto COSPA (32 settimane) non trova differenze significative di produttività (EU-UNU-MERIT-2006 e metodi-tco, B); centrale: autoformazione misurata nella Provincia di Pisa, 3.600 ore su 120 postazioni; alto: Eraneos, 48 ore (B, stima)."
+  },
+  "mesi_doppio_esercizio": {
+   "basso": 6,
+   "centrale": 12,
+   "alto": 48,
+   "unita": "mesi",
+   "tipo_cifra": "ipotesi",
+   "fonte": "DE-SH-LANDTAG",
+   "autorevolezza": "A",
+   "nota": "basso: Schleswig-Holstein ha spostato oltre 40.000 caselle in sei mesi (comunicato del Land, 06/10/2025); alto: Eraneos, introduzione in 4–8 anni con esercizio parallelo (B); centrale 12 mesi è un'ipotesi intermedia, da sostituire con un dato misurato."
+  },
+  "sicurezza_utente_anno": {
+   "basso": 5,
+   "centrale": 25,
+   "alto": 234,
+   "unita": "EUR/utente/anno",
+   "tipo_cifra": "ipotesi",
+   "fonte": "CH-DVS-ERANEOS",
+   "autorevolezza": "B",
+   "nota": "Componenti da aggiungere per pareggiare il livello di sicurezza chiesto da ACN per i dati critici (backup fuori dal fornitore, protezione della posta, registri). Le chiavi restano all'ente perché il servizio è ospitato dall'ente o da un fornitore scelto: non serve l'equivalente di Customer Key e Lockbox. Alto: lo stack di sicurezza separato stimato da Eraneos (233,7 €/utente/anno, B), che include anche la protezione delle postazioni, fuori dal perimetro; centrale e basso sono ipotesi."
+  }
+ },
+ "aggiornato": "2026-12-16",
+ "orizzonte_anni": 5,
+ "scenari": [
+  {
+   "id": "piccolo",
+   "utenti": 50,
+   "descrizione": "comune piccolo o ente con 50 postazioni"
+  },
+  {
+   "id": "medio",
+   "utenti": 500,
+   "descrizione": "comune medio, ASL piccola, ente regionale"
+  },
+  {
+   "id": "grande",
+   "utenti": 5000,
+   "descrizione": "regione, città metropolitana, ministero"
+  }
+ ],
+ "soluzioni": [
+  {
+   "id": "CARBONIO",
+   "nome": "Zextras Carbonio (Community Edition ed edizioni Email/Workspace), con Carbonio Docs, Chats e Videoserver",
+   "incumbente": false,
+   "qualita_parametri": {
+    "A/B": 3,
+    "C": 0,
+    "ipotesi": 16
+   }
+  },
+  {
+   "id": "LASUITE",
+   "nome": "La Suite numérique (DINUM, Francia), da reinstallare in proprio",
+   "incumbente": false,
+   "qualita_parametri": {
+    "A/B": 3,
+    "C": 0,
+    "ipotesi": 16
+   }
+  },
+  {
+   "id": "M365",
+   "nome": "Microsoft 365 (suite in uso nella PA italiana)",
+   "incumbente": true,
+   "qualita_parametri": {
+    "A/B": 9,
+    "C": 0,
+    "ipotesi": 10
+   }
+  },
+  {
+   "id": "NEXTCLOUD",
+   "nome": "Nextcloud Hub + Nextcloud Office",
+   "incumbente": false,
+   "qualita_parametri": {
+    "A/B": 1,
+    "C": 0,
+    "ipotesi": 18
+   }
+  },
+  {
+   "id": "OPENDESK",
+   "nome": "openDesk (ZenDiS GmbH), Community Edition ed Enterprise Edition",
+   "incumbente": false,
+   "qualita_parametri": {
+    "A/B": 10,
+    "C": 0,
+    "ipotesi": 9
+   }
+  },
+  {
+   "id": "SH-STACK",
+   "nome": "Stack modulare del Land Schleswig-Holstein (LibreOffice + Collabora Online, Open-Xchange App Suite, Nextcloud, UCS/Nubus, OpenTalk o Jitsi, Matrix/Element, xWiki, Linux, A12)",
+   "incumbente": false,
+   "qualita_parametri": {
+    "A/B": 6,
+    "C": 1,
+    "ipotesi": 12
+   }
+  }
+ ],
+ "risultati": [
+  {
+   "scenario": "piccolo",
+   "utenti": 50,
+   "soluzione": "CARBONIO",
+   "nome": "Zextras Carbonio (Community Edition ed edizioni Email/Workspace), con Carbonio Docs, Chats e Videoserver",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 680,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 0,
+     "gestione interna": 1289,
+     "sicurezza e conformità aggiuntive": 250
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 422,
+     "formazione": 5190,
+     "progetto e integrazione": 8512,
+     "calo di produttività": 5190,
+     "doppio esercizio": 2631
+    },
+    "totale_attualizzato": 32105,
+    "per_utente_anno": 128,
+    "uscita": {
+     "mappatura_e_pianificazione": 208,
+     "migrazione_e_integrazione": 422,
+     "competenze_formazione_produttivita": 2595,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 104,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 519,
+     "ecosistema": 0
+    },
+    "uscita_totale": 3848,
+    "uscita_per_utente": 77,
+    "totale_con_uscita": 35425,
+    "per_utente_anno_con_uscita": 142
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 1000,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 100,
+     "gestione interna": 3122,
+     "sicurezza e conformità aggiuntive": 750
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 1500,
+     "formazione": 11715,
+     "progetto e integrazione": 19213,
+     "calo di produttività": 11715,
+     "doppio esercizio": 7470
+    },
+    "totale_attualizzato": 73746,
+    "per_utente_anno": 295,
+    "uscita": {
+     "mappatura_e_pianificazione": 586,
+     "migrazione_e_integrazione": 1250,
+     "competenze_formazione_produttivita": 5858,
+     "contratti_licenze_acquisti": 50,
+     "sicurezza_conformita_continuita": 234,
+     "infrastruttura_esercizio": 100,
+     "cambiamento_organizzativo": 1172,
+     "ecosistema": 100
+    },
+    "uscita_totale": 9349,
+    "uscita_per_utente": 187,
+    "totale_con_uscita": 81430,
+    "per_utente_anno_con_uscita": 326
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 6480,
+     "ospitalità e infrastruttura": 500,
+     "supporto e assistenza": 250,
+     "gestione interna": 9262,
+     "sicurezza e conformità aggiuntive": 1500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 5000,
+     "formazione": 21285,
+     "progetto e integrazione": 43705,
+     "calo di produttività": 53212,
+     "doppio esercizio": 16185
+    },
+    "totale_attualizzato": 217284,
+    "per_utente_anno": 869,
+    "uscita": {
+     "mappatura_e_pianificazione": 1419,
+     "migrazione_e_integrazione": 3000,
+     "competenze_formazione_produttivita": 14190,
+     "contratti_licenze_acquisti": 250,
+     "sicurezza_conformita_continuita": 710,
+     "infrastruttura_esercizio": 500,
+     "cambiamento_organizzativo": 3548,
+     "ecosistema": 500
+    },
+    "uscita_totale": 24116,
+    "uscita_per_utente": 482,
+    "totale_con_uscita": 236180,
+    "per_utente_anno_con_uscita": 945
+   }
+  },
+  {
+   "scenario": "piccolo",
+   "utenti": 50,
+   "soluzione": "LASUITE",
+   "nome": "La Suite numérique (DINUM, Francia), da reinstallare in proprio",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 1000,
+     "supporto e assistenza": 250,
+     "gestione interna": 2577,
+     "sicurezza e conformità aggiuntive": 500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 420,
+     "formazione": 5190,
+     "progetto e integrazione": 315552,
+     "calo di produttività": 5190,
+     "doppio esercizio": 5262
+    },
+    "totale_attualizzato": 351431,
+    "per_utente_anno": 1406,
+    "uscita": {
+     "mappatura_e_pianificazione": 208,
+     "migrazione_e_integrazione": 500,
+     "competenze_formazione_produttivita": 2595,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 100,
+     "infrastruttura_esercizio": 250,
+     "cambiamento_organizzativo": 1038,
+     "ecosistema": 0
+    },
+    "uscita_totale": 4691,
+    "uscita_per_utente": 94,
+    "totale_con_uscita": 355477,
+    "per_utente_anno_con_uscita": 1422
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 500,
+     "ospitalità e infrastruttura": 2000,
+     "supporto e assistenza": 750,
+     "gestione interna": 6244,
+     "sicurezza e conformità aggiuntive": 1250
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 2000,
+     "formazione": 11715,
+     "progetto e integrazione": 759132,
+     "calo di produttività": 23430,
+     "doppio esercizio": 14940
+    },
+    "totale_attualizzato": 859046,
+    "per_utente_anno": 3436,
+    "uscita": {
+     "mappatura_e_pianificazione": 586,
+     "migrazione_e_integrazione": 1000,
+     "competenze_formazione_produttivita": 5858,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 250,
+     "infrastruttura_esercizio": 500,
+     "cambiamento_organizzativo": 2343,
+     "ecosistema": 250
+    },
+    "uscita_totale": 10786,
+    "uscita_per_utente": 216,
+    "totale_con_uscita": 867911,
+    "per_utente_anno_con_uscita": 3472
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 1800,
+     "ospitalità e infrastruttura": 4250,
+     "supporto e assistenza": 2000,
+     "gestione interna": 21793,
+     "sicurezza e conformità aggiuntive": 2500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 6000,
+     "formazione": 63855,
+     "progetto e integrazione": 1719828,
+     "calo di produttività": 70950,
+     "doppio esercizio": 32370
+    },
+    "totale_attualizzato": 2033032,
+    "per_utente_anno": 8132,
+    "uscita": {
+     "mappatura_e_pianificazione": 1419,
+     "migrazione_e_integrazione": 3000,
+     "competenze_formazione_produttivita": 14190,
+     "contratti_licenze_acquisti": 250,
+     "sicurezza_conformita_continuita": 750,
+     "infrastruttura_esercizio": 1500,
+     "cambiamento_organizzativo": 7095,
+     "ecosistema": 1000
+    },
+    "uscita_totale": 29204,
+    "uscita_per_utente": 584,
+    "totale_con_uscita": 2055914,
+    "per_utente_anno_con_uscita": 8224
+   }
+  },
+  {
+   "scenario": "piccolo",
+   "utenti": 50,
+   "soluzione": "M365",
+   "nome": "Microsoft 365 (suite in uso nella PA italiana)",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 10524,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 3335,
+     "gestione interna": 2577,
+     "sicurezza e conformità aggiuntive": 1773
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 83390,
+    "per_utente_anno": 334,
+    "uscita": {
+     "mappatura_e_pianificazione": 0,
+     "migrazione_e_integrazione": 11250,
+     "competenze_formazione_produttivita": 10380,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 500,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 0,
+     "ecosistema": 0
+    },
+    "uscita_totale": 22130,
+    "uscita_per_utente": 443,
+    "totale_con_uscita": 102480,
+    "per_utente_anno_con_uscita": 410
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 14940,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 4585,
+     "gestione interna": 3746,
+     "sicurezza e conformità aggiuntive": 11191
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 153419,
+    "per_utente_anno": 614,
+    "uscita": {
+     "mappatura_e_pianificazione": 17100,
+     "migrazione_e_integrazione": 52250,
+     "competenze_formazione_produttivita": 46860,
+     "contratti_licenze_acquisti": 14940,
+     "sicurezza_conformita_continuita": 2500,
+     "infrastruttura_esercizio": 1400,
+     "cambiamento_organizzativo": 4550,
+     "ecosistema": 4750
+    },
+    "uscita_totale": 144350,
+    "uscita_per_utente": 2887,
+    "totale_con_uscita": 272065,
+    "per_utente_anno_con_uscita": 1088
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 16185,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 5835,
+     "gestione interna": 7410,
+     "sicurezza e conformità aggiuntive": 11772
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 178382,
+    "per_utente_anno": 714,
+    "uscita": {
+     "mappatura_e_pianificazione": 30000,
+     "migrazione_e_integrazione": 178800,
+     "competenze_formazione_produttivita": 156090,
+     "contratti_licenze_acquisti": 283600,
+     "sicurezza_conformita_continuita": 7500,
+     "infrastruttura_esercizio": 2850,
+     "cambiamento_organizzativo": 15000,
+     "ecosistema": 8100
+    },
+    "uscita_totale": 681940,
+    "uscita_per_utente": 13639,
+    "totale_con_uscita": 712700,
+    "per_utente_anno_con_uscita": 2851
+   }
+  },
+  {
+   "scenario": "piccolo",
+   "utenti": 50,
+   "soluzione": "NEXTCLOUD",
+   "nome": "Nextcloud Hub + Nextcloud Office",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 1250,
+     "ospitalità e infrastruttura": 400,
+     "supporto e assistenza": 0,
+     "gestione interna": 1289,
+     "sicurezza e conformità aggiuntive": 250
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 1000,
+     "formazione": 5190,
+     "progetto e integrazione": 32178,
+     "calo di produttività": 5190,
+     "doppio esercizio": 2631
+    },
+    "totale_attualizzato": 60792,
+    "per_utente_anno": 243,
+    "uscita": {
+     "mappatura_e_pianificazione": 208,
+     "migrazione_e_integrazione": 500,
+     "competenze_formazione_produttivita": 2595,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 100,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 1038,
+     "ecosistema": 0
+    },
+    "uscita_totale": 4441,
+    "uscita_per_utente": 89,
+    "totale_con_uscita": 64622,
+    "per_utente_anno_con_uscita": 258
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 6750,
+     "ospitalità e infrastruttura": 1250,
+     "supporto e assistenza": 500,
+     "gestione interna": 3122,
+     "sicurezza e conformità aggiuntive": 1000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 3000,
+     "formazione": 11715,
+     "progetto e integrazione": 73219,
+     "calo di produttività": 23430,
+     "doppio esercizio": 7470
+    },
+    "totale_attualizzato": 175024,
+    "per_utente_anno": 700,
+    "uscita": {
+     "mappatura_e_pianificazione": 586,
+     "migrazione_e_integrazione": 1500,
+     "competenze_formazione_produttivita": 5858,
+     "contratti_licenze_acquisti": 100,
+     "sicurezza_conformita_continuita": 250,
+     "infrastruttura_esercizio": 250,
+     "cambiamento_organizzativo": 2929,
+     "ecosistema": 250
+    },
+    "uscita_totale": 11722,
+    "uscita_per_utente": 234,
+    "totale_con_uscita": 184658,
+    "per_utente_anno_con_uscita": 739
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 15000,
+     "ospitalità e infrastruttura": 2500,
+     "supporto e assistenza": 1750,
+     "gestione interna": 10897,
+     "sicurezza e conformità aggiuntive": 2500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 7500,
+     "formazione": 56760,
+     "progetto e integrazione": 177375,
+     "calo di produttività": 53212,
+     "doppio esercizio": 16185
+    },
+    "totale_attualizzato": 452375,
+    "per_utente_anno": 1810,
+    "uscita": {
+     "mappatura_e_pianificazione": 1419,
+     "migrazione_e_integrazione": 4000,
+     "competenze_formazione_produttivita": 14190,
+     "contratti_licenze_acquisti": 250,
+     "sicurezza_conformita_continuita": 500,
+     "infrastruttura_esercizio": 750,
+     "cambiamento_organizzativo": 7095,
+     "ecosistema": 1000
+    },
+    "uscita_totale": 29204,
+    "uscita_per_utente": 584,
+    "totale_con_uscita": 475257,
+    "per_utente_anno_con_uscita": 1901
+   }
+  },
+  {
+   "scenario": "piccolo",
+   "utenti": 50,
+   "soluzione": "OPENDESK",
+   "nome": "openDesk (ZenDiS GmbH), Community Edition ed Enterprise Edition",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 1800,
+     "supporto e assistenza": 0,
+     "gestione interna": 2577,
+     "sicurezza e conformità aggiuntive": 3000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 420,
+     "formazione": 20760,
+     "progetto e integrazione": 34254,
+     "calo di produttività": 20760,
+     "doppio esercizio": 10524
+    },
+    "totale_attualizzato": 120503,
+    "per_utente_anno": 482,
+    "uscita": {
+     "mappatura_e_pianificazione": 500,
+     "migrazione_e_integrazione": 420,
+     "competenze_formazione_produttivita": 5190,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 500,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 500,
+     "ecosistema": 1000
+    },
+    "uscita_totale": 8110,
+    "uscita_per_utente": 162,
+    "totale_con_uscita": 127499,
+    "per_utente_anno_con_uscita": 510
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 9000,
+     "ospitalità e infrastruttura": 6505,
+     "supporto e assistenza": 1250,
+     "gestione interna": 4683,
+     "sicurezza e conformità aggiuntive": 11685
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 20000,
+     "formazione": 46860,
+     "progetto e integrazione": 134711,
+     "calo di produttività": 70290,
+     "doppio esercizio": 59760
+    },
+    "totale_attualizzato": 479077,
+    "per_utente_anno": 1916,
+    "uscita": {
+     "mappatura_e_pianificazione": 1250,
+     "migrazione_e_integrazione": 5000,
+     "competenze_formazione_produttivita": 11715,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 1000,
+     "infrastruttura_esercizio": 500,
+     "cambiamento_organizzativo": 1500,
+     "ecosistema": 2500
+    },
+    "uscita_totale": 23465,
+    "uscita_per_utente": 469,
+    "totale_con_uscita": 498364,
+    "per_utente_anno_con_uscita": 1993
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 9900,
+     "ospitalità e infrastruttura": 9110,
+     "supporto e assistenza": 3000,
+     "gestione interna": 13621,
+     "sicurezza e conformità aggiuntive": 13070
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 90360,
+     "formazione": 70950,
+     "progetto e integrazione": 844078,
+     "calo di produttività": 113520,
+     "doppio esercizio": 97110
+    },
+    "totale_attualizzato": 1426867,
+    "per_utente_anno": 5707,
+    "uscita": {
+     "mappatura_e_pianificazione": 3000,
+     "migrazione_e_integrazione": 20000,
+     "competenze_formazione_produttivita": 56760,
+     "contratti_licenze_acquisti": 4500,
+     "sicurezza_conformita_continuita": 2500,
+     "infrastruttura_esercizio": 2000,
+     "cambiamento_organizzativo": 4000,
+     "ecosistema": 7500
+    },
+    "uscita_totale": 100260,
+    "uscita_per_utente": 2005,
+    "totale_con_uscita": 1505423,
+    "per_utente_anno_con_uscita": 6022
+   }
+  },
+  {
+   "scenario": "piccolo",
+   "utenti": 50,
+   "soluzione": "SH-STACK",
+   "nome": "Stack modulare del Land Schleswig-Holstein (LibreOffice + Collabora Online, Open-Xchange App Suite, Nextcloud, UCS/Nubus, OpenTalk o Jitsi, Matrix/Element, xWiki, Linux, A12)",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 5000,
+     "supporto e assistenza": 250,
+     "gestione interna": 1289,
+     "sicurezza e conformità aggiuntive": 0
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 422,
+     "formazione": 5190,
+     "progetto e integrazione": 22836,
+     "calo di produttività": 0,
+     "doppio esercizio": 2631
+    },
+    "totale_attualizzato": 61024,
+    "per_utente_anno": 244,
+    "uscita": {
+     "mappatura_e_pianificazione": 519,
+     "migrazione_e_integrazione": 422,
+     "competenze_formazione_produttivita": 2595,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 100,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 1038,
+     "ecosistema": 0
+    },
+    "uscita_totale": 4674,
+    "uscita_per_utente": 93,
+    "totale_con_uscita": 65056,
+    "per_utente_anno_con_uscita": 260
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 6048,
+     "ospitalità e infrastruttura": 5765,
+     "supporto e assistenza": 445,
+     "gestione interna": 3122,
+     "sicurezza e conformità aggiuntive": 750
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 8900,
+     "formazione": 11715,
+     "progetto e integrazione": 63308,
+     "calo di produttività": 11715,
+     "doppio esercizio": 7470
+    },
+    "totale_attualizzato": 174913,
+    "per_utente_anno": 700,
+    "uscita": {
+     "mappatura_e_pianificazione": 1172,
+     "migrazione_e_integrazione": 1500,
+     "competenze_formazione_produttivita": 5858,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 250,
+     "infrastruttura_esercizio": 250,
+     "cambiamento_organizzativo": 2929,
+     "ecosistema": 250
+    },
+    "uscita_totale": 12208,
+    "uscita_per_utente": 244,
+    "totale_con_uscita": 184947,
+    "per_utente_anno_con_uscita": 740
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 15448,
+     "ospitalità e infrastruttura": 11810,
+     "supporto e assistenza": 1450,
+     "gestione interna": 10897,
+     "sicurezza e conformità aggiuntive": 2000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 15165,
+     "formazione": 63855,
+     "progetto e integrazione": 159098,
+     "calo di produttività": 53212,
+     "doppio esercizio": 16185
+    },
+    "totale_attualizzato": 487642,
+    "per_utente_anno": 1951,
+    "uscita": {
+     "mappatura_e_pianificazione": 2838,
+     "migrazione_e_integrazione": 4500,
+     "competenze_formazione_produttivita": 14190,
+     "contratti_licenze_acquisti": 500,
+     "sicurezza_conformita_continuita": 500,
+     "infrastruttura_esercizio": 1000,
+     "cambiamento_organizzativo": 7095,
+     "ecosistema": 750
+    },
+    "uscita_totale": 31373,
+    "uscita_per_utente": 627,
+    "totale_con_uscita": 512223,
+    "per_utente_anno_con_uscita": 2049
+   }
+  },
+  {
+   "scenario": "medio",
+   "utenti": 500,
+   "soluzione": "CARBONIO",
+   "nome": "Zextras Carbonio (Community Edition ed edizioni Email/Workspace), con Carbonio Docs, Chats e Videoserver",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 6800,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 0,
+     "gestione interna": 12886,
+     "sicurezza e conformità aggiuntive": 2500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 4225,
+     "formazione": 51900,
+     "progetto e integrazione": 10380,
+     "calo di produttività": 51900,
+     "doppio esercizio": 26310
+    },
+    "totale_attualizzato": 246318,
+    "per_utente_anno": 99,
+    "uscita": {
+     "mappatura_e_pianificazione": 2076,
+     "migrazione_e_integrazione": 4225,
+     "competenze_formazione_produttivita": 25950,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 1038,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 5190,
+     "ecosistema": 0
+    },
+    "uscita_totale": 38479,
+    "uscita_per_utente": 77,
+    "totale_con_uscita": 279510,
+    "per_utente_anno_con_uscita": 112
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 10000,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 1000,
+     "gestione interna": 31218,
+     "sicurezza e conformità aggiuntive": 7500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 15000,
+     "formazione": 117150,
+     "progetto e integrazione": 23430,
+     "calo di produttività": 117150,
+     "doppio esercizio": 74700
+    },
+    "totale_attualizzato": 568766,
+    "per_utente_anno": 228,
+    "uscita": {
+     "mappatura_e_pianificazione": 5858,
+     "migrazione_e_integrazione": 12500,
+     "competenze_formazione_produttivita": 58575,
+     "contratti_licenze_acquisti": 500,
+     "sicurezza_conformita_continuita": 2343,
+     "infrastruttura_esercizio": 1000,
+     "cambiamento_organizzativo": 11715,
+     "ecosistema": 1000
+    },
+    "uscita_totale": 93490,
+    "uscita_per_utente": 187,
+    "totale_con_uscita": 645608,
+    "per_utente_anno_con_uscita": 258
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 64800,
+     "ospitalità e infrastruttura": 5000,
+     "supporto e assistenza": 2500,
+     "gestione interna": 92621,
+     "sicurezza e conformità aggiuntive": 15000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 50000,
+     "formazione": 212850,
+     "progetto e integrazione": 53922,
+     "calo di produttività": 532125,
+     "doppio esercizio": 161850
+    },
+    "totale_attualizzato": 1789711,
+    "per_utente_anno": 716,
+    "uscita": {
+     "mappatura_e_pianificazione": 14190,
+     "migrazione_e_integrazione": 30000,
+     "competenze_formazione_produttivita": 141900,
+     "contratti_licenze_acquisti": 2500,
+     "sicurezza_conformita_continuita": 7095,
+     "infrastruttura_esercizio": 5000,
+     "cambiamento_organizzativo": 35475,
+     "ecosistema": 5000
+    },
+    "uscita_totale": 241160,
+    "uscita_per_utente": 482,
+    "totale_con_uscita": 1978666,
+    "per_utente_anno_con_uscita": 791
+   }
+  },
+  {
+   "scenario": "medio",
+   "utenti": 500,
+   "soluzione": "LASUITE",
+   "nome": "La Suite numérique (DINUM, Francia), da reinstallare in proprio",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 10000,
+     "supporto e assistenza": 2500,
+     "gestione interna": 25771,
+     "sicurezza e conformità aggiuntive": 5000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 4200,
+     "formazione": 51900,
+     "progetto e integrazione": 352920,
+     "calo di produttività": 51900,
+     "doppio esercizio": 52620
+    },
+    "totale_attualizzato": 711709,
+    "per_utente_anno": 285,
+    "uscita": {
+     "mappatura_e_pianificazione": 2076,
+     "migrazione_e_integrazione": 5000,
+     "competenze_formazione_produttivita": 25950,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 1000,
+     "infrastruttura_esercizio": 2500,
+     "cambiamento_organizzativo": 10380,
+     "ecosistema": 0
+    },
+    "uscita_totale": 46906,
+    "uscita_per_utente": 94,
+    "totale_con_uscita": 752170,
+    "per_utente_anno_con_uscita": 301
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 5000,
+     "ospitalità e infrastruttura": 20000,
+     "supporto e assistenza": 7500,
+     "gestione interna": 62436,
+     "sicurezza e conformità aggiuntive": 12500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 20000,
+     "formazione": 117150,
+     "progetto e integrazione": 843480,
+     "calo di produttività": 234300,
+     "doppio esercizio": 149400
+    },
+    "totale_attualizzato": 1842616,
+    "per_utente_anno": 737,
+    "uscita": {
+     "mappatura_e_pianificazione": 5858,
+     "migrazione_e_integrazione": 10000,
+     "competenze_formazione_produttivita": 58575,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 2500,
+     "infrastruttura_esercizio": 5000,
+     "cambiamento_organizzativo": 23430,
+     "ecosistema": 2500
+    },
+    "uscita_totale": 107862,
+    "uscita_per_utente": 216,
+    "totale_con_uscita": 1931271,
+    "per_utente_anno_con_uscita": 773
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 18000,
+     "ospitalità e infrastruttura": 42500,
+     "supporto e assistenza": 20000,
+     "gestione interna": 217932,
+     "sicurezza e conformità aggiuntive": 25000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 60000,
+     "formazione": 638550,
+     "progetto e integrazione": 1873080,
+     "calo di produttività": 709500,
+     "doppio esercizio": 323700
+    },
+    "totale_attualizzato": 5005121,
+    "per_utente_anno": 2002,
+    "uscita": {
+     "mappatura_e_pianificazione": 14190,
+     "migrazione_e_integrazione": 30000,
+     "competenze_formazione_produttivita": 141900,
+     "contratti_licenze_acquisti": 2500,
+     "sicurezza_conformita_continuita": 7500,
+     "infrastruttura_esercizio": 15000,
+     "cambiamento_organizzativo": 70950,
+     "ecosistema": 10000
+    },
+    "uscita_totale": 292040,
+    "uscita_per_utente": 584,
+    "totale_con_uscita": 5233942,
+    "per_utente_anno_con_uscita": 2094
+   }
+  },
+  {
+   "scenario": "medio",
+   "utenti": 500,
+   "soluzione": "M365",
+   "nome": "Microsoft 365 (suite in uso nella PA italiana)",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 105240,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 33350,
+     "gestione interna": 25771,
+     "sicurezza e conformità aggiuntive": 17725
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 833901,
+    "per_utente_anno": 334,
+    "uscita": {
+     "mappatura_e_pianificazione": 0,
+     "migrazione_e_integrazione": 112500,
+     "competenze_formazione_produttivita": 103800,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 5000,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 0,
+     "ecosistema": 0
+    },
+    "uscita_totale": 221300,
+    "uscita_per_utente": 443,
+    "totale_con_uscita": 1024796,
+    "per_utente_anno_con_uscita": 410
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 149400,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 45850,
+     "gestione interna": 37462,
+     "sicurezza e conformità aggiuntive": 111910
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 1534194,
+    "per_utente_anno": 614,
+    "uscita": {
+     "mappatura_e_pianificazione": 171000,
+     "migrazione_e_integrazione": 522500,
+     "competenze_formazione_produttivita": 468600,
+     "contratti_licenze_acquisti": 149400,
+     "sicurezza_conformita_continuita": 25000,
+     "infrastruttura_esercizio": 14000,
+     "cambiamento_organizzativo": 45500,
+     "ecosistema": 47500
+    },
+    "uscita_totale": 1443500,
+    "uscita_per_utente": 2887,
+    "totale_con_uscita": 2720646,
+    "per_utente_anno_con_uscita": 1088
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 161850,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 58350,
+     "gestione interna": 74097,
+     "sicurezza e conformità aggiuntive": 117720
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 1783817,
+    "per_utente_anno": 714,
+    "uscita": {
+     "mappatura_e_pianificazione": 300000,
+     "migrazione_e_integrazione": 1788000,
+     "competenze_formazione_produttivita": 1560900,
+     "contratti_licenze_acquisti": 2836000,
+     "sicurezza_conformita_continuita": 75000,
+     "infrastruttura_esercizio": 28500,
+     "cambiamento_organizzativo": 150000,
+     "ecosistema": 81000
+    },
+    "uscita_totale": 6819400,
+    "uscita_per_utente": 13639,
+    "totale_con_uscita": 7126996,
+    "per_utente_anno_con_uscita": 2851
+   }
+  },
+  {
+   "scenario": "medio",
+   "utenti": 500,
+   "soluzione": "NEXTCLOUD",
+   "nome": "Nextcloud Hub + Nextcloud Office",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 12500,
+     "ospitalità e infrastruttura": 4000,
+     "supporto e assistenza": 0,
+     "gestione interna": 12886,
+     "sicurezza e conformità aggiuntive": 2500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 10000,
+     "formazione": 51900,
+     "progetto e integrazione": 41520,
+     "calo di produttività": 51900,
+     "doppio esercizio": 26310
+    },
+    "totale_attualizzato": 327656,
+    "per_utente_anno": 131,
+    "uscita": {
+     "mappatura_e_pianificazione": 2076,
+     "migrazione_e_integrazione": 5000,
+     "competenze_formazione_produttivita": 25950,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 1000,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 10380,
+     "ecosistema": 0
+    },
+    "uscita_totale": 44406,
+    "uscita_per_utente": 89,
+    "totale_con_uscita": 365961,
+    "per_utente_anno_con_uscita": 146
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 67500,
+     "ospitalità e infrastruttura": 12500,
+     "supporto e assistenza": 5000,
+     "gestione interna": 31218,
+     "sicurezza e conformità aggiuntive": 10000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 30000,
+     "formazione": 117150,
+     "progetto e integrazione": 99578,
+     "calo di produttività": 234300,
+     "doppio esercizio": 74700
+    },
+    "totale_attualizzato": 1117628,
+    "per_utente_anno": 447,
+    "uscita": {
+     "mappatura_e_pianificazione": 5858,
+     "migrazione_e_integrazione": 15000,
+     "competenze_formazione_produttivita": 58575,
+     "contratti_licenze_acquisti": 1000,
+     "sicurezza_conformita_continuita": 2500,
+     "infrastruttura_esercizio": 2500,
+     "cambiamento_organizzativo": 29288,
+     "ecosistema": 2500
+    },
+    "uscita_totale": 117220,
+    "uscita_per_utente": 234,
+    "totale_con_uscita": 1213974,
+    "per_utente_anno_con_uscita": 486
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 150000,
+     "ospitalità e infrastruttura": 25000,
+     "supporto e assistenza": 17500,
+     "gestione interna": 108966,
+     "sicurezza e conformità aggiuntive": 25000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 75000,
+     "formazione": 567600,
+     "progetto e integrazione": 241230,
+     "calo di produttività": 532125,
+     "doppio esercizio": 161850
+    },
+    "totale_attualizzato": 2991232,
+    "per_utente_anno": 1196,
+    "uscita": {
+     "mappatura_e_pianificazione": 14190,
+     "migrazione_e_integrazione": 40000,
+     "competenze_formazione_produttivita": 141900,
+     "contratti_licenze_acquisti": 2500,
+     "sicurezza_conformita_continuita": 5000,
+     "infrastruttura_esercizio": 7500,
+     "cambiamento_organizzativo": 70950,
+     "ecosistema": 10000
+    },
+    "uscita_totale": 292040,
+    "uscita_per_utente": 584,
+    "totale_con_uscita": 3220053,
+    "per_utente_anno_con_uscita": 1288
+   }
+  },
+  {
+   "scenario": "medio",
+   "utenti": 500,
+   "soluzione": "OPENDESK",
+   "nome": "openDesk (ZenDiS GmbH), Community Edition ed Enterprise Edition",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 18000,
+     "supporto e assistenza": 0,
+     "gestione interna": 25771,
+     "sicurezza e conformità aggiuntive": 30000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 4200,
+     "formazione": 207600,
+     "progetto e integrazione": 62280,
+     "calo di produttività": 207600,
+     "doppio esercizio": 105240
+    },
+    "totale_attualizzato": 924770,
+    "per_utente_anno": 370,
+    "uscita": {
+     "mappatura_e_pianificazione": 5000,
+     "migrazione_e_integrazione": 4200,
+     "competenze_formazione_produttivita": 51900,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 5000,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 5000,
+     "ecosistema": 10000
+    },
+    "uscita_totale": 81100,
+    "uscita_per_utente": 162,
+    "totale_con_uscita": 994727,
+    "per_utente_anno_con_uscita": 398
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 90000,
+     "ospitalità e infrastruttura": 65050,
+     "supporto e assistenza": 12500,
+     "gestione interna": 46827,
+     "sicurezza e conformità aggiuntive": 116850
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 200000,
+     "formazione": 468600,
+     "progetto e integrazione": 292758,
+     "calo di produttività": 702900,
+     "doppio esercizio": 597600
+    },
+    "totale_attualizzato": 3736422,
+    "per_utente_anno": 1495,
+    "uscita": {
+     "mappatura_e_pianificazione": 12500,
+     "migrazione_e_integrazione": 50000,
+     "competenze_formazione_produttivita": 117150,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 10000,
+     "infrastruttura_esercizio": 5000,
+     "cambiamento_organizzativo": 15000,
+     "ecosistema": 25000
+    },
+    "uscita_totale": 234650,
+    "uscita_per_utente": 469,
+    "totale_con_uscita": 3929287,
+    "per_utente_anno_con_uscita": 1572
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 99000,
+     "ospitalità e infrastruttura": 91100,
+     "supporto e assistenza": 30000,
+     "gestione interna": 136208,
+     "sicurezza e conformità aggiuntive": 130700
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 903600,
+     "formazione": 709500,
+     "progetto e integrazione": 1171526,
+     "calo di produttività": 1135200,
+     "doppio esercizio": 971100
+    },
+    "totale_attualizzato": 6999414,
+    "per_utente_anno": 2800,
+    "uscita": {
+     "mappatura_e_pianificazione": 30000,
+     "migrazione_e_integrazione": 200000,
+     "competenze_formazione_produttivita": 567600,
+     "contratti_licenze_acquisti": 45000,
+     "sicurezza_conformita_continuita": 25000,
+     "infrastruttura_esercizio": 20000,
+     "cambiamento_organizzativo": 40000,
+     "ecosistema": 75000
+    },
+    "uscita_totale": 1002600,
+    "uscita_per_utente": 2005,
+    "totale_con_uscita": 7784977,
+    "per_utente_anno_con_uscita": 3114
+   }
+  },
+  {
+   "scenario": "medio",
+   "utenti": 500,
+   "soluzione": "SH-STACK",
+   "nome": "Stack modulare del Land Schleswig-Holstein (LibreOffice + Collabora Online, Open-Xchange App Suite, Nextcloud, UCS/Nubus, OpenTalk o Jitsi, Matrix/Element, xWiki, Linux, A12)",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 50000,
+     "supporto e assistenza": 2500,
+     "gestione interna": 12886,
+     "sicurezza e conformità aggiuntive": 0
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 4225,
+     "formazione": 51900,
+     "progetto e integrazione": 41520,
+     "calo di produttività": 0,
+     "doppio esercizio": 26310
+    },
+    "totale_attualizzato": 423401,
+    "per_utente_anno": 169,
+    "uscita": {
+     "mappatura_e_pianificazione": 5190,
+     "migrazione_e_integrazione": 4225,
+     "competenze_formazione_produttivita": 25950,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 1000,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 10380,
+     "ecosistema": 0
+    },
+    "uscita_totale": 46745,
+    "uscita_per_utente": 93,
+    "totale_con_uscita": 463724,
+    "per_utente_anno_con_uscita": 185
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 60475,
+     "ospitalità e infrastruttura": 57650,
+     "supporto e assistenza": 4450,
+     "gestione interna": 31218,
+     "sicurezza e conformità aggiuntive": 7500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 89000,
+     "formazione": 117150,
+     "progetto e integrazione": 105904,
+     "calo di produttività": 117150,
+     "doppio esercizio": 74700
+    },
+    "totale_attualizzato": 1221951,
+    "per_utente_anno": 489,
+    "uscita": {
+     "mappatura_e_pianificazione": 11715,
+     "migrazione_e_integrazione": 15000,
+     "competenze_formazione_produttivita": 58575,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 2500,
+     "infrastruttura_esercizio": 2500,
+     "cambiamento_organizzativo": 29288,
+     "ecosistema": 2500
+    },
+    "uscita_totale": 122078,
+    "uscita_per_utente": 244,
+    "totale_con_uscita": 1322290,
+    "per_utente_anno_con_uscita": 529
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 154480,
+     "ospitalità e infrastruttura": 118100,
+     "supporto e assistenza": 14500,
+     "gestione interna": 108966,
+     "sicurezza e conformità aggiuntive": 20000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 151650,
+     "formazione": 638550,
+     "progetto e integrazione": 313883,
+     "calo di produttività": 532125,
+     "doppio esercizio": 161850
+    },
+    "totale_attualizzato": 3599319,
+    "per_utente_anno": 1440,
+    "uscita": {
+     "mappatura_e_pianificazione": 28380,
+     "migrazione_e_integrazione": 45000,
+     "competenze_formazione_produttivita": 141900,
+     "contratti_licenze_acquisti": 5000,
+     "sicurezza_conformita_continuita": 5000,
+     "infrastruttura_esercizio": 10000,
+     "cambiamento_organizzativo": 70950,
+     "ecosistema": 7500
+    },
+    "uscita_totale": 313730,
+    "uscita_per_utente": 627,
+    "totale_con_uscita": 3845135,
+    "per_utente_anno_con_uscita": 1538
+   }
+  },
+  {
+   "scenario": "grande",
+   "utenti": 5000,
+   "soluzione": "CARBONIO",
+   "nome": "Zextras Carbonio (Community Edition ed edizioni Email/Workspace), con Carbonio Docs, Chats e Videoserver",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 68000,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 0,
+     "gestione interna": 128855,
+     "sicurezza e conformità aggiuntive": 25000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 42250,
+     "formazione": 519000,
+     "progetto e integrazione": 29064,
+     "calo di produttività": 519000,
+     "doppio esercizio": 263100
+    },
+    "totale_attualizzato": 2388445,
+    "per_utente_anno": 96,
+    "uscita": {
+     "mappatura_e_pianificazione": 20760,
+     "migrazione_e_integrazione": 42250,
+     "competenze_formazione_produttivita": 259500,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 10380,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 51900,
+     "ecosistema": 0
+    },
+    "uscita_totale": 384790,
+    "uscita_per_utente": 77,
+    "totale_con_uscita": 2720368,
+    "per_utente_anno_con_uscita": 109
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 100000,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 10000,
+     "gestione interna": 312180,
+     "sicurezza e conformità aggiuntive": 75000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 150000,
+     "formazione": 1171500,
+     "progetto e integrazione": 65604,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 747000
+    },
+    "totale_attualizzato": 5518961,
+    "per_utente_anno": 221,
+    "uscita": {
+     "mappatura_e_pianificazione": 58575,
+     "migrazione_e_integrazione": 125000,
+     "competenze_formazione_produttivita": 585750,
+     "contratti_licenze_acquisti": 5000,
+     "sicurezza_conformita_continuita": 23430,
+     "infrastruttura_esercizio": 10000,
+     "cambiamento_organizzativo": 117150,
+     "ecosistema": 10000
+    },
+    "uscita_totale": 934905,
+    "uscita_per_utente": 187,
+    "totale_con_uscita": 6287385,
+    "per_utente_anno_con_uscita": 251
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 648000,
+     "ospitalità e infrastruttura": 50000,
+     "supporto e assistenza": 25000,
+     "gestione interna": 926211,
+     "sicurezza e conformità aggiuntive": 150000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 500000,
+     "formazione": 2128500,
+     "progetto e integrazione": 156090,
+     "calo di produttività": 5321250,
+     "doppio esercizio": 1618500
+    },
+    "totale_attualizzato": 17513982,
+    "per_utente_anno": 701,
+    "uscita": {
+     "mappatura_e_pianificazione": 141900,
+     "migrazione_e_integrazione": 300000,
+     "competenze_formazione_produttivita": 1419000,
+     "contratti_licenze_acquisti": 25000,
+     "sicurezza_conformita_continuita": 70950,
+     "infrastruttura_esercizio": 50000,
+     "cambiamento_organizzativo": 354750,
+     "ecosistema": 50000
+    },
+    "uscita_totale": 2411600,
+    "uscita_per_utente": 482,
+    "totale_con_uscita": 19403534,
+    "per_utente_anno_con_uscita": 776
+   }
+  },
+  {
+   "scenario": "grande",
+   "utenti": 5000,
+   "soluzione": "LASUITE",
+   "nome": "La Suite numérique (DINUM, Francia), da reinstallare in proprio",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 100000,
+     "supporto e assistenza": 25000,
+     "gestione interna": 257710,
+     "sicurezza e conformità aggiuntive": 50000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 42000,
+     "formazione": 519000,
+     "progetto e integrazione": 726600,
+     "calo di produttività": 519000,
+     "doppio esercizio": 526200
+    },
+    "totale_attualizzato": 4314485,
+    "per_utente_anno": 173,
+    "uscita": {
+     "mappatura_e_pianificazione": 20760,
+     "migrazione_e_integrazione": 50000,
+     "competenze_formazione_produttivita": 259500,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 10000,
+     "infrastruttura_esercizio": 25000,
+     "cambiamento_organizzativo": 103800,
+     "ecosistema": 0
+    },
+    "uscita_totale": 469060,
+    "uscita_per_utente": 94,
+    "totale_con_uscita": 4719100,
+    "per_utente_anno_con_uscita": 189
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 50000,
+     "ospitalità e infrastruttura": 200000,
+     "supporto e assistenza": 75000,
+     "gestione interna": 624360,
+     "sicurezza e conformità aggiuntive": 125000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 200000,
+     "formazione": 1171500,
+     "progetto e integrazione": 1686960,
+     "calo di produttività": 2343000,
+     "doppio esercizio": 1494000
+    },
+    "totale_attualizzato": 11678320,
+    "per_utente_anno": 467,
+    "uscita": {
+     "mappatura_e_pianificazione": 58575,
+     "migrazione_e_integrazione": 100000,
+     "competenze_formazione_produttivita": 585750,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 25000,
+     "infrastruttura_esercizio": 50000,
+     "cambiamento_organizzativo": 234300,
+     "ecosistema": 25000
+    },
+    "uscita_totale": 1078625,
+    "uscita_per_utente": 216,
+    "totale_con_uscita": 12564871,
+    "per_utente_anno_con_uscita": 503
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 180000,
+     "ospitalità e infrastruttura": 425000,
+     "supporto e assistenza": 200000,
+     "gestione interna": 2179320,
+     "sicurezza e conformità aggiuntive": 250000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 600000,
+     "formazione": 6385500,
+     "progetto e integrazione": 3405600,
+     "calo di produttività": 7095000,
+     "doppio esercizio": 3237000
+    },
+    "totale_attualizzato": 34726013,
+    "per_utente_anno": 1389,
+    "uscita": {
+     "mappatura_e_pianificazione": 141900,
+     "migrazione_e_integrazione": 300000,
+     "competenze_formazione_produttivita": 1419000,
+     "contratti_licenze_acquisti": 25000,
+     "sicurezza_conformita_continuita": 75000,
+     "infrastruttura_esercizio": 150000,
+     "cambiamento_organizzativo": 709500,
+     "ecosistema": 100000
+    },
+    "uscita_totale": 2920400,
+    "uscita_per_utente": 584,
+    "totale_con_uscita": 37014223,
+    "per_utente_anno_con_uscita": 1481
+   }
+  },
+  {
+   "scenario": "grande",
+   "utenti": 5000,
+   "soluzione": "M365",
+   "nome": "Microsoft 365 (suite in uso nella PA italiana)",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 1052400,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 333500,
+     "gestione interna": 257710,
+     "sicurezza e conformità aggiuntive": 177250
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 8339006,
+    "per_utente_anno": 334,
+    "uscita": {
+     "mappatura_e_pianificazione": 0,
+     "migrazione_e_integrazione": 1125000,
+     "competenze_formazione_produttivita": 1038000,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 50000,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 0,
+     "ecosistema": 0
+    },
+    "uscita_totale": 2213000,
+    "uscita_per_utente": 443,
+    "totale_con_uscita": 10247959,
+    "per_utente_anno_con_uscita": 410
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 1494000,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 458500,
+     "gestione interna": 374616,
+     "sicurezza e conformità aggiuntive": 1119100
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 15341941,
+    "per_utente_anno": 614,
+    "uscita": {
+     "mappatura_e_pianificazione": 1710000,
+     "migrazione_e_integrazione": 5225000,
+     "competenze_formazione_produttivita": 4686000,
+     "contratti_licenze_acquisti": 1494000,
+     "sicurezza_conformita_continuita": 250000,
+     "infrastruttura_esercizio": 140000,
+     "cambiamento_organizzativo": 455000,
+     "ecosistema": 475000
+    },
+    "uscita_totale": 14435000,
+    "uscita_per_utente": 2887,
+    "totale_con_uscita": 27206459,
+    "per_utente_anno_con_uscita": 1088
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 1618500,
+     "ospitalità e infrastruttura": 0,
+     "supporto e assistenza": 583500,
+     "gestione interna": 740969,
+     "sicurezza e conformità aggiuntive": 1177200
+    },
+    "una_tantum_ingresso": {},
+    "totale_attualizzato": 17838175,
+    "per_utente_anno": 714,
+    "uscita": {
+     "mappatura_e_pianificazione": 3000000,
+     "migrazione_e_integrazione": 17880000,
+     "competenze_formazione_produttivita": 15609000,
+     "contratti_licenze_acquisti": 28360000,
+     "sicurezza_conformita_continuita": 750000,
+     "infrastruttura_esercizio": 285000,
+     "cambiamento_organizzativo": 1500000,
+     "ecosistema": 810000
+    },
+    "uscita_totale": 68194000,
+    "uscita_per_utente": 13639,
+    "totale_con_uscita": 71269958,
+    "per_utente_anno_con_uscita": 2851
+   }
+  },
+  {
+   "scenario": "grande",
+   "utenti": 5000,
+   "soluzione": "NEXTCLOUD",
+   "nome": "Nextcloud Hub + Nextcloud Office",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 125000,
+     "ospitalità e infrastruttura": 40000,
+     "supporto e assistenza": 0,
+     "gestione interna": 128855,
+     "sicurezza e conformità aggiuntive": 25000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 100000,
+     "formazione": 519000,
+     "progetto e integrazione": 134940,
+     "calo di produttività": 519000,
+     "doppio esercizio": 263100
+    },
+    "totale_attualizzato": 2996303,
+    "per_utente_anno": 120,
+    "uscita": {
+     "mappatura_e_pianificazione": 20760,
+     "migrazione_e_integrazione": 50000,
+     "competenze_formazione_produttivita": 259500,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 10000,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 103800,
+     "ecosistema": 0
+    },
+    "uscita_totale": 444060,
+    "uscita_per_utente": 89,
+    "totale_con_uscita": 3379353,
+    "per_utente_anno_con_uscita": 135
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 675000,
+     "ospitalità e infrastruttura": 125000,
+     "supporto e assistenza": 50000,
+     "gestione interna": 312180,
+     "sicurezza e conformità aggiuntive": 100000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 300000,
+     "formazione": 1171500,
+     "progetto e integrazione": 363165,
+     "calo di produttività": 2343000,
+     "doppio esercizio": 747000
+    },
+    "totale_attualizzato": 10543666,
+    "per_utente_anno": 422,
+    "uscita": {
+     "mappatura_e_pianificazione": 58575,
+     "migrazione_e_integrazione": 150000,
+     "competenze_formazione_produttivita": 585750,
+     "contratti_licenze_acquisti": 10000,
+     "sicurezza_conformita_continuita": 25000,
+     "infrastruttura_esercizio": 25000,
+     "cambiamento_organizzativo": 292875,
+     "ecosistema": 25000
+    },
+    "uscita_totale": 1172200,
+    "uscita_per_utente": 234,
+    "totale_con_uscita": 11507129,
+    "per_utente_anno_con_uscita": 460
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 1500000,
+     "ospitalità e infrastruttura": 250000,
+     "supporto e assistenza": 175000,
+     "gestione interna": 1089660,
+     "sicurezza e conformità aggiuntive": 250000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 750000,
+     "formazione": 5676000,
+     "progetto e integrazione": 879780,
+     "calo di produttività": 5321250,
+     "doppio esercizio": 1618500
+    },
+    "totale_attualizzato": 28379799,
+    "per_utente_anno": 1135,
+    "uscita": {
+     "mappatura_e_pianificazione": 141900,
+     "migrazione_e_integrazione": 400000,
+     "competenze_formazione_produttivita": 1419000,
+     "contratti_licenze_acquisti": 25000,
+     "sicurezza_conformita_continuita": 50000,
+     "infrastruttura_esercizio": 75000,
+     "cambiamento_organizzativo": 709500,
+     "ecosistema": 100000
+    },
+    "uscita_totale": 2920400,
+    "uscita_per_utente": 584,
+    "totale_con_uscita": 30668009,
+    "per_utente_anno_con_uscita": 1227
+   }
+  },
+  {
+   "scenario": "grande",
+   "utenti": 5000,
+   "soluzione": "OPENDESK",
+   "nome": "openDesk (ZenDiS GmbH), Community Edition ed Enterprise Edition",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 180000,
+     "supporto e assistenza": 0,
+     "gestione interna": 257710,
+     "sicurezza e conformità aggiuntive": 300000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 42000,
+     "formazione": 2076000,
+     "progetto e integrazione": 342540,
+     "calo di produttività": 2076000,
+     "doppio esercizio": 1052400
+    },
+    "totale_attualizzato": 8967436,
+    "per_utente_anno": 359,
+    "uscita": {
+     "mappatura_e_pianificazione": 50000,
+     "migrazione_e_integrazione": 42000,
+     "competenze_formazione_produttivita": 519000,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 50000,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 50000,
+     "ecosistema": 100000
+    },
+    "uscita_totale": 811000,
+    "uscita_per_utente": 162,
+    "totale_con_uscita": 9667012,
+    "per_utente_anno_con_uscita": 387
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 900000,
+     "ospitalità e infrastruttura": 650500,
+     "supporto e assistenza": 125000,
+     "gestione interna": 468270,
+     "sicurezza e conformità aggiuntive": 1168500
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 2000000,
+     "formazione": 4686000,
+     "progetto e integrazione": 1873228,
+     "calo di produttività": 7029000,
+     "doppio esercizio": 5976000
+    },
+    "totale_attualizzato": 36309866,
+    "per_utente_anno": 1452,
+    "uscita": {
+     "mappatura_e_pianificazione": 125000,
+     "migrazione_e_integrazione": 500000,
+     "competenze_formazione_produttivita": 1171500,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 100000,
+     "infrastruttura_esercizio": 50000,
+     "cambiamento_organizzativo": 150000,
+     "ecosistema": 250000
+    },
+    "uscita_totale": 2346500,
+    "uscita_per_utente": 469,
+    "totale_con_uscita": 38238518,
+    "per_utente_anno_con_uscita": 1530
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 990000,
+     "ospitalità e infrastruttura": 911000,
+     "supporto e assistenza": 300000,
+     "gestione interna": 1362075,
+     "sicurezza e conformità aggiuntive": 1307000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 9036000,
+     "formazione": 7095000,
+     "progetto e integrazione": 4446011,
+     "calo di produttività": 11352000,
+     "doppio esercizio": 9711000
+    },
+    "totale_attualizzato": 62724887,
+    "per_utente_anno": 2509,
+    "uscita": {
+     "mappatura_e_pianificazione": 300000,
+     "migrazione_e_integrazione": 2000000,
+     "competenze_formazione_produttivita": 5676000,
+     "contratti_licenze_acquisti": 450000,
+     "sicurezza_conformita_continuita": 250000,
+     "infrastruttura_esercizio": 200000,
+     "cambiamento_organizzativo": 400000,
+     "ecosistema": 750000
+    },
+    "uscita_totale": 10026000,
+    "uscita_per_utente": 2005,
+    "totale_con_uscita": 70580520,
+    "per_utente_anno_con_uscita": 2823
+   }
+  },
+  {
+   "scenario": "grande",
+   "utenti": 5000,
+   "soluzione": "SH-STACK",
+   "nome": "Stack modulare del Land Schleswig-Holstein (LibreOffice + Collabora Online, Open-Xchange App Suite, Nextcloud, UCS/Nubus, OpenTalk o Jitsi, Matrix/Element, xWiki, Linux, A12)",
+   "basso": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 0,
+     "ospitalità e infrastruttura": 500000,
+     "supporto e assistenza": 25000,
+     "gestione interna": 128855,
+     "sicurezza e conformità aggiuntive": 0
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 42250,
+     "formazione": 519000,
+     "progetto e integrazione": 228360,
+     "calo di produttività": 0,
+     "doppio esercizio": 263100
+    },
+    "totale_attualizzato": 4047174,
+    "per_utente_anno": 162,
+    "uscita": {
+     "mappatura_e_pianificazione": 51900,
+     "migrazione_e_integrazione": 42250,
+     "competenze_formazione_produttivita": 259500,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 10000,
+     "infrastruttura_esercizio": 0,
+     "cambiamento_organizzativo": 103800,
+     "ecosistema": 0
+    },
+    "uscita_totale": 467450,
+    "uscita_per_utente": 93,
+    "totale_con_uscita": 4450401,
+    "per_utente_anno_con_uscita": 178
+   },
+   "centrale": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 604750,
+     "ospitalità e infrastruttura": 576500,
+     "supporto e assistenza": 44500,
+     "gestione interna": 312180,
+     "sicurezza e conformità aggiuntive": 75000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 890000,
+     "formazione": 1171500,
+     "progetto e integrazione": 531861,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 747000
+    },
+    "totale_attualizzato": 11692339,
+    "per_utente_anno": 468,
+    "uscita": {
+     "mappatura_e_pianificazione": 117150,
+     "migrazione_e_integrazione": 150000,
+     "competenze_formazione_produttivita": 585750,
+     "contratti_licenze_acquisti": 0,
+     "sicurezza_conformita_continuita": 25000,
+     "infrastruttura_esercizio": 25000,
+     "cambiamento_organizzativo": 292875,
+     "ecosistema": 25000
+    },
+    "uscita_totale": 1220775,
+    "uscita_per_utente": 244,
+    "totale_con_uscita": 12695727,
+    "per_utente_anno_con_uscita": 508
+   },
+   "alto": {
+    "ricorrenti_anno": {
+     "licenze e abbonamenti": 1544800,
+     "ospitalità e infrastruttura": 1181000,
+     "supporto e assistenza": 145000,
+     "gestione interna": 1089660,
+     "sicurezza e conformità aggiuntive": 200000
+    },
+    "una_tantum_ingresso": {
+     "migrazione dei dati": 1516500,
+     "formazione": 6385500,
+     "progetto e integrazione": 1861728,
+     "calo di produttività": 5321250,
+     "doppio esercizio": 1618500
+    },
+    "totale_attualizzato": 34716093,
+    "per_utente_anno": 1389,
+    "uscita": {
+     "mappatura_e_pianificazione": 283800,
+     "migrazione_e_integrazione": 450000,
+     "competenze_formazione_produttivita": 1419000,
+     "contratti_licenze_acquisti": 50000,
+     "sicurezza_conformita_continuita": 50000,
+     "infrastruttura_esercizio": 100000,
+     "cambiamento_organizzativo": 709500,
+     "ecosistema": 75000
+    },
+    "uscita_totale": 3137300,
+    "uscita_per_utente": 627,
+    "totale_con_uscita": 37174249,
+    "per_utente_anno_con_uscita": 1487
+   }
+  }
+ ]
+}

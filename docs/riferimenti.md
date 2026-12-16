@@ -35,7 +35,7 @@ Un ente non copia il documento: lo **adatta** al suo caso (esigenze, dimensioni,
 - {:.fatto} **A. Obiettivi iniziali:** Microsoft 365 e Google Workspace (decisione D-39). Una prima classifica per spesa dai CIG ANAC è stata ritirata perché classificava male i prodotti ([#74]({{ site.repo }}/issues/74)).
 - {:.fatto} **A2. Lavori già fatti:** ricerca in Italia e in Europa; le fonti più autorevoli, verificate sull'originale, e la parte del metodo che ciascuna dà sono nella pagina [Microsoft 365 e Google Workspace: le fonti e il metodo]({{ '/riferimenti/fonti.html' | relative_url }}) ([#80]({{ site.repo }}/issues/80)).
 - {:.corso} **B. Metodo** di costruzione, versionato: schema del documento, regole delle fonti, analisi funzionale, alternative, TCO e costo di uscita, casi studio ([#75]({{ site.repo }}/issues/75)).
-- {:.da} **C. I primi due documenti:** Microsoft 365 ([#77]({{ site.repo }}/issues/77)) e Google Workspace ([#78]({{ site.repo }}/issues/78)), per collaudare il metodo. Le alternative sono in gran parte le stesse.
+- {:.corso} **C. I primi due documenti:** [Microsoft 365, bozza 0.1]({{ '/riferimenti/microsoft-365.html' | relative_url }}) (177 requisiti, 5 alternative, TCO e costo di uscita); Microsoft 365 ([#77]({{ site.repo }}/issues/77)) e Google Workspace ([#78]({{ site.repo }}/issues/78)), per collaudare il metodo. Le alternative sono in gran parte le stesse.
 - {:.da} **D. Base di conoscenza** in `dati/riferimenti/` e **skill LLM** che vi si appoggia ([#76]({{ site.repo }}/issues/76)).
 - {:.da} **E. Le altre soluzioni** più usate, scelte dopo i primi due documenti, un ticket ciascuna.
 - {:.da} **F. Revisione** di esperti per dominio e pubblicazione come dati aperti (CC BY-SA 4.0).

@@ -1,0 +1,3268 @@
+# Scheda e matrice CARBONIO per #77, generate il 16/12/2026 da lavoro/riferimenti/kb/strumenti-carbonio/genera.py
+soluzione:
+  id: CARBONIO
+  nome: Zextras Carbonio (Community Edition ed edizioni Email/Workspace), con Carbonio Docs, Chats e Videoserver
+  versione_valutata: Carbonio e Carbonio CE 26.9.0 del 15/10/2026 (documentazione letta il 16/12/2026; 26.12.0 in preparazione)
+  componenti:
+  - nome: Carbonio Mailbox / Appserver
+    ruolo: server di posta, agenda, contatti, attività (nucleo derivato da Zimbra)
+    versione: 26.9.0 (15/10/2026)
+    licenza: GPL-2.0-only
+    repository: https://github.com/zextras/carbonio-mailbox
+    manutentore: Zextras S.r.l.
+    paese: IT
+    note: 'Pacchetti com.zimbra.* con «SPDX-FileCopyrightText: 2022 Synacor, Inc.»: è un derivato del codice Zimbra 8.8/9, anche se Zextras scrive «not a Zimbra fork».'
+  - nome: Carbonio MTA (Postfix, Amavis, SpamAssassin, ClamAV)
+    ruolo: invio e ricezione, antispam, antivirus
+    versione: Postfix 3.11.7, ClamAV 1.5.4 (26.9.0)
+    licenza: GPL-2.0-only (pacchetto); IPL-1.0/EPL-2.0 Postfix; GPL-2.0 ClamAV e SpamAssassin Apache-2.0
+    repository: https://github.com/zextras/carbonio-mta
+    manutentore: Zextras; comunità a monte
+    paese: IT/internazionale
+    note: Antivirus commerciale solo nelle edizioni a pagamento.
+  - nome: Carbonio Directory Server (OpenLDAP)
+    ruolo: directory di utenti e gruppi
+    versione: 26.9.0
+    licenza: GPL-2.0-only (pacchetto); OLDAP-2.8 (OpenLDAP)
+    repository: https://github.com/zextras/carbonio-directory-server
+    manutentore: Zextras
+    paese: IT
+    note: Autenticazione anche su AD/LDAP esterni.
+  - nome: Carbonio Proxy (nginx)
+    ruolo: proxy web e posta
+    versione: 26.9.0
+    licenza: GPL-2.0-only
+    repository: https://github.com/zextras/carbonio-proxy
+    manutentore: Zextras
+    paese: IT
+    note: Nel 26.6.0 corretto un RCE non autenticato in carbonio-nginx.
+  - nome: Interfaccia web (shell-ui, mails-ui, admin-console-ui)
+    ruolo: client web per utenti e amministratori
+    versione: 26.9.0
+    licenza: AGPL-3.0-only
+    repository: https://github.com/zextras/carbonio-shell-ui
+    manutentore: Zextras
+    paese: IT
+    note: React; nessuna dichiarazione di accessibilità.
+  - nome: Carbonio Files
+    ruolo: spazio file e condivisione
+    versione: 26.9.0
+    licenza: 'AGPL-3.0-only (files-ce); edizione a pagamento: proprietaria'
+    repository: https://github.com/zextras/carbonio-files-ce
+    manutentore: Zextras
+    paese: IT
+    note: Nessun client di sincronizzazione per PC.
+  - nome: Carbonio Docs (editor)
+    ruolo: testi, fogli, presentazioni nel browser
+    versione: 26.9.0 (build di Collabora Online)
+    licenza: AGPL-3.0-only (repository Zextras); Collabora Online a monte MPL-2.0
+    repository: https://github.com/zextras/carbonio-docs-editor
+    manutentore: Zextras su base Collabora Productivity (UK)
+    paese: IT/GB
+    note: Modifica in tempo reale «scalabile» solo nell'edizione Workspace; limiti predefiniti CE 50/100/10 MB.
+  - nome: Carbonio Chats (ws-collaboration, MongooseIM)
+    ruolo: chat uno a uno e di gruppo
+    versione: 26.9.0
+    licenza: AGPL-3.0-only (ws-collaboration-ce); Apache-2.0 (MongooseIM)
+    repository: https://github.com/zextras/carbonio-ws-collaboration-ce
+    manutentore: Zextras; Erlang Solutions (MongooseIM)
+    paese: IT/GB
+    note: Spenta per impostazione in CE.
+  - nome: Carbonio Videoserver (Janus WebRTC)
+    ruolo: videoriunioni
+    versione: 26.9.0
+    licenza: AGPL-3.0-only (videoserver-ce); GPL-3.0 (Janus); videoserver-advanced e videorecorder proprietari
+    repository: https://github.com/zextras/carbonio-videoserver-ce
+    manutentore: Zextras; Meetecho (Janus)
+    paese: IT
+    note: Registrazione, esterni e più moderatori solo in Workspace.
+  - nome: Carbonio Tasks, Preview, User management
+    ruolo: attività, anteprime, gestione utenti
+    versione: 26.9.0
+    licenza: AGPL-3.0-only
+    repository: https://github.com/zextras
+    manutentore: Zextras
+    paese: IT
+    note: ''
+  - nome: Service Discover / Mesh (HashiCorp Consul)
+    ruolo: scoperta dei servizi tra i nodi
+    versione: 26.9.0
+    licenza: 'AGPL-3.0-only (service-discover); Consul: BUSL-1.1 per le versioni dopo agosto 2023 [da verificare quale versione usa Carbonio]'
+    repository: https://github.com/zextras/service-discover
+    manutentore: Zextras; HashiCorp (IBM)
+    paese: IT/US
+    note: Dipendenza da un componente USA con licenza non OSI se aggiornato oltre Consul 1.16 [da verificare].
+  - nome: Carbonio Advanced (backup, HSM, auth 2FA/SAML, mobile EAS/MDM, legal hold, storages)
+    ruolo: funzioni delle edizioni Email e Workspace
+    versione: 26.9.0
+    licenza: LicenseRef-Zextras-EULA (proprietaria)
+    repository: 'nessun repository pubblico (carbonio-advanced: 404)'
+    manutentore: Zextras
+    paese: IT
+    note: Chiave di licenza che deve raggiungere api.zextras.io; EULA vieta la decompilazione e chiede l'invio di metriche.
+  - nome: App mobili Carbonio (posta, file, chat)
+    ruolo: client iOS/Android
+    versione: non indicata
+    licenza: non dichiarata [da verificare]
+    repository: non trovato
+    manutentore: Zextras
+    paese: IT
+    note: Non è scritto se sono incluse nella Community Edition.
+  - nome: LibreOffice (affiancato)
+    ruolo: suite d'ufficio sul PC
+    versione: corrente (non parte di Carbonio)
+    licenza: MPL-2.0
+    repository: https://git.libreoffice.org/core
+    manutentore: The Document Foundation
+    paese: DE
+    note: Componente di terzi, da acquistare o supportare a parte.
+scheda:
+  architettura:
+    testo: 'Suite installabile in casa o in SaaS. Nucleo di posta derivato da Zimbra (Java, OpenLDAP, Postfix, nginx), più servizi nuovi collegati da una «mesh» Consul: Files, Docs (Collabora Online), Chats
+      (MongooseIM), Videoserver (Janus), Tasks, Preview. Un solo accesso e un solo client web. Più nodi e replica delle caselle solo a pagamento. Versione valutata 26.9.0 del 15/10/2026; la 26.12.0 è in
+      preparazione.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    - url: https://github.com/zextras/carbonio-docs-editor
+      autorevolezza: C
+      citazione: builds Collabora Online with Zextras branding and integration patches
+      rif: README del repository carbonio-docs-editor (AGPL-3.0)
+      accesso: '2026-12-16'
+    - url: https://github.com/zextras/carbonio-mailbox
+      autorevolezza: C
+      citazione: 'SPDX-FileCopyrightText: 2022 Synacor, Inc.'
+      rif: carbonio-mailbox (GPL-2.0), intestazioni dei sorgenti com.zimbra.*
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/upgrade/changelogs.html
+      autorevolezza: C
+      citazione: Release 26.9.0
+      rif: 'changelog Carbonio 26.9.0 (15/10/2026): ClamAV 1.5.4, Postfix 3.11.7, MongooseIM, autoconfigurazione CalDAV/CardDAV'
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Scalable architecture ✓; Load redistribution (User Mail Replica) Add-on — Community ✕
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+  licenze_e_moduli_chiusi:
+    testo: 'Open core dichiarato dal produttore: «Carbonio is open-core, not fully open-source». Community Edition: GPL-2.0 (posta, MTA, directory, proxy) e AGPL-3.0 (interfaccia, Files, Docs, Chats, Video).
+      Le edizioni Email e Workspace usano pacchetti diversi e chiusi (carbonio-advanced, files, videoserver-advanced, videorecorder, storages), con EULA proprietaria e chiave di licenza verificata su api.zextras.io.
+      SOLO A PAGAMENTO, dalla tabella ufficiale delle edizioni: antivirus commerciale; 2FA e SAML; backup in tempo reale; architettura scalabile multi-nodo; più amministratori delegati e multi-tenant; marchio
+      personalizzato; HSM e object storage; indicizzazione degli allegati; accesso a caselle condivise e multiple dal client web; S/MIME; legal hold; quota unica. Add-on a pagamento anche sopra le edizioni:
+      ActiveSync (Outlook e telefoni), MDM, User Mail Replica. SOLO nell''edizione Workspace: modifica collaborativa in tempo reale, registrazione delle riunioni, partecipanti esterni, più moderatori. Per
+      coprire i requisiti essenziali POSTA-11, POSTA-22, OFF-03, VIDEO-04 e ID-04 serve l''edizione Workspace più l''add-on ActiveSync: una PA che sceglie Carbonio sceglie di fatto software in parte proprietario.
+      Anche il Ministero dell''interno francese, davanti al Parlamento, indica questo rischio dell''open core.'
+    fonti:
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: Carbonio is open-core, not fully open-source.
+      rif: pagina «Carbonio», FAQ
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: 'Community / Email / Workspace: la Community Edition è segnata ✕ su tutte le funzioni del confronto'
+      rif: pagina «Editions», tabella di confronto (sintesi delle 18 righe; ✕ in colonna Community)
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Real-time collaborative editing — Community ✕, Email ✕, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: To access shared / multiple mailbox data from your web client? — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Secure authentication (2FA, SAML) — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions», riga «Secure authentication»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Outlook / third-party sync (Exchange ActiveSync) — Community ✕, Email Add-on, Workspace Add-on
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/advanced_email_management/toc.html
+      autorevolezza: C
+      citazione: S/MIME is not available in Carbonio Community Edition, it only allows to show that the email is digitally signed
+      rif: guida utente, «Advanced email management»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Legal Hold … with guaranteed immutability
+      rif: pagina «Features», Email Edition
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/upgrade/changelogs.html
+      autorevolezza: C
+      citazione: This feature is exclusive to Carbonio and represents a key differentiator from Carbonio CE.
+      rif: changelog 26.6.0, quota unica per Mail, Files e Chat
+      accesso: '2026-12-16'
+    - url: https://zextras.com/licenses
+      autorevolezza: C
+      citazione: Subscription License … Perpetual License … Metered License
+      rif: pagina «Licenses», EULA (vieta di «decompile … or otherwise attempt to derive source code»)
+      accesso: '2026-12-16'
+    - url: https://github.com/zextras/carbonio-core
+      autorevolezza: C
+      citazione: 'license: AGPL-3.0-only'
+      rif: publiccode.yml di Carbonio CE (softwareVersion 26.12.0 in preparazione)
+      accesso: '2026-12-16'
+    - url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526024_compte-rendu.pdf
+      autorevolezza: A
+      citazione: la version libre est alors réduite à peau de chagrin
+      rif: Assemblée nationale, resoconto n. 24 del 09/04/2026 (Ministère de l'intérieur, sul rischio open core)
+      accesso: '2026-12-16'
+  governance_e_fornitore:
+    testo: 'Zextras S.r.l., sede legale a Milano (R.E.A. MI 2045436), foro di Vicenza; gruppo nato nel 2022 con Studio Storti (2004), Zextras Technology, Zextras Services (Francia) e India. Decide e sviluppa
+      solo Zextras: non c''è fondazione né governance pubblica. Studio Storti, società dello stesso gruppo, è il fornitore del servizio qualificato ACN e il fornitore della gran parte degli atti italiani
+      trovati: produttore e rivenditore coincidono. Storia: Zextras Suite era un componente aggiuntivo per Zimbra OSE; Zimbra (Synacor, dal 2021 Centre Lane Partners) ha smesso di pubblicare i binari open
+      source dalla versione 9 (2020) e la 10 non si installa senza licenza. Zextras ha lanciato Carbonio il 09/11/2021 e ha ritirato Zextras Suite.'
+    fonti:
+    - url: https://zextras.com/licenses
+      autorevolezza: C
+      citazione: Subscription License … Perpetual License … Metered License
+      rif: pagina «Licenses», EULA (vieta di «decompile … or otherwise attempt to derive source code»)
+      accesso: '2026-12-16'
+    - url: https://blog.zimbra.com/2020/05/is-zimbra-open-source-yes-faqs-about-zimbra-ose-for-you/
+      autorevolezza: C
+      citazione: Zimbra 9 binaries are only available via a Network Edition license.
+      rif: blog Zimbra, 13/05/2020 (aggiornato 08/2023)
+      accesso: '2026-12-16'
+    - url: https://zimbra.github.io/documentation/zimbra-10/single-server-install.html
+      autorevolezza: C
+      citazione: You cannot install Zimbra Daffodil (v10) without a license.
+      rif: documentazione Zimbra 10
+      accesso: '2026-12-16'
+    - url: https://www.zextras.com/suite/
+      autorevolezza: C
+      citazione: Zextras Suite is no longer available and should not be used going forward.
+      rif: pagina «Zextras Suite»
+      accesso: '2026-12-16'
+    - url: https://community.zextras.com/zextras-announces-carbonio-open-source-email-and-collaboration-for-the-growing-segment-of-data-sovereignty-conscious-organizations/
+      autorevolezza: C
+      citazione: The Community Edition (CE), released under the AGPL
+      rif: annuncio Zextras del 09/11/2021
+      accesso: '2026-12-16'
+  sicurezza_e_certificazioni:
+    testo: 'Nessuna certificazione di prodotto (BSI, ANSSI, ACN/CVCN) e nessuna ISO 27001 di Zextras trovata; le ISO 9001/27001/27017/27018 della scheda ACN sono di Studio Storti. NVD: nessuna CVE con «Carbonio»,
+      ma i changelog correggono falle gravi senza codice CVE (26.6.0: RCE non autenticato in nginx, aggiramento della 2FA; 26.9.0: XXE/SSRF nella chat). Il nucleo deriva da Zimbra, che ha 19 vulnerabilità
+      sfruttate nel catalogo CISA KEV; il CSIRT Italia il 05/10/2026 ha segnalato molte compromissioni di Zimbra in Italia, solo su istanze non aggiornate. Zextras non pubblica quali CVE di Zimbra toccano
+      Carbonio: una domanda pubblica del 26/08/2026 è senza risposta. Nessun programma pubblico di bug bounty (un codice «YWH-» nel changelog fa pensare a un programma privato [da verificare]).'
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: Studio Storti è certificato ISO 9001, ISO 27001, ISO 270017, ISO 27018.
+      rif: scheda SA-2270, certificazioni dell'organizzazione (del fornitore del servizio, non di Zextras)
+      accesso: '2026-12-16'
+    - url: https://nvd.nist.gov/vuln/search
+      autorevolezza: A
+      citazione: 'ricerca «carbonio»: 0 risultati; «zextras»: solo CVE-2018-20160 (ZxChat, era Zimbra)'
+      rif: NVD, ricerca per parola chiave, 16/12/2026
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/upgrade/changelogs.html
+      autorevolezza: C
+      citazione: 2FA bypass via SOAP AuthRequest blocked … Unauthenticated RCE in carbonio-nginx
+      rif: changelog 26.6.0
+      accesso: '2026-12-16'
+    - url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+      autorevolezza: A
+      citazione: 19 voci Zimbra Collaboration nel catalogo KEV (versione 2026.12.15)
+      rif: catalogo KEV (conteggio nostro)
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/zimbra-zcs-rilevato-sfruttamento-di-vulnerabilita-in-versioni-non-aggiornate
+      autorevolezza: A
+      citazione: rilevato, nel contesto nazionale, molteplici compromissioni di sistemi Zimbra Collaboration Suite esposti su rete pubblica
+      rif: CSIRT Italia, BL01/261005 del 05/10/2026
+      accesso: '2026-12-16'
+  qualificazione_acn:
+    testo: 'Carbonio: SA-2270 «ZEXTRAS CARBONIO – POSTA ELETTRONICA E COLLABORAZIONE», Studio Storti, livello 1, valida 11/06/2025–11/06/2028, su Amazon Web Services (IA-804). Zimbra + Zextras (generazione
+      precedente): SA-258 (Studio Storti, AWS, livello 1, fino all''11/06/2028) e SA-5263 (Studio Storti su Pasubio Tecnologia IN-782, livello 1, fino al 06/01/2028). Altri servizi su Zimbra, non Carbonio:
+      SA-2322 e SA-6962 Fastweb (livello 2, cloud privato), SA-1485 innovazionedigitale, SA-3438 Europsys, SA-4433 ilger.com, SA-2422 TIM per il Sistema Cloud Toscana, SA-7431 Axera, SA-4599 innovazionedigitale
+      (Zimbra + Nextcloud + Jitsi). Livello 1 = solo dati ordinari: per i dati critici serve il livello 2, che oggi Carbonio non ha in nessuna scheda.'
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: ID Scheda SA-2270 Livello di qualificazione 1 Denominazione fornitore Studio Storti Srl
+      rif: scheda SA-2270, «Informazioni aggiuntive»; validità 11/06/2025–11/06/2028
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal CSP Amazon Web Services IA-804
+      rif: scheda SA-2270, «Standard tecnici»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-5263
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal Pasubio Tecnologia IN-782
+      rif: scheda SA-5263 «ZIMBRA & ZEXTRAS CLOUD - CSP PADUBIO TECNOLOGIA», livello 1, 07/01/2025–06/01/2028
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2322
+      autorevolezza: A
+      citazione: Il servizio di posta elettronica erogato tramite Zimbra consentirà agli utenti della PA di comunicare
+      rif: scheda SA-2322 Fastweb, livello 2, 11/07/2025–11/07/2028, Private Cloud
+      accesso: '2026-12-16'
+  accessibilita:
+    testo: 'Nessuna dichiarazione di accessibilità, VPAT o rapporto EN 301 549 per Carbonio (cercati sul sito, nella documentazione e nel web il 16/12/2026). Solo il motore dell''editor (Collabora Writer
+      e Calc) ha una verifica BITV/EN 301 549 dichiarata da Collabora. Per una PA italiana è un obbligo (L. 4/2004): va chiesta al fornitore.'
+    fonti:
+    - url: https://www.collaboraoffice.com/accessibility/
+      autorevolezza: C
+      citazione: Collabora Office Writer and Calc have been audited by BIK BITV-Test and found to conform with BITV 2.0 / EN 301 549 + WCAG 2.2.
+      rif: pagina «Accessibility» di Collabora (vale per il motore, non per l'interfaccia Carbonio)
+      accesso: '2026-12-16'
+  formati_e_fedelta:
+    testo: 'ODF nativo e OOXML tramite Collabora/LibreOffice. Non ci sono prove pubbliche di fedeltà su Carbonio. Le prove di Zurigo (B) su Collabora dentro openDesk valgono per lo stesso motore: PDF/A
+      sì, revisioni sì, macro con limiti.'
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Full support for … (.odt, .odp, .ods) … (.docx, .pptx, .xlsx)
+      rif: pagina «Features», Docs
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Native Unterstützung für ODF (Open Document Format) | in «openDesk» bereits verfügbar
+      rif: 'Anhang 1, Tabelle 32, p. 55 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Export als PDF/A (Langzeitarchivierung) | in «openDesk» bereits verfügbar | Exportieren in PDF/A 1b, 2b, 3b und 4.
+      rif: 'Anhang 1, Tabelle 32, p. 55 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Makros (Skripte, Automatisierung | in «openDesk» bereits verfügbar - mit Einschränkungen im Funktionsumfang
+      rif: 'Anhang 1, Tabelle 37, p. 59 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+  interoperabilita:
+    testo: 'IMAP, POP3, SMTP, CalDAV, CardDAV (autoconfigurazione dal 26.9.0), LDAP, WebDAV per agende, ActiveSync (add-on a pagamento), SAML (a pagamento), API SOAP/REST/GraphQL, storage S3. Non documentati:
+      OpenID Connect, SCIM, WOPI verso editor esterni, federazione della chat (Matrix/XMPP verso altre organizzazioni).'
+    fonti:
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: IMAP, SMTP, CalDAV, CardDAV, SAML, LDAP, and S3-compatible storage.
+      rif: pagina «Carbonio»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: client di posta elettronica compatibili con i protocolli IMAPS/POP3S/SMTPS/EAS/DAV/LDAPS
+      rif: scheda SA-2270, «prerequisiti» (testo proposto dal fornitore)
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Outlook / third-party sync (Exchange ActiveSync) — Community ✕, Email Add-on, Workspace Add-on
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/develop/api-reference.html
+      autorevolezza: C
+      citazione: SOAP, REST e GraphQL
+      rif: «API reference» (parafrasi dell'indice)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/upgrade/changelogs.html
+      autorevolezza: C
+      citazione: Release 26.9.0
+      rif: 'changelog Carbonio 26.9.0 (15/10/2026): ClamAV 1.5.4, Postfix 3.11.7, MongooseIM, autoconfigurazione CalDAV/CardDAV'
+      accesso: '2026-12-16'
+  adozione_pubblica:
+    testo: 'Carbonio, atti italiani (A): Comune di Siracusa (Carbonio SaaS ACN dal 27/04/2023, 13.000 € + IVA l''anno); Comune di Modugno (2026–2028, 23.949 € + IVA); Comune di Collegno (500 caselle, 6.800
+      € + IVA l''anno, Zimbra&Zextras o Carbonio SaaS ACN); Comune di Pisa (2025–2027, 50.130 € + IVA, con possibile passaggio a Carbonio). Consip PRINCO 2: Converge offre «ZEXTRAS CARBONIO mail/files/chat».
+      Generazione precedente Zimbra + Zextras: Carugate (130+10 caselle), Imperia (350), Ostuni (250), Pistoia (220), Vicenza (1.400, base d''asta), ASL Novara (2.242). Zimbra senza Zextras: Esercito italiano
+      (8.050 utenti su Network Edition, il resto su Zimbra libero, 2017), ISTAT (circa 3.700 caselle), AREU Lombardia (2.000). Estero: Éducation nationale francese, offerta Zimbra per 1,2 milioni di caselle
+      (420.000 attive ad aprile 2026, circa 2 €/casella/anno); Tribunale federale svizzero, circa 600 utenti (B). NOTA CONTRARIA (A, ANAC): 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365 (Reggio
+      Emilia, ASL Roma 1, Gubbio, Provincia di Brescia, AOU e AUSL di Modena e altri, circa 514.000 €). Nessun numero di Carbonio oltre i 500 utenti da fonte A/B.'
+    fonti:
+    - url: https://portalepa.comune.siracusa.it/openweb/portal/doc.php?id=pfile%7Cid%7C59140%7C2024-12-17T13%3A44%3A49%7Cfile
+      autorevolezza: A
+      citazione: rinnovo del servizio Zextras Carbonio SaaS ACN … per un canone annuo di € 13.000,00 (I.V.A.esclusa)
+      rif: det. 3846 del 22/08/2024, p. 2 (Carbonio al posto di Zimbra dal 27/04/2023; caselle non indicate); CIG B295DD317F
+      accesso: '2026-12-16'
+    - url: https://servizi.comune.modugno.ba.it/openweb/portal/doc.php?id=pfile%7Cid%7C11277%7C2025-11-23T17%3A04%3A13%7Cfile
+      autorevolezza: A
+      citazione: la piattaforma Zextras Carbonio è una evoluzione dell'attuale piattaforma Zimbra già in uso all'ente
+      rif: det. RG 1968 del 05/11/2025, p. 2; € 23.949 + IVA per 2026–2028; CIG B8D6B2DFE9
+      accesso: '2026-12-16'
+    - url: https://collegno.soluzionipa.it/openweb/portal/getDoc.php?t=downloadExt&f=documenti%2F8115_DeterminaImpegnoeAccertame_1702629683.pdf.p7m
+      autorevolezza: A
+      citazione: Zimbra&Zextras SaaS ACN o Zextras Carbonio SaaS ACN Funzione FILES (500 caselle suddivise per categoria - Carbonio)
+      rif: det. 1455 del 14/12/2023, p. 2; € 6.800 + IVA l'anno, € 20.400 + IVA per 3 anni; CIG Z743DB6399
+      accesso: '2026-12-16'
+    - url: https://www.comune.pisa.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti/Atti-e-documenti-relativi-alle-singole-procedure-e-link-alla-BDNCP/Procedura-B40131E974
+      autorevolezza: A
+      citazione: Zimbra open source + Zextras Suite erogato in modalità SaaS, con eventuale upgrade alla suite Zextras Carbonio SaaS ACN
+      rif: det. 3 del 02/01/2025 e «Progetto mail 2025», p. 1; € 50.130 + IVA per 2025–2027; CIG B40131E974
+      accesso: '2026-12-16'
+    - url: https://www.acquistinretepa.it/vetrineservices/getDocument?id=63d8995e59d8864d
+      autorevolezza: A
+      citazione: CONVERGE SRL … ZEXTRAS CARBONIO mail … ZEXTRAS CARBONIO files … ZEXTRAS CARBONIO chat
+      rif: Consip, Guida all'AQ PRINCO 2 (ID 2693), agg. 31/01/2025, § 2.1, p. 8 (tabella dei prodotti degli aggiudicatari)
+      accesso: '2026-12-16'
+    - url: https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112
+      autorevolezza: A
+      citazione: oltre ai dominio di Carugate con 130 caselle è compreso anche il dominio della biblioteca ATRION con circa 10 caselle
+      rif: allegati alla determinazione RG 1036/2019, p. 13
+      accesso: '2026-12-16'
+    - url: https://trasparenza.comune.imperia.it/download/210990.html
+      autorevolezza: A
+      citazione: 350 MBX, 960 GB STORAGE, Antivirus/Antispam e Suite collaborativa
+      rif: det. dirigenziale 1391 del 04/11/2019, p. 3; € 6.000 + IVA per 2020–2022; CIG Z772A6237A
+      accesso: '2026-12-16'
+    - url: https://ostuni.portaleamministrazionetrasparente.it/moduli/downloadFile.php?file=oggetto_allegati/223131019090O__OAO20221647D.PDF
+      autorevolezza: A
+      citazione: sistema Zimbra Open source con Zextras Suite con nr. 250 licenze
+      rif: det. 1647 del 09/11/2022, p. 2; € 9.800 + IVA per 24 mesi, migrazione inclusa; CIG Z593847386
+      accesso: '2026-12-16'
+    - url: https://trasparenza.provincia.pistoia.it/AttiVisualizzatore/download/determina/2924588?fId=2924601&sbustato=true
+      autorevolezza: A
+      citazione: 'CODICE PRODOTTO: 5174110licenze zextras suite pro … PREZZO Euro: 1.320,00 oltre IVA.'
+      rif: det. 1164 del 16/10/2023, p. 2 (220 utenti, 1 anno, solo licenze); CIG Z5F3CC3152
+      accesso: '2026-12-16'
+    - url: https://servizi2.comune.vicenza.it/docalbo/299158-307207-Zimbra_2021_Foglio_patti_e_condizioni_rel_3.pdf
+      autorevolezza: A
+      citazione: 'Numero di caselle: 1400, fra caselle nominative e caselle condivise'
+      rif: Foglio patti e condizioni 2021, p. 5; base € 37.000 + IVA per 2 anni; CIG 8953110419 (aggiudicazione non trovata)
+      accesso: '2026-12-16'
+    - url: https://trasparenza.asl.novara.it/media/15519/download
+      autorevolezza: A
+      citazione: Il numero totale delle caselle di posta istituzionali attuali è pari a 2242
+      rif: ASL Novara, capitolato «outsourcing servizio di posta elettronica aziendale» (Zimbra OSE + Zextras Suite), p. 4; non datato
+      accesso: '2026-12-16'
+    - url: https://www.difesa.it/assets/allegati/1471/6f7591ce-3561-4786-b574-43e6dfc9b773.pdf
+      autorevolezza: A
+      citazione: solo 8.050 utenti sono asserviti alla versione "Network Edition" (NE)
+      rif: Ministero della Difesa, relazione e determina a contrarre, novembre 2017, p. 1; € 397.540,98 + IVA; gli altri utenti dell'Esercito su Zimbra FOSS
+      accesso: '2026-12-16'
+    - url: https://www.istat.it/wp-content/uploads/2024/03/DAC-231-del-10-04-2024.pdf
+      autorevolezza: A
+      citazione: ZCS Academic. STD+Mobile Standard Support … 3375 caselle posta
+      rif: DAC 231 del 10/04/2024, p. 3; € 19.047,75 + IVA per 12 mesi (circa 3.700 caselle, licenze accademiche); CIG B0DDDD39FD
+      accesso: '2026-12-16'
+    - url: https://www.areu.lombardia.it/L190/atto/download/66207?idSezione=71&justGrid=1&activePage=14&sort=unita&order=desc
+      autorevolezza: A
+      citazione: Zimbra Gov/No Profit – Versione Professional Edition acquisto licenza in modalità una tantum … € 20,60
+      rif: det. 65 del 30/03/2022, p. 3 (2.000 caselle, € 39.655 + IVA per 36 mesi)
+      accesso: '2026-12-16'
+    - url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526024_compte-rendu.pdf
+      autorevolezza: A
+      citazione: une offre nationale s'appuyant sur la technologie libre Zimbra … 1,2 million de boîtes personnelles
+      rif: Assemblée nationale, commissione d'inchiesta, resoconto n. 24 del 09/04/2026 (audizione Éducation nationale)
+      accesso: '2026-12-16'
+    - url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526024_compte-rendu.pdf
+      autorevolezza: A
+      citazione: 2 euros par boîte et par an … Nous en sommes à 420 000 boîtes
+      rif: Assemblée nationale, resoconto n. 24 del 09/04/2026
+      accesso: '2026-12-16'
+    - url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+      autorevolezza: B
+      citazione: Am Schweizerischen Bundesgericht wird Zimbra für ca. 600 Anwender*innen eingesetzt. Der finanzielle Aufwand bewegt sich im Bereich von CHF 25 pro Jahr und User.
+      rif: BFH 2024, backend, § 3.3.2, p. 24 (PDF p. 25)
+      accesso: '2026-12-16'
+    - url: https://dati.anticorruzione.it/opendata
+      autorevolezza: A
+      citazione: SERVIZIO DI MIGRAZIONE DELLA POSTA ELETTRONICA DA ZIMBRA A MICROSOFT 365
+      rif: 'ANAC, banca dati contratti pubblici: 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365, circa 514.000 € in tutto (es. CIG BB7B260614 Comune di Reggio Emilia; B7B5C9A4AE ASL Roma 1, 120.000
+        €)'
+      accesso: '2026-12-16'
+  misure_e_prove:
+    testo: 'Nessuna prova pubblica indipendente su Carbonio (niente PoC BOSS, niente Zurigo). BFH 2024 dà a Zimbra 4 stelle su 5 per posta, webmail e ActiveSync e riporta al Tribunale federale alta accettazione
+      e una sola persona per l''amministrazione. Il motore dell''editor è stato provato a Zurigo dentro openDesk. Prestazioni e numero massimo di partecipanti alle riunioni: nessun dato.'
+    fonti:
+    - url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+      autorevolezza: B
+      citazione: PIM Datensynchronisation - Exchange Active Sync ... ★★★★☆ Zimbra
+      rif: BFH 2024, backend, tabella 1, p. 8
+      accesso: '2026-12-16'
+    - url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+      autorevolezza: B
+      citazione: Am Schweizerischen Bundesgericht wird Zimbra für ca. 600 Anwender*innen eingesetzt. Der finanzielle Aufwand bewegt sich im Bereich von CHF 25 pro Jahr und User.
+      rif: BFH 2024, backend, § 3.3.2, p. 24 (PDF p. 25)
+      accesso: '2026-12-16'
+    - url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+      autorevolezza: B
+      citazione: Für die Administration wird momentan nur eine Person benötigt, die parallel dazu auch noch weitere Systeme betreut.
+      rif: BFH 2024, backend, § 3.3.2, p. 24 (PDF p. 25)
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Pivot-Tabellen und Pivot-Charts | in «openDesk» bereits verfügbar
+      rif: 'Anhang 1, Tabelle 36, p. 58 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+  supporto_e_fornitori_in_italia:
+    testo: 'Produttore italiano, rete di partner (Studio Storti, ISPIRO, Converge). Il prezzo non è pubblico: «To get a quote, find a provider». Gare su MePA con trattative dirette o RDO, spesso con un
+      solo offerente (ISTAT 2025). Per Zimbra ci sono più fornitori (Ilger.com, Fastweb, TIM, Europsys, GWAY, Maticmind).'
+    fonti:
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: Pricing depends on edition (Email or Workspace), user count, and add-ons. To get a quote, find a provider
+      rif: pagina «Carbonio», FAQ
+      accesso: '2026-12-16'
+    - url: https://www.istat.it/wp-content/uploads/2025/02/DAC-167-del-18-03-2025.pdf
+      autorevolezza: A
+      citazione: assistenza al sistema di comunicazione e collaborazione Zimbra e di relative licenze SW
+      rif: DAC 167 del 18/03/2025; € 18.296 + IVA per 12 mesi, RDO MePA con un solo offerente; CIG B5C4261261
+      accesso: '2026-12-16'
+    - url: https://collegno.soluzionipa.it/openweb/portal/getDoc.php?t=downloadExt&f=documenti%2F8115_DeterminaImpegnoeAccertame_1702629683.pdf.p7m
+      autorevolezza: A
+      citazione: Zimbra&Zextras SaaS ACN o Zextras Carbonio SaaS ACN Funzione FILES (500 caselle suddivise per categoria - Carbonio)
+      rif: det. 1455 del 14/12/2023, p. 2; € 6.800 + IVA l'anno, € 20.400 + IVA per 3 anni; CIG Z743DB6399
+      accesso: '2026-12-16'
+    - url: https://trasparenza.provincia.pistoia.it/AttiVisualizzatore/download/determina/2924588?fId=2924601&sbustato=true
+      autorevolezza: A
+      citazione: 'CODICE PRODOTTO: 5174110licenze zextras suite pro … PREZZO Euro: 1.320,00 oltre IVA.'
+      rif: det. 1164 del 16/10/2023, p. 2 (220 utenti, 1 anno, solo licenze); CIG Z5F3CC3152
+      accesso: '2026-12-16'
+  migrazione_da_m365:
+    testo: 'Nessuno strumento Zextras per Exchange Online o Microsoft 365. La documentazione indica imapsync per la posta, ICS per le agende e CSV per i contatti; condivisioni e Files si migrano solo da
+      piattaforme Zextras. OneDrive, SharePoint e Teams vanno spostati con strumenti di terzi o a mano; le chat di Teams non si migrano. La guida «Migration» di Carbonio è sparita dal sito (404) dopo gennaio
+      2026. Microsoft blocca EWS in Exchange Online dal 01/10/2026: gli strumenti che lo usano vanno sostituiti con Graph o IMAP. In pratica le migrazioni le fanno i partner, a preventivo.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/admincli/migration.html
+      autorevolezza: C
+      citazione: suggest imapsync as the tool
+      rif: Carbonio CE, «Migration»
+      accesso: '2026-12-16'
+    - url: https://web.archive.org/web/20260130/https://docs.zextras.com/carbonio/html/migration/migration-from-other.html
+      autorevolezza: C
+      citazione: Shares migration is not supported when the Source is no Zextras-compatible platform.
+      rif: «Migration from other platforms», Carbonio 25.12 (copia Wayback del 30/01/2026, sha256 56bb87ec…; oggi 404 sul sito)
+      accesso: '2026-12-16'
+    - url: https://techcommunity.microsoft.com/blog/exchange/retirement-of-exchange-web-services-in-exchange-online/3924440
+      autorevolezza: C
+      citazione: on October 1, 2026, we will start blocking EWS requests to Exchange Online.
+      rif: blog Microsoft Exchange, 19/09/2023 (aggiornato 14/09/2026)
+      accesso: '2026-12-16'
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: Pricing depends on edition (Email or Workspace), user count, and add-ons. To get a quote, find a provider
+      rif: pagina «Carbonio», FAQ
+      accesso: '2026-12-16'
+  rischi_e_limiti:
+    testo: '1) Open core: le funzioni essenziali per una PA sono chiuse e a pagamento. 2) Un solo produttore, che è anche il principale fornitore SaaS qualificato: lock-in sul fornitore. 3) Qualificazione
+      ACN solo di livello 1, servizio su AWS (USA) per SA-2270. 4) Debito di sicurezza ereditato da Zimbra, senza bollettini pubblici che dicano cosa tocca Carbonio. 5) Nessuna dichiarazione di accessibilità.
+      6) Mancano intranet, wiki, moduli, bacheche, IA, DLP, eDiscovery, sincronizzazione file sul PC. 7) Flusso inverso: diversi enti italiani lasciano Zimbra per Microsoft 365 (10 CIG 2025–2026). 8) Lo
+      storico Zimbra (binari chiusi dalla 9) mostra che la parte libera può restringersi.'
+    fonti:
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: Carbonio is open-core, not fully open-source.
+      rif: pagina «Carbonio», FAQ
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal CSP Amazon Web Services IA-804
+      rif: scheda SA-2270, «Standard tecnici»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/zimbra-zcs-rilevato-sfruttamento-di-vulnerabilita-in-versioni-non-aggiornate
+      autorevolezza: A
+      citazione: rilevato, nel contesto nazionale, molteplici compromissioni di sistemi Zimbra Collaboration Suite esposti su rete pubblica
+      rif: CSIRT Italia, BL01/261005 del 05/10/2026
+      accesso: '2026-12-16'
+    - url: https://dati.anticorruzione.it/opendata
+      autorevolezza: A
+      citazione: SERVIZIO DI MIGRAZIONE DELLA POSTA ELETTRONICA DA ZIMBRA A MICROSOFT 365
+      rif: 'ANAC, banca dati contratti pubblici: 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365, circa 514.000 € in tutto (es. CIG BB7B260614 Comune di Reggio Emilia; B7B5C9A4AE ASL Roma 1, 120.000
+        €)'
+      accesso: '2026-12-16'
+    - url: https://blog.zimbra.com/2020/05/is-zimbra-open-source-yes-faqs-about-zimbra-ose-for-you/
+      autorevolezza: C
+      citazione: Zimbra 9 binaries are only available via a Network Edition license.
+      rif: blog Zimbra, 13/05/2020 (aggiornato 08/2023)
+      accesso: '2026-12-16'
+    - url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526024_compte-rendu.pdf
+      autorevolezza: A
+      citazione: la version libre est alors réduite à peau de chagrin
+      rif: Assemblée nationale, resoconto n. 24 del 09/04/2026 (Ministère de l'intérieur, sul rischio open core)
+      accesso: '2026-12-16'
+matrice:
+  POSTA-01:
+    stato: nella_suite
+    come: Casella su dominio dell'ente nel server di posta di Carbonio (nucleo derivato da Zimbra, GPL-2.0). Disponibile anche in Community Edition. In Italia c'è il servizio qualificato ACN SA-2270 (Studio
+      Storti); il caso Carugate (A) usa la generazione precedente Zimbra + Zextras.
+    fonti:
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: IMAP, SMTP, CalDAV, CardDAV, SAML, LDAP, and S3-compatible storage.
+      rif: pagina «Carbonio»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: ID Scheda SA-2270 Livello di qualificazione 1 Denominazione fornitore Studio Storti Srl
+      rif: scheda SA-2270, «Informazioni aggiuntive»; validità 11/06/2025–11/06/2028
+      accesso: '2026-12-16'
+    - url: https://github.com/zextras/carbonio-mailbox
+      autorevolezza: C
+      citazione: 'SPDX-FileCopyrightText: 2022 Synacor, Inc.'
+      rif: carbonio-mailbox (GPL-2.0), intestazioni dei sorgenti com.zimbra.*
+      accesso: '2026-12-16'
+    - url: https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112
+      autorevolezza: A
+      citazione: oltre ai dominio di Carugate con 130 caselle è compreso anche il dominio della biblioteca ATRION con circa 10 caselle
+      rif: allegati alla determinazione RG 1036/2019, p. 13
+      accesso: '2026-12-16'
+    prova: Creare una casella su un dominio dell'ente verificato via DNS; inviare e ricevere da e verso un dominio esterno; controllare SPF, DKIM e DMARC con un verificatore pubblico.
+  POSTA-02:
+    stato: nella_suite
+    come: Quota per casella illimitata o in GB, decisa dall'ente (o dal fornitore SaaS). La quota unica posta+file+chat è solo nell'edizione a pagamento.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/domains/account_quota.html
+      autorevolezza: C
+      citazione: Total quota (GB)
+      rif: Admin Panel, «Account quota» (quota illimitata o in GB)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/upgrade/changelogs.html
+      autorevolezza: C
+      citazione: This feature is exclusive to Carbonio and represents a key differentiator from Carbonio CE.
+      rif: changelog 26.6.0, quota unica per Mail, Files e Chat
+      accesso: '2026-12-16'
+    prova: Leggere la quota assegnata dalla console; riempire una casella di prova oltre il 90% e verificare avvisi e blocco.
+  POSTA-03:
+    stato: parziale
+    come: 'Manca un archivio in linea separato visibile all''utente come in Exchange. Esistono HSM (spostamento su storage secondario, trasparente) e retention, ma HSM è solo a pagamento. Solo nelle edizioni
+      a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: HSM and object storage; Attachment indexing — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/cos.html
+      autorevolezza: C
+      citazione: the system will automatically enforce a minimum retention of 31 days
+      rif: Admin Panel, COS, «Email Retention Policy»
+      accesso: '2026-12-16'
+    prova: Spostare 10 GB di posta nell'archivio con una regola di conservazione; cercarli dal client web e dal client desktop.
+  POSTA-04:
+    stato: nella_suite
+    come: 'Dimensione massima degli allegati configurabile per Classe di servizio (COS). La documentazione non dà un valore predefinito: va misurato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/cos.html
+      autorevolezza: C
+      citazione: The maximum size for attachments sent by e-mail is also configurable here.
+      rif: Admin Panel, «Class of Service»
+      accesso: '2026-12-16'
+    prova: Inviare a un indirizzo esterno un messaggio da 9,9 MB e uno da 30 MB; misurare esito e tempo di recapito.
+  POSTA-05:
+    stato: nella_suite
+    come: IMAP, POP3 e SMTP autenticato, anche con TLS 1.2 o superiore, in tutte le edizioni.
+    fonti:
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: IMAP, SMTP, CalDAV, CardDAV, SAML, LDAP, and S3-compatible storage.
+      rif: pagina «Carbonio»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: client di posta elettronica compatibili con i protocolli IMAPS/POP3S/SMTPS/EAS/DAV/LDAPS
+      rif: scheda SA-2270, «prerequisiti» (testo proposto dal fornitore)
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: La piattaforma eroga servizi i conformità ai protocolli e cipher TLS moderni lato client, ad esempio con la versione TLS 1.2 o superiore
+      rif: scheda SA-2270, «prerequisiti»
+      accesso: '2026-12-16'
+    prova: Configurare Thunderbird e Apple Mail con IMAP/SMTP su TLS; scaricare 1.000 messaggi e inviarne 10; verificare che l'autenticazione moderna (OAuth2) funzioni.
+  POSTA-06:
+    stato: nella_suite
+    come: Webmail moderna (React) e app native iOS/Android per posta, rubrica, agenda, file e chat. Le pagine ufficiali non dicono se le app sono incluse nella Community Edition [da verificare].
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: APP Mobile. App Mobile native per Posta, Rubrica, Agenda, Files, Chats.
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Native iOS and Android Apps with Push Notifications.
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Usare la webmail da Firefox, Chrome, Safari ed Edge; eseguire le 8 operazioni minime della webmail elencate da PRINCO 2 (§ 2.3.1, lettere a–h).
+  POSTA-07:
+    stato: componente_open_terzi
+    come: Carbonio non ha un client desktop proprio. Si usa Thunderbird (IMAP, CalDAV, CardDAV) oppure Outlook. Outlook però sincronizza bene solo con ActiveSync, che è un add-on a pagamento.
+    fonti:
+    - url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+      autorevolezza: B
+      citazione: Alternative Webclients (wie zum Beispiel Thunderbird) lassen sich einfach einbinden.
+      rif: BFH 2024, backend, § 3.3.2, p. 24
+      accesso: '2026-12-16'
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: IMAP, SMTP, CalDAV, CardDAV, SAML, LDAP, and S3-compatible storage.
+      rif: pagina «Carbonio»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Outlook / third-party sync (Exchange ActiveSync) — Community ✕, Email Add-on, Workspace Add-on
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Installare il client su una postazione standard; misurare il tempo di apertura di una casella da 20 GB e la ricerca su 5 anni di posta.
+  POSTA-08:
+    stato: nella_suite
+    come: 'Liste di distribuzione gestite dall''amministratore, nascondibili nella rubrica globale. La restrizione su chi può scrivere alla lista non è nella pagina letta: va provata.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/domains/distrib_list.html
+      autorevolezza: C
+      citazione: an LDAP query that automatically populates the members
+      rif: Admin Panel, «Distribution Lists» (liste dinamiche)
+      accesso: '2026-12-16'
+    prova: Creare una lista di 2.000 indirizzi riservata ai mittenti interni; verificare che un mittente esterno venga respinto.
+  POSTA-09:
+    stato: nella_suite
+    come: Liste dinamiche popolate da una query LDAP sugli attributi.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/domains/distrib_list.html
+      autorevolezza: C
+      citazione: an LDAP query that automatically populates the members
+      rif: Admin Panel, «Distribution Lists» (liste dinamiche)
+      accesso: '2026-12-16'
+    prova: Creare la lista «tutti i dipendenti della sede X»; spostare un utente di sede e verificare l'aggiornamento entro 24 ore.
+  POSTA-10:
+    stato: nella_suite
+    come: Rubrica globale (GAL) da OpenLDAP interno o da directory esterna (AD/LDAP) con provisioning automatico degli account.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/admincli/ldap.html
+      autorevolezza: C
+      citazione: zimbraAuthMech ad … zimbraAutoProvMode EAGER
+      rif: Carbonio CE, autenticazione esterna LDAP/AD e provisioning automatico
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Rubrica. È di immediato utilizzo, la rubrica può essere condivisa (totalmente o parzialmente)
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Aggiungere un dipendente nella fonte anagrafica; misurare dopo quanto compare nella rubrica del client web e dell'app mobile.
+  POSTA-11:
+    stato: parziale
+    come: 'Caselle condivise e accesso a più caselle dal client web: solo nelle edizioni Email e Workspace, non in Community Edition. Se una casella di ufficio consuma una licenza non è scritto in nessuna
+      fonte pubblica [da verificare con i partner]. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: To access shared / multiple mailbox data from your web client? — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/advanced_email_management/toc.html
+      autorevolezza: C
+      citazione: Creating an Out-of-Office Email … Setting Up Email Filters … Email Delegations … Set Up a Persona and Signature for a Shared Mailbox
+      rif: guida utente, «Advanced email management» (titoli dei paragrafi)
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Shared Accounts
+      rif: pagina «Features» (accesso a più account nella stessa sessione)
+      accesso: '2026-12-16'
+    prova: Creare la casella «protocollo@…» condivisa fra 5 utenti; inviare «per conto di» e «come»; verificare il registro di chi ha letto o spostato.
+  POSTA-12:
+    stato: nella_suite
+    come: Deleghe di posta (invia come / per conto di) e condivisione del calendario. L'accesso completo a più caselle nel client web è a pagamento.
+    fonti:
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/advanced_email_management/toc.html
+      autorevolezza: C
+      citazione: Creating an Out-of-Office Email … Setting Up Email Filters … Email Delegations … Set Up a Persona and Signature for a Shared Mailbox
+      rif: guida utente, «Advanced email management» (titoli dei paragrafi)
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: To access shared / multiple mailbox data from your web client? — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Agenda. Si possono gestire più agende. È di immediato utilizzo, può essere condivisa (totalmente o parzialmente)
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Delegare la gestione del calendario di un dirigente a una segreteria; la segreteria accetta un invito per conto del dirigente.
+  POSTA-13:
+    stato: nella_suite
+    come: Filtri personali lato server e risposta automatica di assenza, in tutte le edizioni.
+    fonti:
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/advanced_email_management/toc.html
+      autorevolezza: C
+      citazione: Creating an Out-of-Office Email … Setting Up Email Filters … Email Delegations … Set Up a Persona and Signature for a Shared Mailbox
+      rif: guida utente, «Advanced email management» (titoli dei paragrafi)
+      accesso: '2026-12-16'
+    prova: Creare 3 regole (sposta, inoltra interno, etichetta) e un messaggio di assenza; verificarle da client web e desktop.
+  POSTA-14:
+    stato: parziale
+    come: Testo legale in calce per dominio (Amavis). Mancano regole di flusso con interfaccia come quelle di Exchange; inoltri condizionati e blocchi si fanno a mano nella configurazione dell'MTA (Postfix).
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/admincli/administration/domaindisclaimer.html
+      autorevolezza: C
+      citazione: zimbraAmavisDomainDisclaimerHTML
+      rif: CLI, «Domain disclaimer»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/adminpanel/mta.html
+      autorevolezza: C
+      citazione: assigned by SpamAssassin … Log level for Amavis … ClamAV engine
+      rif: Carbonio CE, Admin Panel «MTA»
+      accesso: '2026-12-16'
+    prova: Creare una regola che aggiunge un testo in calce ai messaggi verso l'esterno e una che blocca l'invio a un dominio; verificare con 2 invii.
+  POSTA-15:
+    stato: nella_suite
+    come: Antispam SpamAssassin e antivirus ClamAV in tutte le edizioni; posta indesiderata nella cartella dell'utente. Antivirus commerciale solo a pagamento. L'analisi della posta interna e la quarantena
+      per l'utente vanno provate.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/adminpanel/mta.html
+      autorevolezza: C
+      citazione: assigned by SpamAssassin … Log level for Amavis … ClamAV engine
+      rif: Carbonio CE, Admin Panel «MTA»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/upgrade/changelogs.html
+      autorevolezza: C
+      citazione: Release 26.9.0
+      rif: 'changelog Carbonio 26.9.0 (15/10/2026): ClamAV 1.5.4, Postfix 3.11.7, MongooseIM, autoconfigurazione CalDAV/CardDAV'
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Commercial antivirus — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Inviare il file di prova EICAR e 20 messaggi di spam campione; misurare quanti vengono bloccati o messi in quarantena e se l'utente li vede.
+  POSTA-16:
+    stato: non_verificato
+    come: 'Ricevute di lettura e tracciamento dei messaggi per l''amministratore: non trovati nella documentazione letta. Il tracciamento si fa sui log di Postfix.'
+    fonti: []
+    prova: Inviare un messaggio con richiesta di ricevuta; ritrovarlo nel tracciamento con data e ora entro 5 minuti.
+  POSTA-17:
+    stato: nella_suite
+    come: 'S/MIME per firmare e cifrare. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. In Community Edition si vede solo che il messaggio è firmato.'
+    fonti:
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/advanced_email_management/toc.html
+      autorevolezza: C
+      citazione: S/MIME is not available in Carbonio Community Edition, it only allows to show that the email is digitally signed
+      rif: guida utente, «Advanced email management»
+      accesso: '2026-12-16'
+    prova: Firmare e cifrare un messaggio verso un client terzo (Thunderbird) e verificarne la validità.
+  POSTA-18:
+    stato: non_disponibile
+    come: Nessuna cifratura con limiti di inoltro verso esterni (tipo Purview Message Encryption) nelle pagine delle funzioni e nella documentazione. Resta solo S/MIME, a pagamento.
+    fonti:
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/advanced_email_management/toc.html
+      autorevolezza: C
+      citazione: S/MIME is not available in Carbonio Community Edition, it only allows to show that the email is digitally signed
+      rif: guida utente, «Advanced email management»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Inviare un messaggio cifrato a un indirizzo di un altro fornitore; il destinatario lo apre con codice monouso; l'inoltro risulta bloccato.
+  POSTA-19:
+    stato: nella_suite
+    come: Relay SMTP dall'MTA Postfix e API SOAP/REST per gli invii automatici.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: client di posta elettronica compatibili con i protocolli IMAPS/POP3S/SMTPS/EAS/DAV/LDAPS
+      rif: scheda SA-2270, «prerequisiti» (testo proposto dal fornitore)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/develop/api-reference.html
+      autorevolezza: C
+      citazione: SOAP, REST e GraphQL
+      rif: «API reference» (parafrasi dell'indice)
+      accesso: '2026-12-16'
+    prova: Configurare un applicativo che invia 1.000 messaggi/ora via relay autenticato; misurare consegne, rifiuti e limiti di frequenza.
+  POSTA-20:
+    stato: componente_open_terzi
+    come: 'Da altri server: imapsync (strumento libero di terzi) per la posta; calendari in ICS e contatti in CSV. La migrazione nativa vale solo da Zimbra/Zextras. Da Exchange o Microsoft 365 nessuno strumento
+      Zextras: la fanno i partner.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/admincli/migration.html
+      autorevolezza: C
+      citazione: suggest imapsync as the tool
+      rif: Carbonio CE, «Migration»
+      accesso: '2026-12-16'
+    - url: https://web.archive.org/web/20260130/https://docs.zextras.com/carbonio/html/migration/migration-from-other.html
+      autorevolezza: C
+      citazione: Shares migration is not supported when the Source is no Zextras-compatible platform.
+      rif: «Migration from other platforms», Carbonio 25.12 (copia Wayback del 30/01/2026, sha256 56bb87ec…; oggi 404 sul sito)
+      accesso: '2026-12-16'
+    prova: Migrare 5 caselle da un server IMAP con 50.000 messaggi; confrontare numero di messaggi, cartelle e allegati prima e dopo.
+  POSTA-21:
+    stato: nella_suite
+    come: Cartelle di posta condivise con altri utenti.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Cartelle Condivise. Si possono creare e gestire cartelle di posta condivise con altri utenti
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112
+      autorevolezza: A
+      citazione: Editor OnLine di documenti con il ‘motore’ di LibreOffice ‘OnLine’ con ‘editing’ multiutente contemporaneo
+      rif: relazione del consulente allegata alla determinazione RG 1036/2019, p. 24
+      accesso: '2026-12-16'
+    prova: Creare una cartella condivisa con permessi di sola lettura per 10 utenti e verificarla da client web e desktop.
+  POSTA-22:
+    stato: nella_suite
+    come: 'Sincronizzazione Exchange ActiveSync e gestione dei dispositivi (MDM).  Sono add-on a pagamento anche sopra le edizioni Email e Workspace. Senza add-on restano IMAP, CalDAV e CardDAV e le app
+      native, senza criteri di sicurezza sul dispositivo. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Outlook / third-party sync (Exchange ActiveSync) — Community ✕, Email Add-on, Workspace Add-on
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Mobile security (MDM, ABQ, anti-DDoS) — Community ✕, Add-on
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+      autorevolezza: B
+      citazione: PIM Datensynchronisation - Exchange Active Sync ... ★★★★☆ Zimbra
+      rif: BFH 2024, backend, tabella 1, p. 8
+      accesso: '2026-12-16'
+    prova: Collegare un telefono Android e un iPhone con l'app nativa e con un'app terza; imporre PIN e cancellazione remota.
+  POSTA-23:
+    stato: nella_suite
+    come: 'Backup in tempo reale delle transazioni della casella, con ripristino. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. Per file e chat i percorsi di
+      ripristino sono separati.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Real-time backup — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: real-time backup covers mailbox transactions; Files, Chats, and external SMTP follow separate recovery paths.
+      rif: pagina «Carbonio»
+      accesso: '2026-12-16'
+    prova: Cancellare definitivamente una cartella e ripristinarla dopo 7 giorni; misurare il tempo e la completezza.
+  POSTA-24:
+    stato: non_verificato
+    come: 'Avvisi di quota vicina al limite: non trovati nella documentazione letta.'
+    fonti: []
+    prova: Impostare una soglia di avviso al 90% su una casella di prova e verificarne l'invio.
+  CAL-01:
+    stato: nella_suite
+    come: Agenda con inviti, risposte e promemoria; più agende per utente.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Agenda. Si possono gestire più agende. È di immediato utilizzo, può essere condivisa (totalmente o parzialmente)
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/calendars/toc.html
+      autorevolezza: C
+      citazione: configurazione CalDAV dei client e URL WebDAV per Outlook
+      rif: guida utente, «Calendars» (parafrasi)
+      accesso: '2026-12-16'
+    prova: Inviare un invito a 10 persone, di cui 2 esterne con altro fornitore; verificare risposte, aggiornamenti e annullamento.
+  CAL-02:
+    stato: nella_suite
+    come: Agende condivisibili in tutto o in parte. La consultazione della disponibilità (libero/occupato) va provata.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Agenda. Si possono gestire più agende. È di immediato utilizzo, può essere condivisa (totalmente o parzialmente)
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Pianificare una riunione di 8 persone scegliendo lo spazio libero proposto; condividere un calendario in sola lettura.
+  CAL-03:
+    stato: nella_suite
+    come: Risorse di tipo sala riunioni o attrezzatura, prenotabili dall'agenda.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/domains/resources.html
+      autorevolezza: C
+      citazione: A Resource can be of type Meeting Room or Equipment
+      rif: Admin Panel, «Resources»
+      accesso: '2026-12-16'
+    - url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+      autorevolezza: B
+      citazione: Eine Ressourcenverwaltung (z.B. Raumreservation für Besprechungen) ist möglich.
+      rif: BFH 2024, backend, § 3.3.2, p. 24
+      accesso: '2026-12-16'
+    prova: Creare 3 sale con regole di approvazione; prenotarne una in conflitto e verificare il rifiuto automatico.
+  CAL-04:
+    stato: nella_suite
+    come: Agende condivise tra i membri di un ufficio.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Agenda. Si possono gestire più agende. È di immediato utilizzo, può essere condivisa (totalmente o parzialmente)
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Creare un calendario di ufficio; 3 utenti aggiungono eventi; verificare la vista combinata dal client mobile.
+  CAL-05:
+    stato: parziale
+    come: Si può condividere un'agenda anche all'esterno, via CalDAV/WebDAV. Lo scambio della disponibilità con altre organizzazioni non è documentato.
+    fonti:
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/calendars/toc.html
+      autorevolezza: C
+      citazione: configurazione CalDAV dei client e URL WebDAV per Outlook
+      rif: guida utente, «Calendars» (parafrasi)
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Agenda. Si possono gestire più agende. È di immediato utilizzo, può essere condivisa (totalmente o parzialmente)
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Pubblicare un calendario in formato iCalendar e aprirlo da un client di un altro fornitore.
+  CAL-06:
+    stato: non_disponibile
+    come: Nessuna pagina di prenotazione di appuntamenti per i cittadini tra le funzioni di Carbonio.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Pubblicare una pagina per 2 servizi e 3 operatori; un utente esterno prenota da smartphone e riceve conferma e promemoria.
+  CAL-07:
+    stato: nella_suite
+    come: Rubrica personale e rubriche condivise; rubrica globale dell'ente.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Rubrica. È di immediato utilizzo, la rubrica può essere condivisa (totalmente o parzialmente)
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Importare 500 contatti da un file vCard e condividerne una cartella con un collega.
+  CAL-08:
+    stato: parziale
+    come: C'è un'app Attività (carbonio-tasks-ce), ma non è documentato che sia collegata a chat e dispositivi.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    prova: Creare un'attività da un messaggio di posta e ritrovarla sullo smartphone.
+  CHAT-01:
+    stato: nella_suite
+    come: Chat uno a uno e di gruppo (componente Chats, MongooseIM). In Community Edition è presente ma spenta per impostazione.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Instant Messaging. Integrato direttamente nella piattaforma, offre agli utenti la possibilità di chat e video
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components/component-chats.html
+      autorevolezza: C
+      citazione: disabled by default
+      rif: Carbonio CE, componente Chats
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    prova: Due utenti scambiano 50 messaggi con file e menzioni; verificare lo storico dopo 30 giorni e da un secondo dispositivo.
+  CHAT-02:
+    stato: parziale
+    come: La scheda ACN parla di «WorkSpaces, Channel, Groups». Ma la documentazione 26.9 descrive solo chat di gruppo, senza canali tematici con file. Il dato è in conflitto e va provato.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: WorkSpaces, Channel, Groups ovvero spazi di lavoro persistenti, ad accesso controllato dagli amministratori
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components/component-chats.html
+      autorevolezza: C
+      citazione: disabled by default
+      rif: Carbonio CE, componente Chats
+      accesso: '2026-12-16'
+    prova: Creare un team con 3 canali e 30 membri; misurare in quanto tempo un nuovo membro ritrova un file e una conversazione di 2 settimane prima.
+  CHAT-03:
+    stato: non_disponibile
+    come: Nessuna federazione della chat con altre organizzazioni nella documentazione.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components/component-chats.html
+      autorevolezza: C
+      citazione: disabled by default
+      rif: Carbonio CE, componente Chats
+      accesso: '2026-12-16'
+    prova: Condividere un canale con un utente di un altro ente sulla stessa piattaforma e uno su piattaforma diversa; annotare cosa funziona.
+  CHAT-04:
+    stato: non_verificato
+    come: 'Stato di presenza: non trovato nella documentazione né nelle pagine delle funzioni.'
+    fonti: []
+    prova: Impostare «non disturbare» e verificare che le notifiche si fermino; verificare che durante una riunione lo stato diventi «occupato».
+  CHAT-05:
+    stato: non_verificato
+    come: 'Chat legata al documento e file allegati in chat: non trovati nella documentazione letta.'
+    fonti: []
+    prova: 'Scenario BOSS 6: discutere in chat un documento aperto in modifica da 3 persone; valutazione 1–6 dagli utenti.'
+  CHAT-06:
+    stato: parziale
+    come: 'Gli ospiti esterni sono previsti solo nelle riunioni video, e solo in Workspace. Per gli spazi di chat non sono previsti. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi:
+      costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: External participants in meetings — Community ✕, Email ✕, Workspace ✓; Multiple moderators idem
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Invitare un ospite con indirizzo di altro fornitore; verificare accesso con codice monouso, limiti e revoca.
+  CHAT-07:
+    stato: non_verificato
+    come: 'Ricerca nello storico delle chat: non documentata.'
+    fonti: []
+    prova: Cercare una parola presente in un messaggio di 3 mesi prima e in un file allegato; misurare tempo e pertinenza dei primi 5 risultati.
+  CHAT-08:
+    stato: parziale
+    come: Client web e app mobili native con notifiche push. Nessun client desktop.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Native iOS and Android Apps with Push Notifications.
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: APP Mobile. App Mobile native per Posta, Rubrica, Agenda, Files, Chats.
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Ricevere una menzione su smartphone con app chiusa entro 10 secondi; ripetere su Linux da browser.
+  CHAT-09:
+    stato: non_verificato
+    come: 'Bot e app di terzi negli spazi di chat: non documentati.'
+    fonti: []
+    prova: Aggiungere a un canale una scheda con un sito interno e un bot di notifica da un sistema dell'ente.
+  VIDEO-01:
+    stato: nella_suite
+    come: Videoriunioni dal browser (Videoserver su Janus WebRTC) da chat e agenda.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Instant Messaging. Integrato direttamente nella piattaforma, offre agli utenti la possibilità di chat e video
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/videomeeting/toc.html
+      autorevolezza: C
+      citazione: condivisione dello schermo, registrazione in Files, ospiti e sala d'attesa
+      rif: guida utente, «Video meeting» (parafrasi)
+      accesso: '2026-12-16'
+    prova: 'Scenario BOSS 7: riunione di 8 persone con condivisione dello schermo; valutazione 1–6; misurare tempo per entrare e qualità audio.'
+  VIDEO-02:
+    stato: non_verificato
+    come: Nessun numero massimo di partecipanti nelle fonti ufficiali. Va misurato.
+    fonti: []
+    prova: 'Prova di carico con 300 partecipanti reali o simulati: misurare ingresso, perdita di pacchetti e qualità percepita.'
+  VIDEO-03:
+    stato: nella_suite
+    come: Condivisione dello schermo in riunione.
+    fonti:
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/videomeeting/toc.html
+      autorevolezza: C
+      citazione: condivisione dello schermo, registrazione in Files, ospiti e sala d'attesa
+      rif: guida utente, «Video meeting» (parafrasi)
+      accesso: '2026-12-16'
+    prova: Condividere una finestra da Windows, macOS e Linux (browser); verificare il passaggio di presentatore.
+  VIDEO-04:
+    stato: nella_suite
+    come: 'Partecipanti esterni con link e sala d''attesa: solo nell''edizione Workspace. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: External participants in meetings — Community ✕, Email ✕, Workspace ✓; Multiple moderators idem
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/videomeeting/toc.html
+      autorevolezza: C
+      citazione: condivisione dello schermo, registrazione in Files, ospiti e sala d'attesa
+      rif: guida utente, «Video meeting» (parafrasi)
+      accesso: '2026-12-16'
+    prova: Un esterno entra da browser senza installare nulla; l'organizzatore lo ammette dalla sala d'attesa.
+  VIDEO-05:
+    stato: nella_suite
+    come: 'Registrazione salvata in Files: solo nell''edizione Workspace (componente carbonio-videorecorder, chiuso). Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Meeting recording — Community ✕, Email ✕, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: for subsequent archiving and sharing
+      rif: pagina «Features», registrazione delle riunioni
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Registrare 60 minuti; verificare dove viene salvato il file, chi può vederlo e la conservazione.
+  VIDEO-06:
+    stato: non_disponibile
+    come: Nessuna trascrizione né sottotitoli tra le funzioni.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: for subsequent archiving and sharing
+      rif: pagina «Features», registrazione delle riunioni
+      accesso: '2026-12-16'
+    prova: 'Riunione di 20 minuti in italiano: misurare la percentuale di parole corrette dei sottotitoli su un campione di 200 parole.'
+  VIDEO-07:
+    stato: non_verificato
+    come: 'Sale secondarie: non documentate.'
+    fonti: []
+    prova: Creare 4 sale secondarie, spostare i partecipanti e riportarli nella sala principale.
+  VIDEO-08:
+    stato: non_verificato
+    come: 'Lavagna: non documentata.'
+    fonti: []
+    prova: Tre partecipanti disegnano sulla stessa lavagna; esportare il risultato in un formato immagine aperto.
+  VIDEO-09:
+    stato: non_verificato
+    come: 'Sondaggi e Q&A: non documentati.'
+    fonti: []
+    prova: Lanciare un sondaggio a 20 partecipanti e scaricare i risultati.
+  VIDEO-10:
+    stato: nella_suite
+    come: Sfondi virtuali per il video.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Addition of virtual backgrounds to user video streams for privacy and professionalism.
+      rif: pagina «Features», «Virtual Backgrounds»
+      accesso: '2026-12-16'
+    prova: Attivare la sfocatura su un PC di fascia bassa e misurare l'uso della CPU.
+  VIDEO-11:
+    stato: non_verificato
+    come: 'Accesso telefonico (SIP/PSTN): non documentato.'
+    fonti: []
+    prova: Chiamare il numero italiano della riunione da un telefono fisso e verificare l'ingresso con codice.
+  VIDEO-12:
+    stato: non_verificato
+    come: 'Webinar con iscrizione: non documentati.'
+    fonti: []
+    prova: Organizzare un webinar con modulo di iscrizione per 200 esterni; esportare l'elenco dei presenti.
+  VIDEO-13:
+    stato: non_verificato
+    come: 'Eventi in diretta per migliaia di spettatori: non documentati.'
+    fonti: []
+    prova: Trasmettere un evento a 2.000 spettatori; misurare ritardo, interruzioni e domande moderate.
+  VIDEO-14:
+    stato: non_verificato
+    come: 'Collegamento a sale e sistemi di videoconferenza esistenti: non documentato.'
+    fonti: []
+    prova: Collegare una sala esistente (SIP/H.323) a una riunione e verificare audio, video e condivisione.
+  VIDEO-15:
+    stato: parziale
+    come: 'Sala d''attesa e più moderatori solo in Workspace. Non è documentato un controllo centrale su chi può creare riunioni. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi:
+      costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: External participants in meetings — Community ✕, Email ✕, Workspace ✓; Multiple moderators idem
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Impostare sala d'attesa per gli esterni e solo organizzatori come relatori; verificare che un esterno non possa condividere lo schermo.
+  VIDEO-16:
+    stato: non_verificato
+    come: 'Qualità con poca banda e misura della qualità: nessuna fonte.'
+    fonti: []
+    prova: 'Riunione con un partecipante limitato a 1 Mbit/s e 2% di perdita: misurare interruzioni e punteggio di qualità (MOS) dai registri.'
+  TEL-01:
+    stato: nella_suite
+    come: Chiamate audio e video avviate dalla chat.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Instant Messaging. Integrato direttamente nella piattaforma, offre agli utenti la possibilità di chat e video
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Avviare una chiamata dalla chat e passare a videochiamata con un terzo partecipante.
+  TEL-02:
+    stato: non_disponibile
+    come: 'Nessun centralino né collegamento alla rete telefonica. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto
+      separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Collegare un numero geografico, configurare un risponditore con 3 scelte e una coda; misurare il tempo di risposta.
+  COLL-01:
+    stato: non_disponibile
+    come: 'Nessuna bacheca o comunità interna. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Creare una comunità di 100 persone, pubblicare un annuncio e misurare letture e risposte.
+  OFF-01:
+    stato: componente_open_terzi
+    come: Carbonio non ha programmi d'ufficio per il PC. Si affianca LibreOffice (MPL-2.0), aggiornato dalla comunità e da fornitori di supporto.
+    fonti:
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: 'Base: Manage databases directly: build tables, forms, queries, and reports all in one place.'
+      rif: pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math; MPL-2.0)
+      accesso: '2026-12-16'
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: the source code of LibreOffice, which is licensed under the Mozilla Public License v2.0
+      rif: pagina «Discover LibreOffice»
+      accesso: '2026-12-16'
+    prova: Installare la suite su 3 postazioni; aprire un campione di 100 documenti reali dell'ente e contare quelli con differenze di impaginazione.
+  OFF-02:
+    stato: nella_suite
+    come: Editor di testi, fogli di calcolo e presentazioni nel browser (Carbonio Docs, build Zextras di Collabora Online, AGPL-3.0), anche in Community Edition.
+    fonti:
+    - url: https://github.com/zextras/carbonio-docs-editor
+      autorevolezza: C
+      citazione: builds Collabora Online with Zextras branding and integration patches
+      rif: README del repository carbonio-docs-editor (AGPL-3.0)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Editing OnLine Collaborativo. Possibilità di creazione e modifica congiunta di documenti di testo, fogli di calcolo e presentazioni
+      rif: scheda SA-2270, «Caratteristiche funzionali» (testo proposto dal fornitore)
+      accesso: '2026-12-16'
+    prova: Creare e modificare da Firefox su Linux un documento, un foglio e una presentazione; salvarli e riaprirli nella versione desktop senza perdite.
+  OFF-03:
+    stato: nella_suite
+    come: 'Scrittura contemporanea in tempo reale. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. Precisamente nell''edizione Workspace: Email e Community sono
+      segnate ✕. Carugate (2019) la riportava già con Zextras Docs.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Real-time collaborative editing — Community ✕, Email ✕, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Editing OnLine Collaborativo. Possibilità di creazione e modifica congiunta di documenti di testo, fogli di calcolo e presentazioni
+      rif: scheda SA-2270, «Caratteristiche funzionali» (testo proposto dal fornitore)
+      accesso: '2026-12-16'
+    - url: https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112
+      autorevolezza: A
+      citazione: Editor OnLine di documenti con il ‘motore’ di LibreOffice ‘OnLine’ con ‘editing’ multiutente contemporaneo
+      rif: relazione del consulente allegata alla determinazione RG 1036/2019, p. 24
+      accesso: '2026-12-16'
+    prova: 'Scenario BOSS 2: 4 persone modificano lo stesso testo per 20 minuti (2 da web, 2 da desktop); contare conflitti e perdite.'
+  OFF-04:
+    stato: nella_suite
+    come: ODF nativo e OOXML (motore Collabora/LibreOffice).
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Full support for … (.odt, .odp, .ods) … (.docx, .pptx, .xlsx)
+      rif: pagina «Features», Docs
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Native Unterstützung für ODF (Open Document Format) | in «openDesk» bereits verfügbar
+      rif: 'Anhang 1, Tabelle 32, p. 55 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    prova: Aprire, modificare e risalvare 50 file ODF prodotti da un'altra suite; misurare le differenze con un confronto automatico.
+  OFF-05:
+    stato: nella_suite
+    come: Esportazione PDF e PDF/A dal motore Collabora (provata a Zurigo su openDesk). In LibreOffice desktop anche PDF/UA. In Carbonio va riprovata.
+    fonti:
+    - url: https://github.com/zextras/carbonio-docs-editor
+      autorevolezza: C
+      citazione: builds Collabora Online with Zextras branding and integration patches
+      rif: README del repository carbonio-docs-editor (AGPL-3.0)
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Export als PDF/A (Langzeitarchivierung) | in «openDesk» bereits verfügbar | Exportieren in PDF/A 1b, 2b, 3b und 4.
+      rif: 'Anhang 1, Tabelle 32, p. 55 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    - url: https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export_general.html
+      autorevolezza: C
+      citazione: Creates a universal accessibility-complying PDF file that follows the requirements of PDF/UA (ISO 14289) specifications.
+      rif: Guida LibreOffice, «PDF Export General»
+      accesso: '2026-12-16'
+    prova: Esportare 10 documenti in PDF/A-1b o PDF/A-2b e validarli con veraPDF.
+  OFF-06:
+    stato: nella_suite
+    come: Commenti e tracciamento delle modifiche nel motore Collabora.
+    fonti:
+    - url: https://github.com/zextras/carbonio-docs-editor
+      autorevolezza: C
+      citazione: builds Collabora Online with Zextras branding and integration patches
+      rif: README del repository carbonio-docs-editor (AGPL-3.0)
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Änderungsverfolgung («Track Changes») für mindestens 7 Korrekturversionen | in «openDesk» bereits verfügbar
+      rif: 'Anhang 1, Tabelle 35, p. 56 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    prova: Due revisori modificano lo stesso atto con revisioni attive; un terzo accetta o rifiuta; aprire il risultato in un'altra suite e confrontare.
+  OFF-07:
+    stato: nella_suite
+    come: Sommari, indici, didascalie e note nel motore Collabora; funzioni complete in LibreOffice Writer desktop.
+    fonti:
+    - url: https://github.com/zextras/carbonio-docs-editor
+      autorevolezza: C
+      citazione: builds Collabora Online with Zextras branding and integration patches
+      rif: README del repository carbonio-docs-editor (AGPL-3.0)
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Automatisches Inhaltsverzeichnis, Abbildungs- sowie weitere Verzeichnisse | in «openDesk» bereits verfügbar
+      rif: 'Anhang 1, Tabelle 31, p. 54 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: 'Base: Manage databases directly: build tables, forms, queries, and reports all in one place.'
+      rif: pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math; MPL-2.0)
+      accesso: '2026-12-16'
+    prova: Rifare un regolamento di 40 pagine con sommario, indice analitico e didascalie; contare le differenze aprendolo in un'altra suite.
+  OFF-08:
+    stato: parziale
+    come: Stampa unione completa in LibreOffice desktop. Nel browser è nel motore Collabora, ma non è documentata nell'interfaccia.
+    fonti:
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Serienbriefe | Funktion ist in Collabora verfügbar (Stand 13.03.2026), in der «openDesk»-UI bzw. Dokumentation aber nicht gefunden.
+      rif: Anhang 1, Tabelle 32, p. 55
+      accesso: '2026-12-16'
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: 'Base: Manage databases directly: build tables, forms, queries, and reports all in one place.'
+      rif: pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math; MPL-2.0)
+      accesso: '2026-12-16'
+    prova: Produrre 500 lettere personalizzate da un foglio di calcolo e da un file CSV.
+  OFF-09:
+    stato: parziale
+    come: Macro Basic/Python con limiti; VBA solo in parte, le macro esistenti vanno spesso riscritte.
+    fonti:
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Makros (Skripte, Automatisierung | in «openDesk» bereits verfügbar - mit Einschränkungen im Funktionsumfang
+      rif: 'Anhang 1, Tabelle 37, p. 59 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    prova: 'Inventariare i file con macro (.docm, .xlsm) dell''ente; provare le 10 macro più usate e classificarle: funziona / da riscrivere / da abbandonare.'
+  OFF-10:
+    stato: non_verificato
+    come: 'Distribuzione centrale dei modelli dell''ente in Carbonio Docs: non documentata.'
+    fonti: []
+    prova: Pubblicare 5 modelli; verificare che compaiano a tutti gli utenti nella creazione di un nuovo documento da web e da desktop.
+  OFF-11:
+    stato: non_verificato
+    come: Collabora usa i dizionari Hunspell di LibreOffice. Non è documentato se il dizionario italiano e il controllo grammaticale sono attivi nell'immagine Carbonio.
+    fonti:
+    - url: https://github.com/zextras/carbonio-docs-editor
+      autorevolezza: C
+      citazione: builds Collabora Online with Zextras branding and integration patches
+      rif: README del repository carbonio-docs-editor (AGPL-3.0)
+      accesso: '2026-12-16'
+    prova: Passare un testo di prova con 30 errori noti (ortografia e grammatica) e contare quelli segnalati.
+  OFF-12:
+    stato: nella_suite
+    come: Verifica dell'accessibilità del documento nel motore Collabora/LibreOffice.
+    fonti:
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Automatische Barrierefreiheitsprüfung | in «openDesk» bereits verfügbar
+      rif: 'Anhang 1, Tabelle 33, p. 55 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    - url: https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export_general.html
+      autorevolezza: C
+      citazione: Creates a universal accessibility-complying PDF file that follows the requirements of PDF/UA (ISO 14289) specifications.
+      rif: Guida LibreOffice, «PDF Export General»
+      accesso: '2026-12-16'
+    prova: Su 10 documenti con errori noti di accessibilità, contare quanti errori la verifica trova; esportare in PDF e controllare i tag con PAC.
+  OFF-13:
+    stato: nella_suite
+    come: Foglio di calcolo Collabora con pivot, convalida e formattazione condizionale; LibreOffice Calc sul desktop.
+    fonti:
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Pivot-Tabellen und Pivot-Charts | in «openDesk» bereits verfügbar
+      rif: 'Anhang 1, Tabelle 36, p. 58 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
+      accesso: '2026-12-16'
+    - url: https://github.com/zextras/carbonio-docs-editor
+      autorevolezza: C
+      citazione: builds Collabora Online with Zextras branding and integration patches
+      rif: README del repository carbonio-docs-editor (AGPL-3.0)
+      accesso: '2026-12-16'
+    prova: Aprire 30 fogli reali dell'ente (con pivot e formule complesse) e confrontare i risultati delle celle con uno script.
+  OFF-14:
+    stato: parziale
+    come: Nel browser solo importazione. I dati esterni collegati si gestiscono con LibreOffice Calc desktop.
+    fonti:
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Das Einbinden von externen Daten in LibreOffice Calc (als Fat-Client-Applikation) ist über verschiedene Daten-Provider möglich.
+      rif: Anhang 1, Tabelle 36, p. 58
+      accesso: '2026-12-16'
+    prova: Collegare un foglio a un file CSV aperto e a un database; aggiornare i dati e misurare il tempo su 1 milione di righe.
+  OFF-15:
+    stato: parziale
+    come: In Carbonio Docs i fogli di calcolo hanno un limite predefinito di 10 MB (CE). Nessuna misura pubblica su file grandi.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/admincli/carboniodocs.html
+      autorevolezza: C
+      citazione: 50 MB per i documenti, 100 MB per le presentazioni, 10 MB per i fogli di calcolo (limiti predefiniti)
+      rif: Carbonio CE, «Carbonio Docs» (parafrasi dei limiti in tabella)
+      accesso: '2026-12-16'
+    - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
+      autorevolezza: B
+      citazione: Momentan sind in der Steuerverwaltung von Schleswig-Holstein viele «heavy-Excel-User*innen», die von der Umstellung bisher ausgenommen sind.
+      rif: p. 27
+      accesso: '2026-12-16'
+    prova: 'Aprire, ricalcolare e salvare un file da 100 MB con 500.000 righe: misurare i secondi sullo stesso PC con ciascuna suite.'
+  OFF-16:
+    stato: nella_suite
+    come: Presentazioni nel motore Collabora (Impress) e in LibreOffice Impress. Modalità relatore da provare.
+    fonti:
+    - url: https://github.com/zextras/carbonio-docs-editor
+      autorevolezza: C
+      citazione: builds Collabora Online with Zextras branding and integration patches
+      rif: README del repository carbonio-docs-editor (AGPL-3.0)
+      accesso: '2026-12-16'
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: 'Base: Manage databases directly: build tables, forms, queries, and reports all in one place.'
+      rif: pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math; MPL-2.0)
+      accesso: '2026-12-16'
+    prova: Aprire 20 presentazioni reali e contare le diapositive con differenze visibili; presentare in riunione con note del relatore.
+  OFF-17:
+    stato: non_disponibile
+    come: 'Nessun blocco note digitale. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: 'Scenario BOSS 8: prendere note in riunione da PC e telefono; ritrovarle cercando una parola; esportarle in formato aperto.'
+  OFF-18:
+    stato: componente_open_terzi
+    come: LibreOffice Base (desktop), con maschere, query e report.
+    fonti:
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: 'Base: Manage databases directly: build tables, forms, queries, and reports all in one place.'
+      rif: pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math; MPL-2.0)
+      accesso: '2026-12-16'
+    prova: Inventariare i database Access dell'ente (numero, utenti, dimensione); migrarne 3 in un'alternativa e misurare le giornate di lavoro.
+  OFF-19:
+    stato: componente_open_terzi
+    come: LibreOffice Draw (desktop) per diagrammi e schemi.
+    fonti:
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: 'Draw: Design everything from simple diagrams to complex 3D illustrations.'
+      rif: pagina «Discover LibreOffice»
+      accesso: '2026-12-16'
+    prova: Disegnare un flusso di 20 passi e esportarlo in SVG e PDF.
+  OFF-20:
+    stato: non_disponibile
+    come: 'Nessun modulo o questionario online. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Creare un modulo con 10 domande e logica condizionale; raccogliere 100 risposte anonime; esportarle in CSV.
+  OFF-21:
+    stato: parziale
+    come: 'L''app Attività è personale: niente bacheche di gruppo con assegnazioni.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    prova: 'Scenario BOSS 9: creare un piano con 20 attività per 5 persone; verificare notifiche e vista calendario.'
+  OFF-22:
+    stato: non_disponibile
+    come: 'Nessuna pianificazione di progetti (Gantt). Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: 'Scenario BOSS 11: pianificare un progetto di 30 attività con dipendenze ed esportarlo.'
+  OFF-23:
+    stato: parziale
+    come: Le app mobili native coprono posta, file e chat. I documenti si modificano dal browser del dispositivo; non c'è un'app d'ufficio Carbonio.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: APP Mobile. App Mobile native per Posta, Rubrica, Agenda, Files, Chats.
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Native iOS and Android Apps with Push Notifications.
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Modificare un documento su smartphone Android e iPhone e verificare la sincronizzazione.
+  OFF-24:
+    stato: componente_open_terzi
+    come: LibreOffice non ha limiti di installazione per persona (MPL-2.0); Carbonio si usa dal browser su ogni dispositivo.
+    fonti:
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: the source code of LibreOffice, which is licensed under the Mozilla Public License v2.0
+      rif: pagina «Discover LibreOffice»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: client di posta elettronica compatibili con i protocolli IMAPS/POP3S/SMTPS/EAS/DAV/LDAPS
+      rif: scheda SA-2270, «prerequisiti» (testo proposto dal fornitore)
+      accesso: '2026-12-16'
+    prova: Attivare la suite su 2 PC e 1 tablet con lo stesso utente; disattivarne uno dalla console.
+  OFF-25:
+    stato: parziale
+    come: LibreOffice è tradotto in moltissime lingue. Non sono documentate le lingue dell'interfaccia Carbonio per tedesco e sloveno.
+    fonti:
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: in all of the world's languages
+      rif: pagina «Discover LibreOffice» (traduzioni della comunità)
+      accesso: '2026-12-16'
+    prova: Passare l'interfaccia in tedesco e usare il correttore sloveno su un documento.
+  OFF-26:
+    stato: nella_suite
+    come: 'Uso dal solo browser, senza installazioni: adatto a postazioni condivise e desktop virtuali.'
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: client di posta elettronica compatibili con i protocolli IMAPS/POP3S/SMTPS/EAS/DAV/LDAPS
+      rif: scheda SA-2270, «prerequisiti» (testo proposto dal fornitore)
+      accesso: '2026-12-16'
+    prova: Attivare la suite su un desktop virtuale usato da 5 persone e verificare profili e licenze.
+  OFF-27:
+    stato: non_disponibile
+    come: Nessun componente collaborativo «vivo» dentro chat e posta.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Inserire una tabella condivisa in una chat e modificarla dalla posta; esportarla in formato aperto.
+  FILE-01:
+    stato: nella_suite
+    come: 'Carbonio Files: spazio personale nel cloud, da web e app.'
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Files. Possibilità di condividere cartelle o singoli file con utenti interni o esterni
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    prova: Caricare 50 GB in 10.000 file; misurare tempo di caricamento e di elenco della cartella dal web.
+  FILE-02:
+    stato: parziale
+    come: Cartelle condivise in Files. Manca un vero spazio di ufficio con quota propria; la quota unica posta+file+chat è a pagamento.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Files. Possibilità di condividere cartelle o singoli file con utenti interni o esterni
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/upgrade/changelogs.html
+      autorevolezza: C
+      citazione: This feature is exclusive to Carbonio and represents a key differentiator from Carbonio CE.
+      rif: changelog 26.6.0, quota unica per Mail, Files e Chat
+      accesso: '2026-12-16'
+    prova: Calcolare lo spazio disponibile per l'ente (n. licenze × 10 GB + 1 TB) e confrontarlo con il volume dei file server attuali.
+  FILE-03:
+    stato: non_verificato
+    come: 'Limite di caricamento in Files: non documentato.'
+    fonti: []
+    prova: Caricare un file da 10 GB da web e da client di sincronizzazione; misurare tempo e ripresa dopo interruzione.
+  FILE-04:
+    stato: non_disponibile
+    come: Nessun client di sincronizzazione per PC né file su richiesta tra i componenti delle due edizioni. È una lacuna rispetto al requisito.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Sincronizzare 20.000 file; lavorare offline 1 ora su 10 file; riconnettersi e contare conflitti e perdite.
+  FILE-05:
+    stato: nella_suite
+    come: Condivisione di file e cartelle con colleghi, in lettura o modifica.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Files. Possibilità di condividere cartelle o singoli file con utenti interni o esterni
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/files/toc.html
+      autorevolezza: C
+      citazione: a maximum of 50 public links for each file
+      rif: guida utente, «Files» (versioni, link pubblici con scadenza e «Access Code Protection»)
+      accesso: '2026-12-16'
+    prova: Condividere una cartella in sola lettura a un gruppo e in modifica a una persona; verificare che i permessi vengano rispettati.
+  FILE-06:
+    stato: nella_suite
+    come: Link pubblici con scadenza e codice di accesso (al massimo 50 link per file).
+    fonti:
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/files/toc.html
+      autorevolezza: C
+      citazione: a maximum of 50 public links for each file
+      rif: guida utente, «Files» (versioni, link pubblici con scadenza e «Access Code Protection»)
+      accesso: '2026-12-16'
+    prova: Creare un link con password e scadenza a 7 giorni; verificare l'accesso esterno, la scadenza e il registro di chi ha scaricato.
+  FILE-07:
+    stato: nella_suite
+    come: Versioni dei file in Files.
+    fonti:
+    - url: https://docs.zextras.com/user-guides/carbonio/en/html/files/toc.html
+      autorevolezza: C
+      citazione: a maximum of 50 public links for each file
+      rif: guida utente, «Files» (versioni, link pubblici con scadenza e «Access Code Protection»)
+      accesso: '2026-12-16'
+    prova: Modificare un file 20 volte con 3 utenti; ripristinare la versione 5 e verificare autore e data di ogni versione.
+  FILE-08:
+    stato: parziale
+    come: Cestino in Files. Il backup in tempo reale copre la posta; per Files serve un percorso di ripristino separato. Il ripristino di una libreria intera a una data non è documentato.
+    fonti:
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: real-time backup covers mailbox transactions; Files, Chats, and external SMTP follow separate recovery paths.
+      rif: pagina «Carbonio»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Real-time backup — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Cifrare con uno script di prova 1.000 file sincronizzati; ripristinare la libreria allo stato di 1 ora prima e misurare tempo e completezza.
+  FILE-09:
+    stato: non_disponibile
+    come: 'Nessun salvataggio automatico delle cartelle del PC: manca il client desktop.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Attivare il backup su un PC, cambiare PC e verificare il ripristino delle cartelle in meno di 1 ora.
+  FILE-10:
+    stato: non_disponibile
+    come: Nessun metadato o vocabolario controllato per la classificazione dei documenti.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Creare un vocabolario di 30 voci (titolario semplificato); etichettare 200 file; cercare per voce e per data.
+  FILE-11:
+    stato: parziale
+    come: 'Ricerca avanzata nella posta. Indicizzazione degli allegati solo a pagamento. Nessuna ricerca unica su posta e file documentata. Solo nelle edizioni a pagamento (Email o Workspace), con moduli
+      chiusi: costo nel canone.'
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: HSM and object storage; Attachment indexing — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: 'Scenario BOSS 3: cercare 20 documenti noti per una parola del contenuto; misurare quanti appaiono tra i primi 5 risultati e i secondi impiegati.'
+  FILE-12:
+    stato: nella_suite
+    come: App mobile nativa per Files.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: APP Mobile. App Mobile native per Posta, Rubrica, Agenda, Files, Chats.
+      rif: scheda SA-2270, «Caratteristiche funzionali»
+      accesso: '2026-12-16'
+    prova: Aprire, annotare e condividere un PDF da smartphone.
+  FILE-13:
+    stato: non_verificato
+    come: 'Salvataggio degli allegati in Files e link al posto degli allegati: non trovati nella documentazione letta.'
+    fonti: []
+    prova: Salvare 5 allegati nello spazio di ufficio dal client web; inviare un file come link con permessi.
+  FILE-14:
+    stato: non_disponibile
+    come: La migrazione di Files è supportata solo da piattaforme Zextras. Da file server o OneDrive/SharePoint servono strumenti di terzi; permessi e date non si conservano in automatico.
+    fonti:
+    - url: https://web.archive.org/web/20260130/https://docs.zextras.com/carbonio/html/migration/migration-from-other.html
+      autorevolezza: C
+      citazione: Shares migration is not supported when the Source is no Zextras-compatible platform.
+      rif: «Migration from other platforms», Carbonio 25.12 (copia Wayback del 30/01/2026, sha256 56bb87ec…; oggi 404 sul sito)
+      accesso: '2026-12-16'
+    prova: Migrare 100 GB di un file server; confrontare numero di file, permessi e date di modifica prima e dopo.
+  INTRA-01:
+    stato: non_disponibile
+    come: 'Nessuna intranet. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Creare un sito intranet con 3 sezioni e un flusso di approvazione delle notizie; misurare il tempo di pubblicazione.
+  INTRA-02:
+    stato: non_disponibile
+    come: 'Nessun sito di gruppo. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Creare un sito per un ufficio di 15 persone e verificare permessi ereditati dal gruppo.
+  INTRA-03:
+    stato: non_disponibile
+    come: 'Nessun wiki o base di conoscenza. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: 'Scenario BOSS 10: creare 20 pagine collegate di procedure; cercarle; esportarle in HTML o Markdown.'
+  INTRA-04:
+    stato: non_disponibile
+    come: 'Nessun elenco strutturato condiviso. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Creare un registro delle richieste con 8 campi, 3 viste e una regola di notifica; esportarlo in CSV.
+  INTRA-05:
+    stato: non_disponibile
+    come: 'Nessun portale video: le registrazioni restano in Files.'
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: for subsequent archiving and sharing
+      rif: pagina «Features», registrazione delle riunioni
+      accesso: '2026-12-16'
+    prova: Caricare un video di 1 ora; verificare trascrizione, ricerca nel parlato e permessi.
+  EXIT-01:
+    stato: parziale
+    come: Posta, agenda e contatti escono con protocolli standard (IMAP, CalDAV, CardDAV) e i file in formati aperti (ODF). Manca un'esportazione documentata delle chat. Il formato del backup a pagamento
+      è proprietario Zextras [da verificare].
+    fonti:
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: IMAP, SMTP, CalDAV, CardDAV, SAML, LDAP, and S3-compatible storage.
+      rif: pagina «Carbonio»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Full support for … (.odt, .odp, .ods) … (.docx, .pptx, .xlsx)
+      rif: pagina «Features», Docs
+      accesso: '2026-12-16'
+    - url: https://zextras.com/carbonio
+      autorevolezza: C
+      citazione: real-time backup covers mailbox transactions; Files, Chats, and external SMTP follow separate recovery paths.
+      rif: pagina «Carbonio»
+      accesso: '2026-12-16'
+    prova: Esportare 3 caselle, 2 siti e 1 team; reimportarli in un sistema diverso; contare gli elementi persi e le giornate di lavoro (prova di uscita).
+  ID-01:
+    stato: nella_suite
+    come: Directory OpenLDAP interna per utenti, gruppi e servizi.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/admincli/ldap.html
+      autorevolezza: C
+      citazione: zimbraAuthMech ad … zimbraAutoProvMode EAGER
+      rif: Carbonio CE, autenticazione esterna LDAP/AD e provisioning automatico
+      accesso: '2026-12-16'
+    prova: Creare 100 utenti e 10 gruppi via file CSV e via API; verificare che compaiano in posta, chat e file.
+  ID-02:
+    stato: nella_suite
+    come: Autenticazione su Active Directory o LDAP esterni e creazione automatica degli account.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/admincli/ldap.html
+      autorevolezza: C
+      citazione: zimbraAuthMech ad … zimbraAutoProvMode EAGER
+      rif: Carbonio CE, autenticazione esterna LDAP/AD e provisioning automatico
+      accesso: '2026-12-16'
+    prova: Collegare la directory di prova; modificare un attributo e disattivare un utente; misurare il ritardo di propagazione.
+  ID-03:
+    stato: parziale
+    come: 'SAML solo a pagamento. OpenID Connect non documentato. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Secure authentication (2FA, SAML) — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions», riga «Secure authentication»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/admincli/carbonioauth.html
+      autorevolezza: C
+      citazione: (user/pwd, SAML, 2FA, MobilePwd, QrCode)
+      rif: CLI, «Carbonio Auth» (edizioni a pagamento)
+      accesso: '2026-12-16'
+    prova: Collegare un'applicazione SAML e una OpenID Connect dell'ente; verificare accesso e uscita unici.
+  ID-04:
+    stato: nella_suite
+    come: '2FA con TOTP, password per app e QR. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. In Community Edition non c''è 2FA. Nel 26.6.0 è stato chiuso un
+      aggiramento della 2FA via SOAP.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Secure authentication (2FA, SAML) — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions», riga «Secure authentication»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/admincli/carbonioauth.html
+      autorevolezza: C
+      citazione: (user/pwd, SAML, 2FA, MobilePwd, QrCode)
+      rif: CLI, «Carbonio Auth» (edizioni a pagamento)
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio/html/upgrade/changelogs.html
+      autorevolezza: C
+      citazione: 2FA bypass via SOAP AuthRequest blocked … Unauthenticated RCE in carbonio-nginx
+      rif: changelog 26.6.0
+      accesso: '2026-12-16'
+    prova: Attivare la MFA per 50 utenti con app, chiave FIDO2 e SMS; misurare richieste di assistenza nella prima settimana.
+  ID-05:
+    stato: non_disponibile
+    come: Nessun accesso condizionato per rischio, dispositivo o luogo.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/admincli/carbonioauth.html
+      autorevolezza: C
+      citazione: (user/pwd, SAML, 2FA, MobilePwd, QrCode)
+      rif: CLI, «Carbonio Auth» (edizioni a pagamento)
+      accesso: '2026-12-16'
+    prova: Creare un criterio che richiede dispositivo gestito per i file; verificare il blocco da un PC personale.
+  ID-06:
+    stato: non_verificato
+    come: 'Reimpostazione autonoma della password: non documentata nelle fonti lette.'
+    fonti: []
+    prova: Un utente reimposta la password dallo smartphone; misurare il tempo e verificarne la propagazione alla directory locale.
+  ID-07:
+    stato: non_verificato
+    come: 'Regole sulle password per COS: presenti nel modello Zimbra ma non verificate nella documentazione Carbonio letta.'
+    fonti: []
+    prova: Creare un utente con password temporanea; verificare il cambio obbligatorio al primo accesso.
+  ID-08:
+    stato: nella_suite
+    come: 'Federazione SAML con l''identità dell''ente. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/admincli/carbonioauth.html
+      autorevolezza: C
+      citazione: (user/pwd, SAML, 2FA, MobilePwd, QrCode)
+      rif: CLI, «Carbonio Auth» (edizioni a pagamento)
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Secure authentication (2FA, SAML) — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions», riga «Secure authentication»
+      accesso: '2026-12-16'
+    prova: Federare il dominio con un fornitore di identità open source (es. Keycloak) e verificare l'accesso.
+  ID-09:
+    stato: nella_suite
+    come: 'Sei ruoli amministrativi predefiniti; più amministratori delegati e multi-tenant solo a pagamento. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/adminroles.html
+      autorevolezza: C
+      citazione: six predefined administrative roles
+      rif: Admin Panel, «Admin roles»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Multiple delegated admins / multi-tenant — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Creare un ruolo che gestisce solo le password di un ufficio; verificare che non possa leggere la posta.
+  ID-10:
+    stato: non_disponibile
+    come: Nessuna gestione dei privilegi «al bisogno».
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/adminroles.html
+      autorevolezza: C
+      citazione: six predefined administrative roles
+      rif: Admin Panel, «Admin roles»
+      accesso: '2026-12-16'
+    prova: Un amministratore chiede il ruolo per 2 ore; un secondo approva; verificare la revoca automatica nel registro.
+  ID-11:
+    stato: non_disponibile
+    come: Nessuna revisione periodica degli accessi.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/adminroles.html
+      autorevolezza: C
+      citazione: six predefined administrative roles
+      rif: Admin Panel, «Admin roles»
+      accesso: '2026-12-16'
+    prova: Avviare una revisione trimestrale di un gruppo di 50 persone e verificare la rimozione degli accessi non confermati.
+  ID-12:
+    stato: non_verificato
+    come: SCIM non documentato. Il provisioning automatico è da LDAP/AD.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/admincli/ldap.html
+      autorevolezza: C
+      citazione: zimbraAuthMech ad … zimbraAutoProvMode EAGER
+      rif: Carbonio CE, autenticazione esterna LDAP/AD e provisioning automatico
+      accesso: '2026-12-16'
+    prova: Simulare una cessazione nel sistema del personale; verificare la disattivazione in tutti i servizi entro 1 ora.
+  ID-13:
+    stato: parziale
+    come: Gli utenti creano chat di gruppo, ma senza regole né scadenza.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components/component-chats.html
+      autorevolezza: C
+      citazione: disabled by default
+      rif: Carbonio CE, componente Chats
+      accesso: '2026-12-16'
+    prova: Un utente crea un gruppo con nome conforme alla regola; il gruppo scade dopo 180 giorni senza attività.
+  ID-14:
+    stato: non_verificato
+    come: 'Accesso senza password (FIDO2/WebAuthn): non documentato.'
+    fonti: []
+    prova: Configurare l'accesso con chiave FIDO2 su 5 postazioni; misurare gli accessi falliti in una settimana.
+  ID-15:
+    stato: non_disponibile
+    come: Nessun rilevamento di accessi a rischio.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/admincli/carbonioauth.html
+      autorevolezza: C
+      citazione: (user/pwd, SAML, 2FA, MobilePwd, QrCode)
+      rif: CLI, «Carbonio Auth» (edizioni a pagamento)
+      accesso: '2026-12-16'
+    prova: Simulare un accesso da un paese insolito; verificare avviso e blocco.
+  AMM-01:
+    stato: nella_suite
+    come: Console web di amministrazione e riga di comando «carbonio prov» (come zmprov).
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/adminroles.html
+      autorevolezza: C
+      citazione: six predefined administrative roles
+      rif: Admin Panel, «Admin roles»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/admincli/ldap.html
+      autorevolezza: C
+      citazione: zimbraAuthMech ad … zimbraAutoProvMode EAGER
+      rif: Carbonio CE, autenticazione esterna LDAP/AD e provisioning automatico
+      accesso: '2026-12-16'
+    prova: Eseguire 10 compiti comuni (nuovo utente, reset, licenza, lista, quota) dalla console e da script; misurare i minuti.
+  AMM-02:
+    stato: non_verificato
+    come: 'Caricamento massivo da file: non documentato nelle fonti lette. Si può fare via CLI con script.'
+    fonti: []
+    prova: Caricare 500 utenti da CSV e contare gli errori.
+  IA-01:
+    stato: non_disponibile
+    come: Nessuna funzione di IA tra le funzioni di Carbonio (pagina «Features» letta il 16/12/2026).
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Porre 20 domande standard (riassunti, bozze, traduzioni); valutare correttezza 1–5 e verificare dove sono trattati i dati.
+  IA-02:
+    stato: non_disponibile
+    come: Nessuna IA nelle app d'ufficio o nella posta.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Far riassumere 10 thread di posta e 5 documenti lunghi; valutare errori e omissioni rispetto a un riassunto umano.
+  IA-03:
+    stato: non_disponibile
+    come: Nessuna IA sui dati dell'ente.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Chiedere 10 informazioni presenti in documenti con permessi diversi; verificare che l'IA non mostri contenuti non autorizzati.
+  IA-04:
+    stato: non_disponibile
+    come: Nessun riassunto o trascrizione delle riunioni.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: for subsequent archiving and sharing
+      rif: pagina «Features», registrazione delle riunioni
+      accesso: '2026-12-16'
+    prova: Generare il verbale di 3 riunioni in italiano e confrontarlo con il verbale umano (decisioni mancanti o errate).
+  IA-05:
+    stato: non_disponibile
+    come: Nessun agente personalizzato.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Creare un assistente sulle FAQ del personale (50 domande); misurare le risposte corrette.
+  IA-06:
+    stato: non_disponibile
+    come: 'Nessun controllo sull''IA: non c''è IA da controllare.'
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Impostare una regola che impedisce all'IA di usare file con etichetta «riservato»; verificarla con 5 prove.
+  SIC-01:
+    stato: non_disponibile
+    come: Nessuna analisi dei link al clic né sandbox per gli allegati nel prodotto. Alcuni fornitori qualificati la aggiungono (es. SA-4433 su Zimbra).
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/adminpanel/mta.html
+      autorevolezza: C
+      citazione: assigned by SpamAssassin … Log level for Amavis … ClamAV engine
+      rif: Carbonio CE, Admin Panel «MTA»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Commercial antivirus — Community ✕, Email ✓, Workspace ✓
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Inviare 20 messaggi di phishing di prova (link e allegati) da un dominio esterno; contare quelli bloccati o neutralizzati.
+  SIC-02:
+    stato: non_disponibile
+    come: 'Nessuna simulazione di phishing. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Lanciare una campagna simulata a 200 utenti; misurare percentuale di clic e di segnalazioni.
+  SIC-03:
+    stato: non_verificato
+    come: ClamAV analizza la posta. L'analisi dei file caricati in Files non è documentata.
+    fonti:
+    - url: https://docs.zextras.com/carbonio-ce/html/adminpanel/mta.html
+      autorevolezza: C
+      citazione: assigned by SpamAssassin … Log level for Amavis … ClamAV engine
+      rif: Carbonio CE, Admin Panel «MTA»
+      accesso: '2026-12-16'
+    prova: Caricare il file EICAR e un documento con macro malevola di prova; verificare blocco e avviso.
+  SIC-04:
+    stato: non_disponibile
+    come: 'Nessuna protezione EDR delle postazioni. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Eseguire 10 tecniche di attacco simulate (es. Atomic Red Team) su 3 postazioni; contare quelle rilevate e il tempo di isolamento.
+  SIC-05:
+    stato: non_disponibile
+    come: 'Nessuna correlazione XDR. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Simulare un attacco con phishing e movimento laterale; verificare che compaia come un unico incidente.
+  SIC-06:
+    stato: non_disponibile
+    come: 'Nessuna scoperta delle app cloud non autorizzate. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto
+      separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Caricare i registri del proxy di una settimana e verificare l'elenco dei servizi cloud usati.
+  SIC-07:
+    stato: non_disponibile
+    come: Nessun punteggio di sicurezza.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Misurare il punteggio iniziale e dopo aver applicato 10 raccomandazioni; confrontarlo con le linee guida CCN-STIC-885A o NCSC Irlanda.
+  SIC-08:
+    stato: parziale
+    come: Registro di audit su file (audit.log) con gli accessi di utenti e amministratori. Manca una consultazione dalla console delle attività su posta e file.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/monitor/logs.html
+      autorevolezza: C
+      citazione: /opt/zextras/log/audit.log … User and Admins authentication
+      rif: «Logs»
+      accesso: '2026-12-16'
+    prova: Eseguire 10 azioni note (lettura, condivisione, cancellazione, cambio permessi); ritrovarle nel registro e esportarle verso un SIEM.
+  SIC-09:
+    stato: parziale
+    come: Conservazione dei registri decisa dall'ente (rotazione dei log, invio a un SIEM). Nulla è garantito dal prodotto.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/monitor/logs.html
+      autorevolezza: C
+      citazione: /opt/zextras/log/audit.log … User and Admins authentication
+      rif: «Logs»
+      accesso: '2026-12-16'
+    prova: Verificare la data più vecchia del registro e il costo per estenderlo a 1 e a 10 anni.
+  SIC-10:
+    stato: non_disponibile
+    come: Nessuna etichetta di riservatezza con cifratura.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Creare 4 etichette (pubblico, interno, riservato, riservato cifrato); applicarle a 20 file; verificare che un esterno non apra il file cifrato.
+  SIC-11:
+    stato: non_disponibile
+    come: Nessuna prevenzione della perdita di dati (DLP) su posta e file.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Inviare all'esterno 10 messaggi con codici fiscali e IBAN di prova; contare blocchi e avvisi; ripetere con file condivisi.
+  SIC-12:
+    stato: parziale
+    come: Regole di conservazione solo per la posta (COS, minimo 31 giorni). Non coprono file e chat.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/adminpanel/cos.html
+      autorevolezza: C
+      citazione: the system will automatically enforce a minimum retention of 31 days
+      rif: Admin Panel, COS, «Email Retention Policy»
+      accesso: '2026-12-16'
+    prova: 'Creare un criterio «posta: 10 anni, chat: 2 anni»; verificare che un messaggio cancellato dall''utente resti recuperabile.'
+  SIC-13:
+    stato: nella_suite
+    come: 'Blocco legale («Legal Hold», immutabile) nel modulo Backup. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/admincli/backup/legalhold.html
+      autorevolezza: C
+      citazione: carbonio backup legalHold {get | set | unset
+      rif: CLI, «Legal Hold» (modulo Backup, edizioni a pagamento)
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Legal Hold … with guaranteed immutability
+      rif: pagina «Features», Email Edition
+      accesso: '2026-12-16'
+    prova: Mettere in blocco la casella di un utente; l'utente cancella 50 messaggi; verificare che restino ricercabili.
+  SIC-14:
+    stato: parziale
+    come: Ricerca avanzata e blocco legale, ma nessuno strumento di eDiscovery con casi ed esportazione documentato.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Legal Hold … with guaranteed immutability
+      rif: pagina «Features», Email Edition
+      accesso: '2026-12-16'
+    prova: Cercare tutti i messaggi e file con una parola in un periodo per 5 utenti; esportarli in PST/EML e file originali; misurare il tempo.
+  SIC-15:
+    stato: parziale
+    come: Immutabilità solo come blocco legale (a pagamento). Nessuna gestione dei record dichiarati.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Legal Hold … with guaranteed immutability
+      rif: pagina «Features», Email Edition
+      accesso: '2026-12-16'
+    prova: Dichiarare record 10 file; verificare che non si possano modificare né cancellare.
+  SIC-16:
+    stato: parziale
+    come: 'In transito: TLS 1.2 o superiore. A riposo: la cifratura dipende dall''infrastruttura (AWS per SA-2270) o dalla configurazione dell''ente. Il prodotto non la documenta.'
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: La piattaforma eroga servizi i conformità ai protocolli e cipher TLS moderni lato client, ad esempio con la versione TLS 1.2 o superiore
+      rif: scheda SA-2270, «prerequisiti»
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal CSP Amazon Web Services IA-804
+      rif: scheda SA-2270, «Standard tecnici»
+      accesso: '2026-12-16'
+    prova: Verificare TLS 1.2+ su tutti gli endpoint con un analizzatore; chiedere la documentazione della cifratura a riposo (gestione delle chiavi).
+  SIC-17:
+    stato: parziale
+    come: In casa l'ente tiene server e chiavi. Nel SaaS SA-2270 (su AWS) le chiavi gestite dall'ente non sono dichiarate.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal CSP Amazon Web Services IA-804
+      rif: scheda SA-2270, «Standard tecnici»
+      accesso: '2026-12-16'
+    prova: Configurare le chiavi in un modulo hardware dell'ente; revocarle in prova e verificare che i dati diventino illeggibili.
+  SIC-18:
+    stato: parziale
+    come: In casa l'accesso del fornitore lo decide l'ente. Nei servizi SaaS l'approvazione esplicita non è documentata.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: ID Scheda SA-2270 Livello di qualificazione 1 Denominazione fornitore Studio Storti Srl
+      rif: scheda SA-2270, «Informazioni aggiuntive»; validità 11/06/2025–11/06/2028
+      accesso: '2026-12-16'
+    prova: Aprire un caso di assistenza che richiede accesso ai dati e verificare che arrivi la richiesta di approvazione.
+  SIC-19:
+    stato: non_disponibile
+    come: Nessuna barriera informativa tra gruppi.
+    fonti:
+    - url: https://zextras.com/features
+      autorevolezza: C
+      citazione: Advanced Search with Filters
+      rif: pagina «Features»
+      accesso: '2026-12-16'
+    prova: Impostare una barriera tra due gruppi; verificare che non possano chattare né condividere file.
+  SIC-20:
+    stato: non_disponibile
+    come: Nessuno strumento di valutazione della conformità.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Verificare se esiste un modello di valutazione per NIS2 o per le misure minime AgID.
+  SIC-21:
+    stato: nella_suite
+    come: 'Il software si installa in casa o presso un CSP italiano qualificato. Per esempio SA-5263 di Studio Storti su Pasubio Tecnologia. SA-2270 invece sta su AWS: la regione va chiesta nel contratto.'
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-5263
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal Pasubio Tecnologia IN-782
+      rif: scheda SA-5263 «ZIMBRA & ZEXTRAS CLOUD - CSP PADUBIO TECNOLOGIA», livello 1, 07/01/2025–06/01/2028
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal CSP Amazon Web Services IA-804
+      rif: scheda SA-2270, «Standard tecnici»
+      accesso: '2026-12-16'
+    - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-files-ce, carbonio-docs-editor, carbonio-preview-ce, carbonio-tasks-ce, carbonio-ws-collaboration-ce, carbonio-videoserver-ce
+      rif: Carbonio CE 26.9, «Components» (elenco dei pacchetti)
+      accesso: '2026-12-16'
+    prova: Leggere nel contratto e nella documentazione l'elenco delle eccezioni al confine UE e dei sub-responsabili extra-UE; verificare la regione del tenant nella console.
+  SIC-22:
+    stato: parziale
+    come: Possibile in casa o con SA-5263 (CSP Pasubio Tecnologia). Va verificata la sede dei data center nella scheda IN-782. Non è garantito per SA-2270 (AWS).
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-5263
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal Pasubio Tecnologia IN-782
+      rif: scheda SA-5263 «ZIMBRA & ZEXTRAS CLOUD - CSP PADUBIO TECNOLOGIA», livello 1, 07/01/2025–06/01/2028
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: Il servizio è appoggiato su infrastruttura forniti dal CSP Amazon Web Services IA-804
+      rif: scheda SA-2270, «Standard tecnici»
+      accesso: '2026-12-16'
+    prova: Chiedere al fornitore l'impegno scritto sulla localizzazione in Italia di posta, file e chat e il costo dell'aggiunta.
+  SIC-23:
+    stato: non_verificato
+    come: Il livello di servizio dipende dal contratto con il fornitore SaaS; nessuno SLA pubblico trovato.
+    fonti: []
+    prova: Raccogliere per 12 mesi i dati del pannello di stato e confrontarli con lo SLA; calcolare i crediti dovuti.
+  SIC-24:
+    stato: parziale
+    come: SA-2270 è qualificato ACN di livello 1 (solo dati ordinari) e le ISO 27001/27017/27018 sono di Studio Storti. Per Zextras nessuna ISO 27001 trovata. Il livello 2 c'è solo per servizi Zimbra di
+      Fastweb (SA-2322, SA-6962), non per Carbonio.
+    fonti:
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: ID Scheda SA-2270 Livello di qualificazione 1 Denominazione fornitore Studio Storti Srl
+      rif: scheda SA-2270, «Informazioni aggiuntive»; validità 11/06/2025–11/06/2028
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: A
+      citazione: Studio Storti è certificato ISO 9001, ISO 27001, ISO 270017, ISO 27018.
+      rif: scheda SA-2270, certificazioni dell'organizzazione (del fornitore del servizio, non di Zextras)
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2322
+      autorevolezza: A
+      citazione: Il servizio di posta elettronica erogato tramite Zimbra consentirà agli utenti della PA di comunicare
+      rif: scheda SA-2322 Fastweb, livello 2, 11/07/2025–11/07/2028, Private Cloud
+      accesso: '2026-12-16'
+    prova: Verificare nel catalogo ACN livello e data della qualificazione e scaricare i certificati ISO in corso di validità.
+  SIC-25:
+    stato: non_verificato
+    come: 'Pagina di stato e preavviso delle modifiche: dipendono dal fornitore; nessuna fonte.'
+    fonti: []
+    prova: Contare per 3 mesi le modifiche annunciate e il preavviso medio in giorni.
+  SIC-26:
+    stato: non_verificato
+    come: 'Rapporti di utilizzo per ufficio e utente: non documentati (esiste un monitoraggio Prometheus per i tecnici).'
+    fonti: []
+    prova: Estrarre l'uso di posta, file e riunioni degli ultimi 90 giorni; individuare le licenze inutilizzate.
+  SIC-27:
+    stato: non_disponibile
+    come: Nessun accesso limitato al solo browser per i dispositivi non gestiti.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/admincli/carbonioauth.html
+      autorevolezza: C
+      citazione: (user/pwd, SAML, 2FA, MobilePwd, QrCode)
+      rif: CLI, «Carbonio Auth» (edizioni a pagamento)
+      accesso: '2026-12-16'
+    prova: 'Da un PC personale aprire un file: verificare che si possa leggere nel browser ma non scaricare né stampare.'
+  SIC-28:
+    stato: parziale
+    come: Nessuna dichiarazione di accessibilità, VPAT o rapporto EN 301 549 per l'interfaccia Carbonio. Solo il motore Collabora (Writer e Calc) ha una verifica BITV/EN 301 549 dichiarata dal produttore.
+    fonti:
+    - url: https://www.collaboraoffice.com/accessibility/
+      autorevolezza: C
+      citazione: Collabora Office Writer and Calc have been audited by BIK BITV-Test and found to conform with BITV 2.0 / EN 301 549 + WCAG 2.2.
+      rif: pagina «Accessibility» di Collabora (vale per il motore, non per l'interfaccia Carbonio)
+      accesso: '2026-12-16'
+    prova: Prova con lettore di schermo (NVDA) su 10 compiti comuni (leggere posta, entrare in riunione, modificare un documento); contare i compiti completati.
+  APP-01:
+    stato: non_disponibile
+    come: 'Nessuno strumento low-code. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Costruire un'app di richiesta ferie con approvazione; misurare le ore di sviluppo e verificare se serve una licenza premium.
+  APP-02:
+    stato: non_disponibile
+    come: 'Nessuna automazione dei flussi. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Creare un flusso «allegato ricevuto → salva nella cartella di ufficio → notifica in chat»; contare le esecuzioni fallite in un mese.
+  APP-03:
+    stato: non_disponibile
+    come: 'Nessun cruscotto di analisi dati. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Pubblicare un cruscotto da un CSV di 1 milione di righe; condividerlo con 10 persone; esportare i dati in formato aperto.
+  APP-04:
+    stato: parziale
+    come: API SOAP (ereditata da Zimbra), REST e GraphQL, ma non un'unica API per tutti i servizi.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/develop/api-reference.html
+      autorevolezza: C
+      citazione: SOAP, REST e GraphQL
+      rif: «API reference» (parafrasi dell'indice)
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: Questo protocollo viene inoltre utilizzato per usufruire delle vari API
+      rif: scheda SA-2270, «prerequisiti» (HTTPS)
+      accesso: '2026-12-16'
+    prova: 'Con uno script: creare un utente, inviare un messaggio, caricare un file, leggere un calendario; misurare limiti di frequenza.'
+  APP-05:
+    stato: parziale
+    come: Integrazione con protocollo e gestionali via SMTP/IMAP e API. Nessun connettore pronto documentato.
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/develop/api-reference.html
+      autorevolezza: C
+      citazione: SOAP, REST e GraphQL
+      rif: «API reference» (parafrasi dell'indice)
+      accesso: '2026-12-16'
+    - url: https://www.acn.gov.it/portale/w/sa-2270
+      autorevolezza: C
+      citazione: client di posta elettronica compatibili con i protocolli IMAPS/POP3S/SMTPS/EAS/DAV/LDAPS
+      rif: scheda SA-2270, «prerequisiti» (testo proposto dal fornitore)
+      accesso: '2026-12-16'
+    prova: Elencare le integrazioni attive (protocollo, contabilità, personale); per ognuna verificare API usate e tempo per rifarla.
+  APP-06:
+    stato: non_verificato
+    come: 'Chatbot costruiti dall''ente nella chat: non documentati.'
+    fonti: []
+    prova: Creare un bot che risponde a 20 domande sul regolamento interno; misurare risposte corrette.
+  APP-07:
+    stato: parziale
+    come: 'LibreOffice ha estensioni (anche firma digitale con certificati). Componenti aggiuntivi dentro Carbonio Docs: non documentati.'
+    fonti:
+    - url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: 'Base: Manage databases directly: build tables, forms, queries, and reports all in one place.'
+      rif: pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math; MPL-2.0)
+      accesso: '2026-12-16'
+    prova: Elencare i componenti aggiuntivi installati sulle postazioni dell'ente e verificare se esistono per le alternative.
+  OS-01:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato. La postazione resta Windows o una distribuzione
+      Linux scelta a parte.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Inventariare edizioni e licenze di Windows installate; verificare quali funzioni Enterprise sono davvero usate.
+  OS-02:
+    stato: parziale
+    come: 'Solo l''MDM per i telefoni, come add-on a pagamento. Per i PC serve un prodotto separato. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Mobile security (MDM, ABQ, anti-DDoS) — Community ✕, Add-on
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Registrare 20 dispositivi (Windows, Android, iOS); imporre cifratura e PIN; cancellare da remoto un dispositivo smarrito.
+  OS-03:
+    stato: non_disponibile
+    come: Nessuna protezione dei dati nelle app senza gestire il dispositivo.
+    fonti:
+    - url: https://zextras.com/editions
+      autorevolezza: C
+      citazione: Mobile security (MDM, ABQ, anti-DDoS) — Community ✕, Add-on
+      rif: pagina «Editions»
+      accesso: '2026-12-16'
+    prova: Su un telefono personale impedire il copia-incolla dalla posta aziendale verso app private.
+  OS-04:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Consegnare un PC nuovo a un utente e misurare i minuti fino alla postazione pronta.
+  OS-05:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Applicare 20 criteri (blocco macro da internet, salvataggio predefinito in ODF, aggiornamenti) e verificarli su 5 PC.
+  OS-06:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato. Carbonio aggiorna solo i propri server
+      (pacchetti) e il client web.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Misurare la percentuale di postazioni aggiornate 7 e 30 giorni dopo un rilascio di sicurezza.
+  OS-07:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Verificare su 20 portatili che il disco sia cifrato e che le chiavi di ripristino siano recuperabili dalla console.
+  OS-08:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Verificare dalla console lo stato dell'antivirus su tutte le postazioni e la data delle firme.
+  OS-09:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Pubblicare un desktop virtuale per 10 utenti e misurare latenza e costo mensile.
+  OS-10:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Collegare 3 stampanti e stampare da PC non nel dominio; contare i lavori disponibili al mese.
+  OS-11:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Collegarsi a 5 postazioni con consenso dell'utente e registrare le sessioni.
+  OS-12:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
+    fonti:
+    - url: https://docs.zextras.com/carbonio/html/architecture/components.html
+      autorevolezza: C
+      citazione: carbonio-advanced … carbonio-videoserver-advanced, carbonio-videorecorder, carbonio-storages
+      rif: Carbonio 26.9, «Components» (pacchetti delle edizioni a pagamento, senza repository pubblico)
+      accesso: '2026-12-16'
+    prova: Raccogliere per 30 giorni tempi di avvio e arresti anomali di 50 PC.
+economia:
+  canone_utente_anno:
+    basso: 13.6
+    centrale: 20.0
+    alto: 129.6
+    unita: EUR/utente/anno (SaaS, ospitalità e supporto di base inclusi)
+    fonte: IT-CARUGATE-2019
+    fonte_url: https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112
+    autorevolezza: A
+    tipo_cifra: aggiudicata
+    citazione: 'importo per 3 anni, al netto di Iva e oneri: € 8.400,00'
+    nota: 'Centrale: Carugate, 8.400 € / 3 anni / circa 140 caselle = 20 €; Ostuni 2023–24 dà 19,60 € con migrazione. Basso: Collegno 2024–26, 13,60 € (Carbonio SaaS ACN con Files, IT-COLLEGNO-1455-2023).
+      Alto: Consip PRINCO 3, listino open source, bundle Gold 129,60 € (base d''asta, posta 50 GB + 1 TB + riunioni 500). Attenzione: gli atti economici sono quasi tutti per posta (Zimbra + Zextras o Carbonio
+      SaaS); il prezzo dell''edizione Workspace, necessaria per la modifica in tempo reale e gli esterni in riunione, non è pubblico. Add-on ActiveSync/MDM non prezzati. Valori molto bassi (Imperia 5,71
+      €, ISTAT circa 5 € accademico, Éducation nationale 2 €) esclusi dal centrale perché solo posta o su licenze accademiche.'
+  ospitalita_utente_anno:
+    basso: 0
+    centrale: 0
+    alto: 10
+    unita: EUR/utente/anno
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Nei contratti SaaS (Carugate, Collegno, Siracusa) l''ospitalità è nel canone. L''alto vale per l''installazione in casa o su PSN: nessuna fonte con cifra per utente.'
+  supporto_utente_anno:
+    basso: 0
+    centrale: 2
+    alto: 5
+    unita: EUR/utente/anno
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Supporto di terzi oltre al canone (secondo livello, integrazioni). L''alto prende come riferimento ISTAT 2025: 18.296 € + IVA per circa 3.700 caselle, assistenza e licenze (IT-ISTAT-167-2025,
+      A, aggiudicata), circa 4,9 €.'
+  fte_gestione_per_1000:
+    basso: 0.5
+    centrale: 1.0
+    alto: 1.7
+    unita: FTE per 1.000 utenti
+    fonte: CH-BFH-2024
+    fonte_url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+    autorevolezza: B
+    tipo_cifra: dichiarata
+    citazione: Für die Administration wird momentan nur eine Person benötigt, die parallel dazu auch noch weitere Systeme betreut.
+    nota: 'Tribunale federale svizzero: circa 600 utenti Zimbra, una persona non a tempo pieno, quindi meno di 1,7 FTE per 1.000 (alto). Centrale e basso: ipotesi per SaaS, dove il fornitore gestisce i
+      server.'
+  migrazione_utente:
+    basso: 8.45
+    centrale: 30
+    alto: 100
+    unita: EUR/utente una tantum
+    fonte: IT-CARUGATE-2019
+    fonte_url: https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    citazione: l'offerta PROMO (opzione 2) costo economico IVA compresa è di E. 7679,9 gestione caselle + E. 1098
+    nota: 'Basso: offerta di migrazione della posta a Carugate, 1.098 € per 130 caselle (8,45 €, solo posta, offerta). Centrale e alto: ipotesi, perché da Microsoft 365 vanno spostati anche OneDrive, SharePoint
+      e Teams senza strumenti Zextras. Ordine di grandezza dei contratti inversi Zimbra→M365 (A, ANAC): 8.000–120.000 € a ente, numero di caselle quasi mai indicato.'
+  giorni_formazione_utente:
+    basso: 0.5
+    centrale: 1
+    alto: 1.5
+    unita: giorni per utente
+    fonte: FI-KARJALAINEN-2010
+    fonte_url: https://trepo.tuni.fi/bitstream/handle/10024/66646/978-951-44-8216-8.pdf?sequence=1&isAllowed=y
+    autorevolezza: B
+    tipo_cifra: dichiarata
+    citazione: One-day basic training was considered adequate when introducing a new office software package
+    nota: 'Centrale: Ministero della giustizia finlandese, 1 giorno per la suite d''ufficio (B, p. 89). Basso: Århus, mezza giornata (DK-TEKNOLOGIRAADET-2002, B, p. 44). Alto: ipotesi, perché con Carbonio
+      cambiano insieme posta (da Outlook a webmail), chat, video e suite d''ufficio. Riferimento italiano: 6 ore a Perugia (IT-LIBREUMBRIA-2014, C, non usabile da sola).'
+  giorni_progetto_fissi:
+    basso: 40
+    centrale: 80
+    alto: 150
+    unita: giorni-persona
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Nessuna fonte con giorni di progetto per Carbonio. Ipotesi: progettazione, integrazione AD/SAML, DNS, posta certificata e protocollo, pilota.'
+  giorni_progetto_per_1000:
+    basso: 20
+    centrale: 40
+    alto: 80
+    unita: giorni-persona per 1.000 utenti
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Ipotesi. Controllo di plausibilità: DVS/Eraneos stima un costo una tantum di 7–8 volte il budget annuo M365 per un''uscita completa (CH-DVS-ERANEOS, B), che comprende anche la postazione.'
+  ore_produttivita_persa_utente:
+    basso: 4
+    centrale: 8
+    alto: 30
+    unita: ore per utente
+    fonte: EU-UNU-MERIT-2006
+    fonte_url: null
+    autorevolezza: B
+    tipo_cifra: ipotesi
+    citazione: Office Automation (OpenOffice.org) 50 3600
+    nota: 'Alto: Provincia di Pisa, 3.600 ore di autoformazione su 120 postazioni = 30 ore (misurata, ma suite d''ufficio). Basso e centrale: ipotesi.'
+  mesi_doppio_esercizio:
+    basso: 3
+    centrale: 6
+    alto: 12
+    unita: mesi
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Ipotesi: posta in parallelo durante la migrazione a ondate.'
+  sicurezza_utente_anno:
+    basso: 5
+    centrale: 15
+    alto: 30
+    unita: EUR/utente/anno
+    fonte: null
+    fonte_url: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Per pareggiare M365 E3/E5 servono prodotti esterni: EDR delle postazioni, sandbox degli allegati e analisi dei link (es. LibraEsva, offerta da SA-7431 e SA-4433), SIEM per i log, accesso condizionato,
+      DLP. L''antivirus commerciale è già nell''edizione a pagamento. Nessuna cifra pubblica: ipotesi.'
+  uscita:
+    mappatura_e_pianificazione:
+      basso: 0.02
+      centrale: 0.05
+      alto: 0.1
+      unita: giorni_per_utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: Censimento di caselle, condivisioni, deleghe, liste e integrazioni.
+    migrazione_e_integrazione:
+      basso: 8.45
+      centrale: 25
+      alto: 60
+      unita: EUR per utente
+      fonte: IT-CARUGATE-2019
+      fonte_url: https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: E. 1098
+      nota: 'Posta, agende e contatti escono con IMAP/CalDAV/CardDAV (standard); Files via WebDAV o API; chat senza esportazione documentata. Basso: offerta Carugate.'
+    competenze_formazione_produttivita:
+      basso: 0.25
+      centrale: 0.5
+      alto: 1
+      unita: giorni_per_utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: Formazione sul nuovo sistema e calo di produttività.
+    contratti_licenze_acquisti:
+      basso: 0
+      centrale: 1
+      alto: 5
+      unita: EUR per utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: 'Canoni SaaS annuali o triennali (es. Collegno, Siracusa): nessuna penale d''uscita trovata; costo di una nuova gara. Le licenze perpetue Zimbra (AREU) non si recuperano.'
+    sicurezza_conformita_continuita:
+      basso: 0.01
+      centrale: 0.02
+      alto: 0.05
+      unita: giorni_per_utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: Nuova DPIA, cancellazione verificata dei dati dal fornitore SaaS.
+    infrastruttura_esercizio:
+      basso: 0
+      centrale: 2
+      alto: 10
+      unita: EUR per utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: Doppio esercizio di qualche mese; in casa, dismissione dei server.
+    cambiamento_organizzativo:
+      basso: 0.05
+      centrale: 0.1
+      alto: 0.25
+      unita: giorni_per_utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: Comunicazione e accompagnamento.
+    ecosistema:
+      basso: 0
+      centrale: 2
+      alto: 10
+      unita: EUR per utente
+      fonte: null
+      fonte_url: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: 'Integrazioni via SMTP/IMAP e API SOAP: da rifare sulla nuova piattaforma; il formato del backup Zextras è proprietario [da verificare].'
+fonti:
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: autorità
+  ambito: italia
+  copre: []
+  metodo:
+  - S
+  - C
+  id: IT-ACN-SA2270
+  titolo: ACN, Catalogo dei servizi cloud, scheda SA-2270 «ZEXTRAS CARBONIO – POSTA ELETTRONICA E COLLABORAZIONE»
+  ente: Agenzia per la cybersicurezza nazionale (scheda proposta da Studio Storti Srl)
+  data: '2025-06-11'
+  url: https://www.acn.gov.it/portale/w/sa-2270
+  tipo: atto di qualificazione
+  pagine_lette: scheda intera
+  copia: lavoro/riferimenti/kb/pdf/acn/det/SA-2270.html
+  sha256: 9973dc8fd7d9f758a5c91f2e22fbb125f6afa9f7a1502104bfe6a92098c2a3bf
+  sintesi: 'Unico servizio Carbonio qualificato ACN: Studio Storti, livello 1 (dati ordinari), valido fino all''11/06/2028, su infrastruttura Amazon Web Services. Le caratteristiche sono scritte dal fornitore;
+    le certificazioni ISO sono di Studio Storti.'
+  numeri:
+  - livello 1; validità 11/06/2025–11/06/2028
+  - infrastruttura AWS IA-804
+  citazioni:
+  - afferma: servizio su AWS
+    testo: Il servizio è appoggiato su infrastruttura forniti dal CSP Amazon Web Services IA-804
+    rif: Standard tecnici
+  uso: Qualificazione ACN e sovranità dell'alternativa Carbonio.
+  cautele: 'Il testo delle funzioni è del fornitore (vale come C). Livello 1: non ammesso per dati critici.'
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: centrale di committenza
+  ambito: italia
+  copre:
+  - m365
+  - gw
+  metodo:
+  - C
+  - K
+  id: IT-CONSIP-PRINCO2-GUIDA
+  titolo: Consip, Public Cloud SaaS – Produttività individuale e Collaboration 2, Guida all'Accordo quadro (acquisto a catalogo)
+  ente: Consip S.p.A.
+  data: '2025-01-31'
+  url: https://www.acquistinretepa.it/vetrineservices/getDocument?id=63d8995e59d8864d
+  tipo: documento di gara
+  pagine_lette: pp. 1-10
+  copia: lavoro/riferimenti/kb/pdf/carbonio/adozione/airpa_princo2_63d8995e59d8864d.pdf
+  sha256: bb4b794cfb42afd9df98e7cbf5658d373680a43386f0a2fe7454a1477ec23aab
+  sintesi: 'Tabella dei prodotti dei quattro aggiudicatari di PRINCO 2: Converge offre Zextras Carbonio (mail, files, chat), Fastweb Zimbra, Postel Microsoft, TIM Google.'
+  numeri:
+  - 4 aggiudicatari; durata AQ 18 mesi (§ 2.2)
+  citazioni:
+  - afferma: Carbonio in convenzione Consip
+    testo: ZEXTRAS CARBONIO mail … ZEXTRAS CARBONIO files … ZEXTRAS CARBONIO chat
+    rif: § 2.1, p. 8
+  uso: Prova che Carbonio è acquistabile da Consip, accanto a Microsoft e Google.
+  cautele: I prezzi sono nell'allegato «Corrispettivi e tariffe», non letto.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: governo
+  ambito: italia
+  copre: []
+  metodo:
+  - C
+  - U
+  id: IT-SIRACUSA-3846-2024
+  titolo: Comune di Siracusa, determinazione 3846 del 22/08/2024, rinnovo Zextras Carbonio SaaS ACN
+  ente: Comune di Siracusa
+  data: '2024-08-22'
+  url: https://portalepa.comune.siracusa.it/openweb/portal/doc.php?id=pfile%7Cid%7C59140%7C2024-12-17T13%3A44%3A49%7Cfile
+  tipo: determina
+  pagine_lette: pp. 1-3
+  copia: lavoro/riferimenti/kb/pdf/carbonio/adozione/siracusa_3846_2024.pdf
+  sha256: a6b947c47adf6c063ddf34aa715b802f747847f769e2ebe657599e7e49147d42
+  sintesi: Il Comune usa Carbonio SaaS ACN di Studio Storti al posto di Zimbra dal 27/04/2023 e rinnova per tre anni.
+  dati_costo:
+  - voce: canone Carbonio SaaS ACN
+    valore: 13000
+    unita: EUR
+    periodo: per anno, IVA esclusa
+    tipo_cifra: aggiudicata
+    rif: p. 2
+  citazioni:
+  - afferma: 13.000 € l'anno
+    testo: rinnovo del servizio Zextras Carbonio SaaS ACN … per un canone annuo di € 13.000,00 (I.V.A.esclusa)
+    rif: p. 2
+  uso: Caso italiano di Carbonio con prezzo.
+  cautele: Numero di caselle non indicato; CIG B295DD317F.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: governo
+  ambito: italia
+  copre: []
+  metodo:
+  - C
+  - U
+  id: IT-COLLEGNO-1455-2023
+  titolo: Comune di Collegno, determinazione 1455 del 14/12/2023, posta Zimbra&Zextras o Carbonio SaaS ACN
+  ente: Comune di Collegno
+  data: '2023-12-14'
+  url: https://collegno.soluzionipa.it/openweb/portal/getDoc.php?t=downloadExt&f=documenti%2F8115_DeterminaImpegnoeAccertame_1702629683.pdf.p7m
+  tipo: determina
+  pagine_lette: pp. 1-4
+  copia: lavoro/riferimenti/kb/pdf/carbonio/adozione/collegno_det.pdf
+  sha256: fcf0ccea6daf53cec2cb683338135120e8d42b9e5ab6417b724606cd7d0801ac
+  sintesi: 500 caselle con funzione Files di Carbonio, SaaS qualificato ACN tramite ISPIRO, 3 anni fino al 31/12/2026.
+  dati_costo:
+  - voce: canone SaaS 500 caselle
+    valore: 6800
+    unita: EUR
+    periodo: per anno, IVA esclusa
+    postazioni: 500
+    tipo_cifra: aggiudicata
+    rif: p. 2
+  citazioni:
+  - afferma: 500 caselle Carbonio
+    testo: Zextras Carbonio SaaS ACN Funzione FILES (500 caselle suddivise per categoria - Carbonio)
+    rif: p. 2
+  uso: 'Prezzo per utente di Carbonio SaaS: 13,60 €/anno.'
+  cautele: Il testo lascia la scelta tra Zimbra&Zextras e Carbonio; CIG Z743DB6399.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: governo
+  ambito: italia
+  copre: []
+  metodo:
+  - C
+  - U
+  id: IT-MODUGNO-1968-2025
+  titolo: Comune di Modugno, determinazione RG 1968 del 05/11/2025, posta in cloud Carbonio
+  ente: Comune di Modugno
+  data: '2025-11-05'
+  url: https://servizi.comune.modugno.ba.it/openweb/portal/doc.php?id=pfile%7Cid%7C11277%7C2025-11-23T17%3A04%3A13%7Cfile
+  tipo: determina
+  pagine_lette: pp. 1-4
+  copia: lavoro/riferimenti/kb/pdf/carbonio/adozione/modugno_1968_2025.pdf
+  sha256: ed7c4605ff7aa48755c0726d3b7ae2d274e37449d9f615fbeb2150e212d8ff71
+  sintesi: Passaggio da Zimbra a Carbonio SaaS (Studio Storti) per 2026–2028, trattativa diretta MePA con due preventivi.
+  dati_costo:
+  - voce: canoni Carbonio 2026-2028
+    valore: 23949
+    unita: EUR
+    periodo: 3 anni, IVA esclusa
+    tipo_cifra: aggiudicata
+    rif: p. 2
+  citazioni:
+  - afferma: Carbonio evoluzione di Zimbra
+    testo: la piattaforma Zextras Carbonio è una evoluzione dell'attuale piattaforma Zimbra già in uso all'ente
+    rif: p. 2
+  uso: Caso recente di Carbonio.
+  cautele: Caselle non indicate; CIG B8D6B2DFE9.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: governo
+  ambito: italia
+  copre: []
+  metodo:
+  - C
+  - U
+  id: IT-OSTUNI-1647-2022
+  titolo: Comune di Ostuni, determinazione 1647 del 09/11/2022, Zimbra OSE con Zextras Suite SaaS
+  ente: Comune di Ostuni
+  data: '2022-11-09'
+  url: https://ostuni.portaleamministrazionetrasparente.it/moduli/downloadFile.php?file=oggetto_allegati/223131019090O__OAO20221647D.PDF
+  tipo: determina
+  pagine_lette: pp. 1-4
+  copia: lavoro/riferimenti/kb/pdf/carbonio/adozione/ostuni_AO20221647D.pdf
+  sha256: d5a5ee5470e5e17ddc316973e88b737cfe2a5c596bdbc6893f935615725ac727
+  sintesi: 250 licenze Zimbra + Zextras Suite in SaaS (Studio Storti), 24 mesi, migrazione inclusa.
+  dati_costo:
+  - voce: servizio SaaS 250 caselle con migrazione
+    valore: 9800
+    unita: EUR
+    periodo: 24 mesi, IVA esclusa
+    postazioni: 250
+    tipo_cifra: aggiudicata
+    rif: p. 2
+  citazioni:
+  - afferma: 250 licenze
+    testo: sistema Zimbra Open source con Zextras Suite con nr. 250 licenze
+    rif: p. 2
+  uso: 19,60 €/casella/anno.
+  cautele: Generazione precedente a Carbonio; CIG Z593847386.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: governo
+  ambito: italia
+  copre: []
+  metodo:
+  - C
+  - U
+  id: IT-IMPERIA-1391-2019
+  titolo: Comune di Imperia, determinazione dirigenziale 1391 del 04/11/2019, Zimbra & Zextras cloud
+  ente: Comune di Imperia
+  data: '2019-11-04'
+  url: https://trasparenza.comune.imperia.it/download/210990.html
+  tipo: determina
+  pagine_lette: pp. 1-4
+  copia: lavoro/riferimenti/kb/pdf/carbonio/adozione/imperia_det_1391_2019.pdf
+  sha256: 57cb0165de03a992340dd7f7e664026495b12f46037895c4da722bb383294457
+  sintesi: 350 caselle SaaS Zimbra & Zextras (Studio Storti) per 2020–2022, dopo aver scartato la convenzione Consip PEL.
+  dati_costo:
+  - voce: servizio SaaS 350 caselle
+    valore: 6000
+    unita: EUR
+    periodo: 3 anni, IVA esclusa
+    postazioni: 350
+    tipo_cifra: aggiudicata
+    rif: p. 3
+  citazioni:
+  - afferma: 350 caselle
+    testo: 350 MBX, 960 GB STORAGE, Antivirus/Antispam e Suite collaborativa
+    rif: p. 3
+  uso: Prezzo basso di riferimento (5,71 €/casella/anno).
+  cautele: Generazione precedente; CIG Z772A6237A.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: governo
+  ambito: italia
+  copre: []
+  metodo:
+  - C
+  - U
+  id: IT-DIFESA-ZIMBRA-2017
+  titolo: Ministero della Difesa, completamento del sistema di posta elettronica e UC&C dell'Esercito su Zimbra (relazione e determina a contrarre, 2017)
+  ente: Ministero della Difesa
+  data: 2017-11
+  url: https://www.difesa.it/assets/allegati/1471/6f7591ce-3561-4786-b574-43e6dfc9b773.pdf
+  tipo: determina
+  pagine_lette: pp. 1-3
+  copia: lavoro/riferimenti/kb/pdf/carbonio/adozione/difesa_esercito_zimbra_2017.pdf
+  sha256: 24d16411960a900cf5eb250837e1d785dab9b76c2b21d54bd70125ee9ad06a23
+  sintesi: 'L''Esercito usa Zimbra: 8.050 utenti su Network Edition e gli altri su Zimbra libero; contratto da 397.540,98 € + IVA.'
+  dati_costo:
+  - voce: completamento piattaforma Zimbra
+    valore: 397540.98
+    unita: EUR
+    periodo: una tantum, IVA esclusa
+    tipo_cifra: base d'asta
+    rif: p. 1
+  citazioni:
+  - afferma: 8.050 utenti NE
+    testo: solo 8.050 utenti sono asserviti alla versione "Network Edition" (NE)
+    rif: p. 1
+  uso: La più grande adozione pubblica italiana di Zimbra da atto.
+  cautele: Zimbra, non Carbonio; CIG non leggibile.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: governo
+  ambito: italia
+  copre: []
+  metodo:
+  - C
+  - U
+  id: IT-ISTAT-167-2025
+  titolo: ISTAT, DAC 167 del 18/03/2025 e DAC 231 del 10/04/2024, assistenza e licenze Zimbra
+  ente: Istituto nazionale di statistica
+  data: '2025-03-18'
+  url: https://www.istat.it/wp-content/uploads/2025/02/DAC-167-del-18-03-2025.pdf
+  tipo: determina
+  pagine_lette: pp. 1-4 di entrambe
+  copia: lavoro/riferimenti/kb/pdf/carbonio/adozione/istat_DAC-167-del-18-03-2025.pdf
+  sha256: 869f364a5232a5f39736040163c23aae454a4e467433fa3169fc5d5dfba587a2
+  altri_url:
+  - nome: DAC 231/2024
+    url: https://www.istat.it/wp-content/uploads/2024/03/DAC-231-del-10-04-2024.pdf
+  sintesi: Circa 3.700 caselle Zimbra (325 Pro, 3.375 Standard, licenze accademiche) con assistenza di Ilger.com; RDO MePA 2025 con un solo offerente.
+  dati_costo:
+  - voce: assistenza e licenze Zimbra
+    valore: 18296
+    unita: EUR
+    periodo: 12 mesi, IVA esclusa
+    postazioni: 3700
+    tipo_cifra: aggiudicata
+    rif: DAC 167/2025
+  citazioni:
+  - afferma: 3.375 caselle Standard
+    testo: ZCS Academic. STD+Mobile Standard Support … 3375 caselle posta
+    rif: DAC 231/2024, p. 3
+  uso: Costo di supporto e licenze in casa per un ente nazionale.
+  cautele: Prezzi accademici; Zimbra Network Edition, non Carbonio.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: autorità
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - U
+  - K
+  id: IT-ANAC-ZIMBRA-M365
+  titolo: 'ANAC, banca dati contratti pubblici: CIG 2025–2026 per migrare la posta da Zimbra a Microsoft 365'
+  ente: Autorità nazionale anticorruzione (dati delle stazioni appaltanti)
+  data: '2026'
+  url: https://dati.anticorruzione.it/opendata
+  tipo: banca dati
+  pagine_lette: estrazione in lavoro/riferimenti/candidati.csv
+  sintesi: Dieci affidamenti 2025–2026 per spostare la posta da Zimbra a Microsoft 365 (Reggio Emilia, ASL Roma 1, Gubbio, Provincia di Brescia, AOU e AUSL di Modena, Rivieracqua, Desenzano, Finaosta, ASP
+    Ambito 9), circa 514.000 € in tutto.
+  numeri:
+  - CIG BB7B260614 (68.990 €), B7B5C9A4AE (120.000 €), B9A89F401F (35.890 €), BA66AAC7EB (66.500 €), BC8C6911FC (63.990,50 €), BC660DADDF (40.164,25 €), B92AABEEE8 (61.142,32 €, 300 caselle), B67E0D8D83,
+    B7D2887F9D, BCF4BCAE6A
+  uso: Rischio di abbandono di Zimbra e ordine di grandezza del costo d'uscita da una piattaforma Zimbra.
+  cautele: Gli atti con i motivi non sono stati trovati; gli importi includono a volte le licenze Microsoft.
+- paese: FR
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: parlamento
+  ambito: casi
+  copre: []
+  metodo:
+  - U
+  - C
+  - S
+  id: FR-AN-CENUM-24-2026
+  titolo: Assemblée nationale, commission d'enquête, compte rendu n° 24 du 9 avril 2026
+  ente: Assemblée nationale (audizioni di Éducation nationale e Ministère de l'intérieur)
+  data: '2026-04-09'
+  url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526024_compte-rendu.pdf
+  tipo: atti parlamentari
+  pagine_lette: audizioni Le Baron e Weill
+  copia: lavoro/riferimenti/kb/pdf/carbonio/storia/an-l17cenum2526024.pdf
+  sha256: 0ea5ed117d6415524844aac68063eab13fa7530656ca328d55c4b9109722cc34
+  sintesi: L'Éducation nationale offre posta Zimbra a 1,2 milioni di persone (420.000 caselle attive) a circa 2 € per casella l'anno; il Ministero dell'interno avverte sul rischio dell'open core.
+  dati_costo:
+  - voce: costo della posta Zimbra per casella
+    valore: 2
+    unita: EUR
+    periodo: per casella per anno
+    postazioni: 420000
+    tipo_cifra: dichiarata
+    rif: audizione Le Baron
+  citazioni:
+  - afferma: 1,2 milioni di caselle
+    testo: une offre nationale s'appuyant sur la technologie libre Zimbra … 1,2 million de boîtes personnelles
+    rif: audizione Le Baron
+  - afferma: rischio open core
+    testo: la version libre est alors réduite à peau de chagrin
+    rif: audizione Weill
+  uso: Adozione su larga scala di Zimbra e argomento contro l'open core.
+  cautele: Zimbra in casa, solo posta; non Carbonio.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: A
+  indipendenza: autorità
+  ambito: sicurezza
+  copre: []
+  metodo:
+  - S
+  id: IT-CSIRT-ZIMBRA-2026
+  titolo: 'CSIRT Italia, BL01/261005 «Zimbra ZCS: rilevato sfruttamento di vulnerabilità in versioni non aggiornate»'
+  ente: Agenzia per la cybersicurezza nazionale
+  data: '2026-10-05'
+  url: https://www.acn.gov.it/portale/w/zimbra-zcs-rilevato-sfruttamento-di-vulnerabilita-in-versioni-non-aggiornate
+  tipo: bollettino
+  pagine_lette: intero
+  copia: lavoro/riferimenti/kb/pdf/carbonio/storia/acn_zimbra-zcs-rilevato-sfruttamento-di-vulnerabilita-in-versioni-non-aggiornate.html
+  sha256: 5569f9316e0786276a198c587208a7d06560340b957c1b533989ba3c03c32e18
+  sintesi: Molte compromissioni di Zimbra esposti in rete in Italia (ransomware, cryptomining, furto di dati LDAP) tramite CVE note; nessuna su istanze aggiornate.
+  citazioni:
+  - afferma: compromissioni in Italia
+    testo: rilevato, nel contesto nazionale, molteplici compromissioni di sistemi Zimbra Collaboration Suite esposti su rete pubblica
+    rif: testo
+  uso: Rischio di sicurezza del nucleo Zimbra.
+  cautele: Riguarda Zimbra; per Carbonio Zextras non pubblica una mappatura.
+- paese: IT
+  verificato: '2026-12-16'
+  autorevolezza: C
+  indipendenza: fornitore
+  ambito: confronti
+  copre: []
+  metodo:
+  - F
+  id: ZEXTRAS-EDIZIONI-2026
+  titolo: Zextras, «Carbonio Editions» (Community, Email, Workspace) e pagina «Carbonio»
+  ente: Zextras S.r.l.
+  data: 2026-12
+  url: https://zextras.com/editions
+  tipo: documentazione del produttore
+  pagine_lette: pagine intere
+  sintesi: 'Tabella ufficiale delle edizioni: la Community Edition non ha nessuna delle 18 funzioni confrontate; Workspace è l''unica con modifica in tempo reale, registrazione ed esterni nelle riunioni.
+    Il produttore si definisce «open-core».'
+  citazioni:
+  - afferma: open core
+    testo: Carbonio is open-core, not fully open-source.
+    rif: zextras.com/carbonio, FAQ
+  uso: Elenco delle funzioni solo a pagamento.
+  cautele: Fonte del produttore; prezzi non pubblici.

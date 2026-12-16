@@ -1,0 +1,8 @@
+# Taglie di ente per il modello di costo del documento di riferimento su Microsoft 365 (#77).
+# Le taglie seguono i casi studio: ente piccolo (comune sotto i 10.000 abitanti, cfr. Carugate 130 caselle),
+# ente medio (cfr. DVS/Eraneos, amministrazione da 1.500), ente grande (cfr. Eraneos 6.000; Roma Capitale 14.000).
+aggiornato: 2026-12-16
+scenari:
+  - {id: piccolo, utenti: 50, descrizione: "comune piccolo o ente con 50 postazioni"}
+  - {id: medio, utenti: 500, descrizione: "comune medio, ASL piccola, ente regionale"}
+  - {id: grande, utenti: 5000, descrizione: "regione, città metropolitana, ministero"}

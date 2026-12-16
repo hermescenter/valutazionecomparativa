@@ -1,0 +1,53 @@
+# Parametri comuni di transizione per tutte le alternative (#77).
+# Perché: le Linee guida AgID chiedono lo stesso perimetro per tutte le soluzioni (requisito F2). I dossier delle singole
+# alternative usavano ipotesi diverse per gli stessi costi di transizione (es. doppio esercizio 6 mesi per una, 48 per un'altra).
+# Questi valori sostituiscono quelli dei dossier per tutte le alternative; tco.py li applica e tiene i valori originali
+# come prova di sensibilità. Restano propri di ogni soluzione: canone, ospitalità, supporto, gestione interna, giorni di progetto.
+# Scelta prudente: in caso di dubbio il valore va contro le alternative (non a favore).
+aggiornato: 2026-12-16
+comuni_alternative:
+  migrazione_utente:
+    basso: 8.45
+    centrale: 233
+    alto: 1663
+    unita: EUR/utente
+    tipo_cifra: misurata
+    fonte: EU-UNU-MERIT-2006
+    autorevolezza: B
+    nota: "basso: Carugate, 1.098 € per migrare 130 caselle (IT-CARUGATE-2019, A, offerta); centrale: comuni dell'Alto Adige, 660 k€ su 2.829 PC; alto: Provincia di Pisa, 199,5 k€ su 120 postazioni (UNU-MERIT 2006, misurate). Le cifre UNU-MERIT possono includere parte della formazione: il doppio conteggio va contro le alternative."
+  giorni_formazione_utente:
+    basso: 0.5
+    centrale: 1
+    alto: 4.5
+    unita: giorni/utente
+    tipo_cifra: dichiarata
+    fonte: FI-OM-OPENOFFICE
+    autorevolezza: B
+    nota: "basso: Århus, mezza giornata (DK-TEKNOLOGIRAADET-2002, B); centrale: Ministero della Giustizia finlandese, un giorno di corso base (B); alto: Eraneos per DVS, 4–5 giorni a persona (CH-DVS-ERANEOS, B, stima ex ante per il cambio completo)."
+  ore_produttivita_persa_utente:
+    basso: 0
+    centrale: 30
+    alto: 48
+    unita: ore/utente
+    tipo_cifra: misurata
+    fonte: EU-UNU-MERIT-2006
+    autorevolezza: B
+    nota: "basso: il progetto COSPA (32 settimane) non trova differenze significative di produttività (EU-UNU-MERIT-2006 e metodi-tco, B); centrale: autoformazione misurata nella Provincia di Pisa, 3.600 ore su 120 postazioni; alto: Eraneos, 48 ore (B, stima)."
+  mesi_doppio_esercizio:
+    basso: 6
+    centrale: 12
+    alto: 48
+    unita: mesi
+    tipo_cifra: ipotesi
+    fonte: DE-SH-LANDTAG
+    autorevolezza: A
+    nota: "basso: Schleswig-Holstein ha spostato oltre 40.000 caselle in sei mesi (comunicato del Land, 06/10/2025); alto: Eraneos, introduzione in 4–8 anni con esercizio parallelo (B); centrale 12 mesi è un'ipotesi intermedia, da sostituire con un dato misurato."
+  sicurezza_utente_anno:
+    basso: 5
+    centrale: 25
+    alto: 234
+    unita: EUR/utente/anno
+    tipo_cifra: ipotesi
+    fonte: CH-DVS-ERANEOS
+    autorevolezza: B
+    nota: "Componenti da aggiungere per pareggiare il livello di sicurezza chiesto da ACN per i dati critici (backup fuori dal fornitore, protezione della posta, registri). Le chiavi restano all'ente perché il servizio è ospitato dall'ente o da un fornitore scelto: non serve l'equivalente di Customer Key e Lockbox. Alto: lo stack di sicurezza separato stimato da Eraneos (233,7 €/utente/anno, B), che include anche la protezione delle postazioni, fuori dal perimetro; centrale e basso sono ipotesi."

@@ -1,0 +1,1761 @@
+soluzione:
+  id: M365
+  nome: Microsoft 365 (suite in uso nella PA italiana)
+  versione_valutata: servizio SaaS, listini Consip Microsoft Enterprise Agreement 9 (2025) e convenzione ID 2871 (attiva dal 26/05/2026); listino Microsoft dal 01/07/2026
+  canali_di_acquisto:
+  - canale: Consip Microsoft Enterprise Agreement (EA9, ID 2755, attiva 31/01/2025-31/01/2026; ID 2871, aggiudicata 31/03/2026 a RTI Telecom Italia-Postel)
+    prezzo: listino Microsoft EA aggiornato ogni mese meno lo sconto di aggiudicazione; contratti di 36 mesi, pagati in 3 rate annuali
+    fonti:
+    - IT-CONSIP-EA9
+    - IT-CONSIP-EA10
+    - IT-MAECI-EA9-2025
+  - canale: Consip PRINCO 3 (ID 2928), listino Microsoft (Postel)
+    prezzo: prezzi per funzione a base d'asta (posta, file, collaborazione, Gold = Office 365 E1); sconti di aggiudicazione non pubblicati
+    fonti:
+    - IT-CONSIP-PRINCO3
+  - canale: MePA / CSP (New Commerce), piani Business e acquisti piccoli
+    prezzo: vicino al listino Microsoft
+    fonti:
+    - IT-ANAC-CIG-M365
+    - IT-PIEMONTE-157-2026
+  - canale: CRUI MS CASA-EES 2024-2027 (università ed enti di ricerca)
+    prezzo: listino Education aprile 2023 bloccato, sconti 15-30%
+    fonti:
+    - IT-CRUI-CASA-EES-2024
+  incumbente: true
+generali:
+  orizzonte_anni:
+    basso: 5
+    centrale: 5
+    alto: 5
+    unita: anni
+    fonte: IT-AGID-CIRC-63-2013
+    fonte_url: https://www.agid.gov.it/sites/default/files/repository_files/linee_guida/circolare_agid_63-2013_linee_guida_art_68_del_cad_ver_13_b.pdf
+    autorevolezza: A
+    tipo_cifra: dichiarata
+    citazione: (a mero titolo di esempio, potrebbe essere un periodo di 5 anni), comprensivo dei costi di uscita
+    nota: 'p. 9, tabella dei criteri; la circolare suggerisce anche 3 o 7 anni (p. 28, nota 15). Stesso orizzonte per tutte le alternative (DE-WIBE-50). La circolare è superata dalle Linee guida AgID 2019, che riprendono il TCO con il costo di uscita ma non fissano un orizzonte [da verificare]. tco.py legge un numero solo: usare 5 e fare la prova di sensibilità a 3 e 7.'
+  parametri:
+    costo_giornata_persona:
+      basso: 207.6
+      centrale: 234.3
+      alto: 283.8
+      unita: EUR/giorno
+      fonte: IT-RGS-RETRIBUZIONI-2024
+      fonte_url: https://contoannuale.rgs.mef.gov.it/ext/Documents/LE%20RETRIBUZIONI%20MEDIE.pdf
+      autorevolezza: A
+      tipo_cifra: dichiarata
+      citazione: FUNZIONI LOCALI 29.993 30.144 30.385 31.349 31.696 31.610 32.002 32.791 33.747 34.341
+      nota: 'Costo pieno di una giornata di un dipendente pubblico = retribuzione media annua lordo dipendente 2024 (RGS, Conto annuale, tab. 6.1, p. 6: Funzioni locali 34.341 €, Funzioni centrali 41.017 €) × fattore di carico / 220 giorni. Fattore di carico = costo totale del personale / retribuzioni lorde del 2024 (RGS, «Il costo del lavoro pubblico», tab. 5.1 p. 4 e tab. 5.11 p. 23): Funzioni locali 24.604 / 16.393 = 1,501; Funzioni centrali 13.274 / 8.720 = 1,522 (nostro calcolo). Centrale = Funzioni locali (comuni, regioni: la maggior parte degli enti). Alto = Funzioni centrali (41.017 × 1,522 / 220). Basso = Funzioni locali con fattore 1,33 [ipotesi: solo contributi a carico dell''ente e IRAP, aliquote non lette]. Cautela: il costo totale della tab. 5.1 comprende anche personale estraneo e a tempo determinato, quindi il fattore 1,5 sovrastima un po''; i 220 giorni sono un''ipotesi.'
+    costo_fte_anno:
+      basso: 51542
+      centrale: 62436
+      alto: 108966
+      unita: EUR/anno
+      fonte: IT-RGS-COSTO-LAVORO-2024
+      fonte_url: https://contoannuale.rgs.mef.gov.it/ext/Documents/IL%20COSTO%20DEL%20LAVORO%20PUBBLICO.pdf
+      autorevolezza: A
+      tipo_cifra: dichiarata
+      citazione: FUNZIONI CENTRALI 12.427 12.366 12.108 12.464 12.597 11.779 11.468 12.582 13.156 13.274
+      nota: 'Basso: dipendente medio delle Funzioni locali a costo pieno (34.341 × 1,501). Centrale: dipendente medio delle Funzioni centrali a costo pieno (41.017 × 1,522), come approssimazione di un funzionario informatico interno [ipotesi: la retribuzione dei soli profili ICT non è nel Conto annuale letto]. Alto: personale esterno, tariffa mix a base d''asta del «Supporto Tecnico-Specialistico» Consip ID 2860 (495,30 €/giorno, IT-CONSIP-2860, A, base d''asta prima dello sconto) × 220 giorni. Per confronto, le tariffe medie aggiudicate del vecchio accordo Consip SIGEF ID 1607 lotto 1 erano 192-218 €/giorno per gestione e assistenza (circa 42.000-48.000 €/anno) [listino non datato, da verificare].'
+    tasso_sconto:
+      basso: 0.03
+      centrale: 0.04
+      alto: 0.05
+      unita: frazione annua, reale
+      fonte: EU-CBA-GUIDE-2014
+      fonte_url: https://ec.europa.eu/regional_policy/en/information/publications/guides/2014/guide-to-cost-benefit-analysis-of-investment-projects-for-cohesion-policy-2014-2020
+      autorevolezza: B
+      tipo_cifra: dichiarata
+      citazione: the European Commission recommends that a 4 % discount rate in real terms is considered as the reference parameter
+      nota: 'Centrale 4% reale per l''analisi finanziaria (reg. delegato UE 480/2014, art. 19, richiamato dalla guida, p. 44 del PDF): il TCO è un''analisi finanziaria dell''ente. Basso 3%: tasso sociale per gli Stati non della coesione (stessa guida, p. 57 del PDF; anche il Green Book britannico 2026 usa 3%, UK-GREENBOOK-SCONTO-2026, A). Alto 5%: solo per la prova di sensibilità (tasso sociale dei paesi della coesione: l''Italia non lo è). Il Better Regulation Toolbox UE (tool #61) e le linee guida italiane per la valutazione degli investimenti pubblici non sono state lette [da verificare]. Con flussi simili tra le alternative il tasso cambia poco il confronto; pesa di più sul costo di uscita, che è una tantum.'
+    canone_m365_utente_anno:
+      basso: 210.48
+      centrale: 298.8
+      alto: 323.7
+      unita: EUR/utente/anno
+      fonte: IT-FIRENZE-EA9-2025
+      fonte_url: https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250213-Scenari%20CdF%20EA9%20di%20Microsoft%20per%20marzo%202025%20v4.pdf
+      autorevolezza: A
+      tipo_cifra: aggiudicata
+      citazione: M365 E3 Unified Existing Customer Sub Per User AAD-33204 461 D 12 24,90 €
+      nota: Serve a tco.py per il doppio esercizio delle alternative. Stessi valori di economia.canone_utente_anno.
+prezzi:
+  nota_generale: 'Il prezzo Consip EA è uguale per tutti gli enti nello stesso mese (lo stesso codice M365 E5 costa 39,76 €/mese a Firenze e a Informatica Alto Adige). Il listino EA si legge solo con login su acquistinretepa.it; lo ricaviamo dagli atti che lo riportano. Gli sconti di aggiudicazione di EA9, ID 2871 e PRINCO 3 non sono pubblici: per EA9 sappiamo solo gli sconti minimi chiesti in gara (24,50% e 23,50%). I prezzi dopo l''aumento Microsoft del 01/07/2026 non risultano ancora in un atto pubblico: per il «dopo» usiamo il rapporto tra i listini USD (C).'
+  piani:
+    microsoft_365_e3:
+      basso: 210.48
+      centrale: 298.8
+      alto: 393.2
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 298.8
+        come: 24,90 €/mese × 12, «M365 E3 Unified Existing Customer Sub Per User», 461 licenze, Consip EA9
+        fonte: IT-FIRENZE-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: M365 E3 Unified Existing Customer Sub Per User AAD-33204 461 D 12 24,90 €
+        rif: allegato «Scenari CdF EA9», p. 1
+      - valore: 210.48
+        come: 17,54 €/mese × 12, «M365 E3 From SA», 5.200 licenze, Consip EA5 (2020-2022)
+        fonte: IT-ROMA-DD574-2019
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        rif: p. 2
+        nota: prezzo di fine 2019 per chi aveva già Software Assurance, prima degli aumenti Microsoft 2022 e 2026
+      - valore: 251.4
+        come: 20,95 €/mese × 12, «M365 E3 Original» (cliente nuovo), Consip EA5
+        fonte: IT-ROMA-DD574-2019
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        rif: p. 2
+      - valore: 321.34
+        come: 'tetto: 7.712.154,39 € in 36 mesi per 8.000 M365 E3 più licenze server (SQL, CIS, Visio, Visual Studio, RDS): 7.712.154,39 / 3 / 8.000 (nostro calcolo, sovrastima perché include i server)'
+        fonte: IT-MAECI-EA9-2025
+        autorevolezza: A
+        tipo_cifra: preventivo
+        rif: pp. 2-3
+      - valore: 393.2
+        come: 43.252 € / 110 licenze «M365 E3 (New Commerce) con Teams incluso per 12 mesi», canale CSP fuori convenzione
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: CIG BA6CADC849 (Roma Metropolitana, 2026)
+        nota: 'importo del lotto ANAC diviso per le licenze dell''oggetto: nostro calcolo'
+      - valore: 323.7
+        come: '298,80 × 39/36: effetto dell''aumento del listino USD dal 01/07/2026 (36 → 39 USD) applicato al prezzo EA9'
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: ipotesi
+        nota: l'aumento in EUR e lo sconto della convenzione ID 2871 non sono pubblici
+      teams: 'Firenze compra codici «Unified»: se comprendano Teams va verificato sul listino EA [da verificare]. Nel SEE la suite senza Teams costa almeno 8 €/mese in meno (MS-TEAMS-SEE-2025).'
+    microsoft_365_e5:
+      basso: 439.38
+      centrale: 477.12
+      alto: 502.23
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 477.12
+        come: 39,76 €/mese × 12, «M365 E5 Unified Existing Customer Sub Per User», Consip EA9
+        fonte: IT-FIRENZE-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: M365 E5 Unified Existing Customer Sub Per User AAD-33168 6 D 12 39,76 €
+        rif: allegato «Scenari CdF EA9», p. 1
+      - valore: 477.12
+        come: stesso prezzo, 10 licenze per l'IPES, Consip EA9, novembre 2025
+        fonte: IT-SIAG-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: M365 E5 Unified Existing Customer 10 x 26 € 39,76
+        rif: tabella dei prodotti, p. 2
+      - valore: 439.38
+        come: '65.907 € / 50 licenze M365 E5 aggiuntive su EA9 (CIG B9FDB17EF7), se la durata è di 36 mesi: 65.907 / 50 / 3'
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        nota: 'durata non scritta nell''oggetto [da verificare]: con durata minore il prezzo annuo sale'
+      - valore: 502.23
+        come: '477,12 × 60/57: aumento del listino USD dal 01/07/2026 (57 → 60)'
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: ipotesi
+      - valore: 172.56
+        come: 'solo il passaggio da M365 E3 a E5 («M365 E5 Unified SU M365 E3»): 14,38 €/mese × 12, Consip EA6, 2023'
+        fonte: IT-ANBSC-EA6-2023
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: 'M365 E5 Unified SU M365 E3 Sub Per User (Cod. Art. Produttore: AAD-33196), aventi prezzo unitario pari a € 14,38'
+        rif: p. 2
+    office_365_e1:
+      basso: 41.28
+      centrale: 63.12
+      alto: 104.4
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 63.12
+        come: 5,26 €/mese × 12, «O365 E1 FSA Renewal Sub Per User», 600 licenze, listino EA9 settembre 2025
+        fonte: IT-PERUGIA-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: O365 E1 FSA Renewal Sub Per User MS-VL 7R7-00002 [...] 5,26 € 12 600 37.872,00 €
+        rif: quadro tecnico-economico, p. 2
+      - valore: 104.4
+        come: pacchetto Gold (posta 50 GB, 1 TB, riunioni) = Office 365 E1, prezzo annuo a base d'asta PRINCO 3
+        fonte: IT-CONSIP-PRINCO3
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: Appendice 1, listino Microsoft
+      - valore: 41.28
+        come: 3,44 €/mese × 12, «O365 E1 From SA», Consip EA5 (2020-2022)
+        fonte: IT-ROMA-DD574-2019
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        rif: p. 2
+      - valore: 49.32
+        come: '4,11 €/mese × 12: passaggio da F3 a E1 («O365 E1 Existing Customer SU O365 F3»), Perugia settembre 2025; a Firenze 3,82 €/mese'
+        fonte: IT-PERUGIA-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+      nota: Office 365 E1 non ha le app d'ufficio installate sul PC (requisiti OFF-01, OFF-09 in requisiti-m365.yaml).
+    office_365_e3:
+      basso: 191.76
+      centrale: 199.2
+      alto: 304.59
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 304.59
+        come: 913.759,68 € per 1.000 licenze Office 365 E3 in 36 mesi (01/08/2023-31/07/2026), Consip EA7
+        fonte: IT-AICS-EA7-2023
+        autorevolezza: A
+        tipo_cifra: preventivo
+        citazione: un importo di spesa pari a € 913.759,68
+        rif: dispositivo, punto 2
+        nota: 'importo autorizzato, non solo canone: può comprendere altro [da verificare]; sembra alto rispetto all''E3 «M365» di Firenze'
+      - valore: 191.76
+        come: '298,80 (M365 E3, Firenze EA9) meno 8,92 €/mese × 12 del passaggio O365 E3 → M365 E3 (ANBSC, EA6): nostro calcolo su due atti di date diverse'
+        fonte: IT-ANBSC-EA6-2023
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: 'M365 E3 Unified SU O365 E3 Sub Per User (Cod. Art. Produttore: AAD-86538), aventi prezzo unitario pari a € 8,92'
+      - valore: 199.2
+        come: 298,80 × 26/39 (rapporto dei listini USD O365 E3 / M365 E3 dal 01/07/2026)
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: ipotesi
+      - valore: 321.4
+        come: 6.428 € / 20 licenze «Office 365 E3 e Teams Essential» per 12 mesi, CSP
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: CIG BA2E96857C (Nuove Acque, 2026)
+    office_365_e5:
+      basso: 310.0
+      centrale: 326.03
+      alto: 343.25
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 326.03
+        come: 477,12 (M365 E5 EA9) × 41/60 (rapporto dei listini USD O365 E5 / M365 E5 dal 01/07/2026)
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: ipotesi
+      - valore: 343.25
+        come: listino USD 41 × 12 × 0,9317 senza sconto EA (nostro calcolo)
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: listino
+      nota: Nessun atto italiano trovato con un prezzo unitario di Office 365 E5 [lacuna]. Il basso (310) è il centrale meno 5% [ipotesi].
+    f3:
+      basso: 57.0
+      centrale: 57.0
+      alto: 71.25
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 57.0
+        come: 4,75 €/mese × 12, «M365 F3 FUSL Sub Per User», 3.400 licenze a Firenze (EA9, febbraio 2025) e 525 a Perugia (EA9, settembre 2025)
+        fonte: IT-FIRENZE-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: M365 F3 FUSL Sub Per User JFX-00003 3.400 D 12 4,75 €
+      - valore: 71.25
+        come: '57 × 10/8: aumento del listino USD di F3 dal 01/07/2026 (8 → 10, +25%)'
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: ipotesi
+      nota: 'F3: casella da 2 GB e app solo web/mobili. Firenze dà a 3.400 persone F3 + passaggio a E1 (3,82 €/mese): 102,84 €/anno per una postazione «leggera» con casella piena.'
+    f1:
+      basso: 25.32
+      centrale: 25.32
+      alto: 33.54
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 33.54
+        come: listino USD 3,00 dal 01/07/2026 × 12 × 0,9317
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: listino
+      - valore: 25.32
+        come: 33,54 meno lo sconto minimo EA9 del 24,50%
+        fonte: IT-CONSIP-EA9
+        autorevolezza: A
+        tipo_cifra: ipotesi
+      nota: Nessun atto italiano con F1 trovato [lacuna]. F1 non ha casella di posta.
+    business_basic:
+      basso: 72.84
+      centrale: 78.26
+      alto: 78.26
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 78.26
+        come: listino USD 7,00 dal 01/07/2026 × 12 × 0,9317
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: listino
+      - valore: 72.84
+        come: 6,07 €/mese × 12, listino italiano riportato da un rivenditore (D, solo indizio) [da verificare su microsoft.com/it-it]
+        fonte: null
+        autorevolezza: D
+        tipo_cifra: listino
+      nota: Piani Business fino a 300 utenti; non sono nella convenzione EA. Nessun atto italiano con Business Basic trovato.
+    business_standard:
+      basso: 105.46
+      centrale: 122.58
+      alto: 156.52
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 105.46
+        come: 13.709,80 € / 130 licenze, rinnovo annuale 2026
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: CIG BA7885FC20 (CAFC S.p.A.)
+      - valore: 139.69
+        come: 20.394,74 € / 146 utenti, rinnovo annuale 2025
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: CIG B8F620881A (Comune di Latisana)
+      - valore: 122.58
+        come: media dei due CIG (nostro calcolo)
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+      - valore: 156.52
+        come: listino USD 14,00 dal 01/07/2026 × 12 × 0,9317
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: listino
+      - valore: 109.2
+        come: 'per confronto: Microsoft 365 Apps for business (solo app), 10 licenze annuali su MePA a 1.092 € in tutto'
+        fonte: IT-PIEMONTE-157-2026
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: il prodotto, presente a catalogo Mepa, avente un prezzo unitario di euro 1.092,00
+        rif: p. 2
+    business_premium:
+      basso: 192.0
+      centrale: 209.76
+      alto: 245.97
+      unita: EUR/utente/anno
+      dettaglio:
+      - valore: 192.0
+        come: 8.448 € / 44 licenze annuali
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: CIG BA4B757898 (Consorzio 5 Toscana Costa, 2026)
+      - valore: 209.76
+        come: 14.683,20 € / 70 licenze, anno 2026
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: CIG BA310DC445 (ATER Pordenone)
+      - valore: 230.0
+        come: 9.200 € / 40 licenze annuali
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: CIG BB041DF09F (Azienda speciale consortile servizi alla persona, 2026)
+      - valore: 245.97
+        come: listino USD 22,00 (invariato a luglio 2026) × 12 × 0,9317
+        fonte: MS-PREZZI-2026
+        autorevolezza: C
+        tipo_cifra: listino
+    education:
+      a1:
+        valore: 0
+        unita: EUR/utente/anno
+        come: piano gratuito (solo web), con spazio condiviso ridotto dal 01/08/2024
+        fonte: IT-CRUI-CASA-EES-2024
+        autorevolezza: B
+        tipo_cifra: dichiarata
+        nota: gratuità da confermare sulla documentazione Microsoft Education [da verificare]
+      a3_personale:
+        valore: 61.56
+        unita: EUR/utente/anno
+        come: 5,13 €/mese × 12 (listino ERP aprile 2023 6,03 € meno 15%), CRUI CASA-EES 2024-2027
+        fonte: IT-CRUI-CASA-EES-2024
+        autorevolezza: B
+        tipo_cifra: aggiudicata
+        citazione: AAD-38391 M365 A3 Unified Edu Sub Per User FAC 6,03 € €. 5,13 15,00%
+        rif: p. 4
+      a5_personale:
+        valore: 108.0
+        unita: EUR/utente/anno
+        come: 9,00 €/mese × 12 (12,00 € meno 25%); 8,40 €/mese (100,80 €/anno) se tutto il personale ha A5
+        fonte: IT-CRUI-CASA-EES-2024
+        autorevolezza: B
+        tipo_cifra: aggiudicata
+        citazione: AAD-38400 M365 A5 Unified Edu Sub Per User FAC 12,00 € €. 9,00 25,00%
+        rif: p. 4
+      studenti:
+        valore: 0
+        come: licenze studenti incluse con rapporto 1 dipendente (EQU) ogni 40 studenti nel contratto CRUI
+        fonte: IT-CRUI-CASA-EES-2024
+        autorevolezza: B
+        tipo_cifra: dichiarata
+        citazione: 'Ratio EQU/Studenti: 1:40 (fuori CRUI 1:15)'
+        rif: p. 2
+      a3_ente_non_universitario:
+        valore: 39.0
+        come: 17.550 € / 450 licenze «M365 A3 Faculty» (durata non indicata)
+        fonte: IT-ANAC-CIG-M365
+        autorevolezza: A
+        tipo_cifra: base d'asta
+        rif: CIG BA3E203D57 (IZS del Mezzogiorno, 2026)
+      nota: 'Le licenze Education non sono nell''elenco degli aumenti di luglio 2026 (MS-PREZZI-2026, FAQ). La convenzione Consip EA8 non ha listini Education. Il documento CRUI è una presentazione del contratto quadro (B): i prezzi vanno riscontrati sugli ordini degli atenei.'
+    teams:
+      differenza_suite_senza_teams_see:
+        valore: 96.0
+        unita: EUR/utente/anno
+        come: almeno 8,00 €/mese in meno per M365/O365 E3 ed E5 senza Teams; 3,00 € per Business Standard/Premium e O365 E1; 1,50 € Business Basic; 1,00 € F3; dal 01/11/2025
+        fonte: MS-TEAMS-SEE-2025
+        autorevolezza: C
+        tipo_cifra: listino
+        citazione: the Commitments require the establishment of the following price deltas
+        nota: impegni resi vincolanti dalla Commissione europea (EU-TEAMS-IMPEGNI, A) per 7 anni
+      teams_enterprise_da_solo:
+        valore: 96.0
+        unita: EUR/utente/anno
+        come: prezzo minimo 8,00 €/mese di Teams Enterprise / Teams EEA venduto da solo (Teams Essentials almeno 3,00 €)
+        fonte: MS-TEAMS-SEE-2025
+        autorevolezza: C
+        tipo_cifra: listino
+      teams_enterprise_princo3:
+        valore: 88.8
+        unita: EUR/utente/anno
+        come: Collaboration Silver = Teams Enterprise, base d'asta PRINCO 3
+        fonte: IT-CONSIP-PRINCO3
+        autorevolezza: A
+        tipo_cifra: base d'asta
+      teams_premium:
+        valore: 83.88
+        unita: EUR/utente/anno
+        come: 6,99 €/mese, EA9, novembre 2025
+        fonte: IT-SIAG-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+    copilot:
+      basso: 250.68
+      centrale: 250.68
+      alto: 348.0
+      unita: EUR/utente/anno (in aggiunta alla suite)
+      dettaglio:
+      - valore: 250.68
+        come: 20,89 €/mese × 12, «M365 Copilot Sub Add-on», 10 licenze, Consip EA9
+        fonte: IT-PERUGIA-EA9-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: M365 Copilot Sub Add-on MS-VL 83I-00001 [...] 20,89 € 12 10 2.506,80 €
+        rif: quadro tecnico-economico, p. 2
+      - valore: 345.96
+        come: 31.136,06 € / 90 licenze «M365 Copilot Edu Sub Add-on» per un anno (CRUI CASA-EES)
+        fonte: IT-UNICA-COPILOT-2025
+        autorevolezza: A
+        tipo_cifra: aggiudicata
+        citazione: n. 90 licenze “M365 Copilot Edu Sub Add-on” a listino CASA-EES
+        rif: premesse e art. 1
+      - valore: 348.0
+        come: 29,00 €/mese di listino per «M365 Copilot Edu», 50 utenti per 10 mesi
+        fonte: IT-ISTAT-COPILOT-2024
+        autorevolezza: A
+        tipo_cifra: listino
+        citazione: M365 Copilot Edu EP2-00538 50 € 29,00 10 € 14.500,00
+        rif: p. 2
+      - valore: 335.41
+        come: listino USD 30 × 12 × 0,9317
+        fonte: null
+        autorevolezza: C
+        tipo_cifra: listino
+        nota: pagina Microsoft non riletta oggi [da verificare]; Copilot è escluso dagli aumenti di luglio 2026 (MS-PREZZI-2026)
+  aumento_luglio_2026:
+    fonte: MS-PREZZI-2026
+    autorevolezza: C
+    sintesi: 'Dal 01/07/2026 (nuovi clienti e primo rinnovo) listino USD: M365 E3 36 → 39 (+8,3%), E5 57 → 60 (+5,3%), O365 E3 23 → 26 (+13%), F1 2,25 → 3 (+33%), F3 8 → 10 (+25%), Business Basic 6 → 7, Standard 12,50 → 14; invariati O365 E1, Business Premium, Education, Copilot, Teams da solo.'
+    effetto_in_italia: 'Il listino Consip EA si aggiorna ogni mese sul listino Microsoft: chi rinnova dopo il 01/07/2026 (convenzione ID 2871) paga i nuovi prezzi meno lo sconto di gara. Nessun atto italiano con i prezzi post-luglio trovato al 16/12/2026 [lacuna].'
+    segnali_di_crescita:
+    - fatto: 'INPS: da 45,66 M€ (EA6, 2022-2025) a 54,80 M€ (EA, 2025-2028), +20%'
+      fonte: IT-INPS-EA
+      autorevolezza: A
+    - fatto: 'Cantone di Sciaffusa: licenze M365 da 940.000 CHF (2026) a circa 1,3 M CHF (2027), +38%'
+      fonte: CH-SH-M365
+      autorevolezza: A
+    - fatto: 'Regione Emilia-Romagna: da E1/K1 a E3 per 3.700 utenti in otto mesi (2016), +796.425 € in tre anni'
+      fonte: IT-ER-18262-2016
+      autorevolezza: A
+  confronto_per_postazione:
+  - fatto: 'Francia: Microsoft 365 circa 250 €/postazione/anno contro circa 100 € di una suite libera in cloud qualificato (stima DINUM); Cultura 255 € per Microsoft 365'
+    fonte: FR-COUR-COMPTES
+    autorevolezza: A
+    rif: pp. 48-49, 76-77
+  - fatto: 'Svizzera, ente di 5.800 utenti: E5 a circa 47,50 CHF/utente/mese, 3,3 M CHF l''anno'
+    fonte: CH-DVS-ERANEOS
+    autorevolezza: B
+    rif: p. 58
+costi_aggiuntivi:
+- id: E5-CHIAVI-LOCKBOX
+  che_cosa: 'Chiavi di cifratura gestite dall''ente (Customer Key) e approvazione esplicita degli accessi del fornitore (Customer Lockbox): solo in E5 (o Office 365 E5, o componenti Purview/Information Protection and Governance)'
+  perche: 'ACN: per i dati critici il servizio deve supportare BYOK con chiave principale generata dall''ente su HSM proprio, dedicato o di terzi; per i dati ordinari la gestione autonoma delle chiavi è dovuta su richiesta. EFK: Customer Lockbox solo con E5; le chiavi del cliente proteggono solo i dati a riposo.'
+  costo:
+    basso: 172.56
+    centrale: 178.32
+    alto: 178.32
+    unita: EUR/utente/anno
+    come: 'differenza E5 − E3 in EA9 (39,76 − 24,90 = 14,86 €/mese, Firenze); basso: passaggio E3 → E5 in EA6 (14,38 €/mese, ANBSC)'
+    tipo_cifra: aggiudicata
+  fonti:
+  - id: IT-ACN-CLOUD
+    autorevolezza: A
+    citazione: Il servizio cloud supporta un meccanismo di cifratura di tipo Bring Your Own Key (BYOK), che consente all'Amministrazione di generare autonomamente almeno la chiave principale di cifratura (root key)
+    rif: Allegato 3, sez. 3, PR.DS-01, requisito 11_C, p. 18 (p. 71 del PDF)
+  - id: IT-ACN-CLOUD
+    autorevolezza: A
+    citazione: 'Con riferimento alle chiavi crittografiche, su richiesta dell’amministrazione, il soggetto garantisce: a. la gestione autonoma da parte dell’amministrazione'
+    rif: Allegato 3, sez. 2, PR.DS-01, requisito 6_O, p. 9 (p. 62 del PDF)
+  - id: CH-EFK-M365
+    autorevolezza: A
+    citazione: Einige Funktionen wie z. B. die Customer Lockbox können nur mit einer E5 Lizenz genutzt werden und sind unter der E3 Lizenz nicht verfügbar.
+    rif: § 3.2, p. 19
+  - id: CH-EFK-M365
+    autorevolezza: A
+    citazione: da die Verschlüsselung nur in ruhendem Zustand, sogenannt «at rest», greift
+    rif: § 2.1, p. 12
+  - id: MS-PURVIEW-LICENZE
+    autorevolezza: C
+    citazione: Customer Key | Included | Included
+    rif: sezione «Microsoft Purview Customer Key», tabella Plan availability (colonne Microsoft 365 E5/A5/G5 e Office 365 E5/A5/G5)
+  nota: 'In più serve un HSM (Azure Key Vault Managed HSM o HSM dell''ente) e il lavoro di gestione delle chiavi: prezzo non verificato [da verificare]. La chiave non protegge i dati mentre il servizio li tratta (ricerca, antimalware, Copilot): lo dice l''EFK. Microsoft 365 resta qualificato ACN solo fino ai dati critici, non per quelli strategici (IT-ACN-CLOUD).'
+- id: E5-SICUREZZA
+  che_cosa: 'Difesa avanzata (Defender for Endpoint P2, Defender for Identity, Defender for Cloud Apps, Entra ID P2, DLP sulle postazioni, registri di controllo per 1 anno): E5 o «M365 E5 Security» in aggiunta a E3'
+  perche: L'EFK giudica giustificata la scelta di E5 per sicurezza e conformità; NIS2 e ACN chiedono rilevamento sugli endpoint e tracciabilità (requisiti SIC-04, SIC-05, SIC-09, ID-10, ID-15 di requisiti-m365.yaml solo in E5).
+  costo:
+    basso: 0
+    centrale: 178.32
+    alto: 178.32
+    unita: EUR/utente/anno
+    come: 'già compreso nella voce E5-CHIAVI-LOCKBOX se si passa a E5: non sommare; basso 0 se l''ente ha già un EDR e un SIEM di altri fornitori'
+    tipo_cifra: aggiudicata
+  fonti:
+  - id: CH-EFK-M365
+    autorevolezza: A
+    citazione: Die BV hat sich bewusst für den Einsatz von Microsoft 365 E5 anstelle der kostengünstigeren Microsoft 365 E3 entschieden
+    rif: § 3.2, p. 19
+  - id: IT-CSI-EA9-2025
+    autorevolezza: A
+    citazione: ad elevare il profilo della suite al livello “E5” tramite inserimento del codice prodotto aggiuntivo “M365 E5 Security Sub Per User”
+    rif: Allegato A, § 2.2
+- id: BACKUP-ESTERNO
+  che_cosa: Copia di sicurezza dei dati di Microsoft 365 fuori da Microsoft, sotto il controllo dell'ente, con prove periodiche di ripristino
+  perche: 'EFK (raccomandazione 4, priorità 1): senza copia locale, se si perde il collegamento con Microsoft 365 non c''è più backup. Il fisco olandese prevede una copia in tempo reale fuori dal cloud come parte della strategia di uscita.'
+  costo:
+    basso: 35.45
+    centrale: 45.5
+    alto: 57.12
+    unita: EUR/utente/anno
+    come: 'costi reali di backup degli enti svizzeri: ente medio 4% di 1,255 M CHF / 1.500 = 33,5 CHF; ente grande 6% di circa 5,16 M CHF / 5.800 = 53,2 CHF (nostro calcolo da quote e totali dello studio); centrale = media'
+    tipo_cifra: dichiarata
+  fonti:
+  - id: CH-EFK-M365
+    autorevolezza: A
+    citazione: Die EFK empfiehlt dem BIT in Abstimmung mit BK-DTI die rasche Erstellung einer lokalen Backup Umgebung für M365 und die Durchführung regelmässiger Wiederherstellungstests.
+    rif: raccomandazione 4, p. 15
+  - id: CH-DVS-ERANEOS
+    autorevolezza: B
+    citazione: Backup- und Disaster‑Recovery‑Leistungen jährliche Kosten von rund 4 % der Lizenz- und Betriebskosten
+    rif: § 3.5.3, p. 72
+  - id: CH-DVS-ERANEOS
+    autorevolezza: B
+    citazione: Kosten für Backup und Disaster Recovery bleiben in der Grössenordnung von rund 300'000 CHF pro Jahr bestehen
+    rif: § 3.5.2, p. 59
+  - id: NL-BELASTINGDIENST
+    autorevolezza: A
+    citazione: Er wordt door de Belastingdienst een realtime back-up ingericht waarmee data continu wordt opgeslagen op een veilige locatie buiten de cloud-omgeving.
+    rif: p. 4; costo stimato 2 M€ l'anno, allegato
+  - id: MS-BACKUP-PREZZI
+    autorevolezza: C
+    citazione: The list price is $0.15/GiB/month of protected content.
+    rif: Microsoft 365 Backup charge model
+    nota: 'il backup di Microsoft resta dentro Microsoft: non soddisfa la raccomandazione EFK'
+- id: COPILOT-GOVERNO
+  che_cosa: 'Decidere e configurare l''uso dell''IA: tenere spento Copilot (o Copilot Chat) dove non c''è DPIA, pulire i permessi prima di accenderlo, controlli Purview sull''IA (requisito IA-06, in E5 o come aggiunta)'
+  perche: La DPIA olandese su Copilot (NL-COPILOT-DPIA) e la guida SLM alle impostazioni chiedono misure prima dell'uso; Copilot in licenza costa 250,68-348 €/utente/anno in più (vedi prezzi.copilot).
+  costo:
+    basso: 0
+    centrale: 0
+    alto: 250.68
+    unita: EUR/utente/anno
+    come: 0 se Copilot resta spento (lavoro di configurazione contato in fte_gestione_per_1000); alto = licenza Copilot EA9 per chi la attiva
+    tipo_cifra: ipotesi
+  fonti:
+  - id: NL-COPILOT-DPIA
+    autorevolezza: B
+  - id: IT-PERUGIA-EA9-2025
+    autorevolezza: A
+- id: DPIA-CONFIGURAZIONE
+  che_cosa: DPIA, registro dei trattamenti, contratto e configurazione «privacy» del tenant (dati diagnostici, esperienze connesse, conservazione), verifiche periodiche secondo le baseline
+  perche: 'DSK: il titolare non riesce a dimostrare la conformità; HBDI: uso conforme possibile solo con contratto rivisto e obblighi a carico del cliente; SLM: guida alle impostazioni; CISA SCuBA: configurazioni obbligatorie e verifica automatica.'
+  costo:
+    basso: 10
+    centrale: 30
+    alto: 60
+    unita: giorni-persona una tantum per ente (più il controllo annuale nella gestione)
+    come: 'nessuna fonte dà una cifra: ipotesi da validare con un ente pilota'
+    tipo_cifra: ipotesi
+  fonti:
+  - id: DE-DSK-M365
+    autorevolezza: A
+    citazione: Der Verantwortliche ist somit primärer Normadressat der DS-GVO. Er trägt (weit überwiegend) die Beweislast dafür, dass die Vorschriften der DS-GVO eingehalten werden.
+    rif: rapporto HBDI 2025, «Pflichten des Kunden als Verantwortlicher», p. 44
+  - id: NL-SLM-DPIA
+    autorevolezza: B
+  - id: US-CISA-SCUBA
+    autorevolezza: A
+- id: RESIDENZA-ITALIA
+  che_cosa: 'Dati conservati in Italia (Advanced Data Residency o simili): componente aggiuntivo (requisito SIC-22)'
+  costo:
+    basso: null
+    centrale: null
+    alto: null
+    unita: EUR/utente/anno
+    tipo_cifra: ipotesi
+    come: prezzo non trovato in fonti pubbliche [lacuna]
+economia:
+  canone_utente_anno:
+    basso: 210.48
+    centrale: 298.8
+    alto: 323.7
+    unita: EUR/utente/anno
+    fonte: IT-FIRENZE-EA9-2025
+    fonte_url: https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250213-Scenari%20CdF%20EA9%20di%20Microsoft%20per%20marzo%202025%20v4.pdf
+    autorevolezza: A
+    tipo_cifra: aggiudicata
+    citazione: M365 E3 Unified Existing Customer Sub Per User AAD-33204 461 D 12 24,90 €
+    nota: 'Centrale: M365 E3 in Consip EA9 (Firenze, 2025). Basso: EA5 per chi aveva già SA (Roma 2019, IT-ROMA-DD574-2019). Alto: centrale × 39/36 per l''aumento di luglio 2026 (MS-PREZZI-2026, ipotesi). Per F3 usare 57 €, per E5 477,12 €, per O365 E1 63,12 € (blocco prezzi).'
+  ospitalita_utente_anno:
+    basso: 0
+    centrale: 0
+    alto: 0
+    unita: EUR/utente/anno
+    fonte: IT-CONSIP-PRINCO3
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    nota: 'SaaS: l''infrastruttura è nel canone. Restano fuori, uguali per tutte le soluzioni e quindi non contati: postazioni, rete, identità locale. Attenzione: con M365 E3/E5 il canone comprende anche Windows Enterprise e la gestione dei dispositivi (Intune), che un''alternativa deve pagare a parte (CH-DVS-ERANEOS, § 3.5.3: «Security-Stack»).'
+  supporto_utente_anno:
+    basso: 66.7
+    centrale: 91.7
+    alto: 116.7
+    unita: EUR/utente/anno
+    fonte: CH-DVS-ERANEOS
+    fonte_url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
+    autorevolezza: B
+    tipo_cifra: dichiarata
+    citazione: Für spezialisierte Betriebsunterstützung und M365‑Engineering werden jährlich rund 13 % der direkt M365 zugewiesenen Kosten eingesetzt.
+    nota: 'Consulenza esterna sul servizio: ente grande 7% di circa 5,16 M CHF / 5.800 = 62 CHF; ente medio 13% di 1,255 M CHF / 1.500 = 109 CHF (§ 3.5.2.4 p. 50 e § 3.5.3 p. 72; nostro calcolo, 1 CHF = 1,0729 EUR). Centrale = media. Costi svizzeri: in Italia probabilmente più bassi [da verificare]. I servizi connessi della convenzione EA non sono stati letti [da verificare].'
+  fte_gestione_per_1000:
+    basso: 1.0
+    centrale: 1.2
+    alto: 1.36
+    unita: FTE per 1.000 utenti
+    fonte: CH-DVS-ERANEOS
+    fonte_url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
+    autorevolezza: B
+    tipo_cifra: dichiarata
+    citazione: Im Kostenmodell sind für Engineering & Integration aktuell rund 1.5 FTE ausgewiesen.
+    nota: 'Ente medio (circa 1.500 persone): 1,5 FTE → 1,0 per 1.000 (§ 3.5.3, p. 79). Ente grande (5.800 licenze): ingegneria = 23% di circa 5,16 M CHF = 1,19 M CHF; al costo per FTE dell''ente medio (18% di 1,255 M CHF / 1,5 = circa 151.000 CHF) sono circa 7,9 FTE → 1,36 per 1.000 (nostro calcolo, alto). Comprende identità, Intune, distribuzione del software, posta e collaborazione: più della sola suite. EFK ed Eraneos non danno FTE per la sola configurazione privacy (vedi costi_aggiuntivi.DPIA-CONFIGURAZIONE).'
+  sicurezza_utente_anno:
+    basso: 35.45
+    centrale: 223.82
+    alto: 235.44
+    unita: EUR/utente/anno
+    fonte: IT-FIRENZE-EA9-2025
+    fonte_url: https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250213-Scenari%20CdF%20EA9%20di%20Microsoft%20per%20marzo%202025%20v4.pdf
+    autorevolezza: A
+    tipo_cifra: aggiudicata
+    citazione: M365 E5 Unified Existing Customer Sub Per User AAD-33168 6 D 12 39,76 €
+    nota: Centrale = passaggio E3 → E5 per chiavi dell'ente (ACN 11_C, dati critici) e Customer Lockbox (EFK) 178,32 € + backup fuori da Microsoft 45,50 € (media Eraneos). Basso = solo backup (ente con soli dati ordinari, senza E5). Alto = 178,32 + 57,12 (backup dell'ente grande). Esclusi HSM e Copilot (vedi costi_aggiuntivi).
+  migrazione_utente:
+    basso: 0
+    centrale: 0
+    alto: 0
+    unita: EUR/utente
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    nota: 'Soluzione in uso: nessun costo d''ingresso. Il costo di entrata in M365 sostenuto in passato è un costo affondato e non entra nel confronto (DK-TEKNOLOGIRAADET-2002: in un cambio contano solo i costi verso la nuova alternativa).'
+  giorni_formazione_utente:
+    basso: 0
+    centrale: 0
+    alto: 0
+    unita: giorni
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    nota: Incumbent. La formazione continua sulle novità di M365 è nella gestione.
+  giorni_progetto_fissi:
+    basso: 0
+    centrale: 0
+    alto: 0
+    unita: giorni-persona
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    nota: 'Incumbent. La DPIA e la configurazione privacy (10-30-60 giorni, ipotesi) vanno fatte comunque se non sono già fatte: vedi costi_aggiuntivi.DPIA-CONFIGURAZIONE.'
+  giorni_progetto_per_1000:
+    basso: 0
+    centrale: 0
+    alto: 0
+    unita: giorni-persona
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    nota: Incumbent.
+  ore_produttivita_persa_utente:
+    basso: 0
+    centrale: 0
+    alto: 0
+    unita: ore
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    nota: Incumbent.
+  mesi_doppio_esercizio:
+    basso: 0
+    centrale: 0
+    alto: 0
+    unita: mesi
+    fonte: null
+    autorevolezza: null
+    tipo_cifra: ipotesi
+    nota: Incumbent. Il doppio esercizio in caso di uscita è in uscita.contratti_licenze_acquisti.
+  uscita:
+    mappatura_e_pianificazione:
+      basso: 0
+      centrale: 342
+      alto: 600
+      unita: EUR/utente
+      fonte: CH-DVS-ERANEOS
+      fonte_url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
+      autorevolezza: B
+      tipo_cifra: stimata
+      citazione: 'Externe Beratung und Validierung (ca. 1.85 Mio. CHF): Kosten für Architektur-Zertifizierung, Sicherheitsaudits und Implementierungsunterstützung durch externe Spezialisten.'
+      nota: 'Centrale: 1,85 M CHF / 5.800 utenti = 319 CHF (§ 3.5.2, p. 60). Basso: l''ente medio non ha una voce di consulenza (lavoro interno). Alto: ipotesi; per confronto il partner del Cabinet Office (Google → M365) costa circa 900 £ a persona ma comprende anche progetto pilota e migrazione (UK-CO-GOOGLE-M365): non sommarlo alla migrazione.'
+    migrazione_e_integrazione:
+      basso: 225
+      centrale: 1045
+      alto: 3576
+      unita: EUR/utente
+      fonte: CH-DVS-ERANEOS
+      fonte_url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
+      autorevolezza: B
+      tipo_cifra: stimata
+      citazione: 'Anpassungskosten (ca. 5.65 Mio. CHF): Das Umschreiben von Fachanwendungen mit M365-Schnittstellen sowie die Anpassung von Dokumentenformaten stellen den grössten Einzelposten dar.'
+      nota: 'Centrale: 5,65 M CHF / 5.800 = 974 CHF (ente grande: applicazioni, formati, dati; 70.000 CHF per applicazione, p. 60). Alto: ente medio, migrazione dati 2,5 M CHF + adattamenti 2,5 M CHF / 1.500 = 3.333 CHF (p. 79). Basso: Schleswig-Holstein, 9 M€ una tantum nel 2026 per migrazione e sviluppo / circa 40.000 caselle (DE-SH-LANDTAG, Drs. 20/3911 p. 2; uscita da Office/Exchange in locale, non dal cloud). Altri riferimenti: Cabinet Office, contratto di migrazione con Microsoft 9,04 M£ / 15.000 = 720 € (UK-CO-GOOGLE-M365, A); Ministero della Giustizia finlandese, conversioni e integrazioni 45 €/postazione (FI-OM-OPENOFFICE, B). La conversione dei documenti definitivi da OOXML Transitional a ODF o OOXML Strict, raccomandati da AgID (IT-AGID-FORMATI, Allegato 2, p. 33 del PDF), è compresa qui.'
+    competenze_formazione_produttivita:
+      basso: 1
+      centrale: 4
+      alto: 11
+      unita: giorni_per_utente
+      fonte: CH-DVS-ERANEOS
+      fonte_url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
+      autorevolezza: B
+      tipo_cifra: stimata
+      citazione: Grundlage ist eine Annahme von vier Schulungstagen pro Verwaltungsmitarbeitenden zu je 650 CHF pro Tag (direkte Schulungskosten und kalkulatorischer Arbeitszeitausfall).
+      nota: 'Centrale: 4 giorni (ente medio, p. 79; comprende il tempo di lavoro perso in aula). Alto: ente grande, 5 giorni di corso + 4 giorni di produttività persa il primo anno + 2 il secondo = 11 (pp. 60-61). Basso: 1 giorno di corso base, ritenuto sufficiente a Soletta (CH-SO-LINUX, RRB 2011/427 pp. 8-9) e nel Ministero della Giustizia finlandese (FI-OM-OPENOFFICE, p. 89), senza calo di produttività. Eraneos valuta la giornata 650 CHF (697 €); per la PA italiana va fissato generali.costo_giornata_persona.'
+    contratti_licenze_acquisti:
+      basso: 0
+      centrale: 298.8
+      alto: 5672
+      unita: EUR/utente
+      fonte: EU-DATA-ACT
+      fonte_url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: From 12 January 2027, providers of data processing services shall not impose any switching charges on the customer for the switching process.
+      nota: 'Basso: dal 12/01/2027 nessuna tariffa di passaggio (Data Act, art. 29 par. 1 [testo da ricontrollare sull''originale EUR-Lex, non raggiungibile in automatico oggi]) e uscita alla scadenza del contratto EA. Centrale (ipotesi): un anno di canone E3 pagato in doppio durante la transizione, perché i contratti EA durano 36 mesi e si pagano in 3 rate annuali anticipate (IT-MAECI-EA9-2025, art. 11 c. 3 lett. a della convenzione EA9). Alto: doppio esercizio dell''ente grande, 30,66 M CHF in 6 anni / 5.800 = 5.286 CHF, comprende anche personale e sistemi (CH-DVS-ERANEOS, tab. 11, p. 61, B, stimata). Licenze residue per i file che restano su Office: Schleswig-Holstein 2,8 M€ (DE-SH-LANDTAG); Ministero della Giustizia finlandese 1.500 licenze Office tenute, 20 €/postazione in 6 anni (FI-OM-OPENOFFICE).'
+    sicurezza_conformita_continuita:
+      basso: 10
+      centrale: 50
+      alto: 150
+      unita: EUR/utente
+      fonte: null
+      autorevolezza: null
+      tipo_cifra: ipotesi
+      nota: 'Nessuna fonte isola questa voce [lacuna]. Comprende: DPIA e qualificazione ACN del servizio di arrivo, verifica della cancellazione dei dati in Microsoft, esportazione con metadati dei documenti da conservare, continuità durante il passaggio. Gli audit di sicurezza del progetto sono già nella mappatura (Eraneos). Il fisco olandese prevede per l''uscita d''emergenza un ambiente ridotto in casa e una copia in tempo reale da 2 M€ l''anno (NL-BELASTINGDIENST, A; numero di utenti non letto). Contratto: 9 mesi per portare via i dati nel caso olandese, 30 giorni in PRINCO 2 (IT-CONSIP-PRINCO2), almeno 30 giorni nel Data Act (art. 25).'
+    infrastruttura_esercizio:
+      basso: 0
+      centrale: 28
+      alto: 57
+      unita: EUR/utente
+      fonte: MS-BACKUP-PREZZI
+      fonte_url: https://learn.microsoft.com/en-us/microsoft-365/backup/backup-pricing
+      autorevolezza: C
+      tipo_cifra: ipotesi
+      citazione: The list price is $0.15/GiB/month of protected content.
+      nota: 'Tenere per un anno una copia dei dati di Microsoft 365 dopo lo spegnimento (archivio, blocchi legali). Centrale: 16,5 GB per utente (96 TB / 5.800 utenti, CH-DVS-ERANEOS p. 51) × 0,15 USD × 12 = 29,8 USD = 28 € (nostro calcolo). Alto: costo annuo di backup dell''ente grande, 53 CHF = 57 € (Eraneos). L''infrastruttura della soluzione di arrivo è nel suo canone e ospitalità, non qui.'
+    cambiamento_organizzativo:
+      basso: 0
+      centrale: 91
+      alto: 300
+      unita: EUR/utente
+      fonte: CH-DVS-ERANEOS
+      fonte_url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
+      autorevolezza: B
+      tipo_cifra: stimata
+      citazione: Zusätzlich sind Projektkosten für diese Einarbeitung, Change und Schulung enthalten.
+      nota: 'Centrale: ente grande, 18,37 M CHF di «Schulung & Adoption» meno il tempo in aula (5.500 × 5 × 650 = 17,875 M CHF) = 0,495 M CHF / 5.800 = 85 CHF (nostro calcolo, p. 60). Basso: ente medio, tutto il costo è nel tempo di formazione (3,9 M CHF ≈ 1.500 × 4 × 650). Alto: ipotesi. Lione ha previsto 2,26 M€ (suite) e 0,82 M€ (posta) di accompagnamento al cambiamento, senza numero di postazioni (FR-LYON, p. 5).'
+    ecosistema:
+      basso: 0
+      centrale: 95
+      alto: 162
+      unita: EUR/utente
+      fonte: FI-HELSINKI-OO
+      fonte_url: https://fsfe.org/news/2012/news-20120412-02-attachment-helsinki-oo-pilot-report-2011-12-28.pdf
+      autorevolezza: B
+      tipo_cifra: stimata
+      citazione: investointikustannusten on selvityksessä arvioitu olevan 4,5 miljoonaa euroa kertakustannuksena. Tämän lisäksi epäsuoria kustannuksia on arvioitu tulevan 3,4 miljoonaa euroa vuodessa
+      nota: 'Centrale: smontare le integrazioni con Office nei sistemi di base, circa 2 M€ / 21.000 postazioni (§ 6.3). Alto: un anno di costi indiretti del doppio programma (3,4 M€ / 21.000, § 6.2). Comprende i rapporti con chi chiede file Word/Excel: gare MePA con allegati solo in quei formati e file con macro (IT-ROMA-DD574-2019, p. 1), modelli di altre PA, firma digitale e protocollo integrati in Office. Eraneos mette questo effetto nel calo di produttività («Kompatibilitätsprobleme mit externen Marktpartnern», p. 61): non sommare due volte.'
+    sintesi:
+      ordine_di_grandezza: 'Eraneos: il costo una tantum di uscita è 7-8 volte il budget annuo di Microsoft 365 (CH-DVS-ERANEOS, § 1.4 p. 6 e p. 80): ente grande 25,87 M CHF di progetto (4.460 CHF = 4.786 € per utente), ente medio 9,0 M CHF (6.000 CHF = 6.437 € per utente), esclusi calo di produttività (21,45 M CHF) e doppio esercizio (30,66 M CHF) dell''ente grande.'
+      centrale_per_utente: 'Con le voci sopra: 342 + 1.045 + 4 giorni + 298,80 + 50 + 28 + 91 + 95 = 1.949,80 € + 4 × costo_giornata_persona. Con la giornata centrale di generali (234,30 €, RGS) = 2.887 €/utente; basso (tutti i bassi, 1 giorno × 207,6 €) = 443 €/utente; alto (tutti gli alti, 11 giorni × 283,8 €) = 13.639 €/utente, dominato dal doppio esercizio di Eraneos. Con la giornata svizzera di 697 € il centrale sarebbe 4.738 €, coerente con Eraneos (4.786 €).'
+      contro_verifica: 'Soletta 2011 (cambio di suite e sistema nell''altra direzione, verso Microsoft): 4.974 CHF a postazione tutto compreso (CH-SO-LINUX, RRB 2011/427 p. 10). Cabinet Office 2023 (Google → M365, SaaS → SaaS): circa 1.500 £ = 1.790 € a persona solo per partner e migrazione (UK-CO-GOOGLE-M365).'
+fonti:
+- id: IT-FIRENZE-EA9-2025
+  titolo: 'Comune di Firenze, DD/2025/01025 del 17/02/2025: adesione alla convenzione Consip Enterprise Agreement 9 per i servizi cloud Office365 di Microsoft, triennio 2025/2028 (CIG B5A54618FA), con parere tecnico e prospetto «Scenari CdF EA9»'
+  ente: Comune di Firenze, Direzione Sistemi informativi
+  paese: IT
+  data: 2025-02-17
+  url: https://affidamenti.comune.fi.it/node/15104
+  altri_url:
+  - nome: determina DD/2025/01025
+    url: https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250217-DD_01160_01025-ESECUTIVA.pdf
+  - nome: prospetto prezzi «Scenari CdF EA9»
+    url: https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250213-Scenari%20CdF%20EA9%20di%20Microsoft%20per%20marzo%202025%20v4.pdf
+  - nome: parere tecnico del 13/02/2025
+    url: https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250213-Parere%20licenze%20Office365%20su%20Convenzione%20EA9_signed-prot59152.pdf
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  - K
+  verificato: 2026-12-16
+  pagine_lette: determina pp. 1-4 (tutto); parere p. 1; prospetto p. 1 (tutto)
+  sintesi: 'Il Comune di Firenze rinnova Microsoft 365 per tre anni con Consip EA9 e allega il prospetto con i prezzi unitari del listino della convenzione: la fonte pubblica più completa dei prezzi Microsoft pagati da una PA italiana. 461 M365 E3, 6 E5, 3.400 F3 con passaggio a E1.'
+  numeri:
+  - M365 E3 24,90 €; M365 E5 39,76 €; M365 F3 4,75 €; passaggio F3 → O365 E1 3,82 €; archivio Exchange 1,66 €; Power BI Pro 6,12 € (per utente al mese, prospetto)
+  - 510.002,96 € l'anno + IVA, 1.530.008,88 € nel triennio (determina, dispositivo)
+  citazioni:
+  - afferma: M365 E3 a 24,90 €/mese
+    testo: M365 E3 Unified Existing Customer Sub Per User AAD-33204 461 D 12 24,90 €
+    rif: prospetto, p. 1
+  - afferma: M365 E5 a 39,76 €/mese
+    testo: M365 E5 Unified Existing Customer Sub Per User AAD-33168 6 D 12 39,76 €
+    rif: prospetto, p. 1
+  - afferma: M365 F3 a 4,75 €/mese
+    testo: M365 F3 FUSL Sub Per User JFX-00003 3.400 D 12 4,75 €
+    rif: prospetto, p. 1
+  - afferma: spesa annua
+    testo: al costo complessivo annuo pari a € 510.002,96 oltre IVA
+    rif: parere, p. 1
+  dati_costo:
+  - voce: M365 E3 per utente al mese, Consip EA9
+    valore: 24.9
+    unita: EUR
+    periodo: mese, 2025-2028
+    postazioni: 461
+    tipo_cifra: aggiudicata
+    rif: prospetto
+  - voce: M365 E5 per utente al mese, Consip EA9
+    valore: 39.76
+    unita: EUR
+    periodo: mese, 2025-2028
+    postazioni: 6
+    tipo_cifra: aggiudicata
+    rif: prospetto
+  - voce: M365 F3 per utente al mese, Consip EA9
+    valore: 4.75
+    unita: EUR
+    periodo: mese, 2025-2028
+    postazioni: 3400
+    tipo_cifra: aggiudicata
+    rif: prospetto
+  - voce: totale licenze Microsoft del Comune, IVA esclusa
+    valore: 510002.96
+    unita: EUR
+    periodo: anno
+    tipo_cifra: aggiudicata
+    rif: determina
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/firenze-1.pdf (determina), firenze-2.pdf (parere), firenze-3.pdf (prospetto), firenze-4.pdf (riepilogo ordine)'
+  sha256: 68192965410d5d11983c978462cd7ef70965166cf06c43f4a8a1be4b9f2e564b
+  uso: 'Prezzo centrale di M365 E3, E5 ed F3 pagato in Consip EA9: canone_utente_anno e differenza E5 − E3 per il costo della sicurezza.'
+  cautele: 'Il prospetto ha in testa «pricelist Feb-26» e «start date 01/04/2026», mentre determina e parere parlano del triennio dal 01/04/2025 e il file si chiama «per marzo 2025»: probabile refuso del prospetto [da verificare]. Non è detto se i codici «Unified» comprendano Teams [da verificare].'
+- id: IT-PERUGIA-EA9-2025
+  titolo: 'Comune di Perugia, D.D. n. 2502 del 24/09/2025: adesione convenzione Consip «Microsoft EA 9», contratto triennale (CIG B838F7C239)'
+  ente: Comune di Perugia, Area governo del territorio e transizione al digitale
+  paese: IT
+  data: 2025-09-24
+  url: https://amministrazionetrasparente.comune.perugia.it/MC-API/Risorse/StreamRisorsa.ashx?guid=35780999-e33d-4564-81db-2a2a431520de
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  - K
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-8 (tutto)
+  sintesi: Rinnovo triennale del contratto Microsoft con EA9, con quadro tecnico-economico per codice al listino «Settembre2025». Il Comune aggiunge 10 licenze Microsoft 365 Copilot e porta 250 caselle da 2 a 50 GB.
+  numeri:
+  - O365 E1 (rinnovo) 5,26 €; passaggio F3 → E1 4,11 €; M365 F3 4,75 €; EMS E3 5,04 €; Windows E3 2,95 €; M365 Copilot 20,89 € (per utente al mese)
+  - valore annuo 137.114,37 €, triennio 411.343,11 € IVA esclusa; finanziamento complessivo 501.838,59 €
+  citazioni:
+  - afferma: Copilot a 20,89 €/mese
+    testo: M365 Copilot Sub Add-on MS-VL 83I-00001 Non-Specific 83I-00001_Non-Specific_AP_EA9 20,89 € 12 10 2.506,80 €
+    rif: p. 2
+  - afferma: O365 E1 a 5,26 €/mese
+    testo: O365 E1 FSA Renewal Sub Per User MS-VL 7R7-00002
+    rif: p. 2 (prezzo 5,26 €, 600 licenze)
+  dati_costo:
+  - voce: Microsoft 365 Copilot per utente al mese, Consip EA9
+    valore: 20.89
+    unita: EUR
+    periodo: mese
+    postazioni: 10
+    tipo_cifra: aggiudicata
+    rif: p. 2
+  - voce: Office 365 E1 (rinnovo) per utente al mese, Consip EA9
+    valore: 5.26
+    unita: EUR
+    periodo: mese
+    postazioni: 600
+    tipo_cifra: aggiudicata
+    rif: p. 2
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/perugia-ea9.pdf'
+  sha256: 96852b2459c06bd3b3c233645ad558dde6561c62bb5446f8ec5224045f3a991f
+  uso: Prezzi EA9 di Office 365 E1, F3 e Copilot; conferma il prezzo F3 di Firenze.
+  cautele: Righe della tabella estratte dal PDF; il testo dichiara la convenienza («concreto risparmio») senza una valutazione comparativa.
+- id: IT-SIAG-EA9-2025
+  titolo: Informatica Alto Adige S.p.A., determina a contrarre RDA 1002600012 «Acquisto licenze Microsoft Office 365» (CIG BAC8E23841), ordine su Consip EA9
+  ente: Informatica Alto Adige S.p.A. (società in house della Provincia autonoma di Bolzano)
+  paese: IT
+  data: 2025-11-04
+  url: https://assets-eu-01.kc-usercontent.com/482bf257-c7e4-01f3-0b5d-5f9ff7229638/cdc89851-3113-44c3-b840-d2e17bd380ab/1002600012_GENE_ITA_Acquisto%20licenze%20Microsoft%20Office%20365.pdf
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-9 (tutto)
+  sintesi: 'Acquisti aggiuntivi su EA9 per enti altoatesini: M365 E5, Teams Premium, aggiornamenti di sicurezza estesi di Windows 10, Power Automate. Il prezzo di M365 E5 è identico a quello di Firenze.'
+  numeri:
+  - M365 E5 39,76 €; Teams Premium 6,99 €; Power Automate Process 91,75 € (per mese, 26 mesi); Windows 10 ESU 2025 42,49 € per dispositivo
+  - totale 90.057,93 € IVA esclusa
+  citazioni:
+  - afferma: M365 E5 a 39,76 €/mese
+    testo: M365 E5 Unified Existing Customer 10 x 26 € 39,76 € 10.337,60
+    rif: tabella dei prodotti
+  dati_costo:
+  - voce: M365 E5 per utente al mese, Consip EA9
+    valore: 39.76
+    unita: EUR
+    periodo: mese
+    postazioni: 10
+    tipo_cifra: aggiudicata
+    rif: tabella dei prodotti
+  - voce: Teams Premium per utente al mese, Consip EA9
+    valore: 6.99
+    unita: EUR
+    periodo: mese
+    postazioni: 25
+    tipo_cifra: aggiudicata
+    rif: tabella dei prodotti
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/kc-o365.pdf'
+  sha256: 4b638f6389e6e32a76ed7d77113be559b064312d24b16fac4ce3636ee9aa8422
+  uso: Conferma indipendente del prezzo EA9 di M365 E5.
+  cautele: Data ricavata dalle firme (04/11/2025); importi per 26 mesi residui del contratto EA9.
+- id: IT-ANBSC-EA6-2023
+  titolo: 'ANBSC, determinazione dirigenziale n. 126/2023: avvio adesione alla convenzione Microsoft Enterprise Agreement 6 per passaggio a Microsoft 365 E3 ed E5 (CIG A02F911E16)'
+  ente: Agenzia nazionale per l'amministrazione e la destinazione dei beni sequestrati e confiscati alla criminalità organizzata
+  paese: IT
+  data: 2023-11-27
+  url: https://benisequestraticonfiscati.it/wp-content/uploads/2023/12/Determina-n.126-2023-Avvio-adesione-AQ-CIG-A02F911E16.pdf
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-4 (tutto)
+  sintesi: L'Agenzia porta 220 utenti da Office 365 E3 a Microsoft 365 E3 e poi a E5, per 19 mesi, con i codici di passaggio («step-up») della convenzione EA6.
+  numeri:
+  - 'passaggio O365 E3 → M365 E3: 8,92 €/utente/mese; passaggio M365 E3 → M365 E5: 14,38 €/utente/mese (p. 2)'
+  - 117.299,20 € + IVA per 19 mesi
+  citazioni:
+  - afferma: passaggio a M365 E3 a 8,92 €
+    testo: 'n. 220 Microsoft® M365 E3 Unified SU O365 E3 Sub Per User (Cod. Art. Produttore: AAD-86538), aventi prezzo unitario pari a € 8,92, oltre IVA'
+    rif: p. 2
+  - afferma: passaggio a E5 a 14,38 €
+    testo: 'n. 220 Microsoft® M365 E5 Unified SU M365 E3 Sub Per User (Cod. Art. Produttore: AAD-33196), aventi prezzo unitario pari a € 14,38, oltre IVA'
+    rif: p. 2
+  dati_costo:
+  - voce: passaggio da M365 E3 a M365 E5 per utente al mese, Consip EA6
+    valore: 14.38
+    unita: EUR
+    periodo: mese
+    postazioni: 220
+    tipo_cifra: aggiudicata
+    rif: p. 2
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/anbsc-126-2023.pdf'
+  sha256: 47f30708bd8de58f561b6c77ff3ad17d21ef5ee64a895c9da266713112ab2463
+  uso: Costo del passaggio a E5 per sicurezza e chiavi; differenza tra Office 365 E3 e Microsoft 365 E3.
+  cautele: Convenzione EA6, prezzi 2023; data dell'atto letta dal registro, da riscontrare.
+- id: IT-MAECI-EA9-2025
+  titolo: 'Ministero degli Affari esteri, D.D. 5617/1019 del 10/10/2025: rinnovo licenze Microsoft con Consip EA9'
+  ente: MAECI, Direzione generale per l'amministrazione, l'informatica e le comunicazioni, Ufficio VII
+  paese: IT
+  data: 2025-10-10
+  url: https://www.esteri.it/wp-content/uploads/2025/10/Determina-n.-1019-del-10.10.2025-Microsoft-EA9_Firmato.pdf
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  - U
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-4 (tutto)
+  sintesi: 'Rinnovo per 36 mesi di 8.000 Microsoft 365 E3 e di licenze server con EA9, tetto 7,71 M€. Riporta le regole della convenzione: contratti di 36 mesi e pagamento in tre rate annuali anticipate.'
+  numeri:
+  - 5.943 «M365 E3 Original FSA Renewal» + 2.057 «M365 E3 Original Existing Customer» + licenze server (p. 1)
+  - valore massimo 7.712.154,39 € IVA esclusa (p. 2)
+  citazioni:
+  - afferma: tetto della fornitura
+    testo: FISSATO in Euro 7.712.154,39 (settemilionisettecentododicimilacentocinquantaquattro/39), I.V.A. esclusa, il valore massimo aggiornato della fornitura
+    rif: p. 2
+  - afferma: pagamento in 3 rate annuali
+    testo: i corrispettivi saranno fatturati e liquidati in 3 (tre) rate di pari importo, la prima corrisposta al momento dell’acquisto e le restanti all’inizio degli altri due anni
+    rif: p. 2
+  dati_costo:
+  - voce: tetto rinnovo Microsoft EA9 (8.000 M365 E3 + server), IVA esclusa
+    valore: 7712154.39
+    unita: EUR
+    periodo: 36 mesi dal 01/11/2025
+    postazioni: 8000
+    tipo_cifra: preventivo
+    rif: p. 2
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/maeci-1019-2025.pdf'
+  sha256: 9c57dba2cd3e31a1b7a7ef7707f48e0f7f3005122eadae5f6e4842efb4a33256
+  uso: Tetto del prezzo di M365 E3 in un ministero; regola contrattuale che rende costosa un'uscita a metà contratto.
+  cautele: Tetto, non prezzo unitario; comprende licenze server.
+- id: IT-CSI-EA9-2025
+  titolo: 'CSI Piemonte, Consiglio di amministrazione del 24/03/2025: adesione alla convenzione Consip «Microsoft Enterprise Agreement 9» (Allegato A, relazione tecnica)'
+  ente: CSI Piemonte (consorzio in house di Regione Piemonte ed enti piemontesi)
+  paese: IT
+  data: 2025-03-24
+  url: https://trasparenza.csi.it/media/8772/download
+  tipo: delibera
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  - K
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-16 (tutto; tabelle 1-3 in parte illeggibili nel testo estratto)
+  sintesi: Il CSI rinnova per 36 mesi 1.100 utenti «Microsoft365 E5 Base», 100 dei quali con la sicurezza completa per DLP, aggiungendo il codice «M365 E5 Security» sopra E3, e prevede Copilot per 250 persone. Spesa massima 2,88 M€, di cui 1,42 M€ per Microsoft 365.
+  numeri:
+  - '1.416.253,71 € in 36 mesi per le sottoscrizioni M365 del sistema interno (1.100 utenti): circa 429 €/utente/anno con Copilot per 250 (nostro calcolo)'
+  - importo calcolato sul «CATALOGO MARZO 2025_EA9_consip»
+  citazioni:
+  - afferma: E5 come aggiunta di sicurezza sopra E3
+    testo: ad elevare il profilo della suite al livello “E5” tramite inserimento del codice prodotto aggiuntivo “M365 E5 Security Sub Per User”
+    rif: Allegato A, § 2.2
+  - afferma: 1,42 M€ per M365
+    testo: Euro 1.416.253,71 (oltre oneri di legge) per le sottoscrizioni M365 già esistenti per il Sistema Informativo Interno
+    rif: Allegato A, § 4
+  dati_costo:
+  - voce: sottoscrizioni M365 per 1.100 utenti (E5 base, sicurezza per 100, Copilot per 250)
+    valore: 1416253.71
+    unita: EUR
+    periodo: 36 mesi dal 01/05/2025
+    postazioni: 1100
+    tipo_cifra: preventivo
+    rif: Allegato A, § 4
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/csi-cda-2025.pdf'
+  sha256: 1d009aa1d8733a42c33efdf31656d089aadd96e40e475b247a4c782770a50f24
+  uso: Esempio italiano di passaggio a E5 per sicurezza e di Copilot comprato su EA9; cita un «Business Case Suite Microsoft 365» (allegato A1, non letto).
+  cautele: Il business case non è pubblicato insieme all'atto [da cercare]; prezzo per utente solo come media.
+- id: IT-AICS-EA7-2023
+  titolo: 'Agenzia italiana per la cooperazione allo sviluppo, determina n. 1868 del 27/06/2023: adesione a Microsoft Enterprise Agreement 7 per 1.000 licenze Office 365 E3 per 36 mesi'
+  ente: AICS
+  paese: IT
+  data: 2023-06-27
+  url: https://aics.portaleamministrazionetrasparente.it/archivio28_provvedimenti-amministrativi_0_217950_726_1.html
+  altri_url:
+  - nome: PDF della determina
+    url: https://aics.portaleamministrazionetrasparente.it/moduli/downloadFile.php?file=oggetto_allegati/232081738370O__OAilcsvil.Aics.Determiner.0001868.27062023.pdf
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-2 (tutto)
+  sintesi: 'Spesa autorizzata di 913.759,68 € + IVA per 1.000 Office 365 E3 dal 01/08/2023 al 31/07/2026: circa 305 € per utente all''anno.'
+  numeri:
+  - 913.759,68 € + IVA = 1.114.786,81 € per 36 mesi (punto 2)
+  citazioni:
+  - afferma: spesa autorizzata
+    testo: un importo di spesa pari a € 913.759,68 (Novecentotredicimilasettecentocinquantanove/68), oltre IVA del 22%
+    rif: dispositivo, punto 2
+  dati_costo:
+  - voce: 1.000 Office 365 E3 per 36 mesi, Consip EA7
+    valore: 913759.68
+    unita: EUR
+    periodo: 08/2023-07/2026
+    postazioni: 1000
+    tipo_cifra: preventivo
+    rif: punto 2
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/aics-1868-2023.pdf'
+  sha256: 23bf5034316963b86d925b0012a1a2a39b0128c8b79d08ca288b6cda22f72ac8
+  uso: Valore alto del prezzo di Office 365 E3.
+  cautele: 'Importo autorizzato, non prezzo unitario dichiarato; più alto del prezzo EA9 di M365 E3: verificare l''ordine [da verificare].'
+- id: IT-ART-EA8-2025
+  titolo: Autorità di regolazione dei trasporti, determine n. 130/2025 (03/10/2025, +1 TB SharePoint) e n. 112/2026 (04/06/2026, Copilot) sul contratto Microsoft Office 365 in Consip EA8
+  ente: Autorità di regolazione dei trasporti (ART)
+  paese: IT
+  data: 2026-06-04
+  url: https://www.autorita-trasporti.it/wp-content/uploads/2026/06/det_00112_04-06-2026.pdf
+  altri_url:
+  - nome: determina 130/2025
+    url: https://www.autorita-trasporti.it/wp-content/uploads/2025/10/det_00130_03-10-2025.pdf
+  tipo: determina
+  indipendenza: autorità
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: det. 130/2025 pp. 1-3; det. 112/2026 pp. 1-3
+  sintesi: Contratto Office 365 di 36 mesi dal 01/05/2024 per 291.920,40 € + IVA; un terabyte di spazio SharePoint in più per 20 mesi costa 2.600 €; nel 2026 si aggiungono Copilot e Copilot Studio per un massimo di 49.180,32 € + IVA.
+  numeri:
+  - 'Office 365: 291.920,40 € + IVA per 36 mesi (det. 130/2025)'
+  - '+1 TB SharePoint per 20 mesi: 2.600 € + IVA (det. 130/2025)'
+  - 'Copilot e Copilot Studio fino al 30/04/2027: 49.180,32 € + IVA (det. 112/2026)'
+  citazioni:
+  - afferma: spazio SharePoint a pagamento
+    testo: l’estensione dello spazio SharePoint di 1 TB, per i 20 mesi che residuano fino alla scadenza del contratto in essere
+    rif: det. 130/2025, p. 1
+  dati_costo:
+  - voce: 1 TB di spazio SharePoint aggiuntivo per 20 mesi
+    valore: 2600
+    unita: EUR
+    periodo: 20 mesi
+    tipo_cifra: aggiudicata
+    rif: det. 130/2025
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/art-130-2025.pdf, art-112-2026.pdf'
+  sha256: 6963a4a0081d85c15f66c680aa21b0fe377b81a90f086cf0a50d3440ed6c2469
+  uso: 'Costi aggiuntivi tipici dopo l''ingresso: spazio di archiviazione e IA.'
+  cautele: 'Numero di utenti non indicato: niente prezzo per utente.'
+- id: IT-UNICA-COPILOT-2025
+  titolo: 'Università di Cagliari, DD 179/2025: ordine annuale di 90 «M365 Copilot Edu Sub Add-on» tramite accordo CRUI CASA-EES (ordine 13701 del 21/05/2025)'
+  ente: Università degli Studi di Cagliari
+  paese: IT
+  data: 2025-05-21
+  url: https://trasparenza.unica.it/gare/files/2025/06/DD_179_-2025_S15_Copilot_Edu_CASA_EES_CRUI_2025-26.pdf
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-3 (tutto)
+  sintesi: 'L''ateneo compra in via sperimentale 90 licenze Copilot per un anno a 31.136,06 € + IVA: circa 346 € per utente all''anno.'
+  numeri:
+  - 31.136,06 € IVA esclusa, 37.985,99 € IVA inclusa, 90 licenze, 01/06/2025-31/05/2026
+  citazioni:
+  - afferma: prezzo dell'ordine Copilot
+    testo: per un costo complessivo pari € 31.136,06 (al netto dell'IVA)
+    rif: art. 1
+  dati_costo:
+  - voce: 90 Microsoft 365 Copilot Edu per un anno
+    valore: 31136.06
+    unita: EUR
+    periodo: anno 2025-26
+    postazioni: 90
+    tipo_cifra: aggiudicata
+    rif: art. 1
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/unica-179-2025.pdf'
+  sha256: f84b34151e88b4e0b5b562732a163d6b9dbd6a728a69e9d50f03c9a6e50f613e
+  uso: Prezzo pagato per Copilot in ambito universitario.
+  cautele: 'Più caro del Copilot su EA9 (20,89 €/mese): listini diversi.'
+- id: IT-ISTAT-COPILOT-2024
+  titolo: 'ISTAT, DAC/474/2024 del 17/07/2024: 50 licenze «M365 Copilot Edu Sub Add-on» per 10 mesi (CIG B28C2C2A7C)'
+  ente: Istituto nazionale di statistica
+  paese: IT
+  data: 2024-07-17
+  url: https://www.istat.it/wp-content/uploads/2024/08/delibera-agg-Copilot-repertoriata-B28C2C2A7C.pdf
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-3 (tutto)
+  sintesi: ISTAT prova Copilot su 50 utenti per 10 mesi al prezzo di listino di 29 €/utente/mese, nel contratto Microsoft EES con SoftwareONE.
+  numeri:
+  - 29,00 €/utente/mese di listino, 14.500 € per 50 utenti × 10 mesi; spesa 17.690 € IVA inclusa
+  citazioni:
+  - afferma: Copilot Edu a 29 €/mese di listino
+    testo: M365 Copilot Edu EP2-00538 50 € 29,00 10 € 14.500,00
+    rif: tabella, p. 2
+  dati_costo:
+  - voce: Microsoft 365 Copilot Edu, prezzo di listino per utente al mese
+    valore: 29.0
+    unita: EUR
+    periodo: mese
+    postazioni: 50
+    tipo_cifra: listino
+    rif: p. 2
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/istat-copilot-2024.pdf'
+  sha256: 276afbafcd58d8d13e9927c623eb36bca5316aa6da80887649abc0ceccac65bb
+  uso: Listino Copilot in euro da un atto pubblico.
+  cautele: Listino EES 2024, non prezzo scontato.
+- id: IT-PIEMONTE-157-2026
+  titolo: 'Regione Piemonte, D.D. 7 aprile 2026, n. 157: acquisto di 10 licenze Microsoft 365 Apps for business annuali su MePA (CIG BAFF180D94)'
+  ente: Regione Piemonte, Direzione Competitività del sistema regionale
+  paese: IT
+  data: 2026-04-07
+  url: https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/15/attach/dda1910000157_10600.pdf
+  tipo: determina
+  indipendenza: governo
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  - L
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-4 (tutto)
+  sintesi: La Regione compra 10 abbonamenti annuali alle sole app d'ufficio a 109,20 € l'uno e motiva l'acquisto con l'affermazione che Office è lo standard della PA.
+  numeri:
+  - '10 Microsoft 365 Apps for business annuali: 1.092 € + IVA (p. 2)'
+  citazioni:
+  - afferma: prezzo
+    testo: il prodotto, presente a catalogo Mepa, avente un prezzo unitario di euro 1.092,00
+    rif: p. 2
+  - afferma: motivazione
+    testo: Microsoft Office è la suite software standard utilizzata all'interno della Pubblica Amministrazione
+    rif: p. 2
+  dati_costo:
+  - voce: Microsoft 365 Apps for business, 10 licenze per un anno
+    valore: 1092
+    unita: EUR
+    periodo: anno
+    postazioni: 10
+    tipo_cifra: aggiudicata
+    rif: p. 2
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/piemonte-157-2026.pdf'
+  sha256: 91d7bdf2c671f899cc073654d67cfe4d14d89ae47081ca713f1f3764de2a3e05
+  uso: Prezzo MePA delle sole app; esempio di motivazione che non è una valutazione comparativa.
+  cautele: Acquisto piccolo.
+- id: IT-CRUI-CASA-EES-2024
+  titolo: 'CRUI MS Framework 2024-2027: presentazione della gara CRUI-Microsoft CASA-EES (lotto 1, licenze M365 Education) con il listino scontato'
+  ente: Fondazione CRUI per le università italiane (aggregatore di acquisto)
+  paese: IT
+  data: '2024'
+  url: https://www2.crui.it/crui/CRUI-MSCASA-EES2024-2027_compressed.pdf
+  tipo: documento di gara
+  indipendenza: centrale di committenza
+  autorevolezza: B
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-20 (tutto)
+  sintesi: Il contratto quadro delle università blocca il listino Microsoft di aprile 2023 con sconti dal 15% al 30% su A3 e A5 per il personale; gli studenti hanno le licenze incluse nel rapporto 1 a 40. Mostra la serie degli sconti dal 2018.
+  numeri:
+  - M365 A3 personale 6,03 € → 5,13 € (−15%); A5 12,00 € → 9,00 € (−25%); A5 a tutto il personale 8,40 € (−30%) (per utente al mese)
+  - '2018-2021: A3 5,52 €, A5 10,12 €; 2021-2024: A3 4,86 €, A5 7,70 €'
+  citazioni:
+  - afferma: A3 personale 5,13 €
+    testo: AAD-38391 M365 A3 Unified Edu Sub Per User FAC 6,03 € €. 5,13 15,00%
+    rif: tabella prezzi
+  - afferma: A5 personale 9,00 €
+    testo: AAD-38400 M365 A5 Unified Edu Sub Per User FAC 12,00 € €. 9,00 25,00%
+    rif: tabella prezzi
+  - afferma: rapporto studenti
+    testo: 'Ratio EQU/Studenti: 1:40 (fuori CRUI 1:15)'
+    rif: concessioni 2024-2027
+  dati_costo:
+  - voce: M365 A3 personale per utente al mese, CRUI 2024-2027
+    valore: 5.13
+    unita: EUR
+    periodo: mese
+    tipo_cifra: aggiudicata
+    rif: tabella prezzi
+  - voce: M365 A5 personale per utente al mese, CRUI 2024-2027
+    valore: 9.0
+    unita: EUR
+    periodo: mese
+    tipo_cifra: aggiudicata
+    rif: tabella prezzi
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/crui-casa-ees-2024.pdf'
+  sha256: efb755728fabf97e5f95e430ea6248a1777eb37cc26aba93ad983e63c9bef543
+  uso: Prezzi Education pagati dagli atenei italiani.
+  cautele: 'Presentazione, non contratto: B. La periodicità (mese) è dedotta dai codici «Sub Per User» e dal confronto con il listino [da verificare su un ordine di ateneo]. La CRUI è un''associazione, non una centrale di committenza pubblica in senso stretto.'
+- id: IT-CONSIP-EA9
+  titolo: 'Consip, gara Microsoft Enterprise Agreement 9 (ID 2755): risposte ai chiarimenti e avviso di aggiudicazione (TED 251426-2025)'
+  ente: Consip S.p.A.
+  paese: IT
+  data: 2025-04-17
+  url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID-2755-EA9-Risposte-chiarimenti.pdf
+  altri_url:
+  - nome: avviso di aggiudicazione TED 251426-2025
+    url: https://ted.europa.eu/it/notice/251426-2025/pdf
+  tipo: documento di gara
+  indipendenza: centrale di committenza
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  - L
+  verificato: 2026-12-16
+  pagine_lette: chiarimenti pp. 1-3 (tutto); avviso TED pp. 1-4
+  sintesi: 'Gara a fornitore unico Microsoft per 430 M€ (fino a 537,5 M€), aggiudicata a Telecom Italia il 09/12/2024. Sconti minimi sul listino Microsoft: 24,50% (famiglia I) e 23,50% (famiglia II). Lo sconto offerto non è pubblicato.'
+  numeri:
+  - sconti minimi 24,50% e 23,50%, ponderato 24,00% (chiarimento 6)
+  - base 430 M€, massimo 537,5 M€; vincitore Telecom Italia, 09/12/2024 (TED)
+  citazioni:
+  - afferma: sconti minimi
+    testo: 'Famiglia di prodotti I: …. non inferiore a 24,50% Famiglia di prodotti II: …. non inferiore a 23,50%.'
+    rif: chiarimento 6, p. 2
+  - afferma: solo licenze Microsoft
+    testo: trattandosi di una fornitura che prevede esclusivamente licenze Microsoft
+    rif: chiarimento 8, p. 3
+  dati_costo:
+  - voce: sconto minimo richiesto sul listino Microsoft, famiglia I
+    valore: 24.5
+    unita: '%'
+    periodo: EA9
+    tipo_cifra: base d'asta
+    rif: chiarimento 6
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/consip-ea9-chiarimenti.pdf, ted-251426-2025.pdf'
+  sha256: 6c93217abf038c81429a51cf78403859031d9d80ad2fb7ae165cb52d15c1b3e5
+  uso: 'Ordine di grandezza dello sconto EA sul listino Microsoft (circa 24-26%): la differenza tra listino C e prezzo pagato.'
+  cautele: Sconto aggiudicato non pubblicato.
+- id: IT-CONSIP-EA10
+  numeri:
+  - durata della convenzione 12 mesi più 6 di proroga; contratti attuativi di 36 mesi; criterio del minor prezzo; revisione dei prezzi prevista (determina a contrarre, versione 12/03/2025)
+  - aggiudicata il 31/03/2026 a RTI Telecom Italia S.p.A. - Postel S.p.A., contratto concluso il 18/05/2026, valore 780 M€ (avviso GUUE S 101 del 28/05/2026)
+  - sconto aggiuntivo di almeno 4 punti per famiglia per gli ordini oltre 50 M€ l'anno (chiarimenti, seconda tranche)
+  altri_url:
+  - nome: pagina della gara
+    url: https://www.consip.it/bandi/gara-microsoft-enterprise-agreement-id-2871
+  - nome: determina a contrarre
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID2871-MEA-Determina%20a%20contrarre.pdf
+  - nome: avviso di esito GUUE S 101 del 28/05/2026
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202871%20AVVISO%20ESITO%20GUUE%20S%20101%20DEL%2028-05-26.pdf
+  - nome: chiarimenti, seconda tranche
+    url: https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID-2871-Risposte-chiarimenti-seconda%20tranche.pdf
+  citazioni:
+  - afferma: contratti di 36 mesi
+    testo: 'Durata dei contratti attuativi: 36 mesi.'
+    rif: determina a contrarre, p. 1
+  - afferma: aggiudicazione
+    testo: 'Nome ufficiale: RTI Telecom Italia S.p.A., Postel S.p.A.'
+    rif: avviso di esito, § 6.1.2
+  - afferma: sconto extra per ordini grandi
+    testo: applicare un ulteriore sconto di almeno 4 punti percentuali su ogni famiglia di prodotto per le Amministrazioni che emettano ordinativi superiori a 50 milioni di euro annui
+    rif: chiarimenti seconda tranche, domanda su art. 11.16
+  pagine_lette: chiarimenti prima tranche pp. 1-2; determina a contrarre pp. 1-2; avviso di esito pp. 1-4; chiarimenti seconda tranche pp. 1-3
+  cautele: 'Lo sconto offerto da RTI Telecom-Postel non è pubblicato. Attivazione 26/05/2026 secondo una determina Sogei (non scaricabile: accesso negato) [da verificare].'
+- id: IT-ANAC-CIG-M365
+  titolo: 'ANAC, Banca dati nazionale dei contratti pubblici (BDNCP), open data dei CIG: acquisti di licenze Microsoft 365 (estratto del progetto in lavoro/riferimenti/classifica-cig.csv)'
+  ente: Autorità nazionale anticorruzione (dati dichiarati dalle stazioni appaltanti)
+  paese: IT
+  data: 2026-12-15
+  url: https://dati.anticorruzione.it/opendata
+  licenza: CC BY 4.0
+  tipo: banca dati
+  indipendenza: autorità
+  autorevolezza: A
+  ambito: italia
+  copre:
+  - m365
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: righe dei CIG BA7885FC20, B8F620881A, BA4B757898, BA310DC445, BB041DF09F, BA2E96857C, BA6CADC849, B9FDB17EF7, BA3E203D57
+  sintesi: Importi e oggetti dei contratti dichiarati ad ANAC. Dividendo l'importo per le licenze scritte nell'oggetto si ottiene un prezzo unitario indicativo, soprattutto per i piani Business comprati su MePA, che non compaiono negli atti delle convenzioni.
+  numeri:
+  - 'Business Standard: 105,46 (CAFC, 130 lic.) e 139,69 €/anno (Latisana, 146 utenti)'
+  - 'Business Premium: 192,00 (44 lic.), 209,76 (70 lic.), 230,00 €/anno (40 lic.)'
+  - 'M365 E3 CSP con Teams: 393,20 €/anno (Roma Metropolitana, 110 lic.); O365 E3 + Teams Essentials 321,40 €/anno (Nuove Acque, 20 lic.)'
+  citazioni:
+  - afferma: Latisana
+    testo: RINNOVO DEL SERVIZIO DI LICENZA ANNUALE MICROSOFT 365 BUSINESS STANDARD PER 146 UTENTI
+    rif: CIG B8F620881A, importo 20.394,74
+  - afferma: Roma Metropolitana
+    testo: SERVIZIO DI FORNITURA DI N. 110 LICENZE M365 E3 (NEW COMMERCE) CON TEAMS INCLUSO PER 12 MESI
+    rif: CIG BA6CADC849, importo 43.252
+  copia: 'locale: lavoro/riferimenti/classifica-cig.csv'
+  uso: Prezzi dei piani Business e del canale CSP, come ordine di grandezza.
+  cautele: Importo del lotto (valore a base dell'affidamento), non sempre il prezzo finale; quantità e durate lette nell'oggetto; il prezzo unitario è un nostro calcolo.
+- id: MS-TEAMS-SEE-2025
+  titolo: Evolving our productivity offerings to resolve European competition concerns about Teams (12/09/2025)
+  ente: Microsoft
+  paese: US
+  data: 2025-09-12
+  url: https://www.microsoft.com/en-us/copilot/blog/2025/09/12/evolving-our-productivity-offerings-to-resolve-european-competition-concerns-about-teams/
+  tipo: listino
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: concorrenza
+  copre:
+  - m365
+  metodo:
+  - C
+  - L
+  verificato: 2026-12-16
+  pagine_lette: pagina intera
+  sintesi: 'Dal 01/11/2025, nel SEE, differenze minime di prezzo tra suite con e senza Teams: 8 € (E3/E5), 3 € (Business Standard/Premium, O365 E1), 1,50 € (Business Basic), 1 € (F3); Teams da solo almeno 8 € (Enterprise) e 3 € (Essentials).'
+  numeri:
+  - 'differenze minime al mese per utente: 8,00 / 3,00 / 1,50 / 1,00 €; Teams Enterprise da solo ≥ 8,00 €'
+  citazioni:
+  - afferma: differenze obbligatorie
+    testo: the Commitments require the establishment of the following price deltas
+    rif: sezione sui prezzi
+  - afferma: data
+    testo: These changes will take effect on November 1, 2025.
+    rif: sezione sui prezzi
+  uso: Prezzo di Teams e risparmio della suite senza Teams quando si usa un'alternativa per la comunicazione.
+  cautele: Fonte del produttore; la decisione vincolante è EU-TEAMS-IMPEGNI (A).
+- id: MS-BACKUP-PREZZI
+  titolo: Pricing model for Microsoft 365 Backup (Microsoft Learn, aggiornato il 20/11/2026)
+  ente: Microsoft
+  paese: US
+  data: 2026-11-20
+  url: https://learn.microsoft.com/en-us/microsoft-365/backup/backup-pricing
+  tipo: listino
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: costi
+  copre:
+  - m365
+  metodo:
+  - C
+  - U
+  verificato: 2026-12-16
+  pagine_lette: pagina intera
+  sintesi: Il backup di Microsoft 365 offerto da Microsoft si paga a consumo, 0,15 USD per GiB protetto al mese; il backup di Entra ID 0,025 USD per oggetto al mese.
+  numeri:
+  - 0,15 USD/GiB/mese; 0,025 USD/oggetto Entra/mese
+  citazioni:
+  - afferma: prezzo
+    testo: The list price is $0.15/GiB/month of protected content.
+    rif: Microsoft 365 Backup charge model
+  uso: Ordine di grandezza del costo di una copia dei dati; non sostituisce un backup fuori da Microsoft (EFK).
+  cautele: Listino USD; resta dentro Microsoft.
+- id: MS-PURVIEW-LICENZE
+  titolo: Microsoft Purview service description (Microsoft 365 tenant-level services licensing guidance)
+  ente: Microsoft
+  paese: US
+  data: '2026'
+  url: https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description
+  tipo: documentazione
+  indipendenza: fornitore
+  autorevolezza: C
+  ambito: sicurezza
+  copre:
+  - m365
+  metodo:
+  - C
+  - T
+  verificato: 2026-12-16
+  pagine_lette: sezioni Customer Key, Customer Lockbox, Double Key Encryption (copia locale lavoro/riferimenti/kb/pdf/m365/purview.txt)
+  sintesi: Customer Key e Customer Lockbox sono compresi solo in Microsoft 365 E5/A5/G5, Office 365 E5 e nei componenti Purview o Information Protection and Governance; ogni utente che ne beneficia deve avere la licenza.
+  citazioni:
+  - afferma: licenza per utente
+    testo: Each user who benefits from Customer Key requires a license.
+    rif: Customer Key, Licensing requirements
+  uso: Base del costo aggiuntivo E5 per i dati critici (BYOK ACN).
+  cautele: Data di aggiornamento della pagina non registrata nella copia locale [da verificare].
+- id: EU-BCE-CAMBI-2026-12-15
+  titolo: BCE, tassi di cambio di riferimento dell'euro del 15/12/2026
+  ente: Banca centrale europea
+  paese: UE
+  data: 2026-12-15
+  url: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml
+  tipo: dati statistici
+  indipendenza: autorità
+  autorevolezza: A
+  ambito: contesto
+  copre: []
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: file XML intero
+  sintesi: 1 EUR = 1,0733 USD; 0,83685 GBP; 0,9321 CHF.
+  citazioni:
+  - afferma: cambio CHF
+    testo: <Cube currency='CHF' rate='0.9321'/>
+    rif: XML del 15/12/2026
+  - afferma: cambio USD
+    testo: <Cube currency='USD' rate='1.0733'/>
+    rif: XML del 15/12/2026
+  uso: Conversione delle cifre in CHF, USD e GBP.
+  cautele: Un solo giorno; per serie lunghe usare medie annuali.
+- id: IT-RGS-RETRIBUZIONI-2024
+  titolo: Conto annuale del personale, «Le retribuzioni medie» (capitolo 6, anni 2015-2024)
+  ente: Ministero dell'economia e delle finanze, Ragioneria generale dello Stato
+  paese: IT
+  data: '2026'
+  url: https://contoannuale.rgs.mef.gov.it/ext/Documents/LE%20RETRIBUZIONI%20MEDIE.pdf
+  tipo: dati statistici ufficiali
+  indipendenza: governo
+  autorevolezza: A
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-7 (tab. 6.1 e 6.2)
+  sintesi: 'Retribuzioni medie annue lordo dipendente per comparto: nel 2024 Funzioni centrali 41.017 €, Funzioni locali 34.341 €.'
+  numeri:
+  - '2024: Funzioni centrali 41.017 €; Funzioni locali 34.341 € (tab. 6.1, p. 6)'
+  citazioni:
+  - afferma: Funzioni locali 34.341 € nel 2024
+    testo: FUNZIONI LOCALI 29.993 30.144 30.385 31.349 31.696 31.610 32.002 32.791 33.747 34.341
+    rif: tab. 6.1, p. 6
+  - afferma: Funzioni centrali 41.017 € nel 2024
+    testo: FUNZIONI CENTRALI 33.228 33.634 34.257 35.464 36.760 36.430 37.291 39.345 41.712 41.017
+    rif: tab. 6.1, p. 6
+  dati_costo:
+  - voce: retribuzione media annua lordo dipendente, Funzioni locali
+    valore: 34341
+    unita: EUR
+    periodo: '2024'
+    tipo_cifra: misurata
+    rif: tab. 6.1
+  - voce: retribuzione media annua lordo dipendente, Funzioni centrali
+    valore: 41017
+    unita: EUR
+    periodo: '2024'
+    tipo_cifra: misurata
+    rif: tab. 6.1
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/generali/rgs-retribuzioni.pdf'
+  sha256: 295e11172738a920eaa16082c057045c5ab6f7b7e2757afcca8cb568c5f8b9c0
+  uso: Costo della giornata di lavoro dei dipendenti pubblici (formazione, produttività persa, lavoro interno).
+  cautele: 'Lordo dipendente, senza contributi a carico dell''ente e IRAP: va moltiplicato per il fattore di carico. Data di pubblicazione del capitolo non registrata.'
+- id: IT-RGS-COSTO-LAVORO-2024
+  titolo: Conto annuale del personale, «Il costo del lavoro pubblico» (capitolo 5, anni 2015-2024)
+  ente: Ministero dell'economia e delle finanze, Ragioneria generale dello Stato
+  paese: IT
+  data: '2026'
+  url: https://contoannuale.rgs.mef.gov.it/ext/Documents/IL%20COSTO%20DEL%20LAVORO%20PUBBLICO.pdf
+  tipo: dati statistici ufficiali
+  indipendenza: governo
+  autorevolezza: A
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-4 (tab. 5.1, 5.2), 22-24 (tab. 5.11, 5.12)
+  sintesi: Costo totale del personale e spesa per retribuzioni lorde per comparto, in milioni di euro. Nel 2024 il costo totale è circa 1,5 volte le retribuzioni lorde nelle Funzioni centrali e locali.
+  numeri:
+  - 'costo totale 2024: Funzioni centrali 13.274 M€, Funzioni locali 24.604 M€ (tab. 5.1, p. 4)'
+  - 'retribuzioni lorde del personale a tempo indeterminato 2024: Funzioni centrali 8.720 M€, Funzioni locali 16.393 M€ (tab. 5.11, p. 23)'
+  citazioni:
+  - afferma: costo totale Funzioni centrali 13.274 M€
+    testo: FUNZIONI CENTRALI 12.427 12.366 12.108 12.464 12.597 11.779 11.468 12.582 13.156 13.274
+    rif: tab. 5.1, p. 4
+  - afferma: costo totale Funzioni locali 24.604 M€
+    testo: FUNZIONI LOCALI 24.558 23.790 23.177 23.542 23.189 22.283 22.513 23.258 24.288 24.604
+    rif: tab. 5.1, p. 4
+  - afferma: retribuzioni Funzioni locali 16.393 M€
+    testo: FUNZIONI LOCALI 16.381 15.889 15.575 15.652 15.586 15.004 14.964 15.348 15.970 16.393
+    rif: tab. 5.11, p. 23
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/generali/rgs-costo-lavoro.pdf'
+  sha256: 571ab2384da5a4bd12e445f543cdd27a85c3a6616a7b1108c3a142698358ee8b
+  uso: Fattore di carico per passare dalla retribuzione al costo pieno del personale.
+  cautele: 'Il costo totale comprende personale estraneo e a tempo determinato; le retribuzioni della tab. 5.11 solo il tempo indeterminato: il rapporto sovrastima un po'' il fattore di carico.'
+- id: IT-CONSIP-2860
+  titolo: 'Consip, accordo quadro «Servizi applicativi in ottica cloud per le PA centrali» (ID 2860): chiarimenti, II tranche'
+  ente: Consip S.p.A.
+  paese: IT
+  data: '2025'
+  url: https://www.consip.it/sites/default/files/bandi/documentazione_firmata/ID%202860%20-%20AQ%20SAC%20PAC%20-%20Chiarimenti%20II%20tranche-signed.pdf
+  tipo: documento di gara
+  indipendenza: centrale di committenza
+  autorevolezza: A
+  ambito: costi
+  copre: []
+  metodo:
+  - C
+  verificato: 2026-12-16
+  pagine_lette: pp. 1-5, 12-13 (risposte su tariffe mix e giorno/team)
+  sintesi: 'Prezzi unitari a base d''asta dei servizi ICT professionali per le PA centrali: tariffa mix del supporto tecnico-specialistico 495,30 € per giornata di 8 ore; giorno/team di sviluppo 320 €.'
+  numeri:
+  - tariffa mix «Supporto Tecnico» 495,30 €/giorno, base d'asta (p. 12); «1 Giorno/Team ottimale» sviluppo 320 € (p. 13)
+  citazioni:
+  - afferma: tariffa mix supporto tecnico 495,30 €
+    testo: Per la voce di offerta 52 - Tariffa Mix GG.PP a consumo (8 ore al giorno) - Supporto Tecnico il prezzo unitario a base d’asta riportato in tabella e calcolato dal sistema nell’offerta economica è pari a 495,30 euro
+    rif: domanda 29, p. 12
+  dati_costo:
+  - voce: tariffa giornaliera mix di supporto tecnico-specialistico ICT, base d'asta
+    valore: 495.3
+    unita: EUR
+    periodo: giorno
+    tipo_cifra: base d'asta
+    rif: p. 12
+  copia: 'locale: lavoro/riferimenti/kb/pdf/alt-m365/generali/consip-2860-chiar2.pdf'
+  sha256: da444031e2696eaf64d5780dc2af84187397e11ffd0402f8f95833025ed8bd65
+  uso: Costo di una giornata di specialista ICT esterno comprato da una PA.
+  cautele: Base d'asta, prima degli sconti di aggiudicazione; data esatta del documento non registrata [da verificare].
+- id: CH-DVS-ERANEOS
+  pagine_lette: pp. 4-6, 50-51, 58-62, 71-80 (testo locale lavoro/riferimenti/verifica/pdf/metodo/CH4-dvs-eraneos.txt)
+  citazioni:
+  - afferma: costo una tantum ente grande 25-30 M CHF, 7-9 volte le licenze
+    testo: Die Transformations-Projektkosten belaufen sich auf geschätzte 25-30 Millionen CHF.
+    rif: § 3.5.2, p. 61
+  - afferma: tabella dei costi una tantum ente grande
+    testo: Direkte Projektkosten 25.87 MCHF
+    rif: tab. 11, p. 61
+  - afferma: produttività persa 4+2 giorni
+    testo: auf etwa 4 Tage Arbeitsausfall pro Mitarbeiter im ersten Jahr und 2 Tage im zweiten Jahr geschätzt
+    rif: p. 61
+  - afferma: ente medio 9 M CHF, 7-8 volte
+    testo: In Summe ergeben sich damit exemplarische direkte einmalige Transformationskosten von rund 9.0 Mio.
+    rif: p. 80
+  - afferma: 1,5 FTE di ingegneria per M365 nell'ente medio
+    testo: Im Kostenmodell sind für Engineering & Integration aktuell rund 1.5 FTE ausgewiesen.
+    rif: p. 79
+  - afferma: E5 a 47,50 CHF
+    testo: Während Microsoft E5 Lizenzen bei ca. CHF 47.50 pro User und Monat liegen
+    rif: p. 58
+  - afferma: quote dei costi M365 ente grande
+    testo: Lizenzkosten 64 % Engineering-Kosten 23 % Externes Spezialwissen 7% Backup-Lösung 6%
+    rif: fig. 10, p. 50
+  dati_costo:
+  - voce: 'uscita, ente grande: adattamento applicazioni e dati'
+    valore: 5650000
+    unita: CHF
+    periodo: una tantum
+    postazioni: 5800
+    tipo_cifra: stimata
+    rif: tab. 11, p. 61
+  - voce: 'uscita, ente grande: formazione e adozione (5 giorni × 650 CHF compreso il tempo)'
+    valore: 18370000
+    unita: CHF
+    periodo: una tantum
+    postazioni: 5800
+    tipo_cifra: stimata
+    rif: tab. 11
+  - voce: 'uscita, ente grande: consulenza esterna'
+    valore: 1850000
+    unita: CHF
+    periodo: una tantum
+    postazioni: 5800
+    tipo_cifra: stimata
+    rif: tab. 11
+  - voce: 'uscita, ente grande: calo di produttività (fuori dai costi di progetto)'
+    valore: 21450000
+    unita: CHF
+    periodo: 2 anni
+    postazioni: 5800
+    tipo_cifra: stimata
+    rif: tab. 11
+  - voce: 'uscita, ente grande: doppio esercizio per 6 anni'
+    valore: 30660000
+    unita: CHF
+    periodo: 6 anni
+    postazioni: 5800
+    tipo_cifra: stimata
+    rif: tab. 11
+  - voce: 'uscita, ente medio: migrazione dati'
+    valore: 2500000
+    unita: CHF
+    periodo: una tantum
+    postazioni: 1500
+    tipo_cifra: stimata
+    rif: p. 79
+  - voce: 'uscita, ente medio: adattamenti (applicazioni, macro, modelli, add-in)'
+    valore: 2500000
+    unita: CHF
+    periodo: una tantum
+    postazioni: 1500
+    tipo_cifra: stimata
+    rif: p. 79
+  - voce: 'uscita, ente medio: formazione e adozione (4 giorni × 650 CHF)'
+    valore: 3900000
+    unita: CHF
+    periodo: una tantum
+    postazioni: 1500
+    tipo_cifra: stimata
+    rif: p. 79
+  - voce: costi annui M365 dell'ente medio (licenze, backup, ingegneria, supporto esterno)
+    valore: 1255000
+    unita: CHF
+    periodo: anno
+    postazioni: 1500
+    tipo_cifra: dichiarata
+    rif: p. 80
+- id: CH-EFK-M365
+  pagine_lette: pp. 4-8, 11-16, 19-20 (testo locale lavoro/riferimenti/verifica/pdf/metodo/CH6-efk-bericht.txt)
+  citazioni:
+  - afferma: Customer Lockbox solo in E5
+    testo: Einige Funktionen wie z. B. die Customer Lockbox können nur mit einer E5 Lizenz genutzt werden und sind unter der E3 Lizenz nicht verfügbar.
+    rif: § 3.2, p. 19
+  - afferma: senza backup locale si perde il backup
+    testo: Da bei einem allfälligen Verlust der Verbindung zu M365 jedoch in der jetzigen Konstellation kein Backup mehr verfügbar wäre, muss ein lokales Backup so schnell wie möglich erstellt werden.
+    rif: p. 15
+  - afferma: chiavi del cliente solo a riposo
+    testo: da die Verschlüsselung nur in ruhendem Zustand, sogenannt «at rest», greift und die Schlüssel zur Laufzeit automatisch genutzt werden
+    rif: p. 12
+- id: IT-ACN-CLOUD
+  pagine_lette: Allegato 3, sezioni 2 e 3 (PR.DS-01), pp. 9 e 18 (pp. 62 e 71 del PDF locale lavoro/riferimenti/verifica/pdf/norme/it_acn_reg_pdf.pdf); art. 8 e 15
+  citazioni:
+  - afferma: BYOK obbligatorio per i dati critici
+    testo: Il servizio cloud supporta un meccanismo di cifratura di tipo Bring Your Own Key (BYOK), che consente all'Amministrazione di generare autonomamente almeno la chiave principale di cifratura (root key)
+    rif: Allegato 3, sez. 3, requisito 11_C, p. 18
+  - afferma: chiavi gestite dall'ente su richiesta anche per i dati ordinari
+    testo: 'Con riferimento alle chiavi crittografiche, su richiesta dell’amministrazione, il soggetto garantisce: a. la gestione autonoma da parte dell’amministrazione'
+    rif: Allegato 3, sez. 2, requisito 6_O, p. 9
+  - afferma: dati critici solo su servizi di livello 2 o superiore
+    testo: «critici» possono essere erogati tramite servizi cloud adeguati nell’ambito delle tipologie di cui al comma 1, lettere b), c) e d)
+    rif: art. 15, c. 5

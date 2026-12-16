@@ -80,10 +80,38 @@
    "sintesi": "Il confronto pubblico più dettagliato tra Microsoft 365 e un'alternativa open source, requisito per requisito: circa 70 prove pratiche («spike») da utente e da amministratore, tabelle 4–56 per chat, video, posta, calendario, testi, fogli, presentazioni, file, directory, amministrazione. Conclude che una sostituzione rapida «al momento non è possibile» (p. 4).",
    "numeri": [
     "openDesk online circa 230 CHF/utente/anno IVA inclusa, oltre il 50% in più di Microsoft F3 + F5 Security (§ 6.2, p. 25)",
-    "stato di openDesk fotografato a ottobre 2025"
+    "stato di openDesk fotografato a ottobre 2025",
+    "File di openDesk (Nextcloud): «deckt ... alle Anforderungen gut ab» (§ 8.8, p. 63 del PDF)",
+    "ricerca a testo pieno dei file non disponibile nel web (Tab. 50, p. 66)",
+    "chat di Teams esistenti non tutte migrabili; scrittura simultanea tra Microsoft Office e Collabora non supportata (§ 6.4.1, p. 28)"
    ],
    "uso": "Le aree e i requisiti delle tabelle 4–56 sono l'ossatura delle righe della nostra matrice funzionale (riformulati, la licenza non è indicata). La scala a più stati («nella suite», «con componente open source di terzi», «con componente della comunità», «non disponibile») sostituisce il sì/no. L'elenco delle voci escluse dal prezzo (p. 25) è la lista di controllo del TCO.",
-   "cautele": "Solo openDesk, solo versione web; licenze di confronto frontline (F3/F5), non E3/E5; prezzi da offerte non negoziate.",
+   "cautele": "Solo openDesk, solo versione web; licenze di confronto frontline (F3/F5), non E3/E5; prezzi da offerte non negoziate; Aggiunte del 16/12/2026 (stesso id): pagine del PDF riferite alla copia locale.",
+   "copia": "lavoro/riferimenti/kb/pdf/alt-nextcloud/stzh-opendesk-2026.pdf",
+   "sha256": "1d0b15118003f1232c60aecb70f51aa244abcc748d1c763113a63abdbabb0a9c",
+   "pagine_lette": "pp. 1-34 e Anhang 1 pp. 35-74 (Tabelle 4-55)",
+   "citazioni": [
+    {
+     "afferma": "sostituzione rapida di M365 non possibile",
+     "testo": "dass ein rascher Ersatz von Microsoft 365 (M365) durch «openDesk» derzeit nicht möglich ist",
+     "rif": "p. 4"
+    },
+    {
+     "afferma": "nessun ripristino per utente",
+     "testo": "Bislang bietet «openDesk» keine auf einzelne Benutzende bezogene Möglichkeit der Datenwiederherstellung",
+     "rif": "p. 28"
+    },
+    {
+     "afferma": "ricerca dei file senza contenuto",
+     "testo": "Der Inhalt der Dateien wird bei der «openDesk»-Dateien-Suche nicht verwendet.",
+     "rif": "Tabelle 50, p. 66"
+    },
+    {
+     "afferma": "circa 70 prove",
+     "testo": "Insgesamt wurden ca. 70 dieser Research-Spikes in den vier Iterationen durchgeführt.",
+     "rif": "p. 12"
+    }
+   ],
    "verificato_il": "16/12/2026",
    "data_it": "19/05/2026",
    "metodo_nomi": [
@@ -112,6 +140,10 @@
     {
      "nome": "comunicato della Cancelleria federale del 02/09/2026 (programma per 3.000 utenti)",
      "url": "https://www.admin.ch/de/newnsb/EgX1XHIfGtUN"
+    },
+    {
+     "nome": "Beilage 1, rapporto tecnico finale del BIT",
+     "url": "https://www.bk.admin.ch/dam/en/sd-web/oHR3QHwdGdaH/Beilage%201_Technischer%20Abschlussbericht%20Proof%20of%20Concept%20BOSS%20des%20BIT.pdf"
     }
    ],
    "tipo": "prova pratica",
@@ -142,6 +174,15 @@
      "postazioni": 3000,
      "tipo_cifra": "stimata",
      "rif": "comunicato del 02/09/2026"
+    },
+    {
+     "voce": "lavoro per ogni aggiornamento mensile (scansione e rilascio delle immagini)",
+     "valore": 3,
+     "unita": "giorni-persona",
+     "periodo": "per rilascio",
+     "postazioni": 172,
+     "tipo_cifra": "misurata",
+     "rif": "Beilage 1, § 5.4, p. 10"
     }
    ],
    "citazioni": [
@@ -149,8 +190,30 @@
      "afferma": "prima fase circa 9 M CHF",
      "testo": "Für diese erste Phase rechnet die Bundeskanzlei mit Kosten von schätzungsweise 9 Millionen Franken.",
      "rif": "comunicato del 02/09/2026"
+    },
+    {
+     "afferma": "migrazione da M365 solo concettuale",
+     "testo": "Diese wurden im PoC konzeptionell beschrieben, jedoch nicht produktiv umgesetzt.",
+     "rif": "Beilage 1, § 1.3, p. 3"
+    },
+    {
+     "afferma": "circa 3 giorni di lavoro per aggiornamento",
+     "testo": "Der Gesamtaufwand inkl. Vorbereitung beträgt ca. 3 Arbeitstage pro Update.",
+     "rif": "Beilage 1, § 5.4, p. 10"
+    },
+    {
+     "afferma": "tutti gli scenari richiedono l'Enterprise",
+     "testo": "Alle drei Szenarien setzen die Enterprise Edition voraus",
+     "rif": "Beilage 1, § 7.4, p. 13"
+    },
+    {
+     "afferma": "EE a pagamento con prezzi a scaglioni da 500 utenti",
+     "testo": "kostenpflichtig, Staffelpreise ab 500 Nutzern",
+     "rif": "Beilage 1, § 5.6, p. 10"
     }
    ],
+   "pagine_lette": "Machbarkeitsstudie pp. 1-12; Beilage 1 pp. 1-15; Beilage 2 pp. 1-10, 35-44",
+   "sha256": "cf0e81e937db4919e7dce61d454ea17f792dd850746b427c2db46972b2060d17",
    "verificato_il": "16/12/2026",
    "data_it": "02/09/2026",
    "metodo_nomi": [
@@ -223,10 +286,188 @@
    "sintesi": "Costi e conseguenze della sostituzione di Microsoft 365 in due amministrazioni tipo (circa 6.000 e 1.500 dipendenti), da quattro punti di vista (tecnico, organizzativo, regolatorio, finanziario), con 8 aree funzionali e un modello di costo completo che rifiuta la «illusione della licenza». È l'unico ordine di grandezza pubblico del costo di uscita da Microsoft 365.",
    "numeri": [
     "costo una tantum pari a 7–8 volte il budget annuo di Microsoft 365: almeno 25–30 M CHF (ente grande), almeno 9 M CHF (ente medio) (§ 1.4, p. 6)",
-    "durata 4–8 anni; 4–5 giorni di formazione per persona (§ 1.3, p. 4); costi ricorrenti simili a Microsoft 365"
+    "durata 4–8 anni; 4–5 giorni di formazione per persona (§ 1.3, p. 4); costi ricorrenti simili a Microsoft 365",
+    "openDesk SaaS Germania 18 €/utente/mese con ospitalità; Enterprise 15 €/utente/mese senza (Tabelle 4, p. 31)",
+    "ospitalità Svizzera fittizia 5-14 CHF/utente/mese, esempio 10 (p. 57)",
+    "Security-Stack 1,25 M CHF/anno per 5.800 utenti (p. 58)",
+    "ente 1: una tantum 25,87 M CHF; produttività persa 21,45 M CHF; doppio esercizio 30,66 M CHF (Tabelle 11, p. 61)",
+    "ente 2: migrazione dati 2,5 M CHF, adattamenti 2,5 M CHF, formazione 3,9 M CHF, totale circa 9 M CHF; ingegneria da 1,5 a 2,25 FTE (pp. 79-80)"
    ],
    "uso": "Le 4 dimensioni finanziarie e i principi del § 3.2.5 (completezza, neutralità tra investimento e spesa corrente, personale interno esplicito, effetti indiretti) sono la struttura del nostro TCO. Le 8 aree funzionali (comprese IA, sicurezza e sistema operativo) sono le colonne della matrice. Il rapporto 7–8 volte è citato come stima ex ante.",
-   "cautele": "Stima ex ante su due amministrazioni tipo; esclusi calo di produttività e doppio esercizio; dettaglio delle pp. 37–89 non ancora letto.",
+   "cautele": "Stima ex ante su due amministrazioni tipo; esclusi calo di produttività e doppio esercizio; dettaglio delle pp. 37–89 non ancora letto; A p. 56 la fonte scrive «18 Euro pro User und Jahr», in conflitto con la Tabelle 4 e con i totali calcolati (coerenti con 18 € al mese).",
+   "pagine_lette": "pp. 4-6, 50-51, 58-62, 71-80 (testo locale lavoro/riferimenti/verifica/pdf/metodo/CH4-dvs-eraneos.txt); pp. 1-7, 21-33, 39-62, 79-81",
+   "citazioni": [
+    {
+     "afferma": "costo una tantum ente grande 25-30 M CHF, 7-9 volte le licenze",
+     "testo": "Die Transformations-Projektkosten belaufen sich auf geschätzte 25-30 Millionen CHF.",
+     "rif": "§ 3.5.2, p. 61"
+    },
+    {
+     "afferma": "tabella dei costi una tantum ente grande",
+     "testo": "Direkte Projektkosten 25.87 MCHF",
+     "rif": "tab. 11, p. 61"
+    },
+    {
+     "afferma": "produttività persa 4+2 giorni",
+     "testo": "auf etwa 4 Tage Arbeitsausfall pro Mitarbeiter im ersten Jahr und 2 Tage im zweiten Jahr geschätzt",
+     "rif": "p. 61"
+    },
+    {
+     "afferma": "ente medio 9 M CHF, 7-8 volte",
+     "testo": "In Summe ergeben sich damit exemplarische direkte einmalige Transformationskosten von rund 9.0 Mio.",
+     "rif": "p. 80"
+    },
+    {
+     "afferma": "1,5 FTE di ingegneria per M365 nell'ente medio",
+     "testo": "Im Kostenmodell sind für Engineering & Integration aktuell rund 1.5 FTE ausgewiesen.",
+     "rif": "p. 79"
+    },
+    {
+     "afferma": "E5 a 47,50 CHF",
+     "testo": "Während Microsoft E5 Lizenzen bei ca. CHF 47.50 pro User und Monat liegen",
+     "rif": "p. 58"
+    },
+    {
+     "afferma": "quote dei costi M365 ente grande",
+     "testo": "Lizenzkosten 64 % Engineering-Kosten 23 % Externes Spezialwissen 7% Backup-Lösung 6%",
+     "rif": "fig. 10, p. 50"
+    },
+    {
+     "afferma": "prezzo licenza Enterprise",
+     "testo": "openDesk (Enterprise) Euro 15.00 Nicht inkludiert CHF 13.80",
+     "rif": "Tabelle 4, p. 31"
+    },
+    {
+     "afferma": "costi ricorrenti simili a M365",
+     "testo": "dass sich die Gesamtkosten pro Jahr einer Alternative wie openDesk tendenziell in einem ähnlichen Rahmen bewegen wie die heutige M365-Lösung",
+     "rif": "p. 56"
+    },
+    {
+     "afferma": "FTE di ingegneria",
+     "testo": "Im openDesk-Soll-Bild rechnen die Experten mit 2.25 FTE-Engineering-Aufwand",
+     "rif": "p. 79"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "uscita, ente grande: adattamento applicazioni e dati",
+     "valore": 5650000,
+     "unita": "CHF",
+     "periodo": "una tantum",
+     "postazioni": 5800,
+     "tipo_cifra": "stimata",
+     "rif": "tab. 11, p. 61"
+    },
+    {
+     "voce": "uscita, ente grande: formazione e adozione (5 giorni × 650 CHF compreso il tempo)",
+     "valore": 18370000,
+     "unita": "CHF",
+     "periodo": "una tantum",
+     "postazioni": 5800,
+     "tipo_cifra": "stimata",
+     "rif": "tab. 11"
+    },
+    {
+     "voce": "uscita, ente grande: consulenza esterna",
+     "valore": 1850000,
+     "unita": "CHF",
+     "periodo": "una tantum",
+     "postazioni": 5800,
+     "tipo_cifra": "stimata",
+     "rif": "tab. 11"
+    },
+    {
+     "voce": "uscita, ente grande: calo di produttività (fuori dai costi di progetto)",
+     "valore": 21450000,
+     "unita": "CHF",
+     "periodo": "2 anni",
+     "postazioni": 5800,
+     "tipo_cifra": "stimata",
+     "rif": "tab. 11"
+    },
+    {
+     "voce": "uscita, ente grande: doppio esercizio per 6 anni",
+     "valore": 30660000,
+     "unita": "CHF",
+     "periodo": "6 anni",
+     "postazioni": 5800,
+     "tipo_cifra": "stimata",
+     "rif": "tab. 11"
+    },
+    {
+     "voce": "uscita, ente medio: migrazione dati",
+     "valore": 2500000,
+     "unita": "CHF",
+     "periodo": "una tantum",
+     "postazioni": 1500,
+     "tipo_cifra": "stimata",
+     "rif": "p. 79"
+    },
+    {
+     "voce": "uscita, ente medio: adattamenti (applicazioni, macro, modelli, add-in)",
+     "valore": 2500000,
+     "unita": "CHF",
+     "periodo": "una tantum",
+     "postazioni": 1500,
+     "tipo_cifra": "stimata",
+     "rif": "p. 79"
+    },
+    {
+     "voce": "uscita, ente medio: formazione e adozione (4 giorni × 650 CHF)",
+     "valore": 3900000,
+     "unita": "CHF",
+     "periodo": "una tantum",
+     "postazioni": 1500,
+     "tipo_cifra": "stimata",
+     "rif": "p. 79"
+    },
+    {
+     "voce": "costi annui M365 dell'ente medio (licenze, backup, ingegneria, supporto esterno)",
+     "valore": 1255000,
+     "unita": "CHF",
+     "periodo": "anno",
+     "postazioni": 1500,
+     "tipo_cifra": "dichiarata",
+     "rif": "p. 80"
+    },
+    {
+     "voce": "licenza openDesk Enterprise",
+     "valore": 15,
+     "unita": "EUR",
+     "periodo": "per utente al mese",
+     "postazioni": 500,
+     "tipo_cifra": "offerta",
+     "rif": "Tabelle 4, p. 31"
+    },
+    {
+     "voce": "openDesk SaaS Germania con ospitalità",
+     "valore": 18,
+     "unita": "EUR",
+     "periodo": "per utente al mese",
+     "postazioni": 500,
+     "tipo_cifra": "offerta",
+     "rif": "Tabelle 4, p. 31"
+    },
+    {
+     "voce": "Security-Stack in sostituzione di M365 E5",
+     "valore": 1250000,
+     "unita": "CHF",
+     "periodo": "per anno",
+     "postazioni": 5800,
+     "tipo_cifra": "stimata",
+     "rif": "p. 58"
+    },
+    {
+     "voce": "migrazione dei dati da M365 (ente medio)",
+     "valore": 2500000,
+     "unita": "CHF",
+     "periodo": "una tantum",
+     "postazioni": 1500,
+     "tipo_cifra": "stimata",
+     "rif": "p. 79"
+    }
+   ],
+   "sha256": "0231f60b5c4ee1919b3b8cf498236d90769fe870f04c48c92bc259f72bd95014",
    "verificato_il": "16/12/2026",
    "data_it": "18/09/2026",
    "metodo_nomi": [
@@ -269,7 +510,50 @@
     "DGFiP: 87% soddisfatti di LibreOffice (tab. 1, p. 52)"
    ],
    "uso": "Metodo del costo per postazione (licenze + prestazioni + personale, media su 5 anni) applicabile alle PA italiane con i dati di spesa; confronti tra ministeri come casi; il vincolo di cloud qualificato come esempio di requisito.",
-   "cautele": "Dati dichiarati dai ministeri; la stima 100 € contro 250 € è della DINUM e la Corte chiede di affinarla.",
+   "cautele": "Dati dichiarati dai ministeri; la stima 100 € contro 250 € è della DINUM e la Corte chiede di affinarla; Aggiunta per LASUITE: il rapporto contiene un conflitto interno sul calendario (tab. 2 p. 60 attribuisce gli «agendas» a Messagerie; p. 61 dice che La Suite non ha «agenda»). Le cifre d'uso sono dichiarate dalla DINUM.",
+   "pagine_lette": "pp. 1–12, 26–28, 47–52, 57–77, 82–91 e risposte del Primo ministro p. 4",
+   "citazioni": [
+    {
+     "afferma": "costo di La Suite 2021–2025 39,6 M€, 12,4 M€ nel 2025",
+     "testo": "le coût de développement, de maintenance et d'exploitation de La Suite s'est monté à une quarantaine de millions d'euros",
+     "rif": "p. 68 e tab. 3"
+    },
+    {
+     "afferma": "17 ETPT interni nel 2025",
+     "testo": "une équipe de 17 ETPT en 2025 (9 ETPT en conception et développement et 8 ETPT chargés de déploiement, maintenance, formation, support)",
+     "rif": "p. 69"
+    },
+    {
+     "afferma": "Tchap 46% delle prestazioni 2021–2025 (9,6 M€ su 20,7)",
+     "testo": "la messagerie instantanée Tchap étant le produit qui a été le plus coûteux, mobilisant 46 % des crédits",
+     "rif": "p. 69, tab. 4"
+    },
+    {
+     "afferma": "Tchap 368.000 utenti attivi, ProConnect 930.000 connessioni mensili, Visio 27.000 utenti (fine 2025)",
+     "testo": "ProConnect enregistrait 930 000 connexions mensuelles, tandis que Tchap comptait 368 000 utilisateurs actifs",
+     "rif": "p. 61"
+    },
+    {
+     "afferma": "La Suite senza foglio di calcolo, agenda e presentazioni; solo online",
+     "testo": "elle ne comporte pas de tableur à proprement parler, ni d'agenda ou d'outil de présentation, et oblige à travailler uniquement en ligne",
+     "rif": "p. 61"
+    },
+    {
+     "afferma": "Messagerie ancora in sviluppo",
+     "testo": "la brique Messagerie, encore en phase de développement, ne peut pas remplacer à court terme les systèmes de messagerie en place dans les ministères",
+     "rif": "p. 61"
+    },
+    {
+     "afferma": "Italia membro dell'EDIC Digital Commons",
+     "testo": "L'EDIC regroupe cinq pays membres (France, Allemagne, Italie, Pays-Bas, Luxembourg) et plusieurs pays observateurs.",
+     "rif": "p. 70"
+    },
+    {
+     "afferma": "circolare Visio n. 6518-SG del 28/01/2026",
+     "testo": "Circulaire n° 6518-SG du 28 janvier 2026 du Premier ministre relative à la généralisation de l'usage du service interministériel de visioconférence Visio",
+     "rif": "p. 27, nota 36"
+    }
+   ],
    "verificato_il": "16/12/2026",
    "data_it": "22/10/2026",
    "metodo_nomi": [
@@ -621,6 +905,24 @@
    ],
    "uso": "Le domande dell'audit (accessi del fornitore, chiavi, backup fuori dal fornitore, cadenza dei controlli) sono la lista di controllo tecnica; il passaggio a E5 per la sicurezza è un costo da mettere nel TCO di Microsoft 365.",
    "cautele": "Audit di sicurezza e conformità, non di costi né di alternative.",
+   "pagine_lette": "pp. 4-8, 11-16, 19-20 (testo locale lavoro/riferimenti/verifica/pdf/metodo/CH6-efk-bericht.txt)",
+   "citazioni": [
+    {
+     "afferma": "Customer Lockbox solo in E5",
+     "testo": "Einige Funktionen wie z. B. die Customer Lockbox können nur mit einer E5 Lizenz genutzt werden und sind unter der E3 Lizenz nicht verfügbar.",
+     "rif": "§ 3.2, p. 19"
+    },
+    {
+     "afferma": "senza backup locale si perde il backup",
+     "testo": "Da bei einem allfälligen Verlust der Verbindung zu M365 jedoch in der jetzigen Konstellation kein Backup mehr verfügbar wäre, muss ein lokales Backup so schnell wie möglich erstellt werden.",
+     "rif": "p. 15"
+    },
+    {
+     "afferma": "chiavi del cliente solo a riposo",
+     "testo": "da die Verschlüsselung nur in ruhendem Zustand, sogenannt «at rest», greift und die Schlüssel zur Laufzeit automatisch genutzt werden",
+     "rif": "p. 12"
+    }
+   ],
    "verificato_il": "16/12/2026",
    "data_it": "28/07/2026",
    "metodo_nomi": [
@@ -862,7 +1164,26 @@
     "aumenti Microsoft attesi dal 01/07/2026: dal 5–10% al 41,7% secondo l'ente (21/5413, pp. 9–10)"
    ],
    "uso": "Dato reale sull'adozione di openDesk e sugli aumenti di prezzo dichiarati dagli enti, da usare nel TCO come rischio di prezzo.",
-   "cautele": "Le cifre della spesa federale per Microsoft stanno nella premessa delle interroganti, da fonti di stampa.",
+   "cautele": "Le cifre della spesa federale per Microsoft stanno nella premessa delle interroganti, da fonti di stampa; La sospensione della posta del procuratore della Corte penale internazionale e il ricarico di govdigital del 2% sono nella premessa delle interroganti, con fonti di stampa, non nella risposta del governo.",
+   "pagine_lette": "Drucksache 21/5502, pp. 1-8",
+   "citazioni": [
+    {
+     "afferma": "versione indurita entro il 31/03/2027",
+     "testo": "Bis zum 31. März 2027 wird eine gehärtete Version von openDesk für den Betrieb im IT-Grundschutz zur Verfügung stehen",
+     "rif": "21/5502, p. 5"
+    },
+    {
+     "afferma": "nessun uso esclusivo",
+     "testo": "Es findet noch keine exklusive Nutzung von openDesk als Ersatz für proprietäre Lösungen statt.",
+     "rif": "21/5502, p. 4"
+    },
+    {
+     "afferma": "circa 280 licenze per pilotaggi",
+     "testo": "Circa 280 Lizenzen stehen derzeit (Stand: 7. April 2026) für Pilotierungen in der Bundesverwaltung zur Verfügung.",
+     "rif": "21/5502, p. 4"
+    }
+   ],
+   "sha256": "627f5852e766e6d5063d12be80c19cb32d3d3268d2761054346d9f79b1ee4ad3",
    "verificato_il": "16/12/2026",
    "data_it": "22/04/2026",
    "metodo_nomi": [
@@ -1357,10 +1678,23 @@
    "sintesi": "Il software è libero; si paga il supporto. Nextcloud ha listini pubblici per utente, Collabora per utente fino a 99 utenti, ONLYOFFICE per connessione simultanea; openDesk Enterprise solo su richiesta.",
    "numeri": [
     "Nextcloud Standard 71,29, Premium 104,99, Ultimate 204,75 €/utente/anno (da 100 utenti; suite d'ufficio a parte)",
-    "Collabora Online 3 €/utente/mese fino a 99 utenti; ONLYOFFICE Enterprise da 33 USD per connessione/anno"
+    "Collabora Online 3 €/utente/mese fino a 99 utenti; ONLYOFFICE Enterprise da 33 USD per connessione/anno",
+    "da 200 utenti: Standard 53,17, Premium 81,99, Ultimate 183,75 €/utente/anno",
+    "Talk: 42 €/utente/anno da 100 utenti, 31,50 da 250",
+    "solo Ultimate: Assistant, Flow, Exchange connector, Teams integration, SIP bridge, supporto di Tables/Collectives/Notes/Forms",
+    "a pagamento in tutti i piani: Talk, Groupware, Office (Euro-Office, Collabora, Thinkfree)"
    ],
    "uso": "Voci di supporto del TCO delle alternative; ospitalità, gestione e personale vanno aggiunti.",
-   "cautele": "Per enti medio-grandi i prezzi sono su preventivo.",
+   "cautele": "Per enti medio-grandi i prezzi sono su preventivo; Aggiunte del 16/12/2026 alla fonte già in base (stesso id): solo i campi nuovi.",
+   "citazioni": [
+    {
+     "afferma": "condizioni",
+     "testo": "Prices are in Euro per year and net/excl. VAT.",
+     "rif": "Conditions"
+    }
+   ],
+   "copia": "lavoro/riferimenti/kb/pdf/alt-nextcloud/pricing.html",
+   "sha256": "12658993f2e88dd31a80172bcff56d49699ca0340e3d10dc50f7fcd62865e3c0",
    "verificato_il": "16/12/2026",
    "data_it": "16/12/2026",
    "metodo_nomi": [
@@ -1824,6 +2158,24 @@
    "sintesi": "I dati si classificano in ordinari, critici e strategici; i dati critici richiedono servizi di livello QC2 o superiore e chiavi gestite dall'amministrazione (BYOK), i dati strategici QC3 o QC4. Microsoft 365 e Google Workspace sono qualificati al livello 2 (fino al 2028): ammessi per dati ordinari e critici, non per i dati strategici. Il requisito IP.PO-01 chiede l'export massivo in formati aperti non proprietari.",
    "uso": "Primo passo della valutazione tecnica: classificare i dati. La qualificazione è un requisito minimo, non un elemento di confronto; per i dati critici le chiavi gestite dall'ente possono richiedere licenze superiori, da mettere nel TCO.",
    "cautele": "Il contenuto delle schede è proposto dalle società; l'Allegato 4 (requisiti QC) non è nel PDF letto.",
+   "pagine_lette": "Allegato 3, sezioni 2 e 3 (PR.DS-01), pp. 9 e 18 (pp. 62 e 71 del PDF locale lavoro/riferimenti/verifica/pdf/norme/it_acn_reg_pdf.pdf); art. 8 e 15",
+   "citazioni": [
+    {
+     "afferma": "BYOK obbligatorio per i dati critici",
+     "testo": "Il servizio cloud supporta un meccanismo di cifratura di tipo Bring Your Own Key (BYOK), che consente all'Amministrazione di generare autonomamente almeno la chiave principale di cifratura (root key)",
+     "rif": "Allegato 3, sez. 3, requisito 11_C, p. 18"
+    },
+    {
+     "afferma": "chiavi gestite dall'ente su richiesta anche per i dati ordinari",
+     "testo": "Con riferimento alle chiavi crittografiche, su richiesta dell’amministrazione, il soggetto garantisce: a. la gestione autonoma da parte dell’amministrazione",
+     "rif": "Allegato 3, sez. 2, requisito 6_O, p. 9"
+    },
+    {
+     "afferma": "dati critici solo su servizi di livello 2 o superiore",
+     "testo": "«critici» possono essere erogati tramite servizi cloud adeguati nell’ambito delle tipologie di cui al comma 1, lettere b), c) e d)",
+     "rif": "art. 15, c. 5"
+    }
+   ],
    "verificato_il": "16/12/2026",
    "data_it": "27/06/2024",
    "metodo_nomi": [
@@ -3325,10 +3677,13 @@
     "C"
    ],
    "verificato": "2026-12-16",
-   "pagine_lette": "pp. 1-2 (tutto)",
+   "pagine_lette": "pp. 1-2 (tutto); chiarimenti prima tranche pp. 1-2; determina a contrarre pp. 1-2; avviso di esito pp. 1-4; chiarimenti seconda tranche pp. 1-3",
    "sintesi": "La nuova convenzione Consip Microsoft EA vale 780 milioni di euro stimati: 650 milioni di base d'asta più 130 milioni di quinto d'obbligo. Tutte le comunicazioni con le amministrazioni devono essere in italiano.",
    "numeri": [
-    "valore totale stimato 780 M€ = base d'asta 650 M€ + 130 M€ (quinto d'obbligo) (p. 1, chiarimento 3)"
+    "valore totale stimato 780 M€ = base d'asta 650 M€ + 130 M€ (quinto d'obbligo) (p. 1, chiarimento 3)",
+    "durata della convenzione 12 mesi più 6 di proroga; contratti attuativi di 36 mesi; criterio del minor prezzo; revisione dei prezzi prevista (determina a contrarre, versione 12/03/2025)",
+    "aggiudicata il 31/03/2026 a RTI Telecom Italia S.p.A. - Postel S.p.A., contratto concluso il 18/05/2026, valore 780 M€ (avviso GUUE S 101 del 28/05/2026)",
+    "sconto aggiuntivo di almeno 4 punti per famiglia per gli ordini oltre 50 M€ l'anno (chiarimenti, seconda tranche)"
    ],
    "citazioni": [
     {
@@ -3340,6 +3695,21 @@
      "afferma": "130 M€ = quinto d'obbligo",
      "testo": "Si conferma che l'importo di € 130 milioni corrisponde alla variazione del \"quinto d'obbligo\" ex art. 120 comma 9.",
      "rif": "p. 1, risposta 3"
+    },
+    {
+     "afferma": "contratti di 36 mesi",
+     "testo": "Durata dei contratti attuativi: 36 mesi.",
+     "rif": "determina a contrarre, p. 1"
+    },
+    {
+     "afferma": "aggiudicazione",
+     "testo": "Nome ufficiale: RTI Telecom Italia S.p.A., Postel S.p.A.",
+     "rif": "avviso di esito, § 6.1.2"
+    },
+    {
+     "afferma": "sconto extra per ordini grandi",
+     "testo": "applicare un ulteriore sconto di almeno 4 punti percentuali su ogni famiglia di prodotto per le Amministrazioni che emettano ordinativi superiori a 50 milioni di euro annui",
+     "rif": "chiarimenti seconda tranche, domanda su art. 11.16"
     }
    ],
    "dati_costo": [
@@ -3363,7 +3733,25 @@
    "copia": "lavoro/riferimenti/kb/pdf/casi-sud-mondo/it-consip-ea10-chiarimenti.pdf",
    "sha256": "8e725dd316f2ce29e271123b05c7ccc40a2ffe0fc97507aec58c6845f1020cec",
    "uso": "Ordine di grandezza della spesa italiana per Microsoft che passa da Consip; contesto per la valutazione art. 68.",
-   "cautele": "Data = data del PDF (14/01/2026), non del bando. Durata della convenzione e aggiudicazione non lette [da verificare]. Copre tutti i prodotti Microsoft. La stampa riporta EA6 aggiudicata a 280 M€ [stampa, da verificare in Consip].",
+   "cautele": "Data = data del PDF (14/01/2026), non del bando. Durata della convenzione e aggiudicazione non lette [da verificare]. Copre tutti i prodotti Microsoft. La stampa riporta EA6 aggiudicata a 280 M€ [stampa, da verificare in Consip]; Lo sconto offerto da RTI Telecom-Postel non è pubblicato. Attivazione 26/05/2026 secondo una determina Sogei (non scaricabile: accesso negato) [da verificare].",
+   "altri_url": [
+    {
+     "nome": "pagina della gara",
+     "url": "https://www.consip.it/bandi/gara-microsoft-enterprise-agreement-id-2871"
+    },
+    {
+     "nome": "determina a contrarre",
+     "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID2871-MEA-Determina%20a%20contrarre.pdf"
+    },
+    {
+     "nome": "avviso di esito GUUE S 101 del 28/05/2026",
+     "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID%202871%20AVVISO%20ESITO%20GUUE%20S%20101%20DEL%2028-05-26.pdf"
+    },
+    {
+     "nome": "chiarimenti, seconda tranche",
+     "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID-2871-Risposte-chiarimenti-seconda%20tranche.pdf"
+    }
+   ],
    "verificato_il": "16/12/2026",
    "data_it": "14/01/2026",
    "metodo_nomi": [
@@ -6942,17 +7330,3548 @@
    "metodo_nomi": [
     "costo complessivo (TCO)"
    ]
+  },
+  {
+   "id": "IT-FIRENZE-EA9-2025",
+   "titolo": "Comune di Firenze, DD/2025/01025 del 17/02/2025: adesione alla convenzione Consip Enterprise Agreement 9 per i servizi cloud Office365 di Microsoft, triennio 2025/2028 (CIG B5A54618FA), con parere tecnico e prospetto «Scenari CdF EA9»",
+   "ente": "Comune di Firenze, Direzione Sistemi informativi",
+   "paese": "IT",
+   "data": "2025-02-17",
+   "url": "https://affidamenti.comune.fi.it/node/15104",
+   "altri_url": [
+    {
+     "nome": "determina DD/2025/01025",
+     "url": "https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250217-DD_01160_01025-ESECUTIVA.pdf"
+    },
+    {
+     "nome": "prospetto prezzi «Scenari CdF EA9»",
+     "url": "https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250213-Scenari%20CdF%20EA9%20di%20Microsoft%20per%20marzo%202025%20v4.pdf"
+    },
+    {
+     "nome": "parere tecnico del 13/02/2025",
+     "url": "https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250213-Parere%20licenze%20Office365%20su%20Convenzione%20EA9_signed-prot59152.pdf"
+    }
+   ],
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "K"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "determina pp. 1-4 (tutto); parere p. 1; prospetto p. 1 (tutto)",
+   "sintesi": "Il Comune di Firenze rinnova Microsoft 365 per tre anni con Consip EA9 e allega il prospetto con i prezzi unitari del listino della convenzione: la fonte pubblica più completa dei prezzi Microsoft pagati da una PA italiana. 461 M365 E3, 6 E5, 3.400 F3 con passaggio a E1.",
+   "numeri": [
+    "M365 E3 24,90 €; M365 E5 39,76 €; M365 F3 4,75 €; passaggio F3 → O365 E1 3,82 €; archivio Exchange 1,66 €; Power BI Pro 6,12 € (per utente al mese, prospetto)",
+    "510.002,96 € l'anno + IVA, 1.530.008,88 € nel triennio (determina, dispositivo)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "M365 E3 a 24,90 €/mese",
+     "testo": "M365 E3 Unified Existing Customer Sub Per User AAD-33204 461 D 12 24,90 €",
+     "rif": "prospetto, p. 1"
+    },
+    {
+     "afferma": "M365 E5 a 39,76 €/mese",
+     "testo": "M365 E5 Unified Existing Customer Sub Per User AAD-33168 6 D 12 39,76 €",
+     "rif": "prospetto, p. 1"
+    },
+    {
+     "afferma": "M365 F3 a 4,75 €/mese",
+     "testo": "M365 F3 FUSL Sub Per User JFX-00003 3.400 D 12 4,75 €",
+     "rif": "prospetto, p. 1"
+    },
+    {
+     "afferma": "spesa annua",
+     "testo": "al costo complessivo annuo pari a € 510.002,96 oltre IVA",
+     "rif": "parere, p. 1"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "M365 E3 per utente al mese, Consip EA9",
+     "valore": 24.9,
+     "unita": "EUR",
+     "periodo": "mese, 2025-2028",
+     "postazioni": 461,
+     "tipo_cifra": "aggiudicata",
+     "rif": "prospetto"
+    },
+    {
+     "voce": "M365 E5 per utente al mese, Consip EA9",
+     "valore": 39.76,
+     "unita": "EUR",
+     "periodo": "mese, 2025-2028",
+     "postazioni": 6,
+     "tipo_cifra": "aggiudicata",
+     "rif": "prospetto"
+    },
+    {
+     "voce": "M365 F3 per utente al mese, Consip EA9",
+     "valore": 4.75,
+     "unita": "EUR",
+     "periodo": "mese, 2025-2028",
+     "postazioni": 3400,
+     "tipo_cifra": "aggiudicata",
+     "rif": "prospetto"
+    },
+    {
+     "voce": "totale licenze Microsoft del Comune, IVA esclusa",
+     "valore": 510002.96,
+     "unita": "EUR",
+     "periodo": "anno",
+     "tipo_cifra": "aggiudicata",
+     "rif": "determina"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/firenze-1.pdf (determina), firenze-2.pdf (parere), firenze-3.pdf (prospetto), firenze-4.pdf (riepilogo ordine)",
+   "sha256": "68192965410d5d11983c978462cd7ef70965166cf06c43f4a8a1be4b9f2e564b",
+   "uso": "Prezzo centrale di M365 E3, E5 ed F3 pagato in Consip EA9: canone_utente_anno e differenza E5 − E3 per il costo della sicurezza.",
+   "cautele": "Il prospetto ha in testa «pricelist Feb-26» e «start date 01/04/2026», mentre determina e parere parlano del triennio dal 01/04/2025 e il file si chiama «per marzo 2025»: probabile refuso del prospetto [da verificare]. Non è detto se i codici «Unified» comprendano Teams [da verificare].",
+   "verificato_il": "16/12/2026",
+   "data_it": "17/02/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "casi studio"
+   ]
+  },
+  {
+   "id": "IT-PERUGIA-EA9-2025",
+   "titolo": "Comune di Perugia, D.D. n. 2502 del 24/09/2025: adesione convenzione Consip «Microsoft EA 9», contratto triennale (CIG B838F7C239)",
+   "ente": "Comune di Perugia, Area governo del territorio e transizione al digitale",
+   "paese": "IT",
+   "data": "2025-09-24",
+   "url": "https://amministrazionetrasparente.comune.perugia.it/MC-API/Risorse/StreamRisorsa.ashx?guid=35780999-e33d-4564-81db-2a2a431520de",
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "K"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-8 (tutto)",
+   "sintesi": "Rinnovo triennale del contratto Microsoft con EA9, con quadro tecnico-economico per codice al listino «Settembre2025». Il Comune aggiunge 10 licenze Microsoft 365 Copilot e porta 250 caselle da 2 a 50 GB.",
+   "numeri": [
+    "O365 E1 (rinnovo) 5,26 €; passaggio F3 → E1 4,11 €; M365 F3 4,75 €; EMS E3 5,04 €; Windows E3 2,95 €; M365 Copilot 20,89 € (per utente al mese)",
+    "valore annuo 137.114,37 €, triennio 411.343,11 € IVA esclusa; finanziamento complessivo 501.838,59 €"
+   ],
+   "citazioni": [
+    {
+     "afferma": "Copilot a 20,89 €/mese",
+     "testo": "M365 Copilot Sub Add-on MS-VL 83I-00001 Non-Specific 83I-00001_Non-Specific_AP_EA9 20,89 € 12 10 2.506,80 €",
+     "rif": "p. 2"
+    },
+    {
+     "afferma": "O365 E1 a 5,26 €/mese",
+     "testo": "O365 E1 FSA Renewal Sub Per User MS-VL 7R7-00002",
+     "rif": "p. 2 (prezzo 5,26 €, 600 licenze)"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "Microsoft 365 Copilot per utente al mese, Consip EA9",
+     "valore": 20.89,
+     "unita": "EUR",
+     "periodo": "mese",
+     "postazioni": 10,
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 2"
+    },
+    {
+     "voce": "Office 365 E1 (rinnovo) per utente al mese, Consip EA9",
+     "valore": 5.26,
+     "unita": "EUR",
+     "periodo": "mese",
+     "postazioni": 600,
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 2"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/perugia-ea9.pdf",
+   "sha256": "96852b2459c06bd3b3c233645ad558dde6561c62bb5446f8ec5224045f3a991f",
+   "uso": "Prezzi EA9 di Office 365 E1, F3 e Copilot; conferma il prezzo F3 di Firenze.",
+   "cautele": "Righe della tabella estratte dal PDF; il testo dichiara la convenienza («concreto risparmio») senza una valutazione comparativa.",
+   "verificato_il": "16/12/2026",
+   "data_it": "24/09/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "casi studio"
+   ]
+  },
+  {
+   "id": "IT-SIAG-EA9-2025",
+   "titolo": "Informatica Alto Adige S.p.A., determina a contrarre RDA 1002600012 «Acquisto licenze Microsoft Office 365» (CIG BAC8E23841), ordine su Consip EA9",
+   "ente": "Informatica Alto Adige S.p.A. (società in house della Provincia autonoma di Bolzano)",
+   "paese": "IT",
+   "data": "2025-11-04",
+   "url": "https://assets-eu-01.kc-usercontent.com/482bf257-c7e4-01f3-0b5d-5f9ff7229638/cdc89851-3113-44c3-b840-d2e17bd380ab/1002600012_GENE_ITA_Acquisto%20licenze%20Microsoft%20Office%20365.pdf",
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-9 (tutto)",
+   "sintesi": "Acquisti aggiuntivi su EA9 per enti altoatesini: M365 E5, Teams Premium, aggiornamenti di sicurezza estesi di Windows 10, Power Automate. Il prezzo di M365 E5 è identico a quello di Firenze.",
+   "numeri": [
+    "M365 E5 39,76 €; Teams Premium 6,99 €; Power Automate Process 91,75 € (per mese, 26 mesi); Windows 10 ESU 2025 42,49 € per dispositivo",
+    "totale 90.057,93 € IVA esclusa"
+   ],
+   "citazioni": [
+    {
+     "afferma": "M365 E5 a 39,76 €/mese",
+     "testo": "M365 E5 Unified Existing Customer 10 x 26 € 39,76 € 10.337,60",
+     "rif": "tabella dei prodotti"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "M365 E5 per utente al mese, Consip EA9",
+     "valore": 39.76,
+     "unita": "EUR",
+     "periodo": "mese",
+     "postazioni": 10,
+     "tipo_cifra": "aggiudicata",
+     "rif": "tabella dei prodotti"
+    },
+    {
+     "voce": "Teams Premium per utente al mese, Consip EA9",
+     "valore": 6.99,
+     "unita": "EUR",
+     "periodo": "mese",
+     "postazioni": 25,
+     "tipo_cifra": "aggiudicata",
+     "rif": "tabella dei prodotti"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/kc-o365.pdf",
+   "sha256": "4b638f6389e6e32a76ed7d77113be559b064312d24b16fac4ce3636ee9aa8422",
+   "uso": "Conferma indipendente del prezzo EA9 di M365 E5.",
+   "cautele": "Data ricavata dalle firme (04/11/2025); importi per 26 mesi residui del contratto EA9.",
+   "verificato_il": "16/12/2026",
+   "data_it": "04/11/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-ANBSC-EA6-2023",
+   "titolo": "ANBSC, determinazione dirigenziale n. 126/2023: avvio adesione alla convenzione Microsoft Enterprise Agreement 6 per passaggio a Microsoft 365 E3 ed E5 (CIG A02F911E16)",
+   "ente": "Agenzia nazionale per l'amministrazione e la destinazione dei beni sequestrati e confiscati alla criminalità organizzata",
+   "paese": "IT",
+   "data": "2023-11-27",
+   "url": "https://benisequestraticonfiscati.it/wp-content/uploads/2023/12/Determina-n.126-2023-Avvio-adesione-AQ-CIG-A02F911E16.pdf",
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-4 (tutto)",
+   "sintesi": "L'Agenzia porta 220 utenti da Office 365 E3 a Microsoft 365 E3 e poi a E5, per 19 mesi, con i codici di passaggio («step-up») della convenzione EA6.",
+   "numeri": [
+    "passaggio O365 E3 → M365 E3: 8,92 €/utente/mese; passaggio M365 E3 → M365 E5: 14,38 €/utente/mese (p. 2)",
+    "117.299,20 € + IVA per 19 mesi"
+   ],
+   "citazioni": [
+    {
+     "afferma": "passaggio a M365 E3 a 8,92 €",
+     "testo": "n. 220 Microsoft® M365 E3 Unified SU O365 E3 Sub Per User (Cod. Art. Produttore: AAD-86538), aventi prezzo unitario pari a € 8,92, oltre IVA",
+     "rif": "p. 2"
+    },
+    {
+     "afferma": "passaggio a E5 a 14,38 €",
+     "testo": "n. 220 Microsoft® M365 E5 Unified SU M365 E3 Sub Per User (Cod. Art. Produttore: AAD-33196), aventi prezzo unitario pari a € 14,38, oltre IVA",
+     "rif": "p. 2"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "passaggio da M365 E3 a M365 E5 per utente al mese, Consip EA6",
+     "valore": 14.38,
+     "unita": "EUR",
+     "periodo": "mese",
+     "postazioni": 220,
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 2"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/anbsc-126-2023.pdf",
+   "sha256": "47f30708bd8de58f561b6c77ff3ad17d21ef5ee64a895c9da266713112ab2463",
+   "uso": "Costo del passaggio a E5 per sicurezza e chiavi; differenza tra Office 365 E3 e Microsoft 365 E3.",
+   "cautele": "Convenzione EA6, prezzi 2023; data dell'atto letta dal registro, da riscontrare.",
+   "verificato_il": "16/12/2026",
+   "data_it": "27/11/2023",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-MAECI-EA9-2025",
+   "titolo": "Ministero degli Affari esteri, D.D. 5617/1019 del 10/10/2025: rinnovo licenze Microsoft con Consip EA9",
+   "ente": "MAECI, Direzione generale per l'amministrazione, l'informatica e le comunicazioni, Ufficio VII",
+   "paese": "IT",
+   "data": "2025-10-10",
+   "url": "https://www.esteri.it/wp-content/uploads/2025/10/Determina-n.-1019-del-10.10.2025-Microsoft-EA9_Firmato.pdf",
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-4 (tutto)",
+   "sintesi": "Rinnovo per 36 mesi di 8.000 Microsoft 365 E3 e di licenze server con EA9, tetto 7,71 M€. Riporta le regole della convenzione: contratti di 36 mesi e pagamento in tre rate annuali anticipate.",
+   "numeri": [
+    "5.943 «M365 E3 Original FSA Renewal» + 2.057 «M365 E3 Original Existing Customer» + licenze server (p. 1)",
+    "valore massimo 7.712.154,39 € IVA esclusa (p. 2)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "tetto della fornitura",
+     "testo": "FISSATO in Euro 7.712.154,39 (settemilionisettecentododicimilacentocinquantaquattro/39), I.V.A. esclusa, il valore massimo aggiornato della fornitura",
+     "rif": "p. 2"
+    },
+    {
+     "afferma": "pagamento in 3 rate annuali",
+     "testo": "i corrispettivi saranno fatturati e liquidati in 3 (tre) rate di pari importo, la prima corrisposta al momento dell’acquisto e le restanti all’inizio degli altri due anni",
+     "rif": "p. 2"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "tetto rinnovo Microsoft EA9 (8.000 M365 E3 + server), IVA esclusa",
+     "valore": 7712154.39,
+     "unita": "EUR",
+     "periodo": "36 mesi dal 01/11/2025",
+     "postazioni": 8000,
+     "tipo_cifra": "preventivo",
+     "rif": "p. 2"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/maeci-1019-2025.pdf",
+   "sha256": "9c57dba2cd3e31a1b7a7ef7707f48e0f7f3005122eadae5f6e4842efb4a33256",
+   "uso": "Tetto del prezzo di M365 E3 in un ministero; regola contrattuale che rende costosa un'uscita a metà contratto.",
+   "cautele": "Tetto, non prezzo unitario; comprende licenze server.",
+   "verificato_il": "16/12/2026",
+   "data_it": "10/10/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "id": "IT-CSI-EA9-2025",
+   "titolo": "CSI Piemonte, Consiglio di amministrazione del 24/03/2025: adesione alla convenzione Consip «Microsoft Enterprise Agreement 9» (Allegato A, relazione tecnica)",
+   "ente": "CSI Piemonte (consorzio in house di Regione Piemonte ed enti piemontesi)",
+   "paese": "IT",
+   "data": "2025-03-24",
+   "url": "https://trasparenza.csi.it/media/8772/download",
+   "tipo": "delibera",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "K"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-16 (tutto; tabelle 1-3 in parte illeggibili nel testo estratto)",
+   "sintesi": "Il CSI rinnova per 36 mesi 1.100 utenti «Microsoft365 E5 Base», 100 dei quali con la sicurezza completa per DLP, aggiungendo il codice «M365 E5 Security» sopra E3, e prevede Copilot per 250 persone. Spesa massima 2,88 M€, di cui 1,42 M€ per Microsoft 365.",
+   "numeri": [
+    "1.416.253,71 € in 36 mesi per le sottoscrizioni M365 del sistema interno (1.100 utenti): circa 429 €/utente/anno con Copilot per 250 (nostro calcolo)",
+    "importo calcolato sul «CATALOGO MARZO 2025_EA9_consip»"
+   ],
+   "citazioni": [
+    {
+     "afferma": "E5 come aggiunta di sicurezza sopra E3",
+     "testo": "ad elevare il profilo della suite al livello “E5” tramite inserimento del codice prodotto aggiuntivo “M365 E5 Security Sub Per User”",
+     "rif": "Allegato A, § 2.2"
+    },
+    {
+     "afferma": "1,42 M€ per M365",
+     "testo": "Euro 1.416.253,71 (oltre oneri di legge) per le sottoscrizioni M365 già esistenti per il Sistema Informativo Interno",
+     "rif": "Allegato A, § 4"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "sottoscrizioni M365 per 1.100 utenti (E5 base, sicurezza per 100, Copilot per 250)",
+     "valore": 1416253.71,
+     "unita": "EUR",
+     "periodo": "36 mesi dal 01/05/2025",
+     "postazioni": 1100,
+     "tipo_cifra": "preventivo",
+     "rif": "Allegato A, § 4"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/csi-cda-2025.pdf",
+   "sha256": "1d009aa1d8733a42c33efdf31656d089aadd96e40e475b247a4c782770a50f24",
+   "uso": "Esempio italiano di passaggio a E5 per sicurezza e di Copilot comprato su EA9; cita un «Business Case Suite Microsoft 365» (allegato A1, non letto).",
+   "cautele": "Il business case non è pubblicato insieme all'atto [da cercare]; prezzo per utente solo come media.",
+   "verificato_il": "16/12/2026",
+   "data_it": "24/03/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "casi studio"
+   ]
+  },
+  {
+   "id": "IT-AICS-EA7-2023",
+   "titolo": "Agenzia italiana per la cooperazione allo sviluppo, determina n. 1868 del 27/06/2023: adesione a Microsoft Enterprise Agreement 7 per 1.000 licenze Office 365 E3 per 36 mesi",
+   "ente": "AICS",
+   "paese": "IT",
+   "data": "2023-06-27",
+   "url": "https://aics.portaleamministrazionetrasparente.it/archivio28_provvedimenti-amministrativi_0_217950_726_1.html",
+   "altri_url": [
+    {
+     "nome": "PDF della determina",
+     "url": "https://aics.portaleamministrazionetrasparente.it/moduli/downloadFile.php?file=oggetto_allegati/232081738370O__OAilcsvil.Aics.Determiner.0001868.27062023.pdf"
+    }
+   ],
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-2 (tutto)",
+   "sintesi": "Spesa autorizzata di 913.759,68 € + IVA per 1.000 Office 365 E3 dal 01/08/2023 al 31/07/2026: circa 305 € per utente all'anno.",
+   "numeri": [
+    "913.759,68 € + IVA = 1.114.786,81 € per 36 mesi (punto 2)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "spesa autorizzata",
+     "testo": "un importo di spesa pari a € 913.759,68 (Novecentotredicimilasettecentocinquantanove/68), oltre IVA del 22%",
+     "rif": "dispositivo, punto 2"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "1.000 Office 365 E3 per 36 mesi, Consip EA7",
+     "valore": 913759.68,
+     "unita": "EUR",
+     "periodo": "08/2023-07/2026",
+     "postazioni": 1000,
+     "tipo_cifra": "preventivo",
+     "rif": "punto 2"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/aics-1868-2023.pdf",
+   "sha256": "23bf5034316963b86d925b0012a1a2a39b0128c8b79d08ca288b6cda22f72ac8",
+   "uso": "Valore alto del prezzo di Office 365 E3.",
+   "cautele": "Importo autorizzato, non prezzo unitario dichiarato; più alto del prezzo EA9 di M365 E3: verificare l'ordine [da verificare].",
+   "verificato_il": "16/12/2026",
+   "data_it": "27/06/2023",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-ART-EA8-2025",
+   "titolo": "Autorità di regolazione dei trasporti, determine n. 130/2025 (03/10/2025, +1 TB SharePoint) e n. 112/2026 (04/06/2026, Copilot) sul contratto Microsoft Office 365 in Consip EA8",
+   "ente": "Autorità di regolazione dei trasporti (ART)",
+   "paese": "IT",
+   "data": "2026-06-04",
+   "url": "https://www.autorita-trasporti.it/wp-content/uploads/2026/06/det_00112_04-06-2026.pdf",
+   "altri_url": [
+    {
+     "nome": "determina 130/2025",
+     "url": "https://www.autorita-trasporti.it/wp-content/uploads/2025/10/det_00130_03-10-2025.pdf"
+    }
+   ],
+   "tipo": "determina",
+   "indipendenza": "autorità",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "det. 130/2025 pp. 1-3; det. 112/2026 pp. 1-3",
+   "sintesi": "Contratto Office 365 di 36 mesi dal 01/05/2024 per 291.920,40 € + IVA; un terabyte di spazio SharePoint in più per 20 mesi costa 2.600 €; nel 2026 si aggiungono Copilot e Copilot Studio per un massimo di 49.180,32 € + IVA.",
+   "numeri": [
+    "Office 365: 291.920,40 € + IVA per 36 mesi (det. 130/2025)",
+    "+1 TB SharePoint per 20 mesi: 2.600 € + IVA (det. 130/2025)",
+    "Copilot e Copilot Studio fino al 30/04/2027: 49.180,32 € + IVA (det. 112/2026)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "spazio SharePoint a pagamento",
+     "testo": "l’estensione dello spazio SharePoint di 1 TB, per i 20 mesi che residuano fino alla scadenza del contratto in essere",
+     "rif": "det. 130/2025, p. 1"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "1 TB di spazio SharePoint aggiuntivo per 20 mesi",
+     "valore": 2600,
+     "unita": "EUR",
+     "periodo": "20 mesi",
+     "tipo_cifra": "aggiudicata",
+     "rif": "det. 130/2025"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/art-130-2025.pdf, art-112-2026.pdf",
+   "sha256": "6963a4a0081d85c15f66c680aa21b0fe377b81a90f086cf0a50d3440ed6c2469",
+   "uso": "Costi aggiuntivi tipici dopo l'ingresso: spazio di archiviazione e IA.",
+   "cautele": "Numero di utenti non indicato: niente prezzo per utente.",
+   "verificato_il": "16/12/2026",
+   "data_it": "04/06/2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-UNICA-COPILOT-2025",
+   "titolo": "Università di Cagliari, DD 179/2025: ordine annuale di 90 «M365 Copilot Edu Sub Add-on» tramite accordo CRUI CASA-EES (ordine 13701 del 21/05/2025)",
+   "ente": "Università degli Studi di Cagliari",
+   "paese": "IT",
+   "data": "2025-05-21",
+   "url": "https://trasparenza.unica.it/gare/files/2025/06/DD_179_-2025_S15_Copilot_Edu_CASA_EES_CRUI_2025-26.pdf",
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-3 (tutto)",
+   "sintesi": "L'ateneo compra in via sperimentale 90 licenze Copilot per un anno a 31.136,06 € + IVA: circa 346 € per utente all'anno.",
+   "numeri": [
+    "31.136,06 € IVA esclusa, 37.985,99 € IVA inclusa, 90 licenze, 01/06/2025-31/05/2026"
+   ],
+   "citazioni": [
+    {
+     "afferma": "prezzo dell'ordine Copilot",
+     "testo": "per un costo complessivo pari € 31.136,06 (al netto dell'IVA)",
+     "rif": "art. 1"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "90 Microsoft 365 Copilot Edu per un anno",
+     "valore": 31136.06,
+     "unita": "EUR",
+     "periodo": "anno 2025-26",
+     "postazioni": 90,
+     "tipo_cifra": "aggiudicata",
+     "rif": "art. 1"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/unica-179-2025.pdf",
+   "sha256": "f84b34151e88b4e0b5b562732a163d6b9dbd6a728a69e9d50f03c9a6e50f613e",
+   "uso": "Prezzo pagato per Copilot in ambito universitario.",
+   "cautele": "Più caro del Copilot su EA9 (20,89 €/mese): listini diversi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "21/05/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-ISTAT-COPILOT-2024",
+   "titolo": "ISTAT, DAC/474/2024 del 17/07/2024: 50 licenze «M365 Copilot Edu Sub Add-on» per 10 mesi (CIG B28C2C2A7C)",
+   "ente": "Istituto nazionale di statistica",
+   "paese": "IT",
+   "data": "2024-07-17",
+   "url": "https://www.istat.it/wp-content/uploads/2024/08/delibera-agg-Copilot-repertoriata-B28C2C2A7C.pdf",
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-3 (tutto)",
+   "sintesi": "ISTAT prova Copilot su 50 utenti per 10 mesi al prezzo di listino di 29 €/utente/mese, nel contratto Microsoft EES con SoftwareONE.",
+   "numeri": [
+    "29,00 €/utente/mese di listino, 14.500 € per 50 utenti × 10 mesi; spesa 17.690 € IVA inclusa"
+   ],
+   "citazioni": [
+    {
+     "afferma": "Copilot Edu a 29 €/mese di listino",
+     "testo": "M365 Copilot Edu EP2-00538 50 € 29,00 10 € 14.500,00",
+     "rif": "tabella, p. 2"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "Microsoft 365 Copilot Edu, prezzo di listino per utente al mese",
+     "valore": 29.0,
+     "unita": "EUR",
+     "periodo": "mese",
+     "postazioni": 50,
+     "tipo_cifra": "listino",
+     "rif": "p. 2"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/istat-copilot-2024.pdf",
+   "sha256": "276afbafcd58d8d13e9927c623eb36bca5316aa6da80887649abc0ceccac65bb",
+   "uso": "Listino Copilot in euro da un atto pubblico.",
+   "cautele": "Listino EES 2024, non prezzo scontato.",
+   "verificato_il": "16/12/2026",
+   "data_it": "17/07/2024",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-PIEMONTE-157-2026",
+   "titolo": "Regione Piemonte, D.D. 7 aprile 2026, n. 157: acquisto di 10 licenze Microsoft 365 Apps for business annuali su MePA (CIG BAFF180D94)",
+   "ente": "Regione Piemonte, Direzione Competitività del sistema regionale",
+   "paese": "IT",
+   "data": "2026-04-07",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/15/attach/dda1910000157_10600.pdf",
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "L"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-4 (tutto)",
+   "sintesi": "La Regione compra 10 abbonamenti annuali alle sole app d'ufficio a 109,20 € l'uno e motiva l'acquisto con l'affermazione che Office è lo standard della PA.",
+   "numeri": [
+    "10 Microsoft 365 Apps for business annuali: 1.092 € + IVA (p. 2)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "prezzo",
+     "testo": "il prodotto, presente a catalogo Mepa, avente un prezzo unitario di euro 1.092,00",
+     "rif": "p. 2"
+    },
+    {
+     "afferma": "motivazione",
+     "testo": "Microsoft Office è la suite software standard utilizzata all'interno della Pubblica Amministrazione",
+     "rif": "p. 2"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "Microsoft 365 Apps for business, 10 licenze per un anno",
+     "valore": 1092,
+     "unita": "EUR",
+     "periodo": "anno",
+     "postazioni": 10,
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 2"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/piemonte-157-2026.pdf",
+   "sha256": "91d7bdf2c671f899cc073654d67cfe4d14d89ae47081ca713f1f3764de2a3e05",
+   "uso": "Prezzo MePA delle sole app; esempio di motivazione che non è una valutazione comparativa.",
+   "cautele": "Acquisto piccolo.",
+   "verificato_il": "16/12/2026",
+   "data_it": "07/04/2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "concorrenza e licenze"
+   ]
+  },
+  {
+   "id": "IT-CRUI-CASA-EES-2024",
+   "titolo": "CRUI MS Framework 2024-2027: presentazione della gara CRUI-Microsoft CASA-EES (lotto 1, licenze M365 Education) con il listino scontato",
+   "ente": "Fondazione CRUI per le università italiane (aggregatore di acquisto)",
+   "paese": "IT",
+   "data": "2024",
+   "url": "https://www2.crui.it/crui/CRUI-MSCASA-EES2024-2027_compressed.pdf",
+   "tipo": "documento di gara",
+   "indipendenza": "centrale di committenza",
+   "autorevolezza": "B",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-20 (tutto)",
+   "sintesi": "Il contratto quadro delle università blocca il listino Microsoft di aprile 2023 con sconti dal 15% al 30% su A3 e A5 per il personale; gli studenti hanno le licenze incluse nel rapporto 1 a 40. Mostra la serie degli sconti dal 2018.",
+   "numeri": [
+    "M365 A3 personale 6,03 € → 5,13 € (−15%); A5 12,00 € → 9,00 € (−25%); A5 a tutto il personale 8,40 € (−30%) (per utente al mese)",
+    "2018-2021: A3 5,52 €, A5 10,12 €; 2021-2024: A3 4,86 €, A5 7,70 €"
+   ],
+   "citazioni": [
+    {
+     "afferma": "A3 personale 5,13 €",
+     "testo": "AAD-38391 M365 A3 Unified Edu Sub Per User FAC 6,03 € €. 5,13 15,00%",
+     "rif": "tabella prezzi"
+    },
+    {
+     "afferma": "A5 personale 9,00 €",
+     "testo": "AAD-38400 M365 A5 Unified Edu Sub Per User FAC 12,00 € €. 9,00 25,00%",
+     "rif": "tabella prezzi"
+    },
+    {
+     "afferma": "rapporto studenti",
+     "testo": "Ratio EQU/Studenti: 1:40 (fuori CRUI 1:15)",
+     "rif": "concessioni 2024-2027"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "M365 A3 personale per utente al mese, CRUI 2024-2027",
+     "valore": 5.13,
+     "unita": "EUR",
+     "periodo": "mese",
+     "tipo_cifra": "aggiudicata",
+     "rif": "tabella prezzi"
+    },
+    {
+     "voce": "M365 A5 personale per utente al mese, CRUI 2024-2027",
+     "valore": 9.0,
+     "unita": "EUR",
+     "periodo": "mese",
+     "tipo_cifra": "aggiudicata",
+     "rif": "tabella prezzi"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/crui-casa-ees-2024.pdf",
+   "sha256": "efb755728fabf97e5f95e430ea6248a1777eb37cc26aba93ad983e63c9bef543",
+   "uso": "Prezzi Education pagati dagli atenei italiani.",
+   "cautele": "Presentazione, non contratto: B. La periodicità (mese) è dedotta dai codici «Sub Per User» e dal confronto con il listino [da verificare su un ordine di ateneo]. La CRUI è un'associazione, non una centrale di committenza pubblica in senso stretto.",
+   "verificato_il": "16/12/2026",
+   "data_it": "2024",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-CONSIP-EA9",
+   "titolo": "Consip, gara Microsoft Enterprise Agreement 9 (ID 2755): risposte ai chiarimenti e avviso di aggiudicazione (TED 251426-2025)",
+   "ente": "Consip S.p.A.",
+   "paese": "IT",
+   "data": "2025-04-17",
+   "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/ID-2755-EA9-Risposte-chiarimenti.pdf",
+   "altri_url": [
+    {
+     "nome": "avviso di aggiudicazione TED 251426-2025",
+     "url": "https://ted.europa.eu/it/notice/251426-2025/pdf"
+    }
+   ],
+   "tipo": "documento di gara",
+   "indipendenza": "centrale di committenza",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "L"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "chiarimenti pp. 1-3 (tutto); avviso TED pp. 1-4",
+   "sintesi": "Gara a fornitore unico Microsoft per 430 M€ (fino a 537,5 M€), aggiudicata a Telecom Italia il 09/12/2024. Sconti minimi sul listino Microsoft: 24,50% (famiglia I) e 23,50% (famiglia II). Lo sconto offerto non è pubblicato.",
+   "numeri": [
+    "sconti minimi 24,50% e 23,50%, ponderato 24,00% (chiarimento 6)",
+    "base 430 M€, massimo 537,5 M€; vincitore Telecom Italia, 09/12/2024 (TED)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "sconti minimi",
+     "testo": "Famiglia di prodotti I: …. non inferiore a 24,50% Famiglia di prodotti II: …. non inferiore a 23,50%.",
+     "rif": "chiarimento 6, p. 2"
+    },
+    {
+     "afferma": "solo licenze Microsoft",
+     "testo": "trattandosi di una fornitura che prevede esclusivamente licenze Microsoft",
+     "rif": "chiarimento 8, p. 3"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "sconto minimo richiesto sul listino Microsoft, famiglia I",
+     "valore": 24.5,
+     "unita": "%",
+     "periodo": "EA9",
+     "tipo_cifra": "base d'asta",
+     "rif": "chiarimento 6"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/consip-ea9-chiarimenti.pdf, ted-251426-2025.pdf",
+   "sha256": "6c93217abf038c81429a51cf78403859031d9d80ad2fb7ae165cb52d15c1b3e5",
+   "uso": "Ordine di grandezza dello sconto EA sul listino Microsoft (circa 24-26%): la differenza tra listino C e prezzo pagato.",
+   "cautele": "Sconto aggiudicato non pubblicato.",
+   "verificato_il": "16/12/2026",
+   "data_it": "17/04/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "concorrenza e licenze"
+   ]
+  },
+  {
+   "id": "IT-ANAC-CIG-M365",
+   "titolo": "ANAC, Banca dati nazionale dei contratti pubblici (BDNCP), open data dei CIG: acquisti di licenze Microsoft 365 (estratto del progetto in lavoro/riferimenti/classifica-cig.csv)",
+   "ente": "Autorità nazionale anticorruzione (dati dichiarati dalle stazioni appaltanti)",
+   "paese": "IT",
+   "data": "2026-12-15",
+   "url": "https://dati.anticorruzione.it/opendata",
+   "licenza": "CC BY 4.0",
+   "tipo": "banca dati",
+   "indipendenza": "autorità",
+   "autorevolezza": "A",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "righe dei CIG BA7885FC20, B8F620881A, BA4B757898, BA310DC445, BB041DF09F, BA2E96857C, BA6CADC849, B9FDB17EF7, BA3E203D57",
+   "sintesi": "Importi e oggetti dei contratti dichiarati ad ANAC. Dividendo l'importo per le licenze scritte nell'oggetto si ottiene un prezzo unitario indicativo, soprattutto per i piani Business comprati su MePA, che non compaiono negli atti delle convenzioni.",
+   "numeri": [
+    "Business Standard: 105,46 (CAFC, 130 lic.) e 139,69 €/anno (Latisana, 146 utenti)",
+    "Business Premium: 192,00 (44 lic.), 209,76 (70 lic.), 230,00 €/anno (40 lic.)",
+    "M365 E3 CSP con Teams: 393,20 €/anno (Roma Metropolitana, 110 lic.); O365 E3 + Teams Essentials 321,40 €/anno (Nuove Acque, 20 lic.)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "Latisana",
+     "testo": "RINNOVO DEL SERVIZIO DI LICENZA ANNUALE MICROSOFT 365 BUSINESS STANDARD PER 146 UTENTI",
+     "rif": "CIG B8F620881A, importo 20.394,74"
+    },
+    {
+     "afferma": "Roma Metropolitana",
+     "testo": "SERVIZIO DI FORNITURA DI N. 110 LICENZE M365 E3 (NEW COMMERCE) CON TEAMS INCLUSO PER 12 MESI",
+     "rif": "CIG BA6CADC849, importo 43.252"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/classifica-cig.csv",
+   "uso": "Prezzi dei piani Business e del canale CSP, come ordine di grandezza.",
+   "cautele": "Importo del lotto (valore a base dell'affidamento), non sempre il prezzo finale; quantità e durate lette nell'oggetto; il prezzo unitario è un nostro calcolo.",
+   "verificato_il": "16/12/2026",
+   "data_it": "15/12/2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "MS-TEAMS-SEE-2025",
+   "titolo": "Evolving our productivity offerings to resolve European competition concerns about Teams (12/09/2025)",
+   "ente": "Microsoft",
+   "paese": "US",
+   "data": "2025-09-12",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/2025/09/12/evolving-our-productivity-offerings-to-resolve-european-competition-concerns-about-teams/",
+   "tipo": "listino",
+   "indipendenza": "fornitore",
+   "autorevolezza": "C",
+   "ambito": "concorrenza",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "L"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pagina intera",
+   "sintesi": "Dal 01/11/2025, nel SEE, differenze minime di prezzo tra suite con e senza Teams: 8 € (E3/E5), 3 € (Business Standard/Premium, O365 E1), 1,50 € (Business Basic), 1 € (F3); Teams da solo almeno 8 € (Enterprise) e 3 € (Essentials).",
+   "numeri": [
+    "differenze minime al mese per utente: 8,00 / 3,00 / 1,50 / 1,00 €; Teams Enterprise da solo ≥ 8,00 €"
+   ],
+   "citazioni": [
+    {
+     "afferma": "differenze obbligatorie",
+     "testo": "the Commitments require the establishment of the following price deltas",
+     "rif": "sezione sui prezzi"
+    },
+    {
+     "afferma": "data",
+     "testo": "These changes will take effect on November 1, 2025.",
+     "rif": "sezione sui prezzi"
+    }
+   ],
+   "uso": "Prezzo di Teams e risparmio della suite senza Teams quando si usa un'alternativa per la comunicazione.",
+   "cautele": "Fonte del produttore; la decisione vincolante è EU-TEAMS-IMPEGNI (A).",
+   "verificato_il": "16/12/2026",
+   "data_it": "12/09/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "concorrenza e licenze"
+   ]
+  },
+  {
+   "id": "MS-BACKUP-PREZZI",
+   "titolo": "Pricing model for Microsoft 365 Backup (Microsoft Learn, aggiornato il 20/11/2026)",
+   "ente": "Microsoft",
+   "paese": "US",
+   "data": "2026-11-20",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-pricing",
+   "tipo": "listino",
+   "indipendenza": "fornitore",
+   "autorevolezza": "C",
+   "ambito": "costi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pagina intera",
+   "sintesi": "Il backup di Microsoft 365 offerto da Microsoft si paga a consumo, 0,15 USD per GiB protetto al mese; il backup di Entra ID 0,025 USD per oggetto al mese.",
+   "numeri": [
+    "0,15 USD/GiB/mese; 0,025 USD/oggetto Entra/mese"
+   ],
+   "citazioni": [
+    {
+     "afferma": "prezzo",
+     "testo": "The list price is $0.15/GiB/month of protected content.",
+     "rif": "Microsoft 365 Backup charge model"
+    }
+   ],
+   "uso": "Ordine di grandezza del costo di una copia dei dati; non sostituisce un backup fuori da Microsoft (EFK).",
+   "cautele": "Listino USD; resta dentro Microsoft.",
+   "verificato_il": "16/12/2026",
+   "data_it": "20/11/2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "id": "MS-PURVIEW-LICENZE",
+   "titolo": "Microsoft Purview service description (Microsoft 365 tenant-level services licensing guidance)",
+   "ente": "Microsoft",
+   "paese": "US",
+   "data": "2026",
+   "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description",
+   "tipo": "documentazione",
+   "indipendenza": "fornitore",
+   "autorevolezza": "C",
+   "ambito": "sicurezza",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "C",
+    "T"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "sezioni Customer Key, Customer Lockbox, Double Key Encryption (copia locale lavoro/riferimenti/kb/pdf/m365/purview.txt)",
+   "sintesi": "Customer Key e Customer Lockbox sono compresi solo in Microsoft 365 E5/A5/G5, Office 365 E5 e nei componenti Purview o Information Protection and Governance; ogni utente che ne beneficia deve avere la licenza.",
+   "citazioni": [
+    {
+     "afferma": "licenza per utente",
+     "testo": "Each user who benefits from Customer Key requires a license.",
+     "rif": "Customer Key, Licensing requirements"
+    }
+   ],
+   "uso": "Base del costo aggiuntivo E5 per i dati critici (BYOK ACN).",
+   "cautele": "Data di aggiornamento della pagina non registrata nella copia locale [da verificare].",
+   "verificato_il": "16/12/2026",
+   "data_it": "2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "valutazione tecnica e sicurezza"
+   ]
+  },
+  {
+   "id": "EU-BCE-CAMBI-2026-12-15",
+   "titolo": "BCE, tassi di cambio di riferimento dell'euro del 15/12/2026",
+   "ente": "Banca centrale europea",
+   "paese": "UE",
+   "data": "2026-12-15",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+   "tipo": "dati statistici",
+   "indipendenza": "autorità",
+   "autorevolezza": "A",
+   "ambito": "contesto",
+   "copre": [],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "file XML intero",
+   "sintesi": "1 EUR = 1,0733 USD; 0,83685 GBP; 0,9321 CHF.",
+   "citazioni": [
+    {
+     "afferma": "cambio CHF",
+     "testo": "<Cube currency='CHF' rate='0.9321'/>",
+     "rif": "XML del 15/12/2026"
+    },
+    {
+     "afferma": "cambio USD",
+     "testo": "<Cube currency='USD' rate='1.0733'/>",
+     "rif": "XML del 15/12/2026"
+    }
+   ],
+   "uso": "Conversione delle cifre in CHF, USD e GBP.",
+   "cautele": "Un solo giorno; per serie lunghe usare medie annuali.",
+   "verificato_il": "16/12/2026",
+   "data_it": "15/12/2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-RGS-RETRIBUZIONI-2024",
+   "titolo": "Conto annuale del personale, «Le retribuzioni medie» (capitolo 6, anni 2015-2024)",
+   "ente": "Ministero dell'economia e delle finanze, Ragioneria generale dello Stato",
+   "paese": "IT",
+   "data": "2026",
+   "url": "https://contoannuale.rgs.mef.gov.it/ext/Documents/LE%20RETRIBUZIONI%20MEDIE.pdf",
+   "tipo": "dati statistici ufficiali",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "costi",
+   "copre": [],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-7 (tab. 6.1 e 6.2)",
+   "sintesi": "Retribuzioni medie annue lordo dipendente per comparto: nel 2024 Funzioni centrali 41.017 €, Funzioni locali 34.341 €.",
+   "numeri": [
+    "2024: Funzioni centrali 41.017 €; Funzioni locali 34.341 € (tab. 6.1, p. 6)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "Funzioni locali 34.341 € nel 2024",
+     "testo": "FUNZIONI LOCALI 29.993 30.144 30.385 31.349 31.696 31.610 32.002 32.791 33.747 34.341",
+     "rif": "tab. 6.1, p. 6"
+    },
+    {
+     "afferma": "Funzioni centrali 41.017 € nel 2024",
+     "testo": "FUNZIONI CENTRALI 33.228 33.634 34.257 35.464 36.760 36.430 37.291 39.345 41.712 41.017",
+     "rif": "tab. 6.1, p. 6"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "retribuzione media annua lordo dipendente, Funzioni locali",
+     "valore": 34341,
+     "unita": "EUR",
+     "periodo": "2024",
+     "tipo_cifra": "misurata",
+     "rif": "tab. 6.1"
+    },
+    {
+     "voce": "retribuzione media annua lordo dipendente, Funzioni centrali",
+     "valore": 41017,
+     "unita": "EUR",
+     "periodo": "2024",
+     "tipo_cifra": "misurata",
+     "rif": "tab. 6.1"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/generali/rgs-retribuzioni.pdf",
+   "sha256": "295e11172738a920eaa16082c057045c5ab6f7b7e2757afcca8cb568c5f8b9c0",
+   "uso": "Costo della giornata di lavoro dei dipendenti pubblici (formazione, produttività persa, lavoro interno).",
+   "cautele": "Lordo dipendente, senza contributi a carico dell'ente e IRAP: va moltiplicato per il fattore di carico. Data di pubblicazione del capitolo non registrata.",
+   "verificato_il": "16/12/2026",
+   "data_it": "2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-RGS-COSTO-LAVORO-2024",
+   "titolo": "Conto annuale del personale, «Il costo del lavoro pubblico» (capitolo 5, anni 2015-2024)",
+   "ente": "Ministero dell'economia e delle finanze, Ragioneria generale dello Stato",
+   "paese": "IT",
+   "data": "2026",
+   "url": "https://contoannuale.rgs.mef.gov.it/ext/Documents/IL%20COSTO%20DEL%20LAVORO%20PUBBLICO.pdf",
+   "tipo": "dati statistici ufficiali",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "ambito": "costi",
+   "copre": [],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-4 (tab. 5.1, 5.2), 22-24 (tab. 5.11, 5.12)",
+   "sintesi": "Costo totale del personale e spesa per retribuzioni lorde per comparto, in milioni di euro. Nel 2024 il costo totale è circa 1,5 volte le retribuzioni lorde nelle Funzioni centrali e locali.",
+   "numeri": [
+    "costo totale 2024: Funzioni centrali 13.274 M€, Funzioni locali 24.604 M€ (tab. 5.1, p. 4)",
+    "retribuzioni lorde del personale a tempo indeterminato 2024: Funzioni centrali 8.720 M€, Funzioni locali 16.393 M€ (tab. 5.11, p. 23)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "costo totale Funzioni centrali 13.274 M€",
+     "testo": "FUNZIONI CENTRALI 12.427 12.366 12.108 12.464 12.597 11.779 11.468 12.582 13.156 13.274",
+     "rif": "tab. 5.1, p. 4"
+    },
+    {
+     "afferma": "costo totale Funzioni locali 24.604 M€",
+     "testo": "FUNZIONI LOCALI 24.558 23.790 23.177 23.542 23.189 22.283 22.513 23.258 24.288 24.604",
+     "rif": "tab. 5.1, p. 4"
+    },
+    {
+     "afferma": "retribuzioni Funzioni locali 16.393 M€",
+     "testo": "FUNZIONI LOCALI 16.381 15.889 15.575 15.652 15.586 15.004 14.964 15.348 15.970 16.393",
+     "rif": "tab. 5.11, p. 23"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/generali/rgs-costo-lavoro.pdf",
+   "sha256": "571ab2384da5a4bd12e445f543cdd27a85c3a6616a7b1108c3a142698358ee8b",
+   "uso": "Fattore di carico per passare dalla retribuzione al costo pieno del personale.",
+   "cautele": "Il costo totale comprende personale estraneo e a tempo determinato; le retribuzioni della tab. 5.11 solo il tempo indeterminato: il rapporto sovrastima un po' il fattore di carico.",
+   "verificato_il": "16/12/2026",
+   "data_it": "2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "IT-CONSIP-2860",
+   "titolo": "Consip, accordo quadro «Servizi applicativi in ottica cloud per le PA centrali» (ID 2860): chiarimenti, II tranche",
+   "ente": "Consip S.p.A.",
+   "paese": "IT",
+   "data": "2025",
+   "url": "https://www.consip.it/sites/default/files/bandi/documentazione_firmata/ID%202860%20-%20AQ%20SAC%20PAC%20-%20Chiarimenti%20II%20tranche-signed.pdf",
+   "tipo": "documento di gara",
+   "indipendenza": "centrale di committenza",
+   "autorevolezza": "A",
+   "ambito": "costi",
+   "copre": [],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1-5, 12-13 (risposte su tariffe mix e giorno/team)",
+   "sintesi": "Prezzi unitari a base d'asta dei servizi ICT professionali per le PA centrali: tariffa mix del supporto tecnico-specialistico 495,30 € per giornata di 8 ore; giorno/team di sviluppo 320 €.",
+   "numeri": [
+    "tariffa mix «Supporto Tecnico» 495,30 €/giorno, base d'asta (p. 12); «1 Giorno/Team ottimale» sviluppo 320 € (p. 13)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "tariffa mix supporto tecnico 495,30 €",
+     "testo": "Per la voce di offerta 52 - Tariffa Mix GG.PP a consumo (8 ore al giorno) - Supporto Tecnico il prezzo unitario a base d’asta riportato in tabella e calcolato dal sistema nell’offerta economica è pari a 495,30 euro",
+     "rif": "domanda 29, p. 12"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "tariffa giornaliera mix di supporto tecnico-specialistico ICT, base d'asta",
+     "valore": 495.3,
+     "unita": "EUR",
+     "periodo": "giorno",
+     "tipo_cifra": "base d'asta",
+     "rif": "p. 12"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alt-m365/generali/consip-2860-chiar2.pdf",
+   "sha256": "da444031e2696eaf64d5780dc2af84187397e11ffd0402f8f95833025ed8bd65",
+   "uso": "Costo di una giornata di specialista ICT esterno comprato da una PA.",
+   "cautele": "Base d'asta, prima degli sconti di aggiudicazione; data esatta del documento non registrata [da verificare].",
+   "verificato_il": "16/12/2026",
+   "data_it": "2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "paese": "IT",
+   "copre": [],
+   "verificato": "2026-12-16",
+   "id": "IT-MAECI-NEXTCLOUD-2025",
+   "titolo": "D.D. 5617/1276 del 28/11/2025 – affidamento diretto per 500 licenze NextCloud Enterprise Premium (36 mesi)",
+   "ente": "Ministero degli affari esteri e della cooperazione internazionale, DGAI Ufficio VII",
+   "data": "2025-11-28",
+   "url": "https://www.esteri.it/wp-content/uploads/2025/12/DD_5617.1276_28.11.2025_ODA_Nextcloud.pdf",
+   "tipo": "determina",
+   "indipendenza": "governo",
+   "ambito": "casi",
+   "metodo": [
+    "K",
+    "C"
+   ],
+   "autorevolezza": "A",
+   "pagine_lette": "pp. 1-3 (testo integrale)",
+   "sintesi": "Il MAECI usa nel suo CED un sistema di trasferimento file basato su Nextcloud. Nel 2024 ha comprato 400 licenze Enterprise Premium per 12 mesi; nel 2025 ne compra 500 per 36 mesi tramite MEPA da Magnetic Media Network (gruppo Bechtle). La determina riporta i rivenditori autorizzati dichiarati da Nextcloud GmbH.",
+   "numeri": [
+    "400 licenze Premium per 12 mesi: 18.783,27 € IVA esclusa (ODA 8144034 del 24/10/2024)",
+    "500 licenze Premium per 36 mesi: 36.545,00 € IVA esclusa (art. 2)",
+    "rivenditori autorizzati: ITServiceNet, Bechtle direct, Magnetic Media Network (premesse)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "500 licenze Premium per 36 mesi",
+     "testo": "fornitura di n. 500 licenze software NextCloud Enterprise Premium, comprensive del relativo servizio ufficiale di assistenza e manutenzione evolutiva, per il periodo di 36 mesi",
+     "rif": "art. 1"
+    },
+    {
+     "afferma": "importo 36.545 €",
+     "testo": "Euro 36.545,00 (trentaseimilacinquecentoquarantacinque/00), IVA esclusa",
+     "rif": "art. 2"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "Nextcloud Enterprise Premium, 400 utenti, 12 mesi",
+     "valore": 18783.27,
+     "unita": "EUR",
+     "periodo": "12 mesi",
+     "postazioni": 400,
+     "tipo_cifra": "aggiudicata",
+     "rif": "premesse"
+    },
+    {
+     "voce": "Nextcloud Enterprise Premium, 500 utenti, 36 mesi",
+     "valore": 36545,
+     "unita": "EUR",
+     "periodo": "36 mesi",
+     "postazioni": 500,
+     "tipo_cifra": "aggiudicata",
+     "rif": "art. 2"
+    }
+   ],
+   "uso": "Prezzo reale pagato da un'amministrazione centrale italiana per l'abbonamento Nextcloud: valore basso del canone.",
+   "cautele": "Solo file transfer, non suite completa; prezzo molto sotto il listino (24,36 €/utente/anno contro 104,99).",
+   "copia": "lavoro/riferimenti/kb/pdf/acn/adozioni/maeci_nextcloud.pdf",
+   "sha256": "e0a75fcd1e4838147590e9f877bf96a127ace9b4692a145c404940bd55e5f822",
+   "verificato_il": "16/12/2026",
+   "data_it": "28/11/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "paese": "IT",
+   "copre": [],
+   "verificato": "2026-12-16",
+   "id": "IT-VENETO-NEXTCLOUD-2024",
+   "titolo": "Decreto n. 10353 del 20/12/2024 (BUR n. 14 del 28/01/2025): subscription Nextcloud Enterprise Premium per 600 utenti e servizi connessi",
+   "ente": "Regione del Veneto, Direzione ICT, Agenda Digitale e SOS affidamento servizi e forniture ICT",
+   "data": "2024-12-20",
+   "url": "https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDecreto.aspx?id=547445",
+   "altri_url": [
+    {
+     "nome": "decreto 210 del 20/12/2023 (BUR n. 18 del 06/02/2024)",
+     "url": "https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioDecreto.aspx?id=521588"
+    }
+   ],
+   "tipo": "decreto",
+   "indipendenza": "governo",
+   "ambito": "casi",
+   "metodo": [
+    "K",
+    "C"
+   ],
+   "autorevolezza": "A",
+   "pagine_lette": "testo del decreto sul BUR (pagina web)",
+   "sintesi": "La Regione Veneto rinnova per 2025 e 2026 l'abbonamento Nextcloud Enterprise Premium per 600 utenti, con OnlyOffice Docs Enterprise per 50 accessi contemporanei e un servizio «Gateway», da ITServiceNet. Nextcloud era stato acquistato nel 2021.",
+   "numeri": [
+    "Nextcloud Enterprise Premium 600 utenti: 46.950 €/anno (2025 e 2026), 93.900 € in tutto",
+    "servizio complessivo 82.275 €/anno, 164.550 € IVA esclusa",
+    "2024: 44.250 € per lo stesso abbonamento (decreto 210/2023)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "600 utenti Premium",
+     "testo": "Subscription Nextcloud Enterprise Premium per 600 utenti",
+     "rif": "dispositivo, CIG B493E87E59"
+    }
+   ],
+   "dati_costo": [
+    {
+     "voce": "Nextcloud Enterprise Premium, 600 utenti",
+     "valore": 46950,
+     "unita": "EUR",
+     "periodo": "per anno",
+     "postazioni": 600,
+     "tipo_cifra": "aggiudicata",
+     "rif": "decreto 10353/2024"
+    },
+    {
+     "voce": "servizio completo (Nextcloud, OnlyOffice 50 accessi, Gateway)",
+     "valore": 82275,
+     "unita": "EUR",
+     "periodo": "per anno",
+     "postazioni": 600,
+     "tipo_cifra": "aggiudicata",
+     "rif": "decreto 10353/2024"
+    }
+   ],
+   "uso": "Valore centrale del canone di Files Premium per un ente italiano medio (78,25 €/utente/anno).",
+   "cautele": "Letto tramite pagina web del BUR (strumento di sintesi), senza copia locale: [da ricontrollare sul PDF del BUR].",
+   "verificato_il": "16/12/2026",
+   "data_it": "20/12/2024",
+   "metodo_nomi": [
+    "casi studio",
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "paese": "DE",
+   "copre": [],
+   "verificato": "2026-12-16",
+   "id": "DE-BWI-NEXTCLOUD-2026",
+   "titolo": "1750-DE-Nextcloud Enterprise (avviso di aggiudicazione TED 707416-2026) e 1780-NR-Ablage- und Austauschplattform (TED 860754-2026)",
+   "ente": "BWI GmbH (società informatica della Bundeswehr)",
+   "data": "2026-10-13",
+   "url": "https://ted.europa.eu/en/notice/-/detail/707416-2026",
+   "altri_url": [
+    {
+     "nome": "TED 860754-2026",
+     "url": "https://ted.europa.eu/en/notice/-/detail/860754-2026"
+    }
+   ],
+   "tipo": "documento di gara",
+   "indipendenza": "governo",
+   "ambito": "casi",
+   "metodo": [
+    "K",
+    "C"
+   ],
+   "autorevolezza": "A",
+   "pagine_lette": "avviso TED completo (descrizione e valori)",
+   "sintesi": "Accordo quadro Nextcloud Enterprise aggiudicato a Bechtle per 48 mesi più 3 opzioni annuali. L'ExtranetBw ha oggi 50.000 utenti; il progetto LI16 parte da circa 150.000 utenti.",
+   "numeri": [
+    "valore stimato 45.099.790 € netti, massimo 67.649.685 € (avviso 707416-2026)",
+    "50.000 utenti oggi, circa 150.000 previsti",
+    "SaaS Nextcloud per la piattaforma di scambio: 759.209 € in 48 mesi (860754-2026)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "50.000 utenti",
+     "testo": "Die Nutzeranzahl im ExtranetBw ist aktuell bei 50.000 Usern",
+     "rif": "descrizione dell'appalto"
+    }
+   ],
+   "uso": "Il caso più grande di adozione di Nextcloud documentato da una fonte A.",
+   "cautele": "Il valore è quello stimato nell'avviso (i campi del valore aggiudicato valgono -1). Letto da un agente di ricerca sull'originale, senza copia locale.",
+   "verificato_il": "16/12/2026",
+   "data_it": "13/10/2026",
+   "metodo_nomi": [
+    "casi studio",
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "paese": "DE",
+   "copre": [],
+   "verificato": "2026-12-16",
+   "id": "DE-ITZBUND-NEXTCLOUD-2023",
+   "titolo": "Rahmenvertrag IT-Dienstleistungen Nextcloudinstanz des ITZBundes (SIB-Box): bando TED 180610-2023 e aggiudicazione 427030-2023",
+   "ente": "Beschaffungsamt des BMI per l'ITZBund",
+   "data": "2023-07-14",
+   "url": "https://ted.europa.eu/en/notice/-/detail/180610-2023",
+   "tipo": "documento di gara",
+   "indipendenza": "governo",
+   "ambito": "casi",
+   "metodo": [
+    "K"
+   ],
+   "autorevolezza": "A",
+   "pagine_lette": "avvisi TED",
+   "sintesi": "Contratto quadro per servizi sull'istanza Nextcloud del centro informatico federale (SIB-Box), aggiudicato a Bechtle il 20/06/2023.",
+   "numeri": [
+    "fino a 17.540.000 € in 4 anni"
+   ],
+   "citazioni": [
+    {
+     "afferma": "istanza Nextcloud dell'ITZBund",
+     "testo": "im Bereich der bestehenden Nextcloudinstanz des ITZBundes (SIB-Box)",
+     "rif": "bando 180610-2023"
+    }
+   ],
+   "cautele": "Il numero di utenti (300.000) esiste solo in fonti del produttore e di stampa: non usato.",
+   "uso": "Prova per la scheda «NEXTCLOUD» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "14/07/2023",
+   "metodo_nomi": [
+    "casi studio"
+   ]
+  },
+  {
+   "paese": "DE",
+   "copre": [],
+   "verificato": "2026-12-16",
+   "id": "DE-LAENDER-NEXTCLOUD",
+   "titolo": "Avvisi TED di Länder e università tedesche per Nextcloud Enterprise (Turingia 431141-2024, Meclemburgo-Pomerania 796411-2025, BITBW 255932-2021, FITKO 574473-2025, Assia 186182-2025)",
+   "ente": "Thüringer Landesrechenzentrum, DVZ M-V, IT Baden-Württemberg, FITKO, Universität Kassel per le università dell'Assia",
+   "data": "2025-12-01",
+   "url": "https://ted.europa.eu/en/notice/-/detail/796411-2025",
+   "altri_url": [
+    {
+     "nome": "Turingia",
+     "url": "https://ted.europa.eu/en/notice/-/detail/431141-2024"
+    },
+    {
+     "nome": "BITBW",
+     "url": "https://ted.europa.eu/en/notice/-/detail/255932-2021"
+    },
+    {
+     "nome": "FITKO",
+     "url": "https://ted.europa.eu/en/notice/-/detail/574473-2025"
+    },
+    {
+     "nome": "Assia",
+     "url": "https://ted.europa.eu/en/notice/-/detail/186182-2025"
+    },
+    {
+     "nome": "Thüringer Landtag Drs. 7/3571",
+     "url": "https://parldok.thueringer-landtag.de/ParlDok/dokument/82293/open_source_im_freistaat_thueringen_teil_i.pdf"
+    }
+   ],
+   "tipo": "documento di gara",
+   "indipendenza": "governo",
+   "ambito": "casi",
+   "metodo": [
+    "K"
+   ],
+   "autorevolezza": "A",
+   "pagine_lette": "avvisi TED; Drs. 7/3571 p. 4",
+   "sintesi": "Contratti pubblici per abbonamenti e servizi Nextcloud Enterprise nelle amministrazioni dei Länder: Turingia almeno 7.000 utenti con Collabora/OnlyOffice/Talk; DVZ M-V passa a Nextcloud Ultimate; BITBW cloud 2.0.",
+   "numeri": [
+    "Turingia: «für mindestens 7.000 Nutzer», 4 anni, valore non pubblicato",
+    "DVZ M-V: massimo 2.188.234 € in 24 mesi",
+    "BITBW: 2.016.806,72 € netti fino al 30/06/2024",
+    "Assia (università): pagabile 1.602.000 € in 4+1 anni",
+    "Turingia 2020: costo di licenza evitato stimato 3.055.000 € per ThDAP/Nextcloud (Drs. 7/3571, p. 4)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "almeno 7.000 utenti",
+     "testo": "Nextcloud Enterprise inkl. Clustering für mindestens 7.000 Nutzer",
+     "rif": "TED 431141-2024"
+    }
+   ],
+   "cautele": "Letti da un agente di ricerca sugli originali TED; nessuna copia locale degli avvisi.",
+   "uso": "Prova per la scheda «NEXTCLOUD» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "01/12/2025",
+   "metodo_nomi": [
+    "casi studio"
+   ]
+  },
+  {
+   "paese": "FR",
+   "copre": [],
+   "verificato": "2026-12-16",
+   "id": "FR-AN-CENUM-2026",
+   "titolo": "Commission d'enquête sur les dépendances numériques, compte rendu n. 24 (audizione del direttore del numérique per l'educazione)",
+   "ente": "Assemblée nationale",
+   "data": "2026-04-09",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526024_compte-rendu.pdf",
+   "tipo": "atti parlamentari",
+   "indipendenza": "parlamento",
+   "ambito": "casi",
+   "metodo": [
+    "K"
+   ],
+   "autorevolezza": "A",
+   "pagine_lette": "pp. 1-3, 21",
+   "sintesi": "Il Ministero dell'Istruzione dichiara in audizione di usare Nextcloud su larga scala: 300.000 utenti attivi, 500 milioni di file, 1.200 TB. Il Ministero dell'Interno annuncia solo sperimentazioni.",
+   "numeri": [
+    "300.000 utenti attivi, 500 milioni di file, 1.200 TB (p. 3)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "300.000 utenti attivi",
+     "testo": "ce logiciel compte 300 000 utilisateurs actifs et gère un volume de 500 millions de",
+     "rif": "p. 3"
+    }
+   ],
+   "cautele": "Cifra dichiarata dal ministero in audizione, non verificata da un organo di controllo.",
+   "copia": "lavoro/riferimenti/kb/pdf/alt-nextcloud/an-cenum2526024.pdf",
+   "sha256": "0ea5ed117d6415524844aac68063eab13fa7530656ca328d55c4b9109722cc34",
+   "uso": "Prova per la scheda «NEXTCLOUD» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "09/04/2026",
+   "metodo_nomi": [
+    "casi studio"
+   ]
+  },
+  {
+   "paese": "FR",
+   "copre": [],
+   "verificato": "2026-12-16",
+   "id": "FR-ANSSI-CSPN-NEXTCLOUD",
+   "titolo": "Certificat ANSSI-CSPN-2026/03 – Nextcloud Files version 31.0.7.2 hébergement on-premise",
+   "ente": "ANSSI (valutatore Synacktiv; committente Nextcloud GmbH)",
+   "data": "2026-04-10",
+   "url": "https://messervices.cyber.gouv.fr/visas/ANSSI-CSPN-2026-03-certificat.pdf",
+   "tipo": "certificazione",
+   "indipendenza": "autorità",
+   "ambito": "sicurezza",
+   "metodo": [
+    "S"
+   ],
+   "autorevolezza": "A",
+   "pagine_lette": "pp. 1-2",
+   "sintesi": "Certificazione di sicurezza di primo livello (CSPN) per Nextcloud Files in installazione in casa, categoria «stockage sécurisé», valida 3 anni dalla firma.",
+   "numeri": [
+    "versione certificata 31.0.7.2",
+    "validità 3 anni dal 10/04/2026"
+   ],
+   "citazioni": [
+    {
+     "afferma": "categoria e prodotto",
+     "testo": "Catégorie de produit : Stockage sécurisé",
+     "rif": "p. 1"
+    }
+   ],
+   "cautele": "Copre solo Files 31.0.7.2, non la versione 35 né Talk, Mail, Office.",
+   "copia": "lavoro/riferimenti/kb/pdf/alt-nextcloud/ANSSI-CSPN-2026-03-certificat.pdf",
+   "sha256": "2c4ad14c4893e533d9fa0285528579f1d9762274ade5cf9f1bf0565b6c1cc6d9",
+   "uso": "Prova per la scheda «NEXTCLOUD» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "10/04/2026",
+   "metodo_nomi": [
+    "sovranità e giurisdizione"
+   ]
+  },
+  {
+   "paese": "ES",
+   "copre": [],
+   "verificato": "2026-12-16",
+   "id": "ES-EJIE-NEXTCLOUD-2026",
+   "titolo": "Licencias Nextcloud, Collabora y Talk (avviso TED 577423-2026)",
+   "ente": "EJIE, società informatica del Governo basco",
+   "data": "2026",
+   "url": "https://ted.europa.eu/en/notice/-/detail/577423-2026",
+   "tipo": "documento di gara",
+   "indipendenza": "governo",
+   "ambito": "casi",
+   "metodo": [
+    "K"
+   ],
+   "autorevolezza": "A",
+   "pagine_lette": "avviso TED",
+   "sintesi": "Acquisto di licenze Nextcloud, Collabora e Talk per il Governo basco.",
+   "numeri": [
+    "905.255 € in 24 mesi"
+   ],
+   "cautele": "Utenti non indicati; letto da un agente di ricerca, senza copia locale.",
+   "uso": "Prova per la scheda «NEXTCLOUD» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "2026",
+   "metodo_nomi": [
+    "casi studio"
+   ]
+  },
+  {
+   "id": "DE-SH-DRS-20-3632",
+   "titolo": "Kleine Anfrage Stender (SPD) e risposta: Funktionsfähigkeit der IT-Infrastruktur nach Migration auf Open-Xchange (Drucksache 20/3632)",
+   "ente": "Landtag Schleswig-Holstein / Staatskanzlei",
+   "paese": "DE",
+   "data": "2025-10-07",
+   "url": "https://web.archive.org/web/20261009082854/https://www.landtag.ltsh.de/infothek/wahl20/drucks/03600/drucksache-20-03632.pdf",
+   "tipo": "interrogazione parlamentare con risposta del governo",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Il governo risponde alla lettera di tribunali e procura (16/09/2025): ritardi di consegna e mancati accessi durante la manutenzione della web mail, sotto 30 minuti, nessun blocco; drag & drop web mail-e-fascicolo non disponibile; le segnalazioni non sono state trattate abbastanza dal gestore, creata una organizzazione comune Staatskanzlei-Dataport.",
+   "numeri": [
+    "ritardi segnalati < 30 minuti",
+    "nuova versione eJuVa 6.4 per il drag & drop da Thunderbird, rollout previsto ottobre 2025"
+   ],
+   "citazioni": [
+    {
+     "afferma": "ritardi sotto 30 minuti, nessuna impossibilità di lavorare",
+     "testo": "Eine Nicht-Bearbeitbarkeit wurde nicht gemeldet, die Verzögerungen bewegten sich in den Meldungen unter 30 Minuten.",
+     "rif": "p. 2"
+    },
+    {
+     "afferma": "il gestore non ha trattato abbastanza le segnalazioni",
+     "testo": "Diese wurden während der laufenden Arbeiten zur Fehleranalyse durch den zuständigen Betreiber nicht ausreichend bearbeitet.",
+     "rif": "p. 5"
+    }
+   ],
+   "pagine_lette": "1-5 (tutte)",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/drs-20-03632.pdf",
+   "sha256": "eded8ae26fb157628c3da0bf90b390fc769d994c2cca5d74d1707db97212ca4d",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "07/10/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-DRS-20-3628",
+   "titolo": "Kleine Anfrage Buchholz (FDP) e risposta: Datenschutz im Rahmen der Umstellung auf Open Source, con rapporto finale Dataport sull'incidente del 06/08/2025 (Drucksache 20/3628)",
+   "ente": "Landtag Schleswig-Holstein / Staatskanzlei / Dataport",
+   "paese": "DE",
+   "data": "2025-10-07",
+   "url": "https://web.archive.org/web/20261008224140/https://www.landtag.ltsh.de/infothek/wahl20/drucks/03600/drucksache-20-03628.pdf",
+   "tipo": "interrogazione parlamentare con risposta del governo e rapporto d'incidente",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Tre incidenti nella migrazione: posta di 790 caselle finita in caselle sbagliate per errore umano di ordinamento (06/08/2025), password leggibili su postazioni non bloccate, permesso errato su casella condivisa. Nessuna perdita di email confermata. Il rapporto Dataport descrive il metodo (lotti di 200 caselle, due fasi) e le misure (doppio controllo, liste per ente).",
+   "numeri": [
+    "790 caselle coinvolte",
+    "circa 11.000 caselle migrate al 15/08/2025",
+    "lotti di 200 caselle"
+   ],
+   "citazioni": [
+    {
+     "afferma": "caselle coinvolte nell'errore",
+     "testo": "Von diesem Fehler waren 790 Konten betroffen.",
+     "rif": "allegato, p. 1"
+    },
+    {
+     "afferma": "causa umana",
+     "testo": "Dieser Fehler ist auf menschliches Versagen zurückzuführen.",
+     "rif": "allegato, p. 2"
+    }
+   ],
+   "pagine_lette": "1-3 e allegato pp. 1-4",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/drs-20-03628.pdf",
+   "sha256": "661bb8d7cc760c8a3471fd171bee7dd077d26ee0deab30612e8e2edf4135c6cd",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo e gestore (parti interessate).",
+   "verificato_il": "16/12/2026",
+   "data_it": "07/10/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-UMDRUCK-20-5245",
+   "titolo": "Lettera del ministro Schrödter alle commissioni: Migration der Landesverwaltung auf Open-Xchange (Umdruck 20/5245)",
+   "ente": "Staatskanzlei Schleswig-Holstein",
+   "paese": "DE",
+   "data": "2025-09-16",
+   "url": "https://web.archive.org/web/20261007180132/https://www.landtag.ltsh.de/infothek/wahl20/umdrucke/05200/umdruck-20-05245.pdf",
+   "tipo": "comunicazione del governo al parlamento",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Spiega i rallentamenti di agosto-settembre 2025: il disegno del database OX/Dataport non ha retto i dati migrati (circa 14 milioni di appuntamenti), correzione in finestre serali 8-11/09/2025; posta sempre disponibile via Dovecot e Thunderbird. Migrazione completa dei contenuti con Audriga; oltre 29.000 caselle migrate a metà settembre.",
+   "numeri": [
+    "oltre 29.000 caselle migrate da aprile 2025",
+    "oltre 9 milioni di appuntamenti migrati, circa 14 milioni attesi",
+    "finestre di manutenzione 8-11/09/2025"
+   ],
+   "citazioni": [
+    {
+     "afferma": "ritardi inaccettabili per gli utenti",
+     "testo": "zu nicht mehr akzeptablen Verzögerungen in der Nutzung",
+     "rif": "p. 3"
+    },
+    {
+     "afferma": "volume di appuntamenti",
+     "testo": "Nach aktuellem Migrationsstand ist mit knapp 14 Millionen Kalendereinträgen zu rechnen.",
+     "rif": "p. 2"
+    }
+   ],
+   "pagine_lette": "1-4 (tutte)",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/umdruck-20-05245.pdf",
+   "sha256": "0e1561250e7d96b396d5ad9956f8452522ddf62597ed0717ad7b17cefa253518",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "16/09/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-UMDRUCK-20-5107",
+   "titolo": "Lettera del ministro Schrödter: Fehler im Rahmen der Migration (Umdruck 20/5107)",
+   "ente": "Staatskanzlei Schleswig-Holstein",
+   "paese": "DE",
+   "data": "2025-08-09",
+   "url": "https://web.archive.org/web/20260517025045/https://www.landtag.ltsh.de/infothek/wahl20/umdrucke/05100/umdruck-20-05107.pdf",
+   "tipo": "comunicazione del governo al parlamento",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Primo resoconto dell'errore del 7/08/2025 (800 caselle, posta assegnata a destinatari interni sbagliati, contenuti cancellati); tempi di indisponibilità per casella di pochi minuti, migrazione completa in 1-3 ore.",
+   "numeri": [
+    "800 caselle coinvolte su 11.000 migrate",
+    "casella non raggiungibile pochi minuti; migrazione 1-3 ore"
+   ],
+   "citazioni": [
+    {
+     "afferma": "caselle coinvolte",
+     "testo": "In diesem einzelnen Migrationsschritt am 7. August 2025 waren 800 Konten bei zuvor landesbehördenweit 11.000 erfolgreich migrierten Konten betroffen.",
+     "rif": "p. 2"
+    }
+   ],
+   "pagine_lette": "1-2 (tutte)",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/umdruck-20-05107.pdf",
+   "sha256": "9c733a971117ff01892b5c0b41fe0be8a01111439f8b30c0cadc883590bb3764",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "09/08/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-UMDRUCK-20-5509",
+   "titolo": "Migration der Landesverwaltung auf Open-Xchange, hier: Funktionale Erweiterungen, Arbeit der Taskforce (Umdruck 20/5509)",
+   "ente": "Staatskanzlei Schleswig-Holstein",
+   "paese": "DE",
+   "data": "2025-11-04",
+   "url": "https://web.archive.org/web/20261009090439/https://www.landtag.ltsh.de/infothek/wahl20/umdrucke/05500/umdruck-20-05509.pdf",
+   "tipo": "comunicazione del governo al parlamento",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Elenca le funzioni mancanti rispetto a Outlook e i tempi: caselle condivise ampliate, accesso tra contesti, drag & drop dalla web mail, console di amministrazione decentrata, assistente riunioni, risposte automatiche diverse interne/esterne, IA; integrazione OX-Nextcloud-OpenTalk; aggiornamenti mensili. La task force giustizia ha quasi chiuso le richieste.",
+   "numeri": [
+    "aggiornamenti OX mensili",
+    "console di amministrazione: pilota dal 1° trim. 2026, rollout 2° semestre 2026"
+   ],
+   "citazioni": [
+    {
+     "afferma": "console di amministrazione sviluppata dal produttore",
+     "testo": "Daher wird durch den Hersteller eine zentrale Administrations-Konsole umgesetzt.",
+     "rif": "p. 3"
+    },
+    {
+     "afferma": "task force giustizia",
+     "testo": "Mittlerweile wurden alle seitens der Justiz benannten priorisierten Anforderungen bearbeitet und nahezu vollständig abgearbeitet.",
+     "rif": "p. 5"
+    }
+   ],
+   "pagine_lette": "1-5 (tutte)",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/umdruck-20-05509.pdf",
+   "sha256": "4463a9a8f546fb0e73892e2afe6a0a0963982f24007c8d7703af5e2abaea207d",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "04/11/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-UMDRUCK-20-6328",
+   "titolo": "Sachstandsbericht zum Stand der Einführung von Open-Xchange in der Landesverwaltung (Umdruck 20/6328)",
+   "ente": "Staatskanzlei Schleswig-Holstein",
+   "paese": "DE",
+   "data": "2026-03-19",
+   "url": "https://web.archive.org/web/20261009055959/https://www.landtag.ltsh.de/infothek/wahl20/umdrucke/06300/umdruck-20-06328.pdf",
+   "tipo": "comunicazione del governo al parlamento",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Migrazione chiusa il 2/10/2025, progetto chiuso il 31/01/2026, esercizio stabile; progetto successivo di 40 pacchetti (22 nuove funzioni). Funzioni ancora mancanti: caselle condivise 3.0, deleghe, ripristino oggetti, rubriche, cifratura/firma in OX (VSA, certificazione BSI), drag & drop, Thunderbird su Linux, integrazioni Nextcloud/OpenTalk/IA.",
+   "numeri": [
+    "circa 30.000 postazioni",
+    "oltre 40.000 caselle",
+    "40 pacchetti di lavoro: 6 gestione, 4 esercizio, 8 integrazione, 22 funzioni",
+    "41 piccoli miglioramenti"
+   ],
+   "citazioni": [
+    {
+     "afferma": "dimensione",
+     "testo": "auf allen rund 30.000 Arbeitsplätzen der Landesverwaltung mit deutlich über 40.000 Postfächern",
+     "rif": "p. 1"
+    },
+    {
+     "afferma": "cifratura oggi fuori da OX",
+     "testo": "Aktuell wird Verschlüsselung nicht über Open-Xchange, sondern über Thunderbird in Kombination mit GPG4Win und Kleopatra bereitgestellt.",
+     "rif": "p. 3"
+    }
+   ],
+   "pagine_lette": "1-5 (tutte, senza l'allegato cronoprogramma)",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/umdruck-20-06328.pdf",
+   "sha256": "24fa542ae08850119d1eba082a30d42f983c7ac140bb925d175eb3472a562fae",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "19/03/2026",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-DRS-20-3831",
+   "titolo": "Kleine Anfrage Buchholz (FDP) e risposta: Ersatz von Microsoft OneNote durch die Nextcloud-Anwendung Kollektive (Drucksache 20/3831)",
+   "ente": "Landtag Schleswig-Holstein / Staatskanzlei",
+   "paese": "DE",
+   "data": "2025-12-05",
+   "url": "https://web.archive.org/web/20260314035803/https://www.landtag.ltsh.de/infothek/wahl20/drucks/03800/drucksache-20-03831.pdf",
+   "tipo": "interrogazione parlamentare con risposta del governo",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "OneNote 2016 disinstallato a ottobre 2025; Nextcloud Collectives copre solo l'uso come quaderno; 55 licenze OneNote (Office 2024) in deroga fino a fine 2026; le funzioni mancanti dipendono dal ciclo di sviluppo di Nextcloud GmbH.",
+   "numeri": [
+    "10 + 45 licenze OneNote in deroga fino a fine 2026"
+   ],
+   "citazioni": [
+    {
+     "afferma": "licenze in deroga",
+     "testo": "das Innenministerium hat 10 Lizenzen beantragt und genehmigt bekommen, im Bereich LKA/LPA wurden insgesamt 45 Lizenzen beantragt und genehmigt.",
+     "rif": "p. 2"
+    }
+   ],
+   "pagine_lette": "1-4 (tutte)",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/drucksache-20-03831.pdf",
+   "sha256": "e621571b9180c9030897f324bd691560004736ef725ef3ed6160449989c6610b",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "05/12/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-PI-250623-OPENTALK",
+   "titolo": "Open-Source-Videokonferenzlösung OpenTalk für alle Landesbehörden (comunicato)",
+   "ente": "Staatskanzlei Schleswig-Holstein",
+   "paese": "DE",
+   "data": "2025-06-23",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2025/cds/250623_cds_opentalk",
+   "tipo": "comunicato del governo",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Il Land usa OpenTalk per la videoconferenza in tutte le autorità: PoC di 6 mesi con oltre 200 utenti, avvio con circa 2.000 utenti, estensione entro fine 2025, esercizio nel Twin Data Center di Dataport certificato BSI, BITV 2.0.",
+   "numeri": [
+    "PoC 6 mesi, >200 utenti",
+    "circa 2.000 utenti all'avvio"
+   ],
+   "citazioni": [
+    {
+     "afferma": "utenti all'avvio",
+     "testo": "Damit erhalten zum Start circa 2.000 Mitarbeiterinnen und Mitarbeiter Zugriff auf eine datenschutzkonforme und sichere Alternative zu internationalen Anbietern.",
+     "rif": "testo"
+    }
+   ],
+   "pagine_lette": "tutta",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/PI-250623-opentalk.html",
+   "sha256": "797b9f368e6d88942aa4385b748f901bcf0b17e5adc2ee3a51ab7ee2c70508aa",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "23/06/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-PI-260919-LINUX",
+   "titolo": "Staatskanzlei auf Linux umgestellt (articolo, Open-Source-und-Linux-Tage Kiel)",
+   "ente": "Staatskanzlei Schleswig-Holstein",
+   "paese": "DE",
+   "data": "2026-09-19",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/III/260919_cds_linuxtage",
+   "tipo": "comunicato del governo",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Oltre 200 dipendenti della Staatskanzlei su Linux, circa 20 postazioni restano su Windows per procedure specialistiche; supporto Linux affidato a Gonicus con Dataport; poi gli altri ministeri.",
+   "numeri": [
+    ">200 utenti Linux",
+    "circa 20 postazioni non migrate"
+   ],
+   "citazioni": [
+    {
+     "afferma": "postazioni non migrate",
+     "testo": "Nur aktuell rund 20 Arbeitsplätze sind aufgrund bestehender technischer Abhängigkeiten, zum Beispiel in Fachverfahren, noch nicht umgestellt.",
+     "rif": "testo"
+    }
+   ],
+   "pagine_lette": "tutta",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/art-260919_cds_linuxtage.html",
+   "sha256": "35c6f34cb04ba9e94d1e19d8a4ba66af380f864d8344384b9dbc13d1d3159006",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "19/09/2026",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-PI-261214-OX-LEHRKRAEFTE",
+   "titolo": "Mehr als 30.000 Lehrkräfte nutzen Open-Xchange (articolo)",
+   "ente": "Staatskanzlei Schleswig-Holstein",
+   "paese": "DE",
+   "data": "2026-12-14",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/IV/261214_ox_lehrkraefte",
+   "tipo": "comunicato del governo",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "36.340 caselle degli insegnanti migrate a OX 8 in meno di 24 ore; 9 TB, 28 milioni di email; 255 caselle con ritocchi (0,7%). Ricorda OpenTalk per il video e Nextcloud al posto di SharePoint.",
+   "numeri": [
+    "36.340 caselle",
+    "9 TB",
+    "28 milioni email",
+    "309.000 appuntamenti",
+    "255 caselle con ritocchi (0,7%)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "videoconferenza",
+     "testo": "Bei den Videokonferenzen setzt das Land auf die Lösung OpenTalk.",
+     "rif": "testo"
+    }
+   ],
+   "pagine_lette": "tutta",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/art-261214_ox_lehrkraefte.html",
+   "sha256": "1117df0cc8dd25d8385d8a702a2b6dd7e20304eb784e9d4a5f85cc3c938f0110",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: governo (parte interessata).",
+   "verificato_il": "16/12/2026",
+   "data_it": "14/12/2026",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-TELEFONIE-HLD",
+   "titolo": "Neue Telefonie S.-H. – High-Level-Design (HLD) v1.0",
+   "ente": "Land Schleswig-Holstein (autore Dataport)",
+   "paese": "DE",
+   "data": "2023-06",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Service/Downloads/_dateien/high-level-design_projekt-neue-telefonie.pdf",
+   "tipo": "documento di progetto ufficiale",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Architettura OSKAR: Kamailio, RTPengine, Asterisk, MySQL, Homer/Icinga/Grafana; 450+ sedi, 45.000+ porte, 2.500 chiamate parallele; Softphone first; protezione alta, TLS 1.2 e SRTP; aggancio previsto a Jitsi e Matrix.",
+   "numeri": [
+    "450+ sedi",
+    "45.000+ porte telefoniche",
+    "2.500 chiamate parallele"
+   ],
+   "citazioni": [
+    {
+     "afferma": "dimensione",
+     "testo": "Telefonieports: ca. 45.000+.",
+     "rif": "§ 2.2, p. 6"
+    }
+   ],
+   "pagine_lette": "1-7, 16, 38, 44-45",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/telefonie-hld.pdf",
+   "sha256": "967fd93604280fc1a67331256230aa022bbf66dbbfbb91a5e6da6a2f5310572e",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: amministrazione e suo gestore.",
+   "verificato_il": "16/12/2026",
+   "data_it": "06/2023",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-DATAPORT-TED-433401-2026",
+   "titolo": "Bando Dataport: RV 3rd-Level-Support, Weiterentwicklung und Beratung +1.Linux Arbeitsplatz Distribution (TED 433401-2026)",
+   "ente": "Dataport AöR",
+   "paese": "DE",
+   "data": "2026-06-25",
+   "url": "https://ted.europa.eu/en/notice/433401-2026/pdf",
+   "tipo": "documento di gara",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "Accordo quadro di 2+1+1 anni per il supporto di terzo livello della distribuzione Linux del Land: crescita da 750 client al 31/12/2026 fino a 19.000 al 31/12/2029; gara aperta a più distribuzioni.",
+   "numeri": [
+    "750 client Linux al 31/12/2026",
+    "fino a 19.000 al 31/12/2029",
+    "durata 2 anni + 2 proroghe di 1 anno"
+   ],
+   "citazioni": [
+    {
+     "afferma": "piano dei client Linux",
+     "testo": "Das Mengengerüst der Clients ist anwachsend von planmäßig 750 Clients zum 31.12.2026 auf bis zu 19.000 Clients zum 31.12.2029.",
+     "rif": "§ 2.1, p. 1"
+    }
+   ],
+   "pagine_lette": "1-3",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/ted-433401-2026.pdf",
+   "sha256": "6eac251e7bd00eea4efb4316d6db233926e22caecf3a0a4ea72d5a8811daa8ba",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: amministrazione aggiudicatrice.",
+   "verificato_il": "16/12/2026",
+   "data_it": "25/06/2026",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-JUSTIZ-LAENDERBERICHT-2026",
+   "titolo": "Länderbericht über Informationstechnik in der Justiz des Landes Schleswig-Holstein (stato marzo 2026)",
+   "ente": "Ministero della giustizia S-H, per la BLK",
+   "paese": "DE",
+   "data": "2026-03",
+   "url": "https://www.justiz.de/laender-bund-europa/BLK/laenderberichte/schleswig_holstein.pdf",
+   "tipo": "rapporto ufficiale",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "LibreOffice e OX introdotti in giustizia nel 2025 con nuovi problemi di interoperabilità con procedure e fascicoli; videoconferenze giudiziarie con dOnlineZusammenarbeit (Jitsi Meet) di Dataport.",
+   "numeri": [],
+   "citazioni": [
+    {
+     "afferma": "interoperabilità",
+     "testo": "Diese Einführung stellte ihrerseits neue Anforderungen an die Interoperabilität der von der Justiz genutzten Fachverfahren und Aktensysteme.",
+     "rif": "§ 1, p. 2"
+    }
+   ],
+   "pagine_lette": "1-2, 8",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/land/justiz-laenderbericht-sh.pdf",
+   "sha256": "2fc9b778131feec01a9f8dccdec9ef37ac26aab6b6f059f7f46418c6f06869df",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "cautele": ". Autore: amministrazione.",
+   "verificato_il": "16/12/2026",
+   "data_it": "03/2026",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-PI-251204-LIBREOFFICE",
+   "titolo": "LibreOffice ersetzt Microsoft: Schon fast 80 Prozent der Arbeitsplätze auf quelloffene Office-Lösung umgestellt",
+   "ente": "Land Schleswig-Holstein, Staatskanzlei (Ministro per la digitalizzazione D. Schrödter)",
+   "paese": "DE",
+   "data": "2025-12-04",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2025/cds/251204_cds_open-source",
+   "tipo": "comunicato stampa del governo del Land",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "LibreOffice è lo standard vincolante dell'amministrazione del Land. Quasi l'80% delle postazioni (fuori dall'amministrazione fiscale) lavora già con LibreOffice; Microsoft Office e Outlook disinstallati o in disinstallazione. Circa il 20% resta in parte su Word/Excel per dipendenze dei Fachverfahren, con percorsi di migrazione concordati. Prima migrate quasi 44.000 caselle su Open-Xchange.",
+   "numeri": [
+    "quasi 80% delle postazioni su LibreOffice (esclusa l'amministrazione fiscale)",
+    "nuove licenze Microsoft sotto il 10% (esclusa l'amministrazione fiscale)",
+    "circa 20% delle postazioni ancora dipendenti in parte da Word/Excel",
+    "quasi 44.000 caselle di posta migrate su Open-Xchange"
+   ],
+   "citazioni": [
+    {
+     "afferma": "LibreOffice standard vincolante",
+     "testo": "Die Open-Source-Software LibreOffice ist der verbindliche Standard für Büroanwendungen in den Ressorts und Behörden des Landes.",
+     "rif": "paragrafo 1"
+    },
+    {
+     "afferma": "20% ancora su Word/Excel",
+     "testo": "Etwa 20 Prozent der Arbeitsplätze in der Landesverwaltung seien aktuell in Teilbereichen weiter auf Microsoft Office, wie Word oder Excel, angewiesen.",
+     "rif": "paragrafo 5"
+    },
+    {
+     "afferma": "nuove licenze sotto il 10%",
+     "testo": "Die Neu-Lizenzierungsrate liegt ohne Steuerverwaltung schon jetzt bei deutlich weniger als 10 Prozent",
+     "rif": "paragrafo 1"
+    }
+   ],
+   "pagine_lette": "tutto il comunicato",
+   "copia": "lavoro/riferimenti/verifica/pdf/casi/SH-PI-251204.html",
+   "sha256": "b1580814058932730089ffa6c655ca333ce08b5d21cf3bd84d2ac2ee6d6c0db2",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "04/12/2025",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-260707-ACCESS-A12",
+   "titolo": "Land löst Microsoft Access ab",
+   "ente": "Land Schleswig-Holstein, Staatskanzlei",
+   "paese": "DE",
+   "data": "2026-07-07",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/III/260707_abloesung_microsoft_access",
+   "tipo": "comunicato del governo del Land",
+   "indipendenza": "governo",
+   "autorevolezza": "A",
+   "verificato": "2026-12-16",
+   "sintesi": "S-H sostituisce Microsoft Access con la piattaforma low-code A12 di mgm technology partners: oltre 100 Fachverfahren basati su Access in dismissione graduale, parte già nel 2026. A12 gira nei centri dati di Dataport; mgm ha pubblicato le parti centrali sotto EUPL 1.2 (maggio 2026) su openCode e GitHub. Un centro di competenza low-code nella Staatskanzlei e formazione di 'citizen developer'.",
+   "numeri": [
+    "oltre 100 applicazioni Access in sostituzione",
+    "A12 parzialmente open source sotto EUPL 1.2 da maggio 2026"
+   ],
+   "citazioni": [
+    {
+     "afferma": "oltre 100 applicazioni Access sostituite",
+     "testo": "Die Landesverwaltung Schleswig-Holstein löst derzeit über 100 Microsoft Access-basierte Fachverfahren schrittweise ab",
+     "rif": "paragrafo 4"
+    },
+    {
+     "afferma": "A12 sotto EUPL",
+     "testo": "stellte mgm zentrale Bestandteile der A12-Plattform im Mai 2026 unter EUPL 1.2-Lizenz Open Source auf openCode und GitHub bereit.",
+     "rif": "paragrafo 5"
+    },
+    {
+     "afferma": "esercizio presso Dataport",
+     "testo": "Der Betrieb der A12-Plattform erfolgt digital-souverän in Rechenzentren des Landes-IT-Dienstleisters Dataport",
+     "rif": "paragrafo 4"
+    }
+   ],
+   "pagine_lette": "tutto il comunicato",
+   "copia": "lavoro/riferimenti/verifica/pdf/casi/SH-260707-access.html",
+   "sha256": "88c50512878a8290017d0b1d361c12050c3fd4e0bc229979322e18820c14a8a8",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "07/07/2026",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "DE-SH-ZIT-LINUX-2022",
+   "titolo": "Linux-Arbeitsplatz für die öffentliche Verwaltung (studio ZIT/Dataport, 2022)",
+   "ente": "Zentrales IT-Management Schleswig-Holstein (ZIT SH) con Dataport",
+   "paese": "DE",
+   "data": "2022",
+   "url": "https://schleswig-holstein.de/mm/downloads/LinuxArbeitsplatz/ZIT_LINUX_Studie_2022_WEB_barrierefrei.pdf",
+   "tipo": "studio",
+   "indipendenza": "governo",
+   "autorevolezza": "B",
+   "verificato": "2026-12-16",
+   "sintesi": "Studio tecnico sulla postazione Linux: gestione (TheForeman testato, Uyuni/SUSE Manager noto a Dataport), stampa con CUPS centrale, teleassistenza VNC, scelta della distribuzione tramite gara.",
+   "numeri": [
+    "circa 25.000 postazioni da gestire nel Land"
+   ],
+   "citazioni": [
+    {
+     "afferma": "strumento di gestione testato",
+     "testo": "In technischen Vorbetrachtungen wurde die Software TheForeman [Open-Source-Variante des Produkts \"Red Hat Satellite 6\"] getestet.",
+     "rif": "PDF p. 28"
+    },
+    {
+     "afferma": "scelta della distribuzione per gara",
+     "testo": "Die Entscheidung über die Distribution für den Linux-Arbeitsplatz wird zum Abschluss des Vergabeverfahrens durch Zuschlag auf das wirtschaftlichste Angebot",
+     "rif": "PDF p. 38"
+    }
+   ],
+   "pagine_lette": "18, 23, 26, 28, 30, 38",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/idos/zit-linux-studie-2022.pdf",
+   "sha256": "793c61cf884cdbfcc4aa076b1f7316e3867b3d031b62ab5545a47ac04e352688",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K",
+    "F"
+   ],
+   "uso": "Prova per la scheda «SH-STACK» del documento di riferimento su Microsoft 365 (#77): stato dei requisiti, adozione, costi.",
+   "verificato_il": "16/12/2026",
+   "data_it": "2022",
+   "metodo_nomi": [
+    "casi studio",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "ALT-SHSTACK-LISTINI",
+   "autorevolezza": "C",
+   "titolo": "Listini pubblici dei componenti dello stack S-H: Univention Nubus/UCS, XWiki SAS, Nextcloud Enterprise e Talk, Collabora Online, Element Server Suite, OpenTalk",
+   "ente": "Univention GmbH, XWiki SAS, Nextcloud GmbH, Collabora Productivity, Element, OpenTalk GmbH",
+   "paese": "UE",
+   "data": "2026-12-16",
+   "url": "https://www.univention.com/products/prices-and-subscriptions/",
+   "altri_url": [
+    {
+     "nome": "XWiki",
+     "url": "https://xwiki.com/en/pricing/"
+    },
+    {
+     "nome": "Nextcloud",
+     "url": "https://nextcloud.com/pricing/"
+    },
+    {
+     "nome": "Collabora",
+     "url": "https://www.collaboraoffice.com/subscriptions/"
+    },
+    {
+     "nome": "Element",
+     "url": "https://element.io/pricing"
+    },
+    {
+     "nome": "OpenTalk",
+     "url": "https://opentalk.eu/en"
+    }
+   ],
+   "tipo": "listino",
+   "indipendenza": "fornitore",
+   "ambito": "costi",
+   "copre": [],
+   "metodo": [
+    "C"
+   ],
+   "verificato": "2026-12-16",
+   "sintesi": "Il software è libero; si pagano abbonamenti di supporto. Prezzi pubblici per utente e anno solo per Univention, XWiki, Nextcloud, Collabora (fino a 99 utenti) e OpenTalk in cloud; Open-Xchange, Dovecot Pro ed Element Pro solo su richiesta.",
+   "numeri": [
+    "Univention Enterprise Subscription for Nubus da 35,00 €/utente/anno (prezzo consigliato)",
+    "XWiki Business 32,78 ed Enterprise 49,67 €/utente/anno nella fascia fino a 5.000 utenti (dal listino nella pagina); consulenza 1.200 €/giorno",
+    "Nextcloud Enterprise Standard 71,29, Premium 104,99, Ultimate 204,75 €/utente/anno da 100 utenti; Talk 42",
+    "OpenTalk cloud Standard 75, Premium 125 €/utente/anno"
+   ],
+   "citazioni": [
+    {
+     "afferma": "Univention da 35 €/utente/anno",
+     "testo": "from 35.00 € /net per user and year recommended retail price",
+     "rif": "Prices and subscriptions"
+    },
+    {
+     "afferma": "XWiki consulenza",
+     "testo": "1200 € / day",
+     "rif": "Additional services"
+    },
+    {
+     "afferma": "Element Pro a preventivo",
+     "testo": "Priced per seat/month",
+     "rif": "Pricing plans, Enterprise"
+    }
+   ],
+   "uso": "Voce canone del TCO di SH-STACK.",
+   "cautele": "Prezzi di listino per enti piccoli e medi; per migliaia di utenti si tratta. Componenti senza prezzo pubblico non inclusi.",
+   "pagine_lette": "pagine dei listini indicate",
+   "copia": "lavoro/riferimenti/kb/pdf/sh-stack/ (idos, nextcloud, office, comms)",
+   "verificato_il": "16/12/2026",
+   "data_it": "16/12/2026",
+   "metodo_nomi": [
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "id": "OPENDESK-DOCS-ENTERPRISE",
+   "titolo": "openDesk Enterprise Edition (Operations documentation)",
+   "ente": "ZenDiS GmbH",
+   "paese": "DE",
+   "data": "2026-12",
+   "url": "https://docs.opendesk.eu/operations/enterprise/",
+   "tipo": "documentazione del produttore",
+   "indipendenza": "fornitore",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "autorevolezza": "C",
+   "pagine_lette": "pagina intera",
+   "sintesi": "Elenca le differenze tra Community ed Enterprise Edition: moduli chiusi o non pubblici (marchio Collabora, Element Server Suite Pro, Nextcloud Guard, OX Pro, Dovecot Pro), funzioni solo EE e chiavi di licenza. Il passaggio da CE a EE non è supportato.",
+   "numeri": [
+    "OX App Suite Core Middleware: codice proprietario <10%",
+    "Dovecot Pro: moduli chiusi circa 15% del codice"
+   ],
+   "citazioni": [
+    {
+     "afferma": "OX Pro meno del 10% proprietario",
+     "testo": "The amount of code, that is not open source and has a proprietary license, is <10%.",
+     "rif": "§ OX App Suite"
+    },
+    {
+     "afferma": "Dovecot Pro circa 15% chiuso",
+     "testo": "The additional modules make up about 15% of the overall Dovecot Pro code and are subject to a closed source license.",
+     "rif": "§ OX Dovecot"
+    },
+    {
+     "afferma": "EE raccomandata in produzione",
+     "testo": "openDesk Enterprise Edition is recommended for production use.",
+     "rif": "§ Overview"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/opendesk/enterprise.html",
+   "sha256": "b1da183b0cc252e9b12588deda2c4cadeb5be6b19d1e5acb909327f04e2f5adb",
+   "uso": "Stato open core di openDesk e funzioni solo a pagamento nella matrice.",
+   "cautele": "Documentazione del produttore: vale solo per le caratteristiche del prodotto.",
+   "verificato_il": "16/12/2026",
+   "data_it": "12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "OPENDESK-DOCS-OPERATIONS",
+   "titolo": "openDesk Operations documentation: Introduction, Scaling, AI, Permissions, Data Storage, Monitoring",
+   "ente": "ZenDiS GmbH",
+   "paese": "DE",
+   "data": "2026-12",
+   "url": "https://docs.opendesk.eu/operations/introduction/",
+   "altri_url": [
+    {
+     "nome": "Scaling",
+     "url": "https://docs.opendesk.eu/operations/scaling/"
+    },
+    {
+     "nome": "AI",
+     "url": "https://docs.opendesk.eu/operations/ai/"
+    },
+    {
+     "nome": "Roles & Permissions",
+     "url": "https://docs.opendesk.eu/operations/permissions/"
+    },
+    {
+     "nome": "Data Storage",
+     "url": "https://docs.opendesk.eu/operations/data-storage/"
+    },
+    {
+     "nome": "Monitoring",
+     "url": "https://docs.opendesk.eu/operations/monitoring/"
+    }
+   ],
+   "tipo": "documentazione del produttore",
+   "indipendenza": "fornitore",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "autorevolezza": "C",
+   "pagine_lette": "pagine intere elencate",
+   "sintesi": "Componenti, versioni e licenze della v1.21.1; dimensionamento indicativo; IA solo con un servizio LLM esterno in Collabora e Notes; ruoli e permessi (niente ruoli temporanei, audit di Nubus non ancora disponibile).",
+   "numeri": [
+    "Collabora: 1 vCPU ogni 15 utenti attivi (Scaling)",
+    "Open-Xchange: circa 10 vCPU, 58 GB RAM, 660 GB per circa 200 utenti (Scaling)",
+    "Jitsi: un videobridge ogni 200 utenti contemporanei (Scaling)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "nessun ruolo temporaneo",
+     "testo": "Currently, the temporary assignment of roles is not supported.",
+     "rif": "Permissions, § Delegation"
+    },
+    {
+     "afferma": "nessun modello di IA incluso",
+     "testo": "openDesk does not ship a bundled AI backend of any kind",
+     "rif": "AI, § Overview"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/opendesk/introduction.html, op-*.html",
+   "sha256": "8a8f4f1b064c49f22963beb7440788495dab6413dd0a3400e7de151b89692f3a",
+   "uso": "Fonte C della matrice per componenti, IA, permessi, dimensionamento.",
+   "cautele": "Documentazione del produttore.",
+   "verificato_il": "16/12/2026",
+   "data_it": "12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "OPENDESK-CONFIG-1211",
+   "titolo": "openDesk v1.21.1: functional.yaml.gotmpl, images.yaml.gotmpl e CHANGELOG",
+   "ente": "ZenDiS GmbH (repository openCode)",
+   "paese": "DE",
+   "data": "2026-12-09",
+   "url": "https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/helmfile/environments/default/functional.yaml.gotmpl",
+   "altri_url": [
+    {
+     "nome": "CHANGELOG",
+     "url": "https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/CHANGELOG.md"
+    },
+    {
+     "nome": "images.yaml.gotmpl",
+     "url": "https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/helmfile/environments/default/images.yaml.gotmpl"
+    },
+    {
+     "nome": "Release Matrix",
+     "url": "https://releases.opendesk.eu/"
+    }
+   ],
+   "tipo": "codice e configurazione del produttore",
+   "indipendenza": "fornitore",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "autorevolezza": "C",
+   "pagine_lette": "file interi",
+   "sintesi": "Opzioni supportate e valori predefiniti di openDesk 1.21.1: quote di 1 GB, posta fino a 25 MB, IMAP/POP/SMTP spenti, condivisione esterna spenta, presenza spenta, macro spente, ODF predefinito, prenotazioni OX spente, 2FA TOTP, password di 14 caratteri. Il CHANGELOG data le funzioni (dial-in 1.1.2, liste 1.11.0, Element Call 1.19.0, booking 1.21.0, passkey disattivate 1.21.0).",
+   "numeri": [
+    "maxSize posta: 25 MB",
+    "quota predefinita posta e file: 1 GB",
+    "password minima: 14 caratteri"
+   ],
+   "citazioni": [
+    {
+     "afferma": "posta massima 25 MB",
+     "testo": "Define the maximum size for emails (including their attachments) in Megabyte",
+     "rif": "functional.groupware.mail.maxSize"
+    },
+    {
+     "afferma": "passkey disattivate",
+     "testo": "Update to 1.24.2 and disable new passkeys feature",
+     "rif": "CHANGELOG 1.21.0"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/opendesk/functional.yaml.gotmpl (sha256 3b42def7…), CHANGELOG.md (8a333a92…), images.yaml.gotmpl (5fba967c…)",
+   "sha256": "3b42def799d670affb836428c2d6c322ee3a064011d2fe364398f220dd62919a",
+   "uso": "Fonte C più precisa per le funzioni presenti e i loro valori predefiniti.",
+   "cautele": "Configurazione, non prova d'uso: la presenza di un'opzione non dimostra che funzioni come richiesto.",
+   "verificato_il": "16/12/2026",
+   "data_it": "09/12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "OPENDESK-FAQ",
+   "titolo": "Frequently asked questions about openDesk",
+   "ente": "ZenDiS GmbH",
+   "paese": "DE",
+   "data": "2026-12",
+   "url": "https://www.opendesk.eu/en/faq",
+   "tipo": "documentazione del produttore",
+   "indipendenza": "fornitore",
+   "ambito": "costi",
+   "copre": [],
+   "metodo": [
+    "P",
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "autorevolezza": "C",
+   "pagine_lette": "pagina intera",
+   "sintesi": "CE gratuita su openCode; EE con prezzo su richiesta e sconti di volume; SaaS in Germania presso partner secondo BSI C5; acquisto dei comuni tramite govdigital; archiviazione a norma e collegamento ai procedimenti non ancora disponibili.",
+   "citazioni": [
+    {
+     "afferma": "prezzo EE su richiesta",
+     "testo": "Custom-tailored offers and pricing details are available on request.",
+     "rif": "FAQ «How much does openDesk cost…»"
+    },
+    {
+     "afferma": "archiviazione a norma assente",
+     "testo": "Integrated audit-proof archiving is not yet part of openDesk",
+     "rif": "FAQ «What integration options…»"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/opendesk/faq.html",
+   "sha256": "0dcb771a4c41bf69b28a3d3c11ca7285822fc11b8e1648c467614b97c7003a39",
+   "uso": "Modello di licenza, ospitalità SaaS e limiti dichiarati.",
+   "cautele": "Testo promozionale in parte; usato solo per affermazioni sul prodotto.",
+   "verificato_il": "16/12/2026",
+   "data_it": "12/2026",
+   "metodo_nomi": [
+    "prove d'uso",
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "OPENDESK-BARRIEREFREIHEIT",
+   "titolo": "openDesk – Barrierefreiheit (stato delle prove)",
+   "ente": "ZenDiS GmbH",
+   "paese": "DE",
+   "data": "2024-07",
+   "url": "https://docs.opendesk.eu/legal/barrierefreiheit",
+   "tipo": "dichiarazione del produttore",
+   "indipendenza": "fornitore",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "autorevolezza": "C",
+   "pagine_lette": "pagina intera",
+   "sintesi": "Risultati dell'ultima prova di accessibilità (07/2024) secondo BITV 2.0 ed EN 301 549 v3.2.1, per applicazione: in totale 70% superato, 12% IWB, 17% non superato.",
+   "numeri": [
+    "totale 70% superato, 17% non superato (07/2024)",
+    "Videokonferenz 66%, Projekte 58%, Portal 79%"
+   ],
+   "citazioni": [
+    {
+     "afferma": "data dell'ultima prova",
+     "testo": "Die folgende Tabelle zeigt den Stand der letzten Prüfung in 07/2024.",
+     "rif": "§ Aktueller Stand"
+    }
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/opendesk/legal-barrierefreiheit.html",
+   "sha256": "bb7164029c070dbd07e35e8cd255c2a7afb75727daa68af39573e91c3f0aa462",
+   "uso": "Requisito SIC-28.",
+   "cautele": "Autodichiarazione; il significato di «IWB» non è spiegato nella pagina [da verificare]; prova di oltre due anni fa.",
+   "verificato_il": "16/12/2026",
+   "data_it": "07/2024",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "IT-ACN-CATALOGO-OPENDESK",
+   "titolo": "Catalogo ACN delle infrastrutture digitali e dei servizi cloud: ricerca di openDesk e dei suoi componenti",
+   "ente": "Agenzia per la cybersicurezza nazionale",
+   "paese": "IT",
+   "data": "2026-12-16",
+   "url": "https://www.acn.gov.it/portale/catalogo-delle-infrastrutture-digitali-e-dei-servizi-cloud",
+   "tipo": "registro di un'autorità",
+   "indipendenza": "autorità",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "K"
+   ],
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "pagine_lette": "estratto CSV completo (2.386 schede) e ricerche per nome",
+   "sintesi": "Nessuna scheda per openDesk. Qualificati come servizi separati alcuni componenti (Nextcloud, Collabora, Element/Matrix) di fornitori italiani e piattaforme Kubernetes gestite su cui si può ospitare openDesk.",
+   "numeri": [
+    "openDesk: 0 schede",
+    "CONTINUITY S.R.L.: SA-7830 Nextcloud, SA-7866 Collabora, SA-7871 Element/Matrix, livello 1, scadenza 16/09/2029",
+    "Kubernetes: PA-4039 Aruba (liv. 1), PA-3365 Dinova (liv. 1), PA-2273 Fastweb (liv. 2)"
+   ],
+   "copia": "locale: lavoro/riferimenti/kb/pdf/alternative/acn_schede.csv",
+   "sha256": "63ab982bfbdb4c2eca2d9855b25c1309f4725727a607f1b42b64f375f66b7664",
+   "uso": "Requisiti SIC-22 e SIC-24; scheda qualificazione_acn.",
+   "cautele": "Il catalogo cambia: ripetere la ricerca prima dell'uso.",
+   "verificato_il": "16/12/2026",
+   "data_it": "16/12/2026",
+   "metodo_nomi": [
+    "casi studio"
+   ]
+  },
+  {
+   "id": "ICC-OPENDESK-STAMPA",
+   "titolo": "Corte penale internazionale: passaggio da Microsoft Office a openDesk (notizie di stampa)",
+   "ente": "stampa (Handelsblatt, heise, The Register)",
+   "paese": "NL",
+   "data": "2025-10-31",
+   "url": "https://www.theregister.com/2025/10/31/international_criminal_court_ditches_office/",
+   "tipo": "stampa",
+   "indipendenza": "stampa",
+   "ambito": "casi",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "K"
+   ],
+   "verificato": false,
+   "autorevolezza": "D",
+   "sintesi": "La stampa riporta che la Corte sostituirà Office con openDesk su circa 1.800 postazioni. Nessuna fonte primaria: il bilancio 2026 della Corte (ICC-ASP/24/10) non nomina openDesk (verifica di casi-prezzi.md, K7).",
+   "uso": "Solo contesto; non regge affermazioni.",
+   "cautele": "Fonte D: non citare come fatto.",
+   "verificato_il": "",
+   "data_it": "31/10/2025",
+   "metodo_nomi": [
+    "casi studio"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "autorità",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "S",
+    "C"
+   ],
+   "id": "IT-ACN-SA2270",
+   "titolo": "ACN, Catalogo dei servizi cloud, scheda SA-2270 «ZEXTRAS CARBONIO – POSTA ELETTRONICA E COLLABORAZIONE»",
+   "ente": "Agenzia per la cybersicurezza nazionale (scheda proposta da Studio Storti Srl)",
+   "data": "2025-06-11",
+   "url": "https://www.acn.gov.it/portale/w/sa-2270",
+   "tipo": "atto di qualificazione",
+   "pagine_lette": "scheda intera",
+   "copia": "lavoro/riferimenti/kb/pdf/acn/det/SA-2270.html",
+   "sha256": "9973dc8fd7d9f758a5c91f2e22fbb125f6afa9f7a1502104bfe6a92098c2a3bf",
+   "sintesi": "Unico servizio Carbonio qualificato ACN: Studio Storti, livello 1 (dati ordinari), valido fino all'11/06/2028, su infrastruttura Amazon Web Services. Le caratteristiche sono scritte dal fornitore; le certificazioni ISO sono di Studio Storti.",
+   "numeri": [
+    "livello 1; validità 11/06/2025–11/06/2028",
+    "infrastruttura AWS IA-804"
+   ],
+   "citazioni": [
+    {
+     "afferma": "servizio su AWS",
+     "testo": "Il servizio è appoggiato su infrastruttura forniti dal CSP Amazon Web Services IA-804",
+     "rif": "Standard tecnici"
+    }
+   ],
+   "uso": "Qualificazione ACN e sovranità dell'alternativa Carbonio.",
+   "cautele": "Il testo delle funzioni è del fornitore (vale come C). Livello 1: non ammesso per dati critici.",
+   "verificato_il": "16/12/2026",
+   "data_it": "11/06/2025",
+   "metodo_nomi": [
+    "sovranità e giurisdizione",
+    "costo complessivo (TCO)"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "centrale di committenza",
+   "ambito": "italia",
+   "copre": [
+    "m365",
+    "gw"
+   ],
+   "metodo": [
+    "C",
+    "K"
+   ],
+   "id": "IT-CONSIP-PRINCO2-GUIDA",
+   "titolo": "Consip, Public Cloud SaaS – Produttività individuale e Collaboration 2, Guida all'Accordo quadro (acquisto a catalogo)",
+   "ente": "Consip S.p.A.",
+   "data": "2025-01-31",
+   "url": "https://www.acquistinretepa.it/vetrineservices/getDocument?id=63d8995e59d8864d",
+   "tipo": "documento di gara",
+   "pagine_lette": "pp. 1-10",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/adozione/airpa_princo2_63d8995e59d8864d.pdf",
+   "sha256": "bb4b794cfb42afd9df98e7cbf5658d373680a43386f0a2fe7454a1477ec23aab",
+   "sintesi": "Tabella dei prodotti dei quattro aggiudicatari di PRINCO 2: Converge offre Zextras Carbonio (mail, files, chat), Fastweb Zimbra, Postel Microsoft, TIM Google.",
+   "numeri": [
+    "4 aggiudicatari; durata AQ 18 mesi (§ 2.2)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "Carbonio in convenzione Consip",
+     "testo": "ZEXTRAS CARBONIO mail … ZEXTRAS CARBONIO files … ZEXTRAS CARBONIO chat",
+     "rif": "§ 2.1, p. 8"
+    }
+   ],
+   "uso": "Prova che Carbonio è acquistabile da Consip, accanto a Microsoft e Google.",
+   "cautele": "I prezzi sono nell'allegato «Corrispettivi e tariffe», non letto.",
+   "verificato_il": "16/12/2026",
+   "data_it": "31/01/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "casi studio"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "governo",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "id": "IT-SIRACUSA-3846-2024",
+   "titolo": "Comune di Siracusa, determinazione 3846 del 22/08/2024, rinnovo Zextras Carbonio SaaS ACN",
+   "ente": "Comune di Siracusa",
+   "data": "2024-08-22",
+   "url": "https://portalepa.comune.siracusa.it/openweb/portal/doc.php?id=pfile%7Cid%7C59140%7C2024-12-17T13%3A44%3A49%7Cfile",
+   "tipo": "determina",
+   "pagine_lette": "pp. 1-3",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/adozione/siracusa_3846_2024.pdf",
+   "sha256": "a6b947c47adf6c063ddf34aa715b802f747847f769e2ebe657599e7e49147d42",
+   "sintesi": "Il Comune usa Carbonio SaaS ACN di Studio Storti al posto di Zimbra dal 27/04/2023 e rinnova per tre anni.",
+   "dati_costo": [
+    {
+     "voce": "canone Carbonio SaaS ACN",
+     "valore": 13000,
+     "unita": "EUR",
+     "periodo": "per anno, IVA esclusa",
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 2"
+    }
+   ],
+   "citazioni": [
+    {
+     "afferma": "13.000 € l'anno",
+     "testo": "rinnovo del servizio Zextras Carbonio SaaS ACN … per un canone annuo di € 13.000,00 (I.V.A.esclusa)",
+     "rif": "p. 2"
+    }
+   ],
+   "uso": "Caso italiano di Carbonio con prezzo.",
+   "cautele": "Numero di caselle non indicato; CIG B295DD317F.",
+   "verificato_il": "16/12/2026",
+   "data_it": "22/08/2024",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "governo",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "id": "IT-COLLEGNO-1455-2023",
+   "titolo": "Comune di Collegno, determinazione 1455 del 14/12/2023, posta Zimbra&Zextras o Carbonio SaaS ACN",
+   "ente": "Comune di Collegno",
+   "data": "2023-12-14",
+   "url": "https://collegno.soluzionipa.it/openweb/portal/getDoc.php?t=downloadExt&f=documenti%2F8115_DeterminaImpegnoeAccertame_1702629683.pdf.p7m",
+   "tipo": "determina",
+   "pagine_lette": "pp. 1-4",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/adozione/collegno_det.pdf",
+   "sha256": "fcf0ccea6daf53cec2cb683338135120e8d42b9e5ab6417b724606cd7d0801ac",
+   "sintesi": "500 caselle con funzione Files di Carbonio, SaaS qualificato ACN tramite ISPIRO, 3 anni fino al 31/12/2026.",
+   "dati_costo": [
+    {
+     "voce": "canone SaaS 500 caselle",
+     "valore": 6800,
+     "unita": "EUR",
+     "periodo": "per anno, IVA esclusa",
+     "postazioni": 500,
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 2"
+    }
+   ],
+   "citazioni": [
+    {
+     "afferma": "500 caselle Carbonio",
+     "testo": "Zextras Carbonio SaaS ACN Funzione FILES (500 caselle suddivise per categoria - Carbonio)",
+     "rif": "p. 2"
+    }
+   ],
+   "uso": "Prezzo per utente di Carbonio SaaS: 13,60 €/anno.",
+   "cautele": "Il testo lascia la scelta tra Zimbra&Zextras e Carbonio; CIG Z743DB6399.",
+   "verificato_il": "16/12/2026",
+   "data_it": "14/12/2023",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "governo",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "id": "IT-MODUGNO-1968-2025",
+   "titolo": "Comune di Modugno, determinazione RG 1968 del 05/11/2025, posta in cloud Carbonio",
+   "ente": "Comune di Modugno",
+   "data": "2025-11-05",
+   "url": "https://servizi.comune.modugno.ba.it/openweb/portal/doc.php?id=pfile%7Cid%7C11277%7C2025-11-23T17%3A04%3A13%7Cfile",
+   "tipo": "determina",
+   "pagine_lette": "pp. 1-4",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/adozione/modugno_1968_2025.pdf",
+   "sha256": "ed7c4605ff7aa48755c0726d3b7ae2d274e37449d9f615fbeb2150e212d8ff71",
+   "sintesi": "Passaggio da Zimbra a Carbonio SaaS (Studio Storti) per 2026–2028, trattativa diretta MePA con due preventivi.",
+   "dati_costo": [
+    {
+     "voce": "canoni Carbonio 2026-2028",
+     "valore": 23949,
+     "unita": "EUR",
+     "periodo": "3 anni, IVA esclusa",
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 2"
+    }
+   ],
+   "citazioni": [
+    {
+     "afferma": "Carbonio evoluzione di Zimbra",
+     "testo": "la piattaforma Zextras Carbonio è una evoluzione dell'attuale piattaforma Zimbra già in uso all'ente",
+     "rif": "p. 2"
+    }
+   ],
+   "uso": "Caso recente di Carbonio.",
+   "cautele": "Caselle non indicate; CIG B8D6B2DFE9.",
+   "verificato_il": "16/12/2026",
+   "data_it": "05/11/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "governo",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "id": "IT-OSTUNI-1647-2022",
+   "titolo": "Comune di Ostuni, determinazione 1647 del 09/11/2022, Zimbra OSE con Zextras Suite SaaS",
+   "ente": "Comune di Ostuni",
+   "data": "2022-11-09",
+   "url": "https://ostuni.portaleamministrazionetrasparente.it/moduli/downloadFile.php?file=oggetto_allegati/223131019090O__OAO20221647D.PDF",
+   "tipo": "determina",
+   "pagine_lette": "pp. 1-4",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/adozione/ostuni_AO20221647D.pdf",
+   "sha256": "d5a5ee5470e5e17ddc316973e88b737cfe2a5c596bdbc6893f935615725ac727",
+   "sintesi": "250 licenze Zimbra + Zextras Suite in SaaS (Studio Storti), 24 mesi, migrazione inclusa.",
+   "dati_costo": [
+    {
+     "voce": "servizio SaaS 250 caselle con migrazione",
+     "valore": 9800,
+     "unita": "EUR",
+     "periodo": "24 mesi, IVA esclusa",
+     "postazioni": 250,
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 2"
+    }
+   ],
+   "citazioni": [
+    {
+     "afferma": "250 licenze",
+     "testo": "sistema Zimbra Open source con Zextras Suite con nr. 250 licenze",
+     "rif": "p. 2"
+    }
+   ],
+   "uso": "19,60 €/casella/anno.",
+   "cautele": "Generazione precedente a Carbonio; CIG Z593847386.",
+   "verificato_il": "16/12/2026",
+   "data_it": "09/11/2022",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "governo",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "id": "IT-IMPERIA-1391-2019",
+   "titolo": "Comune di Imperia, determinazione dirigenziale 1391 del 04/11/2019, Zimbra & Zextras cloud",
+   "ente": "Comune di Imperia",
+   "data": "2019-11-04",
+   "url": "https://trasparenza.comune.imperia.it/download/210990.html",
+   "tipo": "determina",
+   "pagine_lette": "pp. 1-4",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/adozione/imperia_det_1391_2019.pdf",
+   "sha256": "57cb0165de03a992340dd7f7e664026495b12f46037895c4da722bb383294457",
+   "sintesi": "350 caselle SaaS Zimbra & Zextras (Studio Storti) per 2020–2022, dopo aver scartato la convenzione Consip PEL.",
+   "dati_costo": [
+    {
+     "voce": "servizio SaaS 350 caselle",
+     "valore": 6000,
+     "unita": "EUR",
+     "periodo": "3 anni, IVA esclusa",
+     "postazioni": 350,
+     "tipo_cifra": "aggiudicata",
+     "rif": "p. 3"
+    }
+   ],
+   "citazioni": [
+    {
+     "afferma": "350 caselle",
+     "testo": "350 MBX, 960 GB STORAGE, Antivirus/Antispam e Suite collaborativa",
+     "rif": "p. 3"
+    }
+   ],
+   "uso": "Prezzo basso di riferimento (5,71 €/casella/anno).",
+   "cautele": "Generazione precedente; CIG Z772A6237A.",
+   "verificato_il": "16/12/2026",
+   "data_it": "04/11/2019",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "governo",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "id": "IT-DIFESA-ZIMBRA-2017",
+   "titolo": "Ministero della Difesa, completamento del sistema di posta elettronica e UC&C dell'Esercito su Zimbra (relazione e determina a contrarre, 2017)",
+   "ente": "Ministero della Difesa",
+   "data": "2017-11",
+   "url": "https://www.difesa.it/assets/allegati/1471/6f7591ce-3561-4786-b574-43e6dfc9b773.pdf",
+   "tipo": "determina",
+   "pagine_lette": "pp. 1-3",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/adozione/difesa_esercito_zimbra_2017.pdf",
+   "sha256": "24d16411960a900cf5eb250837e1d785dab9b76c2b21d54bd70125ee9ad06a23",
+   "sintesi": "L'Esercito usa Zimbra: 8.050 utenti su Network Edition e gli altri su Zimbra libero; contratto da 397.540,98 € + IVA.",
+   "dati_costo": [
+    {
+     "voce": "completamento piattaforma Zimbra",
+     "valore": 397540.98,
+     "unita": "EUR",
+     "periodo": "una tantum, IVA esclusa",
+     "tipo_cifra": "base d'asta",
+     "rif": "p. 1"
+    }
+   ],
+   "citazioni": [
+    {
+     "afferma": "8.050 utenti NE",
+     "testo": "solo 8.050 utenti sono asserviti alla versione \"Network Edition\" (NE)",
+     "rif": "p. 1"
+    }
+   ],
+   "uso": "La più grande adozione pubblica italiana di Zimbra da atto.",
+   "cautele": "Zimbra, non Carbonio; CIG non leggibile.",
+   "verificato_il": "16/12/2026",
+   "data_it": "11/2017",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "governo",
+   "ambito": "italia",
+   "copre": [],
+   "metodo": [
+    "C",
+    "U"
+   ],
+   "id": "IT-ISTAT-167-2025",
+   "titolo": "ISTAT, DAC 167 del 18/03/2025 e DAC 231 del 10/04/2024, assistenza e licenze Zimbra",
+   "ente": "Istituto nazionale di statistica",
+   "data": "2025-03-18",
+   "url": "https://www.istat.it/wp-content/uploads/2025/02/DAC-167-del-18-03-2025.pdf",
+   "tipo": "determina",
+   "pagine_lette": "pp. 1-4 di entrambe",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/adozione/istat_DAC-167-del-18-03-2025.pdf",
+   "sha256": "869f364a5232a5f39736040163c23aae454a4e467433fa3169fc5d5dfba587a2",
+   "altri_url": [
+    {
+     "nome": "DAC 231/2024",
+     "url": "https://www.istat.it/wp-content/uploads/2024/03/DAC-231-del-10-04-2024.pdf"
+    }
+   ],
+   "sintesi": "Circa 3.700 caselle Zimbra (325 Pro, 3.375 Standard, licenze accademiche) con assistenza di Ilger.com; RDO MePA 2025 con un solo offerente.",
+   "dati_costo": [
+    {
+     "voce": "assistenza e licenze Zimbra",
+     "valore": 18296,
+     "unita": "EUR",
+     "periodo": "12 mesi, IVA esclusa",
+     "postazioni": 3700,
+     "tipo_cifra": "aggiudicata",
+     "rif": "DAC 167/2025"
+    }
+   ],
+   "citazioni": [
+    {
+     "afferma": "3.375 caselle Standard",
+     "testo": "ZCS Academic. STD+Mobile Standard Support … 3375 caselle posta",
+     "rif": "DAC 231/2024, p. 3"
+    }
+   ],
+   "uso": "Costo di supporto e licenze in casa per un ente nazionale.",
+   "cautele": "Prezzi accademici; Zimbra Network Edition, non Carbonio.",
+   "verificato_il": "16/12/2026",
+   "data_it": "18/03/2025",
+   "metodo_nomi": [
+    "costo complessivo (TCO)",
+    "costo di uscita e lock-in"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "autorità",
+   "ambito": "italia",
+   "copre": [
+    "m365"
+   ],
+   "metodo": [
+    "U",
+    "K"
+   ],
+   "id": "IT-ANAC-ZIMBRA-M365",
+   "titolo": "ANAC, banca dati contratti pubblici: CIG 2025–2026 per migrare la posta da Zimbra a Microsoft 365",
+   "ente": "Autorità nazionale anticorruzione (dati delle stazioni appaltanti)",
+   "data": "2026",
+   "url": "https://dati.anticorruzione.it/opendata",
+   "tipo": "banca dati",
+   "pagine_lette": "estrazione in lavoro/riferimenti/candidati.csv",
+   "sintesi": "Dieci affidamenti 2025–2026 per spostare la posta da Zimbra a Microsoft 365 (Reggio Emilia, ASL Roma 1, Gubbio, Provincia di Brescia, AOU e AUSL di Modena, Rivieracqua, Desenzano, Finaosta, ASP Ambito 9), circa 514.000 € in tutto.",
+   "numeri": [
+    "CIG BB7B260614 (68.990 €), B7B5C9A4AE (120.000 €), B9A89F401F (35.890 €), BA66AAC7EB (66.500 €), BC8C6911FC (63.990,50 €), BC660DADDF (40.164,25 €), B92AABEEE8 (61.142,32 €, 300 caselle), B67E0D8D83, B7D2887F9D, BCF4BCAE6A"
+   ],
+   "uso": "Rischio di abbandono di Zimbra e ordine di grandezza del costo d'uscita da una piattaforma Zimbra.",
+   "cautele": "Gli atti con i motivi non sono stati trovati; gli importi includono a volte le licenze Microsoft.",
+   "verificato_il": "16/12/2026",
+   "data_it": "2026",
+   "metodo_nomi": [
+    "costo di uscita e lock-in",
+    "casi studio"
+   ]
+  },
+  {
+   "paese": "FR",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "parlamento",
+   "ambito": "casi",
+   "copre": [],
+   "metodo": [
+    "U",
+    "C",
+    "S"
+   ],
+   "id": "FR-AN-CENUM-24-2026",
+   "titolo": "Assemblée nationale, commission d'enquête, compte rendu n° 24 du 9 avril 2026",
+   "ente": "Assemblée nationale (audizioni di Éducation nationale e Ministère de l'intérieur)",
+   "data": "2026-04-09",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526024_compte-rendu.pdf",
+   "tipo": "atti parlamentari",
+   "pagine_lette": "audizioni Le Baron e Weill",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/storia/an-l17cenum2526024.pdf",
+   "sha256": "0ea5ed117d6415524844aac68063eab13fa7530656ca328d55c4b9109722cc34",
+   "sintesi": "L'Éducation nationale offre posta Zimbra a 1,2 milioni di persone (420.000 caselle attive) a circa 2 € per casella l'anno; il Ministero dell'interno avverte sul rischio dell'open core.",
+   "dati_costo": [
+    {
+     "voce": "costo della posta Zimbra per casella",
+     "valore": 2,
+     "unita": "EUR",
+     "periodo": "per casella per anno",
+     "postazioni": 420000,
+     "tipo_cifra": "dichiarata",
+     "rif": "audizione Le Baron"
+    }
+   ],
+   "citazioni": [
+    {
+     "afferma": "1,2 milioni di caselle",
+     "testo": "une offre nationale s'appuyant sur la technologie libre Zimbra … 1,2 million de boîtes personnelles",
+     "rif": "audizione Le Baron"
+    },
+    {
+     "afferma": "rischio open core",
+     "testo": "la version libre est alors réduite à peau de chagrin",
+     "rif": "audizione Weill"
+    }
+   ],
+   "uso": "Adozione su larga scala di Zimbra e argomento contro l'open core.",
+   "cautele": "Zimbra in casa, solo posta; non Carbonio.",
+   "verificato_il": "16/12/2026",
+   "data_it": "09/04/2026",
+   "metodo_nomi": [
+    "costo di uscita e lock-in",
+    "costo complessivo (TCO)",
+    "sovranità e giurisdizione"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "A",
+   "indipendenza": "autorità",
+   "ambito": "sicurezza",
+   "copre": [],
+   "metodo": [
+    "S"
+   ],
+   "id": "IT-CSIRT-ZIMBRA-2026",
+   "titolo": "CSIRT Italia, BL01/261005 «Zimbra ZCS: rilevato sfruttamento di vulnerabilità in versioni non aggiornate»",
+   "ente": "Agenzia per la cybersicurezza nazionale",
+   "data": "2026-10-05",
+   "url": "https://www.acn.gov.it/portale/w/zimbra-zcs-rilevato-sfruttamento-di-vulnerabilita-in-versioni-non-aggiornate",
+   "tipo": "bollettino",
+   "pagine_lette": "intero",
+   "copia": "lavoro/riferimenti/kb/pdf/carbonio/storia/acn_zimbra-zcs-rilevato-sfruttamento-di-vulnerabilita-in-versioni-non-aggiornate.html",
+   "sha256": "5569f9316e0786276a198c587208a7d06560340b957c1b533989ba3c03c32e18",
+   "sintesi": "Molte compromissioni di Zimbra esposti in rete in Italia (ransomware, cryptomining, furto di dati LDAP) tramite CVE note; nessuna su istanze aggiornate.",
+   "citazioni": [
+    {
+     "afferma": "compromissioni in Italia",
+     "testo": "rilevato, nel contesto nazionale, molteplici compromissioni di sistemi Zimbra Collaboration Suite esposti su rete pubblica",
+     "rif": "testo"
+    }
+   ],
+   "uso": "Rischio di sicurezza del nucleo Zimbra.",
+   "cautele": "Riguarda Zimbra; per Carbonio Zextras non pubblica una mappatura.",
+   "verificato_il": "16/12/2026",
+   "data_it": "05/10/2026",
+   "metodo_nomi": [
+    "sovranità e giurisdizione"
+   ]
+  },
+  {
+   "paese": "IT",
+   "verificato": "2026-12-16",
+   "autorevolezza": "C",
+   "indipendenza": "fornitore",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "id": "ZEXTRAS-EDIZIONI-2026",
+   "titolo": "Zextras, «Carbonio Editions» (Community, Email, Workspace) e pagina «Carbonio»",
+   "ente": "Zextras S.r.l.",
+   "data": "2026-12",
+   "url": "https://zextras.com/editions",
+   "tipo": "documentazione del produttore",
+   "pagine_lette": "pagine intere",
+   "sintesi": "Tabella ufficiale delle edizioni: la Community Edition non ha nessuna delle 18 funzioni confrontate; Workspace è l'unica con modifica in tempo reale, registrazione ed esterni nelle riunioni. Il produttore si definisce «open-core».",
+   "citazioni": [
+    {
+     "afferma": "open core",
+     "testo": "Carbonio is open-core, not fully open-source.",
+     "rif": "zextras.com/carbonio, FAQ"
+    }
+   ],
+   "uso": "Elenco delle funzioni solo a pagamento.",
+   "cautele": "Fonte del produttore; prezzi non pubblici.",
+   "verificato_il": "16/12/2026",
+   "data_it": "12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "FR-AN-CENUM-DINUM-2026",
+   "autorevolezza": "A",
+   "titolo": "Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique – Compte rendu n° 25: audition de Mme Stéphanie Schaer, directrice interministérielle du numérique",
+   "ente": "Assemblée nationale, XVIIe législature",
+   "paese": "FR",
+   "data": "2026-04-14",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf",
+   "tipo": "atti parlamentari",
+   "indipendenza": "parlamento",
+   "ambito": "casi",
+   "copre": [],
+   "metodo": [
+    "K"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "pp. 1–6, 24–31",
+   "sintesi": "Audizione della direttrice della DINUM davanti alla commissione d'inchiesta sulle dipendenze digitali. Dà i numeri d'uso di Tchap e Visio, spiega che Docs è nato franco-tedesco, che la posta della DINUM è la stessa brique Open-Xchange di openDesk, che Docs e Grist sono ancora sperimentali e che la DINUM non può vendere i suoi servizi.",
+   "numeri": [
+    "Tchap: quasi 800.000 account e oltre 400.000 utenti ricorrenti (p. 4)",
+    "Visio: partecipanti moltiplicati per quattro in quattro mesi, quasi 400.000 (p. 4)",
+    "bilancio DINUM di poco più di 50 M€ (p. 30); circa 55 M€ (p. 2)",
+    "richiesta di 4 M€ ai ministeri per La Suite (domanda della relatrice, p. 29)"
+   ],
+   "citazioni": [
+    {
+     "afferma": "Tchap ~800.000 account, >400.000 utenti ricorrenti",
+     "testo": "près de 800 000 comptes et dépasse les 400 000 utilisateurs récurrents",
+     "rif": "p. 4"
+    },
+    {
+     "afferma": "Visio ~400.000 partecipanti",
+     "testo": "le nombre de participants sur Visio a été multiplié par quatre en quatre mois, pour atteindre près de 400 000",
+     "rif": "p. 4"
+    },
+    {
+     "afferma": "posta DINUM = Open-Xchange di openDesk",
+     "testo": "OpenDesk inclut la messagerie e-mail OpenExchange ; nous avons repris cette brique sans investissement supplémentaire",
+     "rif": "p. 28"
+    },
+    {
+     "afferma": "Docs e Grist sperimentali",
+     "testo": "Docs et Grist, qui sont encore en phase expérimentale, ne remplacent de toute façon pas les outils bureautiques habituels",
+     "rif": "p. 30"
+    },
+    {
+     "afferma": "la DINUM non può vendere",
+     "testo": "la commercialisation n'est pas du tout permise par nos textes",
+     "rif": "p. 28"
+    },
+    {
+     "afferma": "Italia membro fondatore dell'EDIC",
+     "testo": "Cette entité réunit cinq membres fondateurs – outre ceux que j'ai déjà cités, l'Italie et le Luxembourg",
+     "rif": "p. 5"
+    }
+   ],
+   "copia": "lavoro/riferimenti/kb/pdf/lasuite/an-cenum-025.pdf",
+   "sha256": "b1f75b598e5275a24918e6fd4aec06fe9b831245ab84168b9f7b4eba60bea8be",
+   "uso": "Fonte A per maturità dei moduli, numeri d'uso di Tchap e Visio e impossibilità di comprare il servizio dalla DINUM.",
+   "cautele": "Dichiarazioni orali della DINUM, cioè dell'ente che gestisce il servizio; i numeri non sono revisionati.",
+   "verificato_il": "16/12/2026",
+   "data_it": "14/04/2026",
+   "metodo_nomi": [
+    "casi studio"
+   ]
+  },
+  {
+   "id": "EU-DC-EDIC-2025",
+   "autorevolezza": "A",
+   "titolo": "Decisione di esecuzione (UE) 2025/2170 della Commissione, del 29 ottobre 2025, che istituisce il consorzio per un'infrastruttura digitale europea per i beni comuni digitali (DC-EDIC)",
+   "ente": "Commissione europea",
+   "paese": "UE",
+   "data": "2025-10-29",
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2025/2170/oj",
+   "altri_url": [
+    {
+     "nome": "copia BOE (testo ES)",
+     "url": "https://www.boe.es/doue/2025/2170/L00001-00004.pdf"
+    }
+   ],
+   "tipo": "decisione",
+   "indipendenza": "governo",
+   "ambito": "sovranita",
+   "copre": [],
+   "metodo": [
+    "K"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "p. 1 della copia BOE (considerando)",
+   "sintesi": "Istituisce l'EDIC sui beni comuni digitali, chiesto da Germania, Francia, Italia e Paesi Bassi. È il quadro in cui la Francia mette in comune i moduli di La Suite e in cui un ente italiano potrebbe riusarli o cofinanziarli.",
+   "citazioni": [
+    {
+     "afferma": "Italia tra i richiedenti",
+     "testo": "El 8 de julio de 2025, Alemania, Francia, Italia y los Países Bajos presentaron a la Comisión una solicitud",
+     "rif": "considerando 1"
+    }
+   ],
+   "copia": "lavoro/riferimenti/kb/pdf/lasuite/eu-2025-2170.pdf",
+   "sha256": "98acaf8847ef991ddb56b1d1d5166011e7f341b602347ebbf38087f5af30fdf3",
+   "uso": "Canale istituzionale per il riuso di La Suite da parte di un ente italiano.",
+   "cautele": "Letta la copia spagnola: va riletto il testo italiano su EUR-Lex; la lista dei membri attuali (Lussemburgo) viene dalla Cour des comptes e dalla DINUM.",
+   "verificato_il": "16/12/2026",
+   "data_it": "29/10/2025",
+   "metodo_nomi": [
+    "casi studio"
+   ]
+  },
+  {
+   "id": "LASUITE-CODICE",
+   "autorevolezza": "C",
+   "titolo": "Repository ufficiali di La Suite numérique (Docs, Meet, Drive, People, Projects, Conversations, Find, Calc, Hub, Transfers, Messages, Calendars, Tchap, Grist) e documentazione di Meet",
+   "ente": "DINUM e ANCT (produttori)",
+   "paese": "FR",
+   "data": "2026-12-16",
+   "url": "https://github.com/suitenumerique",
+   "altri_url": [
+    {
+     "nome": "Messages e Calendars (ANCT)",
+     "url": "https://github.com/suiteterritoriale"
+    },
+    {
+     "nome": "Tchap",
+     "url": "https://github.com/tchapgouv"
+    },
+    {
+     "nome": "Documentazione Meet",
+     "url": "https://documentation-meet.beta.numerique.gouv.fr/"
+    },
+    {
+     "nome": "Grist core",
+     "url": "https://github.com/gristlabs/grist-core"
+    }
+   ],
+   "tipo": "documentazione del produttore",
+   "indipendenza": "governo",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "README di ogni repository, ultimi rilasci via API GitHub, Feature Matrix, Accessibility e Telephony della documentazione Meet",
+   "sintesi": "Funzioni, licenze, versioni e stato di maturità dichiarati dai produttori dei moduli. Mostrano moduli in beta o prototipo (Messages 0.10, Calendars 0.2, Conversations 0.0.32, Calc, Hub).",
+   "copia": "lavoro/riferimenti/kb/pdf/lasuite/*.md e meet_*.html",
+   "uso": "Solo per le caratteristiche dei moduli (regola D-40).",
+   "cautele": "Documentazione del produttore; da provare in laboratorio.",
+   "verificato_il": "16/12/2026",
+   "data_it": "16/12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "LASUITE-SITO",
+   "autorevolezza": "C",
+   "titolo": "lasuite.numerique.gouv.fr: pagine dei prodotti (Tchap, Visio, Docs, Fichiers, Grist), servizi in beta, accessibilità",
+   "ente": "DINUM",
+   "paese": "FR",
+   "data": "2026-12-16",
+   "url": "https://lasuite.numerique.gouv.fr/",
+   "tipo": "documentazione del produttore",
+   "indipendenza": "governo",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "pagine_lette": "home, produits/visio, produits/docs, produits/fichiers, produits/tchap, produits/grist, services-en-beta, accessibilite",
+   "sintesi": "Pagine ufficiali del gestore: funzioni, accesso riservato agli agenti dello Stato francese, hosting SecNumCloud, significato dell'etichetta «beta» (nessuna garanzia di disponibilità), dichiarazione di accessibilità «non conforme».",
+   "copia": "lavoro/riferimenti/kb/pdf/lasuite/ls_*.html",
+   "uso": "Caratteristiche dei servizi DINUM; i numeri d'uso del sito non si usano (preferire Cour e AN).",
+   "cautele": "Il sito non dichiara le date di aggiornamento delle pagine.",
+   "verificato_il": "16/12/2026",
+   "data_it": "16/12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "OX-DOC",
+   "autorevolezza": "C",
+   "titolo": "Documentazione di Open-Xchange App Suite 8 (shared accounts, deputy permissions, CalDAV/CardDAV), OX Connector di Univention, Dovecot (quota) e Postfix (postconf)",
+   "ente": "Open-Xchange GmbH; Univention; progetti Dovecot e Postfix",
+   "paese": "DE",
+   "data": "2026-12-15",
+   "url": "https://documentation.open-xchange.com/8/middleware/permissions_and_capabilities/shared_accounts.html",
+   "tipo": "documentazione del produttore",
+   "indipendenza": "fornitore",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "sintesi": "Funzioni dei componenti di posta usati dalla Messagerie della DINUM.",
+   "uso": "Solo caratteristiche dei componenti di posta.",
+   "cautele": "Alcune pagine OX 8 sono marcate «deprecated» (vecchia struttura della documentazione); verificare quali funzioni sono nell'edizione comunitaria.",
+   "verificato_il": "16/12/2026",
+   "data_it": "15/12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "KEYCLOAK-DOC",
+   "autorevolezza": "C",
+   "titolo": "Keycloak 26.8.3 – Server Administration Guide",
+   "ente": "Progetto Keycloak (CNCF)",
+   "paese": "US",
+   "data": "2026-12-16",
+   "url": "https://www.keycloak.org/docs/latest/server_admin/index.html",
+   "tipo": "documentazione del produttore",
+   "indipendenza": "fornitore",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "sintesi": "Funzioni di identità (LDAP/AD, OIDC, SAML, MFA, WebAuthn, criteri password, eventi di amministrazione) del componente che sostituisce ProConnect.",
+   "uso": "Solo caratteristiche di Keycloak.",
+   "cautele": "Documentazione «latest»: verificare la versione installata.",
+   "verificato_il": "16/12/2026",
+   "data_it": "16/12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
+  },
+  {
+   "id": "LIBREOFFICE-DOC",
+   "autorevolezza": "C",
+   "titolo": "Discover LibreOffice",
+   "ente": "The Document Foundation",
+   "paese": "DE",
+   "data": "2026-12-16",
+   "url": "https://www.libreoffice.org/discover/libreoffice/",
+   "tipo": "documentazione del produttore",
+   "indipendenza": "fornitore",
+   "ambito": "confronti",
+   "copre": [],
+   "metodo": [
+    "F"
+   ],
+   "verificato": "2026-12-16",
+   "sintesi": "Componenti di LibreOffice (Writer, Calc, Impress, Draw, Base, Math): servono accanto a La Suite, che non ha programmi installati.",
+   "uso": "Solo caratteristiche di LibreOffice.",
+   "cautele": "Pagina di presentazione, senza versione.",
+   "verificato_il": "16/12/2026",
+   "data_it": "16/12/2026",
+   "metodo_nomi": [
+    "matrice funzionale"
+   ]
   }
  ],
  "conteggi": {
-  "fonti": 121,
-  "verificate": 115,
+  "fonti": 194,
+  "verificate": 187,
   "paesi": 21,
   "per_autorevolezza": {
-   "A": 70,
-   "B": 32,
-   "C": 10,
-   "D": 9
+   "A": 125,
+   "B": 34,
+   "C": 25,
+   "D": 10
   }
  }
 }

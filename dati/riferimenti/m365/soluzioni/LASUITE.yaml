@@ -1,0 +1,2739 @@
+# Scheda e matrice di La Suite numérique (DINUM) per #77. Generato da lavoro/riferimenti/kb/genera_LASUITE.py il 16/12/2026.
+# Fonti lette il 16/12/2026; copie locali in lavoro/riferimenti/kb/pdf/lasuite/ e lavoro/riferimenti/verifica/pdf/metodo/FR1-*.
+soluzione:
+  id: LASUITE
+  nome: La Suite numérique (DINUM, Francia), da reinstallare in proprio
+  versione_valutata: 'stato al 16/12/2026: Docs v6.1.1 (26/11/2026), Meet/Visio v1.40.0 (16/12/2026), Drive/Fichiers v1.3.0 (14/12/2026), tchap-web 4.25.0-rc.1 (15/12/2026), Grist core v1.7.23 (28/11/2026),
+    Messages v0.10.0 (29/09/2026), Calendars v0.2.0 (12/11/2026), Projects v1.4.0 (26/11/2026); posta Messagerie = Open-Xchange App Suite 8.x + Dovecot + Postfix'
+  maturita_moduli:
+    nota: 'Il servizio della DINUM è riservato agli agenti pubblici francesi. Per un ente italiano conta la maturità del codice da reinstallare. Fonti: Cour des comptes 22/10/2026 (A), audizione DINUM all''Assemblée
+      nationale 14/04/2026 (A), repository ufficiali (C).'
+    in_produzione:
+    - 'Tchap (chat Matrix): «cœur de suite», circa 400.000 utenti ricorrenti e 800.000 account (AN p. 4, A); circolare del Primo ministro di luglio 2025 (Cour p. 26, A).'
+    - 'Visio (video, LiveKit): «cœur de suite»; circolare n. 6518-SG del 28/01/2026 lo rende lo strumento unico dello Stato entro il 2027 (Cour p. 27, A); circa 400.000 partecipanti (AN p. 4, A). Trascrizione
+      e riassunto IA in beta (C).'
+    - 'FranceTransfert/Transfers (file grandi): «cœur de suite» (Cour p. 63, A); la nuova versione Transfers (ANCT) è alla v0.6.1.'
+    - 'Grist (tabelle e piccole applicazioni): prodotto maturo di Grist Labs, ma per la DINUM ancora «en phase expérimentale» nell''uso come strumento d''ufficio (AN p. 30, A); più di 50.000 agenti (C).'
+    in_costruzione_o_beta:
+    - 'Docs: «encore en phase expérimentale» (AN p. 30, A); livello funzionale non pari a un elaboratore di testi (Cour p. 61, A); tracciamento delle modifiche in roadmap 2° sem. 2026.'
+    - 'Fichiers/Drive: «toujours en construction, début 2026» (Cour p. 63, A); solo browser, solo Kubernetes documentato (C).'
+    - 'Messagerie (posta su Open-Xchange): «encore en phase de développement», adatta per ora a piccole entità (Cour p. 61, A).'
+    - 'Messages (casella collaborativa ANCT) v0.10.0 e Calendars v0.2.0: giovani, senza IMAP «by design» (C).'
+    - Conversations (assistente IA) «very early stage»; Calc «prototype»; Hub «Not ready for production yet»; Find senza rilasci (C).
+    fuori_o_dismessi:
+    - Resana è proprietario e dal 2027 la DINUM non lo compra più per i ministeri (Cour pp. 60, 67, A). Osmose dismesso nel 2024 (Cour p. 67, A). Non fanno parte di ciò che un ente italiano può riusare.
+    - 'ProConnect è la federazione di identità degli agenti francesi: non riusabile in Italia; si sostituisce con Keycloak, che ne è la base (Cour all. 4, A).'
+  componenti:
+  - nome: Tchap
+    ruolo: chat e chiamate
+    versione: tchap-web 4.25.0-rc.1 (15/12/2026); Android 2.21.5; iOS 2.13.0
+    licenza: AGPL-3.0-only
+    repository: https://github.com/tchapgouv/tchap-web-v4
+    manutentore: DINUM
+    paese: FR
+    note: «soft fork» di Element web; server Synapse (AGPL-3.0, Element, UK).
+  - nome: Synapse (Matrix)
+    ruolo: server chat
+    versione: corrente
+    licenza: AGPL-3.0-or-later
+    repository: https://github.com/element-hq/synapse
+    manutentore: Element (New Vector Ltd)
+    paese: UK
+    note: Dipendenza diretta di Tchap (Cour all. 4).
+  - nome: Visio / LaSuite Meet
+    ruolo: videoconferenza
+    versione: v1.40.0 (16/12/2026)
+    licenza: MIT
+    repository: https://github.com/suitenumerique/meet
+    manutentore: DINUM
+    paese: FR
+    note: Basato su LiveKit (Apache-2.0, LiveKit Inc., USA); trascrizione con WhisperX e pyannote; SIP con livekit-sip.
+  - nome: LiveKit
+    ruolo: server WebRTC
+    versione: ≥1.5 (SIP)
+    licenza: Apache-2.0
+    repository: https://github.com/livekit/livekit
+    manutentore: LiveKit Inc.
+    paese: US
+    note: Rischio di cambio di modello segnalato dalla Cour (p. 66).
+  - nome: Docs
+    ruolo: editor di testi collaborativo e base di conoscenza
+    versione: v6.1.1 (26/11/2026)
+    licenza: MIT
+    repository: https://github.com/suitenumerique/docs
+    manutentore: DINUM con ZenDiS (DE) e Paesi Bassi
+    paese: FR
+    note: Export PDF con pacchetti BlockNote GPL esclusi nella build MIT (PUBLISH_AS_MIT=true). Stesso codice usato in openDesk (Notes).
+  - nome: Fichiers / LaSuite Drive
+    ruolo: file
+    versione: v1.3.0 (14/12/2026)
+    licenza: MIT
+    repository: https://github.com/suitenumerique/drive
+    manutentore: DINUM
+    paese: FR
+    note: Editing via WOPI con Collabora o OnlyOffice (componenti di terzi); storage S3 (MinIO sostituito dopo il cambio di licenza, Cour p. 66).
+  - nome: Grist
+    ruolo: tabelle relazionali, moduli, piccole applicazioni
+    versione: grist-core v1.7.23 (28/11/2026)
+    licenza: Apache-2.0
+    repository: https://github.com/gristlabs/grist-core
+    manutentore: Grist Labs
+    paese: US
+    note: La DINUM contribuisce al codice originale, senza fork (Cour p. 66).
+  - nome: Messagerie (Open-Xchange App Suite + Dovecot + Postfix)
+    ruolo: posta, calendario, contatti
+    versione: OX App Suite 8.x (middleware 8.55)
+    licenza: GPL-2.0 / AGPL-3.0 (OX), MIT e LGPL-2.1 (Dovecot), IPL-1.0 o EPL-2.0 (Postfix)
+    repository: https://documentation.open-xchange.com/
+    manutentore: Open-Xchange GmbH (Dovecot), W. Venema (Postfix)
+    paese: DE
+    note: Stessa brique di openDesk ripresa dalla DINUM «sans investissement supplémentaire» (AN p. 28). Antispam e antivirus con SpamAssassin, Amavis, ClamAV. L'edizione OX Pro ha parti chiuse (<10%, manuale
+      openDesk, C).
+  - nome: People
+    ruolo: gestione di caselle e alias
+    versione: v1.27.2 (24/11/2026)
+    licenza: MIT
+    repository: https://github.com/suitenumerique/people
+    manutentore: DINUM
+    paese: FR
+    note: ''
+  - nome: Messages
+    ruolo: casella collaborativa (alternativa futura)
+    versione: v0.10.0 (29/09/2026)
+    licenza: MIT
+    repository: https://github.com/suiteterritoriale/messages
+    manutentore: ANCT (La Suite territoriale)
+    paese: FR
+    note: Niente IMAP/POP3 per scelta; import MBOX/IMAP.
+  - nome: Calendars
+    ruolo: calendario
+    versione: v0.2.0 (12/11/2026)
+    licenza: MIT
+    repository: https://github.com/suiteterritoriale/calendars
+    manutentore: ANCT
+    paese: FR
+    note: Molto giovane.
+  - nome: Projects
+    ruolo: bacheche Kanban
+    versione: v1.4.0 (26/11/2026)
+    licenza: AGPL-3.0
+    repository: https://github.com/suitenumerique/projects
+    manutentore: DINUM
+    paese: FR
+    note: Non presentato sul sito di La Suite.
+  - nome: Transfers / FranceTransfert
+    ruolo: invio di file grandi
+    versione: Transfers v0.6.1 (03/12/2026)
+    licenza: MIT
+    repository: https://github.com/suitenumerique/transfers
+    manutentore: ANCT / DINUM
+    paese: FR
+    note: Fino a 20 GiB per file (configurabile).
+  - nome: Conversations
+    ruolo: assistente IA
+    versione: v0.0.32 (14/12/2026)
+    licenza: MIT
+    repository: https://github.com/suitenumerique/conversations
+    manutentore: DINUM
+    paese: FR
+    note: «very early stage».
+  - nome: Keycloak
+    ruolo: identità e SSO (al posto di ProConnect)
+    versione: 26.8.3
+    licenza: Apache-2.0
+    repository: https://github.com/keycloak/keycloak
+    manutentore: Red Hat / CNCF
+    paese: US
+    note: Base di ProConnect (Cour all. 4); tutti i moduli parlano OIDC.
+  - nome: OnlyOffice Docs o Collabora Online
+    ruolo: fogli e presentazioni nel browser via WOPI
+    versione: da scegliere
+    licenza: AGPL-3.0 (edizioni comunitarie)
+    repository: https://github.com/ONLYOFFICE / https://github.com/CollaboraOnline
+    manutentore: Ascensio System / Collabora Productivity
+    paese: LV / UK
+    note: 'Non fanno parte del codice di La Suite: la DINUM usa OnlyOffice in Fichiers (C). Prezzi DINUM 0,40 € e 0,10 €/utente/anno (Cour nota 66).'
+  - nome: LibreOffice
+    ruolo: suite d'ufficio installata
+    versione: da scegliere
+    licenza: MPL-2.0
+    repository: https://www.libreoffice.org/
+    manutentore: The Document Foundation
+    paese: DE
+    note: Serve perché La Suite non ha programmi installati (Cour p. 61).
+scheda:
+  architettura:
+    testo: Non è un prodotto unico ma un insieme di applicazioni web indipendenti con la stessa grafica (Cunningham) e un accesso unico OIDC. La DINUM propone «une offre modulaire, plutôt que comme un «
+      pack » complet». Quasi tutti i moduli sono Django + React/Next.js con PostgreSQL, Redis e storage S3, distribuiti con Helm su Kubernetes (Docker Compose per Docs e Meet). Tchap è un client Element
+      modificato con Synapse; la posta è Open-Xchange + Dovecot + Postfix. Un ente italiano deve sostituire ProConnect con Keycloak e aggiungere un editor WOPI e LibreOffice per avere fogli e presentazioni.
+    fonti:
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: La Suite est proposée par la DINUM dans le cadre d'une offre modulaire, plutôt que comme un « pack » complet
+      rif: p. 64
+      accesso: '2026-12-16'
+    - url: https://github.com/suitenumerique/drive
+      autorevolezza: C
+      citazione: For now we only have a documentation to install it on Kubernetes.
+      rif: README, Drive v1.3.0
+      accesso: '2026-12-16'
+    - url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: Docs supports Kubernetes, Docker Compose, and community-provided methods such as Nix and YunoHost.
+      rif: README «Self-hosting», v6.1.1
+      accesso: '2026-12-16'
+  licenze_e_moduli_chiusi:
+    testo: 'Nessun modulo chiuso nel codice DINUM: MIT per Docs, Meet, Drive, People, Messages, Calendars, Transfers; Apache-2.0 per Grist; AGPL-3.0 per Tchap e Projects. Eccezioni: (1) l''export PDF di
+      Docs dipende da pacchetti BlockNote sotto GPL (una build «PUBLISH_AS_MIT» li esclude); (2) Redis ha licenze RSALv2/SSPLv1/AGPLv3 (Cour all. 4); (3) gli editor WOPI e OX hanno edizioni commerciali
+      con parti chiuse se si sceglie l''edizione a pagamento; (4) Resana (ex modulo DINUM) è proprietario e non è riusabile. La DINUM non pubblica una SBOM; vuole farlo entro dicembre 2027 (Cour p. 65).'
+    fonti:
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Le code source de La Suite est publié sous licence libre permissive
+      rif: p. 64
+      accesso: '2026-12-16'
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: La DINUM ne propose pas de nomenclature logicielle
+      rif: p. 65
+      accesso: '2026-12-16'
+    - url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: These packages are licensed under GPL and are **not MIT-compatible**
+      rif: README, v6.1.1
+      accesso: '2026-12-16'
+  governance_e_fornitore:
+    testo: 'Sviluppato e gestito dalla DINUM (Stato francese) con freelance di accordi quadro; dal 2025 un nuovo accordo con due titolari. Costo 2021–2025: 39,6 M€ (licenze 14,5, di cui oltre un terzo per
+      Osmose e Resana; prestazioni 20,7; personale 4,3); 12,4 M€ nel 2025; 17 ETPT interni nel 2025. Tchap ha assorbito il 46% delle prestazioni. La Cour des comptes giudica il modello a freelance «pas
+      adapté pour l''édition logicielle professionnelle» e raccomanda di appoggiarsi di più alle imprese; il Primo ministro accoglie la raccomandazione. Dal 01/01/2027 la governance passa ad ARIANE. Il
+      «Club La Suite» riunisce 10 cofinanziatori ministeriali. Docs è co-sviluppato con ZenDiS (DE) e i Paesi Bassi. L''Italia è membro fondatore dell''EDIC «Digital Commons» (decisione (UE) 2025/2170),
+      a cui la Francia porta i moduli di La Suite: è la via istituzionale per un riuso italiano. La DINUM non vende servizi a terzi.'
+    fonti:
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Ce modèle n'est en revanche pas adapté pour l'édition logicielle professionnelle.
+      rif: p. 68; tab. 3 p. 68; tab. 4 p. 69
+      accesso: '2026-12-16'
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-reponse-Outils-bureautiques-et-collaboratifs-des-minist--res.pdf
+      autorevolezza: A
+      citazione: Il souscrit également à l'évolution du modèle de développement de La Suite qui s'appuie davantage sur les entreprises
+      rif: risposta del Primo ministro, p. 4
+      accesso: '2026-12-16'
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: L'EDIC regroupe cinq pays membres (France, Allemagne, Italie, Pays-Bas, Luxembourg) et plusieurs pays observateurs.
+      rif: p. 70
+      accesso: '2026-12-16'
+    - url: https://eur-lex.europa.eu/eli/dec_impl/2025/2170/oj
+      autorevolezza: A
+      citazione: El 8 de julio de 2025, Alemania, Francia, Italia y los Países Bajos presentaron a la Comisión una solicitud
+      rif: considerando 1 (copia BOE, testo ES)
+      accesso: '2026-12-16'
+    - url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: la commercialisation n'est pas du tout permise par nos textes
+      rif: p. 28
+      accesso: '2026-12-16'
+    - url: https://lasuite.numerique.gouv.fr/
+      autorevolezza: C
+      citazione: Le club LaSuite réunit les 10 cofinanceurs interministériels qui décident des orientations de la roadmap
+      rif: home page
+      accesso: '2026-12-16'
+  sicurezza_e_certificazioni:
+    testo: 'In Francia: omologazioni di sicurezza (RGS) dei singoli servizi, bug bounty e audit esterni dichiarati dalla DINUM (C) e confermati in termini generali dalla Cour (p. 64, A); hosting SecNumCloud
+      (Outscale) e cloud interministeriale Pi per Tchap. Tchap: certificazione ANSSI di primo livello (CSPN) in roadmap 2026 (A). Visio: audit PASSI in roadmap. Nessun servizio è adatto a «Diffusion restreinte»
+      (A). Queste omologazioni valgono per le istanze DINUM, non per un''installazione italiana. Nessuna CVE grave verificata [da verificare negli avvisi GitHub dei repository]. Dipendenze a rischio di
+      cambio licenza: MinIO (già sostituito), LiveKit, Redis (Cour pp. 66, 91).'
+    fonti:
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: homologations de sécurité, audits, recherche proactive de failles, supervision des journaux d'exploitation
+      rif: p. 64
+      accesso: '2026-12-16'
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Certification de sécurité de premier niveau par l'ANSSI pour garantir la conformité sécurité.
+      rif: all. 3, p. 87 (Tchap)
+      accesso: '2026-12-16'
+    - url: https://lasuite.numerique.gouv.fr/produits/visio
+      autorevolezza: C
+      citazione: 'Visio a fait l''objet d''une homologation de sécurité approfondie par le RSSI de la DINUM : bug bounty, audits externes de l''infrastructure et du code'
+      rif: FAQ
+      accesso: '2026-12-16'
+  qualificazione_acn:
+    testo: 'Nessuna scheda ACN per Tchap, Visio, Docs, Fichiers, Grist o La Suite (ricerca sull''elenco locale di 2.386 schede, 16/12/2026). L''unico servizio qualificato vicino è SA-7871 (Continuity, chat
+      «basato su Element / Matrix», livello 1, fino al 16/09/2029), che non è Tchap. Per un ente italiano: (a) in self-hosting su infrastruttura qualificata (PSN, IaaS qualificato) l''ente gestisce il software
+      in proprio [da verificare con il Regolamento ACN 21007/2024 quali obblighi valgono per software installato dall''ente]; (b) se un fornitore lo offre come SaaS serve una scheda SaaS ACN, oggi assente.
+      Non è nel catalogo Developers Italia.'
+    fonti:
+    - url: https://www.acn.gov.it/portale/catalogo-delle-infrastrutture-digitali-e-dei-servizi-cloud
+      autorevolezza: A
+      citazione: SA-7871;Software chat e messaggistica basato su Element / Matrix (Continuity - Comeinclasse);SaaS;CONTINUITY S.R.L.;1;2026-09-16;2029-09-16
+      rif: elenco schede, copia lavoro/riferimenti/kb/pdf/alternative/acn_schede.csv
+      accesso: '2026-12-16'
+  accessibilita:
+    testo: 'Nessuna dichiarazione di conformità EN 301 549 / RGAA per i moduli. Il sito di La Suite si dichiara «non conforme» al RGAA 4.1, non auditato (20/12/2023). Visio: «audit prévu fin 2025», esito
+      non pubblicato sul sito. La documentazione Meet descrive tastiera, lettori di schermo e contrasto AA (dichiarazione del produttore). Docs: «Accessibilité pour tous» nella roadmap del 1° semestre 2026
+      (A). Sottotitoli IA in Visio utili per persone sorde. Da provare con audit WCAG 2.1 AA.'
+    fonti:
+    - url: https://lasuite.numerique.gouv.fr/accessibilite
+      autorevolezza: C
+      citazione: est non conforme avec le RGAA 4.1. Le site n'a pas encore été audité.
+      rif: dichiarazione del 20/12/2023
+      accesso: '2026-12-16'
+    - url: https://documentation-meet.beta.numerique.gouv.fr/user/accessibility/
+      autorevolezza: C
+      citazione: The team actively maintains WCAG compliance and regularly audits the interface with screen readers and keyboard-on
+      rif: User Guide, Accessibility
+      accesso: '2026-12-16'
+  formati_e_fedelta:
+    testo: 'Docs: import DOCX e Markdown; export DOCX, ODT, PDF; il formato interno è un documento Yjs/BlockNote, non ODF né OOXML. Revisioni, note e impaginazione complessa non sono supportate (Docs privilegia
+      il contenuto). Fogli e presentazioni: solo tramite editor WOPI (OnlyOffice in Fichiers) o LibreOffice. Grist importa Excel, CSV, JSON. Nessuna prova pubblica di fedeltà dei formati.'
+    fonti:
+    - url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: Import to `.docx` and `.md` / Export to `.docx`, `.odt`, `.pdf`
+      rif: README v6.1.1
+      accesso: '2026-12-16'
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: le niveau fonctionnel de Docs n'est pas identique à celui d'un traitement de texte classique
+      rif: p. 61
+      accesso: '2026-12-16'
+  interoperabilita:
+    testo: OIDC per tutti i moduli; Matrix per la chat; WebRTC e SIP (LiveKit) per il video; WOPI per l'editing in Drive; IMAP/SMTP/CalDAV/CardDAV dalla posta OX (ma non in Messages); API REST per modulo;
+      JMAP in roadmap. Mancano WebDAV per i file, client di sincronizzazione, SCIM e ActiveSync [da verificare]. La Cour des comptes segnala l'assenza di interoperabilità tra i moduli e con le suite esistenti;
+      la DINUM lavora a connettori «Open Interop» e «Open Buro».
+    fonti:
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: l'absence d'interopérabilité entre les outils de La Suite eux-mêmes et avec les suites bureautiques déjà utilisées dans les ministères
+      rif: p. 62
+      accesso: '2026-12-16'
+    - url: https://github.com/suitenumerique/drive
+      autorevolezza: C
+      citazione: Online document editing via WOPI protocol (compatible with Collabora, OnlyOffice)
+      rif: README v1.3.0
+      accesso: '2026-12-16'
+  adozione_pubblica:
+    testo: 'Solo Stato francese (fonti A): Tchap 368.000 utenti attivi a fine 2025 (Cour p. 61) e «près de 800 000 comptes», oltre 400.000 utenti ricorrenti ad aprile 2026 (AN p. 4); ProConnect 930.000
+      connessioni mensili; Visio 27.000 utenti a fine 2025 (Cour p. 61) e circa 400.000 partecipanti ad aprile 2026 dopo la circolare (AN p. 4). Le cifre del sito (500.000 agenti al mese, Tchap 800.000,
+      Grist 50.000) sono del gestore (C). Altre istanze: ANCT (La Suite territoriale) per gli enti locali; istanze dimostrative e fornitori olandesi (C/D). Nessun ente italiano noto. La Cour des comptes
+      conclude che per i ministeri La Suite è «un complément possible» e non ancora un''alternativa alle suite d''ufficio.'
+    fonti:
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: ProConnect enregistrait 930 000 connexions mensuelles, tandis que Tchap comptait 368 000 utilisateurs actifs
+      rif: p. 61
+      accesso: '2026-12-16'
+    - url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: près de 800 000 comptes et dépasse les 400 000 utilisateurs récurrents
+      rif: p. 4
+      accesso: '2026-12-16'
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: La Suite ne leur apparaissait pas encore comme une alternative aux suites bureautiques traditionnelles, mais comme un complément possible à celles-ci.
+      rif: p. 61
+      accesso: '2026-12-16'
+  misure_e_prove:
+    testo: Nessuna prova pubblica indipendente (tipo PoC BOSS o Zurigo/BFH) su La Suite nel suo insieme. Misure d'uso dichiarate dalla DINUM in sede parlamentare (A). La Meet dichiara riunioni oltre 100
+      partecipanti «tested in production at national scale» (C); il sito parla di 150. Lo studio di Zurigo ha valutato openDesk, che include Docs (Notes).
+    fonti:
+    - url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Large meetings (100+ participants) ✅ Available Tested in production at national scale
+      rif: Feature Matrix
+      accesso: '2026-12-16'
+  supporto_e_fornitori_in_italia:
+    testo: 'Nessun fornitore italiano. La DINUM non vende e non dà supporto fuori dallo Stato francese; secondo la direttrice della DINUM, chi in un altro Stato vuole una soluzione pacchettizzata troverebbe
+      più adatto ZenDiS (openDesk). Strade per un ente italiano: (1) in-house o integratore che installa i moduli; (2) EDIC Digital Commons, di cui l''Italia è membro fondatore; (3) openDesk, che contiene
+      già Docs. Per OX e per l''editor WOPI esistono fornitori europei (OX non ha schede ACN né fornitori italiani, vedi top5 § 5.2).'
+    fonti:
+    - url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: si un acteur d'un autre État avait besoin d'une solution packagée, ZenDiS serait sans doute plus à même de répondre à sa demande
+      rif: p. 28
+      accesso: '2026-12-16'
+    - url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: Cette entité réunit cinq membres fondateurs – outre ceux que j'ai déjà cités, l'Italie et le Luxembourg
+      rif: p. 5
+      accesso: '2026-12-16'
+  migrazione_da_m365:
+    testo: 'Nessuno strumento di migrazione da Microsoft 365. Posta: IMAP (OX) o import MBOX/IMAP (Messages, beta). File: nessuno strumento da OneDrive/SharePoint (solo Drive→Drive; Resana→Fichiers in roadmap).
+      Teams: nessuna migrazione delle conversazioni. Documenti Word: import DOCX in Docs con perdita della forma; per i documenti complessi conviene tenerli come file in Fichiers con un editor WOPI o LibreOffice.
+      Visio ha un componente aggiuntivo Outlook in alfa per la convivenza.'
+    fonti:
+    - url: https://github.com/suiteterritoriale/messages
+      autorevolezza: C
+      citazione: Import emails from MBOX or IMAP
+      rif: README v0.10.0
+      accesso: '2026-12-16'
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Outil de migration de Resana vers Fichiers.
+      rif: all. 3, p. 86
+      accesso: '2026-12-16'
+  rischi_e_limiti:
+    testo: '(1) Pensata e omologata per lo Stato francese: niente servizio acquistabile, niente SLA, niente supporto per un ente italiano. (2) Copertura funzionale parziale: niente foglio di calcolo, presentazioni
+      e programmi installati; posta e file ancora in costruzione; Docs e Grist «en phase expérimentale». (3) Molti moduli giovani con rilasci frequenti: costo di gestione alto per un ente piccolo. (4) Dipendenze
+      di aziende USA con licenze che possono cambiare (LiveKit, Redis; MinIO già cambiato). (5) Nessuna qualificazione ACN e nessuna dichiarazione di accessibilità. (6) Governance in cambiamento (ARIANE
+      dal 2027, critica della Cour al modello a freelance). Punti di forza: licenze libere permissive, governance pubblica, roadmap pubbliche, uso su larga scala di Tchap e Visio, e il canale EDIC di cui
+      l''Italia è membro.'
+    fonti:
+    - url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: elle ne comporte pas de tableur à proprement parler, ni d'agenda ou d'outil de présentation, et oblige à travailler uniquement en ligne
+      rif: p. 61
+      accesso: '2026-12-16'
+    - url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: Docs et Grist, qui sont encore en phase expérimentale, ne remplacent de toute façon pas les outils bureautiques habituels
+      rif: p. 30
+      accesso: '2026-12-16'
+fonti:
+- id: FR-COUR-COMPTES
+  pagine_lette: pp. 1–12, 26–28, 47–52, 57–77, 82–91 e risposte del Primo ministro p. 4
+  citazioni:
+  - afferma: costo di La Suite 2021–2025 39,6 M€, 12,4 M€ nel 2025
+    testo: le coût de développement, de maintenance et d'exploitation de La Suite s'est monté à une quarantaine de millions d'euros
+    rif: p. 68 e tab. 3
+  - afferma: 17 ETPT interni nel 2025
+    testo: une équipe de 17 ETPT en 2025 (9 ETPT en conception et développement et 8 ETPT chargés de déploiement, maintenance, formation, support)
+    rif: p. 69
+  - afferma: Tchap 46% delle prestazioni 2021–2025 (9,6 M€ su 20,7)
+    testo: la messagerie instantanée Tchap étant le produit qui a été le plus coûteux, mobilisant 46 % des crédits
+    rif: p. 69, tab. 4
+  - afferma: Tchap 368.000 utenti attivi, ProConnect 930.000 connessioni mensili, Visio 27.000 utenti (fine 2025)
+    testo: ProConnect enregistrait 930 000 connexions mensuelles, tandis que Tchap comptait 368 000 utilisateurs actifs
+    rif: p. 61
+  - afferma: La Suite senza foglio di calcolo, agenda e presentazioni; solo online
+    testo: elle ne comporte pas de tableur à proprement parler, ni d'agenda ou d'outil de présentation, et oblige à travailler uniquement en ligne
+    rif: p. 61
+  - afferma: Messagerie ancora in sviluppo
+    testo: la brique Messagerie, encore en phase de développement, ne peut pas remplacer à court terme les systèmes de messagerie en place dans les ministères
+    rif: p. 61
+  - afferma: Italia membro dell'EDIC Digital Commons
+    testo: L'EDIC regroupe cinq pays membres (France, Allemagne, Italie, Pays-Bas, Luxembourg) et plusieurs pays observateurs.
+    rif: p. 70
+  - afferma: circolare Visio n. 6518-SG del 28/01/2026
+    testo: Circulaire n° 6518-SG du 28 janvier 2026 du Premier ministre relative à la généralisation de l'usage du service interministériel de visioconférence Visio
+    rif: p. 27, nota 36
+  cautele: 'Aggiunta per LASUITE: il rapporto contiene un conflitto interno sul calendario (tab. 2 p. 60 attribuisce gli «agendas» a Messagerie; p. 61 dice che La Suite non ha «agenda»). Le cifre d''uso
+    sono dichiarate dalla DINUM.'
+- id: FR-AN-CENUM-DINUM-2026
+  autorevolezza: A
+  titolo: 'Commission d''enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique – Compte rendu n° 25: audition de Mme Stéphanie Schaer, directrice interministérielle
+    du numérique'
+  ente: Assemblée nationale, XVIIe législature
+  paese: FR
+  data: 2026-04-14
+  url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+  tipo: atti parlamentari
+  indipendenza: parlamento
+  ambito: casi
+  copre: []
+  metodo:
+  - K
+  verificato: 2026-12-16
+  pagine_lette: pp. 1–6, 24–31
+  sintesi: Audizione della direttrice della DINUM davanti alla commissione d'inchiesta sulle dipendenze digitali. Dà i numeri d'uso di Tchap e Visio, spiega che Docs è nato franco-tedesco, che la posta
+    della DINUM è la stessa brique Open-Xchange di openDesk, che Docs e Grist sono ancora sperimentali e che la DINUM non può vendere i suoi servizi.
+  numeri:
+  - 'Tchap: quasi 800.000 account e oltre 400.000 utenti ricorrenti (p. 4)'
+  - 'Visio: partecipanti moltiplicati per quattro in quattro mesi, quasi 400.000 (p. 4)'
+  - bilancio DINUM di poco più di 50 M€ (p. 30); circa 55 M€ (p. 2)
+  - richiesta di 4 M€ ai ministeri per La Suite (domanda della relatrice, p. 29)
+  citazioni:
+  - afferma: Tchap ~800.000 account, >400.000 utenti ricorrenti
+    testo: près de 800 000 comptes et dépasse les 400 000 utilisateurs récurrents
+    rif: p. 4
+  - afferma: Visio ~400.000 partecipanti
+    testo: le nombre de participants sur Visio a été multiplié par quatre en quatre mois, pour atteindre près de 400 000
+    rif: p. 4
+  - afferma: posta DINUM = Open-Xchange di openDesk
+    testo: OpenDesk inclut la messagerie e-mail OpenExchange ; nous avons repris cette brique sans investissement supplémentaire
+    rif: p. 28
+  - afferma: Docs e Grist sperimentali
+    testo: Docs et Grist, qui sont encore en phase expérimentale, ne remplacent de toute façon pas les outils bureautiques habituels
+    rif: p. 30
+  - afferma: la DINUM non può vendere
+    testo: la commercialisation n'est pas du tout permise par nos textes
+    rif: p. 28
+  - afferma: Italia membro fondatore dell'EDIC
+    testo: Cette entité réunit cinq membres fondateurs – outre ceux que j'ai déjà cités, l'Italie et le Luxembourg
+    rif: p. 5
+  copia: lavoro/riferimenti/kb/pdf/lasuite/an-cenum-025.pdf
+  sha256: b1f75b598e5275a24918e6fd4aec06fe9b831245ab84168b9f7b4eba60bea8be
+  uso: Fonte A per maturità dei moduli, numeri d'uso di Tchap e Visio e impossibilità di comprare il servizio dalla DINUM.
+  cautele: Dichiarazioni orali della DINUM, cioè dell'ente che gestisce il servizio; i numeri non sono revisionati.
+- id: EU-DC-EDIC-2025
+  autorevolezza: A
+  titolo: Decisione di esecuzione (UE) 2025/2170 della Commissione, del 29 ottobre 2025, che istituisce il consorzio per un'infrastruttura digitale europea per i beni comuni digitali (DC-EDIC)
+  ente: Commissione europea
+  paese: UE
+  data: 2025-10-29
+  url: https://eur-lex.europa.eu/eli/dec_impl/2025/2170/oj
+  altri_url:
+  - nome: copia BOE (testo ES)
+    url: https://www.boe.es/doue/2025/2170/L00001-00004.pdf
+  tipo: decisione
+  indipendenza: governo
+  ambito: sovranita
+  copre: []
+  metodo:
+  - K
+  verificato: 2026-12-16
+  pagine_lette: p. 1 della copia BOE (considerando)
+  sintesi: Istituisce l'EDIC sui beni comuni digitali, chiesto da Germania, Francia, Italia e Paesi Bassi. È il quadro in cui la Francia mette in comune i moduli di La Suite e in cui un ente italiano potrebbe
+    riusarli o cofinanziarli.
+  citazioni:
+  - afferma: Italia tra i richiedenti
+    testo: El 8 de julio de 2025, Alemania, Francia, Italia y los Países Bajos presentaron a la Comisión una solicitud
+    rif: considerando 1
+  copia: lavoro/riferimenti/kb/pdf/lasuite/eu-2025-2170.pdf
+  sha256: 98acaf8847ef991ddb56b1d1d5166011e7f341b602347ebbf38087f5af30fdf3
+  uso: Canale istituzionale per il riuso di La Suite da parte di un ente italiano.
+  cautele: 'Letta la copia spagnola: va riletto il testo italiano su EUR-Lex; la lista dei membri attuali (Lussemburgo) viene dalla Cour des comptes e dalla DINUM.'
+- id: LASUITE-CODICE
+  autorevolezza: C
+  titolo: Repository ufficiali di La Suite numérique (Docs, Meet, Drive, People, Projects, Conversations, Find, Calc, Hub, Transfers, Messages, Calendars, Tchap, Grist) e documentazione di Meet
+  ente: DINUM e ANCT (produttori)
+  paese: FR
+  data: 2026-12-16
+  url: https://github.com/suitenumerique
+  altri_url:
+  - nome: Messages e Calendars (ANCT)
+    url: https://github.com/suiteterritoriale
+  - nome: Tchap
+    url: https://github.com/tchapgouv
+  - nome: Documentazione Meet
+    url: https://documentation-meet.beta.numerique.gouv.fr/
+  - nome: Grist core
+    url: https://github.com/gristlabs/grist-core
+  tipo: documentazione del produttore
+  indipendenza: governo
+  ambito: confronti
+  copre: []
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: README di ogni repository, ultimi rilasci via API GitHub, Feature Matrix, Accessibility e Telephony della documentazione Meet
+  sintesi: Funzioni, licenze, versioni e stato di maturità dichiarati dai produttori dei moduli. Mostrano moduli in beta o prototipo (Messages 0.10, Calendars 0.2, Conversations 0.0.32, Calc, Hub).
+  copia: lavoro/riferimenti/kb/pdf/lasuite/*.md e meet_*.html
+  uso: Solo per le caratteristiche dei moduli (regola D-40).
+  cautele: Documentazione del produttore; da provare in laboratorio.
+- id: LASUITE-SITO
+  autorevolezza: C
+  titolo: 'lasuite.numerique.gouv.fr: pagine dei prodotti (Tchap, Visio, Docs, Fichiers, Grist), servizi in beta, accessibilità'
+  ente: DINUM
+  paese: FR
+  data: 2026-12-16
+  url: https://lasuite.numerique.gouv.fr/
+  tipo: documentazione del produttore
+  indipendenza: governo
+  ambito: confronti
+  copre: []
+  metodo:
+  - F
+  verificato: 2026-12-16
+  pagine_lette: home, produits/visio, produits/docs, produits/fichiers, produits/tchap, produits/grist, services-en-beta, accessibilite
+  sintesi: 'Pagine ufficiali del gestore: funzioni, accesso riservato agli agenti dello Stato francese, hosting SecNumCloud, significato dell''etichetta «beta» (nessuna garanzia di disponibilità), dichiarazione
+    di accessibilità «non conforme».'
+  copia: lavoro/riferimenti/kb/pdf/lasuite/ls_*.html
+  uso: Caratteristiche dei servizi DINUM; i numeri d'uso del sito non si usano (preferire Cour e AN).
+  cautele: Il sito non dichiara le date di aggiornamento delle pagine.
+- id: OX-DOC
+  autorevolezza: C
+  titolo: Documentazione di Open-Xchange App Suite 8 (shared accounts, deputy permissions, CalDAV/CardDAV), OX Connector di Univention, Dovecot (quota) e Postfix (postconf)
+  ente: Open-Xchange GmbH; Univention; progetti Dovecot e Postfix
+  paese: DE
+  data: 2026-12-15
+  url: https://documentation.open-xchange.com/8/middleware/permissions_and_capabilities/shared_accounts.html
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  ambito: confronti
+  copre: []
+  metodo:
+  - F
+  verificato: 2026-12-16
+  sintesi: Funzioni dei componenti di posta usati dalla Messagerie della DINUM.
+  uso: Solo caratteristiche dei componenti di posta.
+  cautele: Alcune pagine OX 8 sono marcate «deprecated» (vecchia struttura della documentazione); verificare quali funzioni sono nell'edizione comunitaria.
+- id: KEYCLOAK-DOC
+  autorevolezza: C
+  titolo: Keycloak 26.8.3 – Server Administration Guide
+  ente: Progetto Keycloak (CNCF)
+  paese: US
+  data: 2026-12-16
+  url: https://www.keycloak.org/docs/latest/server_admin/index.html
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  ambito: confronti
+  copre: []
+  metodo:
+  - F
+  verificato: 2026-12-16
+  sintesi: Funzioni di identità (LDAP/AD, OIDC, SAML, MFA, WebAuthn, criteri password, eventi di amministrazione) del componente che sostituisce ProConnect.
+  uso: Solo caratteristiche di Keycloak.
+  cautele: 'Documentazione «latest»: verificare la versione installata.'
+- id: LIBREOFFICE-DOC
+  autorevolezza: C
+  titolo: Discover LibreOffice
+  ente: The Document Foundation
+  paese: DE
+  data: 2026-12-16
+  url: https://www.libreoffice.org/discover/libreoffice/
+  tipo: documentazione del produttore
+  indipendenza: fornitore
+  ambito: confronti
+  copre: []
+  metodo:
+  - F
+  verificato: 2026-12-16
+  sintesi: 'Componenti di LibreOffice (Writer, Calc, Impress, Draw, Base, Math): servono accanto a La Suite, che non ha programmi installati.'
+  uso: Solo caratteristiche di LibreOffice.
+  cautele: Pagina di presentazione, senza versione.
+matrice:
+  POSTA-01:
+    stato: componente_open_terzi
+    come: La brique «Messagerie» della DINUM usa Open-Xchange App Suite, Dovecot e Postfix (stesso componente di openDesk). Un ente italiano installa questi componenti sul proprio dominio. La Cour des comptes
+      (10/2026) dice che Messagerie è «encore en phase de développement» e adatta a piccole entità. La gestione DMARC è sulla roadmap del 2° semestre 2026.
+    fonti:
+    - &id001
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Amavis, ClamAV, Dovecot, Open-Xchange (AGPL-3.0-only), Postfix, SpamAssassin
+      rif: allegato 4, tab. 6, pp. 88–89 (dipendenze della brique Messagerie; elenco ricostruito dalle righe della tabella)
+      accesso: '2026-12-16'
+    - id: FR-AN-CENUM-DINUM-2026
+      url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: OpenDesk inclut la messagerie e-mail OpenExchange ; nous avons repris cette brique sans investissement supplémentaire
+      rif: p. 28
+      accesso: '2026-12-16'
+    - &id003
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Messagerie est un service de messagerie Web développé par la DINUM afin de gérer les courriels électroniques, les contacts et les agendas professionnels.
+      rif: tab. 2, p. 60
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: la brique Messagerie, encore en phase de développement, ne peut pas remplacer à court terme les systèmes de messagerie en place dans les ministères
+      rif: p. 61
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: 'Gestion DMARC : offrir aux administrateurs de domaine une façon d''obtenir leurs statistiques'
+      rif: allegato 3, tab. 5, p. 86 (Messagerie, 2° semestre 2026)
+      accesso: '2026-12-16'
+    - &id002
+      id: OX-DOC
+      url: https://www.postfix.org/postconf.5.html
+      autorevolezza: C
+      citazione: The maximal size in bytes of a message, including envelope information.
+      rif: postconf(5), parametro message_size_limit
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare una casella su un dominio dell''ente verificato via DNS; inviare e ricevere da e verso un dominio esterno; controllare SPF,
+      DKIM e DMARC con un verificatore pubblico.'
+  POSTA-02:
+    stato: componente_open_terzi
+    come: Dovecot gestisce le quote per casella (plugin quota); la capienza dipende dallo storage scelto dall'ente, non c'è un limite di prodotto.
+    fonti:
+    - &id009
+      id: OX-DOC
+      url: https://doc.dovecot.org/main/core/plugins/quota.html
+      autorevolezza: C
+      citazione: Quota root is a concept from IMAP Quota specifications
+      rif: Dovecot CE, plugin «quota» (documentazione corrente)
+      accesso: '2026-12-16'
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Leggere la quota assegnata dalla console; riempire una casella di prova oltre il 90% e verificare avvisi e blocco.'
+  POSTA-03:
+    stato: non_verificato
+    come: Nessuna fonte su un archivio in linea separato in OX App Suite o nella Messagerie DINUM. Da provare in laboratorio (archivio Dovecot o cartella di archivio OX).
+    fonti:
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Spostare 10 GB di posta nell''archivio con una regola di conservazione; cercarli dal client web e dal client desktop.'
+  POSTA-04:
+    stato: componente_open_terzi
+    come: Limite configurabile in Postfix (message_size_limit). Per file grandi ci sono FranceTransfert/Transfers (fino a 20 GiB per file). Il carico degli allegati su Fichiers è in roadmap (2° semestre
+      2026).
+    fonti:
+    - *id002
+    - &id005
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: permettre l'envoi et la réception sécurisées de fichiers volumineux
+      rif: tab. 2, p. 60 (FranceTransfert)
+      accesso: '2026-12-16'
+    - &id006
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/transfers
+      autorevolezza: C
+      citazione: TRANSFER_MAX_FILE_SIZE | 20 GiB | Cap per file
+      rif: README «Configurable limits», Transfers v0.6.1 del 03/12/2026, licenza MIT
+      accesso: '2026-12-16'
+    - &id043
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: 'Interopérabilité Fichiers : permettre de charger ou délester les PJ avec Fichiers.'
+      rif: allegato 3, tab. 5, p. 86 (Messagerie, 2° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inviare a un indirizzo esterno un messaggio da 9,9 MB e uno da 30 MB; misurare esito e tempo di recapito.'
+  POSTA-05:
+    stato: componente_open_terzi
+    come: 'IMAP con Dovecot e SMTP autenticato con Postfix (componenti della Messagerie). Attenzione: il nuovo modulo Messages (ANCT, v0.10.0) esclude IMAP e POP3 «by design».'
+    fonti:
+    - *id001
+    - id: LASUITE-CODICE
+      url: https://github.com/suiteterritoriale/messages
+      autorevolezza: C
+      citazione: No POP3 or IMAP client support, by design.
+      rif: README «Based on standards», Messages v0.10.0 del 29/09/2026
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Configurare Thunderbird e Apple Mail con IMAP/SMTP su TLS; scaricare 1.000 messaggi e inviarne 10; verificare che l''autenticazione
+      moderna (OAuth2) funzioni.'
+  POSTA-06:
+    stato: parziale
+    come: 'Webmail OX App Suite da browser. Non c''è un''app mobile di posta di La Suite: da smartphone si usano client IMAP/CalDAV standard [da verificare].'
+    fonti:
+    - *id003
+    - &id004
+      id: OX-DOC
+      url: https://documentation.open-xchange.com/8/middleware/miscellaneous/caldav_carddav.html
+      autorevolezza: C
+      citazione: The Open-Xchange server can be accessed via its CalDAV- and CardDAV-interfaces to allow the synchronization of Calendar- and Contact-data
+      rif: OX App Suite middleware 8.x, «CalDAV and CardDAV» (pagina segnata «deprecated»)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Usare la webmail da Firefox, Chrome, Safari ed Edge; eseguire le 8 operazioni minime della webmail elencate da PRINCO 2 (§ 2.3.1, lettere
+      a–h).'
+  POSTA-07:
+    stato: parziale
+    come: 'Nessun client desktop nella suite (la Cour des comptes: lavoro «uniquement en ligne»). Si possono usare client IMAP/CalDAV/CardDAV di terzi (es. Thunderbird) [da verificare].'
+    fonti:
+    - &id010
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: elle ne comporte pas de tableur à proprement parler, ni d'agenda ou d'outil de présentation, et oblige à travailler uniquement en ligne
+      rif: p. 61
+      accesso: '2026-12-16'
+    - *id004
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Installare il client su una postazione standard; misurare il tempo di apertura di una casella da 20 GB e la ricerca su 5 anni di posta.'
+  POSTA-08:
+    stato: parziale
+    come: 'Le liste di distribuzione sono sulla roadmap della Messagerie per il 2° semestre 2026 («listes de diffusions»): oggi non risultano. Gruppi e alias via People/Postfix [da verificare].'
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: 'Email transactionnel : listes de diffusions, envoi de campagnes etc.'
+      rif: allegato 3, tab. 5, p. 86 (Messagerie, 2° semestre 2026)
+      accesso: '2026-12-16'
+    - &id048
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/people
+      autorevolezza: C
+      citazione: People is an application to handle mailboxes and aliases on your mail domains.
+      rif: README, People v1.27.2 del 24/11/2026, licenza MIT
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare una lista di 2.000 indirizzi riservata ai mittenti interni; verificare che un mittente esterno venga respinto.'
+  POSTA-09:
+    stato: non_verificato
+    come: Nessuna fonte su liste dinamiche da attributi anagrafici.
+    fonti:
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare la lista «tutti i dipendenti della sede X»; spostare un utente di sede e verificare l''aggiornamento entro 24 ore.'
+  POSTA-10:
+    stato: non_verificato
+    come: OX App Suite ha una rubrica globale alimentata dal provisioning, ma non abbiamo una fonte ufficiale letta. Da provare con LDAP/Keycloak.
+    fonti:
+    - &id013
+      id: OX-DOC
+      url: https://docs.software-univention.de/ox-connector-app/3.2.2/usage.html
+      autorevolezza: C
+      citazione: 2.6. Resources / 2.7. Shared accounts
+      rif: Univention, OX Connector 3.2.2, indice del capitolo «Usage» (risorse prenotabili di OX App Suite)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Aggiungere un dipendente nella fonte anagrafica; misurare dopo quanto compare nella rubrica del client web e dell''app mobile.'
+  POSTA-11:
+    stato: componente_open_terzi
+    come: Caselle condivise con gli «shared accounts» di OX App Suite (8.55). Il modulo Messages (beta) permette di condividere qualsiasi casella. Nessun costo di licenza per casella.
+    fonti:
+    - &id008
+      id: OX-DOC
+      url: https://documentation.open-xchange.com/8/middleware/permissions_and_capabilities/shared_accounts.html
+      autorevolezza: C
+      citazione: Shared accounts are special groupware accounts that are used as additional account in App Suite
+      rif: OX App Suite middleware 8.55.636 (pagina generata il 15/12/2026)
+      accesso: '2026-12-16'
+    - &id007
+      id: LASUITE-CODICE
+      url: https://github.com/suiteterritoriale/messages
+      autorevolezza: C
+      citazione: Import emails from MBOX or IMAP / Share any inbox with multiple users / SMTP in and out
+      rif: README, Messages v0.10.0 del 29/09/2026 (ANCT, «La Suite territoriale»), licenza MIT
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare la casella «protocollo@…» condivisa fra 5 utenti; inviare «per conto di» e «come»; verificare il registro di chi ha letto o
+      spostato.'
+  POSTA-12:
+    stato: componente_open_terzi
+    come: Deleghe su posta e calendario con le «deputy permissions» di OX (dalla 7.10.6). La gestione self-service delle deleghe è sulla roadmap DINUM 2026.
+    fonti:
+    - &id011
+      id: OX-DOC
+      url: https://documentation.open-xchange.com/8/middleware/permissions_and_capabilities/deputy_permission.html
+      autorevolezza: C
+      citazione: A deputy has configurable access to granting user's primary mail account's Inbox and/or standard Calendar folder.
+      rif: OX App Suite middleware 8.x, «Deputy permissions» (dalla v7.10.6)
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Ajout de fonctionnalités self-service (gestion des alias, des délégations, etc.).
+      rif: allegato 3, tab. 5, p. 86 (Messagerie, 1° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Delegare la gestione del calendario di un dirigente a una segreteria; la segreteria accetta un invito per conto del dirigente.'
+  POSTA-13:
+    stato: non_verificato
+    come: 'Regole personali e risposta di assenza (Sieve su Dovecot, interfaccia OX): non abbiamo una fonte ufficiale letta. Da provare.'
+    fonti:
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare 3 regole (sposta, inoltra interno, etichetta) e un messaggio di assenza; verificarle da client web e desktop.'
+  POSTA-14:
+    stato: non_verificato
+    come: Regole lato server possibili in Postfix, ma non documentate per la Messagerie DINUM.
+    fonti:
+    - *id002
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare una regola che aggiunge un testo in calce ai messaggi verso l''esterno e una che blocca l''invio a un dominio; verificare con
+      2 invii.'
+  POSTA-15:
+    stato: parziale
+    come: Antispam e antivirus con SpamAssassin, Amavis e ClamAV. La quarantena consultabile dall'utente non è documentata; il miglioramento antispam e la delega della gestione dello spam sono in roadmap
+      2026.
+    fonti:
+    - *id001
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Amélioration de l'antispam/antivirus.
+      rif: allegato 3, tab. 5, p. 86 (Messagerie, 1° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inviare il file di prova EICAR e 20 messaggi di spam campione; misurare quanti vengono bloccati o messi in quarantena e se l''utente
+      li vede.'
+  POSTA-16:
+    stato: non_verificato
+    come: 'Ricevute e tracciamento dei messaggi per l''amministratore: nessuna fonte.'
+    fonti:
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inviare un messaggio con richiesta di ricevuta; ritrovarlo nel tracciamento con data e ora entro 5 minuti.'
+  POSTA-17:
+    stato: non_verificato
+    come: S/MIME non documentato per la Messagerie DINUM.
+    fonti:
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Firmare e cifrare un messaggio verso un client terzo (Thunderbird) e verificarne la validità.'
+  POSTA-18:
+    stato: non_disponibile
+    come: Nessuna funzione di posta cifrata verso esterni con limiti di inoltro. Per i file c'è FranceTransfert, con invio cifrato in roadmap.
+    fonti:
+    - *id005
+    - *id006
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inviare un messaggio cifrato a un indirizzo di un altro fornitore; il destinatario lo apre con codice monouso; l''inoltro risulta bloccato.'
+  POSTA-19:
+    stato: componente_open_terzi
+    come: Relay SMTP per gli applicativi con Postfix. Messages ha SMTP in ingresso e uscita.
+    fonti:
+    - *id002
+    - *id007
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Configurare un applicativo che invia 1.000 messaggi/ora via relay autenticato; misurare consegne, rifiuti e limiti di frequenza.'
+  POSTA-20:
+    stato: parziale
+    come: Messages importa da MBOX o IMAP (beta). Per OX la migrazione va fatta con strumenti IMAP di terzi [da verificare]. Nessuno strumento per Exchange Online.
+    fonti:
+    - *id007
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Migrare 5 caselle da un server IMAP con 50.000 messaggi; confrontare numero di messaggi, cartelle e allegati prima e dopo.'
+  POSTA-21:
+    stato: componente_open_terzi
+    come: Gli shared accounts di OX sono pensati per l'uso collaborativo di un ufficio.
+    fonti:
+    - *id008
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare una cartella condivisa con permessi di sola lettura per 10 utenti e verificarla da client web e desktop.'
+  POSTA-22:
+    stato: parziale
+    come: Sincronizzazione con CalDAV/CardDAV (OX) e IMAP. ActiveSync e criteri di sicurezza sul dispositivo non sono nella suite [da verificare].
+    fonti:
+    - *id004
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Collegare un telefono Android e un iPhone con l''app nativa e con un''app terza; imporre PIN e cancellazione remota.'
+  POSTA-23:
+    stato: non_verificato
+    come: 'Recupero di messaggi cancellati: nessuna fonte.'
+    fonti:
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Cancellare definitivamente una cartella e ripristinarla dopo 7 giorni; misurare il tempo e la completezza.'
+  POSTA-24:
+    stato: non_verificato
+    come: 'Avvisi di quota: Dovecot gestisce le quote, l''avviso all''utente non è documentato.'
+    fonti:
+    - *id009
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Impostare una soglia di avviso al 90% su una casella di prova e verificarne l''invio.'
+  CAL-01:
+    stato: componente_open_terzi
+    come: 'Calendario di OX App Suite dentro la Messagerie («agendas professionnels»). Conflitto tra fonti: la stessa Cour des comptes (p. 61) scrive che La Suite non ha un «agenda». Il modulo Calendars
+      (ANCT) è alla v0.2.0.'
+    fonti:
+    - *id003
+    - *id010
+    - *id004
+    - &id012
+      id: LASUITE-CODICE
+      url: https://github.com/suiteterritoriale/calendars
+      autorevolezza: C
+      citazione: Share calendars with your team members / Create workspaces to organize team collaboration
+      rif: README, Calendars v0.2.0 del 12/11/2026, licenza MIT
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inviare un invito a 10 persone, di cui 2 esterne con altro fornitore; verificare risposte, aggiornamenti e annullamento.'
+  CAL-02:
+    stato: parziale
+    come: Condivisione di calendari con OX e con Calendars (v0.2.0). La consultazione della disponibilità dei colleghi non è documentata.
+    fonti:
+    - *id011
+    - *id012
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Pianificare una riunione di 8 persone scegliendo lo spazio libero proposto; condividere un calendario in sola lettura.'
+  CAL-03:
+    stato: componente_open_terzi
+    come: Risorse prenotabili (sale, attrezzature) di OX App Suite.
+    fonti:
+    - *id013
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare 3 sale con regole di approvazione; prenotarne una in conflitto e verificare il rifiuto automatico.'
+  CAL-04:
+    stato: parziale
+    come: Calendari condivisi in OX; spazi di lavoro in Calendars, ancora giovane (v0.2.0).
+    fonti:
+    - *id012
+    - *id008
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un calendario di ufficio; 3 utenti aggiungono eventi; verificare la vista combinata dal client mobile.'
+  CAL-05:
+    stato: non_verificato
+    come: 'Pubblicazione del calendario verso l''esterno: nessuna fonte.'
+    fonti:
+    - *id012
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Pubblicare un calendario in formato iCalendar e aprirlo da un client di un altro fornitore.'
+  CAL-06:
+    stato: non_disponibile
+    come: Nessuna pagina di prenotazione appuntamenti nella suite.
+    fonti:
+    - &id030
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/
+      autorevolezza: C
+      citazione: Utilisé chaque mois par plus de 500 000 agents, dans 15 ministères et de nombreuses administrations.
+      rif: home page
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Pubblicare una pagina per 2 servizi e 3 operatori; un utente esterno prenota da smartphone e riceve conferma e promemoria.'
+  CAL-07:
+    stato: parziale
+    come: Contatti in OX («contacts» della Messagerie). Contatti esterni comuni all'ente non documentati.
+    fonti:
+    - *id003
+    - *id004
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Importare 500 contatti da un file vCard e condividerne una cartella con un collega.'
+  CAL-08:
+    stato: non_disponibile
+    come: Nessuna lista di attività personale sincronizzata tra posta, chat e dispositivi. Projects è una bacheca di gruppo.
+    fonti:
+    - &id032
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/projects
+      autorevolezza: C
+      citazione: Create projects, boards, lists, cards, labels, and tasks
+      rif: README, Projects v1.4.0 del 26/11/2026, licenza AGPL-3.0
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un''attività da un messaggio di posta e ritrovarla sullo smartphone.'
+  CHAT-01:
+    stato: nella_suite
+    come: 'Tchap (Matrix: client derivato da Element, server Synapse). Tchap ha circa 400.000 utenti ricorrenti (audizione DINUM, 14/04/2026); circolare del Primo ministro di luglio 2025.'
+    fonti:
+    - &id021
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: permet aux agents de communiquer en temps réel, de passer des appels audio ou vidéo de groupe et de partager des écrans.
+      rif: tab. 2, p. 60 (Tchap)
+      accesso: '2026-12-16'
+    - &id014
+      id: LASUITE-CODICE
+      url: https://github.com/tchapgouv/tchap-web-v4
+      autorevolezza: C
+      citazione: It is a soft fork of Element web, we diverge only for specific requirements.
+      rif: README, tchap-web 4.25.0-rc.1 del 15/12/2026, licenza AGPL-3.0
+      accesso: '2026-12-16'
+    - id: FR-AN-CENUM-DINUM-2026
+      url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: près de 800 000 comptes et dépasse les 400 000 utilisateurs récurrents
+      rif: p. 4 (Tchap)
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: une circulaire du Premier ministre de juillet 2025 a confirmé le principe de son adoption généralisée à tous les agents publics
+      rif: p. 26
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Due utenti scambiano 50 messaggi con file e menzioni; verificare lo storico dopo 30 giorni e da un secondo dispositivo.'
+  CHAT-02:
+    stato: nella_suite
+    come: Spazi Tchap che raggruppano più salotti (canali). Non c'è una biblioteca di file del team come in Teams.
+    fonti:
+    - &id023
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/tchap
+      autorevolezza: C
+      citazione: Grâce aux espaces, Tchap permet de structurer une communauté en regroupant plusieurs salons
+      rif: pagina Tchap
+      accesso: '2026-12-16'
+    - *id014
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un team con 3 canali e 30 membri; misurare in quanto tempo un nuovo membro ritrova un file e una conversazione di 2 settimane
+      prima.'
+  CHAT-03:
+    stato: parziale
+    come: Salotti privati sì. Esterni invitabili con diritti limitati. La federazione Matrix con altre organizzazioni è sulla roadmap 2026 di Tchap; un ente italiano con Synapse proprio può federarsi [da
+      verificare].
+    fonti:
+    - &id015
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/tchap
+      autorevolezza: C
+      citazione: Les personne externes au secteur public peuvent être invitées mais ont des droits limités.
+      rif: pagina Tchap, FAQ
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Interopérabilité via le protocole Matrix pour permettre les échanges avec d'autres outils compatibles
+      rif: allegato 3, tab. 5, p. 87 (Tchap, 1° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Condividere un canale con un utente di un altro ente sulla stessa piattaforma e uno su piattaforma diversa; annotare cosa funziona.'
+  CHAT-04:
+    stato: non_verificato
+    come: Presenza Matrix possibile, non documentata per Tchap; nessun legame con la posta.
+    fonti:
+    - *id014
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Impostare «non disturbare» e verificare che le notifiche si fermino; verificare che durante una riunione lo stato diventi «occupato».'
+  CHAT-05:
+    stato: parziale
+    come: 'Allegati nei salotti Tchap; condivisione di file in riunione Visio (disattivata di default). Manca il legame chat-documento: la Cour des comptes segnala l''assenza di interoperabilità tra i moduli.'
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: File sharing ✅ Available Upload files during a meeting; disabled by default
+      rif: Feature Matrix, «Communication»
+      accesso: '2026-12-16'
+    - &id036
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: l'absence d'interopérabilité entre les outils de La Suite eux-mêmes et avec les suites bureautiques déjà utilisées dans les ministères
+      rif: p. 62
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Scenario BOSS 6: discutere in chat un documento aperto in modifica da 3 persone; valutazione 1–6 dagli utenti.'
+  CHAT-06:
+    stato: nella_suite
+    come: Invito di esterni con diritti limitati; il dominio di posta autorizza l'iscrizione.
+    fonti:
+    - *id015
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Invitare un ospite con indirizzo di altro fornitore; verificare accesso con codice monouso, limiti e revoca.'
+  CHAT-07:
+    stato: parziale
+    come: Ricerca nei salotti Tchap; la ricerca trasversale tra applicazioni (Find) non ha ancora un rilascio.
+    fonti:
+    - &id042
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/find
+      autorevolezza: C
+      citazione: allows users to search documents with their access rights across all applications in the federation
+      rif: README, Find (nessun rilascio pubblicato al 16/12/2026), licenza MIT
+      accesso: '2026-12-16'
+    - *id014
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Cercare una parola presente in un messaggio di 3 mesi prima e in un file allegato; misurare tempo e pertinenza dei primi 5 risultati.'
+  CHAT-08:
+    stato: nella_suite
+    come: Client iOS, Android, Windows e Web.
+    fonti:
+    - &id033
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/tchap
+      autorevolezza: C
+      citazione: 'Tchap est accessible simultanément sur plusieurs appareils: mobile, tablette, ordinateur et appareils sécurisés.'
+      rif: pagina Tchap (client iOS, Android, Windows, Web)
+      accesso: '2026-12-16'
+    - *id014
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Ricevere una menzione su smartphone con app chiusa entro 10 secondi; ripetere su Linux da browser.'
+  CHAT-09:
+    stato: parziale
+    come: Widget e bot Matrix attivabili da configurazione; nessun catalogo di app.
+    fonti:
+    - &id059
+      id: LASUITE-CODICE
+      url: https://github.com/tchapgouv/tchap-web-v4
+      autorevolezza: C
+      citazione: for this feature to work, the values of `UIFeature.widgets` needs to be true
+      rif: README «Config variables», tchap-web 4.25.0-rc.1
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Aggiungere a un canale una scheda con un sito interno e un bot di notifica da un sistema dell''ente.'
+  VIDEO-01:
+    stato: nella_suite
+    come: 'Visio (LaSuite Meet, LiveKit): riunioni da browser, link permanenti, integrazione con Calendars. Circolare del Primo ministro n. 6518-SG del 28/01/2026: strumento unico dello Stato entro il 2027.'
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Visio est un service de visioconférence directement accessible depuis un navigateur Web sans nécessiter la création d'un compte ou l'installation d'un logiciel.
+      rif: tab. 2, p. 60
+      accesso: '2026-12-16'
+    - &id016
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/meet
+      autorevolezza: C
+      citazione: Optimized for stability in large meetings (+100 p.) / Support for multiple screen sharing streams / Meeting recording / Telephony integration
+      rif: README «Features», Meet v1.40.0 del 16/12/2026, licenza MIT
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Cet objectif affiché de généraliser Visio à tous les services de l'État d'ici 2027 a été formalisé par une circulaire
+      rif: p. 27, nota 36 (circolare n. 6518-SG del 28/01/2026)
+      accesso: '2026-12-16'
+    - id: FR-AN-CENUM-DINUM-2026
+      url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: le nombre de participants sur Visio a été multiplié par quatre en quatre mois, pour atteindre près de 400 000
+      rif: p. 4
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Scenario BOSS 7: riunione di 8 persone con condivisione dello schermo; valutazione 1–6; misurare tempo per entrare e qualità audio.'
+  VIDEO-02:
+    stato: parziale
+    come: Fino a 150 partecipanti dichiarati sul sito; il README dice «+100 p.». 300–1.000 partecipanti attivi non sono documentati.
+    fonti:
+    - &id018
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/visio
+      autorevolezza: C
+      citazione: Réunissez jusqu'à 150 participants.
+      rif: pagina Visio
+      accesso: '2026-12-16'
+    - *id016
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Prova di carico con 300 partecipanti reali o simulati: misurare ingresso, perdita di pacchetti e qualità percepita.'
+  VIDEO-03:
+    stato: nella_suite
+    come: Più condivisioni dello schermo contemporanee.
+    fonti:
+    - *id016
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Condividere una finestra da Windows, macOS e Linux (browser); verificare il passaggio di presentatore.'
+  VIDEO-04:
+    stato: nella_suite
+    come: Esterni senza account tramite link, con sala d'attesa (l'organizzatore ammette i partecipanti).
+    fonti:
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/visio
+      autorevolezza: C
+      citazione: Si une réunion est ouverte aux externes, toute personne disposant du lien peut la rejoindre (prestataire, partenaire, etc.).
+      rif: pagina Visio, FAQ
+      accesso: '2026-12-16'
+    - &id020
+      id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Lobby / waiting room ✅ Available Host must admit participants
+      rif: Feature Matrix, «Security & access control» (cronologia fino a v1.17.0 del 31/05/2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Un esterno entra da browser senza installare nulla; l''organizzatore lo ammette dalla sala d''attesa.'
+  VIDEO-05:
+    stato: nella_suite
+    come: Registrazione con LiveKit Egress su storage S3 dell'ente; il link va al proprietario della stanza. Il salvataggio in Fichiers è in roadmap 2026.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Meeting recording ✅ Available Requires LiveKit Egress + S3 storage
+      rif: Feature Matrix, «Recording & transcription»
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Stockage des enregistrements Visio dans Fichiers.
+      rif: allegato 3, tab. 5, p. 86 (Fichiers, 1° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Registrare 60 minuti; verificare dove viene salvato il file, chi può vederlo e la conservazione.'
+  VIDEO-06:
+    stato: parziale
+    come: Trascrizione e riassunto in **beta** (WhisperX + LLM); sottotitoli dal vivo generati da IA dichiarati sul sito. Qualità in italiano da provare.
+    fonti:
+    - &id053
+      id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Transcription (STT) ⚗️ Beta Requires Summary service + WhisperX API + LaSuite Docs instance
+      rif: Feature Matrix, «Recording & transcription»
+      accesso: '2026-12-16'
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/visio
+      autorevolezza: C
+      citazione: Les sous-titres générés en direct par l'IA permettent le suivi des échanges pour toutes et tous
+      rif: pagina Visio
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Riunione di 20 minuti in italiano: misurare la percentuale di parole corrette dei sottotitoli su un campione di 200 parole.'
+  VIDEO-07:
+    stato: non_disponibile
+    come: 'Sale secondarie: sulla roadmap Visio del 2° semestre 2026, non ancora disponibili.'
+    fonti:
+    - &id055
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Chiffrement de bout en bout. Breakout room (sous-salle).
+      rif: allegato 3, tab. 5, p. 87 (Visio, 2° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare 4 sale secondarie, spostare i partecipanti e riportarli nella sala principale.'
+  VIDEO-08:
+    stato: non_disponibile
+    come: Nessuna lavagna nella matrice delle funzioni di Meet.
+    fonti:
+    - &id017
+      id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Hand raise / queue ✅ Available Visible to all participants
+      rif: Feature Matrix, «Communication»
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Tre partecipanti disegnano sulla stessa lavagna; esportare il risultato in un formato immagine aperto.'
+  VIDEO-09:
+    stato: parziale
+    come: Alzata di mano e reazioni sì; sondaggi e domande e risposte no.
+    fonti:
+    - *id017
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Lanciare un sondaggio a 20 partecipanti e scaricare i risultati.'
+  VIDEO-10:
+    stato: nella_suite
+    come: Sfondi virtuali personalizzati.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Custom virtual backgrounds ✅ Available Upload custom images
+      rif: Feature Matrix, «Customization & integration»
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Attivare la sfocatura su un PC di fascia bassa e misurare l''uso della CPU.'
+  VIDEO-11:
+    stato: nella_suite
+    come: Accesso telefonico tramite bridge SIP di LiveKit; serve un trunk SIP dell'ente.
+    fonti:
+    - &id022
+      id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/self-hosting/configuration/telephony/
+      autorevolezza: C
+      citazione: LaSuite Meet supports telephony integration via LiveKit's SIP bridge, allowing participants to join meetings by phone
+      rif: Self-hosting, Telephony Integration
+      accesso: '2026-12-16'
+    - *id016
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Chiamare il numero italiano della riunione da un telefono fisso e verificare l''ingresso con codice.'
+  VIDEO-12:
+    stato: parziale
+    come: Visio sostituisce il «Webinaire de l'État», ma registrazione dei partecipanti e ruoli di relatore da webinar non sono documentati.
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Il remplace deux outils utilisés depuis 2020 pour la tenue de réunions […] ou l'organisation de webinaires (Webinaire de l'État
+      rif: tab. 2, p. 60 (Visio)
+      accesso: '2026-12-16'
+    - &id019
+      id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Room access control (owner/administrator/member) ✅ Available Three role levels
+      rif: Feature Matrix, «Security & access control»
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Organizzare un webinar con modulo di iscrizione per 200 esterni; esportare l''elenco dei presenti.'
+  VIDEO-13:
+    stato: non_disponibile
+    come: Eventi per migliaia di spettatori non documentati (limite dichiarato 150).
+    fonti:
+    - *id018
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Trasmettere un evento a 2.000 spettatori; misurare ritardo, interruzioni e domande moderate.'
+  VIDEO-14:
+    stato: parziale
+    come: La DINUM ha contribuito a LiveKit per la compatibilità SIP video con le sale; l'integrazione è sulla roadmap del 1° semestre 2026. Da provare con i sistemi dell'ente.
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: les capacités manquantes de communication avec les équipements de salles de conférence les plus répandus (interopérabilité SIP vidéo)
+      rif: p. 64
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Intégration SIP vidéo pour compatibilité avec les équipements de visioconférence.
+      rif: allegato 3, tab. 5, p. 87 (Visio, 1° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Collegare una sala esistente (SIP/H.323) a una riunione e verificare audio, video e condivisione.'
+  VIDEO-15:
+    stato: nella_suite
+    come: Tre ruoli (proprietario, amministratore, membro), sala d'attesa, espulsione dei partecipanti.
+    fonti:
+    - *id019
+    - *id020
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Impostare sala d''attesa per gli esterni e solo organizzatori come relatori; verificare che un esterno non possa condividere lo schermo.'
+  VIDEO-16:
+    stato: parziale
+    come: Simulcast e codec SVC per bande limitate; manca uno strumento documentato di misura della qualità delle chiamate.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Simulcast (VP8/VP9/AV1) ✅ Available Automatic quality adaptation per receiver
+      rif: Feature Matrix, «Core conferencing»
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Riunione con un partecipante limitato a 1 Mbit/s e 2% di perdita: misurare interruzioni e punteggio di qualità (MOS) dai registri.'
+  TEL-01:
+    stato: nella_suite
+    come: Chiamate audio e video uno a uno e di gruppo da Tchap (Element Call, da sostituire con Visio secondo la roadmap).
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/tchapgouv/tchap-web-v4
+      autorevolezza: C
+      citazione: '"feature_audio_call": Activate 1 to 1 voice call / "feature_video_call": Activate 1 to 1 video call'
+      rif: README «Config variables», tchap-web 4.25.0-rc.1 del 15/12/2026
+      accesso: '2026-12-16'
+    - *id021
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Avviare una chiamata dalla chat e passare a videochiamata con un terzo partecipante.'
+  TEL-02:
+    stato: non_disponibile
+    come: Nessun centralino in cloud nella suite. Visio si collega a un trunk SIP, ma non fa da PBX.
+    fonti:
+    - *id022
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Collegare un numero geografico, configurare un risponditore con 3 scelte e una coda; misurare il tempo di risposta.'
+  COLL-01:
+    stato: parziale
+    come: Spazi e salotti Tchap per le comunità; nessuna bacheca di comunicazione per tutto il personale.
+    fonti:
+    - *id023
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare una comunità di 100 persone, pubblicare un annuncio e misurare letture e risposte.'
+  OFF-01:
+    stato: componente_open_terzi
+    come: 'Non nella suite: La Suite obbliga a lavorare solo online. Si affianca LibreOffice installato (gratuito; alla DGFiP l''87% degli utenti è soddisfatto, Cour des comptes tab. 1).'
+    fonti:
+    - *id010
+    - &id034
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: La version locale d'une suite comme LibreOffice est gratuite, tandis que la DINUM chiffre à 0,40 € le coût annuel par utilisateur de la licence OnlyOffice
+      rif: nota 66, p. 49
+      accesso: '2026-12-16'
+    - &id035
+      id: LIBREOFFICE-DOC
+      url: https://www.libreoffice.org/discover/libreoffice/
+      autorevolezza: C
+      citazione: One suite. Six tools. Writer A powerful word processor for everything from quick notes to full-length books.
+      rif: pagina «Discover LibreOffice» (Writer, Calc, Impress, Draw, Base, Math)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Installare la suite su 3 postazioni; aprire un campione di 100 documenti reali dell''ente e contare quelli con differenze di impaginazione.'
+  OFF-02:
+    stato: componente_open_terzi
+    come: Docs fa solo testi a blocchi; Grist non è un foglio di calcolo. Testi, fogli e presentazioni da browser si ottengono con un editor WOPI (OnlyOffice o Collabora) dentro Fichiers/Drive, come fa
+      la DINUM.
+    fonti:
+    - &id025
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/drive
+      autorevolezza: C
+      citazione: Online document editing via WOPI protocol (compatible with Collabora, OnlyOffice)
+      rif: README «Features», Drive v1.3.0 del 14/12/2026, licenza MIT
+      accesso: '2026-12-16'
+    - &id024
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/fichiers
+      autorevolezza: C
+      citazione: Editez seul ou à plusieurs en temps réel vos documents de note, tableur, présentation via OnlyOffice
+      rif: pagina Fichiers
+      accesso: '2026-12-16'
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare e modificare da Firefox su Linux un documento, un foglio e una presentazione; salvarli e riaprirli nella versione desktop senza
+      perdite.'
+  OFF-03:
+    stato: nella_suite
+    come: Coedizione in tempo reale in Docs (Yjs); coedizione di documenti Office in Fichiers via OnlyOffice.
+    fonti:
+    - &id044
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: il permet la coédition en temps réel, l'organisation en sous-documents et l'export dans des formats ouverts.
+      rif: tab. 2, p. 60 (Docs)
+      accesso: '2026-12-16'
+    - *id024
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Scenario BOSS 2: 4 persone modificano lo stesso testo per 20 minuti (2 da web, 2 da desktop); contare conflitti e perdite.'
+  OFF-04:
+    stato: parziale
+    come: Docs esporta in ODT e DOCX ma importa solo DOCX e Markdown. Il supporto ODF completo dipende dall'editor WOPI aggiunto [da verificare].
+    fonti:
+    - &id026
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: Import to `.docx` and `.md` / Export to `.docx`, `.odt`, `.pdf`
+      rif: README, Docs v6.1.1 del 26/11/2026, licenza MIT
+      accesso: '2026-12-16'
+    - *id025
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Aprire, modificare e risalvare 50 file ODF prodotti da un''altra suite; misurare le differenze con un confronto automatico.'
+  OFF-05:
+    stato: parziale
+    come: Docs esporta in PDF, ma l'esportazione usa pacchetti BlockNote sotto GPL (esclusi nella build MIT). PDF/A non documentato.
+    fonti:
+    - *id026
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: 'Some advanced features (for example: `Export as PDF`) rely on XL packages from Blocknote. These packages are licensed under GPL'
+      rif: README, avviso, Docs v6.1.1 del 26/11/2026
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Esportare 10 documenti in PDF/A-1b o PDF/A-2b e validarli con veraPDF.'
+  OFF-06:
+    stato: parziale
+    come: Commenti sì; il tracciamento delle modifiche e i suggerimenti sono «bientôt disponible» e sulla roadmap del 2° semestre 2026.
+    fonti:
+    - &id028
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: Offline editing / Optional AI writing helpers (rewrite, summarize, translate, fix typos) / Comments & sharing / Subpages & hierarchy
+      rif: README «Why use Docs?», Docs v6.1.1 del 26/11/2026
+      accesso: '2026-12-16'
+    - &id041
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/docs
+      autorevolezza: C
+      citazione: commentaires avec suivi des modifications (bientôt disponible) et d'un historique des versions intégré
+      rif: pagina Docs, FAQ
+      accesso: '2026-12-16'
+    - &id049
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Suivi avancé des modifications. Ajout de suggestions.
+      rif: allegato 3, tab. 5, p. 86 (Docs, 2° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Due revisori modificano lo stesso atto con revisioni attive; un terzo accetta o rifiuta; aprire il risultato in un''altra suite e confrontare.'
+  OFF-07:
+    stato: parziale
+    come: 'Docs privilegia il contenuto sulla forma: niente impaginazione professionale. Serve LibreOffice [da verificare].'
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Axé sur le contenu plutôt que sur la mise en page
+      rif: tab. 2, p. 60 (Docs)
+      accesso: '2026-12-16'
+    - &id027
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: le niveau fonctionnel de Docs n'est pas identique à celui d'un traitement de texte classique
+      rif: p. 61
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Rifare un regolamento di 40 pagine con sommario, indice analitico e didascalie; contare le differenze aprendolo in un''altra suite.'
+  OFF-08:
+    stato: non_verificato
+    come: Nessuna stampa unione in Docs; si dovrebbe usare LibreOffice [da verificare].
+    fonti:
+    - *id027
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Produrre 500 lettere personalizzate da un foglio di calcolo e da un file CSV.'
+  OFF-09:
+    stato: non_verificato
+    come: Nessuna macro in Docs; compatibilità delle macro VBA in LibreOffice/OnlyOffice da verificare.
+    fonti:
+    - *id027
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inventariare i file con macro (.docm, .xlsm) dell''ente; provare le 10 macro più usate e classificarle: funziona / da riscrivere /
+      da abbandonare.'
+  OFF-10:
+    stato: non_verificato
+    come: 'Modelli dell''ente distribuiti centralmente: nessuna fonte per Docs.'
+    fonti:
+    - *id028
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Pubblicare 5 modelli; verificare che compaiano a tutti gli utenti nella creazione di un nuovo documento da web e da desktop.'
+  OFF-11:
+    stato: non_verificato
+    come: 'Correttore italiano: nessuna fonte per Docs (dipende dal browser).'
+    fonti:
+    - *id028
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Passare un testo di prova con 30 errori noti (ortografia e grammatica) e contare quelli segnalati.'
+  OFF-12:
+    stato: non_verificato
+    come: 'Verifica dell''accessibilità dei documenti: nessuna fonte.'
+    fonti:
+    - *id028
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Su 10 documenti con errori noti di accessibilità, contare quanti errori la verifica trova; esportare in PDF e controllare i tag con
+      PAC.'
+  OFF-13:
+    stato: parziale
+    come: 'Non c''è un foglio di calcolo vero: Grist è un database tabellare, Calc è un prototipo. Il foglio completo arriva solo con OnlyOffice/Collabora in Fichiers o con LibreOffice.'
+    fonti:
+    - *id010
+    - *id027
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/calc
+      autorevolezza: C
+      citazione: Prototype Collaborative Spreadsheets for La Suite
+      rif: descrizione del repository (nessun rilascio), licenza MIT
+      accesso: '2026-12-16'
+    - *id024
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Aprire 30 fogli reali dell''ente (con pivot e formule complesse) e confrontare i risultati delle celle con uno script.'
+  OFF-14:
+    stato: parziale
+    come: Grist importa Excel, CSV, JSON e da Google Drive e ha formule Python; non c'è un equivalente di Power Query.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://support.getgrist.com/imports/
+      autorevolezza: C
+      citazione: Grist supports imports of Excel, CSV, JSON,
+      rif: Grist Help Center, Importing
+      accesso: '2026-12-16'
+    - &id029
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: combine certaines capacités d'un tableur avec celles d'un gestionnaire de bases de données relationnelles. Il permet de centraliser des données structurées et créer de petites applications
+        internes.
+      rif: tab. 2, p. 60 (Grist)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Collegare un foglio a un file CSV aperto e a un database; aggiornare i dati e misurare il tempo su 1 milione di righe.'
+  OFF-15:
+    stato: non_verificato
+    come: 'Prestazioni su file grandi: nessuna prova pubblica.'
+    fonti:
+    - *id027
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Aprire, ricalcolare e salvare un file da 100 MB con 500.000 righe: misurare i secondi sullo stesso PC con ciascuna suite.'
+  OFF-16:
+    stato: parziale
+    come: 'Docs ha una modalità presentazione semplice (blocchi separati da «---»). Presentazioni complete solo con OnlyOffice in Fichiers o LibreOffice Impress. La Cour des comptes: nessun «outil de présentation».'
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: Simple structure, based on delimiter (`---`) / Full screen option / PDF exports
+      rif: README «Presentations», Docs v6.1.1 del 26/11/2026
+      accesso: '2026-12-16'
+    - *id010
+    - *id024
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Aprire 20 presentazioni reali e contare le diapositive con differenze visibili; presentare in riunione con note del relatore.'
+  OFF-17:
+    stato: nella_suite
+    come: Docs come blocco note personale e di gruppo, con sottopagine.
+    fonti:
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/docs
+      autorevolezza: C
+      citazione: Prenez des notes, sans distraction.
+      rif: pagina Docs
+      accesso: '2026-12-16'
+    - *id028
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Scenario BOSS 8: prendere note in riunione da PC e telefono; ritrovarle cercando una parola; esportarle in formato aperto.'
+  OFF-18:
+    stato: nella_suite
+    come: 'Grist: tabelle relazionali, maschere, formule e piccole applicazioni interne.'
+    fonti:
+    - *id029
+    - &id031
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/grist
+      autorevolezza: C
+      citazione: 'Formulaires publics : collectez et centralisez des données externes aisément. […] Droits avancés : contrôlez l''accès jusqu''à la cellule'
+      rif: pagina Grist
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inventariare i database Access dell''ente (numero, utenti, dimensione); migrarne 3 in un''alternativa e misurare le giornate di lavoro.'
+  OFF-19:
+    stato: non_disponibile
+    come: Nessuno strumento di diagrammi in La Suite (openDesk usa CryptPad).
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Disegnare un flusso di 20 passi e esportarlo in SVG e PDF.'
+  OFF-20:
+    stato: nella_suite
+    come: Moduli Grist, anche pubblici, che alimentano una tabella.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://support.getgrist.com/widget-form/
+      autorevolezza: C
+      citazione: The form widget allows you to collect data in a form view which populates your Grist data table upon submission.
+      rif: Grist Help Center, Forms
+      accesso: '2026-12-16'
+    - *id031
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un modulo con 10 domande e logica condizionale; raccogliere 100 risposte anonime; esportarle in CSV.'
+  OFF-21:
+    stato: nella_suite
+    come: 'Projects: bacheche Kanban con schede, scadenze e membri (v1.4.0, AGPL-3.0). Non è presentato sul sito di La Suite: maturità da verificare.'
+    fonti:
+    - *id032
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Scenario BOSS 9: creare un piano con 20 attività per 5 persone; verificare notifiche e vista calendario.'
+  OFF-22:
+    stato: non_disponibile
+    come: Niente Gantt né dipendenze in Projects.
+    fonti:
+    - *id032
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Scenario BOSS 11: pianificare un progetto di 30 attività con dipendenze ed esportarlo.'
+  OFF-23:
+    stato: parziale
+    come: App mobili solo per Tchap (e Transcripts); Docs, Fichiers e Visio funzionano da browser. Nessuna app d'ufficio mobile.
+    fonti:
+    - *id033
+    - &id038
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/fichiers
+      autorevolezza: C
+      citazione: Fichiers fonctionne exclusivement via le navigateur web, sans synchronisation locale.
+      rif: pagina Fichiers, FAQ
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Modificare un documento su smartphone Android e iPhone e verificare la sincronizzazione.'
+  OFF-24:
+    stato: componente_open_terzi
+    come: Le applicazioni web non hanno limiti di dispositivi; LibreOffice installato è gratuito senza limiti di installazioni.
+    fonti:
+    - *id034
+    - *id035
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Attivare la suite su 2 PC e 1 tablet con lo stesso utente; disattivarne uno dalla console.'
+  OFF-25:
+    stato: non_verificato
+    come: Interfacce in francese e inglese; italiano, tedesco e sloveno non verificati.
+    fonti:
+    - *id028
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Passare l''interfaccia in tedesco e usare il correttore sloveno su un documento.'
+  OFF-26:
+    stato: non_verificato
+    come: 'Uso su desktop virtuali: nessuna fonte (le applicazioni web funzionano da browser).'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Attivare la suite su un desktop virtuale usato da 5 persone e verificare profili e licenze.'
+  OFF-27:
+    stato: parziale
+    come: L'integrazione di documenti Docs e Grist in Fichiers è sulla roadmap del 2° semestre 2026; oggi i moduli sono poco integrati.
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Intégration de documents Docs et Grist dans Fichiers.
+      rif: allegato 3, tab. 5, p. 86 (Fichiers, 2° semestre 2026)
+      accesso: '2026-12-16'
+    - *id036
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inserire una tabella condivisa in una chat e modificarla dalla posta; esportarla in formato aperto.'
+  FILE-01:
+    stato: nella_suite
+    come: Fichiers/Drive (v1.3.0, 14/12/2026). La Cour des comptes lo indica come «toujours en construction» a inizio 2026.
+    fonti:
+    - &id037
+      id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Fichiers est un espace de stockage, de partage et de coédition de documents (jusqu'à 2 Go par fichier) développé depuis 2025.
+      rif: tab. 2, p. 60
+      accesso: '2026-12-16'
+    - *id025
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: les outils toujours en construction, début 2026 (Fichiers, Messagerie), qui viendront s'ajouter à ceux de l'actuel « cœur de suite »
+      rif: p. 63
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Caricare 50 GB in 10.000 file; misurare tempo di caricamento e di elenco della cartella dal web.'
+  FILE-02:
+    stato: nella_suite
+    come: Spazi di lavoro condivisi e quote configurabili.
+    fonti:
+    - &id039
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/drive
+      autorevolezza: C
+      citazione: Create workspaces to organize team collaboration and manage shared resources / Storage usage metrics and configurable quotas
+      rif: README, Drive v1.3.0 del 14/12/2026
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Calcolare lo spazio disponibile per l''ente (n. licenze × 10 GB + 1 TB) e confrontarlo con il volume dei file server attuali.'
+  FILE-03:
+    stato: nella_suite
+    come: Fino a 2 GB per file in Fichiers; fino a 20 GiB con Transfers/FranceTransfert.
+    fonti:
+    - *id037
+    - *id006
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Caricare un file da 10 GB da web e da client di sincronizzazione; misurare tempo e ripresa dopo interruzione.'
+  FILE-04:
+    stato: non_disponibile
+    come: 'Nessuna sincronizzazione locale: Fichiers funziona solo da browser. Il lavoro offline è un obiettivo della roadmap 2026.'
+    fonti:
+    - *id038
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: mode hors ligne avec synchronisation des documents
+      rif: allegato 3, p. 86 (funzioni chiave 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Sincronizzare 20.000 file; lavorare offline 1 ora su 10 file; riconnettersi e contare conflitti e perdite.'
+  FILE-05:
+    stato: nella_suite
+    come: Condivisione con permessi granulari a utenti specifici.
+    fonti:
+    - &id040
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/drive
+      autorevolezza: C
+      citazione: Invite external users to access items even without an account
+      rif: README «Features», Drive v1.3.0 del 14/12/2026
+      accesso: '2026-12-16'
+    - *id039
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Condividere una cartella in sola lettura a un gruppo e in modifica a una persona; verificare che i permessi vengano rispettati.'
+  FILE-06:
+    stato: parziale
+    come: Link di condivisione e invito di esterni senza account; password e scadenza del link non documentate.
+    fonti:
+    - *id040
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un link con password e scadenza a 7 giorni; verificare l''accesso esterno, la scadenza e il registro di chi ha scaricato.'
+  FILE-07:
+    stato: non_verificato
+    come: Versioni dei file in Drive non documentate (Docs ha uno storico delle versioni).
+    fonti:
+    - *id041
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Modificare un file 20 volte con 3 utenti; ripristinare la versione 5 e verificare autore e data di ogni versione.'
+  FILE-08:
+    stato: parziale
+    come: Cestino con ripristino; nessun ripristino di un'intera libreria a una data.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/drive
+      autorevolezza: C
+      citazione: Trash bin with restore and permanent deletion support
+      rif: README «Features», Drive v1.3.0 del 14/12/2026
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Cifrare con uno script di prova 1.000 file sincronizzati; ripristinare la libreria allo stato di 1 ora prima e misurare tempo e completezza.'
+  FILE-09:
+    stato: non_disponibile
+    come: Nessun client di sincronizzazione, quindi nessun salvataggio automatico delle cartelle del PC.
+    fonti:
+    - *id038
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Attivare il backup su un PC, cambiare PC e verificare il ripristino delle cartelle in meno di 1 ora.'
+  FILE-10:
+    stato: non_verificato
+    come: 'Metadati e classificazione: nessuna fonte.'
+    fonti:
+    - *id025
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un vocabolario di 30 voci (titolario semplificato); etichettare 200 file; cercare per voce e per data.'
+  FILE-11:
+    stato: parziale
+    come: Ricerca per titolo, tipo, spazio; ricerca a testo pieno e semantica in roadmap 2026; Find (ricerca trasversale con permessi) senza rilascio.
+    fonti:
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/fichiers
+      autorevolezza: C
+      citazione: Retrouvez vos documents en quelques secondes grâce à la recherche par titre, type, espace ou emplacement.
+      rif: pagina Fichiers
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Recherche hybride « full text » et sémantique (documents de base).
+      rif: allegato 3, tab. 5, p. 86 (Fichiers, 1° semestre 2026)
+      accesso: '2026-12-16'
+    - *id042
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Scenario BOSS 3: cercare 20 documenti noti per una parola del contenuto; misurare quanti appaiono tra i primi 5 risultati e i secondi
+      impiegati.'
+  FILE-12:
+    stato: parziale
+    come: Solo da browser mobile; nessuna app.
+    fonti:
+    - *id038
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Aprire, annotare e condividere un PDF da smartphone.'
+  FILE-13:
+    stato: parziale
+    come: 'Carico e scarico degli allegati con Fichiers: roadmap Messagerie 2° semestre 2026; Messages (beta) dichiara l''integrazione con Drive.'
+    fonti:
+    - *id043
+    - *id007
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Salvare 5 allegati nello spazio di ufficio dal client web; inviare un file come link con permessi.'
+  FILE-14:
+    stato: parziale
+    come: Esistono solo strumenti Drive→Drive e la migrazione Resana→Fichiers (roadmap). Nessuno strumento per file server con permessi.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/drive-migrator
+      autorevolezza: C
+      citazione: Drive to drive migration tool
+      rif: descrizione del repository (nessun rilascio), licenza MIT
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Outil de migration de Resana vers Fichiers.
+      rif: allegato 3, tab. 5, p. 86 (Fichiers, 2° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Migrare 100 GB di un file server; confrontare numero di file, permessi e date di modifica prima e dopo.'
+  INTRA-01:
+    stato: parziale
+    come: Nessuna intranet; Docs permette di pubblicare documenti via link.
+    fonti:
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/docs
+      autorevolezza: C
+      citazione: Docs est l'outil d'écriture collaboratif de l'État pour rédiger, partager et publier vos documents en toute simplicité.
+      rif: pagina Docs
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un sito intranet con 3 sezioni e un flusso di approvazione delle notizie; misurare il tempo di pubblicazione.'
+  INTRA-02:
+    stato: parziale
+    come: 'Nessun sito di gruppo: spazi di lavoro in Drive e pagine in Docs, non integrati.'
+    fonti:
+    - *id039
+    - *id036
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un sito per un ufficio di 15 persone e verificare permessi ereditati dal gruppo.'
+  INTRA-03:
+    stato: nella_suite
+    come: 'Docs come base di conoscenza: sottopagine, gerarchia, ricerca.'
+    fonti:
+    - *id028
+    - *id044
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Scenario BOSS 10: creare 20 pagine collegate di procedure; cercarle; esportarle in HTML o Markdown.'
+  INTRA-04:
+    stato: nella_suite
+    come: Grist per registri, inventari e richieste, con viste e diritti fino alla cella.
+    fonti:
+    - *id029
+    - *id031
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un registro delle richieste con 8 campi, 3 viste e una regola di notifica; esportarlo in CSV.'
+  INTRA-05:
+    stato: non_disponibile
+    come: Nessun portale video nella suite.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Caricare un video di 1 ora; verificare trascrizione, ricerca nel parlato e permessi.'
+  EXIT-01:
+    stato: parziale
+    come: 'Formati aperti per singolo documento (Docs: DOCX, ODT, PDF; posta via IMAP). La DINUM promette l''export in formato aperto alla chiusura di un servizio. Manca uno strumento di export completo
+      dell''ente; in self-hosting l''ente ha comunque basi dati e storage.'
+    fonti:
+    - *id026
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/
+      autorevolezza: C
+      citazione: Importez et exportez vos documents dans les formats standards du marché et du libre (.ppt, .xls, .odt...)
+      rif: home page, «Réversibilité totale»
+      accesso: '2026-12-16'
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/services-en-beta
+      autorevolezza: C
+      citazione: la DINUM s'engage à permettre un export des données dans un format ouvert en cas de fermeture du service
+      rif: pagina «services en beta», condizioni per uscire dalla beta
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Esportare 3 caselle, 2 siti e 1 team; reimportarli in un sistema diverso; contare gli elementi persi e le giornate di lavoro (prova
+      di uscita).'
+  ID-01:
+    stato: componente_open_terzi
+    come: ProConnect serve solo gli agenti pubblici francesi. Un ente italiano usa Keycloak, che è anche la base di ProConnect.
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Keycloak Red Hat […] Apache-2.0
+      rif: 'allegato 4, tab. 6, p. 89 (ProConnect: Keycloak e Menshen)'
+      accesso: '2026-12-16'
+    - &id045
+      id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: User Federation - Sync users from LDAP and Active Directory servers.
+      rif: Keycloak 26.8.3, Server Administration Guide
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare 100 utenti e 10 gruppi via file CSV e via API; verificare che compaiano in posta, chat e file.'
+  ID-02:
+    stato: componente_open_terzi
+    come: Keycloak sincronizza utenti da LDAP e Active Directory.
+    fonti:
+    - *id045
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Collegare la directory di prova; modificare un attributo e disattivare un utente; misurare il ritardo di propagazione.'
+  ID-03:
+    stato: componente_open_terzi
+    come: Tutti i moduli usano OpenID Connect; Keycloak offre OIDC e SAML 2.0. Collegamento a SPID/CIE come IdP esterno [da verificare].
+    fonti:
+    - id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: Supports any platform/language that has an OpenID Connect Relying Party library or SAML 2.0 Service Provider library.
+      rif: Keycloak 26.8.3, Server Administration Guide
+      accesso: '2026-12-16'
+    - *id007
+    - *id032
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Collegare un''applicazione SAML e una OpenID Connect dell''ente; verificare accesso e uscita unici.'
+  ID-04:
+    stato: componente_open_terzi
+    come: MFA con OTP e WebAuthn in Keycloak. Per ProConnect l'MFA presso tutti i fornitori di identità è in roadmap.
+    fonti:
+    - &id046
+      id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: Enforcing strict password and One Time Password (OTP) policies.
+      rif: Keycloak 26.8.3, Server Administration Guide
+      accesso: '2026-12-16'
+    - &id050
+      id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: Select WebAuthn Passwordless Authenticator from the list.
+      rif: Keycloak 26.8.3, Server Administration Guide
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Support MFA chez tous les fournisseurs d'identité.
+      rif: allegato 3, tab. 5, p. 87 (ProConnect)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Attivare la MFA per 50 utenti con app, chiave FIDO2 e SMS; misurare richieste di assistenza nella prima settimana.'
+  ID-05:
+    stato: parziale
+    come: Keycloak ha flussi di autenticazione condizionali, ma non l'accesso condizionato per dispositivo e rischio.
+    fonti:
+    - *id046
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un criterio che richiede dispositivo gestito per i file; verificare il blocco da un PC personale.'
+  ID-06:
+    stato: componente_open_terzi
+    come: «Forgot password» di Keycloak.
+    fonti:
+    - id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: If you enable Forgot password , users can reset their login credentials if they forget their passwords
+      rif: Keycloak 26.8.3, Server Administration Guide
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Un utente reimposta la password dallo smartphone; misurare il tempo e verificarne la propagazione alla directory locale.'
+  ID-07:
+    stato: componente_open_terzi
+    come: Criteri sulle password e azione obbligatoria «Update Password» in Keycloak.
+    fonti:
+    - *id046
+    - id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: Ensure Update Password is enabled.
+      rif: Keycloak 26.8.3, Server Administration Guide, required actions
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un utente con password temporanea; verificare il cambio obbligatorio al primo accesso.'
+  ID-08:
+    stato: componente_open_terzi
+    come: Federazione con IdP esterni OIDC o SAML 2.0 (identity brokering di Keycloak).
+    fonti:
+    - id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: authentication to any other OpenID Connect or SAML 2.0 IDP.
+      rif: Keycloak 26.8.3, Server Administration Guide, Identity brokering
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Federare il dominio con un fornitore di identità open source (es. Keycloak) e verificare l''accesso.'
+  ID-09:
+    stato: componente_open_terzi
+    come: Permessi amministrativi a grana fine in Keycloak; ogni modulo ha poi la sua amministrazione.
+    fonti:
+    - &id047
+      id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: you can manage fine-grained admin permissions programmatically using the Admin REST API.
+      rif: Keycloak 26.8.3, Server Administration Guide
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un ruolo che gestisce solo le password di un ufficio; verificare che non possa leggere la posta.'
+  ID-10:
+    stato: non_verificato
+    come: 'Privilegi «al bisogno» con approvazione: nessuna fonte.'
+    fonti:
+    - *id047
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Un amministratore chiede il ruolo per 2 ore; un secondo approva; verificare la revoca automatica nel registro.'
+  ID-11:
+    stato: non_verificato
+    come: 'Revisione periodica degli accessi: nessuna fonte.'
+    fonti:
+    - &id051
+      id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: 'Admin Events : These events are initiated by administrators through the Admin Console and API'
+      rif: Keycloak 26.8.3, Server Administration Guide
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Avviare una revisione trimestrale di un gruppo di 50 persone e verificare la rimozione degli accessi non confermati.'
+  ID-12:
+    stato: non_verificato
+    come: SCIM non verificato; People gestisce caselle e alias.
+    fonti:
+    - *id048
+    - *id045
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Simulare una cessazione nel sistema del personale; verificare la disattivazione in tutti i servizi entro 1 ora.'
+  ID-13:
+    stato: non_verificato
+    come: 'Gruppi creati dagli utenti con scadenza: nessuna fonte. La gestione dei gruppi è in roadmap per Docs e Grist.'
+    fonti:
+    - *id049
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Un utente crea un gruppo con nome conforme alla regola; il gruppo scade dopo 180 giorni senza attività.'
+  ID-14:
+    stato: componente_open_terzi
+    come: Accesso senza password con WebAuthn (Keycloak).
+    fonti:
+    - *id050
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Configurare l''accesso con chiave FIDO2 su 5 postazioni; misurare gli accessi falliti in una settimana.'
+  ID-15:
+    stato: parziale
+    come: Solo protezione dagli attacchi a forza bruta in Keycloak; nessun rilevamento di accessi a rischio.
+    fonti:
+    - id: KEYCLOAK-DOC
+      url: https://www.keycloak.org/docs/latest/server_admin/index.html
+      autorevolezza: C
+      citazione: Brute force protection disabled the user account temporarily due to too many login failures.
+      rif: Keycloak 26.8.3, Server Administration Guide
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Simulare un accesso da un paese insolito; verificare avviso e blocco.'
+  AMM-01:
+    stato: parziale
+    come: 'Nessuna console unica: Keycloak, amministrazione Django di ogni modulo, Admin API di Synapse, OX.'
+    fonti:
+    - *id051
+    - &id057
+      id: LASUITE-CODICE
+      url: https://element-hq.github.io/synapse/latest/usage/administration/admin_api/index.html
+      autorevolezza: C
+      citazione: Admin API
+      rif: Synapse (latest), Admin API
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Eseguire 10 compiti comuni (nuovo utente, reset, licenza, lista, quota) dalla console e da script; misurare i minuti.'
+  AMM-02:
+    stato: non_verificato
+    come: 'Caricamento massivo: nessuna fonte (possibile via LDAP in Keycloak).'
+    fonti:
+    - *id045
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Caricare 500 utenti da CSV e contare gli errori.'
+  IA-01:
+    stato: parziale
+    come: Assistente Conversations in stato «very early stage».
+    fonti:
+    - &id052
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/conversations
+      autorevolezza: C
+      citazione: This project is in active development and in a very early stage. Breaking changes may occur at any time.
+      rif: README, Conversations v0.0.32 del 14/12/2026, licenza MIT
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Porre 20 domande standard (riassunti, bozze, traduzioni); valutare correttezza 1–5 e verificare dove sono trattati i dati.'
+  IA-02:
+    stato: parziale
+    come: Assistente IA in Docs (riscrivere, riassumere, tradurre), con modello a scelta dell'ente. Nella posta solo Messages (beta).
+    fonti:
+    - *id028
+    - id: LASUITE-CODICE
+      url: https://github.com/suiteterritoriale/messages
+      autorevolezza: C
+      citazione: AI Summaries, AI message composer, AI auto-labelling
+      rif: README, Messages v0.10.0 del 29/09/2026
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Far riassumere 10 thread di posta e 5 documenti lunghi; valutare errori e omissioni rispetto a un riassunto umano.'
+  IA-03:
+    stato: non_verificato
+    come: 'IA sui documenti dell''ente con permessi: Find e Conversations non documentano questa funzione.'
+    fonti:
+    - *id042
+    - *id052
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Chiedere 10 informazioni presenti in documenti con permessi diversi; verificare che l''IA non mostri contenuti non autorizzati.'
+  IA-04:
+    stato: parziale
+    come: Trascrizione e riassunto delle riunioni in Visio, in beta.
+    fonti:
+    - *id053
+    - id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: AI meeting summary ⚗️ Beta Requires Summary service + LLM API
+      rif: Feature Matrix, «Recording & transcription»
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Generare il verbale di 3 riunioni in italiano e confrontarlo con il verbale umano (decisioni mancanti o errate).'
+  IA-05:
+    stato: non_verificato
+    come: 'Agenti personalizzati: nessuna fonte.'
+    fonti:
+    - *id052
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un assistente sulle FAQ del personale (50 domande); misurare le risposte corrette.'
+  IA-06:
+    stato: non_verificato
+    come: 'Controlli di conformità sull''uso dell''IA: nessuna fonte. Le funzioni IA sono attivabili e configurabili.'
+    fonti:
+    - &id054
+      id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/docs
+      autorevolezza: C
+      citazione: Homologué conforme au RGS. Chiffrement en transit, contrôles d'accès stricts, journaux d'audit détaillés.
+      rif: pagina Docs
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Impostare una regola che impedisce all''IA di usare file con etichetta «riservato»; verificarla con 5 prove.'
+  SIC-01:
+    stato: non_disponibile
+    come: Nessuna analisi dei link e degli allegati al clic.
+    fonti:
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inviare 20 messaggi di phishing di prova (link e allegati) da un dominio esterno; contare quelli bloccati o neutralizzati.'
+  SIC-02:
+    stato: non_disponibile
+    come: Nessuna simulazione di phishing.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Lanciare una campagna simulata a 200 utenti; misurare percentuale di clic e di segnalazioni.'
+  SIC-03:
+    stato: nella_suite
+    come: Rilevamento di malware sui file caricati in Drive; ClamAV nella posta.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/drive
+      autorevolezza: C
+      citazione: Malware detection on uploaded files
+      rif: README «Features», Drive v1.3.0 del 14/12/2026
+      accesso: '2026-12-16'
+    - *id001
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Caricare il file EICAR e un documento con macro malevola di prova; verificare blocco e avviso.'
+  SIC-04:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Eseguire 10 tecniche di attacco simulate (es. Atomic Red Team) su 3 postazioni; contare quelle rilevate e il tempo di isolamento.'
+  SIC-05:
+    stato: non_disponibile
+    come: Nessuna correlazione XDR.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Simulare un attacco con phishing e movimento laterale; verificare che compaia come un unico incidente.'
+  SIC-06:
+    stato: non_disponibile
+    come: Nessuna scoperta delle applicazioni cloud.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Caricare i registri del proxy di una settimana e verificare l''elenco dei servizi cloud usati.'
+  SIC-07:
+    stato: non_disponibile
+    come: Nessun punteggio di sicurezza.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Misurare il punteggio iniziale e dopo aver applicato 10 raccomandazioni; confrontarlo con le linee guida CCN-STIC-885A o NCSC Irlanda.'
+  SIC-08:
+    stato: parziale
+    come: Eventi di amministrazione in Keycloak e «journaux d'audit détaillés» dichiarati per i moduli; nessun registro unico consultabile.
+    fonti:
+    - *id051
+    - *id054
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Eseguire 10 azioni note (lettura, condivisione, cancellazione, cambio permessi); ritrovarle nel registro e esportarle verso un SIEM.'
+  SIC-09:
+    stato: non_verificato
+    come: 'Durata di conservazione dei registri: dipende dall''infrastruttura dell''ente.'
+    fonti:
+    - *id051
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Verificare la data più vecchia del registro e il costo per estenderlo a 1 e a 10 anni.'
+  SIC-10:
+    stato: non_disponibile
+    come: Nessuna etichetta di riservatezza. La Suite non è adatta ai contenuti «Diffusion restreinte»; l'estensione è in roadmap.
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: la comptabilité avec les exigences de sécurité propres aux périmètres relevant du niveau « Diffusion restreinte »
+      rif: p. 62
+      accesso: '2026-12-16'
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/docs
+      autorevolezza: C
+      citazione: Docs n'est pas adapté pour le contenu classé "Diffusion Restreinte".
+      rif: pagina Docs, FAQ
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare 4 etichette (pubblico, interno, riservato, riservato cifrato); applicarle a 20 file; verificare che un esterno non apra il file
+      cifrato.'
+  SIC-11:
+    stato: non_disponibile
+    come: Nessuna DLP.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inviare all''esterno 10 messaggi con codici fiscali e IBAN di prova; contare blocchi e avvisi; ripetere con file condivisi.'
+  SIC-12:
+    stato: parziale
+    come: Criteri di conservazione dei messaggi in Synapse (sperimentali); niente per file e posta.
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://element-hq.github.io/synapse/latest/message_retention_policies.html
+      autorevolezza: C
+      citazione: Synapse admins can enable support for message retention policies on their homeserver.
+      rif: Synapse (latest), Message retention policies — funzione segnata come sperimentale
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un criterio «posta: 10 anni, chat: 2 anni»; verificare che un messaggio cancellato dall''utente resti recuperabile.'
+  SIC-13:
+    stato: non_disponibile
+    come: Nessun blocco legale.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Mettere in blocco la casella di un utente; l''utente cancella 50 messaggi; verificare che restino ricercabili.'
+  SIC-14:
+    stato: non_disponibile
+    come: Nessuno strumento di eDiscovery.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Cercare tutti i messaggi e file con una parola in un periodo per 5 utenti; esportarli in PST/EML e file originali; misurare il tempo.'
+  SIC-15:
+    stato: non_disponibile
+    come: Nessuna gestione dei «record» immodificabili.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Dichiarare record 10 file; verificare che non si possano modificare né cancellare.'
+  SIC-16:
+    stato: parziale
+    come: Cifratura in transito dichiarata; cifratura a riposo non documentata (dipende dallo storage). Cifratura end-to-end per Visio in roadmap.
+    fonti:
+    - *id054
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/meet
+      autorevolezza: C
+      citazione: End-to-end encryption (coming soon)
+      rif: README «Features», Meet v1.40.0 del 16/12/2026
+      accesso: '2026-12-16'
+    - *id055
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Verificare TLS 1.2+ su tutti gli endpoint con un analizzatore; chiedere la documentazione della cifratura a riposo (gestione delle
+      chiavi).'
+  SIC-17:
+    stato: non_verificato
+    come: In self-hosting le chiavi dello storage sono dell'ente, ma nessuna fonte del prodotto.
+    fonti:
+    - *id054
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Configurare le chiavi in un modulo hardware dell''ente; revocarle in prova e verificare che i dati diventino illeggibili.'
+  SIC-18:
+    stato: nella_suite
+    come: 'In self-hosting nessun fornitore accede ai dati senza l''ente: il codice è libero e si installa in proprio.'
+    fonti:
+    - &id056
+      id: FR-AN-CENUM-DINUM-2026
+      url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: tous les communs numériques auxquels contribue la Dinum sont sous licence permissive. Cela permet aux acteurs privés de réinstancier
+      rif: p. 30
+      accesso: '2026-12-16'
+    - *id016
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Aprire un caso di assistenza che richiede accesso ai dati e verificare che arrivi la richiesta di approvazione.'
+  SIC-19:
+    stato: non_disponibile
+    come: Nessuna barriera informativa.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Impostare una barriera tra due gruppi; verificare che non possano chattare né condividere file.'
+  SIC-20:
+    stato: non_disponibile
+    come: Nessuno strumento di valutazione della conformità.
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Verificare se esiste un modello di valutazione per NIS2 o per le misure minime AgID.'
+  SIC-21:
+    stato: nella_suite
+    come: Installabile dove decide l'ente (in Francia la DINUM usa cloud SecNumCloud e il cloud interministeriale Pi).
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Tchap, qui est hébergé sur le cloud interministériel Pi, ainsi que les autres applications, qui sont toutes hébergées sur un cloud commercial qualifié SecNumCloud
+      rif: p. 64
+      accesso: '2026-12-16'
+    - *id016
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Leggere nel contratto e nella documentazione l''elenco delle eccezioni al confine UE e dei sub-responsabili extra-UE; verificare la
+      regione del tenant nella console.'
+  SIC-22:
+    stato: nella_suite
+    come: Installabile in Italia, su infrastruttura dell'ente o qualificata.
+    fonti:
+    - *id056
+    - id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/drive
+      autorevolezza: C
+      citazione: For now we only have a documentation to install it on Kubernetes.
+      rif: README «Self-host», Drive v1.3.0 del 14/12/2026
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Chiedere al fornitore l''impegno scritto sulla localizzazione in Italia di posta, file e chat e il costo dell''aggiunta.'
+  SIC-23:
+    stato: parziale
+    come: 'Nessuno SLA del prodotto: la DINUM non vende il servizio e i moduli «beta» non danno garanzie di disponibilità. Lo SLA va chiesto al fornitore di hosting o all''integratore.'
+    fonti:
+    - id: FR-AN-CENUM-DINUM-2026
+      url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cenum/l17cenum2526025_compte-rendu.pdf
+      autorevolezza: A
+      citazione: la commercialisation n'est pas du tout permise par nos textes
+      rif: p. 28
+      accesso: '2026-12-16'
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/services-en-beta
+      autorevolezza: C
+      citazione: le service n'offre aucune garantie de disponibilité
+      rif: pagina «C'est quoi ce logo beta sur vos services ?»
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Raccogliere per 12 mesi i dati del pannello di stato e confrontarli con lo SLA; calcolare i crediti dovuti.'
+  SIC-24:
+    stato: non_disponibile
+    come: 'Nessun componente ha una scheda nel catalogo ACN (ricerca del 16/12/2026). In Francia: omologazioni RGS e richiesta CSPN per Tchap (roadmap 2026).'
+    fonti:
+    - id: IT-ACN-CLOUD
+      url: https://www.acn.gov.it/portale/catalogo-delle-infrastrutture-digitali-e-dei-servizi-cloud
+      autorevolezza: A
+      citazione: 'nessuna scheda per Tchap, Visio/LiveKit, Docs, Grist, La Suite (ricerca nell''elenco di 2.386 schede); unica scheda Matrix: SA-7871 «Software chat e messaggistica basato su Element / Matrix»'
+      rif: elenco schede, copia lavoro/riferimenti/kb/pdf/alternative/acn_schede.csv
+      accesso: '2026-12-16'
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/tchap
+      autorevolezza: C
+      citazione: Tchap a reçu une homologation de sécurité après une consultation de tous les ministères et de l'ANSSI
+      rif: pagina Tchap
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Certification de sécurité de premier niveau par l'ANSSI pour garantir la conformité sécurité.
+      rif: allegato 3, tab. 5, p. 87 (Tchap, 1° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Verificare nel catalogo ACN livello e data della qualificazione e scaricare i certificati ISO in corso di validità.'
+  SIC-25:
+    stato: parziale
+    come: Roadmap pubbliche e note di rilascio; nessuna pagina di stato per un'installazione dell'ente.
+    fonti:
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: La feuille de route détaillée de chaque outil est publique
+      rif: p. 64
+      accesso: '2026-12-16'
+    - *id016
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Contare per 3 mesi le modifiche annunciate e il preavviso medio in giorni.'
+  SIC-26:
+    stato: non_verificato
+    come: 'Rapporti di utilizzo per utente: nessuna fonte (la DINUM pubblica statistiche d''uso aggregate).'
+    fonti:
+    - *id030
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Estrarre l''uso di posta, file e riunioni degli ultimi 90 giorni; individuare le licenze inutilizzate.'
+  SIC-27:
+    stato: non_verificato
+    come: 'Accesso solo browser da dispositivi non gestiti: le app sono web, ma il blocco dei download non è documentato.'
+    fonti:
+    - *id038
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Da un PC personale aprire un file: verificare che si possa leggere nel browser ma non scaricare né stampare.'
+  SIC-28:
+    stato: parziale
+    come: 'Dichiarazione del sito: «non conforme» al RGAA 4.1, non auditato (2023). Visio: audit previsto, la documentazione Meet dichiara attenzione WCAG. Docs: «Accessibilité pour tous» in roadmap 2026.'
+    fonti:
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/accessibilite
+      autorevolezza: C
+      citazione: est non conforme avec le RGAA 4.1. Le site n'a pas encore été audité.
+      rif: dichiarazione di accessibilità del sito, 20/12/2023
+      accesso: '2026-12-16'
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/visio
+      autorevolezza: C
+      citazione: Prise en compte de l'accessibilité numérique, amélioration continue (audit prévu fin 2025).
+      rif: pagina Visio
+      accesso: '2026-12-16'
+    - id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/user/accessibility/
+      autorevolezza: C
+      citazione: The team actively maintains WCAG compliance and regularly audits the interface with screen readers and keyboard-on
+      rif: User Guide, Accessibility (dichiarazione del produttore, non un audit)
+      accesso: '2026-12-16'
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: Accessibilité pour tous.
+      rif: allegato 3, tab. 5, p. 86 (Docs, 1° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Prova con lettore di schermo (NVDA) su 10 compiti comuni (leggere posta, entrare in riunione, modificare un documento); contare i compiti
+      completati.'
+  APP-01:
+    stato: nella_suite
+    come: Grist per piccole applicazioni senza programmare.
+    fonti:
+    - *id029
+    - *id031
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Costruire un''app di richiesta ferie con approvazione; misurare le ore di sviluppo e verificare se serve una licenza premium.'
+  APP-02:
+    stato: non_verificato
+    come: 'Automazione di flussi tra servizi: nessuna fonte.'
+    fonti:
+    - *id036
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un flusso «allegato ricevuto → salva nella cartella di ufficio → notifica in chat»; contare le esecuzioni fallite in un mese.'
+  APP-03:
+    stato: nella_suite
+    come: Cruscotti e grafici in Grist.
+    fonti:
+    - id: LASUITE-SITO
+      url: https://lasuite.numerique.gouv.fr/produits/grist
+      autorevolezza: C
+      citazione: Grâce à ses tableaux de bord modulables et interactifs et ses cas d'usage variés
+      rif: pagina Grist
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Pubblicare un cruscotto da un CSV di 1 milione di righe; condividerlo con 10 persone; esportare i dati in formato aperto.'
+  APP-04:
+    stato: parziale
+    come: Ogni modulo ha la sua API (Docs, Meet, Synapse); nessuna API unica. JMAP per la posta in roadmap.
+    fonti:
+    - &id058
+      id: LASUITE-CODICE
+      url: https://github.com/suitenumerique/docs
+      autorevolezza: C
+      citazione: Docs comes with a resource server API and a server to server API which allows for awesome integrations.
+      rif: README «Interoperability», Docs v6.1.1 del 26/11/2026
+      accesso: '2026-12-16'
+    - *id057
+    - id: FR-COUR-COMPTES
+      url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+      autorevolezza: A
+      citazione: 'Interface JMAP : facilite les interopérabilités Email.'
+      rif: allegato 3, tab. 5, p. 86 (Messagerie, 2° semestre 2026)
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Con uno script: creare un utente, inviare un messaggio, caricare un file, leggere un calendario; misurare limiti di frequenza.'
+  APP-05:
+    stato: non_verificato
+    come: 'Integrazione con protocollo e gestionali italiani: nessuna fonte; da sviluppare via API.'
+    fonti:
+    - *id058
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Elencare le integrazioni attive (protocollo, contabilità, personale); per ognuna verificare API usate e tempo per rifarla.'
+  APP-06:
+    stato: non_verificato
+    come: Bot Matrix possibili, non documentati per Tchap.
+    fonti:
+    - *id059
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Creare un bot che risponde a 20 domande sul regolamento interno; misurare risposte corrette.'
+  APP-07:
+    stato: non_verificato
+    come: 'Componenti aggiuntivi (firma, protocollo) in Docs: nessuna fonte. Esiste un componente aggiuntivo Outlook per Visio, in alfa.'
+    fonti:
+    - id: LASUITE-CODICE
+      url: https://documentation-meet.beta.numerique.gouv.fr/overview/feature-matrix/
+      autorevolezza: C
+      citazione: Microsoft Outlook add-in 🚧 Alpha Introduced in v1.15.0
+      rif: Feature Matrix, «Customization & integration»
+      accesso: '2026-12-16'
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Elencare i componenti aggiuntivi installati sulle postazioni dell''ente e verificare se esistono per le alternative.'
+  OS-01:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Inventariare edizioni e licenze di Windows installate; verificare quali funzioni Enterprise sono davvero usate.'
+  OS-02:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Registrare 20 dispositivi (Windows, Android, iOS); imporre cifratura e PIN; cancellare da remoto un dispositivo smarrito.'
+  OS-03:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Su un telefono personale impedire il copia-incolla dalla posta aziendale verso app private.'
+  OS-04:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Consegnare un PC nuovo a un utente e misurare i minuti fino alla postazione pronta.'
+  OS-05:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Applicare 20 criteri (blocco macro da internet, salvataggio predefinito in ODF, aggiornamenti) e verificarli su 5 PC.'
+  OS-06:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Misurare la percentuale di postazioni aggiornate 7 e 30 giorni dopo un rilascio di sicurezza.'
+  OS-07:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Verificare su 20 portatili che il disco sia cifrato e che le chiavi di ripristino siano recuperabili dalla console.'
+  OS-08:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Verificare dalla console lo stato dell''antivirus su tutte le postazioni e la data delle firme.'
+  OS-09:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Pubblicare un desktop virtuale per 10 utenti e misurare latenza e costo mensile.'
+  OS-10:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Collegare 3 stampanti e stampare da PC non nel dominio; contare i lavori disponibili al mese.'
+  OS-11:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Collegarsi a 5 postazioni con consenso dell''utente e registrare le sessioni.'
+  OS-12:
+    stato: non_disponibile
+    come: 'Fuori dal perimetro di La Suite: la suite è un insieme di applicazioni web e non comprende sistema operativo, gestione delle postazioni o sicurezza dell''endpoint (la Cour des comptes nota che
+      obbliga a lavorare solo online). Serve uno strumento separato.'
+    fonti:
+    - *id010
+    prova: 'Prova in laboratorio su un''istanza installata dall''ente: Raccogliere per 30 giorni tempi di avvio e arresti anomali di 50 PC.'
+economia:
+  canone_utente_anno:
+    basso: 0
+    centrale: 10
+    alto: 36
+    unita: EUR/utente/anno
+    fonte: FR-COUR-COMPTES
+    fonte_url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    citazione: la DINUM chiffre à 0,40 € le coût annuel par utilisateur de la licence OnlyOffice […] ou 0,10 € celui d'une licence Collabora
+    nota: 'Il codice di La Suite è MIT/Apache/AGPL: nessuna licenza. Il canone serve solo per l''editor WOPI (OnlyOffice o Collabora) che dà fogli e presentazioni. Basso 0 (edizioni comunitarie, senza supporto);
+      centrale 10 = ipotesi: un ente italiano da 1.000 utenti non ha i prezzi di volume della DINUM (0,10–0,40 €, A, nota 66 p. 49) né paga il listino Collabora per meno di 100 utenti (3 €/mese = 36 €/anno,
+      C, OSS-PREZZI-SUPPORTO); nessun prezzo pubblico per 1.000 utenti.'
+  ospitalita_utente_anno:
+    basso: 20
+    centrale: 40
+    alto: 85
+    unita: EUR/utente/anno
+    fonte: DE-SH-LANDTAG
+    fonte_url: https://web.archive.org/web/20261121164926/https://www.landtag.ltsh.de/infothek/wahl20/drucks/03900/drucksache-20-03911.pdf
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    citazione: 'OpenXchange […] Betriebsvertrag, laufend p.a.: 3.535,2 T€'
+    nota: 'Ipotesi per l''infrastruttura su IaaS qualificato ACN o in casa: circa 8 servizi (Synapse, LiveKit con Egress e TURN, Docs, Drive con S3, OX/Dovecot/Postfix, Grist, Keycloak, editor WOPI), più
+      GPU se si attiva la trascrizione. Alto 85: esercizio di Open-Xchange presso Dataport per oltre 40.000 caselle (3.535,2 k€/anno, A, Drs. 20/3911, p. 7), cioè circa 85 €/casella solo per la posta, servizio
+      completo. La stima DINUM di 100 €/postazione/anno per una suite libera in cloud SecNumCloud (A, Cour pp. 76–77) è un tetto per tutto il servizio.'
+  supporto_utente_anno:
+    basso: 5
+    centrale: 15
+    alto: 40
+    unita: EUR/utente/anno
+    fonte: null
+    fonte_url: https://lasuite.numerique.gouv.fr/
+    autorevolezza: C
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'La DINUM non vende supporto («la commercialisation n''est pas du tout permise par nos textes», AN p. 28, A). In Italia non risultano integratori di La Suite. Ipotesi: contratto con un integratore
+      (italiano o europeo, es. i fornitori olandesi citati dalla DINUM) per supporto di 3° livello e aggiornamenti, più eventuale sottoscrizione OX App Suite.'
+  fte_gestione_per_1000:
+    basso: 1
+    centrale: 2
+    alto: 4
+    unita: FTE per 1.000 utenti
+    fonte: FR-COUR-COMPTES
+    fonte_url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    citazione: une équipe de 17 ETPT en 2025 (9 ETPT en conception et développement et 8 ETPT chargés de déploiement, maintenance, formation, support)
+    nota: 'Ipotesi: ogni modulo è un''applicazione separata (Django/React su Kubernetes) con rilasci molto frequenti (Meet v1.40.0 il 16/12/2026); servono competenze DevOps, Matrix, posta e Keycloak. Il
+      dato DINUM (17 ETPT interni più freelance, per circa 500.000 utenti) non è scalabile verso il basso: a 1.000 utenti pesa il costo fisso delle competenze.'
+  migrazione_utente:
+    basso: 8.4
+    centrale: 40
+    alto: 120
+    unita: EUR/utente
+    fonte: IT-CARUGATE-2019
+    fonte_url: https://www.halleyweb.com/c015051/zf/index.php/bandi-di-gara/bandi-di-gara/allegato-esito/page/51/pdf/1/time/1680592892/year/2023/serialBando/1507/procedura/EG/serialAllegato/112
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Basso: offerta Carugate di 1.098 € per 130 caselle (circa 8,4 €/casella, solo posta, A, IT-CARUGATE-2019). Centrale e alto ipotesi: La Suite non ha strumenti di migrazione da Exchange, OneDrive/SharePoint
+      o Teams (solo Drive→Drive e import MBOX/IMAP in Messages, C); i contenuti Teams non si migrano.'
+  giorni_formazione_utente:
+    basso: 0.5
+    centrale: 1
+    alto: 4.5
+    unita: giorni/utente
+    fonte: FI-KARJALAINEN-2010
+    fonte_url: https://trepo.tuni.fi/bitstream/handle/10024/66646/978-951-44-8216-8.pdf?sequence=1&isAllowed=y
+    autorevolezza: B
+    tipo_cifra: dichiarata
+    citazione: ''
+    nota: 'Centrale 1 giorno (Ministero della giustizia finlandese, FI-KARJALAINEN-2010, pp. 89, 169, B); basso 0,5 (Århus, DK-AARHUS, B); alto 4,5 = 4–5 giorni per persona di DVS/Eraneos (CH-DVS-ERANEOS
+      § 1.3, B). La Cour des comptes avverte che Docs e Grist richiedono un cambio di abitudini: «L''importance de l''effort de formation et de conduite du changement […] pourrait […] constituer un frein»
+      (p. 61, A).'
+  giorni_progetto_fissi:
+    basso: 1500
+    centrale: 3200
+    alto: 6000
+    unita: giorni-persona
+    fonte: CH-BFH-2024
+    fonte_url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+    autorevolezza: B
+    tipo_cifra: stimata
+    citazione: für 100 User im Bereich von CHF 4.9 Millionen, für 1000 User bei CHF 6 Millionen und für 10000 User im Bereich von CHF 17 Millionen
+    nota: 'Ricavato da BFH 2024 (§ 4.4, p. 37, B): 4,9 M CHF per 100 utenti in 3 anni con tariffa 180–200 CHF/ora, cioè circa 3.200 giornate a 1.520 CHF; comprende licenze Nextcloud/OnlyOffice e 5 prodotti
+      diversi da La Suite. Basso e alto ipotesi: La Suite ha più moduli giovani da integrare tra loro (la Cour segnala l''assenza di interoperabilità, p. 62).'
+  giorni_progetto_per_1000:
+    basso: 400
+    centrale: 800
+    alto: 1200
+    unita: giorni-persona per 1.000 utenti
+    fonte: CH-BFH-2024
+    fonte_url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
+    autorevolezza: B
+    tipo_cifra: stimata
+    citazione: für 1000 User bei CHF 6 Millionen und für 10000 User im Bereich von CHF 17 Millionen
+    nota: 'Ricavato da BFH 2024 (p. 37): (17 − 6) M CHF per 9.000 utenti in più ≈ 1.220 CHF/utente ≈ 800 giornate ogni 1.000 utenti a 1.520 CHF/giorno. Basso e alto ipotesi.'
+  ore_produttivita_persa_utente:
+    basso: 4
+    centrale: 16
+    alto: 40
+    unita: ore/utente
+    fonte: null
+    fonte_url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Ipotesi: Docs e Grist non funzionano come gli strumenti d''ufficio tradizionali e la DINUM chiede di cambiare metodi di lavoro (Cour p. 61, A); nessuna misura pubblica della produttività persa.'
+  mesi_doppio_esercizio:
+    basso: 6
+    centrale: 12
+    alto: 24
+    unita: mesi
+    fonte: null
+    fonte_url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Ipotesi: posta e file si migrano in 6–12 mesi (Schleswig-Holstein ha spostato oltre 40.000 caselle in sei mesi, comunicato del Land del 06/10/2025, A); Messagerie e Fichiers sono ancora in costruzione
+      (Cour p. 63), quindi conviene un esercizio parallelo più lungo.'
+  sicurezza_utente_anno:
+    basso: 10
+    centrale: 25
+    alto: 50
+    unita: EUR/utente/anno
+    fonte: null
+    fonte_url: https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist--res_0.pdf
+    autorevolezza: A
+    tipo_cifra: ipotesi
+    citazione: ''
+    nota: 'Ipotesi: per pareggiare le funzioni di sicurezza di Microsoft 365 E3/E5 servono strumenti separati (EDR, MDM, SIEM per i registri, filtro di posta avanzato, DLP, archiviazione), assenti in La
+      Suite (matrice SIC-01…SIC-15, OS-*).'
+  uscita:
+    mappatura_e_pianificazione:
+      basso: 0.02
+      centrale: 0.05
+      alto: 0.1
+      unita: giorni_per_utente
+      fonte: NO-DIGDIR-EXIT
+      fonte_url: https://www.digdir.no/digitalisering-og-samordning/exit-kostnader/8356
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: 'Categoria Digdir. Ipotesi: codice e dati sono dell''ente (self-hosting), quindi la mappatura è più semplice che per un SaaS.'
+    migrazione_e_integrazione:
+      basso: 10
+      centrale: 20
+      alto: 60
+      unita: EUR/utente
+      fonte: NO-DIGDIR-EXIT
+      fonte_url: https://www.digdir.no/digitalisering-og-samordning/exit-kostnader/8356
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: Formati aperti per singolo documento (DOCX/ODT, IMAP, CalDAV); ma i documenti Docs (Yjs/BlockNote) e le basi Grist vanno esportati uno per uno o via API [da verificare]; nessuno strumento di
+        export completo.
+    competenze_formazione_produttivita:
+      basso: 0.25
+      centrale: 0.5
+      alto: 1
+      unita: giorni_per_utente
+      fonte: NO-DIGDIR-EXIT
+      fonte_url: https://www.digdir.no/digitalisering-og-samordning/exit-kostnader/8356
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: 'Ipotesi: nuova formazione per la soluzione successiva.'
+    contratti_licenze_acquisti:
+      basso: 0
+      centrale: 0
+      alto: 5
+      unita: EUR/utente
+      fonte: NO-DIGDIR-EXIT
+      fonte_url: https://www.digdir.no/digitalisering-og-samordning/exit-kostnader/8356
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: 'Licenze MIT/Apache/AGPL: nessun vincolo contrattuale con un produttore; restano eventuali contratti di hosting, supporto ed editor WOPI.'
+    sicurezza_conformita_continuita:
+      basso: 2
+      centrale: 5
+      alto: 15
+      unita: EUR/utente
+      fonte: NO-DIGDIR-EXIT
+      fonte_url: https://www.digdir.no/digitalisering-og-samordning/exit-kostnader/8356
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: 'Ipotesi: nuove valutazioni di sicurezza e DPIA per la soluzione successiva.'
+    infrastruttura_esercizio:
+      basso: 5
+      centrale: 10
+      alto: 30
+      unita: EUR/utente
+      fonte: NO-DIGDIR-EXIT
+      fonte_url: https://www.digdir.no/digitalisering-og-samordning/exit-kostnader/8356
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: 'Ipotesi: dismissione dei cluster e periodo di doppio esercizio.'
+    cambiamento_organizzativo:
+      basso: 0.1
+      centrale: 0.2
+      alto: 0.5
+      unita: giorni_per_utente
+      fonte: NO-DIGDIR-EXIT
+      fonte_url: https://www.digdir.no/digitalisering-og-samordning/exit-kostnader/8356
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: Ipotesi.
+    ecosistema:
+      basso: 0
+      centrale: 5
+      alto: 20
+      unita: EUR/utente
+      fonte: NO-DIGDIR-EXIT
+      fonte_url: https://www.digdir.no/digitalisering-og-samordning/exit-kostnader/8356
+      autorevolezza: A
+      tipo_cifra: ipotesi
+      citazione: ''
+      nota: 'Ipotesi: integrazioni con protocollo e gestionali da rifare; nessun ecosistema di app di terzi da perdere.'
