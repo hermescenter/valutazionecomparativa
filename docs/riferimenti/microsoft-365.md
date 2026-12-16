@@ -101,12 +101,14 @@ Il modello ([`strumenti/riferimenti/tco.py`]({{ site.repo }}/blob/main/strumenti
 
 Microsoft 365 è valutato com'è comprato dalle PA italiane: **M365 E3 a 298,80 €/utente/anno** (Comune di Firenze, convenzione Consip EA9, A), più il passaggio al livello E5 e il backup esterno che servono per chiavi gestite dall'ente e approvazione degli accessi (ACN per i dati critici; audit dell'EFK svizzero).
 
-{% for sc in t.scenari %}
-### Ente {{ sc.id }} ({{ sc.utenti }} utenti), 5 anni
+Tre modi di attribuire il costo di passaggio: **lock-in** (vista principale: il passaggio è il costo di uscita del sistema che si lascia, come nello studio UNU-MERIT per la Commissione europea; ogni soluzione porta anche il proprio costo di uscita), **prudente** (il passaggio pesa sull'alternativa), **senza uscita** (solo per confronto). I tre pilastri di esercizio dell'open source (in casa, IaaS, SaaS) e i rincari decennali dei listini Microsoft sono in arrivo (decisione D-42): i valori qui sotto sono ancora quelli delle schede, in revisione.
 
-| soluzione | TCO basso | **TCO centrale** | TCO alto | €/utente/anno (centrale) | costo di uscita per utente | **€/utente/anno con l'uscita** |
-|---|---|---|---|---|---|---|
-{% assign rs = t.risultati | where: "scenario", sc.id %}{% for r in rs %}| {{ r.nome }} | {{ r.basso.totale_attualizzato | divided_by: 1000 }} k€ | **{{ r.centrale.totale_attualizzato | divided_by: 1000 }} k€** | {{ r.alto.totale_attualizzato | divided_by: 1000 }} k€ | {{ r.centrale.per_utente_anno }} € | {{ r.centrale.uscita_per_utente }} € | **{{ r.centrale.per_utente_anno_con_uscita }} €** |
+{% for sc in t.scenari %}
+### Ente {{ sc.id }} ({{ sc.utenti }} utenti), 5 anni, valori centrali
+
+| soluzione | **€/utente/anno, lock-in** | €/utente/anno, prudente | €/utente/anno, senza uscita | costo di uscita per utente | intervallo lock-in (basso–alto) |
+|---|---|---|---|---|---|
+{% assign rs = t.risultati | where: "scenario", sc.id | where: "anni", 5 | where: "modalita", "predefinita" %}{% for r in rs %}| {{ r.nome }} | **{{ r.centrale.viste.lock_in.per_utente_anno }} €** | {{ r.centrale.viste.prudente.per_utente_anno }} € | {{ r.centrale.viste.senza_uscita.per_utente_anno }} € | {{ r.centrale.uscita_per_utente }} € | {{ r.basso.viste.lock_in.per_utente_anno }}–{{ r.alto.viste.lock_in.per_utente_anno }} € |
 {% endfor %}
 {% endfor %}
 
