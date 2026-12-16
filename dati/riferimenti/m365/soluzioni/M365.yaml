@@ -80,6 +80,24 @@ generali:
       tipo_cifra: aggiudicata
       citazione: M365 E3 Unified Existing Customer Sub Per User AAD-33204 461 D 12 24,90 €
       nota: Serve a tco.py per il doppio esercizio delle alternative. Stessi valori di economia.canone_utente_anno.
+    rincaro_annuo_incumbente:
+      basso: 0.0
+      centrale: 0.01
+      alto: 0.04
+      unita: frazione annua, reale
+      tipo_cifra: ipotesi
+      fonte: MS-PREZZI-2026
+      autorevolezza: C
+      nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-10, M-1): rincaro REALE dei listini Microsoft. Nominale: O365 E3 da 20 a 26 USD (2016-2026, +2,66%/anno), M365 E3 da 32 a 39 (+2,2%/anno) [storia da verificare]; al netto dell''inflazione ~0; centrale 1% per i rincari fuori listino e i passaggi obbligati; alto 4%: INPS +20% in 3 anni tra due EA (A). In sostituzione con la storia decennale in arrivo (D-42).'
+    costo_giornata_esterna:
+      basso: 205
+      centrale: 350
+      alto: 495.3
+      unita: EUR/giorno
+      tipo_cifra: dichiarata
+      fonte: IT-AGID-CIRC-63-2013
+      autorevolezza: A
+      nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, M-5): le giornate di progetto vengono da tariffe esterne. Centrale: esempi della circolare AgID 63/2013, p. 30 (350–500 €, A); alto: Consip ID 2860, base d''asta (A); basso: tariffe aggiudicate Consip [da verificare].'
 prezzi:
   nota_generale: 'Il prezzo Consip EA è uguale per tutti gli enti nello stesso mese (lo stesso codice M365 E5 costa 39,76 €/mese a Firenze e a Informatica Alto Adige). Il listino EA si legge solo con login su acquistinretepa.it; lo ricaviamo dagli atti che lo riportano. Gli sconti di aggiudicazione di EA9, ID 2871 e PRINCO 3 non sono pubblici: per EA9 sappiamo solo gli sconti minimi chiesti in gara (24,50% e 23,50%). I prezzi dopo l''aumento Microsoft del 01/07/2026 non risultano ancora in un atto pubblico: per il «dopo» usiamo il rapporto tra i listini USD (C).'
   piani:
@@ -622,16 +640,16 @@ costi_aggiuntivi:
     come: prezzo non trovato in fonti pubbliche [lacuna]
 economia:
   canone_utente_anno:
-    basso: 210.48
-    centrale: 298.8
-    alto: 323.7
+    basso: 191.76
+    centrale: 215.8
+    alto: 304.59
     unita: EUR/utente/anno
     fonte: IT-FIRENZE-EA9-2025
     fonte_url: https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20250219/20250213-Scenari%20CdF%20EA9%20di%20Microsoft%20per%20marzo%202025%20v4.pdf
     autorevolezza: A
     tipo_cifra: aggiudicata
     citazione: M365 E3 Unified Existing Customer Sub Per User AAD-33204 461 D 12 24,90 €
-    nota: 'Centrale: M365 E3 in Consip EA9 (Firenze, 2025). Basso: EA5 per chi aveva già SA (Roma 2019, IT-ROMA-DD574-2019). Alto: centrale × 39/36 per l''aumento di luglio 2026 (MS-PREZZI-2026, ipotesi). Per F3 usare 57 €, per E5 477,12 €, per O365 E1 63,12 € (blocco prezzi).'
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-10, E-11, opzione A per D-42 punto 3): stesso perimetro delle alternative (suite, posta, file, collaborazione; sistema operativo e postazioni fuori perimetro): Office 365 E3. Centrale 298,80 € (M365 E3, Firenze EA9, A) × 26/36 = prezzo O365 E3 dopo luglio 2026 (ipotesi su A e C); basso: O365 E3 ricavato da EA9 e EA6 (A); alto: AICS EA7 (A, preventivo).'
   ospitalita_utente_anno:
     basso: 0
     centrale: 0
@@ -654,7 +672,7 @@ economia:
     nota: 'Consulenza esterna sul servizio: ente grande 7% di circa 5,16 M CHF / 5.800 = 62 CHF; ente medio 13% di 1,255 M CHF / 1.500 = 109 CHF (§ 3.5.2.4 p. 50 e § 3.5.3 p. 72; nostro calcolo, 1 CHF = 1,0729 EUR). Centrale = media. Costi svizzeri: in Italia probabilmente più bassi [da verificare]. I servizi connessi della convenzione EA non sono stati letti [da verificare].'
   fte_gestione_per_1000:
     basso: 1.0
-    centrale: 1.2
+    centrale: 1.0
     alto: 1.36
     unita: FTE per 1.000 utenti
     fonte: CH-DVS-ERANEOS
@@ -662,10 +680,10 @@ economia:
     autorevolezza: B
     tipo_cifra: dichiarata
     citazione: Im Kostenmodell sind für Engineering & Integration aktuell rund 1.5 FTE ausgewiesen.
-    nota: 'Ente medio (circa 1.500 persone): 1,5 FTE → 1,0 per 1.000 (§ 3.5.3, p. 79). Ente grande (5.800 licenze): ingegneria = 23% di circa 5,16 M CHF = 1,19 M CHF; al costo per FTE dell''ente medio (18% di 1,255 M CHF / 1,5 = circa 151.000 CHF) sono circa 7,9 FTE → 1,36 per 1.000 (nostro calcolo, alto). Comprende identità, Intune, distribuzione del software, posta e collaborazione: più della sola suite. EFK ed Eraneos non danno FTE per la sola configurazione privacy (vedi costi_aggiuntivi.DPIA-CONFIGURAZIONE).'
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-11): senza Intune e distribuzione del software (fuori perimetro): Eraneos ente medio 1,5 FTE / 1.500 (B).'
   sicurezza_utente_anno:
     basso: 35.45
-    centrale: 223.82
+    centrale: 172.33
     alto: 235.44
     unita: EUR/utente/anno
     fonte: IT-FIRENZE-EA9-2025
@@ -673,7 +691,7 @@ economia:
     autorevolezza: A
     tipo_cifra: aggiudicata
     citazione: M365 E5 Unified Existing Customer Sub Per User AAD-33168 6 D 12 39,76 €
-    nota: Centrale = passaggio E3 → E5 per chiavi dell'ente (ACN 11_C, dati critici) e Customer Lockbox (EFK) 178,32 € + backup fuori da Microsoft 45,50 € (media Eraneos). Basso = solo backup (ente con soli dati ordinari, senza E5). Alto = 178,32 + 57,12 (backup dell'ente grande). Esclusi HSM e Copilot (vedi costi_aggiuntivi).
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-11): passaggio da O365 E3 a O365 E5 per Customer Key e Lockbox (126,83 €, listini C) più backup esterno (45,50 €, EFK ed Eraneos). Serve per i dati critici (ACN 11_C); per un ente con soli dati ordinari basterebbe il backup.'
   migrazione_utente:
     basso: 0
     centrale: 0

@@ -1,8 +1,7 @@
 soluzione:
   id: OPENDESK
   nome: openDesk (ZenDiS GmbH), Community Edition ed Enterprise Edition
-  versione_valutata: v1.21.1 del 09/12/2026 (documentazione e matrice dei rilasci lette il 16/12/2026); le prove pubbliche si riferiscono a v1.7.0 CE e v1.8.0 EE (Zurigo, ottobre 2025)
-    e a v1.8 EE (PoC BOSS, UAT dicembre 2025–marzo 2026)
+  versione_valutata: v1.21.1 del 09/12/2026 (documentazione e matrice dei rilasci lette il 16/12/2026); le prove pubbliche si riferiscono a v1.7.0 CE e v1.8.0 EE (Zurigo, ottobre 2025) e a v1.8 EE (PoC BOSS, UAT dicembre 2025–marzo 2026)
   componenti:
   - nome: OX App Suite
     ruolo: posta, agenda, contatti, attività, prenotazioni
@@ -118,9 +117,7 @@ soluzione:
     note: Codice CE su openCode; le parti EE stanno in un registro riservato con file di licenza.
 scheda:
   architettura:
-    testo: 'Suite solo web che unisce 12 applicazioni open source dietro un portale e un accesso unico (Keycloak). Si installa su Kubernetes con Helmfile, circa 80 pod per istanza; richiede
-      storage RWX, PostgreSQL, MariaDB (OX) e storage S3. Non è multi-ente: ogni ente ha la sua istanza. Le app native per PC e telefono sono quelle dei singoli produttori, non di openDesk.
-      Nel PoC BOSS l''adattamento a OpenShift ha richiesto la modifica di circa 100 immagini.'
+    testo: 'Suite solo web che unisce 12 applicazioni open source dietro un portale e un accesso unico (Keycloak). Si installa su Kubernetes con Helmfile, circa 80 pod per istanza; richiede storage RWX, PostgreSQL, MariaDB (OX) e storage S3. Non è multi-ente: ogni ente ha la sua istanza. Le app native per PC e telefono sono quelle dei singoli produttori, non di openDesk. Nel PoC BOSS l''adattamento a OpenShift ha richiesto la modifica di circa 100 immagini.'
     fonti:
     - url: https://docs.opendesk.eu/operations/introduction/
       autorevolezza: C
@@ -143,10 +140,7 @@ scheda:
       rif: Beilage 1, § 1.3, p. 3
       accesso: '2026-12-16'
   licenze_e_moduli_chiusi:
-    testo: 'Community Edition gratuita e interamente open source su openCode, senza supporto né SLA. Enterprise Edition a pagamento, raccomandata per la produzione e presupposto di tutti
-      gli scenari del PoC BOSS: aggiunge moduli chiusi o non pubblici (marchio Collabora, Element Server Suite Pro, Nextcloud Guard, OX Pro con meno del 10% proprietario, Dovecot Pro
-      con circa il 15% chiuso) e funzioni come la ricerca a testo pieno della posta, AdminBot/AuditBot di Element, app XWiki Pro. Quindi è open core: il passaggio da CE a EE non è supportato
-      (migrazione di Dovecot). Nessuna clausola restrittiva sulle licenze open source dei componenti trovata [da verificare sui contratti EE].'
+    testo: 'Community Edition gratuita e interamente open source su openCode, senza supporto né SLA. Enterprise Edition a pagamento, raccomandata per la produzione e presupposto di tutti gli scenari del PoC BOSS: aggiunge moduli chiusi o non pubblici (marchio Collabora, Element Server Suite Pro, Nextcloud Guard, OX Pro con meno del 10% proprietario, Dovecot Pro con circa il 15% chiuso) e funzioni come la ricerca a testo pieno della posta, AdminBot/AuditBot di Element, app XWiki Pro. Quindi è open core: il passaggio da CE a EE non è supportato (migrazione di Dovecot). Nessuna clausola restrittiva sulle licenze open source dei componenti trovata [da verificare sui contratti EE].'
     fonti:
     - url: https://docs.opendesk.eu/operations/enterprise/
       autorevolezza: C
@@ -164,10 +158,7 @@ scheda:
       rif: Beilage 1, § 7.4, p. 13
       accesso: '2026-12-16'
   governance_e_fornitore:
-    testo: Prodotto di ZenDiS GmbH, Bochum, fondata nel 2022; socio unico è lo Stato federale tedesco (Bund). L'ingresso dei Länder come soci non è ancora possibile; oggi comprano tramite
-      la cooperativa govdigital (ricarico di circa il 2%, secondo le interroganti). ZenDiS decide la roadmap; un consiglio di sorveglianza ha avviato una «nuova strategia». I componenti
-      sono sviluppati da aziende private (Open-Xchange, Nextcloud, Element, Collabora, XWiki, OpenProject, Univention, Nordeck); integrazione di B1 Systems. Il finanziamento federale
-      è garantito fino al 2026; il piano successivo non è noto (Eraneos).
+    testo: Prodotto di ZenDiS GmbH, Bochum, fondata nel 2022; socio unico è lo Stato federale tedesco (Bund). L'ingresso dei Länder come soci non è ancora possibile; oggi comprano tramite la cooperativa govdigital (ricarico di circa il 2%, secondo le interroganti). ZenDiS decide la roadmap; un consiglio di sorveglianza ha avviato una «nuova strategia». I componenti sono sviluppati da aziende private (Open-Xchange, Nextcloud, Element, Collabora, XWiki, OpenProject, Univention, Nordeck); integrazione di B1 Systems. Il finanziamento federale è garantito fino al 2026; il piano successivo non è noto (Eraneos).
     fonti:
     - url: https://dserver.bundestag.de/btd/21/055/2105502.pdf
       autorevolezza: A
@@ -185,10 +176,7 @@ scheda:
       rif: § 3.3.2.3, p. 29
       accesso: '2026-12-16'
   sicurezza_e_certificazioni:
-    testo: 'Nessuna certificazione del prodotto. ZenDiS pubblica un concetto di sicurezza IT-Grundschutz per il SaaS; il SaaS è ospitato da partner secondo il BSI C5; una versione «indurita»
-      per l''IT-Grundschutz è promessa entro il 31/03/2027. Nel PoC BOSS: incidente di sicurezza su XWiki ad agosto 2025 dopo l''apertura a internet, perdita di dati nell''aggiornamento
-      1.4→1.8, scansione delle immagini di circa 12 ore e 3 giorni di lavoro per ogni rilascio mensile; cifratura end-to-end di Jitsi solo fino a circa 20 persone. Patch frequenti per
-      Synapse (federazione) nel CHANGELOG. Mancano componenti equivalenti a Defender, Purview, DLP.'
+    testo: 'Nessuna certificazione del prodotto. ZenDiS pubblica un concetto di sicurezza IT-Grundschutz per il SaaS; il SaaS è ospitato da partner secondo il BSI C5; una versione «indurita» per l''IT-Grundschutz è promessa entro il 31/03/2027. Nel PoC BOSS: incidente di sicurezza su XWiki ad agosto 2025 dopo l''apertura a internet, perdita di dati nell''aggiornamento 1.4→1.8, scansione delle immagini di circa 12 ore e 3 giorni di lavoro per ogni rilascio mensile; cifratura end-to-end di Jitsi solo fino a circa 20 persone. Patch frequenti per Synapse (federazione) nel CHANGELOG. Mancano componenti equivalenti a Defender, Purview, DLP.'
     fonti:
     - url: https://dserver.bundestag.de/btd/21/055/2105502.pdf
       autorevolezza: A
@@ -211,11 +199,7 @@ scheda:
       rif: FAQ «How does openDesk protect our data…»
       accesso: '2026-12-16'
   qualificazione_acn:
-    testo: 'Nessuna scheda «openDesk» nel catalogo ACN e nessun fornitore italiano di openDesk (ricerca del 16/12/2026). Sono qualificati solo singoli componenti offerti da fornitori
-      italiani come servizi separati (es. CONTINUITY S.R.L.: Nextcloud SA-7830, Collabora SA-7866, Element/Matrix SA-7871, livello 1, fino al 16/09/2029; EUROPSYS: Nextcloud SA-3440)
-      e piattaforme Kubernetes su cui ospitare openDesk (es. Aruba Managed Kubernetes PA-4039, Dinova Kubernetes Services PA-3365, Fastweb FASTcloud Container PA-2273 livello 2). Un
-      ente italiano dovrebbe quindi: (a) ospitare openDesk Enterprise in casa o su una piattaforma Kubernetes qualificata ACN di livello adeguato ai suoi dati, con un partner per l''esercizio;
-      oppure (b) chiedere a un fornitore di qualificare openDesk come SaaS presso ACN; il SaaS di ZenDiS in Germania non è qualificato ACN.'
+    testo: 'Nessuna scheda «openDesk» nel catalogo ACN e nessun fornitore italiano di openDesk (ricerca del 16/12/2026). Sono qualificati solo singoli componenti offerti da fornitori italiani come servizi separati (es. CONTINUITY S.R.L.: Nextcloud SA-7830, Collabora SA-7866, Element/Matrix SA-7871, livello 1, fino al 16/09/2029; EUROPSYS: Nextcloud SA-3440) e piattaforme Kubernetes su cui ospitare openDesk (es. Aruba Managed Kubernetes PA-4039, Dinova Kubernetes Services PA-3365, Fastweb FASTcloud Container PA-2273 livello 2). Un ente italiano dovrebbe quindi: (a) ospitare openDesk Enterprise in casa o su una piattaforma Kubernetes qualificata ACN di livello adeguato ai suoi dati, con un partner per l''esercizio; oppure (b) chiedere a un fornitore di qualificare openDesk come SaaS presso ACN; il SaaS di ZenDiS in Germania non è qualificato ACN.'
     fonti:
     - url: https://www.acn.gov.it/portale/catalogo-delle-infrastrutture-digitali-e-dei-servizi-cloud
       autorevolezza: A
@@ -228,9 +212,7 @@ scheda:
       rif: estratto CSV del catalogo ACN
       accesso: '2026-12-16'
   accessibilita:
-    testo: 'Ultima prova pubblicata da ZenDiS (07/2024, BITV 2.0 e EN 301 549 v3.2.1): 70% dei criteri superati, 12% «IWB», 17% non superati; Videokonferenz 66%, Projekte 58%. Il governo
-      federale indica l''accessibilità tra gli obiettivi della versione del 31/03/2027. Zurigo: lettori di schermo in Jitsi solo con soluzioni della comunità; verifica dell''accessibilità
-      dei documenti presente in Collabora. Nessuna dichiarazione di accessibilità secondo le linee guida AgID: servirebbe una prova propria.'
+    testo: 'Ultima prova pubblicata da ZenDiS (07/2024, BITV 2.0 e EN 301 549 v3.2.1): 70% dei criteri superati, 12% «IWB», 17% non superati; Videokonferenz 66%, Projekte 58%. Il governo federale indica l''accessibilità tra gli obiettivi della versione del 31/03/2027. Zurigo: lettori di schermo in Jitsi solo con soluzioni della comunità; verifica dell''accessibilità dei documenti presente in Collabora. Nessuna dichiarazione di accessibilità secondo le linee guida AgID: servirebbe una prova propria.'
     fonti:
     - url: https://docs.opendesk.eu/legal/barrierefreiheit
       autorevolezza: C
@@ -243,8 +225,7 @@ scheda:
       rif: Drucksache 21/5502, risposta 7, p. 5
       accesso: '2026-12-16'
   formati_e_fedelta:
-    testo: ODF nativo e formato predefinito per i nuovi documenti; OOXML (docx, xlsx, pptx) con buona compatibilità e limiti su macro, layout complessi e formule tra file; PDF/A 1b–4.
-      Nessuna prova pubblica di fedeltà su un campione di documenti; Zurigo e Schleswig-Holstein segnalano i fogli di calcolo complessi come punto critico.
+    testo: ODF nativo e formato predefinito per i nuovi documenti; OOXML (docx, xlsx, pptx) con buona compatibilità e limiti su macro, layout complessi e formule tra file; PDF/A 1b–4. Nessuna prova pubblica di fedeltà su un campione di documenti; Zurigo e Schleswig-Holstein segnalano i fogli di calcolo complessi come punto critico.
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -257,9 +238,7 @@ scheda:
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
   interoperabilita:
-    testo: IMAP, POP3, SMTP (da attivare), CalDAV e CardDAV (attivi), WebDAV, OIDC (Keycloak, anche federazione con IdP esterni), LDAP, Matrix (federazione da attivare), WOPI tra Nextcloud
-      e Collabora, SIP per Jitsi via Jigasi, REST API UDM di Nubus, API di OX, Nextcloud, OpenProject. ActiveSync solo con un connettore OX di inclusione incerta. SAML e SCIM non documentati.
-      Nessun ponte con Microsoft Teams (Element ha smesso di venderlo).
+    testo: IMAP, POP3, SMTP (da attivare), CalDAV e CardDAV (attivi), WebDAV, OIDC (Keycloak, anche federazione con IdP esterni), LDAP, Matrix (federazione da attivare), WOPI tra Nextcloud e Collabora, SIP per Jitsi via Jigasi, REST API UDM di Nubus, API di OX, Nextcloud, OpenProject. ActiveSync solo con un connettore OX di inclusione incerta. SAML e SCIM non documentati. Nessun ponte con Microsoft Teams (Element ha smesso di venderlo).
     fonti:
     - url: https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/helmfile/environments/default/functional.yaml.gotmpl
       autorevolezza: C
@@ -272,11 +251,7 @@ scheda:
       rif: p. 74
       accesso: '2026-12-16'
   adozione_pubblica:
-    testo: 'Fonti A/B: amministrazione federale tedesca 7.916 licenze al 31/12/2025 e 8.756 al 07/04/2026, di cui 8.475 in produzione, ma «nessun uso esclusivo» al posto di prodotti
-      proprietari e nessun dato sulle postazioni Microsoft sostituite; circa 280 licenze per pilotaggi. Svizzera: PoC BOSS della Cancelleria federale (172 abilitati, 73 valutazioni,
-      media 5,4/6) e programma successivo per circa 3.000 utenti dal 2027. Brema: openDesk da rivalutare entro il 2029, intanto resta Microsoft come «soluzione transitoria». Länder:
-      nessun atto con numeri di postazioni openDesk trovato; Schleswig-Holstein non usa openDesk. Corte penale internazionale (circa 1.800 postazioni) e totali di 100.000+ postazioni:
-      solo stampa (D), nessuna fonte primaria (bilancio ICC 2026 letto: openDesk non compare).'
+    testo: 'Fonti A/B: amministrazione federale tedesca 7.916 licenze al 31/12/2025 e 8.756 al 07/04/2026, di cui 8.475 in produzione, ma «nessun uso esclusivo» al posto di prodotti proprietari e nessun dato sulle postazioni Microsoft sostituite; circa 280 licenze per pilotaggi. Svizzera: PoC BOSS della Cancelleria federale (172 abilitati, 73 valutazioni, media 5,4/6) e programma successivo per circa 3.000 utenti dal 2027. Brema: openDesk da rivalutare entro il 2029, intanto resta Microsoft come «soluzione transitoria». Länder: nessun atto con numeri di postazioni openDesk trovato; Schleswig-Holstein non usa openDesk. Corte penale internazionale (circa 1.800 postazioni) e totali di 100.000+ postazioni: solo stampa (D), nessuna fonte primaria (bilancio ICC 2026 letto: openDesk non compare).'
     fonti:
     - url: https://dserver.bundestag.de/btd/21/055/2105502.pdf
       autorevolezza: A
@@ -304,10 +279,7 @@ scheda:
       rif: p. 27
       accesso: '2026-12-16'
   misure_e_prove:
-    testo: 'Due prove pubbliche indipendenti. Zurigo/BFH (B): circa 70 prove pratiche su chat, video, posta, agenda, testi, fogli, presentazioni, file, directory e amministrazione (Tabelle
-      4–55); conclusione: sostituzione rapida di M365 «al momento non possibile». PoC BOSS (A): 12 scenari, voti da 5,09 (note) a 5,72 (scrittura condivisa); nessuna prova di carico
-      sistematica; stime: 100–150 utenti per videobridge, 10–20 editori per documento. ZenDiS pubblica indicazioni di dimensionamento (es. 1 vCPU ogni 15 utenti attivi in Collabora;
-      OX circa 10 vCPU e 58 GB RAM per 200 utenti). Eraneos (B) ha stimato costi in due enti svizzeri senza prove pratiche.'
+    testo: 'Due prove pubbliche indipendenti. Zurigo/BFH (B): circa 70 prove pratiche su chat, video, posta, agenda, testi, fogli, presentazioni, file, directory e amministrazione (Tabelle 4–55); conclusione: sostituzione rapida di M365 «al momento non possibile». PoC BOSS (A): 12 scenari, voti da 5,09 (note) a 5,72 (scrittura condivisa); nessuna prova di carico sistematica; stime: 100–150 utenti per videobridge, 10–20 editori per documento. ZenDiS pubblica indicazioni di dimensionamento (es. 1 vCPU ogni 15 utenti attivi in Collabora; OX circa 10 vCPU e 58 GB RAM per 200 utenti). Eraneos (B) ha stimato costi in due enti svizzeri senza prove pratiche.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -325,10 +297,7 @@ scheda:
       rif: Scaling, riga Collabora
       accesso: '2026-12-16'
   supporto_e_fornitori_in_italia:
-    testo: 'Nessun fornitore italiano di openDesk e nessun partner ZenDiS in Italia trovato in fonti A/B/C (il programma partner per aziende private è noto solo da stampa [da verificare]).
-      In Germania: B1 Systems come integratore, STACKIT tra gli ospitanti del SaaS (Eraneos, da interviste); in Svizzera tre gestori (Adfinis & steppingstone, Bedag, Exigo). Le competenze
-      sui singoli componenti (Nextcloud, Collabora, Element, OX) esistono anche in Italia, ma l''integrazione openDesk no: servirebbe un contratto Enterprise con ZenDiS e un partner
-      di esercizio europeo, con assistenza di 2° livello del gestore e 3° livello di ZenDiS e dei produttori.'
+    testo: 'Nessun fornitore italiano di openDesk e nessun partner ZenDiS in Italia trovato in fonti A/B/C (il programma partner per aziende private è noto solo da stampa [da verificare]). In Germania: B1 Systems come integratore, STACKIT tra gli ospitanti del SaaS (Eraneos, da interviste); in Svizzera tre gestori (Adfinis & steppingstone, Bedag, Exigo). Le competenze sui singoli componenti (Nextcloud, Collabora, Element, OX) esistono anche in Italia, ma l''integrazione openDesk no: servirebbe un contratto Enterprise con ZenDiS e un partner di esercizio europeo, con assistenza di 2° livello del gestore e 3° livello di ZenDiS e dei produttori.'
     fonti:
     - url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
       autorevolezza: B
@@ -346,10 +315,7 @@ scheda:
       rif: Catalogo ACN, ricerca «opendesk», 16/12/2026
       accesso: '2026-12-16'
   migrazione_da_m365:
-    testo: 'Nessuno strumento openDesk per migrare da Microsoft 365. Il backup nativo di M365 non serve; vie possibili: API Graph, esportazione eDiscovery, sincronizzazione OneDrive,
-      prodotti di terzi (PoC BOSS, solo concettuale). Modalità di migrazione della posta con password principale solo in Enterprise. Le chat di Teams in gran parte non si trasferiscono.
-      Per il doppio esercizio: AD come fonte comune, sincronizzazione OneDrive–Nextcloud con ritardi, posta e agenda interoperabili, nessuna scrittura contemporanea tra Office e Collabora.
-      Eraneos stima 4–8 anni di introduzione e costi una tantum pari a 7–8 volte il budget annuo M365.'
+    testo: 'Nessuno strumento openDesk per migrare da Microsoft 365. Il backup nativo di M365 non serve; vie possibili: API Graph, esportazione eDiscovery, sincronizzazione OneDrive, prodotti di terzi (PoC BOSS, solo concettuale). Modalità di migrazione della posta con password principale solo in Enterprise. Le chat di Teams in gran parte non si trasferiscono. Per il doppio esercizio: AD come fonte comune, sincronizzazione OneDrive–Nextcloud con ritardi, posta e agenda interoperabili, nessuna scrittura contemporanea tra Office e Collabora. Eraneos stima 4–8 anni di introduzione e costi una tantum pari a 7–8 volte il budget annuo M365.'
     fonti:
     - url: https://www.bk.admin.ch/dam/en/sd-web/oHR3QHwdGdaH/Beilage%201_Technischer%20Abschlussbericht%20Proof%20of%20Concept%20BOSS%20des%20BIT.pdf
       autorevolezza: A
@@ -367,11 +333,7 @@ scheda:
       rif: § 3.5.3.7, p. 80
       accesso: '2026-12-16'
   rischi_e_limiti:
-    testo: '1) Lacune funzionali rispetto a M365 E3/E5: sicurezza e conformità (DLP, etichette, conservazione, eDiscovery, EDR), gestione dei dispositivi, telefonia, automazione e BI,
-      IA. 2) Solo browser: le app native sono dei produttori; notifiche solo a browser aperto. 3) Ricerca a testo pieno nei file assente nel browser. 4) Interfaccia italiana non provata
-      da ZenDiS. 5) Niente multi-ente: costi di ospitalità alti per enti piccoli. 6) Ripristino solo per sottosistema, non per utente. 7) Ciclo mensile di aggiornamenti oneroso (circa
-      3 giorni per rilascio nel BOSS). 8) Governance e finanziamento di ZenDiS in ridefinizione; dipendenza da un''azienda pubblica estera senza presenza in Italia. 9) Open core: produzione
-      raccomandata solo in Enterprise, con parti chiuse. 10) Nessuna qualificazione ACN.'
+    testo: '1) Lacune funzionali rispetto a M365 E3/E5: sicurezza e conformità (DLP, etichette, conservazione, eDiscovery, EDR), gestione dei dispositivi, telefonia, automazione e BI, IA. 2) Solo browser: le app native sono dei produttori; notifiche solo a browser aperto. 3) Ricerca a testo pieno nei file assente nel browser. 4) Interfaccia italiana non provata da ZenDiS. 5) Niente multi-ente: costi di ospitalità alti per enti piccoli. 6) Ripristino solo per sottosistema, non per utente. 7) Ciclo mensile di aggiornamenti oneroso (circa 3 giorni per rilascio nel BOSS). 8) Governance e finanziamento di ZenDiS in ridefinizione; dipendenza da un''azienda pubblica estera senza presenza in Italia. 9) Open core: produzione raccomandata solo in Enterprise, con parti chiuse. 10) Nessuna qualificazione ACN.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -408,12 +370,10 @@ matrice:
       citazione: 4 E-Mail mit Dateianhängen | 5.28
       rif: Beilage 2, Management Summary, p. 4, tabella degli scenari
       accesso: '2026-12-16'
-    prova: Creare una casella su un dominio dell'ente verificato via DNS; inviare e ricevere da e verso un dominio esterno; controllare SPF, DKIM e DMARC con un verificatore pubblico.
-      (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Creare una casella su un dominio dell'ente verificato via DNS; inviare e ricevere da e verso un dominio esterno; controllare SPF, DKIM e DMARC con un verificatore pubblico. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-02:
     stato: nella_suite
-    come: 'Quota per utente impostabile dall''amministratore (attributo LDAP), predefinita a 1 GB: va alzata alla capienza voluta e pagata nello storage dell''ospitalità. Zurigo: buone
-      prestazioni con caselle oltre 10 GB. In Enterprise la posta sta su storage S3 (Dovecot Pro).'
+    come: 'Quota per utente impostabile dall''amministratore (attributo LDAP), predefinita a 1 GB: va alzata alla capienza voluta e pagata nello storage dell''ospitalità. Zurigo: buone prestazioni con caselle oltre 10 GB. In Enterprise la posta sta su storage S3 (Dovecot Pro).'
     fonti:
     - url: https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/helmfile/environments/default/functional.yaml.gotmpl
       autorevolezza: C
@@ -430,12 +390,10 @@ matrice:
       citazione: For ~200 users (64 concurrent users to App Suite & 128 users to Dovecot)
       rif: Scaling, riga Open-Xchange
       accesso: '2026-12-16'
-    prova: Leggere la quota assegnata dalla console; riempire una casella di prova oltre il 90% e verificare avvisi e blocco. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Leggere la quota assegnata dalla console; riempire una casella di prova oltre il 90% e verificare avvisi e blocco. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-03:
     stato: parziale
-    come: Cartelle IMAP sul server senza limite proprio, ma nessun archivio in linea separato con regole di spostamento automatico documentato. Per l'archiviazione Zurigo indica solo
-      prodotti di terzi proprietari (es. Benno MailArchiv).
+    come: Cartelle IMAP sul server senza limite proprio, ma nessun archivio in linea separato con regole di spostamento automatico documentato. Per l'archiviazione Zurigo indica solo prodotti di terzi proprietari (es. Benno MailArchiv).
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -447,8 +405,7 @@ matrice:
       citazione: Integrated audit-proof archiving is not yet part of openDesk
       rif: FAQ «What integration options…»
       accesso: '2026-12-16'
-    prova: Spostare 10 GB di posta nell'archivio con una regola di conservazione; cercarli dal client web e dal client desktop. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)
+    prova: Spostare 10 GB di posta nell'archivio con una regola di conservazione; cercarli dal client web e dal client desktop. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-04:
     stato: nella_suite
     come: Dimensione massima del messaggio configurabile, predefinita 25 MB (il test da 30 MB richiede di alzarla); i file grandi si inviano come link Nextcloud dalla posta.
@@ -463,12 +420,10 @@ matrice:
       citazione: Verknüpfung mit E-Mail (Dateien einfach anhängen oder Links verschicken) | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 48, p. 65 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Inviare a un indirizzo esterno un messaggio da 9,9 MB e uno da 30 MB; misurare esito e tempo di recapito. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Inviare a un indirizzo esterno un messaggio da 9,9 MB e uno da 30 MB; misurare esito e tempo di recapito. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-05:
     stato: parziale
-    come: IMAPS, POP3S e SMTP di invio esistono ma sono spenti per impostazione e vanno esposti. Con client esterni servono password per applicazione (OAuth2/OIDC non è completo, PoC
-      BOSS) e gli utenti con 2FA non possono usarli salvo un'eccezione che indebolisce la sicurezza.
+    come: IMAPS, POP3S e SMTP di invio esistono ma sono spenti per impostazione e vanno esposti. Con client esterni servono password per applicazione (OAuth2/OIDC non è completo, PoC BOSS) e gli utenti con 2FA non possono usarli salvo un'eccezione che indebolisce la sicurezza.
     fonti:
     - url: https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/helmfile/environments/default/functional.yaml.gotmpl
       autorevolezza: C
@@ -485,12 +440,10 @@ matrice:
       citazione: Thunderbird- und WebDAV-Zugriffe erfordern aktuell App-Passwörter, da OAuth2/OIDC nicht durchgängig integriert ist.
       rif: Beilage 1, § 4.5, p. 8
       accesso: '2026-12-16'
-    prova: Configurare Thunderbird e Apple Mail con IMAP/SMTP su TLS; scaricare 1.000 messaggi e inviarne 10; verificare che l'autenticazione moderna (OAuth2) funzioni. (in openDesk
-      EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Configurare Thunderbird e Apple Mail con IMAP/SMTP su TLS; scaricare 1.000 messaggi e inviarne 10; verificare che l'autenticazione moderna (OAuth2) funzioni. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-06:
     stato: nella_suite
-    come: 'Webmail OX nel browser (UAT BOSS 5,28/6) con interfaccia responsiva per il telefono. Non c''è un''app openDesk: sul telefono si usano le app di posta del sistema via IMAP
-      o OX Mail.'
+    come: 'Webmail OX nel browser (UAT BOSS 5,28/6) con interfaccia responsiva per il telefono. Non c''è un''app openDesk: sul telefono si usano le app di posta del sistema via IMAP o OX Mail.'
     fonti:
     - url: https://docs.opendesk.eu/operations/introduction/
       autorevolezza: C
@@ -512,12 +465,10 @@ matrice:
       citazione: 4 E-Mail mit Dateianhängen | 5.28
       rif: Beilage 2, Management Summary, p. 4, tabella degli scenari
       accesso: '2026-12-16'
-    prova: Usare la webmail da Firefox, Chrome, Safari ed Edge; eseguire le 8 operazioni minime della webmail elencate da PRINCO 2 (§ 2.3.1, lettere a–h). (in openDesk EE v1.21.x, con
-      browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Usare la webmail da Firefox, Chrome, Safari ed Edge; eseguire le 8 operazioni minime della webmail elencate da PRINCO 2 (§ 2.3.1, lettere a–h). (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-07:
     stato: componente_open_terzi
-    come: openDesk è solo web. Il client desktop è di terzi (es. Thunderbird, MPL-2.0) collegato con IMAP, CalDAV e CardDAV, con password per applicazione. Zurigo e BOSS lo ritengono
-      necessario per gli usi avanzati.
+    come: openDesk è solo web. Il client desktop è di terzi (es. Thunderbird, MPL-2.0) collegato con IMAP, CalDAV e CardDAV, con password per applicazione. Zurigo e BOSS lo ritengono necessario per gli usi avanzati.
     fonti:
     - url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
       autorevolezza: B
@@ -539,12 +490,10 @@ matrice:
       citazione: 'Linux-Fat-Client (Kubuntu): Diese Client-Variante wurde von den Testpersonen flüssiger empfunden als die getestete Browser-Variante.'
       rif: Beilage 1, § 5.2, p. 9
       accesso: '2026-12-16'
-    prova: Installare il client su una postazione standard; misurare il tempo di apertura di una casella da 20 GB e la ricerca su 5 anni di posta. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Installare il client su una postazione standard; misurare il tempo di apertura di una casella da 20 GB e la ricerca su 5 anni di posta. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-08:
     stato: parziale
-    come: Liste di distribuzione gestite nell'IAM (oggetti «mail/lists», supporto «di base» dalla v1.11.0) e liste personali degli utenti. Espansione massima predefinita 1.000 destinatari
-      (configurabile). La restrizione ai soli mittenti interni non è documentata.
+    come: Liste di distribuzione gestite nell'IAM (oggetti «mail/lists», supporto «di base» dalla v1.11.0) e liste personali degli utenti. Espansione massima predefinita 1.000 destinatari (configurabile). La restrizione ai soli mittenti interni non è documentata.
     fonti:
     - url: https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/CHANGELOG.md
       autorevolezza: C
@@ -561,14 +510,12 @@ matrice:
       citazione: Verteilerlisten und Gruppenkonten | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 20, p. 46 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare una lista di 2.000 indirizzi riservata ai mittenti interni; verificare che un mittente esterno venga respinto. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)
+    prova: Creare una lista di 2.000 indirizzi riservata ai mittenti interni; verificare che un mittente esterno venga respinto. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-09:
     stato: non_verificato
     come: Nessuna fonte su liste dinamiche calcolate dagli attributi LDAP. Da provare in laboratorio (regole di Nubus o script sul REST API UDM).
     fonti: []
-    prova: Creare la lista «tutti i dipendenti della sede X»; spostare un utente di sede e verificare l'aggiornamento entro 24 ore. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Creare la lista «tutti i dipendenti della sede X»; spostare un utente di sede e verificare l'aggiornamento entro 24 ore. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-10:
     stato: nella_suite
     come: La rubrica globale viene dall'LDAP di Nubus, alimentato dall'Active Directory dell'ente con il Directory Importer (crea, aggiorna, cancella).
@@ -588,12 +535,10 @@ matrice:
       citazione: Kontakte können über LDAP in Open XChange (Stand 13.03.2026) integriert werden.
       rif: p. 74
       accesso: '2026-12-16'
-    prova: Aggiungere un dipendente nella fonte anagrafica; misurare dopo quanto compare nella rubrica del client web e dell'app mobile. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)
+    prova: Aggiungere un dipendente nella fonte anagrafica; misurare dopo quanto compare nella rubrica del client web e dell'app mobile. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-11:
     stato: nella_suite
-    come: Caselle funzionali (Funktionspostfächer) create nell'IAM con quota e utenti o gruppi autorizzati, senza un account utente; invio «per conto di» o «come» configurabile. Il registro
-      di chi ha inviato non è documentato. Zurigo (ottobre 2025) le dava come «in arrivo».
+    come: Caselle funzionali (Funktionspostfächer) create nell'IAM con quota e utenti o gruppi autorizzati, senza un account utente; invio «per conto di» o «come» configurabile. Il registro di chi ha inviato non è documentato. Zurigo (ottobre 2025) le dava come «in arrivo».
     fonti:
     - url: https://docs.opendesk.eu/administration/groupware/
       autorevolezza: C
@@ -610,8 +555,7 @@ matrice:
       citazione: Verwaltung von Funktionspostfächern (z. B. info@behörde.de) | absehbar in «openDesk» verfügbar
       rif: Anhang 1, Tabelle 22, p. 47 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare la casella «protocollo@…» condivisa fra 5 utenti; inviare «per conto di» e «come»; verificare il registro di chi ha letto o spostato. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Creare la casella «protocollo@…» condivisa fra 5 utenti; inviare «per conto di» e «come»; verificare il registro di chi ha letto o spostato. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-12:
     stato: nella_suite
     come: Delega del calendario a persone o gruppi (lettura, modifica, tutto) e condivisione delle caselle con ACL Dovecot.
@@ -631,8 +575,7 @@ matrice:
       citazione: Update Dovecot CE chart to support ACLs (mailbox sharing)
       rif: CHANGELOG, release 1.x (Dovecot CE)
       accesso: '2026-12-16'
-    prova: Delegare la gestione del calendario di un dirigente a una segreteria; la segreteria accetta un invito per conto del dirigente. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)
+    prova: Delegare la gestione del calendario di un dirigente a una segreteria; la segreteria accetta un invito per conto del dirigente. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-13:
     stato: nella_suite
     come: Regole e filtri personali e risposta automatica di assenza nella webmail OX (Sieve).
@@ -652,12 +595,10 @@ matrice:
       citazione: Automatische Antworten/Abwesenheitsnotizen | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 20, p. 46 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare 3 regole (sposta, inoltra interno, etichetta) e un messaggio di assenza; verificarle da client web e desktop. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)
+    prova: Creare 3 regole (sposta, inoltra interno, etichetta) e un messaggio di assenza; verificarle da client web e desktop. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-14:
     stato: parziale
-    come: 'Filtri centrali (allowlist, denylist) in sintassi Sieve. Testo legale automatico in calce e regole di inoltro condizionato a livello di server non sono documentati (Zurigo:
-      firme centrali solo «possibili» con sviluppo).'
+    come: 'Filtri centrali (allowlist, denylist) in sintassi Sieve. Testo legale automatico in calce e regole di inoltro condizionato a livello di server non sono documentati (Zurigo: firme centrali solo «possibili» con sviluppo).'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -669,12 +610,10 @@ matrice:
       citazione: Zentrale Verwaltung von E-Mail-Signaturen | Open-Source-Lösung möglich
       rif: Anhang 1, Tabelle 53, p. 70 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare una regola che aggiunge un testo in calce ai messaggi verso l'esterno e una che blocca l'invio a un dominio; verificare con 2 invii. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Creare una regola che aggiunge un testo in calce ai messaggi verso l'esterno e una che blocca l'invio a un dominio; verificare con 2 invii. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-15:
     stato: parziale
-    come: Antivirus ClamAV su posta e file, messaggi infetti respinti (v1.14.0); riconoscimento del phishing «con lievi limiti», senza quarantena automatica per il phishing né segnalazione
-      del phishing da parte dell'utente. La quarantena consultabile dall'utente non è documentata.
+    come: Antivirus ClamAV su posta e file, messaggi infetti respinti (v1.14.0); riconoscimento del phishing «con lievi limiti», senza quarantena automatica per il phishing né segnalazione del phishing da parte dell'utente. La quarantena consultabile dall'utente non è documentata.
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -691,14 +630,12 @@ matrice:
       citazione: Reject infected mails by default
       rif: CHANGELOG, release 1.14.0 (22/04/2026)
       accesso: '2026-12-16'
-    prova: Inviare il file di prova EICAR e 20 messaggi di spam campione; misurare quanti vengono bloccati o messi in quarantena e se l'utente li vede. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Inviare il file di prova EICAR e 20 messaggi di spam campione; misurare quanti vengono bloccati o messi in quarantena e se l'utente li vede. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-16:
     stato: non_verificato
     come: Ricevute di lettura in OX e registri di Postfix probabili, ma il tracciamento dei messaggi per l'amministratore non è documentato. Da provare.
     fonti: []
-    prova: Inviare un messaggio con richiesta di ricevuta; ritrovarlo nel tracciamento con data e ora entro 5 minuti. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Inviare un messaggio con richiesta di ricevuta; ritrovarlo nel tracciamento con data e ora entro 5 minuti. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-17:
     stato: parziale
     come: 'Cifratura OpenPGP con OX Guard. S/MIME risulta solo come opzione di prova legata alla modalità di debug: non è una funzione supportata.'
@@ -713,8 +650,7 @@ matrice:
       citazione: 'Enable `com.openexchange.smime.test` only when openDesk is running with `debug.enabled: true`'
       rif: CHANGELOG, release 1.x
       accesso: '2026-12-16'
-    prova: Firmare e cifrare un messaggio verso un client terzo (Thunderbird) e verificarne la validità. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Firmare e cifrare un messaggio verso un client terzo (Thunderbird) e verificarne la validità. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-18:
     stato: parziale
     come: OX Guard (OpenPGP) è attivo per impostazione. La lettura da parte di destinatari esterni senza chiave e il blocco dell'inoltro non sono documentati in openDesk.
@@ -729,8 +665,7 @@ matrice:
       citazione: OpenPGP-Verschlüsselung (E-Mail)
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Inviare un messaggio cifrato a un indirizzo di un altro fornitore; il destinatario lo apre con codice monouso; l'inoltro risulta bloccato. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Inviare un messaggio cifrato a un indirizzo di un altro fornitore; il destinatario lo apre con codice monouso; l'inoltro risulta bloccato. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-19:
     stato: nella_suite
     come: Postfix con protocolli standard per l'invio automatico dagli applicativi; servizio SMTP esposto per la ricezione e porte di invio attivabili. Limiti di frequenza da misurare.
@@ -745,12 +680,10 @@ matrice:
       citazione: 'Create the external SMTP service used to receive incoming mail. | exposeSmtp: true'
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Configurare un applicativo che invia 1.000 messaggi/ora via relay autenticato; misurare consegne, rifiuti e limiti di frequenza. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)
+    prova: Configurare un applicativo che invia 1.000 messaggi/ora via relay autenticato; misurare consegne, rifiuti e limiti di frequenza. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-20:
     stato: parziale
-    come: 'Modalità di migrazione con password principale solo in Enterprise; percorsi da Exchange dichiarati dal produttore. Lo strumento di copia (es. imapsync) è di terzi. Nel PoC
-      BOSS la migrazione da M365 è rimasta concettuale: il backup nativo di M365 non serve.'
+    come: 'Modalità di migrazione con password principale solo in Enterprise; percorsi da Exchange dichiarati dal produttore. Lo strumento di copia (es. imapsync) è di terzi. Nel PoC BOSS la migrazione da M365 è rimasta concettuale: il backup nativo di M365 non serve.'
     fonti:
     - url: https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/helmfile/environments/default/functional.yaml.gotmpl
       autorevolezza: C
@@ -767,8 +700,7 @@ matrice:
       citazione: Eine Datenübernahme aus M365 ist mit nativen Microsoft-Backup-Funktionen nicht möglich.
       rif: Beilage 1, § 1.3, p. 3
       accesso: '2026-12-16'
-    prova: Migrare 5 caselle da un server IMAP con 50.000 messaggi; confrontare numero di messaggi, cartelle e allegati prima e dopo. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Migrare 5 caselle da un server IMAP con 50.000 messaggi; confrontare numero di messaggi, cartelle e allegati prima e dopo. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-21:
     stato: nella_suite
     come: Cartelle di posta condivise con permessi (ACL di Dovecot e condivisione di OX).
@@ -783,12 +715,10 @@ matrice:
       citazione: Update Dovecot CE chart to support ACLs (mailbox sharing)
       rif: CHANGELOG, release 1.x (Dovecot CE)
       accesso: '2026-12-16'
-    prova: Creare una cartella condivisa con permessi di sola lettura per 10 utenti e verificarla da client web e desktop. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Creare una cartella condivisa con permessi di sola lettura per 10 utenti e verificarla da client web e desktop. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-22:
     stato: parziale
-    come: Posta, agenda e contatti si sincronizzano con IMAP, CalDAV e CardDAV sulle app native. ActiveSync solo con un connettore OX di cui Zurigo non sa se è incluso. Nessuna gestione
-      del dispositivo (PIN, cancellazione remota).
+    come: Posta, agenda e contatti si sincronizzano con IMAP, CalDAV e CardDAV sulle app native. ActiveSync solo con un connettore OX di cui Zurigo non sa se è incluso. Nessuna gestione del dispositivo (PIN, cancellazione remota).
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -805,8 +735,7 @@ matrice:
       citazione: Mobile Device/Applikationsmanagement (MDM/MAM) wird nicht nativ angeboten, die Verwaltung erfolgt über die jeweiligen App-Stores.
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Collegare un telefono Android e un iPhone con l'app nativa e con un'app terza; imporre PIN e cancellazione remota. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Collegare un telefono Android e un iPhone con l'app nativa e con un'app terza; imporre PIN e cancellazione remota. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-23:
     stato: parziale
     come: 'Funzione «keepPurged» per recuperare i messaggi svuotati dal cestino, spenta per impostazione. Ripristino per singolo utente non disponibile: si ripristina tutto il sottosistema.'
@@ -821,8 +750,7 @@ matrice:
       citazione: Bislang bietet «openDesk» keine auf einzelne Benutzende bezogene Möglichkeit der Datenwiederherstellung
       rif: p. 28
       accesso: '2026-12-16'
-    prova: Cancellare definitivamente una cartella e ripristinarla dopo 7 giorni; misurare il tempo e la completezza. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Cancellare definitivamente una cartella e ripristinarla dopo 7 giorni; misurare il tempo e la completezza. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   POSTA-24:
     stato: non_verificato
     come: Quota con tolleranza del 10%; avvisi all'utente vicino al limite non documentati. Da provare.
@@ -852,8 +780,7 @@ matrice:
       citazione: 5 Sitzung vorbereiten und nachbearbeiten | 5.11
       rif: Beilage 2, Management Summary, p. 4, tabella degli scenari
       accesso: '2026-12-16'
-    prova: Inviare un invito a 10 persone, di cui 2 esterne con altro fornitore; verificare risposte, aggiornamenti e annullamento. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Inviare un invito a 10 persone, di cui 2 esterne con altro fornitore; verificare risposte, aggiornamenti e annullamento. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CAL-02:
     stato: nella_suite
     come: Disponibilità libero/occupato dei partecipanti e condivisione dell'agenda con tre livelli di permesso.
@@ -873,8 +800,7 @@ matrice:
       citazione: Kalenderfreigabe für Team/Abteilung | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 30, p. 52 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Pianificare una riunione di 8 persone scegliendo lo spazio libero proposto; condividere un calendario in sola lettura. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Pianificare una riunione di 8 persone scegliendo lo spazio libero proposto; condividere un calendario in sola lettura. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CAL-03:
     stato: parziale
     come: Risorse prenotabili (sale, auto) create nell'IAM e aggiunte agli appuntamenti. Regole di approvazione e rifiuto automatico dei conflitti non documentati.
@@ -889,8 +815,7 @@ matrice:
       citazione: Videokonferenz und Sitzungszimmer als Ressourcen hinzufügen, mutieren, löschen | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 26, p. 50 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare 3 sale con regole di approvazione; prenotarne una in conflitto e verificare il rifiuto automatico. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Creare 3 sale con regole di approvazione; prenotarne una in conflitto e verificare il rifiuto automatico. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CAL-04:
     stato: nella_suite
     come: Calendari condivisi con gruppi e calendari delle caselle funzionali.
@@ -905,8 +830,7 @@ matrice:
       citazione: the shared mailboxes with their own calendar that users are given access to through the IAM
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Creare un calendario di ufficio; 3 utenti aggiungono eventi; verificare la vista combinata dal client mobile. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Creare un calendario di ufficio; 3 utenti aggiungono eventi; verificare la vista combinata dal client mobile. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CAL-05:
     stato: parziale
     come: Link di condivisione e ospiti esterni di OX esistono ma sono spenti per impostazione; la pubblicazione in formato iCalendar per altri fornitori non è documentata.
@@ -916,8 +840,7 @@ matrice:
       citazione: Allow anonymous guest users to access resources via share links.
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Pubblicare un calendario in formato iCalendar e aprirlo da un client di un altro fornitore. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei
-      produttori)
+    prova: Pubblicare un calendario in formato iCalendar e aprirlo da un client di un altro fornitore. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CAL-06:
     stato: nella_suite
     come: Servizio di prenotazione appuntamenti e sondaggi di data di OX (booking), aggiunto nella v1.21.0 del 02/12/2026 e spento per impostazione. Nessuna prova pubblica.
@@ -932,8 +855,7 @@ matrice:
       citazione: 'OX App Suite booking service: Appointment Polls and Appointment Booking.'
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Pubblicare una pagina per 2 servizi e 3 operatori; un utente esterno prenota da smartphone e riceve conferma e promemoria. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Pubblicare una pagina per 2 servizi e 3 operatori; un utente esterno prenota da smartphone e riceve conferma e promemoria. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CAL-07:
     stato: nella_suite
     come: Rubrica personale e condivisa di OX, CardDAV; import vCard. Nel BOSS segnalati problemi di caratteri accentati nei vCard.
@@ -951,8 +873,7 @@ matrice:
     prova: Importare 500 contatti da un file vCard e condividerne una cartella con un collega. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CAL-08:
     stato: parziale
-    come: Attività di OX (UAT BOSS 5,51/6, con promemoria, stato e priorità) e attività di progetto in OpenProject. Nessun legame con la chat; la sincronizzazione sul telefono non è
-      documentata.
+    come: Attività di OX (UAT BOSS 5,51/6, con promemoria, stato e priorità) e attività di progetto in OpenProject. Nessun legame con la chat; la sincronizzazione sul telefono non è documentata.
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -984,12 +905,10 @@ matrice:
       citazione: 6 Chat mit Dokumentbezug | 5.26
       rif: Beilage 2, Management Summary, p. 4, tabella degli scenari
       accesso: '2026-12-16'
-    prova: Due utenti scambiano 50 messaggi con file e menzioni; verificare lo storico dopo 30 giorni e da un secondo dispositivo. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Due utenti scambiano 50 messaggi con file e menzioni; verificare lo storico dopo 30 giorni e da un secondo dispositivo. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CHAT-02:
     stato: parziale
-    come: 'Spazi e stanze tematiche di Element con ruoli; i file non sono integrati: si condividono dal disco o come link di Nextcloud. Manca uno spazio di gruppo unico con chat, file
-      e calendario.'
+    come: 'Spazi e stanze tematiche di Element con ruoli; i file non sono integrati: si condividono dal disco o come link di Nextcloud. Manca uno spazio di gruppo unico con chat, file e calendario.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -1001,12 +920,10 @@ matrice:
       citazione: Eine direkte Integration von «Dateien» in der «Chat»-Applikation ist zurzeit nicht vorhanden.
       rif: Anhang 1, Tabelle 48, p. 65 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare un team con 3 canali e 30 membri; misurare in quanto tempo un nuovo membro ritrova un file e una conversazione di 2 settimane prima. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Creare un team con 3 canali e 30 membri; misurare in quanto tempo un nuovo membro ritrova un file e una conversazione di 2 settimane prima. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CHAT-03:
     stato: parziale
-    come: Stanze private sì. Con altri enti solo via federazione Matrix (spenta per impostazione, con lista di domini ammessi) e solo se anche l'altro usa Matrix. Il ponte verso Microsoft
-      Teams non è più venduto da Element.
+    come: Stanze private sì. Con altri enti solo via federazione Matrix (spenta per impostazione, con lista di domini ammessi) e solo se anche l'altro usa Matrix. Il ponte verso Microsoft Teams non è più venduto da Element.
     fonti:
     - url: https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/CHANGELOG.md
       autorevolezza: C
@@ -1023,8 +940,7 @@ matrice:
       citazione: Element vertreibt diese Lösung aktuell nicht mehr; eine Alternative wurde bislang nicht angekündigt.
       rif: p. 74
       accesso: '2026-12-16'
-    prova: Condividere un canale con un utente di un altro ente sulla stessa piattaforma e uno su piattaforma diversa; annotare cosa funziona. (in openDesk EE v1.21.x, con browser e,
-      dove serve, i client desktop e mobili dei produttori)
+    prova: Condividere un canale con un utente di un altro ente sulla stessa piattaforma e uno su piattaforma diversa; annotare cosa funziona. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CHAT-04:
     stato: parziale
     come: La presenza Matrix è spenta per impostazione (protezione dei dati) e va attivata; non compare nella posta.
@@ -1034,8 +950,7 @@ matrice:
       citazione: 'Enable to allow information about the user presence status to be shared. | enabled: false'
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Impostare «non disturbare» e verificare che le notifiche si fermino; verificare che durante una riunione lo stato diventi «occupato». (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Impostare «non disturbare» e verificare che le notifiche si fermino; verificare che durante una riunione lo stato diventi «occupato». (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CHAT-05:
     stato: parziale
     come: Si discute in chat un link al documento aperto in Collabora; nel BOSS criticati il «teilen» dalla chat e l'apertura diretta dei file condivisi.
@@ -1050,8 +965,7 @@ matrice:
       citazione: Probleme beim Teilen aus dem Chat sowie Einschränkungen beim direkten Öffnen geteilter Dateien.
       rif: Beilage 2, § 1.2 e scenario 6, p. 9
       accesso: '2026-12-16'
-    prova: 'Scenario BOSS 6: discutere in chat un documento aperto in modifica da 3 persone; valutazione 1–6 dagli utenti. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)'
+    prova: 'Scenario BOSS 6: discutere in chat un documento aperto in modifica da 3 persone; valutazione 1–6 dagli utenti. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   CHAT-06:
     stato: nella_suite
     come: Modulo ospiti di Synapse (fornito da Element) e accesso ospite sicuro dichiarato dal produttore.
@@ -1066,8 +980,7 @@ matrice:
       citazione: openDesk gives you secure guest access and makes file sharing easy.
       rif: FAQ «Does openDesk support internal and external collaboration?»
       accesso: '2026-12-16'
-    prova: Invitare un ospite con indirizzo di altro fornitore; verificare accesso con codice monouso, limiti e revoca. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Invitare un ospite con indirizzo di altro fornitore; verificare accesso con codice monouso, limiti e revoca. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CHAT-07:
     stato: parziale
     come: Ricerca nello storico nel browser solo per i messaggi non cifrati; quelli cifrati solo dal client desktop. Nel BOSS la ricerca di persone funzionava solo per numero di matricola.
@@ -1082,12 +995,10 @@ matrice:
       citazione: Kritisch genannt wurden die Suche nach Personen nur über U-Nummer
       rif: Beilage 2, scenario 6, p. 9
       accesso: '2026-12-16'
-    prova: Cercare una parola presente in un messaggio di 3 mesi prima e in un file allegato; misurare tempo e pertinenza dei primi 5 risultati. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Cercare una parola presente in un messaggio di 3 mesi prima e in un file allegato; misurare tempo e pertinenza dei primi 5 risultati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CHAT-08:
     stato: componente_open_terzi
-    come: Element web nel browser (notifiche solo a browser aperto); app desktop e mobili ufficiali di Element con notifiche push. In Enterprise sono ammessi Element X e Element Desktop
-      Pro.
+    come: Element web nel browser (notifiche solo a browser aperto); app desktop e mobili ufficiali di Element con notifiche push. In Enterprise sono ammessi Element X e Element Desktop Pro.
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -1104,8 +1015,7 @@ matrice:
       citazione: Die Notifikationen von Apps, wie z. B. Chat, stehen in einer reinen Browser-Lösung nur dann zur Verfügung, wenn der Browser geöffnet ist.
       rif: p. 30
       accesso: '2026-12-16'
-    prova: Ricevere una menzione su smartphone con app chiusa entro 10 secondi; ripetere su Linux da browser. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Ricevere una menzione su smartphone con app chiusa entro 10 secondi; ripetere su Linux da browser. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   CHAT-09:
     stato: parziale
     come: Widget (lavagna NeoBoard, sondaggi NeoChoice, NeoDateFix) e bot Matrix via API; i bot non funzionano nelle stanze cifrate. Non si aggiungono altre app al portale.
@@ -1120,8 +1030,7 @@ matrice:
       citazione: Können weitere Apps in openDesk eingebunden werden? Nein.
       rif: Administration FAQ
       accesso: '2026-12-16'
-    prova: Aggiungere a un canale una scheda con un sito interno e un bot di notifica da un sistema dell'ente. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e
-      mobili dei produttori)
+    prova: Aggiungere a un canale una scheda con un sito interno e un bot di notifica da un sistema dell'ente. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-01:
     stato: nella_suite
     come: Jitsi Meet (Nordeck) con link d'invito e collegamento dal calendario. UAT BOSS 5,39/6, ma in parte solo con un aggiramento noto.
@@ -1146,12 +1055,10 @@ matrice:
       citazione: teils nur mit bekanntem Workaround stabil nutzbar
       rif: Beilage 2, scenario 7, p. 9
       accesso: '2026-12-16'
-    prova: 'Scenario BOSS 7: riunione di 8 persone con condivisione dello schermo; valutazione 1–6; misurare tempo per entrare e qualità audio. (in openDesk EE v1.21.x, con browser e,
-      dove serve, i client desktop e mobili dei produttori)'
+    prova: 'Scenario BOSS 7: riunione di 8 persone con condivisione dello schermo; valutazione 1–6; misurare tempo per entrare e qualità audio. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   VIDEO-02:
     stato: parziale
-    come: Installazione standard 75–100 partecipanti; BOSS 100–150 per videobridge, scalabile aggiungendo bridge; con cifratura end-to-end al massimo circa 20. Oltre 300 servono infrastruttura
-      dedicata o streaming.
+    come: Installazione standard 75–100 partecipanti; BOSS 100–150 per videobridge, scalabile aggiungendo bridge; con cifratura end-to-end al massimo circa 20. Oltre 300 servono infrastruttura dedicata o streaming.
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -1168,8 +1075,7 @@ matrice:
       citazione: For every 200 concurrent users one JVB
       rif: Scaling, riga Jitsi
       accesso: '2026-12-16'
-    prova: 'Prova di carico con 300 partecipanti reali o simulati: misurare ingresso, perdita di pacchetti e qualità percepita. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)'
+    prova: 'Prova di carico con 300 partecipanti reali o simulati: misurare ingresso, perdita di pacchetti e qualità percepita. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   VIDEO-03:
     stato: nella_suite
     come: Condivisione di schermo intero o finestra in Jitsi; migliore con browser Chromium (con Firefox e Safari errori possibili).
@@ -1189,8 +1095,7 @@ matrice:
       citazione: Die Nutzung anderer Browser (z. B. Mozilla Firefox, Safari) kann zu Fehlern
       rif: Anhang 1, Tabelle 13, p. 41 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Condividere una finestra da Windows, macOS e Linux (browser); verificare il passaggio di presentatore. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Condividere una finestra da Windows, macOS e Linux (browser); verificare il passaggio di presentatore. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-04:
     stato: nella_suite
     come: Ospiti anonimi dal browser senza account e sala d'attesa; nel BOSS il moderatore deve entrare per primo.
@@ -1215,12 +1120,10 @@ matrice:
       citazione: 'Videokonferenz-Lobby: Ein Moderator muss als erstes beitreten und die weiteren Teilnehmenden freischalten.'
       rif: Beilage 1, § 6.2, p. 11
       accesso: '2026-12-16'
-    prova: Un esterno entra da browser senza installare nulla; l'organizzatore lo ammette dalla sala d'attesa. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e
-      mobili dei produttori)
+    prova: Un esterno entra da browser senza installare nulla; l'organizzatore lo ammette dalla sala d'attesa. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-05:
     stato: componente_open_terzi
-    come: 'Registrazione con Jibri (Jitsi, Apache-2.0): l''immagine è nell''elenco della v1.21.1 ma la funzione non è documentata né attiva in CE; salvataggio nello spazio file dell''ente
-      da verificare.'
+    come: 'Registrazione con Jibri (Jitsi, Apache-2.0): l''immagine è nell''elenco della v1.21.1 ma la funzione non è documentata né attiva in CE; salvataggio nello spazio file dell''ente da verificare.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -1232,8 +1135,7 @@ matrice:
       citazione: 'repository: "bmi/opendesk/components/supplier/nordeck/images-mirror/jibri"'
       rif: images.yaml.gotmpl, voce jibri
       accesso: '2026-12-16'
-    prova: Registrare 60 minuti; verificare dove viene salvato il file, chi può vederlo e la conservazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Registrare 60 minuti; verificare dove viene salvato il file, chi può vederlo e la conservazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-06:
     stato: componente_open_terzi
     come: Sottotitoli con Jigasi e un motore di trascrizione esterno da scegliere; la qualità in italiano non è provata.
@@ -1253,8 +1155,7 @@ matrice:
       citazione: Live-Untertitel in mehreren Sprachen | Open-Source-Drittunternehmens-Lösung vorhanden | Transkriptionen in Jitsi Meet (Stand 13.03.2026) via jigasi
       rif: Anhang 1, Tabelle 11, p. 40 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: 'Riunione di 20 minuti in italiano: misurare la percentuale di parole corrette dei sottotitoli su un campione di 200 parole. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)'
+    prova: 'Riunione di 20 minuti in italiano: misurare la percentuale di parole corrette dei sottotitoli su un campione di 200 parole. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   VIDEO-07:
     stato: nella_suite
     come: Sale secondarie di Jitsi.
@@ -1289,8 +1190,7 @@ matrice:
       citazione: integriertes Whiteboard mit PDF-Export, Sprech-Statistiken und Abstimmungen
       rif: p. 39
       accesso: '2026-12-16'
-    prova: Tre partecipanti disegnano sulla stessa lavagna; esportare il risultato in un formato immagine aperto. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Tre partecipanti disegnano sulla stessa lavagna; esportare il risultato in un formato immagine aperto. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-09:
     stato: nella_suite
     come: Sondaggi in riunione (Jitsi) e in chat (NeoChoice); esportazione dei risultati da verificare.
@@ -1325,8 +1225,7 @@ matrice:
       citazione: Wegen fehlender Konfiguration nicht testbar (benötigt auch Drittanbieter für die Telefonnummern).
       rif: Anhang 1, Tabelle 13, p. 41 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Chiamare il numero italiano della riunione da un telefono fisso e verificare l'ingresso con codice. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e
-      mobili dei produttori)
+    prova: Chiamare il numero italiano della riunione da un telefono fisso e verificare l'ingresso con codice. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-12:
     stato: non_disponibile
     come: Nessun modulo webinar con iscrizione ed elenco presenti. Solo streaming verso piattaforme esterne.
@@ -1336,8 +1235,7 @@ matrice:
       citazione: 'Grosse Townhall-Veranstaltungen: 300+ Personen mit Streaming-Funktion | Open Source Drittunternehmens-Lösung vorhanden'
       rif: Anhang 1, Tabelle 16, p. 42 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Organizzare un webinar con modulo di iscrizione per 200 esterni; esportare l'elenco dei presenti. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Organizzare un webinar con modulo di iscrizione per 200 esterni; esportare l'elenco dei presenti. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-13:
     stato: componente_open_terzi
     come: Trasmissione verso una piattaforma di streaming con Jibri; la piattaforma (es. PeerTube) è esterna alla suite.
@@ -1362,8 +1260,7 @@ matrice:
       citazione: 'Grosse Townhall-Veranstaltungen: 300+ Personen mit Streaming-Funktion | Open Source Drittunternehmens-Lösung vorhanden'
       rif: Anhang 1, Tabelle 16, p. 42 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Trasmettere un evento a 2.000 spettatori; misurare ritardo, interruzioni e domande moderate. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Trasmettere un evento a 2.000 spettatori; misurare ritardo, interruzioni e domande moderate. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-14:
     stato: componente_comunita
     come: Dispositivi WebRTC sì; sale SIP/H.323 esistenti solo con componenti della comunità Jitsi (gateway SIP).
@@ -1383,8 +1280,7 @@ matrice:
       citazione: Unterstützung für Konferenzraum-Hardware | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 13, p. 41 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Collegare una sala esistente (SIP/H.323) a una riunione e verificare audio, video e condivisione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Collegare una sala esistente (SIP/H.323) a una riunione e verificare audio, video e condivisione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-15:
     stato: nella_suite
     come: Sala d'attesa, password, ruoli moderatore/partecipante, rimozione e silenziamento dei partecipanti. Chi può creare riunioni dipende dal permesso «Video Conference» nell'IAM.
@@ -1399,8 +1295,7 @@ matrice:
       citazione: 'Video Conference : Use the video conferencing application.'
       rif: Roles & Permissions, § Application usage
       accesso: '2026-12-16'
-    prova: Impostare sala d'attesa per gli esterni e solo organizzatori come relatori; verificare che un esterno non possa condividere lo schermo. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Impostare sala d'attesa per gli esterni e solo organizzatori come relatori; verificare che un esterno non possa condividere lo schermo. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   VIDEO-16:
     stato: parziale
     come: Soppressione del rumore e qualità regolabile; il bitrate adattivo non è nella configurazione standard. Metriche Prometheus sì, punteggio di qualità (MOS) per chiamata no.
@@ -1415,8 +1310,7 @@ matrice:
       citazione: openDesk includes integration with Prometheus-based monitoring.
       rif: Monitoring
       accesso: '2026-12-16'
-    prova: 'Riunione con un partecipante limitato a 1 Mbit/s e 2% di perdita: misurare interruzioni e punteggio di qualità (MOS) dai registri. (in openDesk EE v1.21.x, con browser e,
-      dove serve, i client desktop e mobili dei produttori)'
+    prova: 'Riunione con un partecipante limitato a 1 Mbit/s e 2% di perdita: misurare interruzioni e punteggio di qualità (MOS) dai registri. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   TEL-01:
     stato: nella_suite
     come: Chiamate audio e video dalla chat (Element Call dalla v1.19.0) e passaggio a riunione di gruppo.
@@ -1446,8 +1340,7 @@ matrice:
       citazione: Zentrale Services wie Communication und Client-Management (Telefonie, Intune etc.) wie auch der Security-Layer wurden bewusst ausgenommen
       rif: p. 10
       accesso: '2026-12-16'
-    prova: Collegare un numero geografico, configurare un risponditore con 3 scelte e una coda; misurare il tempo di risposta. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Collegare un numero geografico, configurare un risponditore con 3 scelte e una coda; misurare il tempo di risposta. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   COLL-01:
     stato: parziale
     come: Bacheca di notizie nel portale (dalle pagine XWiki), avvisi agli utenti e blog XWiki; nessuna misura di letture e reazioni.
@@ -1462,12 +1355,10 @@ matrice:
       citazione: Blog Application
       rif: Enterprise, elenco estensioni XWiki
       accesso: '2026-12-16'
-    prova: Creare una comunità di 100 persone, pubblicare un annuncio e misurare letture e risposte. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei
-      produttori)
+    prova: Creare una comunità di 100 persone, pubblicare un annuncio e misurare letture e risposte. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-01:
     stato: componente_open_terzi
-    come: 'openDesk non ha programmi da installare: si affiancano LibreOffice o Collabora Office desktop (MPL-2.0). Nel BOSS il client Linux con LibreOffice è stato giudicato più fluido
-      del browser.'
+    come: 'openDesk non ha programmi da installare: si affiancano LibreOffice o Collabora Office desktop (MPL-2.0). Nel BOSS il client Linux con LibreOffice è stato giudicato più fluido del browser.'
     fonti:
     - url: https://www.opendesk.eu/en/faq
       autorevolezza: C
@@ -1489,8 +1380,7 @@ matrice:
       citazione: 'Linux-Fat-Client (Kubuntu): Diese Client-Variante wurde von den Testpersonen flüssiger empfunden als die getestete Browser-Variante.'
       rif: Beilage 1, § 5.2, p. 9
       accesso: '2026-12-16'
-    prova: Installare la suite su 3 postazioni; aprire un campione di 100 documenti reali dell'ente e contare quelli con differenze di impaginazione. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Installare la suite su 3 postazioni; aprire un campione di 100 documenti reali dell'ente e contare quelli con differenze di impaginazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-02:
     stato: nella_suite
     come: Collabora Online 26.04 per testi, fogli e presentazioni nel browser; formato predefinito ODF.
@@ -1510,12 +1400,10 @@ matrice:
       citazione: 'You can choose between "ODF" and "OOXML". | defaultFormat: "ODF"'
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Creare e modificare da Firefox su Linux un documento, un foglio e una presentazione; salvarli e riaprirli nella versione desktop senza perdite. (in openDesk EE v1.21.x, con
-      browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Creare e modificare da Firefox su Linux un documento, un foglio e una presentazione; salvarli e riaprirli nella versione desktop senza perdite. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-03:
     stato: nella_suite
-    come: 'Scrittura contemporanea in Collabora con cursori visibili: miglior voto del BOSS (5,72/6). Limiti: 10–20 editori per documento; niente scrittura contemporanea tra browser
-      e programmi desktop né con Microsoft Office.'
+    come: 'Scrittura contemporanea in Collabora con cursori visibili: miglior voto del BOSS (5,72/6). Limiti: 10–20 editori per documento; niente scrittura contemporanea tra browser e programmi desktop né con Microsoft Office.'
     fonti:
     - url: https://docs.opendesk.eu/operations/introduction/
       autorevolezza: C
@@ -1542,8 +1430,7 @@ matrice:
       citazione: Eine Simultanbearbeitung über die beiden Plattformen hinaus ist aber aktuell nicht unterstützt.
       rif: p. 28
       accesso: '2026-12-16'
-    prova: 'Scenario BOSS 2: 4 persone modificano lo stesso testo per 20 minuti (2 da web, 2 da desktop); contare conflitti e perdite. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)'
+    prova: 'Scenario BOSS 2: 4 persone modificano lo stesso testo per 20 minuti (2 da web, 2 da desktop); contare conflitti e perdite. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   OFF-04:
     stato: nella_suite
     come: ODF nativo e OOXML con buona compatibilità; limiti maggiori su macro e su alcuni layout.
@@ -1563,8 +1450,7 @@ matrice:
       citazione: Hohe Kompatibilität mit DOCX | Grössere Einschränkungen insbesondere bei Makros.
       rif: Anhang 1, Tabelle 32, p. 55 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Aprire, modificare e risalvare 50 file ODF prodotti da un'altra suite; misurare le differenze con un confronto automatico. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Aprire, modificare e risalvare 50 file ODF prodotti da un'altra suite; misurare le differenze con un confronto automatico. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-05:
     stato: nella_suite
     come: Esportazione in PDF/A-1b, 2b, 3b e 4 da Collabora.
@@ -1599,8 +1485,7 @@ matrice:
       citazione: Änderungsverfolgung | nicht verfügbar | Das Nachverfolgen von Änderungen ist zurzeit nur für Textdokumente implementiert.
       rif: Anhang 1, Tabelle 39, p. 60 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Due revisori modificano lo stesso atto con revisioni attive; un terzo accetta o rifiuta; aprire il risultato in un'altra suite e confrontare. (in openDesk EE v1.21.x, con
-      browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Due revisori modificano lo stesso atto con revisioni attive; un terzo accetta o rifiuta; aprire il risultato in un'altra suite e confrontare. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-07:
     stato: nella_suite
     come: Sommari, indici, didascalie, note e riferimenti incrociati; manca il cambio di sezione nel browser.
@@ -1620,8 +1505,7 @@ matrice:
       citazione: 'Seitenlayout: Spalten, Umbrüche, Abschnittswechsel | Abschnittwechsel nicht vorhanden'
       rif: Anhang 1, Tabelle 31, p. 54 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Rifare un regolamento di 40 pagine con sommario, indice analitico e didascalie; contare le differenze aprendolo in un'altra suite. (in openDesk EE v1.21.x, con browser e,
-      dove serve, i client desktop e mobili dei produttori)
+    prova: Rifare un regolamento di 40 pagine con sommario, indice analitico e didascalie; contare le differenze aprendolo in un'altra suite. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-08:
     stato: parziale
     come: Stampa unione presente nel motore Collabora ma non trovata nell'interfaccia openDesk; completa solo in LibreOffice desktop.
@@ -1639,8 +1523,7 @@ matrice:
     prova: Produrre 500 lettere personalizzate da un foglio di calcolo e da un file CSV. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-09:
     stato: parziale
-    come: Macro Basic e Python spente per impostazione; VBA supportato solo in parte, le macro vanno riscritte (Eraneos stima 2,5 M CHF per macro, modelli e integrazioni in un ente di
-      circa 1.500 persone).
+    come: Macro Basic e Python spente per impostazione; VBA supportato solo in parte, le macro vanno riscritte (Eraneos stima 2,5 M CHF per macro, modelli e integrazioni in un ente di circa 1.500 persone).
     fonti:
     - url: https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/v1.21.1/helmfile/environments/default/functional.yaml.gotmpl
       autorevolezza: C
@@ -1657,8 +1540,7 @@ matrice:
       citazione: Ebenfalls 2.5 Mio. CHF sind für das Umschreiben bzw. Anpassen von Fachanwendungen, VBA-Makros, Vorlagen und Add-ins vorgesehen
       rif: § 3.5.3.7, p. 79
       accesso: '2026-12-16'
-    prova: 'Inventariare i file con macro (.docm, .xlsm) dell''ente; provare le 10 macro più usate e classificarle: funziona / da riscrivere / da abbandonare. (in openDesk EE v1.21.x,
-      con browser e, dove serve, i client desktop e mobili dei produttori)'
+    prova: 'Inventariare i file con macro (.docm, .xlsm) dell''ente; provare le 10 macro più usate e classificarle: funziona / da riscrivere / da abbandonare. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   OFF-10:
     stato: parziale
     come: Cartelle di modelli in Nextcloud usabili da tutti; i modelli Microsoft si importano. La distribuzione centrale a tutti gli utenti non è documentata.
@@ -1668,8 +1550,7 @@ matrice:
       citazione: Bisherige M365-Templates können migriert werden | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 42, p. 61 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Pubblicare 5 modelli; verificare che compaiano a tutti gli utenti nella creazione di un nuovo documento da web e da desktop. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Pubblicare 5 modelli; verificare che compaiano a tutti gli utenti nella creazione di un nuovo documento da web e da desktop. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-11:
     stato: non_verificato
     come: 'Collabora usa i dizionari LibreOffice, ma l''immagine openDesk è provata solo in tedesco e inglese: dizionario italiano e controllo grammaticale da verificare.'
@@ -1679,8 +1560,7 @@ matrice:
       citazione: Beside the `de_DE` default `en_GB` has been tested.
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Passare un testo di prova con 30 errori noti (ortografia e grammatica) e contare quelli segnalati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Passare un testo di prova con 30 errori noti (ortografia e grammatica) e contare quelli segnalati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-12:
     stato: nella_suite
     come: Verifica dell'accessibilità del documento in Collabora, da avviare a mano come in Word.
@@ -1695,8 +1575,7 @@ matrice:
       citazione: Automatische Barrierefreiheitsprüfung | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 33, p. 55 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Su 10 documenti con errori noti di accessibilità, contare quanti errori la verifica trova; esportare in PDF e controllare i tag con PAC. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Su 10 documenti con errori noti di accessibilità, contare quanti errori la verifica trova; esportare in PDF e controllare i tag con PAC. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-13:
     stato: nella_suite
     come: Calc nel browser con pivot, convalida, formattazione condizionale e funzioni; le formule che rimandano ad altri file non funzionano nel browser.
@@ -1716,8 +1595,7 @@ matrice:
       citazione: Das Verwenden von Funktionen, welche sich auf andere Dateien beziehen, ist in Collabora Online nicht verfügbar.
       rif: Anhang 1, Tabelle 38, p. 60 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Aprire 30 fogli reali dell'ente (con pivot e formule complesse) e confrontare i risultati delle celle con uno script. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)
+    prova: Aprire 30 fogli reali dell'ente (con pivot e formule complesse) e confrontare i risultati delle celle con uno script. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-14:
     stato: parziale
     come: Nel browser niente collegamento «vivo» a dati esterni, solo importazione; possibile con LibreOffice Calc desktop (CSV, HTML, XML, SQL).
@@ -1732,8 +1610,7 @@ matrice:
       citazione: Das Einbinden von externen Daten in LibreOffice Calc (als Fat-Client-Applikation) ist über verschiedene Daten-Provider möglich.
       rif: Anhang 1, Tabelle 36, p. 58 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Collegare un foglio a un file CSV aperto e a un database; aggiornare i dati e misurare il tempo su 1 milione di righe. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Collegare un foglio a un file CSV aperto e a un database; aggiornare i dati e misurare il tempo su 1 milione di righe. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-15:
     stato: non_verificato
     come: Zurigo ha una tabella «Performance» del foglio di calcolo vuota; nessuna misura pubblica su file grandi. A Schleswig-Holstein gli utenti «heavy Excel» sono ancora esclusi.
@@ -1743,8 +1620,7 @@ matrice:
       citazione: Momentan sind in der Steuerverwaltung von Schleswig-Holstein viele «heavy-Excel-User*innen», die von der Umstellung bisher ausgenommen sind.
       rif: p. 27
       accesso: '2026-12-16'
-    prova: 'Aprire, ricalcolare e salvare un file da 100 MB con 500.000 righe: misurare i secondi sullo stesso PC con ciascuna suite. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)'
+    prova: 'Aprire, ricalcolare e salvare un file da 100 MB con 500.000 righe: misurare i secondi sullo stesso PC con ciascuna suite. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   OFF-16:
     stato: nella_suite
     come: Presentazioni in Collabora (Impress); Zurigo le ha analizzate solo in superficie, il BOSS ha aperto pptx senza problemi. Modalità relatore da provare.
@@ -1764,8 +1640,7 @@ matrice:
       citazione: Positiv ist, dass docx- und pptx-Dateien in den Tests grundsätzlich verarbeitet werden konnten.
       rif: Beilage 2, scenario 12, p. 35
       accesso: '2026-12-16'
-    prova: Aprire 20 presentazioni reali e contare le diapositive con differenze visibili; presentare in riunione con note del relatore. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)
+    prova: Aprire 20 presentazioni reali e contare le diapositive con differenze visibili; presentare in riunione con note del relatore. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-17:
     stato: nella_suite
     come: Note collaborative con Notes (Docs di La Suite, MIT). Voto BOSS più basso (5,09/6) per lentezza e un errore di condivisione.
@@ -1780,8 +1655,7 @@ matrice:
       citazione: 8 Notizen erstellen und teilen | 5.09
       rif: Beilage 2, Management Summary, p. 4, tabella degli scenari
       accesso: '2026-12-16'
-    prova: 'Scenario BOSS 8: prendere note in riunione da PC e telefono; ritrovarle cercando una parola; esportarle in formato aperto. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)'
+    prova: 'Scenario BOSS 8: prendere note in riunione da PC e telefono; ritrovarle cercando una parola; esportarle in formato aperto. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   OFF-18:
     stato: non_disponibile
     come: Nessuna banca dati da scrivania nella suite; LibreOffice Base (desktop) è un'opzione esterna non verificata.
@@ -1791,8 +1665,7 @@ matrice:
       citazione: Zentrale Services wie Communication und Client-Management (Telefonie, Intune etc.) wie auch der Security-Layer wurden bewusst ausgenommen
       rif: p. 10
       accesso: '2026-12-16'
-    prova: Inventariare i database Access dell'ente (numero, utenti, dimensione); migrarne 3 in un'alternativa e misurare le giornate di lavoro. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Inventariare i database Access dell'ente (numero, utenti, dimensione); migrarne 3 in un'alternativa e misurare le giornate di lavoro. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-19:
     stato: nella_suite
     come: Diagrammi con CryptPad e diagrams.net; esportazione SVG/PDF da verificare.
@@ -1822,8 +1695,7 @@ matrice:
       citazione: Können weitere Apps in openDesk eingebunden werden? Nein.
       rif: Administration FAQ
       accesso: '2026-12-16'
-    prova: Creare un modulo con 10 domande e logica condizionale; raccogliere 100 risposte anonime; esportarle in CSV. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Creare un modulo con 10 domande e logica condizionale; raccogliere 100 risposte anonime; esportarle in CSV. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-21:
     stato: nella_suite
     come: Bacheche Kanban e attività di OpenProject (17.9) e attività di OX. Nel BOSS un errore 503 sulla bacheca e mancati avvisi email.
@@ -1843,8 +1715,7 @@ matrice:
       citazione: Genannt wurden fehlende E-Mail-Benachrichtigungen bei Einladungen sowie ein konkreter 503-Fehler beim Öffnen des Kanban-Boards.
       rif: Beilage 2, scenario 11, p. 35
       accesso: '2026-12-16'
-    prova: 'Scenario BOSS 9: creare un piano con 20 attività per 5 persone; verificare notifiche e vista calendario. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)'
+    prova: 'Scenario BOSS 9: creare un piano con 20 attività per 5 persone; verificare notifiche e vista calendario. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   OFF-22:
     stato: nella_suite
     come: Diagrammi di Gantt e dipendenze in OpenProject; funzioni Enterprise di OpenProject incluse in openDesk EE.
@@ -1879,8 +1750,7 @@ matrice:
       citazione: Eine eigenständige openDesk-App sowie gebrandete Apps für die einzelnen Anwendungsbereiche sind in Planung.
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Modificare un documento su smartphone Android e iPhone e verificare la sincronizzazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei
-      produttori)
+    prova: Modificare un documento su smartphone Android e iPhone e verificare la sincronizzazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-24:
     stato: parziale
     come: 'Licenza per utente, non per dispositivo: uso dal browser su qualunque apparecchio e app dei produttori. La disattivazione di un dispositivo dalla console non è documentata.'
@@ -1895,12 +1765,10 @@ matrice:
       citazione: Nicht alle Komponenten sind als vollwertige Desktop-Clients oder Mobile Apps verfügbar.
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Attivare la suite su 2 PC e 1 tablet con lo stesso utente; disattivarne uno dalla console. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei
-      produttori)
+    prova: Attivare la suite su 2 PC e 1 tablet con lo stesso utente; disattivarne uno dalla console. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-25:
     stato: parziale
-    come: Il portale e il self-service offrono solo tedesco e inglese; ZenDiS ha provato solo de_DE ed en_GB. I singoli componenti hanno l'italiano, ma l'interfaccia italiana dell'insieme
-      non è provata.
+    come: Il portale e il self-service offrono solo tedesco e inglese; ZenDiS ha provato solo de_DE ed en_GB. I singoli componenti hanno l'italiano, ma l'interfaccia italiana dell'insieme non è provata.
     fonti:
     - url: https://docs.opendesk.eu/user/overview/self-service/
       autorevolezza: C
@@ -1927,8 +1795,7 @@ matrice:
       citazione: 'Virtueller Linux-Client in Hyper-V: Im Test zeigten sich Einschränkungen bei der GPU-Beschleunigung und Videokonferenz-Stabilität'
       rif: Beilage 1, § 5.2, p. 9
       accesso: '2026-12-16'
-    prova: Attivare la suite su un desktop virtuale usato da 5 persone e verificare profili e licenze. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei
-      produttori)
+    prova: Attivare la suite su un desktop virtuale usato da 5 persone e verificare profili e licenze. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OFF-27:
     stato: non_disponibile
     come: Nessun componente «vivo» condiviso tra chat, posta e pagine.
@@ -1938,8 +1805,7 @@ matrice:
       citazione: Für einen umfassenden Einsatz und damit eine mögliche Ablösung von M365 fehlen zum Zeitpunkt des Studienabschlusses jedoch zentrale Elemente
       rif: p. 30
       accesso: '2026-12-16'
-    prova: Inserire una tabella condivisa in una chat e modificarla dalla posta; esportarla in formato aperto. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e
-      mobili dei produttori)
+    prova: Inserire una tabella condivisa in una chat e modificarla dalla posta; esportarla in formato aperto. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-01:
     stato: nella_suite
     come: Spazio personale Nextcloud 33; quota predefinita 1 GB da alzare (costo nello storage). UAT BOSS 5,64/6.
@@ -1959,8 +1825,7 @@ matrice:
       citazione: 1 Arbeiten mit Dateien | 5.64
       rif: Beilage 2, Management Summary, p. 4, tabella degli scenari
       accesso: '2026-12-16'
-    prova: Caricare 50 GB in 10.000 file; misurare tempo di caricamento e di elenco della cartella dal web. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Caricare 50 GB in 10.000 file; misurare tempo di caricamento e di elenco della cartella dal web. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-02:
     stato: nella_suite
     come: Cartelle di gruppo (groupfolder) per uffici e progetti; la capienza dipende dallo storage S3 acquistato, senza quota legata alle licenze.
@@ -1975,8 +1840,7 @@ matrice:
       citazione: it is still possible to use the groupfolder feature and block external sharing for defined groupfolder(s)
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Calcolare lo spazio disponibile per l'ente (n. licenze × 10 GB + 1 TB) e confrontarlo con il volume dei file server attuali. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Calcolare lo spazio disponibile per l'ente (n. licenze × 10 GB + 1 TB) e confrontarlo con il volume dei file server attuali. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-03:
     stato: non_verificato
     come: Caricamento a blocchi di Nextcloud probabile, ma limiti e ripresa per file da 10 GB in openDesk non documentati. Da provare.
@@ -1986,8 +1850,7 @@ matrice:
       citazione: File management | Nextcloud | AGPL-3.0-or-later | 33.0.9
       rif: tabella dei componenti, release v1.21.1
       accesso: '2026-12-16'
-    prova: Caricare un file da 10 GB da web e da client di sincronizzazione; misurare tempo e ripresa dopo interruzione. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Caricare un file da 10 GB da web e da client di sincronizzazione; misurare tempo e ripresa dopo interruzione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-04:
     stato: componente_open_terzi
     come: Client di sincronizzazione ufficiali di Nextcloud (Windows, macOS, Linux) con lavoro senza connessione; conflitti segnati per file. File «su richiesta» da verificare.
@@ -2002,8 +1865,7 @@ matrice:
       citazione: About Nextcloud's mobile and desktop clients
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Sincronizzare 20.000 file; lavorare offline 1 ora su 10 file; riconnettersi e contare conflitti e perdite. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Sincronizzare 20.000 file; lavorare offline 1 ora su 10 file; riconnettersi e contare conflitti e perdite. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-05:
     stato: nella_suite
     come: Condivisione a persone e gruppi in lettura o modifica; manca il permesso «solo commento».
@@ -2023,8 +1885,7 @@ matrice:
       citazione: «Kommentar»-Recht nicht verfügbar.
       rif: Anhang 1, Tabelle 34, p. 56 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Condividere una cartella in sola lettura a un gruppo e in modifica a una persona; verificare che i permessi vengano rispettati. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)
+    prova: Condividere una cartella in sola lettura a un gruppo e in modifica a una persona; verificare che i permessi vengano rispettati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-06:
     stato: nella_suite
     come: Link esterni con password, scadenza e revoca; spenti per impostazione e attivabili, password e scadenza imponibili. Il registro di chi scarica da verificare.
@@ -2044,8 +1905,7 @@ matrice:
       citazione: Externe Freigaben (z. B. Partner*innenorganisationen) | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 45, p. 64 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare un link con password e scadenza a 7 giorni; verificare l'accesso esterno, la scadenza e il registro di chi ha scaricato. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)
+    prova: Creare un link con password e scadenza a 7 giorni; verificare l'accesso esterno, la scadenza e il registro di chi ha scaricato. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-07:
     stato: nella_suite
     come: Versioni dei file con autore e data, ripristino e confronto.
@@ -2060,8 +1920,7 @@ matrice:
       citazione: Set Nextcloud's `versions_retention_obligation`
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Modificare un file 20 volte con 3 utenti; ripristinare la versione 5 e verificare autore e data di ogni versione. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Modificare un file 20 volte con 3 utenti; ripristinare la versione 5 e verificare autore e data di ogni versione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-08:
     stato: parziale
     come: 'Cestino di Nextcloud con conservazione configurabile; nessun ripristino di una cartella o di un utente a un''ora precedente: si ripristina tutto il sottosistema.'
@@ -2076,14 +1935,12 @@ matrice:
       citazione: Recovery einzelner Benutzenden | Bislang bietet «openDesk» keine auf einzelne Benutzenden bezogene Möglichkeit der Datenwiederherstellung
       rif: Anhang 1, Tabelle 54, p. 71 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Cifrare con uno script di prova 1.000 file sincronizzati; ripristinare la libreria allo stato di 1 ora prima e misurare tempo e completezza. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Cifrare con uno script di prova 1.000 file sincronizzati; ripristinare la libreria allo stato di 1 ora prima e misurare tempo e completezza. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-09:
     stato: non_verificato
     come: Il client Nextcloud sincronizza cartelle scelte; il salvataggio automatico di Documenti e Desktop come in OneDrive non è documentato.
     fonti: []
-    prova: Attivare il backup su un PC, cambiare PC e verificare il ripristino delle cartelle in meno di 1 ora. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e
-      mobili dei produttori)
+    prova: Attivare il backup su un PC, cambiare PC e verificare il ripristino delle cartelle in meno di 1 ora. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-10:
     stato: parziale
     come: Etichette (tag) e metadati di base; vocabolari controllati e classificazione secondo un titolario non documentati.
@@ -2093,12 +1950,10 @@ matrice:
       citazione: Ordnerstruktur mit Metadaten (z. B. Schlagworte, Versionen) | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 44, p. 64 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare un vocabolario di 30 voci (titolario semplificato); etichettare 200 file; cercare per voce e per data. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Creare un vocabolario di 30 voci (titolario semplificato); etichettare 200 file; cercare per voce e per data. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-11:
     stato: parziale
-    come: Nel browser la ricerca dei file è solo su nome ed etichette, non sul contenuto (serve il client desktop e la ricerca locale). Ricerca a testo pieno della posta solo in Enterprise
-      (Dovecot Pro). Lacuna su un requisito essenziale.
+    come: Nel browser la ricerca dei file è solo su nome ed etichette, non sul contenuto (serve il client desktop e la ricerca locale). Ricerca a testo pieno della posta solo in Enterprise (Dovecot Pro). Lacuna su un requisito essenziale.
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -2115,8 +1970,7 @@ matrice:
       citazione: 3 Dokumente wiederfinden | 5.44
       rif: Beilage 2, Management Summary, p. 4, tabella degli scenari
       accesso: '2026-12-16'
-    prova: 'Scenario BOSS 3: cercare 20 documenti noti per una parola del contenuto; misurare quanti appaiono tra i primi 5 risultati e i secondi impiegati. (in openDesk EE v1.21.x,
-      con browser e, dove serve, i client desktop e mobili dei produttori)'
+    prova: 'Scenario BOSS 3: cercare 20 documenti noti per una parola del contenuto; misurare quanti appaiono tra i primi 5 risultati e i secondi impiegati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   FILE-12:
     stato: componente_open_terzi
     come: App Nextcloud per Android e iOS (del produttore).
@@ -2146,20 +2000,17 @@ matrice:
       citazione: Es können Dateien sowohl physisch angehängt als auch als Link verknüpft versandt werden.
       rif: Anhang 1, Tabelle 48, p. 65 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Salvare 5 allegati nello spazio di ufficio dal client web; inviare un file come link con permessi. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Salvare 5 allegati nello spazio di ufficio dal client web; inviare un file come link con permessi. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   FILE-14:
     stato: non_verificato
-    come: Nessuno strumento openDesk per migrare file server con permessi e date. Zurigo cita solo la sincronizzazione OneDrive–Nextcloud per il doppio esercizio. Da provare con strumenti
-      di terzi (rclone, WebDAV).
+    come: Nessuno strumento openDesk per migrare file server con permessi e date. Zurigo cita solo la sincronizzazione OneDrive–Nextcloud per il doppio esercizio. Da provare con strumenti di terzi (rclone, WebDAV).
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
       citazione: Über die OneDrive-Integration (Stand 13.03.2026) in NextCloud können Daten automatisch synchronisiert werden.
       rif: Anhang 1, Tabelle 55, p. 74 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Migrare 100 GB di un file server; confrontare numero di file, permessi e date di modifica prima e dopo. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Migrare 100 GB di un file server; confrontare numero di file, permessi e date di modifica prima e dopo. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   INTRA-01:
     stato: parziale
     come: Notizie nel portale da XWiki e blog XWiki; flusso di approvazione delle notizie non documentato.
@@ -2174,8 +2025,7 @@ matrice:
       citazione: Newsfeed is enabled by default, when XWiki is also deployed
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: Creare un sito intranet con 3 sezioni e un flusso di approvazione delle notizie; misurare il tempo di pubblicazione. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)
+    prova: Creare un sito intranet con 3 sezioni e un flusso di approvazione delle notizie; misurare il tempo di pubblicazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   INTRA-02:
     stato: parziale
     come: 'Nessun «sito di gruppo» unico: si combinano cartella di gruppo Nextcloud, spazio XWiki e agenda condivisa OX, con gruppi dell''IAM (le app non leggono i gruppi annidati).'
@@ -2205,8 +2055,7 @@ matrice:
       citazione: Der Versand per E-Mail aus dem Wiki funktioniert nicht.
       rif: Beilage 2, scenario 10, p. 35
       accesso: '2026-12-16'
-    prova: 'Scenario BOSS 10: creare 20 pagine collegate di procedure; cercarle; esportarle in HTML o Markdown. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e
-      mobili dei produttori)'
+    prova: 'Scenario BOSS 10: creare 20 pagine collegate di procedure; cercarle; esportarle in HTML o Markdown. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   INTRA-04:
     stato: parziale
     come: Dati strutturati in XWiki (applicazioni senza codice); regole di notifica ed esportazione CSV da verificare.
@@ -2216,8 +2065,7 @@ matrice:
       citazione: XWiki (strukturierte Datenverwaltung/Low-Code Möglichkeiten)
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Creare un registro delle richieste con 8 campi, 3 viste e una regola di notifica; esportarlo in CSV. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e
-      mobili dei produttori)
+    prova: Creare un registro delle richieste con 8 campi, 3 viste e una regola di notifica; esportarlo in CSV. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   INTRA-05:
     stato: non_disponibile
     come: Nessun portale video interno con trascrizione.
@@ -2230,8 +2078,7 @@ matrice:
     prova: Caricare un video di 1 ora; verificare trascrizione, ricerca nel parlato e permessi. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   EXIT-01:
     stato: nella_suite
-    come: 'Dati accessibili con protocolli e formati aperti: IMAP, CalDAV, CardDAV, WebDAV, ODF, API Matrix; in casa l''ente controlla database e storage S3. Manca uno strumento unico
-      di esportazione e uscire da openDesk resta oneroso.'
+    come: 'Dati accessibili con protocolli e formati aperti: IMAP, CalDAV, CardDAV, WebDAV, ODF, API Matrix; in casa l''ente controlla database e storage S3. Manca uno strumento unico di esportazione e uscire da openDesk resta oneroso.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -2248,8 +2095,7 @@ matrice:
       citazione: dass "ein Wechsel von openDesk zu einer anderen Lösung ebenfalls mit erheblichem Aufwand verbunden wäre"
       rif: § 3.5.2.6, p. 55
       accesso: '2026-12-16'
-    prova: Esportare 3 caselle, 2 siti e 1 team; reimportarli in un sistema diverso; contare gli elementi persi e le giornate di lavoro (prova di uscita). (in openDesk EE v1.21.x, con
-      browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Esportare 3 caselle, 2 siti e 1 team; reimportarli in un sistema diverso; contare gli elementi persi e le giornate di lavoro (prova di uscita). (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-01:
     stato: nella_suite
     come: 'Nubus (Univention): OpenLDAP per utenti e gruppi, Keycloak per l''accesso unico OIDC a tutte le app.'
@@ -2264,8 +2110,7 @@ matrice:
       citazione: Nubus beinhaltet OpenLDAP zum Speichern von Benutzenden, Gruppen und Rechten sowie Keycloak für SSO
       rif: p. 67
       accesso: '2026-12-16'
-    prova: Creare 100 utenti e 10 gruppi via file CSV e via API; verificare che compaiano in posta, chat e file. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Creare 100 utenti e 10 gruppi via file CSV e via API; verificare che compaiano in posta, chat e file. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-02:
     stato: nella_suite
     come: Active Directory come unica fonte con il Directory Importer o il connettore bidirezionale; nel BOSS integrato con eIAM della Confederazione.
@@ -2285,8 +2130,7 @@ matrice:
       citazione: eIAM wurde als Login-Methode in openDesk integriert
       rif: Beilage 1, § 4.5, p. 8
       accesso: '2026-12-16'
-    prova: Collegare la directory di prova; modificare un attributo e disattivare un utente; misurare il ritardo di propagazione. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Collegare la directory di prova; modificare un attributo e disattivare un utente; misurare il ritardo di propagazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-03:
     stato: nella_suite
     come: Keycloak con client OIDC aggiuntivi configurabili per le applicazioni dell'ente; SAML verso applicazioni terze possibile in Keycloak ma non documentato da openDesk.
@@ -2301,8 +2145,7 @@ matrice:
       citazione: SSO | in «openDesk» bereits verfügbar
       rif: Anhang 1, Tabelle 51, p. 68 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Collegare un'applicazione SAML e una OpenID Connect dell'ente; verificare accesso e uscita unici. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Collegare un'applicazione SAML e una OpenID Connect dell'ente; verificare accesso e uscita unici. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-04:
     stato: nella_suite
     come: 2FA con TOTP per gruppi (obbligatoria per gli amministratori), imponibile a tutti; gestione autonoma dei token. Chiavi FIDO2/passkey disattivate nella v1.21.0; niente SMS.
@@ -2322,8 +2165,7 @@ matrice:
       citazione: Two-Factor-Authentication | inklusive Möglichkeit, die Einrichtung von 2FA beim ersten Login zu erzwingen
       rif: Anhang 1, Tabelle 51, p. 68 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Attivare la MFA per 50 utenti con app, chiave FIDO2 e SMS; misurare richieste di assistenza nella prima settimana. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Attivare la MFA per 50 utenti con app, chiave FIDO2 e SMS; misurare richieste di assistenza nella prima settimana. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-05:
     stato: non_disponibile
     come: Nessun accesso condizionato per dispositivo, luogo o rischio documentato.
@@ -2333,8 +2175,7 @@ matrice:
       citazione: Zentrale Services wie Communication und Client-Management (Telefonie, Intune etc.) wie auch der Security-Layer wurden bewusst ausgenommen
       rif: p. 10
       accesso: '2026-12-16'
-    prova: Creare un criterio che richiede dispositivo gestito per i file; verificare il blocco da un PC personale. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Creare un criterio che richiede dispositivo gestito per i file; verificare il blocco da un PC personale. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-06:
     stato: nella_suite
     come: Self-service Nubus con cambio e reimpostazione della password (limiti alle richieste). Se la fonte è AD, la scrittura verso AD richiede il connettore bidirezionale.
@@ -2349,8 +2190,7 @@ matrice:
       citazione: Allow configuration of limits for password reset requests via `security.passwordResetLimits`
       rif: CHANGELOG, release 1.7.0 (11/08/2025)
       accesso: '2026-12-16'
-    prova: Un utente reimposta la password dallo smartphone; misurare il tempo e verificarne la propagazione alla directory locale. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Un utente reimposta la password dallo smartphone; misurare il tempo e verificarne la propagazione alla directory locale. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-07:
     stato: nella_suite
     come: Regole di qualità della password (minimo 14 caratteri predefinito) e password scelta dall'utente al primo accesso tramite invito.
@@ -2365,8 +2205,7 @@ matrice:
       citazione: Das Passwort setzt die Person selbst.
       rif: Administration, Benutzer, § Gut zu wissen
       accesso: '2026-12-16'
-    prova: Creare un utente con password temporanea; verificare il cambio obbligatorio al primo accesso. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Creare un utente con password temporanea; verificare il cambio obbligatorio al primo accesso. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-08:
     stato: parziale
     come: Federazione con fornitori di identità esterni via OIDC (anche più di uno); SAML e WS-Federation non documentati.
@@ -2381,8 +2220,7 @@ matrice:
       citazione: Support multiple IdP definitions for SSO federation in `functional.authentication.ssoFederation`
       rif: CHANGELOG, release 1.x
       accesso: '2026-12-16'
-    prova: Federare il dominio con un fornitore di identità open source (es. Keycloak) e verificare l'accesso. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e
-      mobili dei produttori)
+    prova: Federare il dominio con un fornitore di identità open source (es. Keycloak) e verificare l'accesso. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-09:
     stato: parziale
     come: Ruoli predefiniti (amministratore IAM, amministratori di chat, wiki, progetti, file; helpdesk 2FA); ruoli più fini come «solo password di un ufficio» non documentati.
@@ -2397,8 +2235,7 @@ matrice:
       citazione: In openDesk’s IAM, two roles are defined by default
       rif: Roles & Permissions, § Roles
       accesso: '2026-12-16'
-    prova: Creare un ruolo che gestisce solo le password di un ufficio; verificare che non possa leggere la posta. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Creare un ruolo che gestisce solo le password di un ufficio; verificare che non possa leggere la posta. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-10:
     stato: non_disponibile
     come: Assegnazione temporanea dei ruoli non supportata.
@@ -2408,8 +2245,7 @@ matrice:
       citazione: Currently, the temporary assignment of roles is not supported.
       rif: Roles & Permissions, § Delegation
       accesso: '2026-12-16'
-    prova: Un amministratore chiede il ruolo per 2 ore; un secondo approva; verificare la revoca automatica nel registro. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Un amministratore chiede il ruolo per 2 ore; un secondo approva; verificare la revoca automatica nel registro. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-11:
     stato: non_disponibile
     come: 'Nessuna revisione periodica degli accessi: la verifica resta all''ente; esportazione di rapporti su utenti e gruppi.'
@@ -2419,20 +2255,17 @@ matrice:
       citazione: While the overall role and permission setup must be checked by the customer
       rif: Roles & Permissions, § Regular review
       accesso: '2026-12-16'
-    prova: Avviare una revisione trimestrale di un gruppo di 50 persone e verificare la rimozione degli accessi non confermati. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)
+    prova: Avviare una revisione trimestrale di un gruppo di 50 persone e verificare la rimozione degli accessi non confermati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-12:
     stato: parziale
-    come: Creazione, modifica e cancellazione da AD con il Directory Importer; ma un account disattivato o cancellato in Nubus va disattivato a mano in OpenProject, XWiki e Nextcloud.
-      SCIM non documentato.
+    come: Creazione, modifica e cancellazione da AD con il Directory Importer; ma un account disattivato o cancellato in Nubus va disattivato a mano in OpenProject, XWiki e Nextcloud. SCIM non documentato.
     fonti:
     - url: https://docs.opendesk.eu/administration/benutzer/
       autorevolezza: C
       citazione: Ein in der zentralen Benutzerverwaltung (Nubus) deaktivierter oder gelöschter Account wird nicht automatisch aus allen Anwendungen entfernt.
       rif: Administration, Benutzer, § Benutzer-Lifecycle
       accesso: '2026-12-16'
-    prova: Simulare una cessazione nel sistema del personale; verificare la disattivazione in tutti i servizi entro 1 ora. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Simulare una cessazione nel sistema del personale; verificare la disattivazione in tutti i servizi entro 1 ora. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-13:
     stato: non_disponibile
     come: I gruppi li crea l'amministratore IAM; nessun gruppo creato dagli utenti con regole di nome e scadenza.
@@ -2442,8 +2275,7 @@ matrice:
       citazione: Sie sind als IAM Administrator im Admin-Portal angemeldet.
       rif: Administration, Gruppen
       accesso: '2026-12-16'
-    prova: Un utente crea un gruppo con nome conforme alla regola; il gruppo scade dopo 180 giorni senza attività. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Un utente crea un gruppo con nome conforme alla regola; il gruppo scade dopo 180 giorni senza attività. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-14:
     stato: non_disponibile
     come: Passkey disponibili in Nubus 1.24 ma disattivate da openDesk nella v1.21.0.
@@ -2453,8 +2285,7 @@ matrice:
       citazione: Update to 1.24.2 and disable new passkeys feature
       rif: CHANGELOG, release 1.21.0 (02/12/2026)
       accesso: '2026-12-16'
-    prova: Configurare l'accesso con chiave FIDO2 su 5 postazioni; misurare gli accessi falliti in una settimana. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Configurare l'accesso con chiave FIDO2 su 5 postazioni; misurare gli accessi falliti in una settimana. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   ID-15:
     stato: parziale
     come: Email all'utente per ogni accesso da un nuovo dispositivo e rilevamento dei tentativi a forza bruta; nessun punteggio di rischio né «viaggio impossibile».
@@ -2484,8 +2315,7 @@ matrice:
       citazione: Es gibt hier keinerlei Bedienoberfläche. Alles wird in entsprechenden Konfigurationsdateien eingestellt.
       rif: p. 69
       accesso: '2026-12-16'
-    prova: Eseguire 10 compiti comuni (nuovo utente, reset, licenza, lista, quota) dalla console e da script; misurare i minuti. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)
+    prova: Eseguire 10 compiti comuni (nuovo utente, reset, licenza, lista, quota) dalla console e da script; misurare i minuti. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   AMM-02:
     stato: nella_suite
     come: Importazione massiva con lo strumento di import dell'IAM o lo script di Zurigo.
@@ -2510,8 +2340,7 @@ matrice:
       citazione: Ein direktes Pendant zu Microsoft Copilot ist nicht enthalten.
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Porre 20 domande standard (riassunti, bozze, traduzioni); valutare correttezza 1–5 e verificare dove sono trattati i dati. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Porre 20 domande standard (riassunti, bozze, traduzioni); valutare correttezza 1–5 e verificare dove sono trattati i dati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   IA-02:
     stato: parziale
     come: Scrittura assistita in Collabora e Notes con un servizio LLM compatibile OpenAI scelto e pagato dall'ente (anche in casa); niente nella posta.
@@ -2526,8 +2355,7 @@ matrice:
       citazione: No other application (Nextcloud, OpenProject, XWiki, Element/Synapse, Jitsi, CryptPad, OX App Suite) has AI functionality wired up in openDesk today
       rif: pagina AI, § Coverage
       accesso: '2026-12-16'
-    prova: Far riassumere 10 thread di posta e 5 documenti lunghi; valutare errori e omissioni rispetto a un riassunto umano. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Far riassumere 10 thread di posta e 5 documenti lunghi; valutare errori e omissioni rispetto a un riassunto umano. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   IA-03:
     stato: non_disponibile
     come: Nessuna IA sui dati dell'ente; solo un server MCP che espone OpenProject ad assistenti esterni.
@@ -2542,8 +2370,7 @@ matrice:
       citazione: No other application (Nextcloud, OpenProject, XWiki, Element/Synapse, Jitsi, CryptPad, OX App Suite) has AI functionality wired up in openDesk today
       rif: pagina AI, § Coverage
       accesso: '2026-12-16'
-    prova: Chiedere 10 informazioni presenti in documenti con permessi diversi; verificare che l'IA non mostri contenuti non autorizzati. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)
+    prova: Chiedere 10 informazioni presenti in documenti con permessi diversi; verificare che l'IA non mostri contenuti non autorizzati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   IA-04:
     stato: non_disponibile
     come: Nessun verbale o riassunto automatico delle riunioni.
@@ -2553,8 +2380,7 @@ matrice:
       citazione: No other application (Nextcloud, OpenProject, XWiki, Element/Synapse, Jitsi, CryptPad, OX App Suite) has AI functionality wired up in openDesk today
       rif: pagina AI, § Coverage
       accesso: '2026-12-16'
-    prova: Generare il verbale di 3 riunioni in italiano e confrontarlo con il verbale umano (decisioni mancanti o errate). (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Generare il verbale di 3 riunioni in italiano e confrontarlo con il verbale umano (decisioni mancanti o errate). (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   IA-05:
     stato: non_disponibile
     come: Nessun agente personalizzato.
@@ -2569,8 +2395,7 @@ matrice:
       citazione: Ein direktes Pendant zu Microsoft Copilot ist nicht enthalten.
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Creare un assistente sulle FAQ del personale (50 domande); misurare le risposte corrette. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei
-      produttori)
+    prova: Creare un assistente sulle FAQ del personale (50 domande); misurare le risposte corrette. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   IA-06:
     stato: parziale
     come: 'Controllo centrale: l''amministratore sceglie il servizio di IA e può impedire agli utenti di cambiarlo; nessuna regola che escluda documenti riservati né registro dedicato.'
@@ -2585,8 +2410,7 @@ matrice:
       citazione: Operators are responsible for choosing an endpoint that meets their compliance and data protection requirements.
       rif: pagina AI, § Limitations
       accesso: '2026-12-16'
-    prova: Impostare una regola che impedisce all'IA di usare file con etichetta «riservato»; verificarla con 5 prove. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Impostare una regola che impedisce all'IA di usare file con etichetta «riservato»; verificarla con 5 prove. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-01:
     stato: non_disponibile
     come: Nessuna analisi dei link e degli allegati al clic; Zurigo cita la mancanza della piattaforma Defender e della Threat Protection.
@@ -2596,8 +2420,7 @@ matrice:
       citazione: die integrierte Cyber-Security-Plattform mit Microsoft Defender für Endpoint, Threat Protection, Data Loss Prevention (DLP)
       rif: p. 31
       accesso: '2026-12-16'
-    prova: Inviare 20 messaggi di phishing di prova (link e allegati) da un dominio esterno; contare quelli bloccati o neutralizzati. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Inviare 20 messaggi di phishing di prova (link e allegati) da un dominio esterno; contare quelli bloccati o neutralizzati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-02:
     stato: non_disponibile
     come: Nessuna simulazione di phishing.
@@ -2607,8 +2430,7 @@ matrice:
       citazione: die integrierte Cyber-Security-Plattform mit Microsoft Defender für Endpoint, Threat Protection, Data Loss Prevention (DLP)
       rif: p. 31
       accesso: '2026-12-16'
-    prova: Lanciare una campagna simulata a 200 utenti; misurare percentuale di clic e di segnalazioni. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Lanciare una campagna simulata a 200 utenti; misurare percentuale di clic e di segnalazioni. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-03:
     stato: nella_suite
     come: ClamAV (o servizio ICAP dell'ente) sui file caricati e sulla posta; nel SaaS tutti i file sono analizzati.
@@ -2623,8 +2445,7 @@ matrice:
       citazione: In the SaaS version, all uploaded files and attachments are scanned automatically for malware.
       rif: FAQ «How does openDesk protect our data…»
       accesso: '2026-12-16'
-    prova: Caricare il file EICAR e un documento con macro malevola di prova; verificare blocco e avviso. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Caricare il file EICAR e un documento con macro malevola di prova; verificare blocco e avviso. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-04:
     stato: non_disponibile
     come: 'Nessun EDR: protezione delle postazioni fuori dalla suite; Eraneos conta circa 1,25 M CHF l''anno di «Security-Stack» per 5.800 utenti.'
@@ -2639,8 +2460,7 @@ matrice:
       citazione: 'Security-Stack (ca. 1.25 Mio. CHF/Jahr): Mobile Device Management (MDM), Endpoint Protection, Data Loss Prevention'
       rif: § 3.5.2.7, p. 58
       accesso: '2026-12-16'
-    prova: Eseguire 10 tecniche di attacco simulate (es. Atomic Red Team) su 3 postazioni; contare quelle rilevate e il tempo di isolamento. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)
+    prova: Eseguire 10 tecniche di attacco simulate (es. Atomic Red Team) su 3 postazioni; contare quelle rilevate e il tempo di isolamento. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-05:
     stato: non_disponibile
     come: Nessuna correlazione XDR.
@@ -2650,8 +2470,7 @@ matrice:
       citazione: die integrierte Cyber-Security-Plattform mit Microsoft Defender für Endpoint, Threat Protection, Data Loss Prevention (DLP)
       rif: p. 31
       accesso: '2026-12-16'
-    prova: Simulare un attacco con phishing e movimento laterale; verificare che compaia come un unico incidente. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Simulare un attacco con phishing e movimento laterale; verificare che compaia come un unico incidente. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-06:
     stato: non_disponibile
     come: Nessuna scoperta delle app cloud non autorizzate.
@@ -2661,8 +2480,7 @@ matrice:
       citazione: die integrierte Cyber-Security-Plattform mit Microsoft Defender für Endpoint, Threat Protection, Data Loss Prevention (DLP)
       rif: p. 31
       accesso: '2026-12-16'
-    prova: Caricare i registri del proxy di una settimana e verificare l'elenco dei servizi cloud usati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Caricare i registri del proxy di una settimana e verificare l'elenco dei servizi cloud usati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-07:
     stato: non_disponibile
     come: Nessun punteggio di sicurezza; una versione «indurita» per l'IT-Grundschutz del BSI è promessa entro il 31/03/2027.
@@ -2672,8 +2490,7 @@ matrice:
       citazione: Bis zum 31. März 2027 wird eine gehärtete Version von openDesk für den Betrieb im IT-Grundschutz zur Verfügung stehen
       rif: Drucksache 21/5502, risposta 7, p. 5
       accesso: '2026-12-16'
-    prova: Misurare il punteggio iniziale e dopo aver applicato 10 raccomandazioni; confrontarlo con le linee guida CCN-STIC-885A o NCSC Irlanda. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Misurare il punteggio iniziale e dopo aver applicato 10 raccomandazioni; confrontarlo con le linee guida CCN-STIC-885A o NCSC Irlanda. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-08:
     stato: parziale
     come: Registri di audit di OX, Nextcloud e Keycloak attivabili (spenti per impostazione); il registro di audit di Nubus non c'è ancora; manca una console unica di ricerca ed esportazione.
@@ -2688,8 +2505,7 @@ matrice:
       citazione: Univention is about to provide audit logging which brings the idea of the UCS based directory logger to Nubus.
       rif: Roles & Permissions, § Audit/Logging
       accesso: '2026-12-16'
-    prova: Eseguire 10 azioni note (lettura, condivisione, cancellazione, cambio permessi); ritrovarle nel registro e esportarle verso un SIEM. (in openDesk EE v1.21.x, con browser e,
-      dove serve, i client desktop e mobili dei produttori)
+    prova: Eseguire 10 azioni note (lettura, condivisione, cancellazione, cambio permessi); ritrovarle nel registro e esportarle verso un SIEM. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-09:
     stato: parziale
     come: 'Conservazione dei registri a carico dello stack di log dell''ente o del gestore (es. Loki, Elastic, SIEM): fuori dalla suite.'
@@ -2709,8 +2525,7 @@ matrice:
       citazione: Für Sensitivity/Retention Labelling und DLP sind Drittanbieterlösungen erforderlich, die individuell integriert werden müssen.
       rif: § 3.3.2.2, p. 28 (numerazione del PDF 29)
       accesso: '2026-12-16'
-    prova: Creare 4 etichette (pubblico, interno, riservato, riservato cifrato); applicarle a 20 file; verificare che un esterno non apra il file cifrato. (in openDesk EE v1.21.x, con
-      browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Creare 4 etichette (pubblico, interno, riservato, riservato cifrato); applicarle a 20 file; verificare che un esterno non apra il file cifrato. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-11:
     stato: non_disponibile
     come: Nessuna prevenzione della perdita di dati; servono prodotti di terzi.
@@ -2720,8 +2535,7 @@ matrice:
       citazione: Für Sensitivity/Retention Labelling und DLP sind Drittanbieterlösungen erforderlich, die individuell integriert werden müssen.
       rif: § 3.3.2.2, p. 28 (numerazione del PDF 29)
       accesso: '2026-12-16'
-    prova: Inviare all'esterno 10 messaggi con codici fiscali e IBAN di prova; contare blocchi e avvisi; ripetere con file condivisi. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Inviare all'esterno 10 messaggi con codici fiscali e IBAN di prova; contare blocchi e avvisi; ripetere con file condivisi. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-12:
     stato: non_disponibile
     come: Nessun criterio di conservazione per posta e chat; per i file solo la conservazione di cestino e versioni. Zurigo indica prodotti proprietari di terzi.
@@ -2736,8 +2550,7 @@ matrice:
       citazione: Für Sensitivity/Retention Labelling und DLP sind Drittanbieterlösungen erforderlich, die individuell integriert werden müssen.
       rif: § 3.3.2.2, p. 28 (numerazione del PDF 29)
       accesso: '2026-12-16'
-    prova: 'Creare un criterio «posta: 10 anni, chat: 2 anni»; verificare che un messaggio cancellato dall''utente resti recuperabile. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)'
+    prova: 'Creare un criterio «posta: 10 anni, chat: 2 anni»; verificare che un messaggio cancellato dall''utente resti recuperabile. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   SIC-13:
     stato: non_disponibile
     come: Nessun blocco legale.
@@ -2747,8 +2560,7 @@ matrice:
       citazione: Exportfunktion für Audits | proprietäre Drittunternehmens-Lösung vorhanden
       rif: Anhang 1, Tabelle 25, p. 48 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Mettere in blocco la casella di un utente; l'utente cancella 50 messaggi; verificare che restino ricercabili. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Mettere in blocco la casella di un utente; l'utente cancella 50 messaggi; verificare che restino ricercabili. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-14:
     stato: non_disponibile
     come: Nessuna ricerca ed esportazione per indagini (eDiscovery) trasversale; solo prodotti proprietari di terzi per la posta.
@@ -2758,8 +2570,7 @@ matrice:
       citazione: Exportfunktion für Audits | proprietäre Drittunternehmens-Lösung vorhanden
       rif: Anhang 1, Tabelle 25, p. 48 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Cercare tutti i messaggi e file con una parola in un periodo per 5 utenti; esportarli in PST/EML e file originali; misurare il tempo. (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Cercare tutti i messaggi e file con una parola in un periodo per 5 utenti; esportarli in PST/EML e file originali; misurare il tempo. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-15:
     stato: non_disponibile
     come: Archiviazione immodificabile non inclusa; collegamento ai sistemi documentali solo pianificato.
@@ -2777,8 +2588,7 @@ matrice:
     prova: Dichiarare record 10 file; verificare che non si possano modificare né cancellare. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-16:
     stato: nella_suite
-    come: TLS automatico per il trasporto; cifratura a riposo affidata allo storage dell'infrastruttura; in Enterprise la posta Dovecot Pro usa chiavi X25519 generate dal gestore; cifratura
-      end-to-end in chat e opzionale nei file.
+    come: TLS automatico per il trasporto; cifratura a riposo affidata allo storage dell'infrastruttura; in Enterprise la posta Dovecot Pro usa chiavi X25519 generate dal gestore; cifratura end-to-end in chat e opzionale nei file.
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -2795,12 +2605,10 @@ matrice:
       citazione: Es ermöglicht eine starke Ende-zu-Ende-Verschlüsselung
       rif: p. 63
       accesso: '2026-12-16'
-    prova: Verificare TLS 1.2+ su tutti gli endpoint con un analizzatore; chiedere la documentazione della cifratura a riposo (gestione delle chiavi). (in openDesk EE v1.21.x, con browser
-      e, dove serve, i client desktop e mobili dei produttori)
+    prova: Verificare TLS 1.2+ su tutti gli endpoint con un analizzatore; chiedere la documentazione della cifratura a riposo (gestione delle chiavi). (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-17:
     stato: nella_suite
-    come: In casa tutte le chiavi sono dell'ente (certificati, chiavi Dovecot Pro, segreti); integrazione con moduli hardware (HSM) non documentata. Nel SaaS di ZenDiS le chiavi sono
-      del gestore.
+    come: In casa tutte le chiavi sono dell'ente (certificati, chiavi Dovecot Pro, segreti); integrazione con moduli hardware (HSM) non documentata. Nel SaaS di ZenDiS le chiavi sono del gestore.
     fonti:
     - url: https://docs.opendesk.eu/operations/enterprise/
       autorevolezza: C
@@ -2812,8 +2620,7 @@ matrice:
       citazione: openDesk can be hosted in your own data centre, as long as it supports a Kubernetes environment.
       rif: FAQ «Can we operate openDesk in a municipal data centre?»
       accesso: '2026-12-16'
-    prova: Configurare le chiavi in un modulo hardware dell'ente; revocarle in prova e verificare che i dati diventino illeggibili. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Configurare le chiavi in un modulo hardware dell'ente; revocarle in prova e verificare che i dati diventino illeggibili. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-18:
     stato: parziale
     come: 'In casa il produttore non accede ai dati: l''assistenza passa dal gestore e da ZenDiS (2° e 3° livello) secondo contratto; nessun flusso di approvazione nel prodotto.'
@@ -2823,8 +2630,7 @@ matrice:
       citazione: Der Kunde hat keinen direkten Kontakt zu diesen Herstellern.
       rif: § 3.3.2.5, Tabelle 5, p. 32
       accesso: '2026-12-16'
-    prova: Aprire un caso di assistenza che richiede accesso ai dati e verificare che arrivi la richiesta di approvazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Aprire un caso di assistenza che richiede accesso ai dati e verificare che arrivi la richiesta di approvazione. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-19:
     stato: non_disponibile
     come: Nessuna barriera informativa; solo limiti alla visibilità degli utenti in Nextcloud e liste di server ammessi in Matrix.
@@ -2834,8 +2640,7 @@ matrice:
       citazione: supports `configuration.sharing.restrictUserEnumerationToGroup`
       rif: CHANGELOG, release 1.x
       accesso: '2026-12-16'
-    prova: Impostare una barriera tra due gruppi; verificare che non possano chattare né condividere file. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Impostare una barriera tra due gruppi; verificare che non possano chattare né condividere file. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-20:
     stato: non_disponibile
     come: Nessuno strumento di valutazione della conformità; ZenDiS pubblica il proprio concetto di sicurezza IT-Grundschutz per il SaaS.
@@ -2860,8 +2665,7 @@ matrice:
       citazione: In the SaaS version, data is hosted by our partners in accordance with the BSI C5 criteria catalogue.
       rif: FAQ «How does openDesk protect our data…»
       accesso: '2026-12-16'
-    prova: Leggere nel contratto e nella documentazione l'elenco delle eccezioni al confine UE e dei sub-responsabili extra-UE; verificare la regione del tenant nella console. (in openDesk
-      EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Leggere nel contratto e nella documentazione l'elenco delle eccezioni al confine UE e dei sub-responsabili extra-UE; verificare la regione del tenant nella console. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-22:
     stato: parziale
     come: In Italia solo ospitando openDesk in casa o presso un fornitore cloud qualificato ACN (Kubernetes); il SaaS di ZenDiS è in Germania e non c'è un'offerta italiana.
@@ -2876,8 +2680,7 @@ matrice:
       citazione: The SaaS version is hosted in a regional data centre in Germany.
       rif: FAQ «How is openDesk deployed and operated?»
       accesso: '2026-12-16'
-    prova: Chiedere al fornitore l'impegno scritto sulla localizzazione in Italia di posta, file e chat e il costo dell'aggiunta. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Chiedere al fornitore l'impegno scritto sulla localizzazione in Italia di posta, file e chat e il costo dell'aggiunta. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-23:
     stato: parziale
     come: Solo l'Enterprise ha disponibilità garantita «secondo contratto»; nessun valore pubblico né crediti. In casa la disponibilità dipende dall'ente; la CE non ha garanzie.
@@ -2892,12 +2695,10 @@ matrice:
       citazione: SLA‑backed support, patches, 2nd/3rd level
       rif: Enterprise, CE vs. EE
       accesso: '2026-12-16'
-    prova: Raccogliere per 12 mesi i dati del pannello di stato e confrontarli con lo SLA; calcolare i crediti dovuti. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Raccogliere per 12 mesi i dati del pannello di stato e confrontarli con lo SLA; calcolare i crediti dovuti. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-24:
     stato: non_disponibile
-    come: Nessuna scheda nel catalogo ACN per openDesk né per un fornitore italiano di openDesk. ZenDiS dichiara ospitalità SaaS secondo BSI C5 in Germania; versione per l'IT-Grundschutz
-      attesa entro il 31/03/2027.
+    come: Nessuna scheda nel catalogo ACN per openDesk né per un fornitore italiano di openDesk. ZenDiS dichiara ospitalità SaaS secondo BSI C5 in Germania; versione per l'IT-Grundschutz attesa entro il 31/03/2027.
     fonti:
     - url: https://www.acn.gov.it/portale/catalogo-delle-infrastrutture-digitali-e-dei-servizi-cloud
       autorevolezza: A
@@ -2909,8 +2710,7 @@ matrice:
       citazione: Bis zum 31. März 2027 wird eine gehärtete Version von openDesk für den Betrieb im IT-Grundschutz zur Verfügung stehen
       rif: Drucksache 21/5502, risposta 7, p. 5
       accesso: '2026-12-16'
-    prova: Verificare nel catalogo ACN livello e data della qualificazione e scaricare i certificati ISO in corso di validità. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Verificare nel catalogo ACN livello e data della qualificazione e scaricare i certificati ISO in corso di validità. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-25:
     stato: parziale
     come: Rilasci mensili pubblici con elenco delle modifiche e note di migrazione; nessuna pagina di stato del servizio (dipende dal gestore).
@@ -2935,18 +2735,15 @@ matrice:
       citazione: The IAM webinterface supports the export of reports on users and groups
       rif: Roles & Permissions, § Reporting
       accesso: '2026-12-16'
-    prova: Estrarre l'uso di posta, file e riunioni degli ultimi 90 giorni; individuare le licenze inutilizzate. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop
-      e mobili dei produttori)
+    prova: Estrarre l'uso di posta, file e riunioni degli ultimi 90 giorni; individuare le licenze inutilizzate. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   SIC-27:
     stato: non_verificato
     come: Uso dal solo browser possibile, ma il blocco di download e stampa da dispositivi non gestiti non è documentato in openDesk.
     fonti: []
-    prova: 'Da un PC personale aprire un file: verificare che si possa leggere nel browser ma non scaricare né stampare. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)'
+    prova: 'Da un PC personale aprire un file: verificare che si possa leggere nel browser ma non scaricare né stampare. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   SIC-28:
     stato: parziale
-    come: 'Ultima prova di accessibilità pubblicata da ZenDiS (07/2024, BITV 2.0 / EN 301 549 v3.2.1): 70% dei criteri superati, 17% non superati. L''accessibilità è un obiettivo della
-      versione attesa per il 31/03/2027.'
+    come: 'Ultima prova di accessibilità pubblicata da ZenDiS (07/2024, BITV 2.0 / EN 301 549 v3.2.1): 70% dei criteri superati, 17% non superati. L''accessibilità è un obiettivo della versione attesa per il 31/03/2027.'
     fonti:
     - url: https://docs.opendesk.eu/legal/barrierefreiheit
       autorevolezza: C
@@ -2963,8 +2760,7 @@ matrice:
       citazione: Screenreader-Kompatibilität | Open-Source-Community-Lösung vorhanden
       rif: Anhang 1, Tabelle 11, p. 40 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Prova con lettore di schermo (NVDA) su 10 compiti comuni (leggere posta, entrare in riunione, modificare un documento); contare i compiti completati. (in openDesk EE v1.21.x,
-      con browser e, dove serve, i client desktop e mobili dei produttori)
+    prova: Prova con lettore di schermo (NVDA) su 10 compiti comuni (leggere posta, entrare in riunione, modificare un documento); contare i compiti completati. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   APP-01:
     stato: parziale
     come: Nessun equivalente di Power Apps; XWiki permette piccole applicazioni su dati strutturati.
@@ -2979,8 +2775,7 @@ matrice:
       citazione: XWiki (strukturierte Datenverwaltung/Low-Code Möglichkeiten)
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Costruire un'app di richiesta ferie con approvazione; misurare le ore di sviluppo e verificare se serve una licenza premium. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Costruire un'app di richiesta ferie con approvazione; misurare le ore di sviluppo e verificare se serve una licenza premium. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   APP-02:
     stato: non_disponibile
     come: Nessuna automazione dei flussi tra servizi; servono prodotti di terzi.
@@ -2995,8 +2790,7 @@ matrice:
       citazione: oder Low-Code-Automatisierungen (analog Power Platform)
       rif: p. 30
       accesso: '2026-12-16'
-    prova: Creare un flusso «allegato ricevuto → salva nella cartella di ufficio → notifica in chat»; contare le esecuzioni fallite in un mese. (in openDesk EE v1.21.x, con browser e,
-      dove serve, i client desktop e mobili dei produttori)
+    prova: Creare un flusso «allegato ricevuto → salva nella cartella di ufficio → notifica in chat»; contare le esecuzioni fallite in un mese. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   APP-03:
     stato: non_disponibile
     come: Nessuno strumento di cruscotti e analisi dei dati.
@@ -3006,12 +2800,10 @@ matrice:
       citazione: Für Workflow-Automatisierung, Dashboards und Low-Code-Anwendungen sind separate Drittanbieterlösungen erforderlich.
       rif: § 3.3.2.2, p. 28
       accesso: '2026-12-16'
-    prova: Pubblicare un cruscotto da un CSV di 1 milione di righe; condividerlo con 10 persone; esportare i dati in formato aperto. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Pubblicare un cruscotto da un CSV di 1 milione di righe; condividerlo con 10 persone; esportare i dati in formato aperto. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   APP-04:
     stato: parziale
-    come: 'Nessuna API unica: ogni componente ha la sua (HTTP API di OX, WebDAV e OCS di Nextcloud, API Matrix, REST API UDM di Nubus, API di OpenProject). Le integrazioni su Graph vanno
-      rifatte.'
+    come: 'Nessuna API unica: ogni componente ha la sua (HTTP API di OX, WebDAV e OCS di Nextcloud, API Matrix, REST API UDM di Nubus, API di OpenProject). Le integrazioni su Graph vanno rifatte.'
     fonti:
     - url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
       autorevolezza: B
@@ -3023,8 +2815,7 @@ matrice:
       citazione: Enable to make the UDM REST API from the Nubus stack externally available.
       rif: functional.yaml.gotmpl, tag v1.21.1 (09/12/2026)
       accesso: '2026-12-16'
-    prova: 'Con uno script: creare un utente, inviare un messaggio, caricare un file, leggere un calendario; misurare limiti di frequenza. (in openDesk EE v1.21.x, con browser e, dove
-      serve, i client desktop e mobili dei produttori)'
+    prova: 'Con uno script: creare un utente, inviare un messaggio, caricare un file, leggere un calendario; misurare limiti di frequenza. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)'
   APP-05:
     stato: parziale
     come: Interfacce standard verso fascicoli elettronici in sviluppo; nel BOSS l'integrazione con GEVER e SAP è rimasta concettuale.
@@ -3039,8 +2830,7 @@ matrice:
       citazione: Machbarkeit GEVER-Integration | konzeptionell
       rif: Beilage 1, § 6.1, p. 11
       accesso: '2026-12-16'
-    prova: Elencare le integrazioni attive (protocollo, contabilità, personale); per ognuna verificare API usate e tempo per rifarla. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Elencare le integrazioni attive (protocollo, contabilità, personale); per ognuna verificare API usate e tempo per rifarla. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   APP-06:
     stato: parziale
     come: Bot Matrix costruibili con le API e AdminBot/AuditBot in Enterprise; non funzionano nelle stanze cifrate.
@@ -3055,8 +2845,7 @@ matrice:
       citazione: Bei aktiver Verschlüsselung von Räumen funktionieren die Interaktion und Integration von technischen Benutzende, sogenannten Bots
       rif: Anhang 1, Tabelle 9, p. 38 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Creare un bot che risponde a 20 domande sul regolamento interno; misurare risposte corrette. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Creare un bot che risponde a 20 domande sul regolamento interno; misurare risposte corrette. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   APP-07:
     stato: parziale
     come: SDK e integrazioni di Collabora per gli applicativi; nessun componente aggiuntivo noto per firma digitale e protocollo italiani; aggiunte limitabili ma non per ufficio.
@@ -3071,8 +2860,7 @@ matrice:
       citazione: Standard-Add-ins für Organisationseinheiten definieren | in «openDesk» bereits verfügbar - mit Einschränkungen im Funktionsumfang
       rif: Anhang 1, Tabelle 53, p. 70 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Elencare i componenti aggiuntivi installati sulle postazioni dell'ente e verificare se esistono per le alternative. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Elencare i componenti aggiuntivi installati sulle postazioni dell'ente e verificare se esistono per le alternative. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-01:
     stato: non_disponibile
     come: 'Il sistema operativo non fa parte di openDesk (Zurigo: il client resta Windows; BOSS: client Linux senza gestione centrale).'
@@ -3087,8 +2875,7 @@ matrice:
       citazione: Eine zentrale Linux-Management-Infrastruktur (MDM/UEM, Patch-Management, Zertifikatsverteilung) existiert beim BIT aktuell nicht.
       rif: Beilage 1, § 5.2, p. 9
       accesso: '2026-12-16'
-    prova: Inventariare edizioni e licenze di Windows installate; verificare quali funzioni Enterprise sono davvero usate. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Inventariare edizioni e licenze di Windows installate; verificare quali funzioni Enterprise sono davvero usate. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-02:
     stato: non_disponibile
     come: Nessuna gestione dei dispositivi; da acquistare a parte.
@@ -3103,8 +2890,7 @@ matrice:
       citazione: Zentrale Services wie Communication und Client-Management (Telefonie, Intune etc.) wie auch der Security-Layer wurden bewusst ausgenommen
       rif: p. 10
       accesso: '2026-12-16'
-    prova: Registrare 20 dispositivi (Windows, Android, iOS); imporre cifratura e PIN; cancellare da remoto un dispositivo smarrito. (in openDesk EE v1.21.x, con browser e, dove serve,
-      i client desktop e mobili dei produttori)
+    prova: Registrare 20 dispositivi (Windows, Android, iOS); imporre cifratura e PIN; cancellare da remoto un dispositivo smarrito. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-03:
     stato: non_disponibile
     come: Nessuna protezione dei dati nelle app (MAM).
@@ -3119,8 +2905,7 @@ matrice:
       citazione: Zentrale Services wie Communication und Client-Management (Telefonie, Intune etc.) wie auch der Security-Layer wurden bewusst ausgenommen
       rif: p. 10
       accesso: '2026-12-16'
-    prova: Su un telefono personale impedire il copia-incolla dalla posta aziendale verso app private. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei
-      produttori)
+    prova: Su un telefono personale impedire il copia-incolla dalla posta aziendale verso app private. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-04:
     stato: non_disponibile
     come: Nessuna preparazione automatica dei PC.
@@ -3145,20 +2930,17 @@ matrice:
       citazione: Standard-Konzept (Policies) für globale/Organisationseinheiten-Konfiguration | in «openDesk» bereits verfügbar - mit Einschränkungen im Funktionsumfang
       rif: Anhang 1, Tabelle 53, p. 70 (stato a ottobre 2025, release v1.7.0 CE / v1.8.0 EE)
       accesso: '2026-12-16'
-    prova: Applicare 20 criteri (blocco macro da internet, salvataggio predefinito in ODF, aggiornamenti) e verificarli su 5 PC. (in openDesk EE v1.21.x, con browser e, dove serve, i
-      client desktop e mobili dei produttori)
+    prova: Applicare 20 criteri (blocco macro da internet, salvataggio predefinito in ODF, aggiornamenti) e verificarli su 5 PC. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-06:
     stato: parziale
-    come: Aggiornamenti mensili della piattaforma applicati dal gestore (nel BOSS circa 3 giorni di lavoro per aggiornamento); aggiornamenti di sistema operativo e programmi desktop
-      fuori dalla suite.
+    come: Aggiornamenti mensili della piattaforma applicati dal gestore (nel BOSS circa 3 giorni di lavoro per aggiornamento); aggiornamenti di sistema operativo e programmi desktop fuori dalla suite.
     fonti:
     - url: https://www.bk.admin.ch/dam/en/sd-web/oHR3QHwdGdaH/Beilage%201_Technischer%20Abschlussbericht%20Proof%20of%20Concept%20BOSS%20des%20BIT.pdf
       autorevolezza: A
       citazione: Der Gesamtaufwand inkl. Vorbereitung beträgt ca. 3 Arbeitstage pro Update.
       rif: Beilage 1, § 5.4, p. 10
       accesso: '2026-12-16'
-    prova: Misurare la percentuale di postazioni aggiornate 7 e 30 giorni dopo un rilascio di sicurezza. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Misurare la percentuale di postazioni aggiornate 7 e 30 giorni dopo un rilascio di sicurezza. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-07:
     stato: non_disponibile
     come: Cifratura del disco fuori dalla suite.
@@ -3168,8 +2950,7 @@ matrice:
       citazione: Zentrale Services wie Communication und Client-Management (Telefonie, Intune etc.) wie auch der Security-Layer wurden bewusst ausgenommen
       rif: p. 10
       accesso: '2026-12-16'
-    prova: Verificare su 20 portatili che il disco sia cifrato e che le chiavi di ripristino siano recuperabili dalla console. (in openDesk EE v1.21.x, con browser e, dove serve, i client
-      desktop e mobili dei produttori)
+    prova: Verificare su 20 portatili che il disco sia cifrato e che le chiavi di ripristino siano recuperabili dalla console. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-08:
     stato: non_disponibile
     come: Antivirus e firewall delle postazioni fuori dalla suite.
@@ -3179,8 +2960,7 @@ matrice:
       citazione: Zentrale Services wie Communication und Client-Management (Telefonie, Intune etc.) wie auch der Security-Layer wurden bewusst ausgenommen
       rif: p. 10
       accesso: '2026-12-16'
-    prova: Verificare dalla console lo stato dell'antivirus su tutte le postazioni e la data delle firme. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Verificare dalla console lo stato dell'antivirus su tutte le postazioni e la data delle firme. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-09:
     stato: non_disponibile
     come: Nessun desktop virtuale.
@@ -3200,8 +2980,7 @@ matrice:
       citazione: Zentrale Services wie Communication und Client-Management (Telefonie, Intune etc.) wie auch der Security-Layer wurden bewusst ausgenommen
       rif: p. 10
       accesso: '2026-12-16'
-    prova: Collegare 3 stampanti e stampare da PC non nel dominio; contare i lavori disponibili al mese. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili
-      dei produttori)
+    prova: Collegare 3 stampanti e stampare da PC non nel dominio; contare i lavori disponibili al mese. (in openDesk EE v1.21.x, con browser e, dove serve, i client desktop e mobili dei produttori)
   OS-11:
     stato: non_disponibile
     come: Nessuna assistenza remota.
@@ -3233,27 +3012,21 @@ economia:
     autorevolezza: B
     tipo_cifra: offerta
     citazione: openDesk (Enterprise) | Euro 15.00 | Nicht inkludiert | CHF 13.80 (Tabelle 4, p. 31)
-    nota: 'Basso: Community Edition gratuita (FAQ ZenDiS), ma senza SLA e non raccomandata in produzione (PoC BOSS § 7.4). Centrale: Enterprise 15 € al mese per utente, indicazione di
-      ZenDiS a Eraneos (aprile–maggio 2026) per 500+ utenti e 12 mesi minimi. Alto: +10% (ipotesi) per enti sotto i 500 utenti e per la «fase dinamica» dei prezzi (Eraneos p. 59). Conflitto
-      nella fonte: a p. 56 Eraneos scrive «18 Euro pro User und Jahr», ma la Tabelle 4 e i totali (1,15 M CHF per 5.800 utenti) sono coerenti solo con 18 € al mese: usiamo il valore
-      mensile.'
+    nota: 'Basso: Community Edition gratuita (FAQ ZenDiS), ma senza SLA e non raccomandata in produzione (PoC BOSS § 7.4). Centrale: Enterprise 15 € al mese per utente, indicazione di ZenDiS a Eraneos (aprile–maggio 2026) per 500+ utenti e 12 mesi minimi. Alto: +10% (ipotesi) per enti sotto i 500 utenti e per la «fase dinamica» dei prezzi (Eraneos p. 59). Conflitto nella fonte: a p. 56 Eraneos scrive «18 Euro pro User und Jahr», ma la Tabelle 4 e i totali (1,15 M CHF per 5.800 utenti) sono coerenti solo con 18 € al mese: usiamo il valore mensile.'
   ospitalita_utente_anno:
     basso: 36
-    centrale: 130.1
-    alto: 182.2
+    centrale: 36
+    alto: 130.1
     unita: EUR/utente/anno
     fonte: CH-DVS-ERANEOS
     fonte_url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
     autorevolezza: B
-    tipo_cifra: stimata
+    tipo_cifra: offerta
     citazione: Für die nachfolgende Beispielrechnung wird exemplarisch ein Hosting-Preis von CHF 10 pro User und Monat verwendet (p. 57)
-    nota: 'Basso: 3 € al mese, differenza tra SaaS ZenDiS in Germania (18 €) e licenza EE (15 €), che Eraneos avverte non essere il costo reale dell''ospitalità. Centrale e alto: 10
-      e 14 CHF al mese, valori «fittizi» di Eraneos per un''ospitalità dedicata in Svizzera. Zurigo (offerte non negoziate, dicembre 2025): SaaS completo circa 230 CHF l''anno IVA inclusa,
-      cioè circa 231 € netti con licenza, coerente con canone centrale + ospitalità bassa. Per un ente italiano: piattaforma Kubernetes qualificata ACN o data center proprio; senza multi-ente
-      il costo per utente cresce molto sotto i 500 utenti («Ein Schweizer Hoster muss für 30 Mitarbeitende denselben Aufbau betreiben, wie für 300», p. 57).'
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-5): ZenDiS indica SaaS a 18 €/mese contro Enterprise a 15 € (CH-DVS-ERANEOS tab. 4, B): ospitalità circa 3 €/mese. I 10 CHF/mese di Eraneos erano un esempio di hosting svizzero dedicato (alto).'
   supporto_utente_anno:
     basso: 0
-    centrale: 25
+    centrale: 10
     alto: 60
     unita: EUR/utente/anno
     fonte: null
@@ -3261,8 +3034,7 @@ economia:
     autorevolezza: null
     tipo_cifra: ipotesi
     citazione: null
-    nota: 'L''assistenza di 2° e 3° livello è inclusa nella sottoscrizione Enterprise e nel contratto del gestore (Eraneos, Tabelle 5). In Italia manca un partner openDesk: si ipotizza
-      un integratore locale per assistenza in italiano e integrazioni. Nessuna fonte con una cifra.'
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-6): l''assistenza di 2° e 3° livello è compresa nella sottoscrizione Enterprise; 10 € allineato a Nextcloud (ipotesi).'
   fte_gestione_per_1000:
     basso: 1.0
     centrale: 1.5
@@ -3273,9 +3045,7 @@ economia:
     autorevolezza: B
     tipo_cifra: stimata
     citazione: Im openDesk-Soll-Bild rechnen die Experten mit 2.25 FTE-Engineering-Aufwand (p. 79, ente di circa 1.500 persone; oggi 1.5 FTE con M365)
-    nota: 'Centrale: 2,25 FTE per circa 1.500 utenti = 1,5 ogni 1.000 (solo ingegneria e integrazione, con gestore esterno). Basso: livello M365 attuale dello stesso ente (1,0 ogni 1.000),
-      ipotesi con SaaS gestito. Alto: ipotesi per esercizio in casa su Kubernetes; il PoC BOSS misura circa 3 giorni di lavoro per ogni rilascio mensile (circa 36 giorni l''anno) solo
-      per scansione e aggiornamento.'
+    nota: 'Centrale: 2,25 FTE per circa 1.500 utenti = 1,5 ogni 1.000 (solo ingegneria e integrazione, con gestore esterno). Basso: livello M365 attuale dello stesso ente (1,0 ogni 1.000), ipotesi con SaaS gestito. Alto: ipotesi per esercizio in casa su Kubernetes; il PoC BOSS misura circa 3 giorni di lavoro per ogni rilascio mensile (circa 36 giorni l''anno) solo per scansione e aggiornamento.'
   migrazione_utente:
     basso: 8.4
     centrale: 400
@@ -3286,8 +3056,7 @@ economia:
     autorevolezza: B
     tipo_cifra: stimata
     citazione: Für die technische Migration und Bereinigung von E-Mail-Archiven, SharePoint-Daten und OneDrive-Inhalten werden 2.5 Mio. CHF veranschlagt. (p. 79)
-    nota: 'Alto: 2,5 M CHF per circa 1.500 utenti (Eraneos, stima ex ante con fattore di complessità rispetto alla migrazione a M365). Basso: Carugate, 1.098 € per 130 caselle (offerta,
-      sola posta, IT-CARUGATE-2019). Centrale: ipotesi (nessuna misura pubblica di una migrazione M365→openDesk; il PoC BOSS l''ha solo descritta).'
+    nota: 'Alto: 2,5 M CHF per circa 1.500 utenti (Eraneos, stima ex ante con fattore di complessità rispetto alla migrazione a M365). Basso: Carugate, 1.098 € per 130 caselle (offerta, sola posta, IT-CARUGATE-2019). Centrale: ipotesi (nessuna misura pubblica di una migrazione M365→openDesk; il PoC BOSS l''ha solo descritta).'
   giorni_formazione_utente:
     basso: 2
     centrale: 4
@@ -3298,8 +3067,7 @@ economia:
     autorevolezza: B
     tipo_cifra: stimata
     citazione: Grundlage ist eine Annahme von vier Schulungstagen pro Verwaltungsmitarbeitenden zu je 650 CHF pro Tag (p. 79)
-    nota: 'Centrale 4 giorni (ente medio), alto 5 giorni (ente grande, p. 60: «5 Tage à 650 CHF»); Eraneos § 1.3 indica 4–5 giorni. Basso: ipotesi per personale già abituato a strumenti
-      web (UAT BOSS 5,4/6 senza formazione estesa).'
+    nota: 'Centrale 4 giorni (ente medio), alto 5 giorni (ente grande, p. 60: «5 Tage à 650 CHF»); Eraneos § 1.3 indica 4–5 giorni. Basso: ipotesi per personale già abituato a strumenti web (UAT BOSS 5,4/6 senza formazione estesa).'
   giorni_progetto_fissi:
     basso: 150
     centrale: 500
@@ -3310,8 +3078,7 @@ economia:
     autorevolezza: B
     tipo_cifra: stimata
     citazione: 'Externe Beratung und Validierung (ca. 1.85 Mio. CHF): Kosten für Architektur-Zertifizierung, Sicherheitsaudits und Implementierungsunterstützung (p. 60)'
-    nota: 'Alto: 1,85 M CHF / 650 CHF al giorno = circa 2.846 giorni (ente di 5.800 utenti). Basso e centrale: ipotesi per architettura, piattaforma Kubernetes, sicurezza, accesso unico
-      con l''IdP dell''ente (SPID/CIE non trattati da nessuna fonte) e localizzazione italiana.'
+    nota: 'Alto: 1,85 M CHF / 650 CHF al giorno = circa 2.846 giorni (ente di 5.800 utenti). Basso e centrale: ipotesi per architettura, piattaforma Kubernetes, sicurezza, accesso unico con l''IdP dell''ente (SPID/CIE non trattati da nessuna fonte) e localizzazione italiana.'
   giorni_progetto_per_1000:
     basso: 300
     centrale: 1499
@@ -3322,8 +3089,7 @@ economia:
     autorevolezza: B
     tipo_cifra: stimata
     citazione: 'Anpassungskosten (ca. 5.65 Mio. CHF): Das Umschreiben von Fachanwendungen mit M365-Schnittstellen sowie die Anpassung von Dokumentenformaten (p. 60)'
-    nota: 'Centrale: 5,65 M CHF per 5.800 utenti (circa 70.000 CHF per applicazione) convertiti a 650 CHF al giorno. Alto: 2,5 M CHF per circa 1.500 utenti (macro, modelli, componenti
-      aggiuntivi, p. 79). Basso: ipotesi per un ente con poche integrazioni con M365.'
+    nota: 'Centrale: 5,65 M CHF per 5.800 utenti (circa 70.000 CHF per applicazione) convertiti a 650 CHF al giorno. Alto: 2,5 M CHF per circa 1.500 utenti (macro, modelli, componenti aggiuntivi, p. 79). Basso: ipotesi per un ente con poche integrazioni con M365.'
   ore_produttivita_persa_utente:
     basso: 16
     centrale: 48
@@ -3334,8 +3100,7 @@ economia:
     autorevolezza: B
     tipo_cifra: stimata
     citazione: Diese werden auf etwa 4 Tage Arbeitsausfall pro Mitarbeiter im ersten Jahr und 2 Tage im zweiten Jahr geschätzt (p. 61)
-    nota: 'Centrale: 6 giorni = 48 ore (Eraneos, ente di 5.800 utenti, additivi alla formazione). Basso e alto: ipotesi (±). Schleswig-Holstein prevede un calo iniziale senza cifre (Zurigo
-      p. 27).'
+    nota: 'Centrale: 6 giorni = 48 ore (Eraneos, ente di 5.800 utenti, additivi alla formazione). Basso e alto: ipotesi (±). Schleswig-Holstein prevede un calo iniziale senza cifre (Zurigo p. 27).'
   mesi_doppio_esercizio:
     basso: 12
     centrale: 48
@@ -3346,9 +3111,7 @@ economia:
     autorevolezza: B
     tipo_cifra: stimata
     citazione: während einer geschätzten Einführungszeit von 4-8 Jahren zusätzliche Kosten für notwendige Doppelspurigkeiten (p. 60)
-    nota: 'Eraneos: introduzione in 4–8 anni, doppio esercizio quantificato su 6 anni (30,66 M CHF per 5.800 utenti, personale incluso). Il modello tco.py moltiplica per il canone M365
-      di tutti gli utenti: nella realtà il doppio esercizio riguarda solo una parte degli utenti, quindi il valore centrale (48) va letto come limite prudente. Basso: ipotesi per un
-      ente piccolo che migra in blocco (Zurigo: «über einen Zeitraum von Monaten oder sogar Jahren»).'
+    nota: 'Eraneos: introduzione in 4–8 anni, doppio esercizio quantificato su 6 anni (30,66 M CHF per 5.800 utenti, personale incluso). Il modello tco.py moltiplica per il canone M365 di tutti gli utenti: nella realtà il doppio esercizio riguarda solo una parte degli utenti, quindi il valore centrale (48) va letto come limite prudente. Basso: ipotesi per un ente piccolo che migra in blocco (Zurigo: «über einen Zeitraum von Monaten oder sogar Jahren»).'
   sicurezza_utente_anno:
     basso: 60
     centrale: 233.7
@@ -3358,10 +3121,8 @@ economia:
     fonte_url: https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8970/5022/Studie_Alternativen_zu_M365_und_Konsequenzen_bei_einem_Wechsel_September_2026.pdf
     autorevolezza: B
     tipo_cifra: stimata
-    citazione: 'Security-Stack (ca. 1.25 Mio. CHF/Jahr): Mobile Device Management (MDM), Endpoint Protection, Data Loss Prevention sowie Identity- und Access-Management-Komponenten (p.
-      58)'
-    nota: 'Centrale: 1,25 M CHF l''anno per 5.800 utenti per sostituire le funzioni di sicurezza di M365 E5. Alto: più 148.000 CHF l''anno per VPN e accesso mobile. Basso: ipotesi per
-      un ente con licenze E3 e strumenti di sicurezza già acquistati (es. antivirus, SIEM): conta solo ciò che manca.'
+    citazione: 'Security-Stack (ca. 1.25 Mio. CHF/Jahr): Mobile Device Management (MDM), Endpoint Protection, Data Loss Prevention sowie Identity- und Access-Management-Komponenten (p. 58)'
+    nota: 'Centrale: 1,25 M CHF l''anno per 5.800 utenti per sostituire le funzioni di sicurezza di M365 E5. Alto: più 148.000 CHF l''anno per VPN e accesso mobile. Basso: ipotesi per un ente con licenze E3 e strumenti di sicurezza già acquistati (es. antivirus, SIEM): conta solo ciò che manca.'
   uscita:
     mappatura_e_pianificazione:
       basso: 10
@@ -3384,8 +3145,7 @@ economia:
       autorevolezza: null
       tipo_cifra: ipotesi
       citazione: null
-      nota: 'Posta via IMAP, agende via CalDAV, file via WebDAV, documenti già in ODF. Basso come Carugate (posta). Eraneos avverte che anche uscire da openDesk è «mit erheblichem Aufwand»
-        (p. 55): da qui il valore alto.'
+      nota: 'Posta via IMAP, agende via CalDAV, file via WebDAV, documenti già in ODF. Basso come Carugate (posta). Eraneos avverte che anche uscire da openDesk è «mit erheblichem Aufwand» (p. 55): da qui il valore alto.'
     competenze_formazione_produttivita:
       basso: 0.5
       centrale: 1
@@ -3396,8 +3156,7 @@ economia:
       autorevolezza: null
       tipo_cifra: ipotesi
       citazione: null
-      nota: Poca formazione se si passa a un'altra suite open source con gli stessi componenti (Nextcloud, Collabora); fino a 4 giorni se si torna a un prodotto molto diverso (valori
-        Eraneos per l'ingresso).
+      nota: Poca formazione se si passa a un'altra suite open source con gli stessi componenti (Nextcloud, Collabora); fino a 4 giorni se si torna a un prodotto molto diverso (valori Eraneos per l'ingresso).
     contratti_licenze_acquisti:
       basso: 0
       centrale: 0
@@ -3453,9 +3212,7 @@ economia:
       tipo_cifra: ipotesi
       citazione: null
       nota: Integrazioni costruite su API dei singoli componenti (OX, Nextcloud, Matrix, Nubus) da rifare; minori che da M365 se l'arrivo usa gli stessi standard.
-note_economia: 'Importi in EUR al netto dell''IVA. CHF convertiti con il cambio implicito di Eraneos, Tabelle 4 (18 € = 16,60 CHF, quindi 1 CHF = 1.0843 €). Le cifre svizzere riguardano
-  enti di 1.500 e 5.800 utenti con M365 E5: per un ente italiano con E3 i costi di sicurezza aggiuntivi vanno ridotti. Per il calcolo dei giorni si usa la tariffa di Eraneos (650 CHF
-  al giorno, comprensiva del tempo di lavoro). Le cifre di ZenDiS non sono un listino pubblico.'
+note_economia: 'Importi in EUR al netto dell''IVA. CHF convertiti con il cambio implicito di Eraneos, Tabelle 4 (18 € = 16,60 CHF, quindi 1 CHF = 1.0843 €). Le cifre svizzere riguardano enti di 1.500 e 5.800 utenti con M365 E5: per un ente italiano con E3 i costi di sicurezza aggiuntivi vanno ridotti. Per il calcolo dei giorni si usa la tariffa di Eraneos (650 CHF al giorno, comprensiva del tempo di lavoro). Le cifre di ZenDiS non sono un listino pubblico.'
 fonti:
 - id: OPENDESK-DOCS-ENTERPRISE
   titolo: openDesk Enterprise Edition (Operations documentation)
@@ -3472,8 +3229,7 @@ fonti:
   verificato: '2026-12-16'
   autorevolezza: C
   pagine_lette: pagina intera
-  sintesi: 'Elenca le differenze tra Community ed Enterprise Edition: moduli chiusi o non pubblici (marchio Collabora, Element Server Suite Pro, Nextcloud Guard, OX Pro, Dovecot Pro),
-    funzioni solo EE e chiavi di licenza. Il passaggio da CE a EE non è supportato.'
+  sintesi: 'Elenca le differenze tra Community ed Enterprise Edition: moduli chiusi o non pubblici (marchio Collabora, Element Server Suite Pro, Nextcloud Guard, OX Pro, Dovecot Pro), funzioni solo EE e chiavi di licenza. Il passaggio da CE a EE non è supportato.'
   numeri:
   - 'OX App Suite Core Middleware: codice proprietario <10%'
   - 'Dovecot Pro: moduli chiusi circa 15% del codice'
@@ -3517,8 +3273,7 @@ fonti:
   verificato: '2026-12-16'
   autorevolezza: C
   pagine_lette: pagine intere elencate
-  sintesi: Componenti, versioni e licenze della v1.21.1; dimensionamento indicativo; IA solo con un servizio LLM esterno in Collabora e Notes; ruoli e permessi (niente ruoli temporanei,
-    audit di Nubus non ancora disponibile).
+  sintesi: Componenti, versioni e licenze della v1.21.1; dimensionamento indicativo; IA solo con un servizio LLM esterno in Collabora e Notes; ruoli e permessi (niente ruoli temporanei, audit di Nubus non ancora disponibile).
   numeri:
   - 'Collabora: 1 vCPU ogni 15 utenti attivi (Scaling)'
   - 'Open-Xchange: circa 10 vCPU, 58 GB RAM, 660 GB per circa 200 utenti (Scaling)'
@@ -3556,9 +3311,7 @@ fonti:
   verificato: '2026-12-16'
   autorevolezza: C
   pagine_lette: file interi
-  sintesi: 'Opzioni supportate e valori predefiniti di openDesk 1.21.1: quote di 1 GB, posta fino a 25 MB, IMAP/POP/SMTP spenti, condivisione esterna spenta, presenza spenta, macro spente,
-    ODF predefinito, prenotazioni OX spente, 2FA TOTP, password di 14 caratteri. Il CHANGELOG data le funzioni (dial-in 1.1.2, liste 1.11.0, Element Call 1.19.0, booking 1.21.0, passkey
-    disattivate 1.21.0).'
+  sintesi: 'Opzioni supportate e valori predefiniti di openDesk 1.21.1: quote di 1 GB, posta fino a 25 MB, IMAP/POP/SMTP spenti, condivisione esterna spenta, presenza spenta, macro spente, ODF predefinito, prenotazioni OX spente, 2FA TOTP, password di 14 caratteri. Il CHANGELOG data le funzioni (dial-in 1.1.2, liste 1.11.0, Element Call 1.19.0, booking 1.21.0, passkey disattivate 1.21.0).'
   numeri:
   - 'maxSize posta: 25 MB'
   - 'quota predefinita posta e file: 1 GB'
@@ -3590,8 +3343,7 @@ fonti:
   verificato: '2026-12-16'
   autorevolezza: C
   pagine_lette: pagina intera
-  sintesi: CE gratuita su openCode; EE con prezzo su richiesta e sconti di volume; SaaS in Germania presso partner secondo BSI C5; acquisto dei comuni tramite govdigital; archiviazione
-    a norma e collegamento ai procedimenti non ancora disponibili.
+  sintesi: CE gratuita su openCode; EE con prezzo su richiesta e sconti di volume; SaaS in Germania presso partner secondo BSI C5; acquisto dei comuni tramite govdigital; archiviazione a norma e collegamento ai procedimenti non ancora disponibili.
   citazioni:
   - afferma: prezzo EE su richiesta
     testo: Custom-tailored offers and pricing details are available on request.
@@ -3645,8 +3397,7 @@ fonti:
   verificato: '2026-12-16'
   autorevolezza: A
   pagine_lette: estratto CSV completo (2.386 schede) e ricerche per nome
-  sintesi: Nessuna scheda per openDesk. Qualificati come servizi separati alcuni componenti (Nextcloud, Collabora, Element/Matrix) di fornitori italiani e piattaforme Kubernetes gestite
-    su cui si può ospitare openDesk.
+  sintesi: Nessuna scheda per openDesk. Qualificati come servizi separati alcuni componenti (Nextcloud, Collabora, Element/Matrix) di fornitori italiani e piattaforme Kubernetes gestite su cui si può ospitare openDesk.
   numeri:
   - 'openDesk: 0 schede'
   - 'CONTINUITY S.R.L.: SA-7830 Nextcloud, SA-7866 Collabora, SA-7871 Element/Matrix, livello 1, scadenza 16/09/2029'
@@ -3759,8 +3510,7 @@ fonti:
   - afferma: circa 280 licenze per pilotaggi
     testo: 'Circa 280 Lizenzen stehen derzeit (Stand: 7. April 2026) für Pilotierungen in der Bundesverwaltung zur Verfügung.'
     rif: 21/5502, p. 4
-  cautele: La sospensione della posta del procuratore della Corte penale internazionale e il ricarico di govdigital del 2% sono nella premessa delle interroganti, con fonti di stampa,
-    non nella risposta del governo.
+  cautele: La sospensione della posta del procuratore della Corte penale internazionale e il ricarico di govdigital del 2% sono nella premessa delle interroganti, con fonti di stampa, non nella risposta del governo.
   sha256: 627f5852e766e6d5063d12be80c19cb32d3d3268d2761054346d9f79b1ee4ad3
 - id: ICC-OPENDESK-STAMPA
   titolo: 'Corte penale internazionale: passaggio da Microsoft Office a openDesk (notizie di stampa)'
@@ -3777,7 +3527,6 @@ fonti:
   - K
   verificato: false
   autorevolezza: D
-  sintesi: 'La stampa riporta che la Corte sostituirà Office con openDesk su circa 1.800 postazioni. Nessuna fonte primaria: il bilancio 2026 della Corte (ICC-ASP/24/10) non nomina openDesk
-    (verifica di casi-prezzi.md, K7).'
+  sintesi: 'La stampa riporta che la Corte sostituirà Office con openDesk su circa 1.800 postazioni. Nessuna fonte primaria: il bilancio 2026 della Corte (ICC-ASP/24/10) non nomina openDesk (verifica di casi-prezzi.md, K7).'
   uso: Solo contesto; non regge affermazioni.
   cautele: 'Fonte D: non citare come fatto.'

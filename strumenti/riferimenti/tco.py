@@ -69,7 +69,9 @@ def parametri(e, nome, caso, taglia):
         if k in ("uscita", "modalita") or not isinstance(x, dict):
             continue
         if "per_taglia" in x:
-            x = x["per_taglia"].get(taglia) or next(iter(x["per_taglia"].values()))
+            if taglia not in x["per_taglia"]:
+                errori.append(f"{nome}.{k}: per_taglia senza {taglia}"); continue
+            x = x["per_taglia"][taglia]
         if "centrale" in x:
             out[k] = v(x, f"{nome}.{k}", caso)
     return out
@@ -77,8 +79,8 @@ def parametri(e, nome, caso, taglia):
 def calcola(s, e, utenti, taglia, caso, anni):
     """e = blocco economico (con la modalità già applicata). Restituisce le tre viste del TCO."""
     nome = s["soluzione"]["id"]
-    g = {k: v(G[k], f"generali.{k}", caso) for k in ("costo_giornata_persona", "costo_fte_anno", "tasso_sconto")}
-    gg, r = g["costo_giornata_persona"], g["tasso_sconto"]
+    g = {k: v(G[k], f"generali.{k}", caso) for k in ("costo_giornata_persona", "costo_fte_anno", "tasso_sconto", "costo_giornata_esterna")}
+    gg, r, ge = g["costo_giornata_persona"], g["tasso_sconto"], g["costo_giornata_esterna"]
     p = parametri(e, nome, caso, taglia)
     ric = {
         "licenze e abbonamenti": p.get("canone_utente_anno", 0) * utenti,
@@ -88,6 +90,8 @@ def calcola(s, e, utenti, taglia, caso, anni):
         "sicurezza e conformità aggiuntive": p.get("sicurezza_utente_anno", 0) * utenti,
     }
     # rincari documentati dei listini dell'incumbente (licenze e sicurezza vendute dal produttore), anno per anno
+    if s["soluzione"].get("incumbente") and "rincaro_annuo_incumbente" not in G:
+        errori.append("generali.rincaro_annuo_incumbente mancante (audit M-1)")
     esc = v(G["rincaro_annuo_incumbente"], "generali.rincaro_annuo_incumbente", caso) if s["soluzione"].get("incumbente") and "rincaro_annuo_incumbente" in G else 0.0
     soggetti = ric["licenze e abbonamenti"] + ric["sicurezza e conformità aggiuntive"]
     altri = sum(ric.values()) - soggetti
@@ -98,7 +102,7 @@ def calcola(s, e, utenti, taglia, caso, anni):
         entra = {
             "migrazione dei dati": p.get("migrazione_utente", 0) * utenti,
             "formazione": p.get("giorni_formazione_utente", 0) * utenti * gg,
-            "progetto e integrazione": (p.get("giorni_progetto_fissi", 0) + p.get("giorni_progetto_per_1000", 0) * utenti / 1000) * gg,
+            "progetto e integrazione": (p.get("giorni_progetto_fissi", 0) + p.get("giorni_progetto_per_1000", 0) * utenti / 1000) * ge,  # tariffe esterne (audit M-5)
             "calo di produttività": p.get("ore_produttivita_persa_utente", 0) * utenti * gg / 8,
             "doppio esercizio": p.get("mesi_doppio_esercizio", 0) / 12 * canone_inc * utenti,
         }
@@ -117,7 +121,7 @@ def calcola(s, e, utenti, taglia, caso, anni):
         # B. prudente: il passaggio pesa sull'alternativa, più il costo di uscita di ciascuna (LG AgID, circ. 63/2013)
         "prudente": ricorrenti + ing + usc_att,
         # C. senza costo di uscita (solo come confronto)
-        "senza_uscita": ricorrenti + ing,
+        "senza_uscita": ricorrenti + ing,  # «Microsoft 365 per sempre»: non è un risultato (audit M-4)
     }
     return {"ricorrenti_anno": {k: round(x) for k, x in ric.items()}, "rincaro_annuo": esc,
             "una_tantum_ingresso": {k: round(x) for k, x in entra.items()}, "ingresso_totale": round(ing),

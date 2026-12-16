@@ -1,15 +1,16 @@
 {
+ "paese": "IT",
  "modo": "armonizzato",
  "armonizzazione": {
   "migrazione_utente": {
    "basso": 8.45,
-   "centrale": 233,
-   "alto": 1663,
+   "centrale": 43,
+   "alto": 178,
    "unita": "EUR/utente",
    "tipo_cifra": "misurata",
    "fonte": "EU-UNU-MERIT-2006",
    "autorevolezza": "B",
-   "nota": "basso: Carugate, 1.098 € per migrare 130 caselle (IT-CARUGATE-2019, A, offerta); centrale: comuni dell'Alto Adige, 660 k€ su 2.829 PC; alto: Provincia di Pisa, 199,5 k€ su 120 postazioni (UNU-MERIT 2006, misurate). Le cifre UNU-MERIT possono includere parte della formazione: il doppio conteggio va contro le alternative."
+   "nota": "Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-1): solo spostamento dei dati, senza formazione e personale già contati a parte. Centrale: SGV (software + supporto) 121,5 k€ / 2.829 PC (UNU-MERIT, B, misurata); alto: ambiente di migrazione Open-Xchange dello Schleswig-Holstein 7.831,1 k€ / 44.000 caselle (A); basso: Carugate 1.098 € / 130 caselle (A, offerta; IVA [da verificare])."
   },
   "giorni_formazione_utente": {
    "basso": 0.5,
@@ -23,23 +24,23 @@
   },
   "ore_produttivita_persa_utente": {
    "basso": 0,
-   "centrale": 30,
+   "centrale": 8,
    "alto": 48,
    "unita": "ore/utente",
-   "tipo_cifra": "misurata",
+   "tipo_cifra": "ipotesi",
    "fonte": "EU-UNU-MERIT-2006",
    "autorevolezza": "B",
-   "nota": "basso: il progetto COSPA (32 settimane) non trova differenze significative di produttività (EU-UNU-MERIT-2006 e metodi-tco, B); centrale: autoformazione misurata nella Provincia di Pisa, 3.600 ore su 120 postazioni; alto: Eraneos, 48 ore (B, stima)."
+   "nota": "Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-2): le 30 ore di Pisa sono autoformazione, non produttività persa (UNU-MERIT tab. 59: «Lack of productivity: –»). Basso: COSPA, nessuna differenza misurata (B); centrale: un giorno oltre al corso (ipotesi); alto: Eraneos (B, stima)."
   },
   "mesi_doppio_esercizio": {
    "basso": 6,
    "centrale": 12,
-   "alto": 48,
+   "alto": 24,
    "unita": "mesi",
    "tipo_cifra": "ipotesi",
    "fonte": "DE-SH-LANDTAG",
    "autorevolezza": "A",
-   "nota": "basso: Schleswig-Holstein ha spostato oltre 40.000 caselle in sei mesi (comunicato del Land, 06/10/2025); alto: Eraneos, introduzione in 4–8 anni con esercizio parallelo (B); centrale 12 mesi è un'ipotesi intermedia, da sostituire con un dato misurato."
+   "nota": "Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-14): l'alto di 48 mesi moltiplicava il canone di tutti gli utenti per 4 anni; 24 mesi (ipotesi). Il centrale di 12 è coerente con le rate annuali anticipate della convenzione EA (IT-MAECI-EA9-2025, art. 11)."
   },
   "sicurezza_utente_anno": {
    "basso": 5,
@@ -50,6 +51,16 @@
    "fonte": "CH-DVS-ERANEOS",
    "autorevolezza": "B",
    "nota": "Componenti da aggiungere per pareggiare il livello di sicurezza chiesto da ACN per i dati critici (backup fuori dal fornitore, protezione della posta, registri). Le chiavi restano all'ente perché il servizio è ospitato dall'ente o da un fornitore scelto: non serve l'equivalente di Customer Key e Lockbox. Alto: lo stack di sicurezza separato stimato da Eraneos (233,7 €/utente/anno, B), che include anche la protezione delle postazioni, fuori dal perimetro; centrale e basso sono ipotesi."
+  },
+  "giorni_progetto_per_1000": {
+   "basso": 100,
+   "centrale": 250,
+   "alto": 1499,
+   "unita": "giorni-persona per 1.000 utenti",
+   "tipo_cifra": "ipotesi",
+   "fonte": "FI-OM-OPENOFFICE",
+   "autorevolezza": "B",
+   "nota": "Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-4): adattare modelli, macro e applicazioni collegate a Microsoft 365 è un costo comune a ogni destinazione. Centrale 250 (ipotesi; ordine di grandezza misurato: Ministero della Giustizia finlandese 45 €/postazione per sviluppo, conversioni e integrazioni, B); alto: Eraneos, adattamento delle applicazioni (B, stima)."
   }
  },
  "aggiornato": "2026-12-16",
@@ -86,9 +97,9 @@
    "nome": "Zextras Carbonio (Community Edition ed edizioni Email/Workspace), con Carbonio Docs, Chats e Videoserver",
    "incumbente": false,
    "qualita_parametri": {
-    "A/B": 3,
+    "A/B": 2,
     "C": 0,
-    "ipotesi": 16
+    "ipotesi": 17
    }
   },
   {
@@ -96,9 +107,9 @@
    "nome": "La Suite numérique (DINUM, Francia), da reinstallare in proprio",
    "incumbente": false,
    "qualita_parametri": {
-    "A/B": 3,
+    "A/B": 2,
     "C": 0,
-    "ipotesi": 16
+    "ipotesi": 17
    }
   },
   {
@@ -155,18 +166,18 @@
      "licenze e abbonamenti": 680,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 1289,
+     "gestione interna": 644,
      "sicurezza e conformità aggiuntive": 250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 8512,
+     "progetto e integrazione": 9225,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 19386,
+    "ingresso_totale": 19632,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 422,
@@ -181,16 +192,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 13480,
-      "per_utente_anno": 54
+      "totale": 10529,
+      "per_utente_anno": 42
      },
      "prudente": {
-      "totale": 32866,
-      "per_utente_anno": 131
+      "totale": 30160,
+      "per_utente_anno": 121
      },
      "senza_uscita": {
-      "totale": 29546,
-      "per_utente_anno": 118
+      "totale": 26841,
+      "per_utente_anno": 107
      }
     }
    },
@@ -199,18 +210,18 @@
      "licenze e abbonamenti": 1000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 100,
-     "gestione interna": 3122,
+     "gestione interna": 1561,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 19213,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 32375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 101449,
+    "ingresso_totale": 68745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1250,
@@ -225,16 +236,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 32044,
-      "per_utente_anno": 128
+      "totale": 25095,
+      "per_utente_anno": 100
      },
      "prudente": {
-      "totale": 133493,
-      "per_utente_anno": 534
+      "totale": 93840,
+      "per_utente_anno": 375
      },
      "senza_uscita": {
-      "totale": 125808,
-      "per_utente_anno": 503
+      "totale": 86156,
+      "per_utente_anno": 345
      }
     }
    },
@@ -248,13 +259,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 43705,
+     "progetto e integrazione": 111418,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 340590,
+    "ingresso_totale": 299772,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 3000,
@@ -273,12 +284,12 @@
       "per_utente_anno": 564
      },
      "prudente": {
-      "totale": 481543,
-      "per_utente_anno": 1926
+      "totale": 440724,
+      "per_utente_anno": 1763
      },
      "senza_uscita": {
-      "totale": 462647,
-      "per_utente_anno": 1851
+      "totale": 421829,
+      "per_utente_anno": 1687
      }
     }
    }
@@ -302,11 +313,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 315552,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 326426,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 500,
@@ -325,12 +336,12 @@
       "per_utente_anno": 91
      },
      "prudente": {
-      "totale": 349145,
-      "per_utente_anno": 1397
+      "totale": 64900,
+      "per_utente_anno": 260
      },
      "senza_uscita": {
-      "totale": 345098,
-      "per_utente_anno": 1380
+      "totale": 60853,
+      "per_utente_anno": 243
      }
     }
    },
@@ -344,13 +355,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 759132,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 144375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 841368,
+    "ingresso_totale": 180745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1000,
@@ -369,12 +380,12 @@
       "per_utente_anno": 227
      },
      "prudente": {
-      "totale": 898062,
-      "per_utente_anno": 3592
+      "totale": 237439,
+      "per_utente_anno": 950
      },
      "senza_uscita": {
-      "totale": 889197,
-      "per_utente_anno": 3557
+      "totale": 228574,
+      "per_utente_anno": 914
      }
     }
    },
@@ -388,13 +399,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 1719828,
+     "progetto e integrazione": 780073,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 2016713,
+    "ingresso_totale": 968427,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 3000,
@@ -413,12 +424,12 @@
       "per_utente_anno": 811
      },
      "prudente": {
-      "totale": 2219455,
-      "per_utente_anno": 8878
+      "totale": 1171169,
+      "per_utente_anno": 4685
      },
      "senza_uscita": {
-      "totale": 2196573,
-      "per_utente_anno": 8786
+      "totale": 1148287,
+      "per_utente_anno": 4593
      }
     }
    }
@@ -432,7 +443,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 10524,
+     "licenze e abbonamenti": 9588,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 3335,
      "gestione interna": 2577,
@@ -455,28 +466,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 102480,
-      "per_utente_anno": 410
+      "totale": 98193,
+      "per_utente_anno": 393
      },
      "prudente": {
-      "totale": 102480,
-      "per_utente_anno": 410
+      "totale": 98193,
+      "per_utente_anno": 393
      },
      "senza_uscita": {
-      "totale": 83390,
-      "per_utente_anno": 334
+      "totale": 79103,
+      "per_utente_anno": 316
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 14940,
+     "licenze e abbonamenti": 10790,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 4585,
-     "gestione interna": 3746,
-     "sicurezza e conformità aggiuntive": 11191
+     "gestione interna": 3122,
+     "sicurezza e conformità aggiuntive": 8616
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -493,28 +504,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 272065,
-      "per_utente_anno": 1088
+      "totale": 241025,
+      "per_utente_anno": 964
      },
      "prudente": {
-      "totale": 272065,
-      "per_utente_anno": 1088
+      "totale": 241025,
+      "per_utente_anno": 964
      },
      "senza_uscita": {
-      "totale": 153419,
-      "per_utente_anno": 614
+      "totale": 122380,
+      "per_utente_anno": 490
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 16185,
+     "licenze e abbonamenti": 15229,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 5835,
      "gestione interna": 7410,
      "sicurezza e conformità aggiuntive": 11772
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -531,16 +542,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 712700,
-      "per_utente_anno": 2851
+      "totale": 717813,
+      "per_utente_anno": 2871
      },
      "prudente": {
-      "totale": 712700,
-      "per_utente_anno": 2851
+      "totale": 717813,
+      "per_utente_anno": 2871
      },
      "senza_uscita": {
-      "totale": 178382,
-      "per_utente_anno": 714
+      "totale": 183495,
+      "per_utente_anno": 734
      }
     }
    }
@@ -564,11 +575,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 32178,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 43052,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 500,
@@ -587,18 +598,18 @@
       "per_utente_anno": 74
      },
      "prudente": {
-      "totale": 61486,
-      "per_utente_anno": 246
+      "totale": 60615,
+      "per_utente_anno": 242
      },
      "senza_uscita": {
-      "totale": 57655,
-      "per_utente_anno": 231
+      "totale": 56784,
+      "per_utente_anno": 227
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 6750,
+     "licenze e abbonamenti": 5175,
      "ospitalità e infrastruttura": 1250,
      "supporto e assistenza": 500,
      "gestione interna": 3122,
@@ -606,13 +617,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 73219,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 109375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 155455,
+    "ingresso_totale": 145745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1500,
@@ -627,16 +638,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 66938,
-      "per_utente_anno": 268
+      "totale": 59926,
+      "per_utente_anno": 240
      },
      "prudente": {
-      "totale": 222393,
-      "per_utente_anno": 890
+      "totale": 205671,
+      "per_utente_anno": 823
      },
      "senza_uscita": {
-      "totale": 212758,
-      "per_utente_anno": 851
+      "totale": 196036,
+      "per_utente_anno": 784
      }
     }
    },
@@ -650,13 +661,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 177375,
+     "progetto e integrazione": 334303,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 474260,
+    "ingresso_totale": 522657,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 4000,
@@ -675,12 +686,12 @@
       "per_utente_anno": 816
      },
      "prudente": {
-      "totale": 678316,
-      "per_utente_anno": 2713
+      "totale": 726713,
+      "per_utente_anno": 2907
      },
      "senza_uscita": {
-      "totale": 655434,
-      "per_utente_anno": 2622
+      "totale": 703831,
+      "per_utente_anno": 2815
      }
     }
    }
@@ -704,11 +715,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 34254,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 45128,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 500,
      "migrazione_e_integrazione": 420,
@@ -727,32 +738,32 @@
       "per_utente_anno": 113
      },
      "prudente": {
-      "totale": 73315,
-      "per_utente_anno": 293
+      "totale": 70368,
+      "per_utente_anno": 281
      },
      "senza_uscita": {
-      "totale": 66319,
-      "per_utente_anno": 265
+      "totale": 63372,
+      "per_utente_anno": 253
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 9000,
-     "ospitalità e infrastruttura": 6505,
-     "supporto e assistenza": 1250,
+     "ospitalità e infrastruttura": 1800,
+     "supporto e assistenza": 500,
      "gestione interna": 4683,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 134711,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 179375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 216947,
+    "ingresso_totale": 215745,
     "uscita": {
      "mappatura_e_pianificazione": 1250,
      "migrazione_e_integrazione": 5000,
@@ -767,36 +778,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 120288,
-      "per_utente_anno": 481
+      "totale": 96003,
+      "per_utente_anno": 384
      },
      "prudente": {
-      "totale": 337235,
-      "per_utente_anno": 1349
+      "totale": 311748,
+      "per_utente_anno": 1247
      },
      "senza_uscita": {
-      "totale": 317949,
-      "per_utente_anno": 1272
+      "totale": 292462,
+      "per_utente_anno": 1170
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 9900,
-     "ospitalità e infrastruttura": 9110,
+     "ospitalità e infrastruttura": 6505,
      "supporto e assistenza": 3000,
      "gestione interna": 13621,
      "sicurezza e conformità aggiuntive": 11700
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 844078,
+     "progetto e integrazione": 1446747,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 1140963,
+    "ingresso_totale": 1635101,
     "uscita": {
      "mappatura_e_pianificazione": 3000,
      "migrazione_e_integrazione": 20000,
@@ -811,16 +822,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 283474,
-      "per_utente_anno": 1134
+      "totale": 272195,
+      "per_utente_anno": 1089
      },
      "prudente": {
-      "totale": 1424437,
-      "per_utente_anno": 5698
+      "totale": 1907296,
+      "per_utente_anno": 7629
      },
      "senza_uscita": {
-      "totale": 1345880,
-      "per_utente_anno": 5384
+      "totale": 1828740,
+      "per_utente_anno": 7315
      }
     }
    }
@@ -836,7 +847,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 5000,
-     "supporto e assistenza": 250,
+     "supporto e assistenza": 0,
      "gestione interna": 1289,
      "sicurezza e conformità aggiuntive": 250
     },
@@ -844,11 +855,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 22836,
+     "progetto e integrazione": 21525,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 33710,
+    "ingresso_totale": 31932,
     "uscita": {
      "mappatura_e_pianificazione": 519,
      "migrazione_e_integrazione": 422,
@@ -863,16 +874,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 35122,
-      "per_utente_anno": 140
+      "totale": 33977,
+      "per_utente_anno": 136
      },
      "prudente": {
-      "totale": 68832,
-      "per_utente_anno": 275
+      "totale": 65908,
+      "per_utente_anno": 264
      },
      "senza_uscita": {
-      "totale": 64800,
-      "per_utente_anno": 259
+      "totale": 61876,
+      "per_utente_anno": 248
      }
     }
    },
@@ -880,19 +891,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 6048,
      "ospitalità e infrastruttura": 5765,
-     "supporto e assistenza": 445,
+     "supporto e assistenza": 0,
      "gestione interna": 3122,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 63308,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 91875,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 145544,
+    "ingresso_totale": 128245,
     "uscita": {
      "mappatura_e_pianificazione": 1172,
      "migrazione_e_integrazione": 1500,
@@ -907,16 +918,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 84065,
-      "per_utente_anno": 336
+      "totale": 82084,
+      "per_utente_anno": 328
      },
      "prudente": {
-      "totale": 229609,
-      "per_utente_anno": 918
+      "totale": 210329,
+      "per_utente_anno": 841
      },
      "senza_uscita": {
-      "totale": 219575,
-      "per_utente_anno": 878
+      "totale": 200295,
+      "per_utente_anno": 801
      }
     }
    },
@@ -924,19 +935,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 15448,
      "ospitalità e infrastruttura": 11810,
-     "supporto e assistenza": 1450,
+     "supporto e assistenza": 445,
      "gestione interna": 10897,
      "sicurezza e conformità aggiuntive": 11700
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 159098,
+     "progetto e integrazione": 284773,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 455983,
+    "ingresso_totale": 473127,
     "uscita": {
      "mappatura_e_pianificazione": 2838,
      "migrazione_e_integrazione": 4500,
@@ -951,16 +962,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 246704,
-      "per_utente_anno": 987
+      "totale": 242353,
+      "per_utente_anno": 969
      },
      "prudente": {
-      "totale": 702687,
-      "per_utente_anno": 2811
+      "totale": 715479,
+      "per_utente_anno": 2862
      },
      "senza_uscita": {
-      "totale": 678105,
-      "per_utente_anno": 2712
+      "totale": 690898,
+      "per_utente_anno": 2764
      }
     }
    }
@@ -977,18 +988,18 @@
      "licenze e abbonamenti": 6800,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 12886,
+     "gestione interna": 6443,
      "sicurezza e conformità aggiuntive": 2500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 10380,
+     "progetto e integrazione": 18450,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 119125,
+    "ingresso_totale": 122515,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 4225,
@@ -1003,16 +1014,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 134795,
-      "per_utente_anno": 54
+      "totale": 105290,
+      "per_utente_anno": 42
      },
      "prudente": {
-      "totale": 253920,
-      "per_utente_anno": 102
+      "totale": 227805,
+      "per_utente_anno": 91
      },
      "senza_uscita": {
-      "totale": 220728,
-      "per_utente_anno": 88
+      "totale": 194612,
+      "per_utente_anno": 78
      }
     }
    },
@@ -1021,18 +1032,18 @@
      "licenze e abbonamenti": 10000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 1000,
-     "gestione interna": 31218,
+     "gestione interna": 15609,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 23430,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 71750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 845792,
+    "ingresso_totale": 435450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 12500,
@@ -1047,16 +1058,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 320437,
-      "per_utente_anno": 128
+      "totale": 250949,
+      "per_utente_anno": 100
      },
      "prudente": {
-      "totale": 1166230,
-      "per_utente_anno": 466
+      "totale": 686399,
+      "per_utente_anno": 275
      },
      "senza_uscita": {
-      "totale": 1089387,
-      "per_utente_anno": 436
+      "totale": 609556,
+      "per_utente_anno": 244
      }
     }
    },
@@ -1070,13 +1081,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 53922,
+     "progetto e integrazione": 445522,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3022772,
+    "ingresso_totale": 2329062,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 30000,
@@ -1095,12 +1106,12 @@
       "per_utente_anno": 564
      },
      "prudente": {
-      "totale": 4432298,
-      "per_utente_anno": 1773
+      "totale": 3738588,
+      "per_utente_anno": 1495
      },
      "senza_uscita": {
-      "totale": 4243343,
-      "per_utente_anno": 1697
+      "totale": 3549633,
+      "per_utente_anno": 1420
      }
     }
    }
@@ -1124,11 +1135,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 352920,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 461665,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 5000,
@@ -1147,12 +1158,12 @@
       "per_utente_anno": 91
      },
      "prudente": {
-      "totale": 688846,
-      "per_utente_anno": 276
+      "totale": 372246,
+      "per_utente_anno": 149
      },
      "senza_uscita": {
-      "totale": 648384,
-      "per_utente_anno": 259
+      "totale": 331784,
+      "per_utente_anno": 133
      }
     }
    },
@@ -1166,13 +1177,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 843480,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 183750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 1665842,
+    "ingresso_totale": 547450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 10000,
@@ -1191,12 +1202,12 @@
       "per_utente_anno": 227
      },
      "prudente": {
-      "totale": 2232784,
-      "per_utente_anno": 893
+      "totale": 1114391,
+      "per_utente_anno": 446
      },
      "senza_uscita": {
-      "totale": 2144128,
-      "per_utente_anno": 858
+      "totale": 1025736,
+      "per_utente_anno": 410
      }
     }
    },
@@ -1210,13 +1221,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 1873080,
+     "progetto e integrazione": 1114177,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 4841930,
+    "ingresso_totale": 2997717,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 30000,
@@ -1235,12 +1246,12 @@
       "per_utente_anno": 811
      },
      "prudente": {
-      "totale": 6869354,
-      "per_utente_anno": 2748
+      "totale": 5025141,
+      "per_utente_anno": 2010
      },
      "senza_uscita": {
-      "totale": 6640533,
-      "per_utente_anno": 2656
+      "totale": 4796321,
+      "per_utente_anno": 1919
      }
     }
    }
@@ -1254,7 +1265,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 105240,
+     "licenze e abbonamenti": 95880,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 33350,
      "gestione interna": 25771,
@@ -1277,28 +1288,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 1024796,
-      "per_utente_anno": 410
+      "totale": 981930,
+      "per_utente_anno": 393
      },
      "prudente": {
-      "totale": 1024796,
-      "per_utente_anno": 410
+      "totale": 981930,
+      "per_utente_anno": 393
      },
      "senza_uscita": {
-      "totale": 833901,
-      "per_utente_anno": 334
+      "totale": 791035,
+      "per_utente_anno": 316
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 149400,
+     "licenze e abbonamenti": 107900,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 45850,
-     "gestione interna": 37462,
-     "sicurezza e conformità aggiuntive": 111910
+     "gestione interna": 31218,
+     "sicurezza e conformità aggiuntive": 86165
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -1315,28 +1326,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 2720646,
-      "per_utente_anno": 1088
+      "totale": 2410253,
+      "per_utente_anno": 964
      },
      "prudente": {
-      "totale": 2720646,
-      "per_utente_anno": 1088
+      "totale": 2410253,
+      "per_utente_anno": 964
      },
      "senza_uscita": {
-      "totale": 1534194,
-      "per_utente_anno": 614
+      "totale": 1223801,
+      "per_utente_anno": 490
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 161850,
+     "licenze e abbonamenti": 152295,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 58350,
      "gestione interna": 74097,
      "sicurezza e conformità aggiuntive": 117720
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -1353,16 +1364,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 7126996,
-      "per_utente_anno": 2851
+      "totale": 7178131,
+      "per_utente_anno": 2871
      },
      "prudente": {
-      "totale": 7126996,
-      "per_utente_anno": 2851
+      "totale": 7178131,
+      "per_utente_anno": 2871
      },
      "senza_uscita": {
-      "totale": 1783817,
-      "per_utente_anno": 714
+      "totale": 1834952,
+      "per_utente_anno": 734
      }
     }
    }
@@ -1386,11 +1397,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 41520,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 150265,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 5000,
@@ -1409,18 +1420,18 @@
       "per_utente_anno": 74
      },
      "prudente": {
-      "totale": 334596,
-      "per_utente_anno": 134
+      "totale": 329396,
+      "per_utente_anno": 132
      },
      "senza_uscita": {
-      "totale": 296291,
-      "per_utente_anno": 119
+      "totale": 291091,
+      "per_utente_anno": 116
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 67500,
+     "licenze e abbonamenti": 51750,
      "ospitalità e infrastruttura": 12500,
      "supporto e assistenza": 5000,
      "gestione interna": 31218,
@@ -1428,13 +1439,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 99578,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 148750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 921940,
+    "ingresso_totale": 512450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 15000,
@@ -1449,16 +1460,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 669376,
-      "per_utente_anno": 268
+      "totale": 599260,
+      "per_utente_anno": 240
      },
      "prudente": {
-      "totale": 1591316,
-      "per_utente_anno": 637
+      "totale": 1111710,
+      "per_utente_anno": 445
      },
      "senza_uscita": {
-      "totale": 1494970,
-      "per_utente_anno": 598
+      "totale": 1015363,
+      "per_utente_anno": 406
      }
     }
    },
@@ -1472,13 +1483,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 241230,
+     "progetto e integrazione": 668407,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3210080,
+    "ingresso_totale": 2551947,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 40000,
@@ -1497,12 +1508,12 @@
       "per_utente_anno": 816
      },
      "prudente": {
-      "totale": 5250640,
-      "per_utente_anno": 2100
+      "totale": 4592507,
+      "per_utente_anno": 1837
      },
      "senza_uscita": {
-      "totale": 5021819,
-      "per_utente_anno": 2009
+      "totale": 4363686,
+      "per_utente_anno": 1745
      }
     }
    }
@@ -1526,11 +1537,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 62280,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 171025,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 5000,
      "migrazione_e_integrazione": 4200,
@@ -1549,32 +1560,32 @@
       "per_utente_anno": 113
      },
      "prudente": {
-      "totale": 452890,
-      "per_utente_anno": 181
+      "totale": 426930,
+      "per_utente_anno": 171
      },
      "senza_uscita": {
-      "totale": 382933,
-      "per_utente_anno": 153
+      "totale": 356973,
+      "per_utente_anno": 143
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 90000,
-     "ospitalità e infrastruttura": 65050,
-     "supporto e assistenza": 12500,
+     "ospitalità e infrastruttura": 18000,
+     "supporto e assistenza": 5000,
      "gestione interna": 46827,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 292758,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 218750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 1115120,
+    "ingresso_totale": 582450,
     "uscita": {
      "mappatura_e_pianificazione": 12500,
      "migrazione_e_integrazione": 50000,
@@ -1589,36 +1600,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 1202881,
-      "per_utente_anno": 481
+      "totale": 960034,
+      "per_utente_anno": 384
      },
      "prudente": {
-      "totale": 2318002,
-      "per_utente_anno": 927
+      "totale": 1542484,
+      "per_utente_anno": 617
      },
      "senza_uscita": {
-      "totale": 2125136,
-      "per_utente_anno": 850
+      "totale": 1349619,
+      "per_utente_anno": 540
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 99000,
-     "ospitalità e infrastruttura": 91100,
+     "ospitalità e infrastruttura": 65050,
      "supporto e assistenza": 30000,
      "gestione interna": 136208,
      "sicurezza e conformità aggiuntive": 117000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 1171526,
+     "progetto e integrazione": 1780851,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 4140376,
+    "ingresso_totale": 3664391,
     "uscita": {
      "mappatura_e_pianificazione": 30000,
      "migrazione_e_integrazione": 200000,
@@ -1633,16 +1644,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 2834737,
-      "per_utente_anno": 1134
+      "totale": 2721954,
+      "per_utente_anno": 1089
      },
      "prudente": {
-      "totale": 6975114,
-      "per_utente_anno": 2790
+      "totale": 6386345,
+      "per_utente_anno": 2555
      },
      "senza_uscita": {
-      "totale": 6189550,
-      "per_utente_anno": 2476
+      "totale": 5600782,
+      "per_utente_anno": 2240
      }
     }
    }
@@ -1658,7 +1669,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 50000,
-     "supporto e assistenza": 2500,
+     "supporto e assistenza": 0,
      "gestione interna": 12886,
      "sicurezza e conformità aggiuntive": 2500
     },
@@ -1666,11 +1677,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 41520,
+     "progetto e integrazione": 30750,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 150265,
+    "ingresso_totale": 134815,
     "uscita": {
      "mappatura_e_pianificazione": 5190,
      "migrazione_e_integrazione": 4225,
@@ -1685,16 +1696,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 351218,
-      "per_utente_anno": 140
+      "totale": 339769,
+      "per_utente_anno": 136
      },
      "prudente": {
-      "totale": 501483,
-      "per_utente_anno": 201
+      "totale": 474584,
+      "per_utente_anno": 190
      },
      "senza_uscita": {
-      "totale": 461161,
-      "per_utente_anno": 184
+      "totale": 434261,
+      "per_utente_anno": 174
      }
     }
    },
@@ -1702,19 +1713,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 60475,
      "ospitalità e infrastruttura": 57650,
-     "supporto e assistenza": 4450,
+     "supporto e assistenza": 0,
      "gestione interna": 31218,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 105904,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 131250,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 928266,
+    "ingresso_totale": 494950,
     "uscita": {
      "mappatura_e_pianificazione": 11715,
      "migrazione_e_integrazione": 15000,
@@ -1729,16 +1740,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 840646,
-      "per_utente_anno": 336
+      "totale": 820835,
+      "per_utente_anno": 328
      },
      "prudente": {
-      "totale": 1768912,
-      "per_utente_anno": 708
+      "totale": 1315785,
+      "per_utente_anno": 526
      },
      "senza_uscita": {
-      "totale": 1668573,
-      "per_utente_anno": 667
+      "totale": 1215446,
+      "per_utente_anno": 486
      }
     }
    },
@@ -1746,19 +1757,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 154480,
      "ospitalità e infrastruttura": 118100,
-     "supporto e assistenza": 14500,
+     "supporto e assistenza": 4450,
      "gestione interna": 108966,
      "sicurezza e conformità aggiuntive": 117000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 313883,
+     "progetto e integrazione": 618877,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3282733,
+    "ingresso_totale": 2502417,
     "uscita": {
      "mappatura_e_pianificazione": 28380,
      "migrazione_e_integrazione": 45000,
@@ -1773,16 +1784,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 2467036,
-      "per_utente_anno": 987
+      "totale": 2423525,
+      "per_utente_anno": 969
      },
      "prudente": {
-      "totale": 5749769,
-      "per_utente_anno": 2300
+      "totale": 4925942,
+      "per_utente_anno": 1970
      },
      "senza_uscita": {
-      "totale": 5503953,
-      "per_utente_anno": 2202
+      "totale": 4680127,
+      "per_utente_anno": 1872
      }
     }
    }
@@ -1799,18 +1810,18 @@
      "licenze e abbonamenti": 68000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 128855,
+     "gestione interna": 64428,
      "sicurezza e conformità aggiuntive": 25000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 29064,
+     "progetto e integrazione": 110700,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1116514,
+    "ingresso_totale": 1151350,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 42250,
@@ -1825,16 +1836,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 1347954,
-      "per_utente_anno": 54
+      "totale": 1052895,
+      "per_utente_anno": 42
      },
      "prudente": {
-      "totale": 2464468,
-      "per_utente_anno": 99
+      "totale": 2204245,
+      "per_utente_anno": 88
      },
      "senza_uscita": {
-      "totale": 2132545,
-      "per_utente_anno": 85
+      "totale": 1872322,
+      "per_utente_anno": 75
      }
     }
    },
@@ -1843,18 +1854,18 @@
      "licenze e abbonamenti": 100000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 10000,
-     "gestione interna": 312180,
+     "gestione interna": 156090,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 65604,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 465500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8289229,
+    "ingresso_totale": 4102500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 125000,
@@ -1869,16 +1880,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 3204372,
-      "per_utente_anno": 128
+      "totale": 2509487,
+      "per_utente_anno": 100
      },
      "prudente": {
-      "totale": 11493601,
-      "per_utente_anno": 460
+      "totale": 6611987,
+      "per_utente_anno": 264
      },
      "senza_uscita": {
-      "totale": 10725177,
-      "per_utente_anno": 429
+      "totale": 5843563,
+      "per_utente_anno": 234
      }
     }
    },
@@ -1892,13 +1903,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 156090,
+     "progetto e integrazione": 3786568,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 29844590,
+    "ingresso_totale": 22621968,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 300000,
@@ -1917,12 +1928,12 @@
       "per_utente_anno": 564
      },
      "prudente": {
-      "totale": 43939850,
-      "per_utente_anno": 1758
+      "totale": 36717228,
+      "per_utente_anno": 1469
      },
      "senza_uscita": {
-      "totale": 42050298,
-      "per_utente_anno": 1682
+      "totale": 34827677,
+      "per_utente_anno": 1393
      }
     }
    }
@@ -1946,11 +1957,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 726600,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1814050,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 50000,
@@ -1969,12 +1980,12 @@
       "per_utente_anno": 91
      },
      "prudente": {
-      "totale": 4085858,
-      "per_utente_anno": 163
+      "totale": 3445708,
+      "per_utente_anno": 138
      },
      "senza_uscita": {
-      "totale": 3681242,
-      "per_utente_anno": 147
+      "totale": 3041092,
+      "per_utente_anno": 122
      }
     }
    },
@@ -1988,13 +1999,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 1686960,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 577500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 9910585,
+    "ingresso_totale": 4214500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 100000,
@@ -2013,12 +2024,12 @@
       "per_utente_anno": 227
      },
      "prudente": {
-      "totale": 15579996,
-      "per_utente_anno": 623
+      "totale": 9883911,
+      "per_utente_anno": 395
      },
      "senza_uscita": {
-      "totale": 14693445,
-      "per_utente_anno": 588
+      "totale": 8997360,
+      "per_utente_anno": 360
      }
     }
    },
@@ -2032,13 +2043,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 3405600,
+     "progetto e integrazione": 4455224,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 33094100,
+    "ingresso_totale": 23290624,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 300000,
@@ -2057,12 +2068,12 @@
       "per_utente_anno": 811
      },
      "prudente": {
-      "totale": 53368341,
-      "per_utente_anno": 2135
+      "totale": 43564865,
+      "per_utente_anno": 1743
      },
      "senza_uscita": {
-      "totale": 51080132,
-      "per_utente_anno": 2043
+      "totale": 41276655,
+      "per_utente_anno": 1651
      }
     }
    }
@@ -2076,7 +2087,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1052400,
+     "licenze e abbonamenti": 958800,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 333500,
      "gestione interna": 257710,
@@ -2099,28 +2110,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 10247959,
-      "per_utente_anno": 410
+      "totale": 9819298,
+      "per_utente_anno": 393
      },
      "prudente": {
-      "totale": 10247959,
-      "per_utente_anno": 410
+      "totale": 9819298,
+      "per_utente_anno": 393
      },
      "senza_uscita": {
-      "totale": 8339006,
-      "per_utente_anno": 334
+      "totale": 7910345,
+      "per_utente_anno": 316
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1494000,
+     "licenze e abbonamenti": 1079000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 458500,
-     "gestione interna": 374616,
-     "sicurezza e conformità aggiuntive": 1119100
+     "gestione interna": 312180,
+     "sicurezza e conformità aggiuntive": 861650
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -2137,28 +2148,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 27206459,
-      "per_utente_anno": 1088
+      "totale": 24102529,
+      "per_utente_anno": 964
      },
      "prudente": {
-      "totale": 27206459,
-      "per_utente_anno": 1088
+      "totale": 24102529,
+      "per_utente_anno": 964
      },
      "senza_uscita": {
-      "totale": 15341941,
-      "per_utente_anno": 614
+      "totale": 12238011,
+      "per_utente_anno": 490
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1618500,
+     "licenze e abbonamenti": 1522950,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 583500,
      "gestione interna": 740969,
      "sicurezza e conformità aggiuntive": 1177200
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -2175,16 +2186,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 71269958,
-      "per_utente_anno": 2851
+      "totale": 71781307,
+      "per_utente_anno": 2871
      },
      "prudente": {
-      "totale": 71269958,
-      "per_utente_anno": 2851
+      "totale": 71781307,
+      "per_utente_anno": 2871
      },
      "senza_uscita": {
-      "totale": 17838175,
-      "per_utente_anno": 714
+      "totale": 18349524,
+      "per_utente_anno": 734
      }
     }
    }
@@ -2208,11 +2219,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 134940,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1222390,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 50000,
@@ -2231,18 +2242,18 @@
       "per_utente_anno": 74
      },
      "prudente": {
-      "totale": 3065703,
-      "per_utente_anno": 123
+      "totale": 3017213,
+      "per_utente_anno": 121
      },
      "senza_uscita": {
-      "totale": 2682653,
-      "per_utente_anno": 107
+      "totale": 2634163,
+      "per_utente_anno": 105
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 675000,
+     "licenze e abbonamenti": 517500,
      "ospitalità e infrastruttura": 125000,
      "supporto e assistenza": 50000,
      "gestione interna": 312180,
@@ -2250,13 +2261,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 363165,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 542500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8586790,
+    "ingresso_totale": 4179500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 150000,
@@ -2271,16 +2282,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 6693760,
-      "per_utente_anno": 268
+      "totale": 5992598,
+      "per_utente_anno": 240
      },
      "prudente": {
-      "totale": 15280550,
-      "per_utente_anno": 611
+      "totale": 10172098,
+      "per_utente_anno": 407
      },
      "senza_uscita": {
-      "totale": 14317087,
-      "per_utente_anno": 573
+      "totale": 9208635,
+      "per_utente_anno": 368
      }
     }
    },
@@ -2294,13 +2305,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 879780,
+     "progetto e integrazione": 4009454,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 30568280,
+    "ingresso_totale": 22844854,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 400000,
@@ -2319,12 +2330,12 @@
       "per_utente_anno": 816
      },
      "prudente": {
-      "totale": 50973878,
-      "per_utente_anno": 2039
+      "totale": 43250451,
+      "per_utente_anno": 1730
      },
      "senza_uscita": {
-      "totale": 48685668,
-      "per_utente_anno": 1947
+      "totale": 40962241,
+      "per_utente_anno": 1638
      }
     }
    }
@@ -2348,11 +2359,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 342540,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1429990,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 50000,
      "migrazione_e_integrazione": 42000,
@@ -2371,32 +2382,32 @@
       "per_utente_anno": 113
      },
      "prudente": {
-      "totale": 4248642,
-      "per_utente_anno": 170
+      "totale": 3992552,
+      "per_utente_anno": 160
      },
      "senza_uscita": {
-      "totale": 3549066,
-      "per_utente_anno": 142
+      "totale": 3292976,
+      "per_utente_anno": 132
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 900000,
-     "ospitalità e infrastruttura": 650500,
-     "supporto e assistenza": 125000,
+     "ospitalità e infrastruttura": 180000,
+     "supporto e assistenza": 50000,
      "gestione interna": 468270,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 1873228,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 612500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 10096854,
+    "ingresso_totale": 4249500,
     "uscita": {
      "mappatura_e_pianificazione": 125000,
      "migrazione_e_integrazione": 500000,
@@ -2411,36 +2422,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 12028813,
-      "per_utente_anno": 481
+      "totale": 9600344,
+      "per_utente_anno": 384
      },
      "prudente": {
-      "totale": 22125666,
-      "per_utente_anno": 885
+      "totale": 13849844,
+      "per_utente_anno": 554
      },
      "senza_uscita": {
-      "totale": 20197014,
-      "per_utente_anno": 808
+      "totale": 11921192,
+      "per_utente_anno": 477
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 990000,
-     "ospitalità e infrastruttura": 911000,
+     "ospitalità e infrastruttura": 650500,
      "supporto e assistenza": 300000,
      "gestione interna": 1362075,
      "sicurezza e conformità aggiuntive": 1170000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 4446011,
+     "progetto e integrazione": 5121897,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 34134511,
+    "ingresso_totale": 23957297,
     "uscita": {
      "mappatura_e_pianificazione": 300000,
      "migrazione_e_integrazione": 2000000,
@@ -2455,16 +2466,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 28347371,
-      "per_utente_anno": 1134
+      "totale": 27219542,
+      "per_utente_anno": 1089
      },
      "prudente": {
-      "totale": 62481882,
-      "per_utente_anno": 2499
+      "totale": 51176840,
+      "per_utente_anno": 2047
      },
      "senza_uscita": {
-      "totale": 54626249,
-      "per_utente_anno": 2185
+      "totale": 43321206,
+      "per_utente_anno": 1733
      }
     }
    }
@@ -2480,7 +2491,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 500000,
-     "supporto e assistenza": 25000,
+     "supporto e assistenza": 0,
      "gestione interna": 128855,
      "sicurezza e conformità aggiuntive": 25000
     },
@@ -2488,11 +2499,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 228360,
+     "progetto e integrazione": 123000,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1315810,
+    "ingresso_totale": 1163650,
     "uscita": {
      "mappatura_e_pianificazione": 51900,
      "migrazione_e_integrazione": 42250,
@@ -2507,16 +2518,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 3512184,
-      "per_utente_anno": 140
+      "totale": 3397691,
+      "per_utente_anno": 136
      },
      "prudente": {
-      "totale": 4827994,
-      "per_utente_anno": 193
+      "totale": 4561341,
+      "per_utente_anno": 182
      },
      "senza_uscita": {
-      "totale": 4424767,
-      "per_utente_anno": 177
+      "totale": 4158114,
+      "per_utente_anno": 166
      }
     }
    },
@@ -2524,19 +2535,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 604750,
      "ospitalità e infrastruttura": 576500,
-     "supporto e assistenza": 44500,
+     "supporto e assistenza": 0,
      "gestione interna": 312180,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 531861,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 525000,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8755486,
+    "ingresso_totale": 4162000,
     "uscita": {
      "mappatura_e_pianificazione": 117150,
      "migrazione_e_integrazione": 150000,
@@ -2551,16 +2562,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 8406457,
-      "per_utente_anno": 336
+      "totale": 8208351,
+      "per_utente_anno": 328
      },
      "prudente": {
-      "totale": 17161943,
-      "per_utente_anno": 686
+      "totale": 12370351,
+      "per_utente_anno": 495
      },
      "senza_uscita": {
-      "totale": 16158555,
-      "per_utente_anno": 646
+      "totale": 11366963,
+      "per_utente_anno": 455
      }
     }
    },
@@ -2568,19 +2579,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 1544800,
      "ospitalità e infrastruttura": 1181000,
-     "supporto e assistenza": 145000,
+     "supporto e assistenza": 44500,
      "gestione interna": 1089660,
      "sicurezza e conformità aggiuntive": 1170000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 1861728,
+     "progetto e integrazione": 3959924,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 31550228,
+    "ingresso_totale": 22795324,
     "uscita": {
      "mappatura_e_pianificazione": 283800,
      "migrazione_e_integrazione": 450000,
@@ -2595,16 +2606,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 24670364,
-      "per_utente_anno": 987
+      "totale": 24235251,
+      "per_utente_anno": 969
      },
      "prudente": {
-      "totale": 56220592,
-      "per_utente_anno": 2249
+      "totale": 47030575,
+      "per_utente_anno": 1881
      },
      "senza_uscita": {
-      "totale": 53762435,
-      "per_utente_anno": 2150
+      "totale": 44572418,
+      "per_utente_anno": 1783
      }
     }
    }
@@ -2621,18 +2632,18 @@
      "licenze e abbonamenti": 680,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 1289,
+     "gestione interna": 644,
      "sicurezza e conformità aggiuntive": 250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 8512,
+     "progetto e integrazione": 9225,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 19386,
+    "ingresso_totale": 19632,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 422,
@@ -2647,16 +2658,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 16951,
-      "per_utente_anno": 48
+      "totale": 12937,
+      "per_utente_anno": 37
      },
      "prudente": {
-      "totale": 36337,
-      "per_utente_anno": 104
+      "totale": 32568,
+      "per_utente_anno": 93
      },
      "senza_uscita": {
-      "totale": 33208,
-      "per_utente_anno": 95
+      "totale": 29440,
+      "per_utente_anno": 84
      }
     }
    },
@@ -2665,18 +2676,18 @@
      "licenze e abbonamenti": 1000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 100,
-     "gestione interna": 3122,
+     "gestione interna": 1561,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 19213,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 32375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 101449,
+    "ingresso_totale": 68745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1250,
@@ -2691,16 +2702,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 39947,
-      "per_utente_anno": 114
+      "totale": 30578,
+      "per_utente_anno": 87
      },
      "prudente": {
-      "totale": 141395,
-      "per_utente_anno": 404
+      "totale": 99323,
+      "per_utente_anno": 284
      },
      "senza_uscita": {
-      "totale": 134291,
-      "per_utente_anno": 384
+      "totale": 92218,
+      "per_utente_anno": 263
      }
     }
    },
@@ -2714,13 +2725,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 43705,
+     "progetto e integrazione": 111418,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 340590,
+    "ingresso_totale": 299772,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 3000,
@@ -2739,12 +2750,12 @@
       "per_utente_anno": 515
      },
      "prudente": {
-      "totale": 520859,
-      "per_utente_anno": 1488
+      "totale": 480041,
+      "per_utente_anno": 1372
      },
      "senza_uscita": {
-      "totale": 503720,
-      "per_utente_anno": 1439
+      "totale": 462902,
+      "per_utente_anno": 1323
      }
     }
    }
@@ -2768,11 +2779,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 315552,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 326426,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 500,
@@ -2791,12 +2802,12 @@
       "per_utente_anno": 83
      },
      "prudente": {
-      "totale": 355642,
-      "per_utente_anno": 1016
+      "totale": 71397,
+      "per_utente_anno": 204
      },
      "senza_uscita": {
-      "totale": 351828,
-      "per_utente_anno": 1005
+      "totale": 67583,
+      "per_utente_anno": 193
      }
     }
    },
@@ -2810,13 +2821,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 759132,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 144375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 841368,
+    "ingresso_totale": 180745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1000,
@@ -2835,12 +2846,12 @@
       "per_utente_anno": 208
      },
      "prudente": {
-      "totale": 914049,
-      "per_utente_anno": 2612
+      "totale": 253425,
+      "per_utente_anno": 724
      },
      "senza_uscita": {
-      "totale": 905852,
-      "per_utente_anno": 2588
+      "totale": 245229,
+      "per_utente_anno": 701
      }
     }
    },
@@ -2854,13 +2865,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 1719828,
+     "progetto e integrazione": 780073,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 2016713,
+    "ingresso_totale": 968427,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 3000,
@@ -2879,12 +2890,12 @@
       "per_utente_anno": 746
      },
      "prudente": {
-      "totale": 2277852,
-      "per_utente_anno": 6508
+      "totale": 1229566,
+      "per_utente_anno": 3513
      },
      "senza_uscita": {
-      "totale": 2257097,
-      "per_utente_anno": 6449
+      "totale": 1208811,
+      "per_utente_anno": 3454
      }
     }
    }
@@ -2898,7 +2909,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 10524,
+     "licenze e abbonamenti": 9588,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 3335,
      "gestione interna": 2577,
@@ -2921,28 +2932,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 131438,
-      "per_utente_anno": 376
+      "totale": 125607,
+      "per_utente_anno": 359
      },
      "prudente": {
-      "totale": 131438,
-      "per_utente_anno": 376
+      "totale": 125607,
+      "per_utente_anno": 359
      },
      "senza_uscita": {
-      "totale": 113445,
-      "per_utente_anno": 324
+      "totale": 107613,
+      "per_utente_anno": 307
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 14940,
+     "licenze e abbonamenti": 10790,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 4585,
-     "gestione interna": 3746,
-     "sicurezza e conformità aggiuntive": 11191
+     "gestione interna": 3122,
+     "sicurezza e conformità aggiuntive": 8616
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -2959,28 +2970,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 316538,
-      "per_utente_anno": 904
+      "totale": 275796,
+      "per_utente_anno": 788
      },
      "prudente": {
-      "totale": 316538,
-      "per_utente_anno": 904
+      "totale": 275796,
+      "per_utente_anno": 788
      },
      "senza_uscita": {
-      "totale": 206844,
-      "per_utente_anno": 591
+      "totale": 166102,
+      "per_utente_anno": 475
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 16185,
+     "licenze e abbonamenti": 15229,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 5835,
      "gestione interna": 7410,
      "sicurezza e conformità aggiuntive": 11772
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -2997,16 +3008,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 723050,
-      "per_utente_anno": 2066
+      "totale": 736228,
+      "per_utente_anno": 2104
      },
      "prudente": {
-      "totale": 723050,
-      "per_utente_anno": 2066
+      "totale": 736228,
+      "per_utente_anno": 2104
      },
      "senza_uscita": {
-      "totale": 238408,
-      "per_utente_anno": 681
+      "totale": 251586,
+      "per_utente_anno": 719
      }
     }
    }
@@ -3030,11 +3041,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 32178,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 43052,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 500,
@@ -3053,18 +3064,18 @@
       "per_utente_anno": 67
      },
      "prudente": {
-      "totale": 66529,
-      "per_utente_anno": 190
+      "totale": 65658,
+      "per_utente_anno": 188
      },
      "senza_uscita": {
-      "totale": 62918,
-      "per_utente_anno": 180
+      "totale": 62047,
+      "per_utente_anno": 177
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 6750,
+     "licenze e abbonamenti": 5175,
      "ospitalità e infrastruttura": 1250,
      "supporto e assistenza": 500,
      "gestione interna": 3122,
@@ -3072,13 +3083,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 73219,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 109375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 155455,
+    "ingresso_totale": 145745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1500,
@@ -3093,16 +3104,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 86165,
-      "per_utente_anno": 246
+      "totale": 76712,
+      "per_utente_anno": 219
      },
      "prudente": {
-      "totale": 241620,
-      "per_utente_anno": 690
+      "totale": 222457,
+      "per_utente_anno": 636
      },
      "senza_uscita": {
-      "totale": 232712,
-      "per_utente_anno": 665
+      "totale": 213549,
+      "per_utente_anno": 610
      }
     }
    },
@@ -3116,13 +3127,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 177375,
+     "progetto e integrazione": 334303,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 474260,
+    "ingresso_totale": 522657,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 4000,
@@ -3141,12 +3152,12 @@
       "per_utente_anno": 751
      },
      "prudente": {
-      "totale": 737155,
-      "per_utente_anno": 2106
+      "totale": 785552,
+      "per_utente_anno": 2244
      },
      "senza_uscita": {
-      "totale": 716400,
-      "per_utente_anno": 2047
+      "totale": 764797,
+      "per_utente_anno": 2185
      }
     }
    }
@@ -3170,11 +3181,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 34254,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 45128,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 500,
      "migrazione_e_integrazione": 420,
@@ -3193,32 +3204,32 @@
       "per_utente_anno": 101
      },
      "prudente": {
-      "totale": 80551,
-      "per_utente_anno": 230
+      "totale": 77604,
+      "per_utente_anno": 222
      },
      "senza_uscita": {
-      "totale": 73957,
-      "per_utente_anno": 211
+      "totale": 71010,
+      "per_utente_anno": 203
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 9000,
-     "ospitalità e infrastruttura": 6505,
-     "supporto e assistenza": 1250,
+     "ospitalità e infrastruttura": 1800,
+     "supporto e assistenza": 500,
      "gestione interna": 4683,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 134711,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 179375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 216947,
+    "ingresso_totale": 215745,
     "uscita": {
      "mappatura_e_pianificazione": 1250,
      "migrazione_e_integrazione": 5000,
@@ -3233,36 +3244,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 154004,
-      "per_utente_anno": 440
+      "totale": 121263,
+      "per_utente_anno": 346
      },
      "prudente": {
-      "totale": 370951,
-      "per_utente_anno": 1060
+      "totale": 337008,
+      "per_utente_anno": 963
      },
      "senza_uscita": {
-      "totale": 353120,
-      "per_utente_anno": 1009
+      "totale": 319177,
+      "per_utente_anno": 912
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 9900,
-     "ospitalità e infrastruttura": 9110,
+     "ospitalità e infrastruttura": 6505,
      "supporto e assistenza": 3000,
      "gestione interna": 13621,
      "sicurezza e conformità aggiuntive": 11700
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 844078,
+     "progetto e integrazione": 1446747,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 1140963,
+    "ingresso_totale": 1635101,
     "uscita": {
      "mappatura_e_pianificazione": 3000,
      "migrazione_e_integrazione": 20000,
@@ -3277,16 +3288,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 345126,
-      "per_utente_anno": 986
+      "totale": 330053,
+      "per_utente_anno": 943
      },
      "prudente": {
-      "totale": 1486089,
-      "per_utente_anno": 4246
+      "totale": 1965153,
+      "per_utente_anno": 5615
      },
      "senza_uscita": {
-      "totale": 1414836,
-      "per_utente_anno": 4042
+      "totale": 1893900,
+      "per_utente_anno": 5411
      }
     }
    }
@@ -3302,7 +3313,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 5000,
-     "supporto e assistenza": 250,
+     "supporto e assistenza": 0,
      "gestione interna": 1289,
      "sicurezza e conformità aggiuntive": 250
     },
@@ -3310,11 +3321,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 22836,
+     "progetto e integrazione": 21525,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 33710,
+    "ingresso_totale": 31932,
     "uscita": {
      "mappatura_e_pianificazione": 519,
      "migrazione_e_integrazione": 422,
@@ -3329,16 +3340,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 46095,
-      "per_utente_anno": 132
+      "totale": 44538,
+      "per_utente_anno": 127
      },
      "prudente": {
-      "totale": 79806,
-      "per_utente_anno": 228
+      "totale": 76469,
+      "per_utente_anno": 218
      },
      "senza_uscita": {
-      "totale": 76005,
-      "per_utente_anno": 217
+      "totale": 72669,
+      "per_utente_anno": 208
      }
     }
    },
@@ -3346,19 +3357,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 6048,
      "ospitalità e infrastruttura": 5765,
-     "supporto e assistenza": 445,
+     "supporto e assistenza": 0,
      "gestione interna": 3122,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 63308,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 91875,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 145544,
+    "ingresso_totale": 128245,
     "uscita": {
      "mappatura_e_pianificazione": 1172,
      "migrazione_e_integrazione": 1500,
@@ -3373,16 +3384,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 109087,
-      "per_utente_anno": 312
+      "totale": 106416,
+      "per_utente_anno": 304
      },
      "prudente": {
-      "totale": 254631,
-      "per_utente_anno": 728
+      "totale": 234661,
+      "per_utente_anno": 670
      },
      "senza_uscita": {
-      "totale": 245354,
-      "per_utente_anno": 701
+      "totale": 225384,
+      "per_utente_anno": 644
      }
     }
    },
@@ -3390,19 +3401,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 15448,
      "ospitalità e infrastruttura": 11810,
-     "supporto e assistenza": 1450,
+     "supporto e assistenza": 445,
      "gestione interna": 10897,
      "sicurezza e conformità aggiuntive": 11700
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 159098,
+     "progetto e integrazione": 284773,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 455983,
+    "ingresso_totale": 473127,
     "uscita": {
      "mappatura_e_pianificazione": 2838,
      "migrazione_e_integrazione": 4500,
@@ -3417,16 +3428,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 319164,
-      "per_utente_anno": 912
+      "totale": 313348,
+      "per_utente_anno": 895
      },
      "prudente": {
-      "totale": 775147,
-      "per_utente_anno": 2215
+      "totale": 786475,
+      "per_utente_anno": 2247
      },
      "senza_uscita": {
-      "totale": 752851,
-      "per_utente_anno": 2151
+      "totale": 764179,
+      "per_utente_anno": 2183
      }
     }
    }
@@ -3443,18 +3454,18 @@
      "licenze e abbonamenti": 6800,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 12886,
+     "gestione interna": 6443,
      "sicurezza e conformità aggiuntive": 2500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 10380,
+     "progetto e integrazione": 18450,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 119125,
+    "ingresso_totale": 122515,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 4225,
@@ -3469,16 +3480,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 169509,
-      "per_utente_anno": 48
+      "totale": 129369,
+      "per_utente_anno": 37
      },
      "prudente": {
-      "totale": 288634,
-      "per_utente_anno": 82
+      "totale": 251884,
+      "per_utente_anno": 72
      },
      "senza_uscita": {
-      "totale": 257347,
-      "per_utente_anno": 74
+      "totale": 220597,
+      "per_utente_anno": 63
      }
     }
    },
@@ -3487,18 +3498,18 @@
      "licenze e abbonamenti": 10000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 1000,
-     "gestione interna": 31218,
+     "gestione interna": 15609,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 23430,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 71750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 845792,
+    "ingresso_totale": 435450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 12500,
@@ -3513,16 +3524,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 399466,
-      "per_utente_anno": 114
+      "totale": 305779,
+      "per_utente_anno": 87
      },
      "prudente": {
-      "totale": 1245258,
-      "per_utente_anno": 356
+      "totale": 741229,
+      "per_utente_anno": 212
      },
      "senza_uscita": {
-      "totale": 1174213,
-      "per_utente_anno": 335
+      "totale": 670184,
+      "per_utente_anno": 191
      }
     }
    },
@@ -3536,13 +3547,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 53922,
+     "progetto e integrazione": 445522,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3022772,
+    "ingresso_totale": 2329062,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 30000,
@@ -3561,12 +3572,12 @@
       "per_utente_anno": 515
      },
      "prudente": {
-      "totale": 4825461,
-      "per_utente_anno": 1379
+      "totale": 4131751,
+      "per_utente_anno": 1181
      },
      "senza_uscita": {
-      "totale": 4654073,
-      "per_utente_anno": 1330
+      "totale": 3960363,
+      "per_utente_anno": 1132
      }
     }
    }
@@ -3590,11 +3601,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 352920,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 461665,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 5000,
@@ -3613,12 +3624,12 @@
       "per_utente_anno": 83
      },
      "prudente": {
-      "totale": 753819,
-      "per_utente_anno": 215
+      "totale": 437219,
+      "per_utente_anno": 125
      },
      "senza_uscita": {
-      "totale": 715680,
-      "per_utente_anno": 204
+      "totale": 399080,
+      "per_utente_anno": 114
      }
     }
    },
@@ -3632,13 +3643,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 843480,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 183750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 1665842,
+    "ingresso_totale": 547450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 10000,
@@ -3657,12 +3668,12 @@
       "per_utente_anno": 208
      },
      "prudente": {
-      "totale": 2392646,
-      "per_utente_anno": 684
+      "totale": 1274253,
+      "per_utente_anno": 364
      },
      "senza_uscita": {
-      "totale": 2310679,
-      "per_utente_anno": 660
+      "totale": 1192287,
+      "per_utente_anno": 341
      }
     }
    },
@@ -3676,13 +3687,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 1873080,
+     "progetto e integrazione": 1114177,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 4841930,
+    "ingresso_totale": 2997717,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 30000,
@@ -3701,12 +3712,12 @@
       "per_utente_anno": 746
      },
      "prudente": {
-      "totale": 7453322,
-      "per_utente_anno": 2130
+      "totale": 5609109,
+      "per_utente_anno": 1603
      },
      "senza_uscita": {
-      "totale": 7245775,
-      "per_utente_anno": 2070
+      "totale": 5401562,
+      "per_utente_anno": 1543
      }
     }
    }
@@ -3720,7 +3731,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 105240,
+     "licenze e abbonamenti": 95880,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 33350,
      "gestione interna": 25771,
@@ -3743,28 +3754,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 1314384,
-      "per_utente_anno": 376
+      "totale": 1256069,
+      "per_utente_anno": 359
      },
      "prudente": {
-      "totale": 1314384,
-      "per_utente_anno": 376
+      "totale": 1256069,
+      "per_utente_anno": 359
      },
      "senza_uscita": {
-      "totale": 1134447,
-      "per_utente_anno": 324
+      "totale": 1076132,
+      "per_utente_anno": 307
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 149400,
+     "licenze e abbonamenti": 107900,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 45850,
-     "gestione interna": 37462,
-     "sicurezza e conformità aggiuntive": 111910
+     "gestione interna": 31218,
+     "sicurezza e conformità aggiuntive": 86165
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -3781,28 +3792,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 3165379,
-      "per_utente_anno": 904
+      "totale": 2757958,
+      "per_utente_anno": 788
      },
      "prudente": {
-      "totale": 3165379,
-      "per_utente_anno": 904
+      "totale": 2757958,
+      "per_utente_anno": 788
      },
      "senza_uscita": {
-      "totale": 2068438,
-      "per_utente_anno": 591
+      "totale": 1661016,
+      "per_utente_anno": 475
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 161850,
+     "licenze e abbonamenti": 152295,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 58350,
      "gestione interna": 74097,
      "sicurezza e conformità aggiuntive": 117720
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -3819,16 +3830,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 7230504,
-      "per_utente_anno": 2066
+      "totale": 7362285,
+      "per_utente_anno": 2104
      },
      "prudente": {
-      "totale": 7230504,
-      "per_utente_anno": 2066
+      "totale": 7362285,
+      "per_utente_anno": 2104
      },
      "senza_uscita": {
-      "totale": 2384084,
-      "per_utente_anno": 681
+      "totale": 2515864,
+      "per_utente_anno": 719
      }
     }
    }
@@ -3852,11 +3863,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 41520,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 150265,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 5000,
@@ -3875,18 +3886,18 @@
       "per_utente_anno": 67
      },
      "prudente": {
-      "totale": 385027,
-      "per_utente_anno": 110
+      "totale": 379827,
+      "per_utente_anno": 109
      },
      "senza_uscita": {
-      "totale": 348921,
-      "per_utente_anno": 100
+      "totale": 343721,
+      "per_utente_anno": 98
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 67500,
+     "licenze e abbonamenti": 51750,
      "ospitalità e infrastruttura": 12500,
      "supporto e assistenza": 5000,
      "gestione interna": 31218,
@@ -3894,13 +3905,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 99578,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 148750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 921940,
+    "ingresso_totale": 512450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 15000,
@@ -3915,16 +3926,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 861650,
-      "per_utente_anno": 246
+      "totale": 767118,
+      "per_utente_anno": 219
      },
      "prudente": {
-      "totale": 1783590,
-      "per_utente_anno": 510
+      "totale": 1279568,
+      "per_utente_anno": 366
      },
      "senza_uscita": {
-      "totale": 1694512,
-      "per_utente_anno": 484
+      "totale": 1190490,
+      "per_utente_anno": 340
      }
     }
    },
@@ -3938,13 +3949,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 241230,
+     "progetto e integrazione": 668407,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3210080,
+    "ingresso_totale": 2551947,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 40000,
@@ -3963,12 +3974,12 @@
       "per_utente_anno": 751
      },
      "prudente": {
-      "totale": 5839028,
-      "per_utente_anno": 1668
+      "totale": 5180895,
+      "per_utente_anno": 1480
      },
      "senza_uscita": {
-      "totale": 5631481,
-      "per_utente_anno": 1609
+      "totale": 4973348,
+      "per_utente_anno": 1421
      }
     }
    }
@@ -3992,11 +4003,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 62280,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 171025,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 5000,
      "migrazione_e_integrazione": 4200,
@@ -4015,32 +4026,32 @@
       "per_utente_anno": 101
      },
      "prudente": {
-      "totale": 525248,
-      "per_utente_anno": 150
+      "totale": 499288,
+      "per_utente_anno": 143
      },
      "senza_uscita": {
-      "totale": 459306,
-      "per_utente_anno": 131
+      "totale": 433346,
+      "per_utente_anno": 124
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 90000,
-     "ospitalità e infrastruttura": 65050,
-     "supporto e assistenza": 12500,
+     "ospitalità e infrastruttura": 18000,
+     "supporto e assistenza": 5000,
      "gestione interna": 46827,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 292758,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 218750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 1115120,
+    "ingresso_totale": 582450,
     "uscita": {
      "mappatura_e_pianificazione": 12500,
      "migrazione_e_integrazione": 50000,
@@ -4055,36 +4066,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 1540043,
-      "per_utente_anno": 440
+      "totale": 1212631,
+      "per_utente_anno": 346
      },
      "prudente": {
-      "totale": 2655163,
-      "per_utente_anno": 759
+      "totale": 1795081,
+      "per_utente_anno": 513
      },
      "senza_uscita": {
-      "totale": 2476849,
-      "per_utente_anno": 708
+      "totale": 1616766,
+      "per_utente_anno": 462
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 99000,
-     "ospitalità e infrastruttura": 91100,
+     "ospitalità e infrastruttura": 65050,
      "supporto e assistenza": 30000,
      "gestione interna": 136208,
      "sicurezza e conformità aggiuntive": 117000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 1171526,
+     "progetto e integrazione": 1780851,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 4140376,
+    "ingresso_totale": 3664391,
     "uscita": {
      "mappatura_e_pianificazione": 30000,
      "migrazione_e_integrazione": 200000,
@@ -4099,16 +4110,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 3451263,
-      "per_utente_anno": 986
+      "totale": 3300528,
+      "per_utente_anno": 943
      },
      "prudente": {
-      "totale": 7591639,
-      "per_utente_anno": 2169
+      "totale": 6964919,
+      "per_utente_anno": 1990
      },
      "senza_uscita": {
-      "totale": 6879110,
-      "per_utente_anno": 1965
+      "totale": 6252390,
+      "per_utente_anno": 1786
      }
     }
    }
@@ -4124,7 +4135,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 50000,
-     "supporto e assistenza": 2500,
+     "supporto e assistenza": 0,
      "gestione interna": 12886,
      "sicurezza e conformità aggiuntive": 2500
     },
@@ -4132,11 +4143,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 41520,
+     "progetto e integrazione": 30750,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 150265,
+    "ingresso_totale": 134815,
     "uscita": {
      "mappatura_e_pianificazione": 5190,
      "migrazione_e_integrazione": 4225,
@@ -4151,16 +4162,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 460954,
-      "per_utente_anno": 132
+      "totale": 445378,
+      "per_utente_anno": 127
      },
      "prudente": {
-      "totale": 611219,
-      "per_utente_anno": 175
+      "totale": 580193,
+      "per_utente_anno": 166
      },
      "senza_uscita": {
-      "totale": 573211,
-      "per_utente_anno": 164
+      "totale": 542185,
+      "per_utente_anno": 155
      }
     }
    },
@@ -4168,19 +4179,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 60475,
      "ospitalità e infrastruttura": 57650,
-     "supporto e assistenza": 4450,
+     "supporto e assistenza": 0,
      "gestione interna": 31218,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 105904,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 131250,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 928266,
+    "ingresso_totale": 494950,
     "uscita": {
      "mappatura_e_pianificazione": 11715,
      "migrazione_e_integrazione": 15000,
@@ -4195,16 +4206,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 1090869,
-      "per_utente_anno": 312
+      "totale": 1064159,
+      "per_utente_anno": 304
      },
      "prudente": {
-      "totale": 2019135,
-      "per_utente_anno": 577
+      "totale": 1559109,
+      "per_utente_anno": 445
      },
      "senza_uscita": {
-      "totale": 1926366,
-      "per_utente_anno": 550
+      "totale": 1466341,
+      "per_utente_anno": 419
      }
     }
    },
@@ -4212,19 +4223,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 154480,
      "ospitalità e infrastruttura": 118100,
-     "supporto e assistenza": 14500,
+     "supporto e assistenza": 4450,
      "gestione interna": 108966,
      "sicurezza e conformità aggiuntive": 117000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 313883,
+     "progetto e integrazione": 618877,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3282733,
+    "ingresso_totale": 2502417,
     "uscita": {
      "mappatura_e_pianificazione": 28380,
      "migrazione_e_integrazione": 45000,
@@ -4239,16 +4250,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 3191638,
-      "per_utente_anno": 912
+      "totale": 3133485,
+      "per_utente_anno": 895
      },
      "prudente": {
-      "totale": 6474371,
-      "per_utente_anno": 1850
+      "totale": 5635902,
+      "per_utente_anno": 1610
      },
      "senza_uscita": {
-      "totale": 6251409,
-      "per_utente_anno": 1786
+      "totale": 5412940,
+      "per_utente_anno": 1547
      }
     }
    }
@@ -4265,18 +4276,18 @@
      "licenze e abbonamenti": 68000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 128855,
+     "gestione interna": 64428,
      "sicurezza e conformità aggiuntive": 25000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 29064,
+     "progetto e integrazione": 110700,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1116514,
+    "ingresso_totale": 1151350,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 42250,
@@ -4291,16 +4302,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 1695089,
-      "per_utente_anno": 48
+      "totale": 1293687,
+      "per_utente_anno": 37
      },
      "prudente": {
-      "totale": 2811603,
-      "per_utente_anno": 80
+      "totale": 2445037,
+      "per_utente_anno": 70
      },
      "senza_uscita": {
-      "totale": 2498733,
-      "per_utente_anno": 71
+      "totale": 2132168,
+      "per_utente_anno": 61
      }
     }
    },
@@ -4309,18 +4320,18 @@
      "licenze e abbonamenti": 100000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 10000,
-     "gestione interna": 312180,
+     "gestione interna": 156090,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 65604,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 465500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8289229,
+    "ingresso_totale": 4102500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 125000,
@@ -4335,16 +4346,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 3994655,
-      "per_utente_anno": 114
+      "totale": 3057795,
+      "per_utente_anno": 87
      },
      "prudente": {
-      "totale": 12283884,
-      "per_utente_anno": 351
+      "totale": 7160295,
+      "per_utente_anno": 205
      },
      "senza_uscita": {
-      "totale": 11573433,
-      "per_utente_anno": 331
+      "totale": 6449844,
+      "per_utente_anno": 184
      }
     }
    },
@@ -4358,13 +4369,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 156090,
+     "progetto e integrazione": 3786568,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 29844590,
+    "ingresso_totale": 22621968,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 300000,
@@ -4383,12 +4394,12 @@
       "per_utente_anno": 515
      },
      "prudente": {
-      "totale": 47871477,
-      "per_utente_anno": 1368
+      "totale": 40648855,
+      "per_utente_anno": 1161
      },
      "senza_uscita": {
-      "totale": 46157598,
-      "per_utente_anno": 1319
+      "totale": 38934976,
+      "per_utente_anno": 1112
      }
     }
    }
@@ -4412,11 +4423,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 726600,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1814050,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 50000,
@@ -4435,12 +4446,12 @@
       "per_utente_anno": 83
      },
      "prudente": {
-      "totale": 4735587,
-      "per_utente_anno": 135
+      "totale": 4095437,
+      "per_utente_anno": 117
      },
      "senza_uscita": {
-      "totale": 4354199,
-      "per_utente_anno": 124
+      "totale": 3714049,
+      "per_utente_anno": 106
      }
     }
    },
@@ -4454,13 +4465,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 1686960,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 577500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 9910585,
+    "ingresso_totale": 4214500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 100000,
@@ -4479,12 +4490,12 @@
       "per_utente_anno": 208
      },
      "prudente": {
-      "totale": 17178619,
-      "per_utente_anno": 491
+      "totale": 11482534,
+      "per_utente_anno": 328
      },
      "senza_uscita": {
-      "totale": 16358952,
-      "per_utente_anno": 467
+      "totale": 10662867,
+      "per_utente_anno": 305
      }
     }
    },
@@ -4498,13 +4509,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 3405600,
+     "progetto e integrazione": 4455224,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 33094100,
+    "ingresso_totale": 23290624,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 300000,
@@ -4523,12 +4534,12 @@
       "per_utente_anno": 746
      },
      "prudente": {
-      "totale": 59208020,
-      "per_utente_anno": 1692
+      "totale": 49404544,
+      "per_utente_anno": 1412
      },
      "senza_uscita": {
-      "totale": 57132547,
-      "per_utente_anno": 1632
+      "totale": 47329070,
+      "per_utente_anno": 1352
      }
     }
    }
@@ -4542,7 +4553,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1052400,
+     "licenze e abbonamenti": 958800,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 333500,
      "gestione interna": 257710,
@@ -4565,28 +4576,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 13143845,
-      "per_utente_anno": 376
+      "totale": 12560690,
+      "per_utente_anno": 359
      },
      "prudente": {
-      "totale": 13143845,
-      "per_utente_anno": 376
+      "totale": 12560690,
+      "per_utente_anno": 359
      },
      "senza_uscita": {
-      "totale": 11344473,
-      "per_utente_anno": 324
+      "totale": 10761319,
+      "per_utente_anno": 307
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1494000,
+     "licenze e abbonamenti": 1079000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 458500,
-     "gestione interna": 374616,
-     "sicurezza e conformità aggiuntive": 1119100
+     "gestione interna": 312180,
+     "sicurezza e conformità aggiuntive": 861650
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -4603,28 +4614,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 31653790,
-      "per_utente_anno": 904
+      "totale": 27579577,
+      "per_utente_anno": 788
      },
      "prudente": {
-      "totale": 31653790,
-      "per_utente_anno": 904
+      "totale": 27579577,
+      "per_utente_anno": 788
      },
      "senza_uscita": {
-      "totale": 20684377,
-      "per_utente_anno": 591
+      "totale": 16610164,
+      "per_utente_anno": 475
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1618500,
+     "licenze e abbonamenti": 1522950,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 583500,
      "gestione interna": 740969,
      "sicurezza e conformità aggiuntive": 1177200
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -4641,16 +4652,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 72305038,
-      "per_utente_anno": 2066
+      "totale": 73622846,
+      "per_utente_anno": 2104
      },
      "prudente": {
-      "totale": 72305038,
-      "per_utente_anno": 2066
+      "totale": 73622846,
+      "per_utente_anno": 2104
      },
      "senza_uscita": {
-      "totale": 23840835,
-      "per_utente_anno": 681
+      "totale": 25158643,
+      "per_utente_anno": 719
      }
     }
    }
@@ -4674,11 +4685,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 134940,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1222390,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 50000,
@@ -4697,18 +4708,18 @@
       "per_utente_anno": 67
      },
      "prudente": {
-      "totale": 3570008,
-      "per_utente_anno": 102
+      "totale": 3521518,
+      "per_utente_anno": 101
      },
      "senza_uscita": {
-      "totale": 3208947,
-      "per_utente_anno": 92
+      "totale": 3160457,
+      "per_utente_anno": 90
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 675000,
+     "licenze e abbonamenti": 517500,
      "ospitalità e infrastruttura": 125000,
      "supporto e assistenza": 50000,
      "gestione interna": 312180,
@@ -4716,13 +4727,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 363165,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 542500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8586790,
+    "ingresso_totale": 4179500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 150000,
@@ -4737,16 +4748,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 8616500,
-      "per_utente_anno": 246
+      "totale": 7671177,
+      "per_utente_anno": 219
      },
      "prudente": {
-      "totale": 17203290,
-      "per_utente_anno": 492
+      "totale": 11850677,
+      "per_utente_anno": 339
      },
      "senza_uscita": {
-      "totale": 16312515,
-      "per_utente_anno": 466
+      "totale": 10959901,
+      "per_utente_anno": 313
      }
     }
    },
@@ -4760,13 +4771,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 879780,
+     "progetto e integrazione": 4009454,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 30568280,
+    "ingresso_totale": 22844854,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 400000,
@@ -4785,12 +4796,12 @@
       "per_utente_anno": 751
      },
      "prudente": {
-      "totale": 56857759,
-      "per_utente_anno": 1625
+      "totale": 49134333,
+      "per_utente_anno": 1404
      },
      "senza_uscita": {
-      "totale": 54782285,
-      "per_utente_anno": 1565
+      "totale": 47058859,
+      "per_utente_anno": 1345
      }
     }
    }
@@ -4814,11 +4825,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 342540,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1429990,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 50000,
      "migrazione_e_integrazione": 42000,
@@ -4837,32 +4848,32 @@
       "per_utente_anno": 101
      },
      "prudente": {
-      "totale": 4972221,
-      "per_utente_anno": 142
+      "totale": 4716131,
+      "per_utente_anno": 135
      },
      "senza_uscita": {
-      "totale": 4312804,
-      "per_utente_anno": 123
+      "totale": 4056714,
+      "per_utente_anno": 116
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 900000,
-     "ospitalità e infrastruttura": 650500,
-     "supporto e assistenza": 125000,
+     "ospitalità e infrastruttura": 180000,
+     "supporto e assistenza": 50000,
      "gestione interna": 468270,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 1873228,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 612500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 10096854,
+    "ingresso_totale": 4249500,
     "uscita": {
      "mappatura_e_pianificazione": 125000,
      "migrazione_e_integrazione": 500000,
@@ -4877,36 +4888,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 15400429,
-      "per_utente_anno": 440
+      "totale": 12126308,
+      "per_utente_anno": 346
      },
      "prudente": {
-      "totale": 25497282,
-      "per_utente_anno": 728
+      "totale": 16375808,
+      "per_utente_anno": 468
      },
      "senza_uscita": {
-      "totale": 23714135,
-      "per_utente_anno": 678
+      "totale": 14592661,
+      "per_utente_anno": 417
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 990000,
-     "ospitalità e infrastruttura": 911000,
+     "ospitalità e infrastruttura": 650500,
      "supporto e assistenza": 300000,
      "gestione interna": 1362075,
      "sicurezza e conformità aggiuntive": 1170000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 4446011,
+     "progetto e integrazione": 5121897,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 34134511,
+    "ingresso_totale": 23957297,
     "uscita": {
      "mappatura_e_pianificazione": 300000,
      "migrazione_e_integrazione": 2000000,
@@ -4921,16 +4932,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 34512630,
-      "per_utente_anno": 986
+      "totale": 33005280,
+      "per_utente_anno": 943
      },
      "prudente": {
-      "totale": 68647141,
-      "per_utente_anno": 1961
+      "totale": 56962577,
+      "per_utente_anno": 1628
      },
      "senza_uscita": {
-      "totale": 61521850,
-      "per_utente_anno": 1758
+      "totale": 49837286,
+      "per_utente_anno": 1424
      }
     }
    }
@@ -4946,7 +4957,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 500000,
-     "supporto e assistenza": 25000,
+     "supporto e assistenza": 0,
      "gestione interna": 128855,
      "sicurezza e conformità aggiuntive": 25000
     },
@@ -4954,11 +4965,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 228360,
+     "progetto e integrazione": 123000,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1315810,
+    "ingresso_totale": 1163650,
     "uscita": {
      "mappatura_e_pianificazione": 51900,
      "migrazione_e_integrazione": 42250,
@@ -4973,16 +4984,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 4609538,
-      "per_utente_anno": 132
+      "totale": 4453781,
+      "per_utente_anno": 127
      },
      "prudente": {
-      "totale": 5925348,
-      "per_utente_anno": 169
+      "totale": 5617431,
+      "per_utente_anno": 160
      },
      "senza_uscita": {
-      "totale": 5545269,
-      "per_utente_anno": 158
+      "totale": 5237352,
+      "per_utente_anno": 150
      }
     }
    },
@@ -4990,19 +5001,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 604750,
      "ospitalità e infrastruttura": 576500,
-     "supporto e assistenza": 44500,
+     "supporto e assistenza": 0,
      "gestione interna": 312180,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 531861,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 525000,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8755486,
+    "ingresso_totale": 4162000,
     "uscita": {
      "mappatura_e_pianificazione": 117150,
      "migrazione_e_integrazione": 150000,
@@ -5017,16 +5028,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 10908685,
-      "per_utente_anno": 312
+      "totale": 10641594,
+      "per_utente_anno": 304
      },
      "prudente": {
-      "totale": 19664171,
-      "per_utente_anno": 562
+      "totale": 14803594,
+      "per_utente_anno": 423
      },
      "senza_uscita": {
-      "totale": 18736483,
-      "per_utente_anno": 535
+      "totale": 13875905,
+      "per_utente_anno": 396
      }
     }
    },
@@ -5034,19 +5045,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 1544800,
      "ospitalità e infrastruttura": 1181000,
-     "supporto e assistenza": 145000,
+     "supporto e assistenza": 44500,
      "gestione interna": 1089660,
      "sicurezza e conformità aggiuntive": 1170000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 1861728,
+     "progetto e integrazione": 3959924,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 31550228,
+    "ingresso_totale": 22795324,
     "uscita": {
      "mappatura_e_pianificazione": 283800,
      "migrazione_e_integrazione": 450000,
@@ -5061,16 +5072,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 31916378,
-      "per_utente_anno": 912
+      "totale": 31334847,
+      "per_utente_anno": 895
      },
      "prudente": {
-      "totale": 63466606,
-      "per_utente_anno": 1813
+      "totale": 54130171,
+      "per_utente_anno": 1547
      },
      "senza_uscita": {
-      "totale": 61236985,
-      "per_utente_anno": 1750
+      "totale": 51900550,
+      "per_utente_anno": 1483
      }
     }
    }
@@ -5087,18 +5098,18 @@
      "licenze e abbonamenti": 680,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 1289,
+     "gestione interna": 644,
      "sicurezza e conformità aggiuntive": 250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 8512,
+     "progetto e integrazione": 9225,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 19386,
+    "ingresso_totale": 19632,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 422,
@@ -5113,16 +5124,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 21788,
-      "per_utente_anno": 44
+      "totale": 16292,
+      "per_utente_anno": 33
      },
      "prudente": {
-      "totale": 41174,
-      "per_utente_anno": 82
+      "totale": 35924,
+      "per_utente_anno": 72
      },
      "senza_uscita": {
-      "totale": 38311,
-      "per_utente_anno": 77
+      "totale": 33060,
+      "per_utente_anno": 66
      }
     }
    },
@@ -5131,18 +5142,18 @@
      "licenze e abbonamenti": 1000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 100,
-     "gestione interna": 3122,
+     "gestione interna": 1561,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 19213,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 32375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 101449,
+    "ingresso_totale": 68745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1250,
@@ -5157,16 +5168,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 50697,
-      "per_utente_anno": 101
+      "totale": 38037,
+      "per_utente_anno": 76
      },
      "prudente": {
-      "totale": 152146,
-      "per_utente_anno": 304
+      "totale": 106782,
+      "per_utente_anno": 214
      },
      "senza_uscita": {
-      "totale": 145830,
-      "per_utente_anno": 292
+      "totale": 100466,
+      "per_utente_anno": 201
      }
     }
    },
@@ -5180,13 +5191,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 43705,
+     "progetto e integrazione": 111418,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 340590,
+    "ingresso_totale": 299772,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 3000,
@@ -5205,12 +5216,12 @@
       "per_utente_anno": 465
      },
      "prudente": {
-      "totale": 573087,
-      "per_utente_anno": 1146
+      "totale": 532269,
+      "per_utente_anno": 1065
      },
      "senza_uscita": {
-      "totale": 558282,
-      "per_utente_anno": 1117
+      "totale": 517464,
+      "per_utente_anno": 1035
      }
     }
    }
@@ -5234,11 +5245,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 315552,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 326426,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 500,
@@ -5257,12 +5268,12 @@
       "per_utente_anno": 77
      },
      "prudente": {
-      "totale": 364695,
-      "per_utente_anno": 729
+      "totale": 80450,
+      "per_utente_anno": 161
      },
      "senza_uscita": {
-      "totale": 361205,
-      "per_utente_anno": 722
+      "totale": 76960,
+      "per_utente_anno": 154
      }
     }
    },
@@ -5276,13 +5287,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 759132,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 144375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 841368,
+    "ingresso_totale": 180745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1000,
@@ -5301,12 +5312,12 @@
       "per_utente_anno": 189
      },
      "prudente": {
-      "totale": 935795,
-      "per_utente_anno": 1872
+      "totale": 275172,
+      "per_utente_anno": 550
      },
      "senza_uscita": {
-      "totale": 928508,
-      "per_utente_anno": 1857
+      "totale": 267885,
+      "per_utente_anno": 536
      }
     }
    },
@@ -5320,13 +5331,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 1719828,
+     "progetto e integrazione": 780073,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 2016713,
+    "ingresso_totale": 968427,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 3000,
@@ -5345,12 +5356,12 @@
       "per_utente_anno": 677
      },
      "prudente": {
-      "totale": 2355427,
-      "per_utente_anno": 4711
+      "totale": 1307141,
+      "per_utente_anno": 2614
      },
      "senza_uscita": {
-      "totale": 2337499,
-      "per_utente_anno": 4675
+      "totale": 1289212,
+      "per_utente_anno": 2578
      }
     }
    }
@@ -5364,7 +5375,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 10524,
+     "licenze e abbonamenti": 9588,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 3335,
      "gestione interna": 2577,
@@ -5387,28 +5398,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 171790,
-      "per_utente_anno": 344
+      "totale": 163806,
+      "per_utente_anno": 328
      },
      "prudente": {
-      "totale": 171790,
-      "per_utente_anno": 344
+      "totale": 163806,
+      "per_utente_anno": 328
      },
      "senza_uscita": {
-      "totale": 155323,
-      "per_utente_anno": 311
+      "totale": 147339,
+      "per_utente_anno": 295
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 14940,
+     "licenze e abbonamenti": 10790,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 4585,
-     "gestione interna": 3746,
-     "sicurezza e conformità aggiuntive": 11191
+     "gestione interna": 3122,
+     "sicurezza e conformità aggiuntive": 8616
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -5425,28 +5436,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 377037,
-      "per_utente_anno": 754
+      "totale": 324178,
+      "per_utente_anno": 648
      },
      "prudente": {
-      "totale": 377037,
-      "per_utente_anno": 754
+      "totale": 324178,
+      "per_utente_anno": 648
      },
      "senza_uscita": {
-      "totale": 279519,
-      "per_utente_anno": 559
+      "totale": 226660,
+      "per_utente_anno": 453
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 16185,
+     "licenze e abbonamenti": 15229,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 5835,
      "gestione interna": 7410,
      "sicurezza e conformità aggiuntive": 11772
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -5463,16 +5474,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 736801,
-      "per_utente_anno": 1474
+      "totale": 767335,
+      "per_utente_anno": 1535
      },
      "prudente": {
-      "totale": 736801,
-      "per_utente_anno": 1474
+      "totale": 767335,
+      "per_utente_anno": 1535
      },
      "senza_uscita": {
-      "totale": 318149,
-      "per_utente_anno": 636
+      "totale": 348683,
+      "per_utente_anno": 697
      }
     }
    }
@@ -5496,11 +5507,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 32178,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 43052,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 208,
      "migrazione_e_integrazione": 500,
@@ -5519,18 +5530,18 @@
       "per_utente_anno": 61
      },
      "prudente": {
-      "totale": 73556,
-      "per_utente_anno": 147
+      "totale": 72685,
+      "per_utente_anno": 145
      },
      "senza_uscita": {
-      "totale": 70251,
-      "per_utente_anno": 141
+      "totale": 69380,
+      "per_utente_anno": 139
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 6750,
+     "licenze e abbonamenti": 5175,
      "ospitalità e infrastruttura": 1250,
      "supporto e assistenza": 500,
      "gestione interna": 3122,
@@ -5538,13 +5549,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 73219,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 109375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 155455,
+    "ingresso_totale": 145745,
     "uscita": {
      "mappatura_e_pianificazione": 586,
      "migrazione_e_integrazione": 1500,
@@ -5559,16 +5570,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 112321,
-      "per_utente_anno": 225
+      "totale": 99546,
+      "per_utente_anno": 199
      },
      "prudente": {
-      "totale": 267776,
-      "per_utente_anno": 536
+      "totale": 245291,
+      "per_utente_anno": 491
      },
      "senza_uscita": {
-      "totale": 259857,
-      "per_utente_anno": 520
+      "totale": 237372,
+      "per_utente_anno": 475
      }
     }
    },
@@ -5582,13 +5593,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 177375,
+     "progetto e integrazione": 334303,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 474260,
+    "ingresso_totale": 522657,
     "uscita": {
      "mappatura_e_pianificazione": 1419,
      "migrazione_e_integrazione": 4000,
@@ -5607,12 +5618,12 @@
       "per_utente_anno": 682
      },
      "prudente": {
-      "totale": 815317,
-      "per_utente_anno": 1631
+      "totale": 863714,
+      "per_utente_anno": 1727
      },
      "senza_uscita": {
-      "totale": 797388,
-      "per_utente_anno": 1595
+      "totale": 845785,
+      "per_utente_anno": 1692
      }
     }
    }
@@ -5636,11 +5647,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 34254,
+     "progetto e integrazione": 31775,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 45128,
+    "ingresso_totale": 42182,
     "uscita": {
      "mappatura_e_pianificazione": 500,
      "migrazione_e_integrazione": 420,
@@ -5659,32 +5670,32 @@
       "per_utente_anno": 91
      },
      "prudente": {
-      "totale": 90633,
-      "per_utente_anno": 181
+      "totale": 87686,
+      "per_utente_anno": 175
      },
      "senza_uscita": {
-      "totale": 84599,
-      "per_utente_anno": 169
+      "totale": 81652,
+      "per_utente_anno": 163
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 9000,
-     "ospitalità e infrastruttura": 6505,
-     "supporto e assistenza": 1250,
+     "ospitalità e infrastruttura": 1800,
+     "supporto e assistenza": 500,
      "gestione interna": 4683,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 134711,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 179375,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 216947,
+    "ingresso_totale": 215745,
     "uscita": {
      "mappatura_e_pianificazione": 1250,
      "migrazione_e_integrazione": 5000,
@@ -5699,36 +5710,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 199870,
-      "per_utente_anno": 400
+      "totale": 155625,
+      "per_utente_anno": 311
      },
      "prudente": {
-      "totale": 416817,
-      "per_utente_anno": 834
+      "totale": 371370,
+      "per_utente_anno": 743
      },
      "senza_uscita": {
-      "totale": 400965,
-      "per_utente_anno": 802
+      "totale": 355518,
+      "per_utente_anno": 711
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 9900,
-     "ospitalità e infrastruttura": 9110,
+     "ospitalità e infrastruttura": 6505,
      "supporto e assistenza": 3000,
      "gestione interna": 13621,
      "sicurezza e conformità aggiuntive": 11700
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 844078,
+     "progetto e integrazione": 1446747,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 1140963,
+    "ingresso_totale": 1635101,
     "uscita": {
      "mappatura_e_pianificazione": 3000,
      "migrazione_e_integrazione": 20000,
@@ -5743,16 +5754,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 427026,
-      "per_utente_anno": 854
+      "totale": 406911,
+      "per_utente_anno": 814
      },
      "prudente": {
-      "totale": 1567989,
-      "per_utente_anno": 3136
+      "totale": 2042012,
+      "per_utente_anno": 4084
      },
      "senza_uscita": {
-      "totale": 1506438,
-      "per_utente_anno": 3013
+      "totale": 1980461,
+      "per_utente_anno": 3961
      }
     }
    }
@@ -5768,7 +5779,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 5000,
-     "supporto e assistenza": 250,
+     "supporto e assistenza": 0,
      "gestione interna": 1289,
      "sicurezza e conformità aggiuntive": 250
     },
@@ -5776,11 +5787,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 422,
      "formazione": 5190,
-     "progetto e integrazione": 22836,
+     "progetto e integrazione": 21525,
      "calo di produttività": 0,
-     "doppio esercizio": 5262
+     "doppio esercizio": 4794
     },
-    "ingresso_totale": 33710,
+    "ingresso_totale": 31932,
     "uscita": {
      "mappatura_e_pianificazione": 519,
      "migrazione_e_integrazione": 422,
@@ -5795,16 +5806,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 61386,
-      "per_utente_anno": 123
+      "totale": 59253,
+      "per_utente_anno": 119
      },
      "prudente": {
-      "totale": 95096,
-      "per_utente_anno": 190
+      "totale": 91185,
+      "per_utente_anno": 182
      },
      "senza_uscita": {
-      "totale": 91618,
-      "per_utente_anno": 183
+      "totale": 87707,
+      "per_utente_anno": 175
      }
     }
    },
@@ -5812,19 +5823,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 6048,
      "ospitalità e infrastruttura": 5765,
-     "supporto e assistenza": 445,
+     "supporto e assistenza": 0,
      "gestione interna": 3122,
      "sicurezza e conformità aggiuntive": 1250
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 11650,
+     "migrazione dei dati": 2150,
      "formazione": 11715,
-     "progetto e integrazione": 63308,
-     "calo di produttività": 43931,
-     "doppio esercizio": 14940
+     "progetto e integrazione": 91875,
+     "calo di produttività": 11715,
+     "doppio esercizio": 10790
     },
-    "ingresso_totale": 145544,
+    "ingresso_totale": 128245,
     "uscita": {
      "mappatura_e_pianificazione": 1172,
      "migrazione_e_integrazione": 1500,
@@ -5839,16 +5850,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 143126,
-      "per_utente_anno": 286
+      "totale": 139516,
+      "per_utente_anno": 279
      },
      "prudente": {
-      "totale": 288670,
-      "per_utente_anno": 577
+      "totale": 267761,
+      "per_utente_anno": 536
      },
      "senza_uscita": {
-      "totale": 280423,
-      "per_utente_anno": 561
+      "totale": 259514,
+      "per_utente_anno": 519
      }
     }
    },
@@ -5856,19 +5867,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 15448,
      "ospitalità e infrastruttura": 11810,
-     "supporto e assistenza": 1450,
+     "supporto e assistenza": 445,
      "gestione interna": 10897,
      "sicurezza e conformità aggiuntive": 11700
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 83150,
+     "migrazione dei dati": 8900,
      "formazione": 63855,
-     "progetto e integrazione": 159098,
+     "progetto e integrazione": 284773,
      "calo di produttività": 85140,
-     "doppio esercizio": 64740
+     "doppio esercizio": 30459
     },
-    "ingresso_totale": 455983,
+    "ingresso_totale": 473127,
     "uscita": {
      "mappatura_e_pianificazione": 2838,
      "migrazione_e_integrazione": 4500,
@@ -5883,16 +5894,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 415421,
-      "per_utente_anno": 831
+      "totale": 407660,
+      "per_utente_anno": 815
      },
      "prudente": {
-      "totale": 871404,
-      "per_utente_anno": 1743
+      "totale": 880787,
+      "per_utente_anno": 1762
      },
      "senza_uscita": {
-      "totale": 852144,
-      "per_utente_anno": 1704
+      "totale": 861527,
+      "per_utente_anno": 1723
      }
     }
    }
@@ -5909,18 +5920,18 @@
      "licenze e abbonamenti": 6800,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 12886,
+     "gestione interna": 6443,
      "sicurezza e conformità aggiuntive": 2500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 10380,
+     "progetto e integrazione": 18450,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 119125,
+    "ingresso_totale": 122515,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 4225,
@@ -5935,16 +5946,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 217879,
-      "per_utente_anno": 44
+      "totale": 162921,
+      "per_utente_anno": 33
      },
      "prudente": {
-      "totale": 337004,
-      "per_utente_anno": 67
+      "totale": 285436,
+      "per_utente_anno": 57
      },
      "senza_uscita": {
-      "totale": 308372,
-      "per_utente_anno": 62
+      "totale": 256804,
+      "per_utente_anno": 51
      }
     }
    },
@@ -5953,18 +5964,18 @@
      "licenze e abbonamenti": 10000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 1000,
-     "gestione interna": 31218,
+     "gestione interna": 15609,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 23430,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 71750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 845792,
+    "ingresso_totale": 435450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 12500,
@@ -5979,16 +5990,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 506971,
-      "per_utente_anno": 101
+      "totale": 380368,
+      "per_utente_anno": 76
      },
      "prudente": {
-      "totale": 1352763,
-      "per_utente_anno": 271
+      "totale": 815818,
+      "per_utente_anno": 163
      },
      "senza_uscita": {
-      "totale": 1289604,
-      "per_utente_anno": 258
+      "totale": 752659,
+      "per_utente_anno": 151
      }
     }
    },
@@ -6002,13 +6013,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 53922,
+     "progetto e integrazione": 445522,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3022772,
+    "ingresso_totale": 2329062,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 30000,
@@ -6027,12 +6038,12 @@
       "per_utente_anno": 465
      },
      "prudente": {
-      "totale": 5347743,
-      "per_utente_anno": 1070
+      "totale": 4654034,
+      "per_utente_anno": 931
      },
      "senza_uscita": {
-      "totale": 5199692,
-      "per_utente_anno": 1040
+      "totale": 4505982,
+      "per_utente_anno": 901
      }
     }
    }
@@ -6056,11 +6067,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 352920,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 461665,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 5000,
@@ -6079,12 +6090,12 @@
       "per_utente_anno": 77
      },
      "prudente": {
-      "totale": 844352,
-      "per_utente_anno": 169
+      "totale": 527752,
+      "per_utente_anno": 106
      },
      "senza_uscita": {
-      "totale": 809450,
-      "per_utente_anno": 162
+      "totale": 492850,
+      "per_utente_anno": 99
      }
     }
    },
@@ -6098,13 +6109,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 843480,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 183750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 1665842,
+    "ingresso_totale": 547450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 10000,
@@ -6123,12 +6134,12 @@
       "per_utente_anno": 189
      },
      "prudente": {
-      "totale": 2610113,
-      "per_utente_anno": 522
+      "totale": 1491720,
+      "per_utente_anno": 298
      },
      "senza_uscita": {
-      "totale": 2537245,
-      "per_utente_anno": 507
+      "totale": 1418852,
+      "per_utente_anno": 284
      }
     }
    },
@@ -6142,13 +6153,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 1873080,
+     "progetto e integrazione": 1114177,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 4841930,
+    "ingresso_totale": 2997717,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 30000,
@@ -6167,12 +6178,12 @@
       "per_utente_anno": 677
      },
      "prudente": {
-      "totale": 8229073,
-      "per_utente_anno": 1646
+      "totale": 6384860,
+      "per_utente_anno": 1277
      },
      "senza_uscita": {
-      "totale": 8049786,
-      "per_utente_anno": 1610
+      "totale": 6205573,
+      "per_utente_anno": 1241
      }
     }
    }
@@ -6186,7 +6197,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 105240,
+     "licenze e abbonamenti": 95880,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 33350,
      "gestione interna": 25771,
@@ -6209,28 +6220,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 1717898,
-      "per_utente_anno": 344
+      "totale": 1638056,
+      "per_utente_anno": 328
      },
      "prudente": {
-      "totale": 1717898,
-      "per_utente_anno": 344
+      "totale": 1638056,
+      "per_utente_anno": 328
      },
      "senza_uscita": {
-      "totale": 1553231,
-      "per_utente_anno": 311
+      "totale": 1473388,
+      "per_utente_anno": 295
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 149400,
+     "licenze e abbonamenti": 107900,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 45850,
-     "gestione interna": 37462,
-     "sicurezza e conformità aggiuntive": 111910
+     "gestione interna": 31218,
+     "sicurezza e conformità aggiuntive": 86165
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -6247,28 +6258,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 3770367,
-      "per_utente_anno": 754
+      "totale": 3241778,
+      "per_utente_anno": 648
      },
      "prudente": {
-      "totale": 3770367,
-      "per_utente_anno": 754
+      "totale": 3241778,
+      "per_utente_anno": 648
      },
      "senza_uscita": {
-      "totale": 2795190,
-      "per_utente_anno": 559
+      "totale": 2266601,
+      "per_utente_anno": 453
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 161850,
+     "licenze e abbonamenti": 152295,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 58350,
      "gestione interna": 74097,
      "sicurezza e conformità aggiuntive": 117720
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -6285,16 +6296,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 7368005,
-      "per_utente_anno": 1474
+      "totale": 7673354,
+      "per_utente_anno": 1535
      },
      "prudente": {
-      "totale": 7368005,
-      "per_utente_anno": 1474
+      "totale": 7673354,
+      "per_utente_anno": 1535
      },
      "senza_uscita": {
-      "totale": 3181485,
-      "per_utente_anno": 636
+      "totale": 3486834,
+      "per_utente_anno": 697
      }
     }
    }
@@ -6318,11 +6329,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 41520,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 150265,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 2076,
      "migrazione_e_integrazione": 5000,
@@ -6341,18 +6352,18 @@
       "per_utente_anno": 61
      },
      "prudente": {
-      "totale": 455297,
-      "per_utente_anno": 91
+      "totale": 450097,
+      "per_utente_anno": 90
      },
      "senza_uscita": {
-      "totale": 422255,
-      "per_utente_anno": 84
+      "totale": 417055,
+      "per_utente_anno": 83
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 67500,
+     "licenze e abbonamenti": 51750,
      "ospitalità e infrastruttura": 12500,
      "supporto e assistenza": 5000,
      "gestione interna": 31218,
@@ -6360,13 +6371,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 99578,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 148750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 921940,
+    "ingresso_totale": 512450,
     "uscita": {
      "mappatura_e_pianificazione": 5858,
      "migrazione_e_integrazione": 15000,
@@ -6381,16 +6392,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 1123208,
-      "per_utente_anno": 225
+      "totale": 995461,
+      "per_utente_anno": 199
      },
      "prudente": {
-      "totale": 2045148,
-      "per_utente_anno": 409
+      "totale": 1507911,
+      "per_utente_anno": 302
      },
      "senza_uscita": {
-      "totale": 1965958,
-      "per_utente_anno": 393
+      "totale": 1428722,
+      "per_utente_anno": 286
      }
     }
    },
@@ -6404,13 +6415,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 241230,
+     "progetto e integrazione": 668407,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3210080,
+    "ingresso_totale": 2551947,
     "uscita": {
      "mappatura_e_pianificazione": 14190,
      "migrazione_e_integrazione": 40000,
@@ -6429,12 +6440,12 @@
       "per_utente_anno": 682
      },
      "prudente": {
-      "totale": 6620651,
-      "per_utente_anno": 1324
+      "totale": 5962518,
+      "per_utente_anno": 1193
      },
      "senza_uscita": {
-      "totale": 6441364,
-      "per_utente_anno": 1288
+      "totale": 5783231,
+      "per_utente_anno": 1157
      }
     }
    }
@@ -6458,11 +6469,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 62280,
+     "progetto e integrazione": 41000,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 171025,
+    "ingresso_totale": 145065,
     "uscita": {
      "mappatura_e_pianificazione": 5000,
      "migrazione_e_integrazione": 4200,
@@ -6481,32 +6492,32 @@
       "per_utente_anno": 91
      },
      "prudente": {
-      "totale": 626072,
-      "per_utente_anno": 125
+      "totale": 600112,
+      "per_utente_anno": 120
      },
      "senza_uscita": {
-      "totale": 565726,
-      "per_utente_anno": 113
+      "totale": 539766,
+      "per_utente_anno": 108
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 90000,
-     "ospitalità e infrastruttura": 65050,
-     "supporto e assistenza": 12500,
+     "ospitalità e infrastruttura": 18000,
+     "supporto e assistenza": 5000,
      "gestione interna": 46827,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 292758,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 218750,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 1115120,
+    "ingresso_totale": 582450,
     "uscita": {
      "mappatura_e_pianificazione": 12500,
      "migrazione_e_integrazione": 50000,
@@ -6521,36 +6532,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 1998697,
-      "per_utente_anno": 400
+      "totale": 1556247,
+      "per_utente_anno": 311
      },
      "prudente": {
-      "totale": 3113817,
-      "per_utente_anno": 623
+      "totale": 2138697,
+      "per_utente_anno": 428
      },
      "senza_uscita": {
-      "totale": 2955296,
-      "per_utente_anno": 591
+      "totale": 1980176,
+      "per_utente_anno": 396
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 99000,
-     "ospitalità e infrastruttura": 91100,
+     "ospitalità e infrastruttura": 65050,
      "supporto e assistenza": 30000,
      "gestione interna": 136208,
      "sicurezza e conformità aggiuntive": 117000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 1171526,
+     "progetto e integrazione": 1780851,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 4140376,
+    "ingresso_totale": 3664391,
     "uscita": {
      "mappatura_e_pianificazione": 30000,
      "migrazione_e_integrazione": 200000,
@@ -6565,16 +6576,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 4270264,
-      "per_utente_anno": 854
+      "totale": 4069113,
+      "per_utente_anno": 814
      },
      "prudente": {
-      "totale": 8410641,
-      "per_utente_anno": 1682
+      "totale": 7733504,
+      "per_utente_anno": 1547
      },
      "senza_uscita": {
-      "totale": 7795131,
-      "per_utente_anno": 1559
+      "totale": 7117995,
+      "per_utente_anno": 1424
      }
     }
    }
@@ -6590,7 +6601,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 50000,
-     "supporto e assistenza": 2500,
+     "supporto e assistenza": 0,
      "gestione interna": 12886,
      "sicurezza e conformità aggiuntive": 2500
     },
@@ -6598,11 +6609,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 4225,
      "formazione": 51900,
-     "progetto e integrazione": 41520,
+     "progetto e integrazione": 30750,
      "calo di produttività": 0,
-     "doppio esercizio": 52620
+     "doppio esercizio": 47940
     },
-    "ingresso_totale": 150265,
+    "ingresso_totale": 134815,
     "uscita": {
      "mappatura_e_pianificazione": 5190,
      "migrazione_e_integrazione": 4225,
@@ -6617,16 +6628,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 613860,
-      "per_utente_anno": 123
+      "totale": 592534,
+      "per_utente_anno": 119
      },
      "prudente": {
-      "totale": 764125,
-      "per_utente_anno": 153
+      "totale": 727349,
+      "per_utente_anno": 145
      },
      "senza_uscita": {
-      "totale": 729342,
-      "per_utente_anno": 146
+      "totale": 692567,
+      "per_utente_anno": 139
      }
     }
    },
@@ -6634,19 +6645,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 60475,
      "ospitalità e infrastruttura": 57650,
-     "supporto e assistenza": 4450,
+     "supporto e assistenza": 0,
      "gestione interna": 31218,
      "sicurezza e conformità aggiuntive": 12500
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 116500,
+     "migrazione dei dati": 21500,
      "formazione": 117150,
-     "progetto e integrazione": 105904,
-     "calo di produttività": 439312,
-     "doppio esercizio": 149400
+     "progetto e integrazione": 131250,
+     "calo di produttività": 117150,
+     "doppio esercizio": 107900
     },
-    "ingresso_totale": 928266,
+    "ingresso_totale": 494950,
     "uscita": {
      "mappatura_e_pianificazione": 11715,
      "migrazione_e_integrazione": 15000,
@@ -6661,16 +6672,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 1431256,
-      "per_utente_anno": 286
+      "totale": 1395163,
+      "per_utente_anno": 279
      },
      "prudente": {
-      "totale": 2359522,
-      "per_utente_anno": 472
+      "totale": 1890113,
+      "per_utente_anno": 378
      },
      "senza_uscita": {
-      "totale": 2277051,
-      "per_utente_anno": 455
+      "totale": 1807642,
+      "per_utente_anno": 362
      }
     }
    },
@@ -6678,19 +6689,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 154480,
      "ospitalità e infrastruttura": 118100,
-     "supporto e assistenza": 14500,
+     "supporto e assistenza": 4450,
      "gestione interna": 108966,
      "sicurezza e conformità aggiuntive": 117000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 831500,
+     "migrazione dei dati": 89000,
      "formazione": 638550,
-     "progetto e integrazione": 313883,
+     "progetto e integrazione": 618877,
      "calo di produttività": 851400,
-     "doppio esercizio": 647400
+     "doppio esercizio": 304590
     },
-    "ingresso_totale": 3282733,
+    "ingresso_totale": 2502417,
     "uscita": {
      "mappatura_e_pianificazione": 28380,
      "migrazione_e_integrazione": 45000,
@@ -6705,16 +6716,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 4154208,
-      "per_utente_anno": 831
+      "totale": 4076605,
+      "per_utente_anno": 815
      },
      "prudente": {
-      "totale": 7436941,
-      "per_utente_anno": 1487
+      "totale": 6579022,
+      "per_utente_anno": 1316
      },
      "senza_uscita": {
-      "totale": 7244338,
-      "per_utente_anno": 1449
+      "totale": 6386419,
+      "per_utente_anno": 1277
      }
     }
    }
@@ -6731,18 +6742,18 @@
      "licenze e abbonamenti": 68000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 0,
-     "gestione interna": 128855,
+     "gestione interna": 64428,
      "sicurezza e conformità aggiuntive": 25000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 29064,
+     "progetto e integrazione": 110700,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1116514,
+    "ingresso_totale": 1151350,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 42250,
@@ -6757,16 +6768,16 @@
     "uscita_per_utente": 77,
     "viste": {
      "lock_in": {
-      "totale": 2178788,
-      "per_utente_anno": 44
+      "totale": 1629208,
+      "per_utente_anno": 33
      },
      "prudente": {
-      "totale": 3295302,
-      "per_utente_anno": 66
+      "totale": 2780558,
+      "per_utente_anno": 56
      },
      "senza_uscita": {
-      "totale": 3008982,
-      "per_utente_anno": 60
+      "totale": 2494239,
+      "per_utente_anno": 50
      }
     }
    },
@@ -6775,18 +6786,18 @@
      "licenze e abbonamenti": 100000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 10000,
-     "gestione interna": 312180,
+     "gestione interna": 156090,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 65604,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 465500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8289229,
+    "ingresso_totale": 4102500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 125000,
@@ -6801,16 +6812,16 @@
     "uscita_per_utente": 187,
     "viste": {
      "lock_in": {
-      "totale": 5069708,
-      "per_utente_anno": 101
+      "totale": 3803679,
+      "per_utente_anno": 76
      },
      "prudente": {
-      "totale": 13358937,
-      "per_utente_anno": 267
+      "totale": 7906179,
+      "per_utente_anno": 158
      },
      "senza_uscita": {
-      "totale": 12727349,
-      "per_utente_anno": 255
+      "totale": 7274590,
+      "per_utente_anno": 145
      }
     }
    },
@@ -6824,13 +6835,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 156090,
+     "progetto e integrazione": 3786568,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 29844590,
+    "ingresso_totale": 22621968,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 300000,
@@ -6849,12 +6860,12 @@
       "per_utente_anno": 465
      },
      "prudente": {
-      "totale": 53094303,
-      "per_utente_anno": 1062
+      "totale": 45871682,
+      "per_utente_anno": 917
      },
      "senza_uscita": {
-      "totale": 51613790,
-      "per_utente_anno": 1032
+      "totale": 44391169,
+      "per_utente_anno": 888
      }
     }
    }
@@ -6878,11 +6889,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 726600,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1814050,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 50000,
@@ -6901,12 +6912,12 @@
       "per_utente_anno": 77
      },
      "prudente": {
-      "totale": 5640924,
-      "per_utente_anno": 113
+      "totale": 5000774,
+      "per_utente_anno": 100
      },
      "senza_uscita": {
-      "totale": 5291899,
-      "per_utente_anno": 106
+      "totale": 4651749,
+      "per_utente_anno": 93
      }
     }
    },
@@ -6920,13 +6931,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 1686960,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 577500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 9910585,
+    "ingresso_totale": 4214500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 100000,
@@ -6945,12 +6956,12 @@
       "per_utente_anno": 189
      },
      "prudente": {
-      "totale": 19353287,
-      "per_utente_anno": 387
+      "totale": 13657202,
+      "per_utente_anno": 273
      },
      "senza_uscita": {
-      "totale": 18624607,
-      "per_utente_anno": 372
+      "totale": 12928522,
+      "per_utente_anno": 259
      }
     }
    },
@@ -6964,13 +6975,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 3405600,
+     "progetto e integrazione": 4455224,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 33094100,
+    "ingresso_totale": 23290624,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 300000,
@@ -6989,12 +7000,12 @@
       "per_utente_anno": 677
      },
      "prudente": {
-      "totale": 66965530,
-      "per_utente_anno": 1339
+      "totale": 57162054,
+      "per_utente_anno": 1143
      },
      "senza_uscita": {
-      "totale": 65172658,
-      "per_utente_anno": 1303
+      "totale": 55369181,
+      "per_utente_anno": 1107
      }
     }
    }
@@ -7008,7 +7019,7 @@
    "modalita": "predefinita",
    "basso": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1052400,
+     "licenze e abbonamenti": 958800,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 333500,
      "gestione interna": 257710,
@@ -7031,28 +7042,28 @@
     "uscita_per_utente": 443,
     "viste": {
      "lock_in": {
-      "totale": 17178985,
-      "per_utente_anno": 344
+      "totale": 16380558,
+      "per_utente_anno": 328
      },
      "prudente": {
-      "totale": 17178985,
-      "per_utente_anno": 344
+      "totale": 16380558,
+      "per_utente_anno": 328
      },
      "senza_uscita": {
-      "totale": 15532305,
-      "per_utente_anno": 311
+      "totale": 14733878,
+      "per_utente_anno": 295
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1494000,
+     "licenze e abbonamenti": 1079000,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 458500,
-     "gestione interna": 374616,
-     "sicurezza e conformità aggiuntive": 1119100
+     "gestione interna": 312180,
+     "sicurezza e conformità aggiuntive": 861650
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.01,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -7069,28 +7080,28 @@
     "uscita_per_utente": 2887,
     "viste": {
      "lock_in": {
-      "totale": 37703668,
-      "per_utente_anno": 754
+      "totale": 32417783,
+      "per_utente_anno": 648
      },
      "prudente": {
-      "totale": 37703668,
-      "per_utente_anno": 754
+      "totale": 32417783,
+      "per_utente_anno": 648
      },
      "senza_uscita": {
-      "totale": 27951899,
-      "per_utente_anno": 559
+      "totale": 22666014,
+      "per_utente_anno": 453
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 1618500,
+     "licenze e abbonamenti": 1522950,
      "ospitalità e infrastruttura": 0,
      "supporto e assistenza": 583500,
      "gestione interna": 740969,
      "sicurezza e conformità aggiuntive": 1177200
     },
-    "rincaro_annuo": 0.0,
+    "rincaro_annuo": 0.04,
     "una_tantum_ingresso": {},
     "ingresso_totale": 0,
     "uscita": {
@@ -7107,16 +7118,16 @@
     "uscita_per_utente": 13639,
     "viste": {
      "lock_in": {
-      "totale": 73680052,
-      "per_utente_anno": 1474
+      "totale": 76733538,
+      "per_utente_anno": 1535
      },
      "prudente": {
-      "totale": 73680052,
-      "per_utente_anno": 1474
+      "totale": 76733538,
+      "per_utente_anno": 1535
      },
      "senza_uscita": {
-      "totale": 31814851,
-      "per_utente_anno": 636
+      "totale": 34868338,
+      "per_utente_anno": 697
      }
     }
    }
@@ -7140,11 +7151,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 134940,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1222390,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 20760,
      "migrazione_e_integrazione": 50000,
@@ -7163,18 +7174,18 @@
       "per_utente_anno": 61
      },
      "prudente": {
-      "totale": 4272710,
-      "per_utente_anno": 85
+      "totale": 4224220,
+      "per_utente_anno": 84
      },
      "senza_uscita": {
-      "totale": 3942288,
-      "per_utente_anno": 79
+      "totale": 3893798,
+      "per_utente_anno": 78
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
-     "licenze e abbonamenti": 675000,
+     "licenze e abbonamenti": 517500,
      "ospitalità e infrastruttura": 125000,
      "supporto e assistenza": 50000,
      "gestione interna": 312180,
@@ -7182,13 +7193,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 363165,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 542500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8586790,
+    "ingresso_totale": 4179500,
     "uscita": {
      "mappatura_e_pianificazione": 58575,
      "migrazione_e_integrazione": 150000,
@@ -7203,16 +7214,16 @@
     "uscita_per_utente": 234,
     "viste": {
      "lock_in": {
-      "totale": 11232079,
-      "per_utente_anno": 225
+      "totale": 9954613,
+      "per_utente_anno": 199
      },
      "prudente": {
-      "totale": 19818869,
-      "per_utente_anno": 396
+      "totale": 14134113,
+      "per_utente_anno": 283
      },
      "senza_uscita": {
-      "totale": 19026973,
-      "per_utente_anno": 381
+      "totale": 13342217,
+      "per_utente_anno": 267
      }
     }
    },
@@ -7226,13 +7237,13 @@
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 879780,
+     "progetto e integrazione": 4009454,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 30568280,
+    "ingresso_totale": 22844854,
     "uscita": {
      "mappatura_e_pianificazione": 141900,
      "migrazione_e_integrazione": 400000,
@@ -7251,12 +7262,12 @@
       "per_utente_anno": 682
      },
      "prudente": {
-      "totale": 64673988,
-      "per_utente_anno": 1293
+      "totale": 56950561,
+      "per_utente_anno": 1139
      },
      "senza_uscita": {
-      "totale": 62881115,
-      "per_utente_anno": 1258
+      "totale": 55157689,
+      "per_utente_anno": 1103
      }
     }
    }
@@ -7280,11 +7291,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 342540,
+     "progetto e integrazione": 133250,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1429990,
+    "ingresso_totale": 1173900,
     "uscita": {
      "mappatura_e_pianificazione": 50000,
      "migrazione_e_integrazione": 42000,
@@ -7303,32 +7314,32 @@
       "per_utente_anno": 91
      },
      "prudente": {
-      "totale": 5980460,
-      "per_utente_anno": 120
+      "totale": 5724370,
+      "per_utente_anno": 114
      },
      "senza_uscita": {
-      "totale": 5377000,
-      "per_utente_anno": 108
+      "totale": 5120910,
+      "per_utente_anno": 102
      }
     }
    },
    "centrale": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 900000,
-     "ospitalità e infrastruttura": 650500,
-     "supporto e assistenza": 125000,
+     "ospitalità e infrastruttura": 180000,
+     "supporto e assistenza": 50000,
      "gestione interna": 468270,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 1873228,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 612500,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 10096854,
+    "ingresso_totale": 4249500,
     "uscita": {
      "mappatura_e_pianificazione": 125000,
      "migrazione_e_integrazione": 500000,
@@ -7343,36 +7354,36 @@
     "uscita_per_utente": 469,
     "viste": {
      "lock_in": {
-      "totale": 19986968,
-      "per_utente_anno": 400
+      "totale": 15562475,
+      "per_utente_anno": 311
      },
      "prudente": {
-      "totale": 30083822,
-      "per_utente_anno": 602
+      "totale": 19811975,
+      "per_utente_anno": 396
      },
      "senza_uscita": {
-      "totale": 28498611,
-      "per_utente_anno": 570
+      "totale": 18226763,
+      "per_utente_anno": 365
      }
     }
    },
    "alto": {
     "ricorrenti_anno": {
      "licenze e abbonamenti": 990000,
-     "ospitalità e infrastruttura": 911000,
+     "ospitalità e infrastruttura": 650500,
      "supporto e assistenza": 300000,
      "gestione interna": 1362075,
      "sicurezza e conformità aggiuntive": 1170000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 4446011,
+     "progetto e integrazione": 5121897,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 34134511,
+    "ingresso_totale": 23957297,
     "uscita": {
      "mappatura_e_pianificazione": 300000,
      "migrazione_e_integrazione": 2000000,
@@ -7387,16 +7398,16 @@
     "uscita_per_utente": 2005,
     "viste": {
      "lock_in": {
-      "totale": 42702645,
-      "per_utente_anno": 854
+      "totale": 40691133,
+      "per_utente_anno": 814
      },
      "prudente": {
-      "totale": 76837156,
-      "per_utente_anno": 1537
+      "totale": 64648430,
+      "per_utente_anno": 1293
      },
      "senza_uscita": {
-      "totale": 70682061,
-      "per_utente_anno": 1414
+      "totale": 58493336,
+      "per_utente_anno": 1170
      }
     }
    }
@@ -7412,7 +7423,7 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 0,
      "ospitalità e infrastruttura": 500000,
-     "supporto e assistenza": 25000,
+     "supporto e assistenza": 0,
      "gestione interna": 128855,
      "sicurezza e conformità aggiuntive": 25000
     },
@@ -7420,11 +7431,11 @@
     "una_tantum_ingresso": {
      "migrazione dei dati": 42250,
      "formazione": 519000,
-     "progetto e integrazione": 228360,
+     "progetto e integrazione": 123000,
      "calo di produttività": 0,
-     "doppio esercizio": 526200
+     "doppio esercizio": 479400
     },
-    "ingresso_totale": 1315810,
+    "ingresso_totale": 1163650,
     "uscita": {
      "mappatura_e_pianificazione": 51900,
      "migrazione_e_integrazione": 42250,
@@ -7439,16 +7450,16 @@
     "uscita_per_utente": 93,
     "viste": {
      "lock_in": {
-      "totale": 6138598,
-      "per_utente_anno": 123
+      "totale": 5925342,
+      "per_utente_anno": 119
      },
      "prudente": {
-      "totale": 7454408,
-      "per_utente_anno": 149
+      "totale": 7088992,
+      "per_utente_anno": 142
      },
      "senza_uscita": {
-      "totale": 7106581,
-      "per_utente_anno": 142
+      "totale": 6741166,
+      "per_utente_anno": 135
      }
     }
    },
@@ -7456,19 +7467,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 604750,
      "ospitalità e infrastruttura": 576500,
-     "supporto e assistenza": 44500,
+     "supporto e assistenza": 0,
      "gestione interna": 312180,
      "sicurezza e conformità aggiuntive": 125000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 1165000,
+     "migrazione dei dati": 215000,
      "formazione": 1171500,
-     "progetto e integrazione": 531861,
-     "calo di produttività": 4393125,
-     "doppio esercizio": 1494000
+     "progetto e integrazione": 525000,
+     "calo di produttività": 1171500,
+     "doppio esercizio": 1079000
     },
-    "ingresso_totale": 8755486,
+    "ingresso_totale": 4162000,
     "uscita": {
      "mappatura_e_pianificazione": 117150,
      "migrazione_e_integrazione": 150000,
@@ -7483,16 +7494,16 @@
     "uscita_per_utente": 244,
     "viste": {
      "lock_in": {
-      "totale": 14312564,
-      "per_utente_anno": 286
+      "totale": 13951629,
+      "per_utente_anno": 279
      },
      "prudente": {
-      "totale": 23068050,
-      "per_utente_anno": 461
+      "totale": 18113629,
+      "per_utente_anno": 362
      },
      "senza_uscita": {
-      "totale": 22243338,
-      "per_utente_anno": 445
+      "totale": 17288917,
+      "per_utente_anno": 346
      }
     }
    },
@@ -7500,19 +7511,19 @@
     "ricorrenti_anno": {
      "licenze e abbonamenti": 1544800,
      "ospitalità e infrastruttura": 1181000,
-     "supporto e assistenza": 145000,
+     "supporto e assistenza": 44500,
      "gestione interna": 1089660,
      "sicurezza e conformità aggiuntive": 1170000
     },
     "rincaro_annuo": 0.0,
     "una_tantum_ingresso": {
-     "migrazione dei dati": 8315000,
+     "migrazione dei dati": 890000,
      "formazione": 6385500,
-     "progetto e integrazione": 1861728,
+     "progetto e integrazione": 3959924,
      "calo di produttività": 8514000,
-     "doppio esercizio": 6474000
+     "doppio esercizio": 3045900
     },
-    "ingresso_totale": 31550228,
+    "ingresso_totale": 22795324,
     "uscita": {
      "mappatura_e_pianificazione": 283800,
      "migrazione_e_integrazione": 450000,
@@ -7527,16 +7538,16 @@
     "uscita_per_utente": 627,
     "viste": {
      "lock_in": {
-      "totale": 41542082,
-      "per_utente_anno": 831
+      "totale": 40766048,
+      "per_utente_anno": 815
      },
      "prudente": {
-      "totale": 73092310,
-      "per_utente_anno": 1462
+      "totale": 63561371,
+      "per_utente_anno": 1271
      },
      "senza_uscita": {
-      "totale": 71166280,
-      "per_utente_anno": 1423
+      "totale": 61635341,
+      "per_utente_anno": 1233
      }
     }
    }

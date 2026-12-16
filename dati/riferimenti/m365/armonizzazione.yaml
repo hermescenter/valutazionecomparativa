@@ -1,20 +1,14 @@
-# Parametri comuni di transizione per tutte le alternative (#77).
-# Perché: le Linee guida AgID chiedono lo stesso perimetro per tutte le soluzioni (requisito F2). I dossier delle singole
-# alternative usavano ipotesi diverse per gli stessi costi di transizione (es. doppio esercizio 6 mesi per una, 48 per un'altra).
-# Questi valori sostituiscono quelli dei dossier per tutte le alternative; tco.py li applica e tiene i valori originali
-# come prova di sensibilità. Restano propri di ogni soluzione: canone, ospitalità, supporto, gestione interna, giorni di progetto.
-# Scelta prudente: in caso di dubbio il valore va contro le alternative (non a favore).
-aggiornato: 2026-12-16
+aggiornato: 2026-12-16 (corretto dopo la revisione indipendente)
 comuni_alternative:
   migrazione_utente:
     basso: 8.45
-    centrale: 233
-    alto: 1663
+    centrale: 43
+    alto: 178
     unita: EUR/utente
     tipo_cifra: misurata
     fonte: EU-UNU-MERIT-2006
     autorevolezza: B
-    nota: "basso: Carugate, 1.098 € per migrare 130 caselle (IT-CARUGATE-2019, A, offerta); centrale: comuni dell'Alto Adige, 660 k€ su 2.829 PC; alto: Provincia di Pisa, 199,5 k€ su 120 postazioni (UNU-MERIT 2006, misurate). Le cifre UNU-MERIT possono includere parte della formazione: il doppio conteggio va contro le alternative."
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-1): solo spostamento dei dati, senza formazione e personale già contati a parte. Centrale: SGV (software + supporto) 121,5 k€ / 2.829 PC (UNU-MERIT, B, misurata); alto: ambiente di migrazione Open-Xchange dello Schleswig-Holstein 7.831,1 k€ / 44.000 caselle (A); basso: Carugate 1.098 € / 130 caselle (A, offerta; IVA [da verificare]).'
   giorni_formazione_utente:
     basso: 0.5
     centrale: 1
@@ -23,25 +17,25 @@ comuni_alternative:
     tipo_cifra: dichiarata
     fonte: FI-OM-OPENOFFICE
     autorevolezza: B
-    nota: "basso: Århus, mezza giornata (DK-TEKNOLOGIRAADET-2002, B); centrale: Ministero della Giustizia finlandese, un giorno di corso base (B); alto: Eraneos per DVS, 4–5 giorni a persona (CH-DVS-ERANEOS, B, stima ex ante per il cambio completo)."
+    nota: 'basso: Århus, mezza giornata (DK-TEKNOLOGIRAADET-2002, B); centrale: Ministero della Giustizia finlandese, un giorno di corso base (B); alto: Eraneos per DVS, 4–5 giorni a persona (CH-DVS-ERANEOS, B, stima ex ante per il cambio completo).'
   ore_produttivita_persa_utente:
     basso: 0
-    centrale: 30
+    centrale: 8
     alto: 48
     unita: ore/utente
-    tipo_cifra: misurata
+    tipo_cifra: ipotesi
     fonte: EU-UNU-MERIT-2006
     autorevolezza: B
-    nota: "basso: il progetto COSPA (32 settimane) non trova differenze significative di produttività (EU-UNU-MERIT-2006 e metodi-tco, B); centrale: autoformazione misurata nella Provincia di Pisa, 3.600 ore su 120 postazioni; alto: Eraneos, 48 ore (B, stima)."
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-2): le 30 ore di Pisa sono autoformazione, non produttività persa (UNU-MERIT tab. 59: «Lack of productivity: –»). Basso: COSPA, nessuna differenza misurata (B); centrale: un giorno oltre al corso (ipotesi); alto: Eraneos (B, stima).'
   mesi_doppio_esercizio:
     basso: 6
     centrale: 12
-    alto: 48
+    alto: 24
     unita: mesi
     tipo_cifra: ipotesi
     fonte: DE-SH-LANDTAG
     autorevolezza: A
-    nota: "basso: Schleswig-Holstein ha spostato oltre 40.000 caselle in sei mesi (comunicato del Land, 06/10/2025); alto: Eraneos, introduzione in 4–8 anni con esercizio parallelo (B); centrale 12 mesi è un'ipotesi intermedia, da sostituire con un dato misurato."
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-14): l''alto di 48 mesi moltiplicava il canone di tutti gli utenti per 4 anni; 24 mesi (ipotesi). Il centrale di 12 è coerente con le rate annuali anticipate della convenzione EA (IT-MAECI-EA9-2025, art. 11).'
   sicurezza_utente_anno:
     basso: 5
     centrale: 25
@@ -50,4 +44,13 @@ comuni_alternative:
     tipo_cifra: ipotesi
     fonte: CH-DVS-ERANEOS
     autorevolezza: B
-    nota: "Componenti da aggiungere per pareggiare il livello di sicurezza chiesto da ACN per i dati critici (backup fuori dal fornitore, protezione della posta, registri). Le chiavi restano all'ente perché il servizio è ospitato dall'ente o da un fornitore scelto: non serve l'equivalente di Customer Key e Lockbox. Alto: lo stack di sicurezza separato stimato da Eraneos (233,7 €/utente/anno, B), che include anche la protezione delle postazioni, fuori dal perimetro; centrale e basso sono ipotesi."
+    nota: 'Componenti da aggiungere per pareggiare il livello di sicurezza chiesto da ACN per i dati critici (backup fuori dal fornitore, protezione della posta, registri). Le chiavi restano all''ente perché il servizio è ospitato dall''ente o da un fornitore scelto: non serve l''equivalente di Customer Key e Lockbox. Alto: lo stack di sicurezza separato stimato da Eraneos (233,7 €/utente/anno, B), che include anche la protezione delle postazioni, fuori dal perimetro; centrale e basso sono ipotesi.'
+  giorni_progetto_per_1000:
+    basso: 100
+    centrale: 250
+    alto: 1499
+    unita: giorni-persona per 1.000 utenti
+    tipo_cifra: ipotesi
+    fonte: FI-OM-OPENOFFICE
+    autorevolezza: B
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-4): adattare modelli, macro e applicazioni collegate a Microsoft 365 è un costo comune a ogni destinazione. Centrale 250 (ipotesi; ordine di grandezza misurato: Ministero della Giustizia finlandese 45 €/postazione per sviluppo, conversioni e integrazioni, B); alto: Eraneos, adattamento delle applicazioni (B, stima).'

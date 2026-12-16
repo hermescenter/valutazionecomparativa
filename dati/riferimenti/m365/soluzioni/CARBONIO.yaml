@@ -1,4 +1,3 @@
-# Scheda e matrice CARBONIO per #77, generate il 16/12/2026 da lavoro/riferimenti/kb/strumenti-carbonio/genera.py
 soluzione:
   id: CARBONIO
   nome: Zextras Carbonio (Community Edition ed edizioni Email/Workspace), con Carbonio Docs, Chats e Videoserver
@@ -118,9 +117,7 @@ soluzione:
     note: Componente di terzi, da acquistare o supportare a parte.
 scheda:
   architettura:
-    testo: 'Suite installabile in casa o in SaaS. Nucleo di posta derivato da Zimbra (Java, OpenLDAP, Postfix, nginx), più servizi nuovi collegati da una «mesh» Consul: Files, Docs (Collabora Online), Chats
-      (MongooseIM), Videoserver (Janus), Tasks, Preview. Un solo accesso e un solo client web. Più nodi e replica delle caselle solo a pagamento. Versione valutata 26.9.0 del 15/10/2026; la 26.12.0 è in
-      preparazione.'
+    testo: 'Suite installabile in casa o in SaaS. Nucleo di posta derivato da Zimbra (Java, OpenLDAP, Postfix, nginx), più servizi nuovi collegati da una «mesh» Consul: Files, Docs (Collabora Online), Chats (MongooseIM), Videoserver (Janus), Tasks, Preview. Un solo accesso e un solo client web. Più nodi e replica delle caselle solo a pagamento. Versione valutata 26.9.0 del 15/10/2026; la 26.12.0 è in preparazione.'
     fonti:
     - url: https://docs.zextras.com/carbonio-ce/html/architecture/components.html
       autorevolezza: C
@@ -153,13 +150,7 @@ scheda:
       rif: pagina «Editions»
       accesso: '2026-12-16'
   licenze_e_moduli_chiusi:
-    testo: 'Open core dichiarato dal produttore: «Carbonio is open-core, not fully open-source». Community Edition: GPL-2.0 (posta, MTA, directory, proxy) e AGPL-3.0 (interfaccia, Files, Docs, Chats, Video).
-      Le edizioni Email e Workspace usano pacchetti diversi e chiusi (carbonio-advanced, files, videoserver-advanced, videorecorder, storages), con EULA proprietaria e chiave di licenza verificata su api.zextras.io.
-      SOLO A PAGAMENTO, dalla tabella ufficiale delle edizioni: antivirus commerciale; 2FA e SAML; backup in tempo reale; architettura scalabile multi-nodo; più amministratori delegati e multi-tenant; marchio
-      personalizzato; HSM e object storage; indicizzazione degli allegati; accesso a caselle condivise e multiple dal client web; S/MIME; legal hold; quota unica. Add-on a pagamento anche sopra le edizioni:
-      ActiveSync (Outlook e telefoni), MDM, User Mail Replica. SOLO nell''edizione Workspace: modifica collaborativa in tempo reale, registrazione delle riunioni, partecipanti esterni, più moderatori. Per
-      coprire i requisiti essenziali POSTA-11, POSTA-22, OFF-03, VIDEO-04 e ID-04 serve l''edizione Workspace più l''add-on ActiveSync: una PA che sceglie Carbonio sceglie di fatto software in parte proprietario.
-      Anche il Ministero dell''interno francese, davanti al Parlamento, indica questo rischio dell''open core.'
+    testo: 'Open core dichiarato dal produttore: «Carbonio is open-core, not fully open-source». Community Edition: GPL-2.0 (posta, MTA, directory, proxy) e AGPL-3.0 (interfaccia, Files, Docs, Chats, Video). Le edizioni Email e Workspace usano pacchetti diversi e chiusi (carbonio-advanced, files, videoserver-advanced, videorecorder, storages), con EULA proprietaria e chiave di licenza verificata su api.zextras.io. SOLO A PAGAMENTO, dalla tabella ufficiale delle edizioni: antivirus commerciale; 2FA e SAML; backup in tempo reale; architettura scalabile multi-nodo; più amministratori delegati e multi-tenant; marchio personalizzato; HSM e object storage; indicizzazione degli allegati; accesso a caselle condivise e multiple dal client web; S/MIME; legal hold; quota unica. Add-on a pagamento anche sopra le edizioni: ActiveSync (Outlook e telefoni), MDM, User Mail Replica. SOLO nell''edizione Workspace: modifica collaborativa in tempo reale, registrazione delle riunioni, partecipanti esterni, più moderatori. Per coprire i requisiti essenziali POSTA-11, POSTA-22, OFF-03, VIDEO-04 e ID-04 serve l''edizione Workspace più l''add-on ActiveSync: una PA che sceglie Carbonio sceglie di fatto software in parte proprietario. Anche il Ministero dell''interno francese, davanti al Parlamento, indica questo rischio dell''open core.'
     fonti:
     - url: https://zextras.com/carbonio
       autorevolezza: C
@@ -222,10 +213,7 @@ scheda:
       rif: Assemblée nationale, resoconto n. 24 del 09/04/2026 (Ministère de l'intérieur, sul rischio open core)
       accesso: '2026-12-16'
   governance_e_fornitore:
-    testo: 'Zextras S.r.l., sede legale a Milano (R.E.A. MI 2045436), foro di Vicenza; gruppo nato nel 2022 con Studio Storti (2004), Zextras Technology, Zextras Services (Francia) e India. Decide e sviluppa
-      solo Zextras: non c''è fondazione né governance pubblica. Studio Storti, società dello stesso gruppo, è il fornitore del servizio qualificato ACN e il fornitore della gran parte degli atti italiani
-      trovati: produttore e rivenditore coincidono. Storia: Zextras Suite era un componente aggiuntivo per Zimbra OSE; Zimbra (Synacor, dal 2021 Centre Lane Partners) ha smesso di pubblicare i binari open
-      source dalla versione 9 (2020) e la 10 non si installa senza licenza. Zextras ha lanciato Carbonio il 09/11/2021 e ha ritirato Zextras Suite.'
+    testo: 'Zextras S.r.l., sede legale a Milano (R.E.A. MI 2045436), foro di Vicenza; gruppo nato nel 2022 con Studio Storti (2004), Zextras Technology, Zextras Services (Francia) e India. Decide e sviluppa solo Zextras: non c''è fondazione né governance pubblica. Studio Storti, società dello stesso gruppo, è il fornitore del servizio qualificato ACN e il fornitore della gran parte degli atti italiani trovati: produttore e rivenditore coincidono. Storia: Zextras Suite era un componente aggiuntivo per Zimbra OSE; Zimbra (Synacor, dal 2021 Centre Lane Partners) ha smesso di pubblicare i binari open source dalla versione 9 (2020) e la 10 non si installa senza licenza. Zextras ha lanciato Carbonio il 09/11/2021 e ha ritirato Zextras Suite.'
     fonti:
     - url: https://zextras.com/licenses
       autorevolezza: C
@@ -253,10 +241,7 @@ scheda:
       rif: annuncio Zextras del 09/11/2021
       accesso: '2026-12-16'
   sicurezza_e_certificazioni:
-    testo: 'Nessuna certificazione di prodotto (BSI, ANSSI, ACN/CVCN) e nessuna ISO 27001 di Zextras trovata; le ISO 9001/27001/27017/27018 della scheda ACN sono di Studio Storti. NVD: nessuna CVE con «Carbonio»,
-      ma i changelog correggono falle gravi senza codice CVE (26.6.0: RCE non autenticato in nginx, aggiramento della 2FA; 26.9.0: XXE/SSRF nella chat). Il nucleo deriva da Zimbra, che ha 19 vulnerabilità
-      sfruttate nel catalogo CISA KEV; il CSIRT Italia il 05/10/2026 ha segnalato molte compromissioni di Zimbra in Italia, solo su istanze non aggiornate. Zextras non pubblica quali CVE di Zimbra toccano
-      Carbonio: una domanda pubblica del 26/08/2026 è senza risposta. Nessun programma pubblico di bug bounty (un codice «YWH-» nel changelog fa pensare a un programma privato [da verificare]).'
+    testo: 'Nessuna certificazione di prodotto (BSI, ANSSI, ACN/CVCN) e nessuna ISO 27001 di Zextras trovata; le ISO 9001/27001/27017/27018 della scheda ACN sono di Studio Storti. NVD: nessuna CVE con «Carbonio», ma i changelog correggono falle gravi senza codice CVE (26.6.0: RCE non autenticato in nginx, aggiramento della 2FA; 26.9.0: XXE/SSRF nella chat). Il nucleo deriva da Zimbra, che ha 19 vulnerabilità sfruttate nel catalogo CISA KEV; il CSIRT Italia il 05/10/2026 ha segnalato molte compromissioni di Zimbra in Italia, solo su istanze non aggiornate. Zextras non pubblica quali CVE di Zimbra toccano Carbonio: una domanda pubblica del 26/08/2026 è senza risposta. Nessun programma pubblico di bug bounty (un codice «YWH-» nel changelog fa pensare a un programma privato [da verificare]).'
     fonti:
     - url: https://www.acn.gov.it/portale/w/sa-2270
       autorevolezza: A
@@ -284,10 +269,7 @@ scheda:
       rif: CSIRT Italia, BL01/261005 del 05/10/2026
       accesso: '2026-12-16'
   qualificazione_acn:
-    testo: 'Carbonio: SA-2270 «ZEXTRAS CARBONIO – POSTA ELETTRONICA E COLLABORAZIONE», Studio Storti, livello 1, valida 11/06/2025–11/06/2028, su Amazon Web Services (IA-804). Zimbra + Zextras (generazione
-      precedente): SA-258 (Studio Storti, AWS, livello 1, fino all''11/06/2028) e SA-5263 (Studio Storti su Pasubio Tecnologia IN-782, livello 1, fino al 06/01/2028). Altri servizi su Zimbra, non Carbonio:
-      SA-2322 e SA-6962 Fastweb (livello 2, cloud privato), SA-1485 innovazionedigitale, SA-3438 Europsys, SA-4433 ilger.com, SA-2422 TIM per il Sistema Cloud Toscana, SA-7431 Axera, SA-4599 innovazionedigitale
-      (Zimbra + Nextcloud + Jitsi). Livello 1 = solo dati ordinari: per i dati critici serve il livello 2, che oggi Carbonio non ha in nessuna scheda.'
+    testo: 'Carbonio: SA-2270 «ZEXTRAS CARBONIO – POSTA ELETTRONICA E COLLABORAZIONE», Studio Storti, livello 1, valida 11/06/2025–11/06/2028, su Amazon Web Services (IA-804). Zimbra + Zextras (generazione precedente): SA-258 (Studio Storti, AWS, livello 1, fino all''11/06/2028) e SA-5263 (Studio Storti su Pasubio Tecnologia IN-782, livello 1, fino al 06/01/2028). Altri servizi su Zimbra, non Carbonio: SA-2322 e SA-6962 Fastweb (livello 2, cloud privato), SA-1485 innovazionedigitale, SA-3438 Europsys, SA-4433 ilger.com, SA-2422 TIM per il Sistema Cloud Toscana, SA-7431 Axera, SA-4599 innovazionedigitale (Zimbra + Nextcloud + Jitsi). Livello 1 = solo dati ordinari: per i dati critici serve il livello 2, che oggi Carbonio non ha in nessuna scheda.'
     fonti:
     - url: https://www.acn.gov.it/portale/w/sa-2270
       autorevolezza: A
@@ -310,8 +292,7 @@ scheda:
       rif: scheda SA-2322 Fastweb, livello 2, 11/07/2025–11/07/2028, Private Cloud
       accesso: '2026-12-16'
   accessibilita:
-    testo: 'Nessuna dichiarazione di accessibilità, VPAT o rapporto EN 301 549 per Carbonio (cercati sul sito, nella documentazione e nel web il 16/12/2026). Solo il motore dell''editor (Collabora Writer
-      e Calc) ha una verifica BITV/EN 301 549 dichiarata da Collabora. Per una PA italiana è un obbligo (L. 4/2004): va chiesta al fornitore.'
+    testo: 'Nessuna dichiarazione di accessibilità, VPAT o rapporto EN 301 549 per Carbonio (cercati sul sito, nella documentazione e nel web il 16/12/2026). Solo il motore dell''editor (Collabora Writer e Calc) ha una verifica BITV/EN 301 549 dichiarata da Collabora. Per una PA italiana è un obbligo (L. 4/2004): va chiesta al fornitore.'
     fonti:
     - url: https://www.collaboraoffice.com/accessibility/
       autorevolezza: C
@@ -319,8 +300,7 @@ scheda:
       rif: pagina «Accessibility» di Collabora (vale per il motore, non per l'interfaccia Carbonio)
       accesso: '2026-12-16'
   formati_e_fedelta:
-    testo: 'ODF nativo e OOXML tramite Collabora/LibreOffice. Non ci sono prove pubbliche di fedeltà su Carbonio. Le prove di Zurigo (B) su Collabora dentro openDesk valgono per lo stesso motore: PDF/A
-      sì, revisioni sì, macro con limiti.'
+    testo: 'ODF nativo e OOXML tramite Collabora/LibreOffice. Non ci sono prove pubbliche di fedeltà su Carbonio. Le prove di Zurigo (B) su Collabora dentro openDesk valgono per lo stesso motore: PDF/A sì, revisioni sì, macro con limiti.'
     fonti:
     - url: https://zextras.com/features
       autorevolezza: C
@@ -343,8 +323,7 @@ scheda:
       rif: 'Anhang 1, Tabelle 37, p. 59 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
       accesso: '2026-12-16'
   interoperabilita:
-    testo: 'IMAP, POP3, SMTP, CalDAV, CardDAV (autoconfigurazione dal 26.9.0), LDAP, WebDAV per agende, ActiveSync (add-on a pagamento), SAML (a pagamento), API SOAP/REST/GraphQL, storage S3. Non documentati:
-      OpenID Connect, SCIM, WOPI verso editor esterni, federazione della chat (Matrix/XMPP verso altre organizzazioni).'
+    testo: 'IMAP, POP3, SMTP, CalDAV, CardDAV (autoconfigurazione dal 26.9.0), LDAP, WebDAV per agende, ActiveSync (add-on a pagamento), SAML (a pagamento), API SOAP/REST/GraphQL, storage S3. Non documentati: OpenID Connect, SCIM, WOPI verso editor esterni, federazione della chat (Matrix/XMPP verso altre organizzazioni).'
     fonti:
     - url: https://zextras.com/carbonio
       autorevolezza: C
@@ -372,12 +351,7 @@ scheda:
       rif: 'changelog Carbonio 26.9.0 (15/10/2026): ClamAV 1.5.4, Postfix 3.11.7, MongooseIM, autoconfigurazione CalDAV/CardDAV'
       accesso: '2026-12-16'
   adozione_pubblica:
-    testo: 'Carbonio, atti italiani (A): Comune di Siracusa (Carbonio SaaS ACN dal 27/04/2023, 13.000 € + IVA l''anno); Comune di Modugno (2026–2028, 23.949 € + IVA); Comune di Collegno (500 caselle, 6.800
-      € + IVA l''anno, Zimbra&Zextras o Carbonio SaaS ACN); Comune di Pisa (2025–2027, 50.130 € + IVA, con possibile passaggio a Carbonio). Consip PRINCO 2: Converge offre «ZEXTRAS CARBONIO mail/files/chat».
-      Generazione precedente Zimbra + Zextras: Carugate (130+10 caselle), Imperia (350), Ostuni (250), Pistoia (220), Vicenza (1.400, base d''asta), ASL Novara (2.242). Zimbra senza Zextras: Esercito italiano
-      (8.050 utenti su Network Edition, il resto su Zimbra libero, 2017), ISTAT (circa 3.700 caselle), AREU Lombardia (2.000). Estero: Éducation nationale francese, offerta Zimbra per 1,2 milioni di caselle
-      (420.000 attive ad aprile 2026, circa 2 €/casella/anno); Tribunale federale svizzero, circa 600 utenti (B). NOTA CONTRARIA (A, ANAC): 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365 (Reggio
-      Emilia, ASL Roma 1, Gubbio, Provincia di Brescia, AOU e AUSL di Modena e altri, circa 514.000 €). Nessun numero di Carbonio oltre i 500 utenti da fonte A/B.'
+    testo: 'Carbonio, atti italiani (A): Comune di Siracusa (Carbonio SaaS ACN dal 27/04/2023, 13.000 € + IVA l''anno); Comune di Modugno (2026–2028, 23.949 € + IVA); Comune di Collegno (500 caselle, 6.800 € + IVA l''anno, Zimbra&Zextras o Carbonio SaaS ACN); Comune di Pisa (2025–2027, 50.130 € + IVA, con possibile passaggio a Carbonio). Consip PRINCO 2: Converge offre «ZEXTRAS CARBONIO mail/files/chat». Generazione precedente Zimbra + Zextras: Carugate (130+10 caselle), Imperia (350), Ostuni (250), Pistoia (220), Vicenza (1.400, base d''asta), ASL Novara (2.242). Zimbra senza Zextras: Esercito italiano (8.050 utenti su Network Edition, il resto su Zimbra libero, 2017), ISTAT (circa 3.700 caselle), AREU Lombardia (2.000). Estero: Éducation nationale francese, offerta Zimbra per 1,2 milioni di caselle (420.000 attive ad aprile 2026, circa 2 €/casella/anno); Tribunale federale svizzero, circa 600 utenti (B). NOTA CONTRARIA (A, ANAC): 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365 (Reggio Emilia, ASL Roma 1, Gubbio, Provincia di Brescia, AOU e AUSL di Modena e altri, circa 514.000 €). Nessun numero di Carbonio oltre i 500 utenti da fonte A/B.'
     fonti:
     - url: https://portalepa.comune.siracusa.it/openweb/portal/doc.php?id=pfile%7Cid%7C59140%7C2024-12-17T13%3A44%3A49%7Cfile
       autorevolezza: A
@@ -467,12 +441,10 @@ scheda:
     - url: https://dati.anticorruzione.it/opendata
       autorevolezza: A
       citazione: SERVIZIO DI MIGRAZIONE DELLA POSTA ELETTRONICA DA ZIMBRA A MICROSOFT 365
-      rif: 'ANAC, banca dati contratti pubblici: 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365, circa 514.000 € in tutto (es. CIG BB7B260614 Comune di Reggio Emilia; B7B5C9A4AE ASL Roma 1, 120.000
-        €)'
+      rif: 'ANAC, banca dati contratti pubblici: 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365, circa 514.000 € in tutto (es. CIG BB7B260614 Comune di Reggio Emilia; B7B5C9A4AE ASL Roma 1, 120.000 €)'
       accesso: '2026-12-16'
   misure_e_prove:
-    testo: 'Nessuna prova pubblica indipendente su Carbonio (niente PoC BOSS, niente Zurigo). BFH 2024 dà a Zimbra 4 stelle su 5 per posta, webmail e ActiveSync e riporta al Tribunale federale alta accettazione
-      e una sola persona per l''amministrazione. Il motore dell''editor è stato provato a Zurigo dentro openDesk. Prestazioni e numero massimo di partecipanti alle riunioni: nessun dato.'
+    testo: 'Nessuna prova pubblica indipendente su Carbonio (niente PoC BOSS, niente Zurigo). BFH 2024 dà a Zimbra 4 stelle su 5 per posta, webmail e ActiveSync e riporta al Tribunale federale alta accettazione e una sola persona per l''amministrazione. Il motore dell''editor è stato provato a Zurigo dentro openDesk. Prestazioni e numero massimo di partecipanti alle riunioni: nessun dato.'
     fonti:
     - url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
       autorevolezza: B
@@ -495,8 +467,7 @@ scheda:
       rif: 'Anhang 1, Tabelle 36, p. 58 (prova su Collabora Online dentro openDesk v1.7/1.8, ottobre 2025: stesso motore dell''editor di Carbonio, integrazione diversa)'
       accesso: '2026-12-16'
   supporto_e_fornitori_in_italia:
-    testo: 'Produttore italiano, rete di partner (Studio Storti, ISPIRO, Converge). Il prezzo non è pubblico: «To get a quote, find a provider». Gare su MePA con trattative dirette o RDO, spesso con un
-      solo offerente (ISTAT 2025). Per Zimbra ci sono più fornitori (Ilger.com, Fastweb, TIM, Europsys, GWAY, Maticmind).'
+    testo: 'Produttore italiano, rete di partner (Studio Storti, ISPIRO, Converge). Il prezzo non è pubblico: «To get a quote, find a provider». Gare su MePA con trattative dirette o RDO, spesso con un solo offerente (ISTAT 2025). Per Zimbra ci sono più fornitori (Ilger.com, Fastweb, TIM, Europsys, GWAY, Maticmind).'
     fonti:
     - url: https://zextras.com/carbonio
       autorevolezza: C
@@ -519,9 +490,7 @@ scheda:
       rif: det. 1164 del 16/10/2023, p. 2 (220 utenti, 1 anno, solo licenze); CIG Z5F3CC3152
       accesso: '2026-12-16'
   migrazione_da_m365:
-    testo: 'Nessuno strumento Zextras per Exchange Online o Microsoft 365. La documentazione indica imapsync per la posta, ICS per le agende e CSV per i contatti; condivisioni e Files si migrano solo da
-      piattaforme Zextras. OneDrive, SharePoint e Teams vanno spostati con strumenti di terzi o a mano; le chat di Teams non si migrano. La guida «Migration» di Carbonio è sparita dal sito (404) dopo gennaio
-      2026. Microsoft blocca EWS in Exchange Online dal 01/10/2026: gli strumenti che lo usano vanno sostituiti con Graph o IMAP. In pratica le migrazioni le fanno i partner, a preventivo.'
+    testo: 'Nessuno strumento Zextras per Exchange Online o Microsoft 365. La documentazione indica imapsync per la posta, ICS per le agende e CSV per i contatti; condivisioni e Files si migrano solo da piattaforme Zextras. OneDrive, SharePoint e Teams vanno spostati con strumenti di terzi o a mano; le chat di Teams non si migrano. La guida «Migration» di Carbonio è sparita dal sito (404) dopo gennaio 2026. Microsoft blocca EWS in Exchange Online dal 01/10/2026: gli strumenti che lo usano vanno sostituiti con Graph o IMAP. In pratica le migrazioni le fanno i partner, a preventivo.'
     fonti:
     - url: https://docs.zextras.com/carbonio-ce/html/admincli/migration.html
       autorevolezza: C
@@ -544,10 +513,7 @@ scheda:
       rif: pagina «Carbonio», FAQ
       accesso: '2026-12-16'
   rischi_e_limiti:
-    testo: '1) Open core: le funzioni essenziali per una PA sono chiuse e a pagamento. 2) Un solo produttore, che è anche il principale fornitore SaaS qualificato: lock-in sul fornitore. 3) Qualificazione
-      ACN solo di livello 1, servizio su AWS (USA) per SA-2270. 4) Debito di sicurezza ereditato da Zimbra, senza bollettini pubblici che dicano cosa tocca Carbonio. 5) Nessuna dichiarazione di accessibilità.
-      6) Mancano intranet, wiki, moduli, bacheche, IA, DLP, eDiscovery, sincronizzazione file sul PC. 7) Flusso inverso: diversi enti italiani lasciano Zimbra per Microsoft 365 (10 CIG 2025–2026). 8) Lo
-      storico Zimbra (binari chiusi dalla 9) mostra che la parte libera può restringersi.'
+    testo: '1) Open core: le funzioni essenziali per una PA sono chiuse e a pagamento. 2) Un solo produttore, che è anche il principale fornitore SaaS qualificato: lock-in sul fornitore. 3) Qualificazione ACN solo di livello 1, servizio su AWS (USA) per SA-2270. 4) Debito di sicurezza ereditato da Zimbra, senza bollettini pubblici che dicano cosa tocca Carbonio. 5) Nessuna dichiarazione di accessibilità. 6) Mancano intranet, wiki, moduli, bacheche, IA, DLP, eDiscovery, sincronizzazione file sul PC. 7) Flusso inverso: diversi enti italiani lasciano Zimbra per Microsoft 365 (10 CIG 2025–2026). 8) Lo storico Zimbra (binari chiusi dalla 9) mostra che la parte libera può restringersi.'
     fonti:
     - url: https://zextras.com/carbonio
       autorevolezza: C
@@ -567,8 +533,7 @@ scheda:
     - url: https://dati.anticorruzione.it/opendata
       autorevolezza: A
       citazione: SERVIZIO DI MIGRAZIONE DELLA POSTA ELETTRONICA DA ZIMBRA A MICROSOFT 365
-      rif: 'ANAC, banca dati contratti pubblici: 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365, circa 514.000 € in tutto (es. CIG BB7B260614 Comune di Reggio Emilia; B7B5C9A4AE ASL Roma 1, 120.000
-        €)'
+      rif: 'ANAC, banca dati contratti pubblici: 10 CIG 2025–2026 per migrare da Zimbra a Microsoft 365, circa 514.000 € in tutto (es. CIG BB7B260614 Comune di Reggio Emilia; B7B5C9A4AE ASL Roma 1, 120.000 €)'
       accesso: '2026-12-16'
     - url: https://blog.zimbra.com/2020/05/is-zimbra-open-source-yes-faqs-about-zimbra-ose-for-you/
       autorevolezza: C
@@ -583,8 +548,7 @@ scheda:
 matrice:
   POSTA-01:
     stato: nella_suite
-    come: Casella su dominio dell'ente nel server di posta di Carbonio (nucleo derivato da Zimbra, GPL-2.0). Disponibile anche in Community Edition. In Italia c'è il servizio qualificato ACN SA-2270 (Studio
-      Storti); il caso Carugate (A) usa la generazione precedente Zimbra + Zextras.
+    come: Casella su dominio dell'ente nel server di posta di Carbonio (nucleo derivato da Zimbra, GPL-2.0). Disponibile anche in Community Edition. In Italia c'è il servizio qualificato ACN SA-2270 (Studio Storti); il caso Carugate (A) usa la generazione precedente Zimbra + Zextras.
     fonti:
     - url: https://zextras.com/carbonio
       autorevolezza: C
@@ -624,8 +588,7 @@ matrice:
     prova: Leggere la quota assegnata dalla console; riempire una casella di prova oltre il 90% e verificare avvisi e blocco.
   POSTA-03:
     stato: parziale
-    come: 'Manca un archivio in linea separato visibile all''utente come in Exchange. Esistono HSM (spostamento su storage secondario, trasparente) e retention, ma HSM è solo a pagamento. Solo nelle edizioni
-      a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    come: 'Manca un archivio in linea separato visibile all''utente come in Exchange. Esistono HSM (spostamento su storage secondario, trasparente) e retention, ma HSM è solo a pagamento. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
     fonti:
     - url: https://zextras.com/editions
       autorevolezza: C
@@ -740,8 +703,7 @@ matrice:
     prova: Aggiungere un dipendente nella fonte anagrafica; misurare dopo quanto compare nella rubrica del client web e dell'app mobile.
   POSTA-11:
     stato: parziale
-    come: 'Caselle condivise e accesso a più caselle dal client web: solo nelle edizioni Email e Workspace, non in Community Edition. Se una casella di ufficio consuma una licenza non è scritto in nessuna
-      fonte pubblica [da verificare con i partner]. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    come: 'Caselle condivise e accesso a più caselle dal client web: solo nelle edizioni Email e Workspace, non in Community Edition. Se una casella di ufficio consuma una licenza non è scritto in nessuna fonte pubblica [da verificare con i partner]. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
     fonti:
     - url: https://zextras.com/editions
       autorevolezza: C
@@ -806,8 +768,7 @@ matrice:
     prova: Creare una regola che aggiunge un testo in calce ai messaggi verso l'esterno e una che blocca l'invio a un dominio; verificare con 2 invii.
   POSTA-15:
     stato: nella_suite
-    come: Antispam SpamAssassin e antivirus ClamAV in tutte le edizioni; posta indesiderata nella cartella dell'utente. Antivirus commerciale solo a pagamento. L'analisi della posta interna e la quarantena
-      per l'utente vanno provate.
+    come: Antispam SpamAssassin e antivirus ClamAV in tutte le edizioni; posta indesiderata nella cartella dell'utente. Antivirus commerciale solo a pagamento. L'analisi della posta interna e la quarantena per l'utente vanno provate.
     fonti:
     - url: https://docs.zextras.com/carbonio-ce/html/adminpanel/mta.html
       autorevolezza: C
@@ -872,8 +833,7 @@ matrice:
     prova: Configurare un applicativo che invia 1.000 messaggi/ora via relay autenticato; misurare consegne, rifiuti e limiti di frequenza.
   POSTA-20:
     stato: componente_open_terzi
-    come: 'Da altri server: imapsync (strumento libero di terzi) per la posta; calendari in ICS e contatti in CSV. La migrazione nativa vale solo da Zimbra/Zextras. Da Exchange o Microsoft 365 nessuno strumento
-      Zextras: la fanno i partner.'
+    come: 'Da altri server: imapsync (strumento libero di terzi) per la posta; calendari in ICS e contatti in CSV. La migrazione nativa vale solo da Zimbra/Zextras. Da Exchange o Microsoft 365 nessuno strumento Zextras: la fanno i partner.'
     fonti:
     - url: https://docs.zextras.com/carbonio-ce/html/admincli/migration.html
       autorevolezza: C
@@ -903,8 +863,7 @@ matrice:
     prova: Creare una cartella condivisa con permessi di sola lettura per 10 utenti e verificarla da client web e desktop.
   POSTA-22:
     stato: nella_suite
-    come: 'Sincronizzazione Exchange ActiveSync e gestione dei dispositivi (MDM).  Sono add-on a pagamento anche sopra le edizioni Email e Workspace. Senza add-on restano IMAP, CalDAV e CardDAV e le app
-      native, senza criteri di sicurezza sul dispositivo. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
+    come: 'Sincronizzazione Exchange ActiveSync e gestione dei dispositivi (MDM).  Sono add-on a pagamento anche sopra le edizioni Email e Workspace. Senza add-on restano IMAP, CalDAV e CardDAV e le app native, senza criteri di sicurezza sul dispositivo. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
     fonti:
     - url: https://zextras.com/editions
       autorevolezza: C
@@ -924,8 +883,7 @@ matrice:
     prova: Collegare un telefono Android e un iPhone con l'app nativa e con un'app terza; imporre PIN e cancellazione remota.
   POSTA-23:
     stato: nella_suite
-    come: 'Backup in tempo reale delle transazioni della casella, con ripristino. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. Per file e chat i percorsi di
-      ripristino sono separati.'
+    come: 'Backup in tempo reale delle transazioni della casella, con ripristino. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. Per file e chat i percorsi di ripristino sono separati.'
     fonti:
     - url: https://zextras.com/editions
       autorevolezza: C
@@ -1095,8 +1053,7 @@ matrice:
     prova: 'Scenario BOSS 6: discutere in chat un documento aperto in modifica da 3 persone; valutazione 1–6 dagli utenti.'
   CHAT-06:
     stato: parziale
-    come: 'Gli ospiti esterni sono previsti solo nelle riunioni video, e solo in Workspace. Per gli spazi di chat non sono previsti. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi:
-      costo nel canone.'
+    come: 'Gli ospiti esterni sono previsti solo nelle riunioni video, e solo in Workspace. Per gli spazi di chat non sono previsti. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
     fonti:
     - url: https://zextras.com/editions
       autorevolezza: C
@@ -1256,8 +1213,7 @@ matrice:
     prova: Collegare una sala esistente (SIP/H.323) a una riunione e verificare audio, video e condivisione.
   VIDEO-15:
     stato: parziale
-    come: 'Sala d''attesa e più moderatori solo in Workspace. Non è documentato un controllo centrale su chi può creare riunioni. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi:
-      costo nel canone.'
+    come: 'Sala d''attesa e più moderatori solo in Workspace. Non è documentato un controllo centrale su chi può creare riunioni. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
     fonti:
     - url: https://zextras.com/editions
       autorevolezza: C
@@ -1282,8 +1238,7 @@ matrice:
     prova: Avviare una chiamata dalla chat e passare a videochiamata con un terzo partecipante.
   TEL-02:
     stato: non_disponibile
-    come: 'Nessun centralino né collegamento alla rete telefonica. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto
-      separato.'
+    come: 'Nessun centralino né collegamento alla rete telefonica. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
     fonti:
     - url: https://docs.zextras.com/carbonio/html/architecture/components.html
       autorevolezza: C
@@ -1338,8 +1293,7 @@ matrice:
     prova: Creare e modificare da Firefox su Linux un documento, un foglio e una presentazione; salvarli e riaprirli nella versione desktop senza perdite.
   OFF-03:
     stato: nella_suite
-    come: 'Scrittura contemporanea in tempo reale. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. Precisamente nell''edizione Workspace: Email e Community sono
-      segnate ✕. Carugate (2019) la riportava già con Zextras Docs.'
+    come: 'Scrittura contemporanea in tempo reale. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. Precisamente nell''edizione Workspace: Email e Community sono segnate ✕. Carugate (2019) la riportava già con Zextras Docs.'
     fonti:
     - url: https://zextras.com/editions
       autorevolezza: C
@@ -1784,8 +1738,7 @@ matrice:
     prova: Creare un vocabolario di 30 voci (titolario semplificato); etichettare 200 file; cercare per voce e per data.
   FILE-11:
     stato: parziale
-    come: 'Ricerca avanzata nella posta. Indicizzazione degli allegati solo a pagamento. Nessuna ricerca unica su posta e file documentata. Solo nelle edizioni a pagamento (Email o Workspace), con moduli
-      chiusi: costo nel canone.'
+    come: 'Ricerca avanzata nella posta. Indicizzazione degli allegati solo a pagamento. Nessuna ricerca unica su posta e file documentata. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone.'
     fonti:
     - url: https://zextras.com/features
       autorevolezza: C
@@ -1875,8 +1828,7 @@ matrice:
     prova: Caricare un video di 1 ora; verificare trascrizione, ricerca nel parlato e permessi.
   EXIT-01:
     stato: parziale
-    come: Posta, agenda e contatti escono con protocolli standard (IMAP, CalDAV, CardDAV) e i file in formati aperti (ODF). Manca un'esportazione documentata delle chat. Il formato del backup a pagamento
-      è proprietario Zextras [da verificare].
+    come: Posta, agenda e contatti escono con protocolli standard (IMAP, CalDAV, CardDAV) e i file in formati aperti (ODF). Manca un'esportazione documentata delle chat. Il formato del backup a pagamento è proprietario Zextras [da verificare].
     fonti:
     - url: https://zextras.com/carbonio
       autorevolezza: C
@@ -1936,8 +1888,7 @@ matrice:
     prova: Collegare un'applicazione SAML e una OpenID Connect dell'ente; verificare accesso e uscita unici.
   ID-04:
     stato: nella_suite
-    come: '2FA con TOTP, password per app e QR. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. In Community Edition non c''è 2FA. Nel 26.6.0 è stato chiuso un
-      aggiramento della 2FA via SOAP.'
+    come: '2FA con TOTP, password per app e QR. Solo nelle edizioni a pagamento (Email o Workspace), con moduli chiusi: costo nel canone. In Community Edition non c''è 2FA. Nel 26.6.0 è stato chiuso un aggiramento della 2FA via SOAP.'
     fonti:
     - url: https://zextras.com/editions
       autorevolezza: C
@@ -2197,8 +2148,7 @@ matrice:
     prova: Simulare un attacco con phishing e movimento laterale; verificare che compaia come un unico incidente.
   SIC-06:
     stato: non_disponibile
-    come: 'Nessuna scoperta delle app cloud non autorizzate. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto
-      separato.'
+    come: 'Nessuna scoperta delle app cloud non autorizzate. Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato.'
     fonti:
     - url: https://docs.zextras.com/carbonio/html/architecture/components.html
       autorevolezza: C
@@ -2403,8 +2353,7 @@ matrice:
     prova: Raccogliere per 12 mesi i dati del pannello di stato e confrontarli con lo SLA; calcolare i crediti dovuti.
   SIC-24:
     stato: parziale
-    come: SA-2270 è qualificato ACN di livello 1 (solo dati ordinari) e le ISO 27001/27017/27018 sono di Studio Storti. Per Zextras nessuna ISO 27001 trovata. Il livello 2 c'è solo per servizi Zimbra di
-      Fastweb (SA-2322, SA-6962), non per Carbonio.
+    come: SA-2270 è qualificato ACN di livello 1 (solo dati ordinari) e le ISO 27001/27017/27018 sono di Studio Storti. Per Zextras nessuna ISO 27001 trovata. Il livello 2 c'è solo per servizi Zimbra di Fastweb (SA-2322, SA-6962), non per Carbonio.
     fonti:
     - url: https://www.acn.gov.it/portale/w/sa-2270
       autorevolezza: A
@@ -2529,8 +2478,7 @@ matrice:
     prova: Elencare i componenti aggiuntivi installati sulle postazioni dell'ente e verificare se esistono per le alternative.
   OS-01:
     stato: non_disponibile
-    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato. La postazione resta Windows o una distribuzione
-      Linux scelta a parte.'
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato. La postazione resta Windows o una distribuzione Linux scelta a parte.'
     fonti:
     - url: https://docs.zextras.com/carbonio/html/architecture/components.html
       autorevolezza: C
@@ -2580,8 +2528,7 @@ matrice:
     prova: Applicare 20 criteri (blocco macro da internet, salvataggio predefinito in ODF, aggiornamenti) e verificarli su 5 PC.
   OS-06:
     stato: non_disponibile
-    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato. Carbonio aggiorna solo i propri server
-      (pacchetti) e il client web.'
+    come: 'Fuori dal perimetro di Carbonio (posta, agenda, file, editor, chat, video): l''elenco dei componenti non ha nulla di simile; serve un prodotto separato. Carbonio aggiorna solo i propri server (pacchetti) e il client web.'
     fonti:
     - url: https://docs.zextras.com/carbonio/html/architecture/components.html
       autorevolezza: C
@@ -2660,10 +2607,7 @@ economia:
     autorevolezza: A
     tipo_cifra: aggiudicata
     citazione: 'importo per 3 anni, al netto di Iva e oneri: € 8.400,00'
-    nota: 'Centrale: Carugate, 8.400 € / 3 anni / circa 140 caselle = 20 €; Ostuni 2023–24 dà 19,60 € con migrazione. Basso: Collegno 2024–26, 13,60 € (Carbonio SaaS ACN con Files, IT-COLLEGNO-1455-2023).
-      Alto: Consip PRINCO 3, listino open source, bundle Gold 129,60 € (base d''asta, posta 50 GB + 1 TB + riunioni 500). Attenzione: gli atti economici sono quasi tutti per posta (Zimbra + Zextras o Carbonio
-      SaaS); il prezzo dell''edizione Workspace, necessaria per la modifica in tempo reale e gli esterni in riunione, non è pubblico. Add-on ActiveSync/MDM non prezzati. Valori molto bassi (Imperia 5,71
-      €, ISTAT circa 5 € accademico, Éducation nationale 2 €) esclusi dal centrale perché solo posta o su licenze accademiche.'
+    nota: 'Centrale: Carugate, 8.400 € / 3 anni / circa 140 caselle = 20 €; Ostuni 2023–24 dà 19,60 € con migrazione. Basso: Collegno 2024–26, 13,60 € (Carbonio SaaS ACN con Files, IT-COLLEGNO-1455-2023). Alto: Consip PRINCO 3, listino open source, bundle Gold 129,60 € (base d''asta, posta 50 GB + 1 TB + riunioni 500). Attenzione: gli atti economici sono quasi tutti per posta (Zimbra + Zextras o Carbonio SaaS); il prezzo dell''edizione Workspace, necessaria per la modifica in tempo reale e gli esterni in riunione, non è pubblico. Add-on ActiveSync/MDM non prezzati. Valori molto bassi (Imperia 5,71 €, ISTAT circa 5 € accademico, Éducation nationale 2 €) esclusi dal centrale perché solo posta o su licenze accademiche.'
   ospitalita_utente_anno:
     basso: 0
     centrale: 0
@@ -2685,20 +2629,18 @@ economia:
     autorevolezza: null
     tipo_cifra: ipotesi
     citazione: ''
-    nota: 'Supporto di terzi oltre al canone (secondo livello, integrazioni). L''alto prende come riferimento ISTAT 2025: 18.296 € + IVA per circa 3.700 caselle, assistenza e licenze (IT-ISTAT-167-2025,
-      A, aggiudicata), circa 4,9 €.'
+    nota: 'Supporto di terzi oltre al canone (secondo livello, integrazioni). L''alto prende come riferimento ISTAT 2025: 18.296 € + IVA per circa 3.700 caselle, assistenza e licenze (IT-ISTAT-167-2025, A, aggiudicata), circa 4,9 €.'
   fte_gestione_per_1000:
-    basso: 0.5
-    centrale: 1.0
+    basso: 0.25
+    centrale: 0.5
     alto: 1.7
     unita: FTE per 1.000 utenti
     fonte: CH-BFH-2024
     fonte_url: https://www.bk.admin.ch/dam/en/sd-web/6F-lOsphqweE/studie-zu-open-source-alternativen-von-microsoft-services-und-produkten-in-der-schweizerischen-bundesverwaltung-backend-services.pdf
     autorevolezza: B
-    tipo_cifra: dichiarata
+    tipo_cifra: ipotesi
     citazione: Für die Administration wird momentan nur eine Person benötigt, die parallel dazu auch noch weitere Systeme betreut.
-    nota: 'Tribunale federale svizzero: circa 600 utenti Zimbra, una persona non a tempo pieno, quindi meno di 1,7 FTE per 1.000 (alto). Centrale e basso: ipotesi per SaaS, dove il fornitore gestisce i
-      server.'
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-9): nel SaaS i server li gestisce il fornitore; il valore del Tribunale federale svizzero (circa 600 utenti in casa) resta come alto.'
   migrazione_utente:
     basso: 8.45
     centrale: 30
@@ -2709,8 +2651,7 @@ economia:
     autorevolezza: A
     tipo_cifra: ipotesi
     citazione: l'offerta PROMO (opzione 2) costo economico IVA compresa è di E. 7679,9 gestione caselle + E. 1098
-    nota: 'Basso: offerta di migrazione della posta a Carugate, 1.098 € per 130 caselle (8,45 €, solo posta, offerta). Centrale e alto: ipotesi, perché da Microsoft 365 vanno spostati anche OneDrive, SharePoint
-      e Teams senza strumenti Zextras. Ordine di grandezza dei contratti inversi Zimbra→M365 (A, ANAC): 8.000–120.000 € a ente, numero di caselle quasi mai indicato.'
+    nota: 'Basso: offerta di migrazione della posta a Carugate, 1.098 € per 130 caselle (8,45 €, solo posta, offerta). Centrale e alto: ipotesi, perché da Microsoft 365 vanno spostati anche OneDrive, SharePoint e Teams senza strumenti Zextras. Ordine di grandezza dei contratti inversi Zimbra→M365 (A, ANAC): 8.000–120.000 € a ente, numero di caselle quasi mai indicato.'
   giorni_formazione_utente:
     basso: 0.5
     centrale: 1
@@ -2721,8 +2662,7 @@ economia:
     autorevolezza: B
     tipo_cifra: dichiarata
     citazione: One-day basic training was considered adequate when introducing a new office software package
-    nota: 'Centrale: Ministero della giustizia finlandese, 1 giorno per la suite d''ufficio (B, p. 89). Basso: Århus, mezza giornata (DK-TEKNOLOGIRAADET-2002, B, p. 44). Alto: ipotesi, perché con Carbonio
-      cambiano insieme posta (da Outlook a webmail), chat, video e suite d''ufficio. Riferimento italiano: 6 ore a Perugia (IT-LIBREUMBRIA-2014, C, non usabile da sola).'
+    nota: 'Centrale: Ministero della giustizia finlandese, 1 giorno per la suite d''ufficio (B, p. 89). Basso: Århus, mezza giornata (DK-TEKNOLOGIRAADET-2002, B, p. 44). Alto: ipotesi, perché con Carbonio cambiano insieme posta (da Outlook a webmail), chat, video e suite d''ufficio. Riferimento italiano: 6 ore a Perugia (IT-LIBREUMBRIA-2014, C, non usabile da sola).'
   giorni_progetto_fissi:
     basso: 40
     centrale: 80
@@ -2777,8 +2717,7 @@ economia:
     autorevolezza: null
     tipo_cifra: ipotesi
     citazione: ''
-    nota: 'Per pareggiare M365 E3/E5 servono prodotti esterni: EDR delle postazioni, sandbox degli allegati e analisi dei link (es. LibraEsva, offerta da SA-7431 e SA-4433), SIEM per i log, accesso condizionato,
-      DLP. L''antivirus commerciale è già nell''edizione a pagamento. Nessuna cifra pubblica: ipotesi.'
+    nota: 'Per pareggiare M365 E3/E5 servono prodotti esterni: EDR delle postazioni, sandbox degli allegati e analisi dei link (es. LibraEsva, offerta da SA-7431 e SA-4433), SIEM per i log, accesso condizionato, DLP. L''antivirus commerciale è già nell''edizione a pagamento. Nessuna cifra pubblica: ipotesi.'
   uscita:
     mappatura_e_pianificazione:
       basso: 0.02
@@ -2887,8 +2826,7 @@ fonti:
   pagine_lette: scheda intera
   copia: lavoro/riferimenti/kb/pdf/acn/det/SA-2270.html
   sha256: 9973dc8fd7d9f758a5c91f2e22fbb125f6afa9f7a1502104bfe6a92098c2a3bf
-  sintesi: 'Unico servizio Carbonio qualificato ACN: Studio Storti, livello 1 (dati ordinari), valido fino all''11/06/2028, su infrastruttura Amazon Web Services. Le caratteristiche sono scritte dal fornitore;
-    le certificazioni ISO sono di Studio Storti.'
+  sintesi: 'Unico servizio Carbonio qualificato ACN: Studio Storti, livello 1 (dati ordinari), valido fino all''11/06/2028, su infrastruttura Amazon Web Services. Le caratteristiche sono scritte dal fornitore; le certificazioni ISO sono di Studio Storti.'
   numeri:
   - livello 1; validità 11/06/2025–11/06/2028
   - infrastruttura AWS IA-804
@@ -3175,11 +3113,9 @@ fonti:
   url: https://dati.anticorruzione.it/opendata
   tipo: banca dati
   pagine_lette: estrazione in lavoro/riferimenti/candidati.csv
-  sintesi: Dieci affidamenti 2025–2026 per spostare la posta da Zimbra a Microsoft 365 (Reggio Emilia, ASL Roma 1, Gubbio, Provincia di Brescia, AOU e AUSL di Modena, Rivieracqua, Desenzano, Finaosta, ASP
-    Ambito 9), circa 514.000 € in tutto.
+  sintesi: Dieci affidamenti 2025–2026 per spostare la posta da Zimbra a Microsoft 365 (Reggio Emilia, ASL Roma 1, Gubbio, Provincia di Brescia, AOU e AUSL di Modena, Rivieracqua, Desenzano, Finaosta, ASP Ambito 9), circa 514.000 € in tutto.
   numeri:
-  - CIG BB7B260614 (68.990 €), B7B5C9A4AE (120.000 €), B9A89F401F (35.890 €), BA66AAC7EB (66.500 €), BC8C6911FC (63.990,50 €), BC660DADDF (40.164,25 €), B92AABEEE8 (61.142,32 €, 300 caselle), B67E0D8D83,
-    B7D2887F9D, BCF4BCAE6A
+  - CIG BB7B260614 (68.990 €), B7B5C9A4AE (120.000 €), B9A89F401F (35.890 €), BA66AAC7EB (66.500 €), BC8C6911FC (63.990,50 €), BC660DADDF (40.164,25 €), B92AABEEE8 (61.142,32 €, 300 caselle), B67E0D8D83, B7D2887F9D, BCF4BCAE6A
   uso: Rischio di abbandono di Zimbra e ordine di grandezza del costo d'uscita da una piattaforma Zimbra.
   cautele: Gli atti con i motivi non sono stati trovati; gli importi includono a volte le licenze Microsoft.
 - paese: FR
@@ -3258,8 +3194,7 @@ fonti:
   url: https://zextras.com/editions
   tipo: documentazione del produttore
   pagine_lette: pagine intere
-  sintesi: 'Tabella ufficiale delle edizioni: la Community Edition non ha nessuna delle 18 funzioni confrontate; Workspace è l''unica con modifica in tempo reale, registrazione ed esterni nelle riunioni.
-    Il produttore si definisce «open-core».'
+  sintesi: 'Tabella ufficiale delle edizioni: la Community Edition non ha nessuna delle 18 funzioni confrontate; Workspace è l''unica con modifica in tempo reale, registrazione ed esterni nelle riunioni. Il produttore si definisce «open-core».'
   citazioni:
   - afferma: open core
     testo: Carbonio is open-core, not fully open-source.

@@ -1,9 +1,7 @@
-# Generato il 16/12/2026 per #77. Scheda, matrice dei 177 requisiti e parametri economici di Nextcloud.
 titolo: Scheda e matrice di Nextcloud Hub + Nextcloud Office come alternativa a Microsoft 365
 versione: '2026-12-16'
 stato: 'bozza di lavoro per #77; da rivedere prima dell''uso nel documento'
-regole: ISTRUZIONI-MATRICE.md e ISTRUZIONI.md (autorevolezza A-D, D-40). Le citazioni delle fonti con copia locale in lavoro/riferimenti/kb/pdf/alt-nextcloud/ sono state controllate in automatico sul testo
-  (spazi normalizzati).
+regole: ISTRUZIONI-MATRICE.md e ISTRUZIONI.md (autorevolezza A-D, D-40). Le citazioni delle fonti con copia locale in lavoro/riferimenti/kb/pdf/alt-nextcloud/ sono state controllate in automatico sul testo (spazi normalizzati).
 conteggi:
   stati:
     componente_open_terzi: 16
@@ -128,10 +126,7 @@ soluzione:
     note: componenti di terzi per OFF-01, OFF-07, OFF-18 e POSTA-07
 scheda:
   architettura:
-    testo: 'Piattaforma PHP su Linux (web server, MariaDB o PostgreSQL, Redis, disco locale o archiviazione S3), installata dall''ente o da un fornitore. Le app aggiungono: client di posta, calendario e
-      contatti (CalDAV/CardDAV), Talk (chat e video; per più di 5-20 persone in chiamata serve l''High Performance Backend), Office nel browser (Collabora Online o Euro-Office, collegati via WOPI), IA locale
-      (AppAPI con container, meglio con GPU). Il server di posta e la gestione delle identità restano fuori: Dovecot/Postfix o un servizio di posta, LDAP/AD o Keycloak. Si scala in cluster; «Global Scale»
-      per installazioni molto grandi è un''opzione a pagamento (non nel piano Standard).'
+    testo: 'Piattaforma PHP su Linux (web server, MariaDB o PostgreSQL, Redis, disco locale o archiviazione S3), installata dall''ente o da un fornitore. Le app aggiungono: client di posta, calendario e contatti (CalDAV/CardDAV), Talk (chat e video; per più di 5-20 persone in chiamata serve l''High Performance Backend), Office nel browser (Collabora Online o Euro-Office, collegati via WOPI), IA locale (AppAPI con container, meglio con GPU). Il server di posta e la gestione delle identità restano fuori: Dovecot/Postfix o un servizio di posta, LDAP/AD o Keycloak. Si scala in cluster; «Global Scale» per installazioni molto grandi è un''opzione a pagamento (non nel piano Standard).'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/installation/system_requirements.html
       autorevolezza: C
@@ -154,14 +149,7 @@ scheda:
       rif: Optional components
       accesso: '2026-12-16'
   licenze_e_moduli_chiusi:
-    testo: 'Server e app principali sono AGPL-3.0 con codice pubblico; anche l''HPB di Talk (struktur AG) e il server di registrazione sono AGPL-3.0. Non è «open core» nel codice: il listino vende supporto,
-      manutenzione lunga e funzioni «Enterprise» (SAML, Windows Network Drive, audit-ready logging) il cui codice resta pubblico, e dichiara «Fully Open Source». Cosa cambia tra i piani (listino del 16/12/2026,
-      da 100 utenti, €/utente/anno IVA esclusa): Standard 71,29, Premium 104,99, Ultimate 204,75 (da 200 utenti: 53,17 / 81,99 / 183,75). Solo Ultimate: supporto di Assistant (IA), Flow, Exchange connector,
-      integrazione Teams, SIP bridge, app Tables/Collectives/Notes/Forms, reazione 1-24 ore. Premium e Ultimate: ciclo di vita «5+ years» (Standard 1 anno), supporto ai cluster, SLA sulle correzioni, connettore
-      Office Online Server. A pagamento a parte in tutti i piani: Talk, Groupware, Office (Euro-Office, Collabora o Thinkfree), Global Scale (non in Standard), integrazione OpenProject. Eccezioni: «Nextcloud
-      Guard» (monitoraggio, solo Enterprise) e l''app Guard citata dal manuale di openDesk non risultano pubbliche [da verificare]; il connettore Sendent per Outlook è un prodotto di terzi. Euro-Office
-      eredita da ONLYOFFICE l''AGPL-3.0 con termini aggiuntivi (sezione 7) contestati da ONLYOFFICE il 30/03/2026 [da verificare il file LICENSE attuale]. Collabora Online è MPL-2.0; la versione gratuita
-      CODE è «not recommended for production».'
+    testo: 'Server e app principali sono AGPL-3.0 con codice pubblico; anche l''HPB di Talk (struktur AG) e il server di registrazione sono AGPL-3.0. Non è «open core» nel codice: il listino vende supporto, manutenzione lunga e funzioni «Enterprise» (SAML, Windows Network Drive, audit-ready logging) il cui codice resta pubblico, e dichiara «Fully Open Source». Cosa cambia tra i piani (listino del 16/12/2026, da 100 utenti, €/utente/anno IVA esclusa): Standard 71,29, Premium 104,99, Ultimate 204,75 (da 200 utenti: 53,17 / 81,99 / 183,75). Solo Ultimate: supporto di Assistant (IA), Flow, Exchange connector, integrazione Teams, SIP bridge, app Tables/Collectives/Notes/Forms, reazione 1-24 ore. Premium e Ultimate: ciclo di vita «5+ years» (Standard 1 anno), supporto ai cluster, SLA sulle correzioni, connettore Office Online Server. A pagamento a parte in tutti i piani: Talk, Groupware, Office (Euro-Office, Collabora o Thinkfree), Global Scale (non in Standard), integrazione OpenProject. Eccezioni: «Nextcloud Guard» (monitoraggio, solo Enterprise) e l''app Guard citata dal manuale di openDesk non risultano pubbliche [da verificare]; il connettore Sendent per Outlook è un prodotto di terzi. Euro-Office eredita da ONLYOFFICE l''AGPL-3.0 con termini aggiuntivi (sezione 7) contestati da ONLYOFFICE il 30/03/2026 [da verificare il file LICENSE attuale]. Collabora Online è MPL-2.0; la versione gratuita CODE è «not recommended for production».'
     fonti:
     - url: https://nextcloud.com/pricing/
       autorevolezza: C
@@ -199,9 +187,7 @@ scheda:
       rif: pagina CODE
       accesso: '2026-12-16'
   governance_e_fornitore:
-    testo: 'Nextcloud GmbH (Stoccarda, Germania) decide la roadmap e sviluppa quasi tutto il codice; contributi della comunità. Rilasci maggiori più volte l''anno, ciascuno con un anno di manutenzione pubblica.
-      Zurigo/BFH (B) giudica chiaro il ciclo di rilascio e il progetto attivo da oltre 10 anni, con l''unico rischio del calo di popolarità di PHP. In Italia Nextcloud vende tramite rivenditori autorizzati:
-      la dichiarazione del 21/11/2025 citata dal MAECI (A) indica ITServiceNet, Bechtle direct e Magnetic Media Network (gruppo Bechtle).'
+    testo: 'Nextcloud GmbH (Stoccarda, Germania) decide la roadmap e sviluppa quasi tutto il codice; contributi della comunità. Rilasci maggiori più volte l''anno, ciascuno con un anno di manutenzione pubblica. Zurigo/BFH (B) giudica chiaro il ciclo di rilascio e il progetto attivo da oltre 10 anni, con l''unico rischio del calo di popolarità di PHP. In Italia Nextcloud vende tramite rivenditori autorizzati: la dichiarazione del 21/11/2025 citata dal MAECI (A) indica ITServiceNet, Bechtle direct e Magnetic Media Network (gruppo Bechtle).'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/release_schedule.html
       autorevolezza: C
@@ -219,12 +205,7 @@ scheda:
       rif: D.D. 5617/1276, premesse
       accesso: '2026-12-16'
   sicurezza_e_certificazioni:
-    testo: 'ANSSI ha rilasciato il 10/04/2026 la certificazione CSPN ANSSI-CSPN-2026/03 per «Nextcloud Files» versione 31.0.7.2 in casa (valutatore Synacktiv; valida 3 anni; riconosciuta dal BSI). Copre
-      solo Files, non Talk, Mail o Office. La certificazione BSI IT-Grundschutz citata dal produttore riguarda un ambiente di Dataport, non il prodotto (C). Nessuna ISO/IEC 27001 di Nextcloud GmbH trovata.
-      Bug bounty su HackerOne: i premi in denaro sono «temporarily suspended» dal 22/04/2026 per le segnalazioni generate con l''IA. Avvisi di sicurezza pubblici (GitHub nextcloud/security-advisories):
-      nessuno critico dal 2025; 8 di gravità alta nel 2026, tra cui CVE-2026-29059 (esecuzione di codice in Flow con Windmill, 8,8), CVE-2026-45545 (SQL injection, 8,2), CVE-2026-45156 (aggiramento dell''autenticazione
-      in user_oidc, 8,1) [non confrontati con NVD]. Funzioni di sicurezza: cifratura lato server e end-to-end, 2FA/WebAuthn, protezione da forza bruta, antivirus ClamAV, File Access Control, registro di
-      controllo.'
+    testo: 'ANSSI ha rilasciato il 10/04/2026 la certificazione CSPN ANSSI-CSPN-2026/03 per «Nextcloud Files» versione 31.0.7.2 in casa (valutatore Synacktiv; valida 3 anni; riconosciuta dal BSI). Copre solo Files, non Talk, Mail o Office. La certificazione BSI IT-Grundschutz citata dal produttore riguarda un ambiente di Dataport, non il prodotto (C). Nessuna ISO/IEC 27001 di Nextcloud GmbH trovata. Bug bounty su HackerOne: i premi in denaro sono «temporarily suspended» dal 22/04/2026 per le segnalazioni generate con l''IA. Avvisi di sicurezza pubblici (GitHub nextcloud/security-advisories): nessuno critico dal 2025; 8 di gravità alta nel 2026, tra cui CVE-2026-29059 (esecuzione di codice in Flow con Windmill, 8,8), CVE-2026-45545 (SQL injection, 8,2), CVE-2026-45156 (aggiramento dell''autenticazione in user_oidc, 8,1) [non confrontati con NVD]. Funzioni di sicurezza: cifratura lato server e end-to-end, 2FA/WebAuthn, protezione da forza bruta, antivirus ClamAV, File Access Control, registro di controllo.'
     fonti:
     - url: https://messervices.cyber.gouv.fr/visas/ANSSI-CSPN-2026-03-certificat.pdf
       autorevolezza: A
@@ -252,12 +233,7 @@ scheda:
       rif: elenco degli avvisi 2025-2026 letto dall'API GitHub il 16/12/2026
       accesso: '2026-12-16'
   qualificazione_acn:
-    testo: 'Catalogo ACN al 16/12/2026 (A): tutti i servizi basati su Nextcloud sono di livello 1 (dati ordinari); nessuno ai livelli 2-4. Servizi SaaS/PaaS: SA-3440 Europsys «ECS NEXTCLOUD» (18/08/2025-18/08/2028);
-      SA-3934 Computer-Pro «C3» (20/08/2025-20/08/2028); SA-6630 Genesys Informatica «NextStorage Ultra BCG» (20/08/2025-20/08/2028); SA-7342 Yes I Code «NEBULA», su Nextcloud Enterprise (16/02/2026-16/02/2029);
-      SA-7830 Continuity (16/09/2026-16/09/2029); SA-4599 innovazionedigitale «C360 Collabora» con Zimbra e Jitsi (06/11/2025-06/11/2028); PA-3366 Dinova «Content Collaboration» (PaaS, 27/03/2025-27/03/2028);
-      SA-8434 Pasubio Tecnologia «Ptdrive» (livello di adeguamento 1, 22/04/2025-22/04/2028); SA-2448 TIM «SCT CCTTCollaborativeEditing» (Nextcloud + OnlyOffice + Zimbra per la Toscana, 03/06/2025-03/06/2028).
-      Suite d''ufficio online: SA-7866 Continuity (Collabora CODE) e SA-7849 Continuity (OnlyOffice), entrambe 16/09/2026-16/09/2029. Attenzione: SA-7866 usa CODE, che il produttore sconsiglia in produzione.
-      Microsoft 365 (SA-5009) è a livello 2.'
+    testo: 'Catalogo ACN al 16/12/2026 (A): tutti i servizi basati su Nextcloud sono di livello 1 (dati ordinari); nessuno ai livelli 2-4. Servizi SaaS/PaaS: SA-3440 Europsys «ECS NEXTCLOUD» (18/08/2025-18/08/2028); SA-3934 Computer-Pro «C3» (20/08/2025-20/08/2028); SA-6630 Genesys Informatica «NextStorage Ultra BCG» (20/08/2025-20/08/2028); SA-7342 Yes I Code «NEBULA», su Nextcloud Enterprise (16/02/2026-16/02/2029); SA-7830 Continuity (16/09/2026-16/09/2029); SA-4599 innovazionedigitale «C360 Collabora» con Zimbra e Jitsi (06/11/2025-06/11/2028); PA-3366 Dinova «Content Collaboration» (PaaS, 27/03/2025-27/03/2028); SA-8434 Pasubio Tecnologia «Ptdrive» (livello di adeguamento 1, 22/04/2025-22/04/2028); SA-2448 TIM «SCT CCTTCollaborativeEditing» (Nextcloud + OnlyOffice + Zimbra per la Toscana, 03/06/2025-03/06/2028). Suite d''ufficio online: SA-7866 Continuity (Collabora CODE) e SA-7849 Continuity (OnlyOffice), entrambe 16/09/2026-16/09/2029. Attenzione: SA-7866 usa CODE, che il produttore sconsiglia in produzione. Microsoft 365 (SA-5009) è a livello 2.'
     fonti:
     - url: https://www.acn.gov.it/portale/w/sa-3440
       autorevolezza: A
@@ -305,10 +281,7 @@ scheda:
       rif: scheda SA-7866
       accesso: '2026-12-16'
   accessibilita:
-    testo: 'Il produttore dichiara un obiettivo, non una conformità: «We aim to be compliant» con WCAG 2.1 AA (AAA con il tema ad alto contrasto) e BITV 2.0; tasti rapidi, link «salta al contenuto», temi
-      per l''accessibilità. Nessuna dichiarazione EN 301 549, nessun VPAT/ACR, nessun audit indipendente di Nextcloud trovato. Per Collabora Writer 25.04.9.4 esiste un BITV-Test (TWIN CUBES, marzo-giugno
-      2026) con 6 pagine su 6 conformi BITV/EN 301 549, commissionato dal produttore (C). Zurigo/BFH (B): funzioni presenti, equivalenza con Microsoft da analizzare. Per la PA italiana serve la dichiarazione
-      di accessibilità (AgID) del servizio: va chiesta al fornitore o fatta dall''ente.'
+    testo: 'Il produttore dichiara un obiettivo, non una conformità: «We aim to be compliant» con WCAG 2.1 AA (AAA con il tema ad alto contrasto) e BITV 2.0; tasti rapidi, link «salta al contenuto», temi per l''accessibilità. Nessuna dichiarazione EN 301 549, nessun VPAT/ACR, nessun audit indipendente di Nextcloud trovato. Per Collabora Writer 25.04.9.4 esiste un BITV-Test (TWIN CUBES, marzo-giugno 2026) con 6 pagine su 6 conformi BITV/EN 301 549, commissionato dal produttore (C). Zurigo/BFH (B): funzioni presenti, equivalenza con Microsoft da analizzare. Per la PA italiana serve la dichiarazione di accessibilità (AgID) del servizio: va chiesta al fornitore o fatta dall''ente.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/universal_access.html
       autorevolezza: C
@@ -331,9 +304,7 @@ scheda:
       rif: § 8.5, p. 53 del PDF
       accesso: '2026-12-16'
   formati_e_fedelta:
-    testo: 'ODF è il formato nativo di Collabora/LibreOffice; OOXML in lettura e scrittura. Euro-Office lavora in OOXML e apre anche ODF. Prova pubblica Zurigo/BFH (B, Collabora, 13/03/2026): compatibilità
-      ODF e DOCX «sehr gut», limiti su macro e talvolta su impaginazione; PDF/A 1b, 2b, 3b, 4; macro VBA non complete; nel browser niente formule che rimandano ad altri file; la scrittura contemporanea
-      tra Microsoft Office e Collabora non è possibile durante la convivenza. Nessuna prova pubblica di fedeltà OOXML Strict/Transitional trovata per Euro-Office.'
+    testo: 'ODF è il formato nativo di Collabora/LibreOffice; OOXML in lettura e scrittura. Euro-Office lavora in OOXML e apre anche ODF. Prova pubblica Zurigo/BFH (B, Collabora, 13/03/2026): compatibilità ODF e DOCX «sehr gut», limiti su macro e talvolta su impaginazione; PDF/A 1b, 2b, 3b, 4; macro VBA non complete; nel browser niente formule che rimandano ad altri file; la scrittura contemporanea tra Microsoft Office e Collabora non è possibile durante la convivenza. Nessuna prova pubblica di fedeltà OOXML Strict/Transitional trovata per Euro-Office.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -356,9 +327,7 @@ scheda:
       rif: Nextcloud Office (Euro-Office)
       accesso: '2026-12-16'
   interoperabilita:
-    testo: 'Standard aperti: WebDAV (file), CalDAV/CardDAV (calendari, contatti), IMAP/SMTP/Sieve verso il server di posta, WOPI (Office), SAML 2.0 e OpenID Connect (accesso), LDAP/AD, OCM (federazione
-      dei file tra istanze), API OCS/REST di provisioning, webhook. Non ci sono Exchange ActiveSync, EWS, MAPI, Matrix nativo (Talk usa un protocollo proprio; ponte Matterbridge) né SCIM nativo. Con Exchange
-      si convive con il connettore Exchange (solo Ultimate) o con CalDAV Synchronizer per Outlook.'
+    testo: 'Standard aperti: WebDAV (file), CalDAV/CardDAV (calendari, contatti), IMAP/SMTP/Sieve verso il server di posta, WOPI (Office), SAML 2.0 e OpenID Connect (accesso), LDAP/AD, OCM (federazione dei file tra istanze), API OCS/REST di provisioning, webhook. Non ci sono Exchange ActiveSync, EWS, MAPI, Matrix nativo (Talk usa un protocollo proprio; ponte Matterbridge) né SCIM nativo. Con Exchange si convive con il connettore Exchange (solo Ultimate) o con CalDAV Synchronizer per Outlook.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/configuration_user/user_provisioning_api.html
       autorevolezza: C
@@ -386,17 +355,7 @@ scheda:
       rif: For moderators
       accesso: '2026-12-16'
   adozione_pubblica:
-    testo: 'Solo numeri da fonti A (atti, gare pubblicate su TED, atti parlamentari). ITALIA: MAECI, sistema di trasferimento file nel CED su Nextcloud: 400 licenze Enterprise Premium per 12 mesi a 18.783,27
-      € (ottobre 2024) e 500 per 36 mesi a 36.545 € IVA esclusa (D.D. 5617/1276 del 28/11/2025). Regione Veneto: «Subscription Nextcloud Enterprise Premium per 600 utenti», 46.950 €/anno per 2025 e 2026
-      (decreto 10353 del 20/12/2024; prima 44.250 € con il decreto 210/2023). Regione Toscana: Nextcloud + OnlyOffice + Zimbra di TIM per gli enti aderenti (scheda ACN SA-2448), utenti non indicati. GERMANIA:
-      BWI (informatica della Bundeswehr), accordo «Nextcloud Enterprise» aggiudicato a Bechtle il 13/10/2026, valore stimato 45,1 M€ (massimo 67,6 M€) per 48 mesi più opzioni; ExtranetBw con 50.000 utenti
-      oggi e circa 150.000 previsti. ITZBund (amministrazione federale), «SIB-Box» su Nextcloud: contratto quadro di servizi fino a 17,54 M€ in 4 anni (2023). Turingia: Nextcloud Enterprise con clustering
-      «für mindestens 7.000 Nutzer» (2024); Meclemburgo-Pomerania (DVZ): Nextcloud Enterprise Ultimate, massimo 2,19 M€ in 24 mesi (2025); Baden-Württemberg (BITBW): 2,02 M€ netti fino al 30/06/2024; Schleswig-Holstein:
-      Nextcloud 1.382 k€/anno + 870 k€/anno di gestione presso Dataport e 4.226,3 k€ di bilancio 2026 (Drs. 20/3911, Umdruck 20/5672). Università dell''Assia, Colonia, TU Berlino, Max-Planck: contratti
-      da 0,3 a 1,6 M€. FRANCIA: Ministero dell''Istruzione, audizione all''Assemblée nationale del 09/04/2026: «300 000 utilisateurs actifs», 500 milioni di file, 1.200 TB; risposta all''interrogazione
-      10342: messaggistica Zimbra e archivio Nextcloud per 1,2 milioni di agenti entro fine 2026. Cour des comptes (10/2026): «Diplodocs» del Ministero degli Esteri su OnlyOffice e Nextcloud, apprezzato
-      dagli agenti. SPAGNA: EJIE (Paesi Baschi) 905.255 € per licenze Nextcloud, Collabora e Talk in 24 mesi (2026). Non usati come numeri: le cifre del produttore (es. «300.000 utenti ITZBund», ministero
-      austriaco) perché C/D.'
+    testo: 'Solo numeri da fonti A (atti, gare pubblicate su TED, atti parlamentari). ITALIA: MAECI, sistema di trasferimento file nel CED su Nextcloud: 400 licenze Enterprise Premium per 12 mesi a 18.783,27 € (ottobre 2024) e 500 per 36 mesi a 36.545 € IVA esclusa (D.D. 5617/1276 del 28/11/2025). Regione Veneto: «Subscription Nextcloud Enterprise Premium per 600 utenti», 46.950 €/anno per 2025 e 2026 (decreto 10353 del 20/12/2024; prima 44.250 € con il decreto 210/2023). Regione Toscana: Nextcloud + OnlyOffice + Zimbra di TIM per gli enti aderenti (scheda ACN SA-2448), utenti non indicati. GERMANIA: BWI (informatica della Bundeswehr), accordo «Nextcloud Enterprise» aggiudicato a Bechtle il 13/10/2026, valore stimato 45,1 M€ (massimo 67,6 M€) per 48 mesi più opzioni; ExtranetBw con 50.000 utenti oggi e circa 150.000 previsti. ITZBund (amministrazione federale), «SIB-Box» su Nextcloud: contratto quadro di servizi fino a 17,54 M€ in 4 anni (2023). Turingia: Nextcloud Enterprise con clustering «für mindestens 7.000 Nutzer» (2024); Meclemburgo-Pomerania (DVZ): Nextcloud Enterprise Ultimate, massimo 2,19 M€ in 24 mesi (2025); Baden-Württemberg (BITBW): 2,02 M€ netti fino al 30/06/2024; Schleswig-Holstein: Nextcloud 1.382 k€/anno + 870 k€/anno di gestione presso Dataport e 4.226,3 k€ di bilancio 2026 (Drs. 20/3911, Umdruck 20/5672). Università dell''Assia, Colonia, TU Berlino, Max-Planck: contratti da 0,3 a 1,6 M€. FRANCIA: Ministero dell''Istruzione, audizione all''Assemblée nationale del 09/04/2026: «300 000 utilisateurs actifs», 500 milioni di file, 1.200 TB; risposta all''interrogazione 10342: messaggistica Zimbra e archivio Nextcloud per 1,2 milioni di agenti entro fine 2026. Cour des comptes (10/2026): «Diplodocs» del Ministero degli Esteri su OnlyOffice e Nextcloud, apprezzato dagli agenti. SPAGNA: EJIE (Paesi Baschi) 905.255 € per licenze Nextcloud, Collabora e Talk in 24 mesi (2026). Non usati come numeri: le cifre del produttore (es. «300.000 utenti ITZBund», ministero austriaco) perché C/D.'
     fonti:
     - url: https://www.esteri.it/wp-content/uploads/2025/12/DD_5617.1276_28.11.2025_ODA_Nextcloud.pdf
       autorevolezza: A
@@ -469,11 +428,7 @@ scheda:
       rif: 'avviso 577423-2026: 905.255 € in 24 mesi (letto dall''agente di ricerca)'
       accesso: '2026-12-16'
   misure_e_prove:
-    testo: 'Zurigo/BFH 2026 (B) ha provato openDesk, i cui File sono Nextcloud: «deckt alle Anforderungen gut ab» per utenti e amministratori; buoni l''offline, le versioni, le condivisioni; ricerca a testo
-      pieno assente nel web. PoC BOSS (A, Cancelleria federale svizzera, 172 persone, media 5,4 su 6): giudicati bene soprattutto scrittura dei documenti, archivio dei file e collaborazione (openDesk con
-      Nextcloud e Collabora); Nextcloud non è valutato da solo. Scalabilità dichiarata (C): Talk senza HPB circa 20 utenti in chiamata, con HPB 30-50 o più attivi e centinaia passivi; Collabora circa 1
-      vCPU ogni 15 utenti attivi (manuale openDesk). Nessuna prova pubblica indipendente di carico per migliaia di utenti; le grandi installazioni (BWI 50.000 utenti, Istruzione francese 300.000 attivi)
-      provano l''esercizio, non le prestazioni misurate.'
+    testo: 'Zurigo/BFH 2026 (B) ha provato openDesk, i cui File sono Nextcloud: «deckt alle Anforderungen gut ab» per utenti e amministratori; buoni l''offline, le versioni, le condivisioni; ricerca a testo pieno assente nel web. PoC BOSS (A, Cancelleria federale svizzera, 172 persone, media 5,4 su 6): giudicati bene soprattutto scrittura dei documenti, archivio dei file e collaborazione (openDesk con Nextcloud e Collabora); Nextcloud non è valutato da solo. Scalabilità dichiarata (C): Talk senza HPB circa 20 utenti in chiamata, con HPB 30-50 o più attivi e centinaia passivi; Collabora circa 1 vCPU ogni 15 utenti attivi (manuale openDesk). Nessuna prova pubblica indipendente di carico per migliaia di utenti; le grandi installazioni (BWI 50.000 utenti, Istruzione francese 300.000 attivi) provano l''esercizio, non le prestazioni misurate.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -496,10 +451,7 @@ scheda:
       rif: Scaling beyond 5-20 users in a call
       accesso: '2026-12-16'
   supporto_e_fornitori_in_italia:
-    testo: 'Rivenditori autorizzati dichiarati da Nextcloud GmbH (via MAECI, A): ITServiceNet, Bechtle direct S.r.l., Magnetic Media Network S.p.A. (gruppo Bechtle); acquisti sul MEPA. Fornitori di servizi
-      qualificati ACN: Europsys, Computer-Pro, Genesys Informatica, Yes I Code, Continuity, innovazionedigitale, Dinova, Pasubio Tecnologia, TIM (vedi qualificazione_acn). Consip PRINCO 3, listino 3 «Open
-      Source» aggiudicato a Converge s.r.l.: i prodotti offerti non sono pubblici [da verificare se c''è Nextcloud]. Developers Italia elenca «NextCloud Server». Il supporto di Nextcloud GmbH è in inglese
-      («Other languages possible through partners»).'
+    testo: 'Rivenditori autorizzati dichiarati da Nextcloud GmbH (via MAECI, A): ITServiceNet, Bechtle direct S.r.l., Magnetic Media Network S.p.A. (gruppo Bechtle); acquisti sul MEPA. Fornitori di servizi qualificati ACN: Europsys, Computer-Pro, Genesys Informatica, Yes I Code, Continuity, innovazionedigitale, Dinova, Pasubio Tecnologia, TIM (vedi qualificazione_acn). Consip PRINCO 3, listino 3 «Open Source» aggiudicato a Converge s.r.l.: i prodotti offerti non sono pubblici [da verificare se c''è Nextcloud]. Developers Italia elenca «NextCloud Server». Il supporto di Nextcloud GmbH è in inglese («Other languages possible through partners»).'
     fonti:
     - url: https://www.esteri.it/wp-content/uploads/2025/12/DD_5617.1276_28.11.2025_ODA_Nextcloud.pdf
       autorevolezza: A
@@ -522,11 +474,7 @@ scheda:
       rif: 'listino 3 Open Source, aggiudicatario Converge (già in base: IT-CONSIP-PRINCO3)'
       accesso: '2026-12-16'
   migrazione_da_m365:
-    testo: 'Nextcloud GmbH offre la migrazione come servizio («Migration from SharePoint, OneDrive, Teams and Exchange»), con permessi e «most of the metadata» conservati e convivenza durante il passaggio;
-      guide dettagliate solo nel portale clienti. Strumenti liberi: imapsync per la posta da Exchange Online via IMAP; rclone (backend OneDrive/SharePoint) per i file verso WebDAV; esportazione ICS/vCard
-      e importazione in Calendar/Contacts. Convivenza: connettore Exchange bidirezionale per calendari e contatti (solo Ultimate); archiviazione esterna OneDrive/SMB. Limiti: le chat di Teams non si migrano
-      tutte (Zurigo/BFH); le sincronizzazioni tra due sistemi hanno ritardi; macro VBA, moduli InfoPath/Power Apps, flussi Power Automate e siti SharePoint vanno rifatti; i permessi NTFS/SharePoint non
-      si mappano 1:1.'
+    testo: 'Nextcloud GmbH offre la migrazione come servizio («Migration from SharePoint, OneDrive, Teams and Exchange»), con permessi e «most of the metadata» conservati e convivenza durante il passaggio; guide dettagliate solo nel portale clienti. Strumenti liberi: imapsync per la posta da Exchange Online via IMAP; rclone (backend OneDrive/SharePoint) per i file verso WebDAV; esportazione ICS/vCard e importazione in Calendar/Contacts. Convivenza: connettore Exchange bidirezionale per calendari e contatti (solo Ultimate); archiviazione esterna OneDrive/SMB. Limiti: le chat di Teams non si migrano tutte (Zurigo/BFH); le sincronizzazioni tra due sistemi hanno ritardi; macro VBA, moduli InfoPath/Power Apps, flussi Power Automate e siti SharePoint vanno rifatti; i permessi NTFS/SharePoint non si mappano 1:1.'
     fonti:
     - url: https://nextcloud.com/migrate/
       autorevolezza: C
@@ -559,11 +507,7 @@ scheda:
       rif: § 6.4.1, p. 28 del PDF
       accesso: '2026-12-16'
   rischi_e_limiti:
-    testo: '1) Non è una suite completa da sola: posta (server), identità, postazione e sicurezza (EDR, filtro anti-phishing, DLP, eDiscovery, legal hold) vanno aggiunte con componenti di terzi o restano
-      scoperte. 2) Molte funzioni si pagano come componenti separati (Talk, Groupware, Office) e quelle avanzate (IA, Flow, Exchange connector, SIP) sono supportate solo nell''Ultimate: il canone reale
-      è più alto del prezzo di Files. 3) Le chiamate grandi richiedono l''HPB; webinar ed eventi per migliaia di persone non sono documentati. 4) Qualificazione ACN solo di livello 1 (dati ordinari): non
-      adatta da sola a dati critici o strategici. 5) Accessibilità dichiarata come obiettivo, senza audit pubblico. 6) Euro-Office ha una situazione di licenza contestata; Collabora CODE non è per la produzione.
-      7) Frequenza alta dei rilasci (un anno di manutenzione) e avvisi di sicurezza di gravità alta nel 2026: serve un servizio di aggiornamento continuo. 8) Bug bounty senza premi in denaro dal 04/2026.'
+    testo: '1) Non è una suite completa da sola: posta (server), identità, postazione e sicurezza (EDR, filtro anti-phishing, DLP, eDiscovery, legal hold) vanno aggiunte con componenti di terzi o restano scoperte. 2) Molte funzioni si pagano come componenti separati (Talk, Groupware, Office) e quelle avanzate (IA, Flow, Exchange connector, SIP) sono supportate solo nell''Ultimate: il canone reale è più alto del prezzo di Files. 3) Le chiamate grandi richiedono l''HPB; webinar ed eventi per migliaia di persone non sono documentati. 4) Qualificazione ACN solo di livello 1 (dati ordinari): non adatta da sola a dati critici o strategici. 5) Accessibilità dichiarata come obiettivo, senza audit pubblico. 6) Euro-Office ha una situazione di licenza contestata; Collabora CODE non è per la produzione. 7) Frequenza alta dei rilasci (un anno di manutenzione) e avvisi di sicurezza di gravità alta nel 2026: serve un servizio di aggiornamento continuo. 8) Bug bounty senza premi in denaro dal 04/2026.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -588,8 +532,7 @@ scheda:
 matrice:
   POSTA-01:
     stato: componente_open_terzi
-    come: 'Nextcloud non contiene un server di posta: Nextcloud Mail (AGPL-3.0) è solo un client web IMAP/SMTP. La casella sul dominio dell''ente richiede un server open source di terzi (Dovecot + Postfix,
-      con Rspamd) o un servizio qualificato (es. SA-4599 innovazionedigitale con Zimbra, SA-2422 TIM).'
+    come: 'Nextcloud non contiene un server di posta: Nextcloud Mail (AGPL-3.0) è solo un client web IMAP/SMTP. La casella sul dominio dell''ente richiede un server open source di terzi (Dovecot + Postfix, con Rspamd) o un servizio qualificato (es. SA-4599 innovazionedigitale con Zimbra, SA-2422 TIM).'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/groupware/mail.html
       autorevolezza: C
@@ -621,8 +564,7 @@ matrice:
     priorita: essenziale
   POSTA-03:
     stato: parziale
-    come: 'Nextcloud Mail mostra qualunque cartella IMAP, quindi un archivio su una cartella o un namespace separato del server è consultabile; manca un archivio «in linea» gestito con criteri automatici
-      come Exchange Online Archiving: va configurato sul server (Dovecot) [da verificare in laboratorio].'
+    come: 'Nextcloud Mail mostra qualunque cartella IMAP, quindi un archivio su una cartella o un namespace separato del server è consultabile; manca un archivio «in linea» gestito con criteri automatici come Exchange Online Archiving: va configurato sul server (Dovecot) [da verificare in laboratorio].'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/groupware/mail.html
       autorevolezza: C
@@ -638,8 +580,7 @@ matrice:
     priorita: importante
   POSTA-04:
     stato: nella_suite
-    come: Nextcloud Mail non ha limiti di allegato di serie; l'amministratore può fissarne uno e chiedere di usare link di condivisione dai File al posto degli allegati. Il limite effettivo dipende dal
-      server SMTP.
+    come: Nextcloud Mail non ha limiti di allegato di serie; l'amministratore può fissarne uno e chiedere di usare link di condivisione dai File al posto degli allegati. Il limite effettivo dipende dal server SMTP.
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/groupware/mail.html
       autorevolezza: C
@@ -687,8 +628,7 @@ matrice:
     priorita: essenziale
   POSTA-07:
     stato: componente_open_terzi
-    come: 'Nessun client desktop di Nextcloud: si usa Thunderbird (MPL-2.0) con IMAP, CalDAV e CardDAV, oppure Outlook con il connettore CalDAV/Exchange. L''integrazione è per protocolli standard, non nativa
-      come Outlook-Exchange.'
+    come: 'Nessun client desktop di Nextcloud: si usa Thunderbird (MPL-2.0) con IMAP, CalDAV e CardDAV, oppure Outlook con il connettore CalDAV/Exchange. L''integrazione è per protocolli standard, non nativa come Outlook-Exchange.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/groupware/sync_android.html
       autorevolezza: C
@@ -704,8 +644,7 @@ matrice:
     priorita: essenziale
   POSTA-08:
     stato: componente_open_terzi
-    come: Le liste di distribuzione si fanno sul server di posta (alias e gruppi LDAP in Postfix) o con un gestore di liste (es. Mailman); restrizioni sui mittenti configurabili nell'MTA. Nessuna funzione
-      in Nextcloud.
+    come: Le liste di distribuzione si fanno sul server di posta (alias e gruppi LDAP in Postfix) o con un gestore di liste (es. Mailman); restrizioni sui mittenti configurabili nell'MTA. Nessuna funzione in Nextcloud.
     fonti:
     - url: https://www.keycloak.org/docs/latest/server_admin/index.html
       autorevolezza: C
@@ -748,8 +687,7 @@ matrice:
     priorita: essenziale
   POSTA-11:
     stato: parziale
-    come: Dalla versione 5.9 di Nextcloud Mail un account si delega ad altri utenti (stessi diritti del titolare). Le caselle condivise vere stanno sul server (cartelle condivise IMAP/ACL in Dovecot). Nessuna
-      licenza aggiuntiva per caselle condivise.
+    come: Dalla versione 5.9 di Nextcloud Mail un account si delega ad altri utenti (stessi diritti del titolare). Le caselle condivise vere stanno sul server (cartelle condivise IMAP/ACL in Dovecot). Nessuna licenza aggiuntiva per caselle condivise.
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/groupware/mail.html
       autorevolezza: C
@@ -797,8 +735,7 @@ matrice:
     priorita: essenziale
   POSTA-14:
     stato: componente_open_terzi
-    come: Regole di instradamento lato server, testo legale in calce e blocchi di destinatari si configurano nell'MTA (Postfix, eventualmente con filtri come Rspamd o un milter). Nessuna interfaccia in
-      Nextcloud.
+    come: Regole di instradamento lato server, testo legale in calce e blocchi di destinatari si configurano nell'MTA (Postfix, eventualmente con filtri come Rspamd o un milter). Nessuna interfaccia in Nextcloud.
     fonti:
     - url: https://docs.rspamd.com/
       autorevolezza: C
@@ -809,8 +746,7 @@ matrice:
     priorita: importante
   POSTA-15:
     stato: parziale
-    come: 'Antispam e antimalware con Rspamd e ClamAV (open source di terzi) sull''MTA. La quarantena consultabile dall''utente non è nativa: Rspamd segna o rifiuta; serve una cartella «spam» o uno strumento
-      aggiuntivo [da verificare].'
+    come: 'Antispam e antimalware con Rspamd e ClamAV (open source di terzi) sull''MTA. La quarantena consultabile dall''utente non è nativa: Rspamd segna o rifiuta; serve una cartella «spam» o uno strumento aggiuntivo [da verificare].'
     fonti:
     - url: https://docs.rspamd.com/
       autorevolezza: C
@@ -837,8 +773,7 @@ matrice:
     priorita: importante
   POSTA-17:
     stato: nella_suite
-    come: 'Nextcloud Mail ha il supporto integrato S/MIME per cifrare e firmare (certificati caricati dall''utente) e supporta PGP con l''estensione Mailvelope. Il manuale utente della 35 non lo descrive:
-      va provato.'
+    come: 'Nextcloud Mail ha il supporto integrato S/MIME per cifrare e firmare (certificati caricati dall''utente) e supporta PGP con l''estensione Mailvelope. Il manuale utente della 35 non lo descrive: va provato.'
     fonti:
     - url: https://github.com/nextcloud/mail
       autorevolezza: C
@@ -849,8 +784,7 @@ matrice:
     priorita: accessoria
   POSTA-18:
     stato: non_disponibile
-    come: 'Non esiste un equivalente di Microsoft Purview Message Encryption (posta cifrata verso esterni con limiti di inoltro). In alternativa: link di condivisione con password e scadenza da Nextcloud
-      Files.'
+    come: 'Non esiste un equivalente di Microsoft Purview Message Encryption (posta cifrata verso esterni con limiti di inoltro). In alternativa: link di condivisione con password e scadenza da Nextcloud Files.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/files/sharing.html
       autorevolezza: C
@@ -909,8 +843,7 @@ matrice:
     priorita: accessoria
   POSTA-22:
     stato: parziale
-    come: 'Posta (IMAP), calendario (CalDAV) e contatti (CardDAV) si sincronizzano con i client del telefono (es. DAVx⁵ su Android). Nextcloud non ha Exchange ActiveSync: niente criteri di sicurezza sul
-      dispositivo dal server di posta; servono un MDM o Z-Push (AGPL, progetto di terzi).'
+    come: 'Posta (IMAP), calendario (CalDAV) e contatti (CardDAV) si sincronizzano con i client del telefono (es. DAVx⁵ su Android). Nextcloud non ha Exchange ActiveSync: niente criteri di sicurezza sul dispositivo dal server di posta; servono un MDM o Z-Push (AGPL, progetto di terzi).'
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/groupware/sync_android.html
       autorevolezza: C
@@ -1067,8 +1000,7 @@ matrice:
     priorita: essenziale
   CHAT-02:
     stato: parziale
-    come: Talk ha conversazioni di gruppo e, con Teams (Circles), file e calendari condivisi; i messaggi si organizzano in «thread» dentro la conversazione, ma non c'è una gerarchia team > canali come in
-      Microsoft Teams.
+    come: Talk ha conversazioni di gruppo e, con Teams (Circles), file e calendari condivisi; i messaggi si organizzano in «thread» dentro la conversazione, ma non c'è una gerarchia team > canali come in Microsoft Teams.
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/talk/messages.html
       autorevolezza: C
@@ -1138,8 +1070,7 @@ matrice:
     priorita: importante
   CHAT-07:
     stato: parziale
-    come: Ricerca unificata su messaggi, file per nome/tag, persone. Il contenuto dei file non è cercato senza l'app Full text search e un motore Elasticsearch/OpenSearch; Zurigo/BFH ha trovato la ricerca
-      dei file limitata a nome e tag.
+    come: Ricerca unificata su messaggi, file per nome/tag, persone. Il contenuto dei file non è cercato senza l'app Full text search e un motore Elasticsearch/OpenSearch; Zurigo/BFH ha trovato la ricerca dei file limitata a nome e tag.
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/talk/messages.html
       autorevolezza: C
@@ -1252,8 +1183,7 @@ matrice:
     priorita: importante
   VIDEO-06:
     stato: parziale
-    come: 'Trascrizione e traduzione dal vivo con l''app live_transcription (modelli Vosk sul proprio server, italiano incluso); richiede l''HPB e un daemon di AppAPI. Sottotitoli: qualità in italiano non
-      misurata.'
+    come: 'Trascrizione e traduzione dal vivo con l''app live_transcription (modelli Vosk sul proprio server, italiano incluso); richiede l''HPB e un daemon di AppAPI. Sottotitoli: qualità in italiano non misurata.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/ai/app_live_transcription.html
       autorevolezza: C
@@ -1422,8 +1352,7 @@ matrice:
     priorita: accessoria
   OFF-01:
     stato: componente_open_terzi
-    come: 'LibreOffice desktop (MPL-2.0, The Document Foundation) non fa parte di Nextcloud: è il componente di terzi consigliato per il PC. Si apre e salva nei File tramite client desktop o WebDAV. Note:
-      Collectives/Notes. Posta: Thunderbird.'
+    come: 'LibreOffice desktop (MPL-2.0, The Document Foundation) non fa parte di Nextcloud: è il componente di terzi consigliato per il PC. Si apre e salva nei File tramite client desktop o WebDAV. Note: Collectives/Notes. Posta: Thunderbird.'
     fonti:
     - url: https://www.stadt-zuerich.ch/content/dam/web/de/aktuell/medienmitteilungen/2026/05/stzh-studie-evaluierung-secound-source-digitale-souveraenitaet.pdf
       autorevolezza: B
@@ -1460,8 +1389,7 @@ matrice:
     priorita: essenziale
   OFF-03:
     stato: nella_suite
-    come: 'Scrittura contemporanea nel browser con Collabora Online o Euro-Office. Zurigo/BFH (B): «Gleichzeitiges Bearbeiten» disponibile; voto PoC BOSS sulla scrittura condivisa 5,72 su 6 (openDesk con
-      Collabora).'
+    come: 'Scrittura contemporanea nel browser con Collabora Online o Euro-Office. Zurigo/BFH (B): «Gleichzeitiges Bearbeiten» disponibile; voto PoC BOSS sulla scrittura condivisa 5,72 su 6 (openDesk con Collabora).'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/office/euro-office/index.html
       autorevolezza: C
@@ -1964,8 +1892,7 @@ matrice:
     priorita: accessoria
   FILE-14:
     stato: parziale
-    come: Archiviazione esterna SMB/CIFS per i file server esistenti, o copia con conservazione delle date; i permessi NTFS non si traducono in automatico nelle condivisioni Nextcloud. Windows Network Drive
-      (permessi ACL) è funzione Enterprise.
+    come: Archiviazione esterna SMB/CIFS per i file server esistenti, o copia con conservazione delle date; i permessi NTFS non si traducono in automatico nelle condivisioni Nextcloud. Windows Network Drive (permessi ACL) è funzione Enterprise.
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/configuration_files/external_storage_configuration_gui.html
       autorevolezza: C
@@ -2036,8 +1963,7 @@ matrice:
     priorita: accessoria
   EXIT-01:
     stato: parziale
-    come: Dati in formati e protocolli aperti (file via WebDAV, ODF, posta IMAP, calendari ICS/CalDAV, contatti vCard); esportazione utente con User migration. Le chat di Talk non hanno un formato di esportazione
-      standard.
+    come: Dati in formati e protocolli aperti (file via WebDAV, ODF, posta IMAP, calendari ICS/CalDAV, contatti vCard); esportazione utente con User migration. Le chat di Talk non hanno un formato di esportazione standard.
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/groupware/user_migration.html
       autorevolezza: C
@@ -2112,8 +2038,7 @@ matrice:
     priorita: essenziale
   ID-05:
     stato: parziale
-    come: File Access Control blocca l'accesso ai file in base a IP, gruppo, tag, orario; l'accesso condizionato sul rischio del dispositivo richiede un IdP di terzi (Keycloak) e non ha la valutazione del
-      rischio di Entra ID.
+    come: File Access Control blocca l'accesso ai file in base a IP, gruppo, tag, orario; l'accesso condizionato sul rischio del dispositivo richiede un IdP di terzi (Keycloak) e non ha la valutazione del rischio di Entra ID.
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/file_workflows/access_control.html
       autorevolezza: C
@@ -2645,8 +2570,7 @@ matrice:
     priorita: essenziale
   SIC-24:
     stato: parziale
-    come: Qualificazione ACN di livello 1 per 9 servizi basati su Nextcloud (nessuno ai livelli 2-4). Certificazione ANSSI CSPN di Nextcloud Files 31.0.7.2 (10/04/2026). Nessuna ISO/IEC 27001 di Nextcloud
-      GmbH trovata; le ISO sono dei fornitori dei servizi (es. TIM SA-2448).
+    come: Qualificazione ACN di livello 1 per 9 servizi basati su Nextcloud (nessuno ai livelli 2-4). Certificazione ANSSI CSPN di Nextcloud Files 31.0.7.2 (10/04/2026). Nessuna ISO/IEC 27001 di Nextcloud GmbH trovata; le ISO sono dei fornitori dei servizi (es. TIM SA-2448).
     fonti:
     - url: https://messervices.cyber.gouv.fr/visas/ANSSI-CSPN-2026-03-certificat.pdf
       autorevolezza: A
@@ -2695,8 +2619,7 @@ matrice:
     priorita: importante
   SIC-28:
     stato: parziale
-    come: 'Il produttore dichiara l''obiettivo WCAG 2.1 AA e BITV 2.0, non una conformità verificata; nessuna dichiarazione EN 301 549 o VPAT pubblicata. Collabora Writer: test BITV/EN 301 549 conforme
-      (commissionato dal produttore).'
+    come: 'Il produttore dichiara l''obiettivo WCAG 2.1 AA e BITV 2.0, non una conformità verificata; nessuna dichiarazione EN 301 549 o VPAT pubblicata. Collabora Writer: test BITV/EN 301 549 conforme (commissionato dal produttore).'
     fonti:
     - url: https://docs.nextcloud.com/server/35/user_manual/en/universal_access.html
       autorevolezza: C
@@ -2799,8 +2722,7 @@ matrice:
     priorita: importante
   OS-01:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2811,8 +2733,7 @@ matrice:
     priorita: importante
   OS-02:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2834,8 +2755,7 @@ matrice:
     priorita: importante
   OS-04:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2846,8 +2766,7 @@ matrice:
     priorita: accessoria
   OS-05:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2869,8 +2788,7 @@ matrice:
     priorita: essenziale
   OS-07:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2881,8 +2799,7 @@ matrice:
     priorita: essenziale
   OS-08:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2893,8 +2810,7 @@ matrice:
     priorita: essenziale
   OS-09:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2905,8 +2821,7 @@ matrice:
     priorita: accessoria
   OS-10:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2917,8 +2832,7 @@ matrice:
     priorita: accessoria
   OS-11:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2929,8 +2843,7 @@ matrice:
     priorita: accessoria
   OS-12:
     stato: non_disponibile
-    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire
-      con un''altra componente dello scenario.'
+    come: 'Fuori dall''ambito di Nextcloud: sistema operativo e gestione delle postazioni restano a Windows/Intune o a strumenti di terzi (es. Linux con gestione centralizzata, MDM open source). Da coprire con un''altra componente dello scenario.'
     fonti:
     - url: https://docs.nextcloud.com/server/35/admin_manual/contents.html
       autorevolezza: C
@@ -2943,7 +2856,7 @@ economia:
   valuta: EUR, IVA esclusa, prezzi 2024-2026 non attualizzati
   canone_utente_anno:
     basso: 25
-    centrale: 135
+    centrale: 103.5
     alto: 300
     unita: EUR/utente/anno
     fonte: IT-VENETO-NEXTCLOUD-2024
@@ -2951,9 +2864,7 @@ economia:
     autorevolezza: A
     tipo_cifra: ipotesi
     citazione: Subscription Nextcloud Enterprise Premium per 600 utenti
-    nota: 'Somma di componenti (vedi «componenti»). Centrale = Files Premium aggiudicato in Veneto (46.950 € / 600 = 78,25) + Talk da listino (31,50 da 250 utenti) + Office (15, ipotesi: Collabora vende
-      per utente solo fino a 99 utenti) + Groupware (10, ipotesi: nessun prezzo pubblico). Basso = solo Files Premium al prezzo MAECI (36.545 € / 500 / 3 anni = 24,36) e motori Office/Talk senza abbonamento.
-      Alto = Ultimate da listino 204,75 + Talk 42 + Collabora 36 + Groupware 17. È tipo «ipotesi» perché somma cifre aggiudicate (A), di listino (C) e stime; le singole cifre sono in «componenti».'
+    nota: 'Corretto dalla revisione indipendente del 16/12/2026 (lavoro/riferimenti/kb/audit-tco.md, E-8): Files Premium alla mediana delle tre aggiudicazioni italiane (Veneto 78,25; MAECI 2024 46,96; MAECI 2025 24,36 €, A) più Talk 31,50, Office 15 e Groupware 10 (listini C e ipotesi).'
     componenti:
     - voce: Files Enterprise Premium, Veneto 600 utenti
       valore: 78.25
@@ -3021,10 +2932,7 @@ economia:
     autorevolezza: A
     tipo_cifra: ipotesi
     citazione: null
-    nota: 'Nessuna fonte A/B dà il costo di infrastruttura per utente di Nextcloud. Riferimenti: Consip PRINCO 3, listino Open Source a base d''asta (servizio completo SaaS, A): file storage Bronze 7,20
-      e Silver 38,40, collaborazione Silver 43,20 €/utente/anno; Schleswig-Holstein paga a Dataport 1.382 k€/anno per l''esercizio di Nextcloud (A) ma il numero di utenti non è dichiarato. Dimensionamento
-      dichiarato (C, openDesk): 1 vCPU ogni 15 utenti attivi per Collabora. Centrale 25: hosting qualificato ACN di livello 1 o CED dell''ente, con posta (Dovecot/Postfix), HPB di Talk, Office, backup e
-      IA senza GPU. Alto 50: con GPU per l''IA e ridondanza su due siti.'
+    nota: 'Nessuna fonte A/B dà il costo di infrastruttura per utente di Nextcloud. Riferimenti: Consip PRINCO 3, listino Open Source a base d''asta (servizio completo SaaS, A): file storage Bronze 7,20 e Silver 38,40, collaborazione Silver 43,20 €/utente/anno; Schleswig-Holstein paga a Dataport 1.382 k€/anno per l''esercizio di Nextcloud (A) ma il numero di utenti non è dichiarato. Dimensionamento dichiarato (C, openDesk): 1 vCPU ogni 15 utenti attivi per Collabora. Centrale 25: hosting qualificato ACN di livello 1 o CED dell''ente, con posta (Dovecot/Postfix), HPB di Talk, Office, backup e IA senza GPU. Alto 50: con GPU per l''IA e ridondanza su due siti.'
   supporto_utente_anno:
     basso: 0
     centrale: 10
@@ -3035,8 +2943,7 @@ economia:
     autorevolezza: A
     tipo_cifra: ipotesi
     citazione: null
-    nota: 'Assistenza di un integratore italiano oltre all''abbonamento del produttore (supporto in italiano, primo livello, piccoli sviluppi). Nel Veneto il servizio complessivo vale 82.275 €/anno contro
-      46.950 € di abbonamento Nextcloud: la differenza (35.325 €, cioè 58,9 €/utente) comprende però anche OnlyOffice (50 accessi contemporanei) e un servizio «Gateway», quindi non è solo supporto.'
+    nota: 'Assistenza di un integratore italiano oltre all''abbonamento del produttore (supporto in italiano, primo livello, piccoli sviluppi). Nel Veneto il servizio complessivo vale 82.275 €/anno contro 46.950 € di abbonamento Nextcloud: la differenza (35.325 €, cioè 58,9 €/utente) comprende però anche OnlyOffice (50 accessi contemporanei) e un servizio «Gateway», quindi non è solo supporto.'
   fte_gestione_per_1000:
     basso: 0.5
     centrale: 1.0
@@ -3047,8 +2954,7 @@ economia:
     autorevolezza: null
     tipo_cifra: ipotesi
     citazione: null
-    nota: 'Nessuna fonte pubblica sul personale per gestire Nextcloud. Schleswig-Holstein paga 870 k€/anno di «Betreuung» a Dataport (A), senza numero di utenti. Ipotesi: 1 persona ogni 1.000 utenti per
-      server, posta, Talk, Office, aggiornamenti (un rilascio maggiore all''anno) e assistenza; 0,5 se il servizio è un SaaS qualificato.'
+    nota: 'Nessuna fonte pubblica sul personale per gestire Nextcloud. Schleswig-Holstein paga 870 k€/anno di «Betreuung» a Dataport (A), senza numero di utenti. Ipotesi: 1 persona ogni 1.000 utenti per server, posta, Talk, Office, aggiornamenti (un rilascio maggiore all''anno) e assistenza; 0,5 se il servizio è un SaaS qualificato.'
   migrazione_utente:
     basso: 20
     centrale: 60
@@ -3059,8 +2965,7 @@ economia:
     autorevolezza: B
     tipo_cifra: ipotesi
     citazione: null
-    nota: Solo spostamento di posta, calendari, contatti e file da Microsoft 365 (imapsync, rclone, servizio di migrazione del produttore). Le cifre misurate di UNU-MERIT (233-1.663 € per postazione) comprendono
-      la suite d'ufficio e la formazione, quindi sono un tetto. Nessun prezzo pubblico per la migrazione di Nextcloud GmbH (alcune migrazioni sono «incluse» nell'abbonamento).
+    nota: Solo spostamento di posta, calendari, contatti e file da Microsoft 365 (imapsync, rclone, servizio di migrazione del produttore). Le cifre misurate di UNU-MERIT (233-1.663 € per postazione) comprendono la suite d'ufficio e la formazione, quindi sono un tetto. Nessun prezzo pubblico per la migrazione di Nextcloud GmbH (alcune migrazioni sono «incluse» nell'abbonamento).
   giorni_formazione_utente:
     basso: 0.5
     centrale: 1.0
@@ -3071,8 +2976,7 @@ economia:
     autorevolezza: B
     tipo_cifra: dichiarata
     citazione: null
-    nota: 'Centrale: 1 giorno di corso base, Ministero della giustizia finlandese (dati_costo di FI-OM-OPENOFFICE in fonti.yaml, pp. 89, 169). Basso: mezza giornata (Århus, DK-TEKNOLOGIRAADET-2002, p. 44);
-      alto: 4-5 giorni per persona per un cambio completo (CH-DVS-ERANEOS, § 1.3, p. 4). Nextcloud cambia posta, chat, file e ufficio insieme: per questo il centrale è 1 giorno e non mezza giornata.'
+    nota: 'Centrale: 1 giorno di corso base, Ministero della giustizia finlandese (dati_costo di FI-OM-OPENOFFICE in fonti.yaml, pp. 89, 169). Basso: mezza giornata (Århus, DK-TEKNOLOGIRAADET-2002, p. 44); alto: 4-5 giorni per persona per un cambio completo (CH-DVS-ERANEOS, § 1.3, p. 4). Nextcloud cambia posta, chat, file e ufficio insieme: per questo il centrale è 1 giorno e non mezza giornata.'
   giorni_progetto_fissi:
     basso: 150
     centrale: 300
@@ -3083,8 +2987,7 @@ economia:
     autorevolezza: null
     tipo_cifra: ipotesi
     citazione: null
-    nota: Architettura, installazione in alta affidabilità, integrazione con la directory e il protocollo, sicurezza, prove pilota (12 scenari BOSS), documentazione. Nessuna fonte con giorni per Nextcloud;
-      DVS/Eraneos stima per un ente medio (1.500 persone) un costo una tantum di almeno 9 M CHF per un'uscita completa da Microsoft 365 (B), che comprende anche postazione e applicativi.
+    nota: Architettura, installazione in alta affidabilità, integrazione con la directory e il protocollo, sicurezza, prove pilota (12 scenari BOSS), documentazione. Nessuna fonte con giorni per Nextcloud; DVS/Eraneos stima per un ente medio (1.500 persone) un costo una tantum di almeno 9 M CHF per un'uscita completa da Microsoft 365 (B), che comprende anche postazione e applicativi.
   giorni_progetto_per_1000:
     basso: 100
     centrale: 250
@@ -3106,8 +3009,7 @@ economia:
     autorevolezza: B
     tipo_cifra: ipotesi
     citazione: null
-    nota: 'Alto: circa 30 ore di autoformazione per postazione misurate alla Provincia di Pisa (UNU-MERIT, pp. 261-263, calcolato). Lo stesso studio (COSPA) non trova differenze di produttività a regime.
-      Zurigo/BFH prevede «verminderte Produktivität» durante il passaggio senza cifre.'
+    nota: 'Alto: circa 30 ore di autoformazione per postazione misurate alla Provincia di Pisa (UNU-MERIT, pp. 261-263, calcolato). Lo stesso studio (COSPA) non trova differenze di produttività a regime. Zurigo/BFH prevede «verminderte Produktivität» durante il passaggio senza cifre.'
   mesi_doppio_esercizio:
     basso: 3
     centrale: 6
@@ -3118,8 +3020,7 @@ economia:
     autorevolezza: null
     tipo_cifra: ipotesi
     citazione: null
-    nota: 'Convivenza con Microsoft 365 durante la migrazione per gruppi di uffici. Zurigo/BFH parla di «Monaten oder sogar Jahren» di esercizio parallelo per una città intera (B, § 6.4.1, p. 28): l''alto
-      può essere superiore per enti grandi.'
+    nota: 'Convivenza con Microsoft 365 durante la migrazione per gruppi di uffici. Zurigo/BFH parla di «Monaten oder sogar Jahren» di esercizio parallelo per una città intera (B, § 6.4.1, p. 28): l''alto può essere superiore per enti grandi.'
   sicurezza_utente_anno:
     basso: 5
     centrale: 20
@@ -3130,11 +3031,9 @@ economia:
     autorevolezza: null
     tipo_cifra: ipotesi
     citazione: null
-    nota: 'Componenti da aggiungere per pareggiare Microsoft 365 E3/E5 su posta e identità: gateway anti-phishing, EDR delle postazioni, SIEM per i registri, backup. Nessuna fonte di prezzo A/B; dipende
-      da cosa l''ente ha già.'
+    nota: 'Componenti da aggiungere per pareggiare Microsoft 365 E3/E5 su posta e identità: gateway anti-phishing, EDR delle postazioni, SIEM per i registri, backup. Nessuna fonte di prezzo A/B; dipende da cosa l''ente ha già.'
   uscita:
-    nota: 'Costo di USCITA DA Nextcloud alla fine dell''orizzonte, 8 categorie di Digdir (NO-DIGDIR-EXIT). Tutte ipotesi: nessuna fonte quantifica l''uscita da Nextcloud. I dati sono già in formati e protocolli
-      aperti (WebDAV, ODF, IMAP, ICS, vCard), quindi le voci tecniche sono basse; restano formazione e cambiamento se si passa a un prodotto diverso.'
+    nota: 'Costo di USCITA DA Nextcloud alla fine dell''orizzonte, 8 categorie di Digdir (NO-DIGDIR-EXIT). Tutte ipotesi: nessuna fonte quantifica l''uscita da Nextcloud. I dati sono già in formati e protocolli aperti (WebDAV, ODF, IMAP, ICS, vCard), quindi le voci tecniche sono basse; restano formazione e cambiamento se si passa a un prodotto diverso.'
     mappatura_e_pianificazione:
       basso: 0.02
       centrale: 0.05
@@ -3240,8 +3139,7 @@ fonti:
   - C
   autorevolezza: A
   pagine_lette: pp. 1-3 (testo integrale)
-  sintesi: Il MAECI usa nel suo CED un sistema di trasferimento file basato su Nextcloud. Nel 2024 ha comprato 400 licenze Enterprise Premium per 12 mesi; nel 2025 ne compra 500 per 36 mesi tramite MEPA
-    da Magnetic Media Network (gruppo Bechtle). La determina riporta i rivenditori autorizzati dichiarati da Nextcloud GmbH.
+  sintesi: Il MAECI usa nel suo CED un sistema di trasferimento file basato su Nextcloud. Nel 2024 ha comprato 400 licenze Enterprise Premium per 12 mesi; nel 2025 ne compra 500 per 36 mesi tramite MEPA da Magnetic Media Network (gruppo Bechtle). La determina riporta i rivenditori autorizzati dichiarati da Nextcloud GmbH.
   numeri:
   - '400 licenze Premium per 12 mesi: 18.783,27 € IVA esclusa (ODA 8144034 del 24/10/2024)'
   - '500 licenze Premium per 36 mesi: 36.545,00 € IVA esclusa (art. 2)'
@@ -3291,8 +3189,7 @@ fonti:
   - C
   autorevolezza: A
   pagine_lette: testo del decreto sul BUR (pagina web)
-  sintesi: La Regione Veneto rinnova per 2025 e 2026 l'abbonamento Nextcloud Enterprise Premium per 600 utenti, con OnlyOffice Docs Enterprise per 50 accessi contemporanei e un servizio «Gateway», da ITServiceNet.
-    Nextcloud era stato acquistato nel 2021.
+  sintesi: La Regione Veneto rinnova per 2025 e 2026 l'abbonamento Nextcloud Enterprise Premium per 600 utenti, con OnlyOffice Docs Enterprise per 50 accessi contemporanei e un servizio «Gateway», da ITServiceNet. Nextcloud era stato acquistato nel 2021.
   numeri:
   - 'Nextcloud Enterprise Premium 600 utenti: 46.950 €/anno (2025 e 2026), 93.900 € in tutto'
   - servizio complessivo 82.275 €/anno, 164.550 € IVA esclusa
@@ -3397,8 +3294,7 @@ fonti:
   - K
   autorevolezza: A
   pagine_lette: avvisi TED; Drs. 7/3571 p. 4
-  sintesi: 'Contratti pubblici per abbonamenti e servizi Nextcloud Enterprise nelle amministrazioni dei Länder: Turingia almeno 7.000 utenti con Collabora/OnlyOffice/Talk; DVZ M-V passa a Nextcloud Ultimate;
-    BITBW cloud 2.0.'
+  sintesi: 'Contratti pubblici per abbonamenti e servizi Nextcloud Enterprise nelle amministrazioni dei Länder: Turingia almeno 7.000 utenti con Collabora/OnlyOffice/Talk; DVZ M-V passa a Nextcloud Ultimate; BITBW cloud 2.0.'
   numeri:
   - 'Turingia: «für mindestens 7.000 Nutzer», 4 anni, valore non pubblicato'
   - 'DVZ M-V: massimo 2.188.234 € in 24 mesi'
