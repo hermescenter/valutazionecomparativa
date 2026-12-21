@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it">
+{% assign lingua = page.lang | default: "it" %}<html lang="{{ lingua }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,7 +10,8 @@
 <meta name="robots" content="{% if page.sitemap == false %}noindex{% else %}index,follow,max-image-preview:large{% endif %}">
 <meta name="theme-color" content="#0066CC">
 <meta name="author" content="Hermes Center">
-<meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
+<meta property="og:type" content="website"><meta property="og:locale" content="{% if lingua == "en" %}en_GB{% else %}it_IT{% endif %}">
+{% if lingua == "en" %}<link rel="alternate" hreflang="it" href="{{ casa }}">{% else %}<link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">{% endif %}<link rel="alternate" hreflang="x-default" href="{{ casa }}">
 <meta property="og:site_name" content="{{ site.title }}"><meta property="og:title" content="{{ t }}">
 <meta property="og:description" content="{{ d | strip_html | strip_newlines | truncate: 300 }}">
 <meta property="og:url" content="{{ canonico }}">
@@ -27,10 +28,10 @@
 <link rel="stylesheet" href="{{ '/assets/sito.css' | relative_url }}">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"WebSite","@id":"{{ casa }}#sito","name":"{{ site.title }}","url":"{{ casa }}","inLanguage":"it-IT","description":"{{ site.description }}","publisher":{"@id":"{{ casa }}#org"}},
+ {"@type":"WebSite","@id":"{{ casa }}#sito","name":"{{ site.title }}","url":"{{ casa }}","inLanguage":"{% if lingua == 'en' %}en{% else %}it-IT{% endif %}","description":"{{ site.description }}","publisher":{"@id":"{{ casa }}#org"}},
  {"@type":"Organization","@id":"{{ casa }}#org","name":"Hermes Center","alternateName":"Hermes Center for Transparency and Digital Human Rights","url":"https://hermescenter.org/","logo":"{{ '/assets/logo-512.png' | absolute_url }}","sameAs":["https://github.com/hermescenter"{% if site.telegram != "" %},"{{ site.telegram }}"{% endif %}]},
  {"@type":"Project","@id":"{{ casa }}#progetto","name":"{{ site.title }}","url":"{{ casa }}","description":"{{ site.description }}","parentOrganization":{"@id":"{{ casa }}#org"},"logo":"{{ '/assets/logo-512.png' | absolute_url }}","sameAs":["{{ site.repo }}"],"knowsAbout":["Valutazione comparativa","Art. 68 CAD","Riuso del software","Software libero","Open source","Pubblica amministrazione"]},
- {"@type":"WebPage","name":"{{ t }}","url":"{{ page.url | absolute_url }}","isPartOf":{"@id":"{{ casa }}#sito"},"inLanguage":"it-IT"{% if page.url != "/" %},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ casa }}"},{"@type":"ListItem","position":2,"name":"{{ t }}","item":"{{ page.url | absolute_url }}"}]}{% endif %}}
+ {"@type":"WebPage","name":"{{ t }}","url":"{{ page.url | absolute_url }}","isPartOf":{"@id":"{{ casa }}#sito"},"inLanguage":"{% if lingua == 'en' %}en{% else %}it-IT{% endif %}"{% if page.url != "/" %},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ casa }}"},{"@type":"ListItem","position":2,"name":"{{ t }}","item":"{{ page.url | absolute_url }}"}]}{% endif %}}
 ]}
 </script>
 {% if site.goatcounter != "" %}<script data-goatcounter="{{ site.goatcounter }}" async src="{{ site.goatcounter | replace: '/count', '/count.js' }}"></script>{% endif %}
@@ -38,7 +39,7 @@
 <body>
 <a class="visually-hidden-focusable vc-salta" href="#contenuto">Vai al contenuto</a>
 <header class="vc-head">
- <div class="vc-slim"><div class="container d-flex justify-content-between gap-3"><a href="https://hermescenter.org/" rel="noopener">Hermes Center</a><a class="d-none d-sm-inline" href="{{ '/aderisci.html' | relative_url }}">Aderisci all'iniziativa</a>{% if site.telegram != "" %}<a href="{{ site.telegram }}" rel="noopener">Gruppo Telegram</a>{% else %}<a href="{{ '/comunita.html' | relative_url }}">Telegram: in arrivo</a>{% endif %}</div></div>
+ <div class="vc-slim"><div class="container d-flex justify-content-between gap-3"><span><a href="https://hermescenter.org/" rel="noopener">Hermes Center</a>{% if lingua == "en" %} · <a href="{{ '/' | relative_url }}" lang="it" hreflang="it">Italiano</a>{% else %} · <a href="{{ '/en/' | relative_url }}" lang="en" hreflang="en">English</a>{% endif %}</span><a class="d-none d-sm-inline" href="{{ '/aderisci.html' | relative_url }}">Aderisci all'iniziativa</a>{% if site.telegram != "" %}<a href="{{ site.telegram }}" rel="noopener">Gruppo Telegram</a>{% else %}<a href="{{ '/comunita.html' | relative_url }}">Telegram: in arrivo</a>{% endif %}</div></div>
  <div class="container vc-brand d-flex align-items-center justify-content-between gap-3"><a href="{{ '/' | relative_url }}" class="d-flex align-items-center gap-3 text-decoration-none">
   <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="56" height="56"><span><span class="vc-nome">Valutazione Comparativa</span><span class="vc-motto">Strumenti per le PA: art. 68 CAD, riuso e software libero</span></span></a>
   {% include telegram.html testo="Unisciti su Telegram" %}</div>

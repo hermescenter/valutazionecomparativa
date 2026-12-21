@@ -9,6 +9,7 @@ Sito: {{ '/' | absolute_url }}
 Repository: {{ site.repo }}
 
 ## Pagine
+- [About this project (English)]({{ '/en/' | absolute_url }}): the only English page: what Valutazione Comparativa is (comparative evaluation of software under Art. 68 of the Italian Digital Administration Code), what it does, how it works and what is on the site, which is otherwise in Italian (#86)
 - [Home e missione]({{ '/' | absolute_url }}): missione, linee di lavoro, undici obiettivi, perché adesso
 - [Chi siamo]({{ '/chi-siamo.html' | absolute_url }}): organizzazioni che sostengono l'iniziativa, progetti riusati, licenze proposte
 - [Roadmap]({{ '/roadmap.html' | absolute_url }}): undici obiettivi con ticket, fasi e date proposte (dicembre 2026 – 2027, con la Fase 6 di analisi economica ed econometrica e la Fase 7 dei documenti di riferimento), stakeholder engagement e invito ad AgID, invii FOIA solo dopo il decreto definitivo
