@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Selezione delle alternative open source: metodo e registro · Valutazione Comparativa</title>
+<meta name="description" content="Come si scelgono le alternative open source a Microsoft 365 per i documenti di riferimento: cancelli di esclusione e criteri con pesi dai modelli riconosciuti (Linee guida AgID, QSOS, OpenBRR, OSMM, CHAOSS, OpenSSF), misure riproducibili sui repository, registro di ogni scelta.">
+<link rel="canonical" href="https://valutazionecomparativa.it/riferimenti/selezione.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0066CC">
+<meta name="author" content="Hermes Center">
+<meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
+<link rel="alternate" hreflang="en" href="https://valutazionecomparativa.it/en/"><link rel="alternate" hreflang="x-default" href="https://valutazionecomparativa.it/">
+<meta property="og:site_name" content="Valutazione Comparativa"><meta property="og:title" content="Selezione delle alternative open source: metodo e registro">
+<meta property="og:description" content="Come si scelgono le alternative open source a Microsoft 365 per i documenti di riferimento: cancelli di esclusione e criteri con pesi dai modelli riconosciuti (Linee guida AgID, QSOS, OpenBRR, OSMM, CHAOSS, OpenSSF), misure riproducibili sui repository, registro di ogni scelta.">
+<meta property="og:url" content="https://valutazionecomparativa.it/riferimenti/selezione.html">
+<meta property="og:image" content="https://valutazionecomparativa.it/assets/og.png?v=3"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Valutazione Comparativa: la valutazione comparativa del software nella PA (art. 68 CAD), con le domande poste a ogni documento: esigenze senza marchi, prima il riuso, open source scartato solo con motivazioni circostanziate, proprietario solo se serve">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Selezione delle alternative open source: metodo e registro">
+<meta name="twitter:description" content="Come si scelgono le alternative open source a Microsoft 365 per i documenti di riferimento: cancelli di esclusione e criteri con pesi dai modelli riconosciuti (Linee guida AgID, QSOS, OpenBRR, OSMM..."><meta name="twitter:image" content="https://valutazionecomparativa.it/assets/og.png?v=3"><meta name="twitter:image:alt" content="Valutazione Comparativa: la valutazione comparativa del software nella PA (art. 68 CAD)">
+<link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
+<link rel="preload" href="/assets/vendor/bootstrap-italia/fonts/titillium-web-v10-latin-ext_latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/bootstrap-italia/css/bootstrap-italia.min.css">
+<link rel="stylesheet" href="/assets/sito.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","@id":"https://valutazionecomparativa.it/#sito","name":"Valutazione Comparativa","url":"https://valutazionecomparativa.it/","inLanguage":"it-IT","description":"Strumenti, dati e comunità per aiutare le pubbliche amministrazioni a fare la valutazione comparativa del software (art. 68 del CAD): riuso, software libero ed efficienza.","publisher":{"@id":"https://valutazionecomparativa.it/#org"}},
+ {"@type":"Organization","@id":"https://valutazionecomparativa.it/#org","name":"Hermes Center","alternateName":"Hermes Center for Transparency and Digital Human Rights","url":"https://hermescenter.org/","logo":"https://valutazionecomparativa.it/assets/logo-512.png","sameAs":["https://github.com/hermescenter","https://t.me/+4slA7abPfck2ZDE0"]},
+ {"@type":"Project","@id":"https://valutazionecomparativa.it/#progetto","name":"Valutazione Comparativa","url":"https://valutazionecomparativa.it/","description":"Strumenti, dati e comunità per aiutare le pubbliche amministrazioni a fare la valutazione comparativa del software (art. 68 del CAD): riuso, software libero ed efficienza.","parentOrganization":{"@id":"https://valutazionecomparativa.it/#org"},"logo":"https://valutazionecomparativa.it/assets/logo-512.png","sameAs":["https://github.com/hermescenter/valutazionecomparativa"],"knowsAbout":["Valutazione comparativa","Art. 68 CAD","Riuso del software","Software libero","Open source","Pubblica amministrazione"]},
+ {"@type":"WebPage","name":"Selezione delle alternative open source: metodo e registro","url":"https://valutazionecomparativa.it/riferimenti/selezione.html","isPartOf":{"@id":"https://valutazionecomparativa.it/#sito"},"inLanguage":"it-IT","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://valutazionecomparativa.it/"},{"@type":"ListItem","position":2,"name":"Selezione delle alternative open source: metodo e registro","item":"https://valutazionecomparativa.it/riferimenti/selezione.html"}]}}
+]}
+</script>
+<script data-goatcounter="https://stats.valutazionecomparativa.it/count" async src="https://stats.valutazionecomparativa.it/count.js"></script>
+</head>
+<body>
+<a class="visually-hidden-focusable vc-salta" href="#contenuto">Vai al contenuto</a>
+<header class="vc-head">
+ <div class="vc-slim"><div class="container d-flex justify-content-between gap-3"><span><a href="https://hermescenter.org/" rel="noopener">Hermes Center</a> · <a href="/en/" lang="en" hreflang="en">English</a></span><a class="d-none d-sm-inline" href="/aderisci.html">Aderisci all'iniziativa</a><a href="https://t.me/+4slA7abPfck2ZDE0" rel="noopener">Gruppo Telegram</a></div></div>
+ <div class="container vc-brand d-flex align-items-center justify-content-between gap-3"><a href="/" class="d-flex align-items-center gap-3 text-decoration-none">
+  <img src="/assets/logo.svg" alt="" width="56" height="56"><span><span class="vc-nome">Valutazione Comparativa</span><span class="vc-motto">Strumenti per le PA: art. 68 CAD, riuso e software libero</span></span></a>
+  <a href="https://t.me/+4slA7abPfck2ZDE0" class="vc-tg" target="_blank" rel="noopener" title="Unisciti al gruppo Telegram della comunità" aria-label="Unisciti su Telegram (gruppo della comunità)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Unisciti su Telegram</span></a>
+</div>
+ <nav class="vc-nav" aria-label="Navigazione principale"><div class="container"><ul>
+  
+  <li><a href="/">Home</a></li><li><a href="/chi-siamo.html">Chi siamo</a></li><li><a href="/roadmap.html">Roadmap</a></li><li><a href="/base-dati.html">Base dati</a></li><li><a href="/numeri.html">Numeri</a></li><li><a href="/cruscotto.html">Cruscotto</a></li><li><a href="/skill.html">Skill</a></li><li><a href="/riferimenti.html">Riferimenti</a></li><li><a href="/requisiti.html">Requisiti</a></li><li><a href="/comunita.html">Comunità</a></li><li><a href="/aderisci.html">Aderisci</a></li><li><a href="/ricerca/fonti.html">Fonti e norme</a></li><li><a href="/europa.html">In Europa</a></li><li><a href="/brand/">Identità</a></li>
+  <li><a href="https://github.com/hermescenter/valutazionecomparativa" rel="noopener">GitHub</a></li>
+ </ul></div></nav>
+</header>
+
+<main id="contenuto" class="container py-4 py-lg-5"><div class="row"><div class="col-lg-9">
+<nav aria-label="Percorso" class="mb-3"><ol class="breadcrumb p-0"><li class="breadcrumb-item"><a href="/">Home</a></li><li class="breadcrumb-item active" aria-current="page">Selezione delle alternative open source: metodo e registro</li></ol></nav>
+<article class="vc-testo">
+<h1 id="selezione-delle-alternative-open-source-metodo-e-registro">Selezione delle alternative open source: metodo e registro</h1>
+
+<p>Stato al <strong>16/12/2026</strong>: <strong>46 candidati misurati</strong>, <strong>26</strong> superano tutti i cancelli, <strong>782 voci di registro</strong>. Proposta in revisione (<a href="https://github.com/hermescenter/valutazionecomparativa/issues/85">#85</a>); serve al <a href="/riferimenti/microsoft-365.html">documento su Microsoft 365</a>.</p>
+
+<p>Le alternative non si scelgono perché un bando le ha comprate. Si scelgono con i criteri propri della <strong>selezione del software open source</strong>: chi le sviluppa e le mantiene, quanto è viva la comunità, come si gestiscono le vulnerabilità, chi le usa davvero, quanto è aperta la licenza. Il metodo mette insieme i modelli riconosciuti e lo applica in modo ripetibile: ogni misura ha la sua data e il comando che la rifà, ogni decisione è scritta nel registro.</p>
+
+<h2 id="da-dove-viene-il-metodo">Da dove viene il metodo</h2>
+
+<ul>
+  <li><strong>Linee guida AgID</strong> su acquisizione e riuso del software, Fase 2.2 «Valutazione soluzioni riusabili per la PA» (§ 2.5.2): sette parametri di qualità, senza pesi né soglie (A).</li>
+  <li><strong>QSOS</strong>, <strong>OpenBRR</strong>, <strong>OSMM</strong> (Capgemini e Navica), <strong>SQO-OSS</strong> e le revisioni scientifiche dei modelli di valutazione (B).</li>
+  <li><strong>CHAOSS</strong> (salute delle comunità), <strong>OpenSSF Scorecard</strong> e <strong>Best Practices</strong> (sicurezza del ciclo di sviluppo), <strong>ISO/IEC 25010</strong> (qualità del software).</li>
+  <li>Esperienze pubbliche: ANSSI, openCoDE, il catalogo SILL dello Stato francese; obblighi del Cyber Resilience Act.</li>
+</ul>
+
+<p>Il testo completo, con le 28 fonti lette sull’originale, è in <a href="https://github.com/hermescenter/valutazionecomparativa/blob/main/dati/riferimenti/selezione/metodo.md"><code class="language-plaintext highlighter-rouge">metodo.md</code></a>.</p>
+
+<h2 id="cancelli-di-esclusione-fissati-prima-dei-punteggi">Cancelli di esclusione (fissati prima dei punteggi)</h2>
+
+<p>Chi non supera anche un solo cancello resta fuori, qualunque sia il punteggio.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>cancello</th>
+      <th>regola</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>G0</strong></td>
+      <td>perimetro: server installabile in proprio</td>
+    </tr>
+    <tr>
+      <td><strong>G1</strong></td>
+      <td>licenza OSI del nucleo</td>
+    </tr>
+    <tr>
+      <td><strong>G2</strong></td>
+      <td>codice della versione corrente pubblico</td>
+    </tr>
+    <tr>
+      <td><strong>G3</strong></td>
+      <td>almeno un rilascio negli ultimi 12 mesi</td>
+    </tr>
+    <tr>
+      <td><strong>G4</strong></td>
+      <td>sostenibilità: contributori e organizzazioni, o ente con offerta di supporto</td>
+    </tr>
+    <tr>
+      <td><strong>G5</strong></td>
+      <td>politica di sicurezza / processo per le vulnerabilità pubblicato</td>
+    </tr>
+    <tr>
+      <td><strong>G6</strong></td>
+      <td>adozione reale documentata da almeno una fonte A o B</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Per openDesk e per lo stack tipo Schleswig-Holstein deve superarli ogni componente essenziale.</p>
+
+<h2 id="criteri-con-punteggio">Criteri con punteggio</h2>
+
+<p>Ogni criterio vale da 0 a 5; il totale va da 0 a 100.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>criterio</th>
+      <th>peso</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> </td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td> </td>
+      <td>5</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Misure riproducibili</strong> (16/12/2026): attività del codice e contributori negli ultimi 12 mesi, organizzazioni dei contributori, <em>bus factor</em>, rilasci, OpenSSF Scorecard dove esiste, politica di sicurezza, adozione documentata da fonti A o B. Script: <a href="https://github.com/hermescenter/valutazionecomparativa/blob/main/dati/riferimenti/selezione/misura.py"><code class="language-plaintext highlighter-rouge">misura.py</code></a> e <a href="https://github.com/hermescenter/valutazionecomparativa/blob/main/dati/riferimenti/selezione/valuta.py"><code class="language-plaintext highlighter-rouge">valuta.py</code></a>.</p>
+
+<h2 id="risultato">Risultato</h2>
+
+<h3 id="suite-e-insiemi-integrati-che-superano-tutti-i-cancelli">Suite e insiemi integrati che superano tutti i cancelli</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>posto</th>
+      <th>alternativa</th>
+      <th>punteggio</th>
+      <th>con pesi uguali</th>
+      <th>posto con pesi ±20%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Nextcloud Hub (Files, Talk, Groupware, Office)</td>
+      <td><strong>81.4</strong></td>
+      <td>82.9</td>
+      <td>1–2</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>openDesk (ZenDiS)</td>
+      <td><strong>80.9</strong></td>
+      <td>80.3</td>
+      <td>1–2</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Stack modulare tipo Schleswig-Holstein (LibreOffice + Thunderbird + Open-Xchange + Nextcloud + IAM)</td>
+      <td><strong>80.3</strong></td>
+      <td>80.3</td>
+      <td>3–3</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>La Suite numérique (DINUM)</td>
+      <td><strong>74.8</strong></td>
+      <td>72.5</td>
+      <td>4–4</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Twake Workplace (Linagora)</td>
+      <td><strong>68.0</strong></td>
+      <td>63.5</td>
+      <td>5–6</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Open-Xchange App Suite (+ Dovecot, OX Documents)</td>
+      <td><strong>67.0</strong></td>
+      <td>69.0</td>
+      <td>5–6</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>ONLYOFFICE Workspace / DocSpace e Docs</td>
+      <td><strong>61.3</strong></td>
+      <td>62.8</td>
+      <td>7–7</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>EGroupware</td>
+      <td><strong>55.0</strong></td>
+      <td>55.0</td>
+      <td>8–8</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Zimbra Collaboration (edizione open source)</td>
+      <td><strong>52.5</strong></td>
+      <td>54.0</td>
+      <td>9–9</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Solo nove suite superano tutti i cancelli, non dodici.</strong> I posti mancanti non si riempiono con progetti che non superano un cancello: è proprio ciò che il metodo deve impedire.</p>
+
+<h3 id="componenti-da-combinare">Componenti da combinare</h3>
+
+<p>Non sono suite, ma pezzi solidi con cui si costruisce un’alternativa: LibreOffice (72.0), Element / Matrix (Synapse, Element Web, Element Call) (69.5), Keycloak (66.7), Thunderbird (desktop) (63.0), Collabora Online (62.0), BigBlueButton (61.0), OpenProject (59.3), XWiki (59.2), ownCloud Infinite Scale (57.3), Univention Corporate Server / Nubus (57.0), Jitsi Meet (57.0), Wire (56.4), Rocket.Chat (55.4), Mattermost (55.4), Dovecot (53.5), Grist (51.5), SOGo (Alinto) (47.8).</p>
+
+<h3 id="esclusi-da-un-cancello">Esclusi da un cancello</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>candidato</th>
+      <th>cancelli non superati</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Zextras Carbonio</td>
+      <td>G5</td>
+    </tr>
+    <tr>
+      <td>BlueMind</td>
+      <td>G2, G3, G4, G5</td>
+    </tr>
+    <tr>
+      <td>grommunio</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>Kolab (Apheleia IT)</td>
+      <td>G3, G4, G5</td>
+    </tr>
+    <tr>
+      <td>CryptPad</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>tine Groupware (Metaways)</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>Group-Office (Intermesh)</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>Kopano</td>
+      <td>G2, G3, G4, G5, G6</td>
+    </tr>
+    <tr>
+      <td>Horde Groupware</td>
+      <td>G4, G5, G6</td>
+    </tr>
+    <tr>
+      <td>Seafile</td>
+      <td>G5</td>
+    </tr>
+    <tr>
+      <td>Euro-Office</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>Apache OpenOffice</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>Zulip</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>Etherpad</td>
+      <td>G4</td>
+    </tr>
+    <tr>
+      <td>Stalwart (server di posta e collaborazione)</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>mailcow dockerized</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>Mailu</td>
+      <td>G6</td>
+    </tr>
+    <tr>
+      <td>Cyrus IMAP</td>
+      <td>G4, G6</td>
+    </tr>
+    <tr>
+      <td>LinShare</td>
+      <td>G4, G5, G6</td>
+    </tr>
+    <tr>
+      <td>Proton (Mail, Drive, Calendar, Docs)</td>
+      <td>G0, G2, G6</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Due delle dieci alternative del documento su Microsoft 365 non superano i cancelli: <strong>Zextras Carbonio</strong> (G5: nessuna politica di sicurezza pubblicata; con la politica avrebbe 59,2) e <strong>BlueMind</strong> (G2–G5: il codice corrente sta su una piattaforma che richiede l’accesso, quindi non si può misurare). <strong>EGroupware</strong> supera i cancelli ed entra tra le nove.</p>
+
+<h2 id="incertezze-e-prossimi-passi">Incertezze e prossimi passi</h2>
+
+<ul>
+  <li>Alcune misure dipendono da copie del codice senza etichette di rilascio (Open-Xchange, Thunderbird): i rilasci vengono dalle note ufficiali del produttore.</li>
+  <li>Le organizzazioni dei contributori si deducono da indirizzi e profili.</li>
+  <li>I punteggi «manuali» (copertura, licenza, governance, supporto, accessibilità) vanno rivisti da due persone indipendenti.</li>
+  <li>Proposta non ancora applicata: un cancello <strong>G7</strong> «nessuna funzione del nucleo solo nell’edizione a pagamento» (Linee guida AgID, QSOS). Toglierebbe anche Zimbra.</li>
+</ul>
+
+<p>Registro completo: <a href="https://github.com/hermescenter/valutazionecomparativa/blob/main/dati/riferimenti/selezione/registro.md"><code class="language-plaintext highlighter-rouge">registro.md</code></a> e <a href="https://github.com/hermescenter/valutazionecomparativa/blob/main/dati/riferimenti/selezione/registro.yaml"><code class="language-plaintext highlighter-rouge">registro.yaml</code></a>.</p>
+</article></div></div></main>
+<footer class="vc-foot"><div class="container py-4 py-lg-5">
+ <div class="row g-4">
+  <div class="col-md-6"><img src="/assets/logotipo-negativo.svg" alt="Valutazione Comparativa" width="300" height="55" class="mb-3 vc-logofoot">
+   <div class="mb-3"><a href="https://t.me/+4slA7abPfck2ZDE0" class="vc-tg vc-tg-grande" target="_blank" rel="noopener" title="Unisciti al gruppo Telegram della comunità" aria-label="Unisciti al gruppo Telegram (gruppo della comunità)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Unisciti al gruppo Telegram</span></a>
+</div>
+   <p class="small mb-0">Un'iniziativa aperta promossa da <a href="https://hermescenter.org/">Hermes Center</a>. Codice AGPL-3.0, contenuti e dati CC BY-SA 4.0 (<a href="/chi-siamo.html#licenze">licenze</a>).</p></div>
+  <div class="col-6 col-md-3"><h2 class="vc-foot-h">Il progetto</h2><ul class="list-unstyled small">
+   <li><a href="/chi-siamo.html">Chi siamo</a></li><li><a href="/roadmap.html">Roadmap</a></li><li><a href="/base-dati.html">Base dati</a></li><li><a href="/numeri.html">Primi numeri</a></li><li><a href="/cruscotto.html">Cruscotto</a></li><li><a href="/skill.html">Skill per LLM</a></li><li><a href="/riferimenti.html">Documenti di riferimento</a></li><li><a href="/registro.html">Registro attività</a></li><li><a href="/requisiti.html">Requisiti</a></li><li><a href="/ricerca/linee-guida-e-modelli.html">Linee guida e modelli</a></li><li><a href="/ricerca/fonti.html">Fonti e norme</a></li><li><a href="/approfondimenti.html">Approfondimenti</a></li><li><a href="/europa.html">In Europa</a></li><li><a href="/campagna/modello-richiesta.html">Richiesta FOIA (bozza)</a></li><li><a href="/brand/">Kit di identità</a></li></ul></div>
+  <div class="col-6 col-md-3"><h2 class="vc-foot-h">Partecipa</h2><ul class="list-unstyled small">
+   <li><a href="/comunita.html">Comunità</a></li><li><a href="/aderisci.html">Aderisci e sostieni</a></li><li><a href="https://t.me/+4slA7abPfck2ZDE0">Gruppo Telegram</a></li><li><a href="https://github.com/hermescenter/valutazionecomparativa">GitHub</a></li><li><a href="https://github.com/hermescenter/valutazionecomparativa/issues">Segnala o proponi</a></li><li><a href="/crawler.html">Il nostro crawler</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div>
+ </div>
+ <p class="small mt-4 mb-0 vc-nota">Sito in avvio (dicembre 2026). Grafica basata su <a href="https://italia.github.io/bootstrap-italia/">Bootstrap Italia</a> di Designers Italia, in copia locale. Nessun cookie, nessun tracciamento di terzi.</p>
+</div></footer>
+</body>
+</html>
